@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11419,
+  "SFI Thông tin FA": 11426,
   "SFI - Báo cáo hàng hóa": 345,
-  "SFI Thông tin Nông sản": 1508
+  "SFI Thông tin Nông sản": 1509
  },
  "hash": [
   "42fcba482763",
@@ -138,9 +138,13 @@
   "a981ff7b5b6b",
   "1f844c3d3d9e",
   "8578ab152784",
-  "36c269d4e5ae"
+  "36c269d4e5ae",
+  "b3a05513c423",
+  "6ce82050f25a",
+  "a83eb6dec62a",
+  "bccc3cd8965f"
  ],
- "luot": "2026-11-30 19:40",
+ "luot": "2026-11-30 20:13",
  "bai": [
   "Vĩ mô 3709 (1 tin): Dolenc (ECB): Hai lần tăng lãi suất cho đến nay vẫn chưa đủ để kiềm chế lạm phát",
   "Nguyên liệu công nghiệp 3710 (1 tin): Nhu cầu đường của Ấn Độ ở mức 300 lakh tấn, sản lượng ước tính 265 lakh tấn: Rahil Shaikh",
@@ -242,6 +246,10 @@
   "19:03 Kim loại 3958: Theo cơ quan thống kê Chile, sản lượng đồng giảm 7,2% so với cùng kỳ năm trước trong tháng 10",
   "19:12 Vĩ mô 3959: Fitch cho biết dự kiến Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất thêm 25 điểm cơ bản một lần nữa trước khi quay lại cắt giảm lãi suất sớm nhất vào cuối…",
   "19:29 Vĩ mô 3960: Kỳ vọng lạm phát 1 năm tới của người dân Anh tháng 11 tăng lên 4,3% từ 4,2% tháng 10; kỳ vọng dài hạn tăng lên 4,2% từ 4,0% (theo Citi/YouGov)",
-  "19:35 Năng lượng 3961: Nguồn cung Trung Đông tăng khiến chiết khấu dầu Nga so với Brent ở Ấn Độ đạt mức cao nhất hơn bốn tháng"
+  "19:35 Năng lượng 3961: Nguồn cung Trung Đông tăng khiến chiết khấu dầu Nga so với Brent ở Ấn Độ đạt mức cao nhất hơn bốn tháng",
+  "19:46 Năng lượng 3962: Niger sẽ phạt các công ty dầu Trung Quốc và thu hồi mỏ dầu do thiếu tiến triển",
+  "19:46 Năng lượng 3965: Tài xế xe tải Bolivia đình công do giá diesel",
+  "19:55 Nông sản 3966: Rủi ro El Nino đối với thị trường sữa toàn cầu",
+  "20:00 Vĩ mô 3968: Lạm phát CPI tháng 11 ở Đức: CPI điều chỉnh hài hòa (HICP) sơ bộ (MoM): -0,6% | dự báo -0,5% | trước -0,1%"
  ]
 }
