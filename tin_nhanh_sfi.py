@@ -21,12 +21,13 @@ import requests
 import wp
 
 STATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "tin_nhanh_sfi.json")
-NHOM = ["SFI Thông tin FA", "SFI - Báo cáo hàng hóa"]
+# ten nhom (so khop theo phan dau ten). 30/11/2026 them nhom "SFI Thông tin Nông sản + NLCN".
+NHOM = ["SFI Thông tin FA", "SFI - Báo cáo hàng hóa", "SFI Thông tin Nông sản"]
 VN = datetime.timezone(datetime.timedelta(hours=7))
 NGUON = "SFI (Saigon Futures)"
 
-CAT = {"Kim loại": 4, "Nông sản": 5, "Năng lượng": 6, "Nguyên liệu công nghiệp": 13,
-       "USDA Flash Sales": 5}
+CAT = {"Kim loại": 4, "Nông sản": 5, "Năng lượng": 6, "Nguyên liệu công nghiệp": 13, "NLCN": 13,
+       "Nguyên liệu CN": 13, "USDA Flash Sales": 5}
 TEN_CAT = {4: "Kim loại", 5: "Nông sản", 6: "Năng lượng", 7: "Vĩ mô", 13: "Nguyên liệu công nghiệp"}
 TAG = re.compile(r"\[([^\[\]]{2,40})\]\s*")
 
@@ -92,25 +93,46 @@ def tach(text):
     return out
 
 
+SP_TAM = "§SP§"  # giu cho S&P qua cac buoc lam sach, cuoi cung thanh S&amp;P
+
+
 def sach(t):
     t = so_vn(t)
+    t = re.sub(r"S\s*&\s*P", SP_TAM, t)
     t = t.replace("&", " và ").replace("gd:", "gd :")
     t = re.sub(r"[ \t]+", " ", t)
     return t.strip()
 
 
-def tieu_de_dong(t):
+BULLET = re.compile(r"^\s*(?:[•●▪◦*]\s*|[-–]\s+)")
+
+
+def tieu_de(t):
+    """Noi dung 1 tin -> (tieu de, [dong noi dung]). Dong dau ket thuc bang ':' (vd 'Ueda (BoJ):',
+    'Bo truong ... cho biet:') thi ghep voi y dau tien phia sau de tieu de co nghia."""
     dong = [x.strip() for x in t.split("\n") if x.strip()]
     if not dong:
-        return "", ""
-    dau = dong[0]
-    than = " ".join(dong[1:])
-    if not than and len(dau) > 170:
-        m = re.match(r"(.{40,170}?[.;:])\s", dau)
+        return "", []
+    # tin 1 dong co nhieu y '•' -> tach thanh nhieu dong
+    if len(dong) == 1 and dong[0].count("•") >= 2:
+        p = [x.strip() for x in dong[0].split("•")]
+        dong = [p[0]] + ["• " + x for x in p[1:] if x]
+    dong = [re.sub(r":\s*\.$", ":", x) for x in dong if x]
+    dau, than = dong[0], dong[1:]
+    if dau.endswith(":") and than:
+        y = BULLET.sub("", than[0])
+        m = re.match(r"(.{20,150}?[.;!?])(\s|$)", y)
+        td = dau.rstrip(" :") + ": " + (m.group(1) if m else y)
+    elif len(dau) > 170:
+        m = re.match(r"(.{40,170}?[.;:!?])\s", dau)
+        td = m.group(1) if m else dau
         if m:
-            than = dau[m.end():]
+            than = [dau[m.end():].strip()] + than
             dau = m.group(1)
-    return dau.rstrip(" ."), than
+    else:
+        td = dau
+    td = cat_ngan(td.rstrip(" .:;"), 160)
+    return td, [dau] + than
 
 
 def cat_ngan(t, n):
@@ -136,8 +158,9 @@ async def lay_tin(st):
     ids = st.setdefault("chat", {})
     if not all(n in ids for n in NHOM):
         async for d in client.iter_dialogs():
-            if d.name in NHOM:
-                ids[d.name] = d.id
+            for n in NHOM:
+                if (d.name or "").startswith(n) and n not in ids:
+                    ids[n] = d.id
     moi = []
     bay_gio = datetime.datetime.now(datetime.timezone.utc)
     for ten in NHOM:
@@ -160,29 +183,43 @@ async def lay_tin(st):
     return moi
 
 
-def dang(cat, muc):
-    """muc: [(gio 'HH:MM', ngay 'DD/MM/YYYY', dau, than)] cung chuyen muc -> 1 bai."""
+def e(t):
+    """escape HTML, khong de lai '&' nao ngoai S&amp;P."""
+    t = html.escape(t, quote=False).replace("&amp;", " và ").replace("&lt;", "dưới ").replace("&gt;", "trên ")
+    return re.sub(r"\s{2,}", " ", t).replace(SP_TAM, "S&amp;P")
+
+
+def noi_dung_tin(v, dong):
+    """v: datetime gio VN; dong: [dong dau, cac dong sau] -> HTML khoi Gutenberg (1 tin)."""
+    noi = ['<!-- wp:paragraph -->\n<p><strong>Thời gian tin: %s (giờ VN)</strong> · Nguồn: %s</p>\n<!-- /wp:paragraph -->'
+           % (v.strftime("%H:%M %d/%m/%Y"), NGUON)]
+    ds, doan = [], []
+    for x in dong:
+        if BULLET.match(x):
+            ds.append(BULLET.sub("", x))
+        else:
+            if ds:
+                doan.append(("ul", ds)); ds = []
+            doan.append(("p", x))
+    if ds:
+        doan.append(("ul", ds))
+    for loai, x in doan:
+        if loai == "p":
+            noi.append("<!-- wp:paragraph -->\n<p>%s</p>\n<!-- /wp:paragraph -->" % e(cat_ngan(x, 1500)))
+        else:
+            li = "\n".join("<!-- wp:list-item -->\n<li>%s</li>\n<!-- /wp:list-item -->" % e(cat_ngan(y, 600)) for y in x)
+            noi.append('<!-- wp:list -->\n<ul class="wp-block-list">' + li + "</ul>\n<!-- /wp:list -->")
+    return "\n\n".join(noi)
+
+
+def dang(cat, v, td, dong):
+    """Dang 1 tin thanh 1 bai, ngay dang = gio tin."""
     s = wp._sess()
     base = wp._cfg()[0] + "/index.php/wp-json/wp/v2/posts"
-    chinh = max(muc, key=lambda x: len(x[3]) + len(x[2]))
-    td = chinh[2]
-    for x in muc:
-        if x is not chinh and len(td) + len(x[2]) + 2 <= 150:
-            td += "; " + x[2]
-            break
-    td = cat_ngan(td, 160)
-    cuoi = muc[-1]
-    noi = ['<!-- wp:paragraph -->\n<p><strong>Thời gian tin: %s %s (giờ VN)</strong> · Nguồn: %s</p>\n<!-- /wp:paragraph -->'
-           % (cuoi[0], cuoi[1], NGUON)]
-    li = []
-    for gio, _, dau, than in muc:
-        nd = html.escape(dau) + (". " + html.escape(cat_ngan(than, 900)) if than else ".")
-        li.append("<!-- wp:list-item -->\n<li><strong>%s:</strong> %s</li>\n<!-- /wp:list-item -->" % (gio, nd))
-    noi.append('<!-- wp:list -->\n<ul class="wp-block-list">' + "\n".join(li) + "</ul>\n<!-- /wp:list -->")
-    content = "\n\n".join(noi).replace("&amp;", "và").replace("&#x27;", "’").replace("&quot;", "\"")
-    r = s.post(base, json={"title": td, "content": content, "status": "publish", "categories": [cat]}, timeout=60)
+    r = s.post(base, json={"title": e(td), "content": noi_dung_tin(v, dong), "status": "publish", "categories": [cat],
+                           "date": v.strftime("%Y-%m-%dT%H:%M:%S")}, timeout=60)
     r.raise_for_status()
-    return r.json().get("id"), td
+    return r.json().get("id")
 
 
 def main():
@@ -192,33 +229,40 @@ def main():
     if not wp.enabled():
         raise RuntimeError("Thieu WP_URL/WP_USER/WP_APP_PASSWORD")
     st = doc_state()
+    cu = dict(st.get("last", {}))
     tin = asyncio.run(lay_tin(st))
-    da = set(st.get("hash", []))
-    nhom = {}
-    for ten, mid, d, text in tin:
-        v = d.astimezone(VN)
-        for tag, nd in tach(text):
-            nd = sach(nd)
-            if len(nd) < 25:
-                continue
-            c = phan_loai(tag, nd)
-            if not c:
-                continue
-            h = hashlib.md5(re.sub(r"\W+", "", nd.lower())[:200].encode()).hexdigest()[:12]
-            if h in da:
-                continue
-            da.add(h)
-            dau, than = tieu_de_dong(nd)
-            if dau:
-                nhom.setdefault(c, []).append((v.strftime("%H:%M"), v.strftime("%d/%m/%Y"), dau, than))
+    da = list(st.get("hash", []))
+    tap = set(da)
     ket = []
-    for c, muc in sorted(nhom.items()):
-        pid, td = dang(c, muc[:25])
-        ket.append("%s %s (%d tin): %s" % (TEN_CAT[c], pid, len(muc), td))
-    st["hash"] = list(da)[-1500:]
+    try:
+        for ten, mid, d, text in tin:
+            v = d.astimezone(VN)
+            for tag, nd in tach(text):
+                nd = sach(nd)
+                if len(nd) < 25:
+                    continue
+                c = phan_loai(tag, nd)
+                if not c:
+                    continue
+                h = hashlib.md5(re.sub(r"\W+", "", nd.lower())[:200].encode()).hexdigest()[:12]
+                if h in tap:
+                    continue  # tin trung (nhieu nhom dang lai cung 1 tin)
+                td, dong = tieu_de(nd)
+                if not td:
+                    continue
+                pid = dang(c, v, td, dong)
+                tap.add(h); da.append(h)
+                ket.append("%s %s %s: %s" % (v.strftime("%H:%M"), TEN_CAT[c], pid, td))
+                st["hash"] = da[-3000:]
+                ghi_state(st)  # luu ngay sau moi bai: loi giua chung cung khong dang trung
+    except Exception:
+        st["last"] = cu  # chua dang het -> doc lai tu moc cu o luot sau (hash chan trung)
+        st["hash"] = da[-3000:]
+        ghi_state(st)
+        raise
+    st["hash"] = da[-3000:]
     st["luot"] = datetime.datetime.now(VN).strftime("%Y-%m-%d %H:%M")
-    st.setdefault("bai", [])
-    st["bai"] = (st["bai"] + ket)[-100:]
+    st["bai"] = (st.get("bai", []) + ket)[-200:]
     ghi_state(st)
     print("\n".join(ket) if ket else "Khong co tin moi can dang (%d tin doc)" % len(tin))
 
