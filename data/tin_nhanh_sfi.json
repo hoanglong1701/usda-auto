@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11642,
+  "SFI Thông tin FA": 11644,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1559
  },
@@ -299,12 +299,12 @@
   "ccae7c8bc93c",
   "7433fc038967",
   "b2062961f089",
-  "4d1fd36a536b"
+  "4d1fd36a536b",
+  "f13dd556e96e",
+  "0cae83e0fbbd"
  ],
- "luot": "2026-12-01 19:30",
+ "luot": "2026-12-01 19:35",
  "bai": [
-  "15:54 Vĩ mô 3923: Nhà kinh tế trưởng Zhang Jingjing của China Merchants Securities cho biết",
-  "16:01 Nông sản 3924: Giá dầu đậu tương tại Trung Quốc giảm 5% do tồn kho cao và cạnh tranh từ dầu cọ",
   "16:02 Kim loại 3925: Theo LME, tồn kho nhôm giảm 600 tấn, đồng tăng 7.850 tấn, kẽm giảm 575 tấn, thiếc giảm 55 tấn và chì giảm 3.575 tấn; tồn kho niken không đổi",
   "16:13 Nông sản 3926: Tiêu thụ thức ăn chăn nuôi (ngũ cốc) của Australia tăng khi số lượng gia súc trong các trại vỗ béo đạt mức kỷ lục",
   "16:17 Năng lượng 3927: Một lô dầu thô đã hoàn tất bốc xếp kể từ khi sản lượng tại mỏ Johan Castberg được khôi phục, theo Equinor",
@@ -502,6 +502,8 @@
   "19:20 Năng lượng 4444: Theo Commerzbank, kịch bản cơ sở giả định leo thang sẽ giảm dần, cho phép nguồn cung dầu bình thường hóa theo thời gian",
   "19:20 Năng lượng 4445: Commerzbank dự báo giá dầu diesel sẽ giảm xuống dưới 1.000 USD/tấn sớm nhất vào mùa xuân năm tới và xuống khoảng 700 USD/tấn vào cuối năm sau",
   "19:22 Kim loại 4446: Vale dự kiến sản lượng đồng đạt khoảng 1 triệu tấn vào năm 2040",
-  "19:30 Vĩ mô 4447: MOFCOM: Các biện pháp của Mỹ đi ngược đồng thuận giữa lãnh đạo hai nước và làm gián đoạn chuỗi cung ứng toàn cầu"
+  "19:30 Vĩ mô 4447: MOFCOM: Các biện pháp của Mỹ đi ngược đồng thuận giữa lãnh đạo hai nước và làm gián đoạn chuỗi cung ứng toàn cầu",
+  "19:32 Kim loại 4448: Hợp đồng tương lai vàng COMEX tăng hơn 1% trong phiên, lên 3.702,50 USD/oz",
+  "19:32 Vĩ mô 4449: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm vượt 5%, tăng 7,5 điểm cơ bản trong ngày"
  ]
 }
