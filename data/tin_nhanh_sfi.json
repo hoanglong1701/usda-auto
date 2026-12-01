@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11701,
+  "SFI Thông tin FA": 11708,
   "SFI - Báo cáo hàng hóa": 363,
-  "SFI Thông tin Nông sản": 1566
+  "SFI Thông tin Nông sản": 1567
  },
  "hash": [
   "42fcba482763",
@@ -336,12 +336,12 @@
   "6ff8d48b64a4",
   "735bb6959941",
   "ddbdd1a10840",
-  "aa40dbce0a5c"
+  "aa40dbce0a5c",
+  "4440cdcc4ffd",
+  "4e447bc40971"
  ],
- "luot": "2026-12-01 21:50",
+ "luot": "2026-12-01 21:55",
  "bai": [
-  "19:29 Vĩ mô 3960: Kỳ vọng lạm phát 1 năm tới của người dân Anh tháng 11 tăng lên 4,3% từ 4,2% tháng 10; kỳ vọng dài hạn tăng lên 4,2% từ 4,0% (theo Citi/YouGov)",
-  "19:35 Năng lượng 3961: Nguồn cung Trung Đông tăng khiến chiết khấu dầu Nga so với Brent ở Ấn Độ đạt mức cao nhất hơn bốn tháng",
   "19:46 Năng lượng 3962: Niger sẽ phạt các công ty dầu Trung Quốc và thu hồi mỏ dầu do thiếu tiến triển",
   "19:46 Năng lượng 3965: Tài xế xe tải Bolivia đình công do giá diesel",
   "19:55 Nông sản 3966: Rủi ro El Nino đối với thị trường sữa toàn cầu",
@@ -539,6 +539,8 @@
   "21:42 Nông sản 4481: Số ca giòi ăn thịt (New World screwworm) ở Mỹ tăng gấp ba trong tháng 11",
   "21:44 Năng lượng 4482: Một văn bản khái niệm cho thấy các đồng minh phương Tây sẽ thảo luận về việc tăng cường lên tàu và khám xét các tàu chở dầu thuộc \"đội tàu bóng tối\" của Nga…",
   "21:45 Vĩ mô 4483: PMI Sản xuất Toàn cầu của §SP§ (bản cuối) tháng 11 ở Mỹ: 53,8 | Dự báo: - ; Kỳ trước: 54,5",
-  "21:48 Vĩ mô 4484: IMF dự báo tăng trưởng GDP của Uzbekistan đạt 8% trong năm 2026 và 6,7% trong năm 2027"
+  "21:48 Vĩ mô 4484: IMF dự báo tăng trưởng GDP của Uzbekistan đạt 8% trong năm 2026 và 6,7% trong năm 2027",
+  "21:50 Nông sản 4485: Cạnh tranh trên thị trường lúa mì toàn cầu gia tăng khi vụ mới từ Australia và Argentina bắt đầu có sẵn",
+  "21:55 Nông sản 4486: Theo Interfax, Nga cho biết đã tấn công một tàu hàng ở Biển Đen"
  ]
 }
