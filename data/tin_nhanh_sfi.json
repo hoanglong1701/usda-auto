@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11675,
+  "SFI Thông tin FA": 11676,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1563
  },
@@ -321,11 +321,11 @@
   "fada178ae966",
   "6e24abb87f91",
   "906cd15fe470",
-  "1e135acd44cf"
+  "1e135acd44cf",
+  "9966875c0a84"
  ],
- "luot": "2026-12-01 21:00",
+ "luot": "2026-12-01 21:05",
  "bai": [
-  "17:50 Nông sản 3945: Euronext dự kiến ra mắt hợp đồng tương lai lúa mì và ngô Biển Đen vào ngày 07/06",
   "17:50 Nguyên liệu công nghiệp 3946: Giá dầu cọ đang tiến gần mức giảm theo tháng tệ nhất kể từ tháng 4/2025, do nhu cầu yếu",
   "17:52 Vĩ mô 3947: Chênh lệch lợi suất trái phiếu chính phủ 10 năm Pháp – Đức thu hẹp xuống 137 điểm cơ bản, thấp nhất kể từ ngày 16/10",
   "17:53 Năng lượng 3948: Cơ quan Giám sát Hoạt động Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo chậm về một sự việc xảy ra cách Lima, Oman 13 hải lý về phía đông bắc",
@@ -524,6 +524,7 @@
   "20:41 Vĩ mô 4466: Breeden (Phó Thống đốc BoE): Các dự báo lạm phát được xây dựng dựa trên giá năng lượng ở mức đỉnh",
   "20:45 Năng lượng 4467: Giá khí tự nhiên giao sau Mỹ tăng 5% lên 3,55 USD/MMBtu",
   "20:46 Nguyên liệu công nghiệp 4468: Các chủ đồn điền dầu cọ Malaysia kêu gọi đẩy nhanh phê duyệt hạn ngạch lao động nước ngoài",
-  "20:57 Nông sản 4469: Nhập khẩu đậu tương kỷ lục của Brazil làm thay đổi dòng thương mại Nam Mỹ"
+  "20:57 Nông sản 4469: Nhập khẩu đậu tương kỷ lục của Brazil làm thay đổi dòng thương mại Nam Mỹ",
+  "21:05 Năng lượng 4470: California đã kiện Pilot Travel Centers và đơn vị giao dịch của hãng này, cáo buộc thao túng thị trường xăng dầu"
  ]
 }
