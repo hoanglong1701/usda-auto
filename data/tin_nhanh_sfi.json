@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11593,
+  "SFI Thông tin FA": 11594,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1554
  },
@@ -273,11 +273,11 @@
   "121290a37365",
   "a0c7272cff45",
   "f59938050479",
-  "473ffd44fe9c"
+  "473ffd44fe9c",
+  "55b6deaf34f6"
  ],
- "luot": "2026-12-01 17:30",
+ "luot": "2026-12-01 17:35",
  "bai": [
-  "12:16 Nguyên liệu công nghiệp 3897: Châu Phi tìm cách nâng cao giá trị bông thông qua kế hoạch đầu tư 1,8 tỷ USD",
   "12:46 Nguyên liệu công nghiệp 3898: Duy trì chất lượng cà phê Lâm Đồng trước biến động giá",
   "12:52 Nông sản 3899: Giá ngô Ấn Độ, ngày 30/11/2026 1,32 EUR/kg FOB",
   "12:52 Nguyên liệu công nghiệp 3900: Thị trường bông Ấn Độ, ngày 30 Nov 2026 suy yếu do nguồn cung hạt bông tăng",
@@ -476,6 +476,7 @@
   "17:14 Năng lượng 4412: Úc tạm dừng dự án nhiên liệu sinh học từ dầu hạt cải lớn nhất",
   "17:15 Vĩ mô 4413: Hiệp hội Công nghiệp Kim loại màu Trung Quốc ủng hộ đợt tham vấn của MOFCOM về CBAM của EU và đề xuất mở rộng",
   "17:16 Vĩ mô 4414: EU xử lý tranh chấp thuế rượu whisky giữa Anh và Ấn Độ trước thềm thỏa thuận thương mại EU-Ấn Độ",
-  "17:17 Vĩ mô 4415: Lạm phát khu vực đồng euro tháng 11 giảm xuống 3,7%, nhiều khả năng không ngăn được ECB tăng lãi suất vào tháng 12"
+  "17:17 Vĩ mô 4415: Lạm phát khu vực đồng euro tháng 11 giảm xuống 3,7%, nhiều khả năng không ngăn được ECB tăng lãi suất vào tháng 12",
+  "17:33 Năng lượng 4416: Than Ấn Độ: Nguồn cung than tháng 11 cho ngành điện tăng 12% so với cùng kỳ năm ngoái"
  ]
 }
