@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11691,
+  "SFI Thông tin FA": 11695,
   "SFI - Báo cáo hàng hóa": 363,
-  "SFI Thông tin Nông sản": 1564
+  "SFI Thông tin Nông sản": 1565
  },
  "hash": [
   "42fcba482763",
@@ -330,12 +330,12 @@
   "15cdcee67b3d",
   "06c12e2963de",
   "10d528a42b9d",
-  "ef77e1102566"
+  "ef77e1102566",
+  "01523b8b9156",
+  "176dc13eb3dd"
  ],
- "luot": "2026-12-01 21:35",
+ "luot": "2026-12-01 21:40",
  "bai": [
-  "18:50 Nông sản 3954: Giá đậu tương Mỹ-Trung, 30/11/2026 nhu cầu được hỗ trợ nhờ các đợt mua của nhà nước",
-  "18:56 Nông sản 3955: Theo nguồn tin thương mại, Trung Quốc đã mua gần 22 triệu tấn đậu tương trong niên vụ, trong bối cảnh rủi ro thuế quan vẫn tiếp diễn",
   "18:57 Năng lượng 3956: Iraq đang cân nhắc đình chỉ tư cách thành viên OPEC",
   "18:58 Kim loại 3957: Cuộc đua tài trợ thép sạch hơn khi các lò cao sắp đến tuổi nghỉ hưu",
   "19:03 Kim loại 3958: Theo cơ quan thống kê Chile, sản lượng đồng giảm 7,2% so với cùng kỳ năm trước trong tháng 10",
@@ -533,6 +533,8 @@
   "21:19 Năng lượng 4475: Iraq cho biết sẽ không để bất cứ điều gì cản trở các công ty dầu khí nước ngoài",
   "21:19 Năng lượng 4476: Iraq đã tổ chức cuộc họp với các công ty dầu khí quốc tế vào thứ Ba",
   "21:23 Năng lượng 4477: Buch (ECB): Tác động của cú sốc dầu lên ngân hàng khu vực đồng euro có thể xuất hiện với độ trễ đáng kể",
-  "21:34 Năng lượng 4478: Giá dầu Brent tăng 4% trong phiên, lên 94,25 USD/thùng"
+  "21:34 Năng lượng 4478: Giá dầu Brent tăng 4% trong phiên, lên 94,25 USD/thùng",
+  "21:37 Vĩ mô 4479: FITCH: Triển vọng tín dụng chính phủ Tây Âu đang xấu đi",
+  "21:39 Nông sản 4480: Giá lúa mì CPT Ukraine ngày 1/12/2026 EUR 0,152/kg, hơi giảm"
  ]
 }
