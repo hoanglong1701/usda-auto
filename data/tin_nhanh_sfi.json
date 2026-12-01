@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11668,
+  "SFI Thông tin FA": 11671,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1561
  },
@@ -316,12 +316,12 @@
   "eb1ad622fefa",
   "a057f69a5427",
   "9b46e83acc7f",
-  "0e2b4305b835"
+  "0e2b4305b835",
+  "2bf9d14f7962",
+  "fada178ae966"
  ],
- "luot": "2026-12-01 20:40",
+ "luot": "2026-12-01 20:45",
  "bai": [
-  "17:19 Năng lượng 3940: Thủ tướng Nhật Bản Takaichi cho biết Nhật Bản đang đa dạng hóa nguồn dầu thô để giảm phụ thuộc vào các chuyến hàng qua eo biển Hormuz",
-  "17:33 Năng lượng 3941: Theo KazMunayGas, sản lượng dầu của công ty trong chín tháng đầu năm đạt 18,95 triệu tấn, giảm 4,5% so với cùng kỳ năm trước",
   "17:37 Năng lượng 3942: Theo KazMunayGas, khối lượng dầu xuất khẩu qua CPC của Kazakhstan trong chín tháng đầu năm giảm xuống còn 50,81 triệu tấn",
   "17:40 Năng lượng 3943: Nhật Bản và UAE nhất trí nâng gấp ba công suất dự trữ dầu chung tại Nhật Bản",
   "17:48 Nông sản 3944: Nga cấm xuất khẩu kiều mạch trong sáu tháng do vụ thu hoạch giảm và giá tăng",
@@ -519,6 +519,8 @@
   "20:21 Năng lượng 4461: Theo Tasnim, theo các báo cáo, một tàu chở dầu đã bị nhắm mục tiêu tại eo biển Hormuz",
   "20:29 Vĩ mô 4462: Breeden (BoE): Có thể tăng lãi suất vào tháng 12 nhưng chưa chắc chắn",
   "20:33 Vĩ mô 4463: Buch (ECB): Tác động của các cú sốc lên bảng cân đối kế toán của ngân hàng có thể xuất hiện với độ trễ đáng kể",
-  "20:35 Vĩ mô 4464: Trái phiếu Pháp tiếp tục giảm giá, lợi suất kỳ hạn 10 năm tăng 10 điểm cơ bản trong ngày lên 4,72%"
+  "20:35 Vĩ mô 4464: Trái phiếu Pháp tiếp tục giảm giá, lợi suất kỳ hạn 10 năm tăng 10 điểm cơ bản trong ngày lên 4,72%",
+  "20:41 Vĩ mô 4465: Breeden (BoE): Nhiều tin tức giảm áp lực lạm phát kể từ dự báo tháng 11; yếu tố then chốt là đợt tăng giá trần năng lượng tháng 1",
+  "20:41 Vĩ mô 4466: Breeden (Phó Thống đốc BoE): Các dự báo lạm phát được xây dựng dựa trên giá năng lượng ở mức đỉnh"
  ]
 }
