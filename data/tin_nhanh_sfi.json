@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11760,
+  "SFI Thông tin FA": 11761,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1576
+  "SFI Thông tin Nông sản": 1577
  },
  "hash": [
   "42fcba482763",
@@ -369,11 +369,11 @@
   "3f4733f35df0",
   "aad600ba426e",
   "16ec8e6d87dd",
-  "db4c31c1cc40"
+  "db4c31c1cc40",
+  "37fccf9bc072"
  ],
- "luot": "2026-12-02 00:36",
+ "luot": "2026-12-02 00:40",
  "bai": [
-  "00:56 Năng lượng 4104: Theo EIA, sản lượng dầu thô và nhu cầu dầu của Mỹ đều tăng trong tháng 9",
   "01:49 Nông sản 4105: Giá hợp đồng lúa mì Euronext giảm từ mức cao nhất sáu tuần do các tín hiệu trái chiều",
   "02:15 Nguyên liệu công nghiệp 4106: Giá đường chịu áp lực giảm do triển vọng sản lượng đường Brazil tăng",
   "02:34 Nguyên liệu công nghiệp 4107: Kỳ vọng sản lượng đường Brazil tăng mạnh hơn đang gây áp lực giảm lên giá đường",
@@ -572,6 +572,7 @@
   "23:47 Vĩ mô 4514: USD/JPY tăng hơn 0,50% trong phiên, lên 160.41",
   "00:12 Nguyên liệu công nghiệp 4515: Giá cà phê chịu áp lực giảm khi có dấu hiệu nguồn cung dồi dào",
   "00:25 Vĩ mô 4517: Yên giảm xuống mức thấp nhất kể từ cuối tháng 7, làm dấy lại lo ngại can thiệp",
-  "00:30 Nguyên liệu công nghiệp 4518: Giá ca cao phục hồi do điều kiện khô hạn tại Bờ Biển Ngà"
+  "00:30 Nguyên liệu công nghiệp 4518: Giá ca cao phục hồi do điều kiện khô hạn tại Bờ Biển Ngà",
+  "00:40 Nguyên liệu công nghiệp 4519: Giá đường và cà phê giảm, ca cao nhích tăng"
  ]
 }
