@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11658,
+  "SFI Thông tin FA": 11661,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1561
  },
@@ -310,12 +310,12 @@
   "37fe35b44b2d",
   "2f9e8b85ee8e",
   "1f2f8252763d",
-  "7e46eaf4ad5f"
+  "7e46eaf4ad5f",
+  "f60980095452",
+  "363c67edcc6e"
  ],
- "luot": "2026-12-01 20:05",
+ "luot": "2026-12-01 20:10",
  "bai": [
-  "16:37 Năng lượng 3934: Phụ phí nhiên liệu hàng không nội địa thay đổi từ ngày 05/12",
-  "16:38 Năng lượng 3935: Indonesia công bố giá tham chiếu dầu cọ thô tháng 12 ở mức 951,18 USD/tấn",
   "16:48 Nông sản 3936: Iran phủ nhận liên quan vụ tấn công UAV vào cơ sở quân sự Kuwait",
   "17:06 Nông sản 3937: Theo nguồn tin thương mại, Trung Quốc đã mua khoảng 1 triệu tấn đậu tương Mỹ trong tuần trước",
   "17:06 Năng lượng 3938: Birol (IEA): Không dự báo thiếu hụt nguồn cung khí đốt thực tế",
@@ -513,6 +513,8 @@
   "20:00 Vĩ mô 4455: Hợp đồng tương lai Trung Quốc đồng loạt tăng khi bắt đầu phiên giao dịch đêm",
   "20:01 Năng lượng 4456: Các hợp đồng tương lai liên quan đến dầu thô của Trung Quốc đồng loạt tăng trong phiên",
   "20:01 Vĩ mô 4457: Breeden (Phó Thống đốc BoE): Vẫn còn lý lẽ cho việc tiếp tục tăng lãi suất cơ bản, nhưng quyết định tăng lãi suất vẫn chưa được ngã ngũ",
-  "20:03 Vĩ mô 4458: Breeden (Phó Thống đốc BoE): Chưa thấy dấu hiệu của hiệu ứng vòng hai"
+  "20:03 Vĩ mô 4458: Breeden (Phó Thống đốc BoE): Chưa thấy dấu hiệu của hiệu ứng vòng hai",
+  "20:06 Vĩ mô 4459: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm tăng 5,6 điểm cơ bản lên 4,791%, cao nhất kể từ ngày 20/11",
+  "20:08 Năng lượng 4460: Dangote: Triển vọng công suất vận hành cao tại các nhà máy lọc dầu toàn cầu sẽ duy trì đến năm 2028"
  ]
 }
