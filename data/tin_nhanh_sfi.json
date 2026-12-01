@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11628,
+  "SFI Thông tin FA": 11629,
   "SFI - Báo cáo hàng hóa": 363,
-  "SFI Thông tin Nông sản": 1557
+  "SFI Thông tin Nông sản": 1558
  },
  "hash": [
   "42fcba482763",
@@ -288,11 +288,11 @@
   "e9b6e99a1af1",
   "75d165e7e99e",
   "bdccc09cb074",
-  "9524fc1155cc"
+  "9524fc1155cc",
+  "96a8a8b69eca"
  ],
- "luot": "2026-12-01 18:55",
+ "luot": "2026-12-01 19:00",
  "bai": [
-  "14:44 Nông sản 3912: Theo Iran, thiết bị Starlink bị thu giữ là chiến lợi phẩm chiến tranh hợp pháp",
   "14:48 Nông sản 3913: Baghaei (Phát ngôn viên Bộ Ngoại giao Iran): Các nước trong khu vực tham gia vào hành động xâm lược Iran đã được ghi nhận đầy đủ",
   "15:02 Nguyên liệu công nghiệp 3914: Nhu cầu dầu cọ Indonesia yếu dù nguồn cung thắt chặt",
   "15:11 Vĩ mô 3915: Bộ Công nghiệp và Công nghệ thông tin Trung Quốc cùng ba cơ quan chính phủ khác đã công bố Kế hoạch 5 năm lần thứ 15 về phát triển ngành công nghiệp sinh học…",
@@ -491,6 +491,7 @@
   "18:19 Kim loại 4431: Giá vàng giao ngay tăng 1% trong ngày, lên 3.663,18 USD/oz",
   "18:47 Vĩ mô 4432: Doanh số xe điện Trung Quốc tháng 11: BYD vượt 500.000 xe, Xpeng lập kỷ lục giao hàng mới",
   "18:51 Năng lượng 4433: Iran cho biết ba tàu chở dầu trúng mìn ở eo biển Hormuz",
-  "18:52 Nông sản 4434: Sản lượng ngô của Ukraine vượt 20 triệu tấn tính đến cuối tháng 11 - -"
+  "18:52 Nông sản 4434: Sản lượng ngô của Ukraine vượt 20 triệu tấn tính đến cuối tháng 11 - -",
+  "18:59 Nguyên liệu công nghiệp 4435: Indonesia đảm bảo với người mua Ấn Độ rằng thương mại dầu cọ sẽ không bị gián đoạn"
  ]
 }
