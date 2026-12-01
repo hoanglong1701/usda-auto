@@ -11,8 +11,8 @@
  },
  "prog": {
   "ok": true,
-  "at": "2026-11-25T03:29:53Z",
-  "msg": "khong co bao cao moi (phat hanh 2026-11-23)"
+  "at": "2026-12-01T09:21:21Z",
+  "msg": "da cap nhat phat hanh 2026-11-30, tuan 2026-11-29"
  },
  "_ten_nuoc_chua_dich": [
   "AMERICAN SAMOA                 ",
@@ -107,8 +107,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-01T07:49:42Z",
-  "msg": "44 trang, lan 1 tb 1033 ms, lan 2 tb 851 ms, 44/44 trang co cache"
+  "at": "2026-12-01T09:21:46Z",
+  "msg": "44 trang, lan 1 tb 1831 ms, lan 2 tb 1975 ms, 4/44 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -208,8 +208,8 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-01T07:49:28Z",
-  "msg": "ghi tom tat trang 801"
+  "at": "2026-12-01T09:21:29Z",
+  "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
   "ok": true,
