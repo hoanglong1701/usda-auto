@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11746,
+  "SFI Thông tin FA": 11750,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1574
  },
@@ -363,12 +363,12 @@
   "915069fa9e2e",
   "d94996178690",
   "b782aca693d2",
-  "a426fc11ce03"
+  "a426fc11ce03",
+  "f0557a8f6d43",
+  "52f44032c8a6"
  ],
- "luot": "2026-12-01 23:30",
+ "luot": "2026-12-01 23:35",
  "bai": [
-  "23:33 Năng lượng 4098: Theo Bộ Dầu mỏ Iraq, các cuộc thảo luận cấp bộ trưởng gần đây tại các cuộc họp OPEC rất tích cực và mang tính xây dựng",
-  "23:34 Năng lượng 4099: Theo Bộ Dầu mỏ Iraq, quan điểm về đánh giá năng lực sản xuất hoàn toàn mang tính kỹ thuật và không phải là bất đồng với Ả Rập Xê Út",
   "23:43 Năng lượng 4100: Bộ trưởng Năng lượng Saudi cho biết OPEC không tan rã",
   "00:30 Nguyên liệu công nghiệp 4101: Giá ca cao kỳ hạn giảm gần 6% khi giá giao dịch dưới các đường trung bình động quan trọng",
   "00:30 Nông sản 4102: USDA công bố mức chi trả chương trình hỗ trợ nhiên liệu thu hoạch thấp hơn dự kiến",
@@ -566,6 +566,8 @@
   "23:06 Vĩ mô 4508: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 5 năm tăng 10 điểm cơ bản lên 4,88%",
   "23:10 Vĩ mô 4509: Nhà kinh tế Liên đoàn Bán lẻ Quốc gia Mỹ",
   "23:21 Nông sản 4510: Sản lượng gạo toàn cầu được dự báo giảm lần đầu tiên sau bốn vụ liên tiếp",
-  "23:27 Năng lượng 4511: Exxon tìm cách mở rộng tại Iraq với mỏ dầu công suất 1 triệu thùng/ngày"
+  "23:27 Năng lượng 4511: Exxon tìm cách mở rộng tại Iraq với mỏ dầu công suất 1 triệu thùng/ngày",
+  "23:31 Năng lượng 4512: Giá dầu Brent vượt 95 USD/thùng, tăng 4,86% trong phiên",
+  "23:34 Năng lượng 4513: Dầu WTI vượt 87 USD/thùng, tăng 5,46% trong phiên"
  ]
 }
