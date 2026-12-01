@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11744,
+  "SFI Thông tin FA": 11746,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1574
  },
@@ -362,11 +362,11 @@
   "291fd3d60876",
   "915069fa9e2e",
   "d94996178690",
-  "b782aca693d2"
+  "b782aca693d2",
+  "a426fc11ce03"
  ],
- "luot": "2026-12-01 23:25",
+ "luot": "2026-12-01 23:30",
  "bai": [
-  "23:25 Năng lượng 4097: Theo nguồn tin, Mỹ đã tấn công một UAV dưới nước của Iran ở eo biển Hormuz ngày hôm qua",
   "23:33 Năng lượng 4098: Theo Bộ Dầu mỏ Iraq, các cuộc thảo luận cấp bộ trưởng gần đây tại các cuộc họp OPEC rất tích cực và mang tính xây dựng",
   "23:34 Năng lượng 4099: Theo Bộ Dầu mỏ Iraq, quan điểm về đánh giá năng lực sản xuất hoàn toàn mang tính kỹ thuật và không phải là bất đồng với Ả Rập Xê Út",
   "23:43 Năng lượng 4100: Bộ trưởng Năng lượng Saudi cho biết OPEC không tan rã",
@@ -565,6 +565,7 @@
   "22:53 Năng lượng 4507: Theo Bộ Năng lượng Mỹ (DOE), giấy phép xuất khẩu cho phép xuất thêm tối đa 0,69 tỷ feet khối mỗi ngày (BCF/d) khí tự nhiên hóa lỏng (LNG) của Mỹ sang các quốc…",
   "23:06 Vĩ mô 4508: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 5 năm tăng 10 điểm cơ bản lên 4,88%",
   "23:10 Vĩ mô 4509: Nhà kinh tế Liên đoàn Bán lẻ Quốc gia Mỹ",
-  "23:21 Nông sản 4510: Sản lượng gạo toàn cầu được dự báo giảm lần đầu tiên sau bốn vụ liên tiếp"
+  "23:21 Nông sản 4510: Sản lượng gạo toàn cầu được dự báo giảm lần đầu tiên sau bốn vụ liên tiếp",
+  "23:27 Năng lượng 4511: Exxon tìm cách mở rộng tại Iraq với mỏ dầu công suất 1 triệu thùng/ngày"
  ]
 }
