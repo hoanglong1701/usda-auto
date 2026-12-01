@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11756,
+  "SFI Thông tin FA": 11758,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1575
  },
@@ -367,11 +367,11 @@
   "f0557a8f6d43",
   "52f44032c8a6",
   "3f4733f35df0",
-  "aad600ba426e"
+  "aad600ba426e",
+  "16ec8e6d87dd"
  ],
- "luot": "2026-12-02 00:25",
+ "luot": "2026-12-02 00:30",
  "bai": [
-  "00:30 Nông sản 4102: USDA công bố mức chi trả chương trình hỗ trợ nhiên liệu thu hoạch thấp hơn dự kiến",
   "00:38 Năng lượng 4103: Theo nguồn tin, Golden Pass LNG giai đoạn 2 khó có thể hoàn thành mục tiêu đưa vào vận hành trước cuối năm",
   "00:56 Năng lượng 4104: Theo EIA, sản lượng dầu thô và nhu cầu dầu của Mỹ đều tăng trong tháng 9",
   "01:49 Nông sản 4105: Giá hợp đồng lúa mì Euronext giảm từ mức cao nhất sáu tuần do các tín hiệu trái chiều",
@@ -570,6 +570,7 @@
   "23:31 Năng lượng 4512: Giá dầu Brent vượt 95 USD/thùng, tăng 4,86% trong phiên",
   "23:34 Năng lượng 4513: Dầu WTI vượt 87 USD/thùng, tăng 5,46% trong phiên",
   "23:47 Vĩ mô 4514: USD/JPY tăng hơn 0,50% trong phiên, lên 160.41",
-  "00:12 Nguyên liệu công nghiệp 4515: Giá cà phê chịu áp lực giảm khi có dấu hiệu nguồn cung dồi dào"
+  "00:12 Nguyên liệu công nghiệp 4515: Giá cà phê chịu áp lực giảm khi có dấu hiệu nguồn cung dồi dào",
+  "00:25 Vĩ mô 4517: Yên giảm xuống mức thấp nhất kể từ cuối tháng 7, làm dấy lại lo ngại can thiệp"
  ]
 }
