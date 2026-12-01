@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11571,
+  "SFI Thông tin FA": 11574,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1549
  },
@@ -254,12 +254,12 @@
   "1b1b810d5587",
   "9d6b12244085",
   "dbb4fb268950",
-  "4124c119aa58"
+  "4124c119aa58",
+  "83de95ec050a",
+  "935d149545a6"
  ],
- "luot": "2026-12-01 16:00",
+ "luot": "2026-12-01 16:05",
  "bai": [
-  "Nông sản 3748 (2 tin): Pakistan ra lệnh nhập khẩu lúa mì khẩn cấp, đẩy nhanh 416.000 tấn",
-  "Năng lượng 3749 (2 tin): Houthi cho biết đã tấn công nhà máy lọc dầu Jazan ở Ả Rập Xê Út",
   "Nguyên liệu công nghiệp 3750 (1 tin): Lâm Đồng - vùng trồng cà phê lớn nhất cả nước - trong mùa thu hoạch",
   "Nông sản 3752 (1 tin): Chính phủ báo hiệu sẽ nhập khẩu thêm lúa mì khi giá tăng",
   "Nguyên liệu công nghiệp 3753 (1 tin): Giá cà phê hôm nay ngày 29/11 giá trong nước phục hồi mạnh, cà phê Robusta tăng hơn 3%",
@@ -457,6 +457,8 @@
   "15:55 Vĩ mô 4356: PMI sản xuất (bản cuối) tháng 11 ở Đức: 55,1 | Dự báo: 55,0 ; Kỳ trước: 55,0",
   "15:56 Vĩ mô 4357: Lagarde được cho là sắp được bổ nhiệm làm chủ tịch Diễn đàn Kinh tế Thế giới",
   "15:57 Vĩ mô 4358: Theo §SP§ Global, sản lượng sản xuất của Đức tăng trong tháng 11 với tốc độ nhanh nhất kể từ tháng 8/2021, trong khi lạm phát giá đầu vào giảm nhẹ so với mức…",
-  "15:58 Nông sản 4359: Giá gạo Ấn Độ ngày 1/12/2026 1,55 EUR/kg FOB"
+  "15:58 Nông sản 4359: Giá gạo Ấn Độ ngày 1/12/2026 1,55 EUR/kg FOB",
+  "16:00 Vĩ mô 4360: Chỉ số PMI sản xuất (bản cuối) tháng 11 ở Eurozone: 53,0 | Dự báo: 52,9 ; Kỳ trước: 52,9",
+  "16:01 Kim loại 4361: Theo LME, tồn kho nhôm giảm 2.000 tấn, đồng tăng 6.100 tấn, kẽm không đổi, thiếc giảm 160 tấn, chì giảm 4.625 tấn và niken tăng 1.530 tấn"
  ]
 }
