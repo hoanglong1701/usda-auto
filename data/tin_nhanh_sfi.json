@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11738,
+  "SFI Thông tin FA": 11739,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1573
  },
@@ -359,11 +359,11 @@
   "f049b9894340",
   "fdbc4f28b69d",
   "396a165e379d",
-  "291fd3d60876"
+  "291fd3d60876",
+  "915069fa9e2e"
  ],
- "luot": "2026-12-01 23:05",
+ "luot": "2026-12-01 23:10",
  "bai": [
-  "22:59 Nông sản 4094: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 26/11/2026",
   "23:00 Nông sản 4095: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 26/11/2026",
   "23:22 Năng lượng 4096: Bộ Dầu mỏ Iraq phủ nhận việc đang tiến tới đình chỉ tư cách thành viên OPEC hoặc rút khỏi tổ chức này, theo Cơ quan Thông tấn Nhà nước Iraq",
   "23:25 Năng lượng 4097: Theo nguồn tin, Mỹ đã tấn công một UAV dưới nước của Iran ở eo biển Hormuz ngày hôm qua",
@@ -562,6 +562,7 @@
   "22:45 Nông sản 4504: Giá hợp đồng tương lai lúa mì Kansas City giữ dưới vùng kháng cự 646,93 USX, biến động mạnh và tín hiệu trái chiều",
   "22:45 Nông sản 4505: Giá lúa mì Biển Đen ngày 1/12/2026 phần bù rủi ro quay trở lại",
   "22:53 Vĩ mô 4506: Siluanov (Bộ trưởng Tài chính Nga): Nga sẽ phát hành từ 1 tỷ đến 1,5 tỷ rúp trái phiếu OFZ lãi suất thả nổi trong tháng 12",
-  "22:53 Năng lượng 4507: Theo Bộ Năng lượng Mỹ (DOE), giấy phép xuất khẩu cho phép xuất thêm tối đa 0,69 tỷ feet khối mỗi ngày (BCF/d) khí tự nhiên hóa lỏng (LNG) của Mỹ sang các quốc…"
+  "22:53 Năng lượng 4507: Theo Bộ Năng lượng Mỹ (DOE), giấy phép xuất khẩu cho phép xuất thêm tối đa 0,69 tỷ feet khối mỗi ngày (BCF/d) khí tự nhiên hóa lỏng (LNG) của Mỹ sang các quốc…",
+  "23:06 Vĩ mô 4508: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 5 năm tăng 10 điểm cơ bản lên 4,88%"
  ]
 }
