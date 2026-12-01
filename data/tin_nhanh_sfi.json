@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11574,
+  "SFI Thông tin FA": 11575,
   "SFI - Báo cáo hàng hóa": 363,
-  "SFI Thông tin Nông sản": 1549
+  "SFI Thông tin Nông sản": 1550
  },
  "hash": [
   "42fcba482763",
@@ -256,12 +256,12 @@
   "dbb4fb268950",
   "4124c119aa58",
   "83de95ec050a",
-  "935d149545a6"
+  "935d149545a6",
+  "27353828694d",
+  "1b0c93e8ac1c"
  ],
- "luot": "2026-12-01 16:10",
+ "luot": "2026-12-01 16:15",
  "bai": [
-  "Nguyên liệu công nghiệp 3750 (1 tin): Lâm Đồng - vùng trồng cà phê lớn nhất cả nước - trong mùa thu hoạch",
-  "Nông sản 3752 (1 tin): Chính phủ báo hiệu sẽ nhập khẩu thêm lúa mì khi giá tăng",
   "Nguyên liệu công nghiệp 3753 (1 tin): Giá cà phê hôm nay ngày 29/11 giá trong nước phục hồi mạnh, cà phê Robusta tăng hơn 3%",
   "Năng lượng 3757 (1 tin): OPEC+ dự kiến giữ nguyên sản lượng dầu, trong bối cảnh chiến tranh Iran và bất đồng về năng lực sản xuất vẫn tiếp diễn",
   "Nguyên liệu công nghiệp 3758 (1 tin): Nông sản hôm nay, 29/11: Giá cà phê phục hồi sau một tuần sụt giảm sâu",
@@ -459,6 +459,8 @@
   "15:57 Vĩ mô 4358: Theo §SP§ Global, sản lượng sản xuất của Đức tăng trong tháng 11 với tốc độ nhanh nhất kể từ tháng 8/2021, trong khi lạm phát giá đầu vào giảm nhẹ so với mức…",
   "15:58 Nông sản 4359: Giá gạo Ấn Độ ngày 1/12/2026 1,55 EUR/kg FOB",
   "16:00 Vĩ mô 4360: Chỉ số PMI sản xuất (bản cuối) tháng 11 ở Eurozone: 53,0 | Dự báo: 52,9 ; Kỳ trước: 52,9",
-  "16:01 Kim loại 4361: Theo LME, tồn kho nhôm giảm 2.000 tấn, đồng tăng 6.100 tấn, kẽm không đổi, thiếc giảm 160 tấn, chì giảm 4.625 tấn và niken tăng 1.530 tấn"
+  "16:01 Kim loại 4361: Theo LME, tồn kho nhôm giảm 2.000 tấn, đồng tăng 6.100 tấn, kẽm không đổi, thiếc giảm 160 tấn, chì giảm 4.625 tấn và niken tăng 1.530 tấn",
+  "16:14 Nông sản 4362: Mỹ thúc đẩy sử dụng ethanol từ ngô làm nhiên liệu hàng hải",
+  "16:14 Năng lượng 4363: Romania củng cố vị thế trên thị trường hạt hướng dương và dầu hướng dương khu vực"
  ]
 }
