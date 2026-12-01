@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11589,
+  "SFI Thông tin FA": 11592,
   "SFI - Báo cáo hàng hóa": 363,
-  "SFI Thông tin Nông sản": 1553
+  "SFI Thông tin Nông sản": 1554
  },
  "hash": [
   "42fcba482763",
@@ -270,13 +270,13 @@
   "de9a8db10a40",
   "f23a325c36c9",
   "3e0bd332eeb2",
-  "121290a37365"
+  "121290a37365",
+  "a0c7272cff45",
+  "f59938050479",
+  "473ffd44fe9c"
  ],
- "luot": "2026-12-01 17:15",
+ "luot": "2026-12-01 17:20",
  "bai": [
-  "11:46 Nông sản 3894: Nga tấn công tàu chở hàng ở Biển Đen được Ukraine sử dụng cho mục đích lưỡng dụng",
-  "11:52 Nông sản 3895: Giá gạo toàn cầu tăng do biến động thị trường và thời tiết bất lợi",
-  "11:56 Vĩ mô 3896: Ueda (BoJ): Lạm phát tiêu dùng có khả năng tiếp tục tăng, có khả năng ảnh hưởng đến lạm phát cơ bản và kỳ vọng lạm phát",
   "12:16 Nguyên liệu công nghiệp 3897: Châu Phi tìm cách nâng cao giá trị bông thông qua kế hoạch đầu tư 1,8 tỷ USD",
   "12:46 Nguyên liệu công nghiệp 3898: Duy trì chất lượng cà phê Lâm Đồng trước biến động giá",
   "12:52 Nông sản 3899: Giá ngô Ấn Độ, ngày 30/11/2026 1,32 EUR/kg FOB",
@@ -473,6 +473,9 @@
   "17:02 Nguyên liệu công nghiệp 4409: Ấn Độ tăng sản lượng đường 41% kể từ đầu vụ",
   "17:02 Nông sản 4410: Brazil tăng nhập khẩu đậu tương khi cạnh tranh nguyên liệu thô ngày càng gay gắt",
   "17:02 Nông sản 4411: Argentina thu hoạch 171 triệu tấn ngũ cốc và hạt có dầu",
-  "17:14 Năng lượng 4412: Úc tạm dừng dự án nhiên liệu sinh học từ dầu hạt cải lớn nhất"
+  "17:14 Năng lượng 4412: Úc tạm dừng dự án nhiên liệu sinh học từ dầu hạt cải lớn nhất",
+  "17:15 Vĩ mô 4413: Hiệp hội Công nghiệp Kim loại màu Trung Quốc ủng hộ đợt tham vấn của MOFCOM về CBAM của EU và đề xuất mở rộng",
+  "17:16 Vĩ mô 4414: EU xử lý tranh chấp thuế rượu whisky giữa Anh và Ấn Độ trước thềm thỏa thuận thương mại EU-Ấn Độ",
+  "17:17 Vĩ mô 4415: Lạm phát khu vực đồng euro tháng 11 giảm xuống 3,7%, nhiều khả năng không ngăn được ECB tăng lãi suất vào tháng 12"
  ]
 }
