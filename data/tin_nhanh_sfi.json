@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11635,
+  "SFI Thông tin FA": 11640,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1559
  },
@@ -295,13 +295,13 @@
   "221660156b37",
   "845b74be8673",
   "e6828ef7d052",
-  "656e427ce308"
+  "656e427ce308",
+  "ccae7c8bc93c",
+  "7433fc038967",
+  "b2062961f089"
  ],
- "luot": "2026-12-01 19:20",
+ "luot": "2026-12-01 19:25",
  "bai": [
-  "15:31 Năng lượng 3919: Theo các quan chức và nguồn tin thương mại, SOMO của Iraq đã hoãn việc bốc khoảng 30 triệu thùng dầu Basrah từ tháng 11 sang đầu tháng 12 do phân bổ hạn ngạch…",
-  "15:33 Năng lượng 3920: Theo GME, giá bán chính thức (OSP) của dầu Oman cho tháng 1/2027 được tính ở mức 91,01 USD/thùng, giảm 19,45 USD so với mức 110,46 USD/thùng của tháng 12",
-  "15:34 Nguyên liệu công nghiệp 3921: Giá cao su vật chất châu Á ngày 30/11 theo dữ liệu ngày 24/11 từ Cơ quan Cao su Thái Lan, Hiệp hội Cao su Malaysia, Hiệp hội Cao su Quốc tế và một trang web tư…",
   "15:46 Nguyên liệu công nghiệp 3922: Giá đường tinh luyện Brazil ngày 30/11/2026 0,53 EUR/kg FOB",
   "15:54 Vĩ mô 3923: Nhà kinh tế trưởng Zhang Jingjing của China Merchants Securities cho biết",
   "16:01 Nông sản 3924: Giá dầu đậu tương tại Trung Quốc giảm 5% do tồn kho cao và cạnh tranh từ dầu cọ",
@@ -498,6 +498,9 @@
   "19:06 Vĩ mô 4440: Trái phiếu Đức tiếp tục giảm giá, lợi suất kỳ hạn 10 năm tăng 6 điểm cơ bản lên 3,31%",
   "19:06 Kim loại 4441: Vale dự kiến sản lượng quặng sắt cả năm đạt 335 triệu tấn",
   "19:16 Nguyên liệu công nghiệp 4442: Giá cà phê giảm mạnh khiến nông dân Gia Lai lo lắng khi mùa thu hoạch đến gần",
-  "19:17 Năng lượng 4443: Commerzbank dự kiến giá dầu sẽ giảm dần trong năm tới, xuống 75 USD/thùng vào giữa năm và 65 USD/thùng vào cuối năm"
+  "19:17 Năng lượng 4443: Commerzbank dự kiến giá dầu sẽ giảm dần trong năm tới, xuống 75 USD/thùng vào giữa năm và 65 USD/thùng vào cuối năm",
+  "19:20 Năng lượng 4444: Theo Commerzbank, kịch bản cơ sở giả định leo thang sẽ giảm dần, cho phép nguồn cung dầu bình thường hóa theo thời gian",
+  "19:20 Năng lượng 4445: Commerzbank dự báo giá dầu diesel sẽ giảm xuống dưới 1.000 USD/tấn sớm nhất vào mùa xuân năm tới và xuống khoảng 700 USD/tấn vào cuối năm sau",
+  "19:22 Kim loại 4446: Vale dự kiến sản lượng đồng đạt khoảng 1 triệu tấn vào năm 2040"
  ]
 }
