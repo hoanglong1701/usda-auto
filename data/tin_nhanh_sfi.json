@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11585,
+  "SFI Thông tin FA": 11588,
   "SFI - Báo cáo hàng hóa": 363,
-  "SFI Thông tin Nông sản": 1552
+  "SFI Thông tin Nông sản": 1553
  },
  "hash": [
   "42fcba482763",
@@ -264,15 +264,15 @@
   "e745df86d987",
   "57ee9c1ed70a",
   "f868e292c7ac",
-  "600627fba1b4"
+  "600627fba1b4",
+  "27761d5cfa99",
+  "e3c2a90f960e",
+  "de9a8db10a40",
+  "f23a325c36c9",
+  "3e0bd332eeb2"
  ],
- "luot": "2026-12-01 17:00",
+ "luot": "2026-12-01 17:05",
  "bai": [
-  "Nông sản 3768 (3 tin): Giá dầu đậu tương được giữ ổn định sau khi đàm phán với các nhà nhập khẩu bộ trưởng; Lúa mì tăng do lo ngại nguồn cung và nhu cầu mạnh",
-  "Năng lượng 3769 (1 tin): Giá dầu đang hướng đến mức giảm hàng tháng đầu tiên trong năm tháng do xuất khẩu từ Trung Đông",
-  "Vĩ mô 3770 (5 tin): Ueda (BoJ):; Chỉ số PMI tháng 11 ở Trung Quốc:",
-  "11:04 Nguyên liệu công nghiệp 3891: Giá đường toàn cầu tăng vọt 25% do thời tiết bất lợi làm thắt chặt nguồn cung",
-  "11:14 Năng lượng 3892: Chủ tịch PAJ cho biết chính phủ Nhật Bản và CEO Adnoc dự kiến hôm nay thảo luận với các nhà sản xuất về dự trữ dầu của Nhật Bản cùng khả năng dự trữ chung tại…",
   "11:46 Vĩ mô 3893: Ueda (BoJ): Nhu cầu hàng năm vẫn rất mạnh, xu hướng này tiếp tục trong tháng 11",
   "11:46 Nông sản 3894: Nga tấn công tàu chở hàng ở Biển Đen được Ukraine sử dụng cho mục đích lưỡng dụng",
   "11:52 Nông sản 3895: Giá gạo toàn cầu tăng do biến động thị trường và thời tiết bất lợi",
@@ -467,6 +467,11 @@
   "16:30 Năng lượng 4390: INPEX đồng ý với ADNOC mở rộng khối lượng dầu thô mua/nhận (offtake) từ năm 2027",
   "16:30 Vĩ mô 4391: Chỉ số PMI sản xuất (bản cuối) tháng 11 ở Anh: 53,0 | Dự báo: 52,7 ; Kỳ trước: 52,7",
   "16:33 Nông sản 4399: Nga lên kế hoạch xuất khẩu 600 nghìn tấn ngũ cốc qua tuyến Bắc Cực trong bối cảnh Biển Đen bị hạn chế",
-  "16:43 Vĩ mô 4405: Theo Refinitiv, các quan chức EU đã bày tỏ lo ngại với Bộ trưởng Thương mại Ấn Độ Piyush Goyal và yêu cầu đảm bảo về cách hải quan Ấn Độ sẽ xử lý hàng hóa"
+  "16:43 Vĩ mô 4405: Theo Refinitiv, các quan chức EU đã bày tỏ lo ngại với Bộ trưởng Thương mại Ấn Độ Piyush Goyal và yêu cầu đảm bảo về cách hải quan Ấn Độ sẽ xử lý hàng hóa",
+  "17:00 Vĩ mô 4407: Lạm phát CPI tháng 11 ở Eurozone: Flash CPI lõi (YoY) (sơ bộ): 2,1% | dự báo 2,3% | trước 2,2%",
+  "17:01 Vĩ mô 4408: Lạm phát CPI tháng 12 ở Eurozone: CPI hàng năm Flash (YoY) (sơ bộ): 3,7% | dự báo 3,8% | trước 4,0%",
+  "17:02 Nguyên liệu công nghiệp 4409: Ấn Độ tăng sản lượng đường 41% kể từ đầu vụ",
+  "17:02 Nông sản 4410: Brazil tăng nhập khẩu đậu tương khi cạnh tranh nguyên liệu thô ngày càng gay gắt",
+  "17:02 Nông sản 4411: Argentina thu hoạch 171 triệu tấn ngũ cốc và hạt có dầu"
  ]
 }
