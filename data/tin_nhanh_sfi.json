@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11596,
+  "SFI Thông tin FA": 11599,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1555
  },
@@ -275,12 +275,12 @@
   "f59938050479",
   "473ffd44fe9c",
   "55b6deaf34f6",
-  "989a578fc9d7"
+  "989a578fc9d7",
+  "f2ac97794835",
+  "68c1b52a86d8"
  ],
- "luot": "2026-12-01 17:40",
+ "luot": "2026-12-01 17:45",
  "bai": [
-  "12:52 Nông sản 3899: Giá ngô Ấn Độ, ngày 30/11/2026 1,32 EUR/kg FOB",
-  "12:52 Nguyên liệu công nghiệp 3900: Thị trường bông Ấn Độ, ngày 30 Nov 2026 suy yếu do nguồn cung hạt bông tăng",
   "12:52 Nguyên liệu công nghiệp 3901: Giá dầu cọ Malaysia ngày 30/11/2026 được hỗ trợ bởi các loại dầu cạnh tranh",
   "12:58 Nông sản 3902: Giá gạo Việt Nam FOB, ngày 30/11/2026 0,45 EUR/kg FOB",
   "12:58 Vĩ mô 3903: Giá dầu cọ Malaysia giảm do dầu thô yếu hơn và nguồn cung dồi dào",
@@ -478,6 +478,8 @@
   "17:16 Vĩ mô 4414: EU xử lý tranh chấp thuế rượu whisky giữa Anh và Ấn Độ trước thềm thỏa thuận thương mại EU-Ấn Độ",
   "17:17 Vĩ mô 4415: Lạm phát khu vực đồng euro tháng 11 giảm xuống 3,7%, nhiều khả năng không ngăn được ECB tăng lãi suất vào tháng 12",
   "17:33 Năng lượng 4416: Than Ấn Độ: Nguồn cung than tháng 11 cho ngành điện tăng 12% so với cùng kỳ năm ngoái",
-  "17:40 Nguyên liệu công nghiệp 4417: Dầu cọ giảm khi olein Đại Liên suy yếu và hợp đồng sắp đáo hạn"
+  "17:40 Nguyên liệu công nghiệp 4417: Dầu cọ giảm khi olein Đại Liên suy yếu và hợp đồng sắp đáo hạn",
+  "17:41 Vĩ mô 4418: Theo Capital Economics, lạm phát khu vực đồng euro tháng 11 giảm, tác động gián tiếp từ năng lượng hạn chế",
+  "17:41 Năng lượng 4419: QatarEnergy: Nguồn cung LNG sẽ được lấy từ danh mục đầu tư toàn cầu của QatarEnergy Trading và được chuyển đến Ấn Độ"
  ]
 }
