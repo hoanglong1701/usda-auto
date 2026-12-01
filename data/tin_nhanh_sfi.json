@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11561,
+  "SFI Thông tin FA": 11563,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1547
  },
@@ -245,12 +245,12 @@
   "156e87a5e074",
   "a2bd5813608f",
   "eaa9c92c99b2",
-  "86283dee1910"
+  "86283dee1910",
+  "718d0516d00f",
+  "abdae7547c30"
  ],
- "luot": "2026-12-01 15:40",
+ "luot": "2026-12-01 15:45",
  "bai": [
-  "Nguyên liệu công nghiệp 3723 (2 tin): Mỹ chuẩn bị áp thuế mới có thể vượt 200% đối với đường Brazil; Giá cà phê tăng khi lực mua chiếm ưu thế và các tín hiệu kỹ thuật tích cực xuất hiện",
-  "Kim loại 3728 (1 tin): BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 27/11/2026",
   "Nông sản 3729 (3 tin): Mưa lớn khiến sản lượng lúa mì bang Paraná giảm 39%, đây là vụ mùa nhỏ nhất trong 20 năm qua và làm tăng nhu cầu nhập khẩu",
   "Năng lượng 3730 (1 tin): Trans Mountain của Canada sẽ đánh giá mức độ quan tâm vận chuyển đối với dự án mở rộng đường ống dẫn dầu vào đầu tháng 01",
   "Vĩ mô 3731 (1 tin): Theo S và P, tăng trưởng GDP thực tế của Pháp có thể tiếp tục yếu trong năm 2027, sau hai năm liên tiếp kinh tế suy yếu",
@@ -448,6 +448,8 @@
   "15:28 Nông sản 4214: Giá gạo Việt Nam FOB ngày 01/12/2026 giữ ở mức 0,34 EUR/kg (loại trắng 5% tấm) khi hợp đồng gạo thô CBOT tăng nhẹ",
   "15:28 Nông sản 4215: Giá lúa mì Nga FOB Baltic ngày 01/12/2026 giảm so với tuần trước khi hơn 60% xuất khẩu chuyển sang các cảng Baltic, gây áp lực giá nhưng triển vọng ngắn hạn…",
   "15:32 Nông sản 4216: Đàn lợn EU thu hẹp có thể làm nguồn cung thịt lợn thắt chặt hơn trong năm 2027",
-  "15:40 Nguyên liệu công nghiệp 4217: Giá cao su thô châu Á ngày 01/12"
+  "15:40 Nguyên liệu công nghiệp 4217: Giá cao su thô châu Á ngày 01/12",
+  "15:41 Kim loại 4319: Sàn giao dịch Tương lai Quảng Châu điều chỉnh các kho giao hàng chỉ định cho cacbonat liti",
+  "15:42 Năng lượng 4320: Trung Quốc ban hành tiêu chuẩn thống nhất về kế toán chi phí cho pin động lực và pin lưu trữ năng lượng, có hiệu lực từ ngày 1/12"
  ]
 }
