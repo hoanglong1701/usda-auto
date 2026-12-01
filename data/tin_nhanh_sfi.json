@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11789,
+  "SFI Thông tin FA": 11792,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1582
  },
@@ -388,11 +388,11 @@
   "8913d32df8e6",
   "bb5a6ae734d4",
   "7c87fc823589",
-  "10d49ff5ba80"
+  "10d49ff5ba80",
+  "81ee1d1ea164"
  ],
- "luot": "2026-12-02 03:45",
+ "luot": "2026-12-02 03:50",
  "bai": [
-  "06:06 Nông sản 4123: Ngô điều chỉnh giảm trở lại vào thứ Hai do xuất khẩu chững lại",
   "06:18 Nông sản 4124: Thương mại đậu tương chuyển dịch khi nhập khẩu của Brazil đạt mức cao nhất trong 23 năm",
   "07:24 Vĩ mô 4125: Theo ước tính, PBOC có thể đặt tỷ giá trung tâm nhân dân tệ ở mức 6,6574 CNY/USD",
   "07:30 Vĩ mô 4126: Chỉ số PMI sản xuất (bản cuối) tháng 11 ở Nhật Bản: 53,6 | Dự báo: - ; Kỳ trước: 53,7",
@@ -591,6 +591,7 @@
   "03:13 Năng lượng 4537: ABC News: Các quan chức Mỹ cho biết không có tàu nào gặp nạn tại eo biển Hormuz trong 24 giờ qua",
   "03:25 Nông sản 4538: Giá đậu tương kỳ hạn tăng sau khi USDA xác nhận giao dịch bán cho Trung Quốc – Tổng hợp tin ngũ cốc hàng ngày",
   "03:42 Nông sản 4541: Các nhà trồng lúa mì cho rằng gói hỗ trợ nhiên liệu của USDA sẽ bù đắp ít hơn 5% thiệt hại dự kiến",
-  "03:43 Kim loại 4542: Emirates Global Aluminium dự kiến khôi phục nhà máy lọc alumina Al-Taweelah về công suất vận hành đầy đủ trong quý I/2027, theo hãng thông tấn nhà nước UAE đưa…"
+  "03:43 Kim loại 4542: Emirates Global Aluminium dự kiến khôi phục nhà máy lọc alumina Al-Taweelah về công suất vận hành đầy đủ trong quý I/2027, theo hãng thông tấn nhà nước UAE đưa…",
+  "03:47 Vĩ mô 4543: Chỉ số đô la Mỹ tăng 0,32%"
  ]
 }
