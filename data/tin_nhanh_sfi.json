@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11649,
+  "SFI Thông tin FA": 11653,
   "SFI - Báo cáo hàng hóa": 363,
-  "SFI Thông tin Nông sản": 1559
+  "SFI Thông tin Nông sản": 1560
  },
  "hash": [
   "42fcba482763",
@@ -302,13 +302,13 @@
   "4d1fd36a536b",
   "f13dd556e96e",
   "0cae83e0fbbd",
-  "60ea801f5fa6"
+  "60ea801f5fa6",
+  "7b0869d974d2",
+  "d89825a00227",
+  "44c34375a7d7"
  ],
- "luot": "2026-12-01 19:55",
+ "luot": "2026-12-01 20:00",
  "bai": [
-  "16:13 Nông sản 3926: Tiêu thụ thức ăn chăn nuôi (ngũ cốc) của Australia tăng khi số lượng gia súc trong các trại vỗ béo đạt mức kỷ lục",
-  "16:17 Năng lượng 3927: Một lô dầu thô đã hoàn tất bốc xếp kể từ khi sản lượng tại mỏ Johan Castberg được khôi phục, theo Equinor",
-  "16:17 Vĩ mô 3928: Lợi suất trái phiếu chính phủ Pháp 10 năm giảm 5 điểm cơ bản xuống 4,65%, thấp nhất kể từ ngày 25/09",
   "16:21 Năng lượng 3929: Theo các nguồn tin thị trường, Nhật Bản và UAE đã thống nhất để Nhật Bản thuê thêm tối đa 16 triệu thùng dung lượng lưu trữ dầu thô",
   "16:23 Năng lượng 3930: Theo bản tuyên bố chung, Nhật Bản sẽ mua tối đa 8 triệu thùng dầu thô từ UAE để bổ sung dự trữ dầu chiến lược, với điều kiện thị trường thuận lợi và hoàn tất…",
   "16:28 Năng lượng 3931: Người dân Jordan thương tiếc thủy thủ thiệt mạng trong vụ tấn công tại eo biển Hormuz",
@@ -505,6 +505,9 @@
   "19:30 Vĩ mô 4447: MOFCOM: Các biện pháp của Mỹ đi ngược đồng thuận giữa lãnh đạo hai nước và làm gián đoạn chuỗi cung ứng toàn cầu",
   "19:32 Kim loại 4448: Hợp đồng tương lai vàng COMEX tăng hơn 1% trong phiên, lên 3.702,50 USD/oz",
   "19:32 Vĩ mô 4449: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm vượt 5%, tăng 7,5 điểm cơ bản trong ngày",
-  "19:49 Năng lượng 4450: Theo các nguồn tin, sản lượng dầu thô và condensate của Kazakhstan trong tháng 11 giảm 1% so với tháng 10, xuống 2,071 triệu thùng/ngày, do gián đoạn xuất khẩu…"
+  "19:49 Năng lượng 4450: Theo các nguồn tin, sản lượng dầu thô và condensate của Kazakhstan trong tháng 11 giảm 1% so với tháng 10, xuống 2,071 triệu thùng/ngày, do gián đoạn xuất khẩu…",
+  "19:57 Nông sản 4451: Nghiền đậu tương kỷ lục và nhu cầu nhiên liệu sinh học yếu đè nặng lên giá dầu đậu tương Mỹ",
+  "19:57 Năng lượng 4452: Dangote: Công ty lạc quan về nhu cầu nhiên liệu máy bay trung hạn",
+  "19:59 Vĩ mô 4453: Lợi suất trái phiếu Chính phủ Đức kỳ hạn 10 năm tăng 6 điểm cơ bản lên 3,32%, có thể ghi nhận mức tăng một ngày mạnh nhất kể từ ngày 24/9"
  ]
 }
