@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11772,
+  "SFI Thông tin FA": 11773,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1579
+  "SFI Thông tin Nông sản": 1580
  },
  "hash": [
   "42fcba482763",
@@ -378,11 +378,11 @@
   "dbcadf9b60e2",
   "c2b03548d8cc",
   "e0e43c7ca3aa",
-  "d1df29ee23d0"
+  "d1df29ee23d0",
+  "85976c6a9fcf"
  ],
- "luot": "2026-12-02 01:55",
+ "luot": "2026-12-02 02:00",
  "bai": [
-  "03:25 Nông sản 4113: Vụ lúa mì Canada đạt về sản lượng và chất lượng dù thu hoạch gặp nhiều khó khăn",
   "03:30 Nông sản 4114: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 24/11/2026",
   "03:49 Năng lượng 4115: BofA dự báo dầu có mức phí bù rủi ro 10–20 USD/thùng vào năm 2027 khi thế giới bổ sung lại dự trữ trong bể chứa",
   "03:53 Nông sản 4116: Thuế xuất khẩu 50% khiến toàn bộ sản lượng hạt hướng dương của Nga thực tế bị giữ lại trên thị trường nội địa",
@@ -581,6 +581,7 @@
   "01:24 Năng lượng 4525: Theo dữ liệu vận tải, xuất khẩu dầu thô Venezuela sang Ấn Độ tăng lên 320.000 thùng/ngày trong tháng 11, trong khi xuất sang châu Âu giảm xuống 46.000…",
   "01:24 Năng lượng 4526: Theo dữ liệu vận tải, xuất khẩu dầu thô của Chevron từ Venezuela đạt mức kỷ lục 325.000 thùng/ngày trong tháng 11, trong khi xuất khẩu của các nhà giao dịch…",
   "01:31 Kim loại 4527: Theo Sở Giao dịch Vàng Thượng Hải (SGE), vào phiên tối 1/12, hợp đồng vàng T+D giảm 0,46% xuống 772 nhân dân tệ/gram, trong khi bạc T+D tăng 1,27% lên 10.343…",
-  "01:31 Kim loại 4528: Chốt phiên ban đêm các hợp đồng chính"
+  "01:31 Kim loại 4528: Chốt phiên ban đêm các hợp đồng chính",
+  "01:56 Nông sản 4529: Theo Hội đồng Ngũ cốc và Sản phẩm sinh học Mỹ, sản lượng thu hoạch ngô năm 2026 được dự báo đạt mức cao thứ hai trong lịch sử"
  ]
 }
