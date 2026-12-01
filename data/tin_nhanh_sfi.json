@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11778,
+  "SFI Thông tin FA": 11779,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1580
  },
@@ -382,11 +382,11 @@
   "85976c6a9fcf",
   "03c33cc3dc0c",
   "ebe18b91b3e5",
-  "3c1fca7d6724"
+  "3c1fca7d6724",
+  "ad49ebfde383"
  ],
- "luot": "2026-12-02 02:50",
+ "luot": "2026-12-02 02:55",
  "bai": [
-  "04:00 Nông sản 4117: BÁO CÁO TIẾN ĐỘ GIEO TRỒNG – TUẦN KẾT THÚC 29/11/2026",
   "04:05 Nguyên liệu công nghiệp 4118: ĐỒ THỊ TIẾN ĐỘ CÂY TRỒNG MỸ – TUẦN KẾT THÚC 29/11/2026",
   "04:05 Nông sản 4119: ĐIỀU KIỆN TỐT–XUẤT SẮC THEO BANG – TUẦN KẾT THÚC 29/11/2026",
   "04:23 Nông sản 4120: Ukraine đang cân nhắc vận chuyển ngũ cốc bằng đường sắt qua Belarus tới các cảng Baltic, theo Reuters",
@@ -585,6 +585,7 @@
   "01:56 Nông sản 4529: Theo Hội đồng Ngũ cốc và Sản phẩm sinh học Mỹ, sản lượng thu hoạch ngô năm 2026 được dự báo đạt mức cao thứ hai trong lịch sử",
   "02:12 Năng lượng 4531: Hạ viện Mỹ đã bỏ phiếu thông qua một dự luật cải cách cấp phép hạ tầng năng lượng",
   "02:31 Năng lượng 4532: Theo NYMEX, hợp đồng tương lai dầu diesel tháng 1 kết phiên ở mức 3,7557 USD/gallon",
-  "02:31 Năng lượng 4533: Theo NYMEX, hợp đồng tương lai xăng tháng 1 kết phiên ở mức 2,5338 USD/gallon"
+  "02:31 Năng lượng 4533: Theo NYMEX, hợp đồng tương lai xăng tháng 1 kết phiên ở mức 2,5338 USD/gallon",
+  "02:55 Năng lượng 4535: Giá dầu Brent đóng cửa tăng 4,35 USD, tương đương 4,81%, lên 94,79 USD/thùng"
  ]
 }
