@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11793,
+  "SFI Thông tin FA": 11794,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1583
  },
@@ -390,11 +390,11 @@
   "7c87fc823589",
   "10d49ff5ba80",
   "81ee1d1ea164",
-  "2ff8fbdf0b12"
+  "2ff8fbdf0b12",
+  "db373ed08770"
  ],
- "luot": "2026-12-02 04:05",
+ "luot": "2026-12-02 04:10",
  "bai": [
-  "07:24 Vĩ mô 4125: Theo ước tính, PBOC có thể đặt tỷ giá trung tâm nhân dân tệ ở mức 6,6574 CNY/USD",
   "07:30 Vĩ mô 4126: Chỉ số PMI sản xuất (bản cuối) tháng 11 ở Nhật Bản: 53,6 | Dự báo: - ; Kỳ trước: 53,7",
   "07:31 Vĩ mô 4127: Chỉ số PMI sản xuất tháng 11 ở Japanese: 53,6 | Dự báo: - ; Kỳ trước: 53,7",
   "08:45 Vĩ mô 4128: Chỉ số PMI sản xuất tháng 11 ở Trung Quốc từ §SP§ Global: 51,6 | Dự báo: 51,5 ; Kỳ trước: 52,0",
@@ -593,6 +593,7 @@
   "03:42 Nông sản 4541: Các nhà trồng lúa mì cho rằng gói hỗ trợ nhiên liệu của USDA sẽ bù đắp ít hơn 5% thiệt hại dự kiến",
   "03:43 Kim loại 4542: Emirates Global Aluminium dự kiến khôi phục nhà máy lọc alumina Al-Taweelah về công suất vận hành đầy đủ trong quý I/2027, theo hãng thông tấn nhà nước UAE đưa…",
   "03:47 Vĩ mô 4543: Chỉ số đô la Mỹ tăng 0,32%",
-  "03:54 Nguyên liệu công nghiệp 4544: Giá đường tăng khi Brazil cắt giảm dự báo nghiền mía"
+  "03:54 Nguyên liệu công nghiệp 4544: Giá đường tăng khi Brazil cắt giảm dự báo nghiền mía",
+  "04:06 Kim loại 4545: Emirates Global Aluminium dự kiến nhà máy lọc alumina Taweelah trở lại công suất đầy đủ trong quý I/2027"
  ]
 }
