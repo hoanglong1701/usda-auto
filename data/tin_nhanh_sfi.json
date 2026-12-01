@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11766,
+  "SFI Thông tin FA": 11767,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1577
+  "SFI Thông tin Nông sản": 1578
  },
  "hash": [
   "42fcba482763",
@@ -371,11 +371,11 @@
   "16ec8e6d87dd",
   "db4c31c1cc40",
   "37fccf9bc072",
-  "d62d0398b559"
+  "d62d0398b559",
+  "ed10753fab10"
  ],
- "luot": "2026-12-02 01:15",
+ "luot": "2026-12-02 01:20",
  "bai": [
-  "02:15 Nguyên liệu công nghiệp 4106: Giá đường chịu áp lực giảm do triển vọng sản lượng đường Brazil tăng",
   "02:34 Nguyên liệu công nghiệp 4107: Kỳ vọng sản lượng đường Brazil tăng mạnh hơn đang gây áp lực giảm lên giá đường",
   "02:37 Nông sản 4108: SLC dự báo giá đất nông nghiệp vùng Cerrado của Brazil sẽ ngang bằng giá đất Vành đai Ngô Mỹ (US Corn Belt)",
   "02:49 Nguyên liệu công nghiệp 4109: Sản lượng cà phê Colombia dự kiến tăng 5,9% vào năm tới sau mức sản lượng thấp trong năm 2026",
@@ -574,6 +574,7 @@
   "00:25 Vĩ mô 4517: Yên giảm xuống mức thấp nhất kể từ cuối tháng 7, làm dấy lại lo ngại can thiệp",
   "00:30 Nguyên liệu công nghiệp 4518: Giá ca cao phục hồi do điều kiện khô hạn tại Bờ Biển Ngà",
   "00:40 Nguyên liệu công nghiệp 4519: Giá đường và cà phê giảm, ca cao nhích tăng",
-  "00:57 Năng lượng 4520: Sản lượng dầu của Guyana đạt 886.000 thùng/ngày trong tháng 10"
+  "00:57 Năng lượng 4520: Sản lượng dầu của Guyana đạt 886.000 thùng/ngày trong tháng 10",
+  "01:16 Nguyên liệu công nghiệp 4522: Giá dầu cọ Indonesia ngày 01/12/2026 chính sách làm giảm nhẹ biên lợi nhuận"
  ]
 }
