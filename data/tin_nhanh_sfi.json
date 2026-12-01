@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11721,
+  "SFI Thông tin FA": 11722,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1570
  },
@@ -346,11 +346,11 @@
   "7ae87c5f5e8f",
   "a72a2f4523ee",
   "ab39217ce406",
-  "27c193e6c57e"
+  "27c193e6c57e",
+  "b687f428fc65"
  ],
- "luot": "2026-12-01 22:15",
+ "luot": "2026-12-01 22:20",
  "bai": [
-  "20:54 Nông sản 4081: TASS: Nga cho biết đã tấn công một tàu chở hàng ở phía tây nam Odesa",
   "21:25 Nông sản 4082: Giá lúa mì Mỹ giảm trong tháng 11/2026 do nguồn cung toàn cầu dồi dào vượt xa nhu cầu xuất khẩu",
   "21:31 Vĩ mô 4083: Lagarde (ECB): Tăng trưởng năm 2026 dự kiến vượt dự báo tháng 9 của ECB",
   "21:33 Năng lượng 4084: Bharat Petroleum (BPCL) của Ấn Độ sẽ huy động 8,9 tỷ USD nợ để tài trợ cho nhà máy lọc dầu mới tại Andhra",
@@ -549,6 +549,7 @@
   "22:05 Vĩ mô 4491: USD/JPY vượt mốc 160",
   "22:07 Vĩ mô 4492: Chỉ số USD tăng hơn 20 điểm sau khi có dữ liệu kinh tế Mỹ, lên đỉnh trong phiên 104.68",
   "22:08 Vĩ mô 4493: Trái phiếu Kho bạc Mỹ tiếp tục giảm giá, lợi suất kỳ hạn 10 năm tăng lên 5,02%",
-  "22:09 Nông sản 4494: USDA ấn định mức Hỗ trợ Cứu trợ Nhiên liệu Thu hoạch ở 11,70 USD/acre đối với ngô và 5,31 USD/acre đối với lúa mì"
+  "22:09 Nông sản 4494: USDA ấn định mức Hỗ trợ Cứu trợ Nhiên liệu Thu hoạch ở 11,70 USD/acre đối với ngô và 5,31 USD/acre đối với lúa mì",
+  "22:16 Vĩ mô 4495: Theo JP Morgan, thị trường trái phiếu gần ở trạng thái 'tốt nhất' trước các đợt tăng lãi suất của Fed"
  ]
 }
