@@ -31,12 +31,19 @@ CAT = {"Kim loại": 4, "Nông sản": 5, "Năng lượng": 6, "Nguyên liệu c
 TEN_CAT = {4: "Kim loại", 5: "Nông sản", 6: "Năng lượng", 7: "Vĩ mô", 13: "Nguyên liệu công nghiệp"}
 TAG = re.compile(r"\[([^\[\]]{2,40})\]\s*")
 
-KW_NL = re.compile(r"dầu|khí đốt|khí tự nhiên|LNG|lọc dầu|Hormuz|OPEC|tàu chở dầu|xăng|diesel|nhiên liệu", re.I)
-KW_NS = re.compile(r"ngũ cốc|lúa mì|ngô|đậu tương|Biển Đen|Odesa|gạo|phân bón", re.I)
-KW_KL = re.compile(r"vàng|bạc|đồng|nhôm|niken|thiếc|kẽm|quặng|mỏ", re.I)
-KW_NLCN = re.compile(r"cà phê|đường|bông|ca cao|dầu cọ|cao su", re.I)
-KW_VM = re.compile(r"Fed|FOMC|lãi suất|lạm phát|CPI|PCE|PMI|GDP|việc làm|thuế|Trung Quốc|USD|đồng đô la|"
-                   r"trái phiếu|Kho bạc|ECB|BOJ|PBOC|Nhân dân tệ|suy thoái", re.I)
+def _kw(s):
+    """tu khoa nguyen tu (khong khop giua tu: 'ngô' khong khop 'ngôn', 'đường' khong khop 'con đường' van khop -> chap nhan)."""
+    return re.compile(r"(?<!\w)(?:%s)(?!\w)" % s, re.I)
+
+
+KW_NL = _kw(r"dầu(?! cọ| đậu| hướng dương)|dầu thô|khí đốt|khí tự nhiên|LNG|lọc dầu|Hormuz|OPEC\+?|tàu chở dầu|xăng|diesel|nhiên liệu")
+KW_NS = _kw(r"ngũ cốc|lúa mì|ngô|đậu tương|khô đậu|Biển Đen|Odesa|gạo|phân bón|lúa gạo|kiều mạch|lúa mạch|yến mạch|"
+            r"cải dầu|hướng dương|thu hoạch|vụ mùa|mùa vụ|cây trồng|thức ăn chăn nuôi|gia súc|USDA")
+KW_KL = _kw(r"vàng|bạc|giá đồng|quặng đồng|mỏ đồng|sản lượng đồng|đồng LME|đồng COMEX|kim loại|nhôm|niken|thiếc|kẽm|quặng|"
+            r"thép|quặng sắt|lithium")
+KW_NLCN = _kw(r"cà phê|Arabica|Robusta|giá đường|đường thô|mía|bông|ca cao|dầu cọ|cao su")
+KW_VM = _kw(r"Fed|FOMC|lãi suất|lạm phát|CPI|PCE|PMI|GDP|việc làm|thuế quan|thuế|Trung Quốc|USD|đồng đô la|"
+            r"trái phiếu|Kho bạc|ECB|BOJ|BoJ|PBOC|Nhân dân tệ|suy thoái|ngân hàng trung ương")
 
 
 def doc_state():
@@ -60,12 +67,25 @@ def so_vn(t):
     return t.replace("#", ".")
 
 
+GEO = _kw(r"Iran|Israel|Ukraine|Nga|quân sự|tấn công|Bộ Ngoại giao|chiến tranh|Kashmir|Starlink|UAV|tên lửa|khủng bố")
+
+
 def phan_loai(tag, text):
     if tag in CAT:
+        # nhom Nong san + NLCN co luc gan nhan hang hoa cho tin chinh tri thuan tuy -> bo qua
+        if GEO.search(text) and not any(k.search(text) for k in (KW_NS, KW_NLCN, KW_KL, KW_NL)):
+            return None
+        if CAT[tag] == 6 and KW_NLCN.search(text) and not re.search(r"dầu thô|Brent|WTI", text):
+            return 13  # dau co gan nhan Nang luong
         return CAT[tag]
     if tag == "Vĩ mô" or tag == "Hàng hóa":
+        for kw, c in ((KW_NLCN, 13), (KW_NS, 5), (KW_KL, 4)):
+            if kw.search(text) and not KW_VM.search(text[:60]):
+                return c
         return 7 if KW_VM.search(text) else None
     if tag == "Địa chính trị":
+        if KW_NLCN.search(text):
+            return 13
         if KW_NL.search(text):
             return 6
         if KW_NS.search(text):
