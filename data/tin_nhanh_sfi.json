@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11599,
+  "SFI Thông tin FA": 11602,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1555
  },
@@ -277,14 +277,14 @@
   "55b6deaf34f6",
   "989a578fc9d7",
   "f2ac97794835",
-  "68c1b52a86d8"
+  "68c1b52a86d8",
+  "e2337e0265a3",
+  "33c32dc8cd1b",
+  "27db546b34ec",
+  "8f2206da3bb8"
  ],
- "luot": "2026-12-01 17:45",
+ "luot": "2026-12-01 17:50",
  "bai": [
-  "12:52 Nguyên liệu công nghiệp 3901: Giá dầu cọ Malaysia ngày 30/11/2026 được hỗ trợ bởi các loại dầu cạnh tranh",
-  "12:58 Nông sản 3902: Giá gạo Việt Nam FOB, ngày 30/11/2026 0,45 EUR/kg FOB",
-  "12:58 Vĩ mô 3903: Giá dầu cọ Malaysia giảm do dầu thô yếu hơn và nguồn cung dồi dào",
-  "13:58 Năng lượng 3904: Bộ trưởng Năng lượng Iraq cho biết iraq đang đàm phán với OPEC về việc nâng hạn ngạch sản lượng dầu lên 5,9 triệu thùng/ngày",
   "14:12 Năng lượng 3905: Người đứng đầu tập đoàn dầu khí Nhật Bản cho biết sẽ không có thay đổi lớn nào trong các hợp đồng dầu mỏ Trung Đông năm 2027",
   "14:23 Nông sản 3906: Baghaei (Phát ngôn viên Bộ Ngoại giao Iran): Kẻ thù đang cố gắng gieo rắc bất hòa giữa Iran và Iraq",
   "14:27 Nông sản 3907: Trung Quốc bác bỏ cáo buộc vệ tinh liên quan vụ tấn công ở Kashmir là vô căn cứ và mang động cơ chính trị",
@@ -480,6 +480,10 @@
   "17:33 Năng lượng 4416: Than Ấn Độ: Nguồn cung than tháng 11 cho ngành điện tăng 12% so với cùng kỳ năm ngoái",
   "17:40 Nguyên liệu công nghiệp 4417: Dầu cọ giảm khi olein Đại Liên suy yếu và hợp đồng sắp đáo hạn",
   "17:41 Vĩ mô 4418: Theo Capital Economics, lạm phát khu vực đồng euro tháng 11 giảm, tác động gián tiếp từ năng lượng hạn chế",
-  "17:41 Năng lượng 4419: QatarEnergy: Nguồn cung LNG sẽ được lấy từ danh mục đầu tư toàn cầu của QatarEnergy Trading và được chuyển đến Ấn Độ"
+  "17:41 Năng lượng 4419: QatarEnergy: Nguồn cung LNG sẽ được lấy từ danh mục đầu tư toàn cầu của QatarEnergy Trading và được chuyển đến Ấn Độ",
+  "17:47 Vĩ mô 4420: Tổ chức: Lạm phát khu vực đồng euro hạ nhiệt, nhưng triển vọng tăng lãi suất của ECB không đổi",
+  "17:49 Năng lượng 4421: Iran cho biết một tàu chở dầu nữa trúng mìn ở vùng biển gần Oman và eo biển Hormuz",
+  "17:49 Vĩ mô 4422: Lợi suất trái phiếu Chính phủ Anh kỳ hạn 10 năm tăng lên 5,235%, cao nhất trong một tuần",
+  "17:49 Vĩ mô 4423: Lợi suất trái phiếu Chính phủ Anh kỳ hạn 2 năm tăng lên 4,941%, mức cao nhất trong 12 ngày"
  ]
 }
