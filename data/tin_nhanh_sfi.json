@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11626,
+  "SFI Thông tin FA": 11628,
   "SFI - Báo cáo hàng hóa": 363,
-  "SFI Thông tin Nông sản": 1556
+  "SFI Thông tin Nông sản": 1557
  },
  "hash": [
   "42fcba482763",
@@ -286,12 +286,12 @@
   "55b6e86cd78f",
   "69181a301f6b",
   "e9b6e99a1af1",
-  "75d165e7e99e"
+  "75d165e7e99e",
+  "bdccc09cb074",
+  "9524fc1155cc"
  ],
- "luot": "2026-12-01 18:50",
+ "luot": "2026-12-01 18:55",
  "bai": [
-  "14:33 Nông sản 3910: Baghaei (Phát ngôn viên Bộ Ngoại giao Iran): Mỹ đang tìm cách làm gián đoạn quan hệ ngoại giao của Iran",
-  "14:44 Nông sản 3911: Xuất khẩu lúa mì toàn cầu bằng đường biển giảm 26% do gián đoạn nguồn cung ở Biển Đen",
   "14:44 Nông sản 3912: Theo Iran, thiết bị Starlink bị thu giữ là chiến lợi phẩm chiến tranh hợp pháp",
   "14:48 Nông sản 3913: Baghaei (Phát ngôn viên Bộ Ngoại giao Iran): Các nước trong khu vực tham gia vào hành động xâm lược Iran đã được ghi nhận đầy đủ",
   "15:02 Nguyên liệu công nghiệp 3914: Nhu cầu dầu cọ Indonesia yếu dù nguồn cung thắt chặt",
@@ -489,6 +489,8 @@
   "18:04 Nông sản 4425: Diện tích trồng lúa mì của Ấn Độ được dự báo giảm đáng kể",
   "18:08 Nguyên liệu công nghiệp 4426: Indonesia giảm 2,8% giá tham chiếu dầu cọ thô (CPO) tháng 12",
   "18:19 Kim loại 4431: Giá vàng giao ngay tăng 1% trong ngày, lên 3.663,18 USD/oz",
-  "18:47 Vĩ mô 4432: Doanh số xe điện Trung Quốc tháng 11: BYD vượt 500.000 xe, Xpeng lập kỷ lục giao hàng mới"
+  "18:47 Vĩ mô 4432: Doanh số xe điện Trung Quốc tháng 11: BYD vượt 500.000 xe, Xpeng lập kỷ lục giao hàng mới",
+  "18:51 Năng lượng 4433: Iran cho biết ba tàu chở dầu trúng mìn ở eo biển Hormuz",
+  "18:52 Nông sản 4434: Sản lượng ngô của Ukraine vượt 20 triệu tấn tính đến cuối tháng 11 - -"
  ]
 }
