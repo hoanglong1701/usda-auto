@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11715,
+  "SFI Thông tin FA": 11719,
   "SFI - Báo cáo hàng hóa": 363,
-  "SFI Thông tin Nông sản": 1569
+  "SFI Thông tin Nông sản": 1570
  },
  "hash": [
   "42fcba482763",
@@ -343,13 +343,13 @@
   "bc917c2b0393",
   "37452be6b080",
   "fe150e4f68c9",
-  "7ae87c5f5e8f"
+  "7ae87c5f5e8f",
+  "a72a2f4523ee",
+  "ab39217ce406",
+  "27c193e6c57e"
  ],
- "luot": "2026-12-01 22:05",
+ "luot": "2026-12-01 22:10",
  "bai": [
-  "20:32 Nguyên liệu công nghiệp 4078: Giá dầu cọ Malaysia giảm do tồn kho cao tại Ấn Độ và Trung Quốc",
-  "20:32 Năng lượng 4079: Theo khảo sát của Reuters, giá dầu Brent bình quân năm 2026 được dự báo đạt 92,23 USD/thùng, giảm so với mức dự báo 92,88 USD/thùng trong tháng 10",
-  "20:37 Nông sản 4080: Lúa mì vùng Vịnh Mỹ đang cạnh tranh gần ngang giá lúa mì Pháp tại Bắc Phi, nhưng Argentina vẫn dẫn đầu thị trường",
   "20:54 Nông sản 4081: TASS: Nga cho biết đã tấn công một tàu chở hàng ở phía tây nam Odesa",
   "21:25 Nông sản 4082: Giá lúa mì Mỹ giảm trong tháng 11/2026 do nguồn cung toàn cầu dồi dào vượt xa nhu cầu xuất khẩu",
   "21:31 Vĩ mô 4083: Lagarde (ECB): Tăng trưởng năm 2026 dự kiến vượt dự báo tháng 9 của ECB",
@@ -546,6 +546,9 @@
   "22:01 Vĩ mô 4488: Chỉ số PMI tháng 11 ở Mỹ: Chỉ số đơn hàng mới ISM: 56,9 | dự báo 55,0 | trước 55,5",
   "22:01 Vĩ mô 4489: Hợp đồng tương lai hàng hóa chính của Trung Quốc phần lớn tăng vào lúc 23:00 (giờ Bắc Kinh)",
   "22:03 Nông sản 4490: Các nhà xay xát bột mì đổ lỗi cho sự chậm trễ nhập khẩu khiến giá lúa mì tăng vọt",
-  "22:05 Vĩ mô 4491: USD/JPY vượt mốc 160"
+  "22:05 Vĩ mô 4491: USD/JPY vượt mốc 160",
+  "22:07 Vĩ mô 4492: Chỉ số USD tăng hơn 20 điểm sau khi có dữ liệu kinh tế Mỹ, lên đỉnh trong phiên 104.68",
+  "22:08 Vĩ mô 4493: Trái phiếu Kho bạc Mỹ tiếp tục giảm giá, lợi suất kỳ hạn 10 năm tăng lên 5,02%",
+  "22:09 Nông sản 4494: USDA ấn định mức Hỗ trợ Cứu trợ Nhiên liệu Thu hoạch ở 11,70 USD/acre đối với ngô và 5,31 USD/acre đối với lúa mì"
  ]
 }
