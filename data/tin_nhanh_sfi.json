@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11751,
+  "SFI Thông tin FA": 11752,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1574
  },
@@ -365,11 +365,11 @@
   "b782aca693d2",
   "a426fc11ce03",
   "f0557a8f6d43",
-  "52f44032c8a6"
+  "52f44032c8a6",
+  "3f4733f35df0"
  ],
- "luot": "2026-12-01 23:45",
+ "luot": "2026-12-01 23:50",
  "bai": [
-  "23:43 Năng lượng 4100: Bộ trưởng Năng lượng Saudi cho biết OPEC không tan rã",
   "00:30 Nguyên liệu công nghiệp 4101: Giá ca cao kỳ hạn giảm gần 6% khi giá giao dịch dưới các đường trung bình động quan trọng",
   "00:30 Nông sản 4102: USDA công bố mức chi trả chương trình hỗ trợ nhiên liệu thu hoạch thấp hơn dự kiến",
   "00:38 Năng lượng 4103: Theo nguồn tin, Golden Pass LNG giai đoạn 2 khó có thể hoàn thành mục tiêu đưa vào vận hành trước cuối năm",
@@ -568,6 +568,7 @@
   "23:21 Nông sản 4510: Sản lượng gạo toàn cầu được dự báo giảm lần đầu tiên sau bốn vụ liên tiếp",
   "23:27 Năng lượng 4511: Exxon tìm cách mở rộng tại Iraq với mỏ dầu công suất 1 triệu thùng/ngày",
   "23:31 Năng lượng 4512: Giá dầu Brent vượt 95 USD/thùng, tăng 4,86% trong phiên",
-  "23:34 Năng lượng 4513: Dầu WTI vượt 87 USD/thùng, tăng 5,46% trong phiên"
+  "23:34 Năng lượng 4513: Dầu WTI vượt 87 USD/thùng, tăng 5,46% trong phiên",
+  "23:47 Vĩ mô 4514: USD/JPY tăng hơn 0,50% trong phiên, lên 160.41"
  ]
 }
