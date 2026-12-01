@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11807,
+  "SFI Thông tin FA": 11808,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1586
+  "SFI Thông tin Nông sản": 1587
  },
  "hash": [
   "42fcba482763",
@@ -401,11 +401,11 @@
   "9987a222cb47",
   "0b46a15e593a",
   "27cfd5a87fe0",
-  "367d945f08ef"
+  "367d945f08ef",
+  "be09a34c4ab5"
  ],
- "luot": "2026-12-02 05:20",
+ "luot": "2026-12-02 05:25",
  "bai": [
-  "12:05 Nguyên liệu công nghiệp 4174: Dư thừa dầu cọ tại Malaysia làm suy giảm nguồn cung và khiến một số nhà máy xay xát tạm dừng chế biến",
   "12:24 Nông sản 4175: Theo Bộ Quốc phòng Nga, lực lượng Nga tấn công một tàu chở hàng ở Biển Đen",
   "12:58 Vĩ mô 4176: Chi tiêu vốn của Nga giảm mạnh, đặt mục tiêu đầu tư của Putin vào rủi ro",
   "13:00 Vĩ mô 4177: Chỉ số PMI sản xuất tháng 11 ở Nga từ §SP§ Global 48,9 | Dự báo: 49,9; Kỳ trước: -",
@@ -604,6 +604,7 @@
   "04:39 Năng lượng 4552: Số liệu API tuần kết thúc 27/11 ở Mỹ: API nhập khẩu dầu thô: -0,842M | trước 0,101M",
   "04:40 Năng lượng 4553: Theo API, sản lượng dầu thô Mỹ trong tuần kết thúc 27/11 giảm 129.000 thùng/ngày, sau mức tăng 436.000 thùng/ngày của tuần trước",
   "04:40 Năng lượng 4554: Theo API, tồn kho dầu thô tại Cushing trong tuần kết thúc 27/11 giảm 775.000 thùng, sau mức giảm 666.000 thùng của tuần trước",
-  "04:54 Nông sản 4555: Lạm phát giữ ở mức 9,7% do giá lúa mì cao"
+  "04:54 Nông sản 4555: Lạm phát giữ ở mức 9,7% do giá lúa mì cao",
+  "05:21 Nông sản 4556: Ngô vượt lên trên đường trung bình động 20 ngày, đậu tương tiếp tục tăng giá"
  ]
 }
