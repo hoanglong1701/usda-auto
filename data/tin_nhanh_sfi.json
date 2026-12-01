@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11629,
+  "SFI Thông tin FA": 11631,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1558
  },
@@ -289,12 +289,12 @@
   "75d165e7e99e",
   "bdccc09cb074",
   "9524fc1155cc",
-  "96a8a8b69eca"
+  "96a8a8b69eca",
+  "3718c3e01e86",
+  "e421794f4e9b"
  ],
- "luot": "2026-12-01 19:00",
+ "luot": "2026-12-01 19:05",
  "bai": [
-  "14:48 Nông sản 3913: Baghaei (Phát ngôn viên Bộ Ngoại giao Iran): Các nước trong khu vực tham gia vào hành động xâm lược Iran đã được ghi nhận đầy đủ",
-  "15:02 Nguyên liệu công nghiệp 3914: Nhu cầu dầu cọ Indonesia yếu dù nguồn cung thắt chặt",
   "15:11 Vĩ mô 3915: Bộ Công nghiệp và Công nghệ thông tin Trung Quốc cùng ba cơ quan chính phủ khác đã công bố Kế hoạch 5 năm lần thứ 15 về phát triển ngành công nghiệp sinh học…",
   "15:14 Năng lượng 3916: METI của Nhật Bản và Công ty Dầu khí Quốc gia Abu Dhabi đã ký biên bản ghi nhớ (MoU) nhằm mở rộng dự trữ dầu chung",
   "15:21 Nông sản 3917: Theo Iran, Israel muốn khu vực tiếp tục bất ổn",
@@ -492,6 +492,8 @@
   "18:47 Vĩ mô 4432: Doanh số xe điện Trung Quốc tháng 11: BYD vượt 500.000 xe, Xpeng lập kỷ lục giao hàng mới",
   "18:51 Năng lượng 4433: Iran cho biết ba tàu chở dầu trúng mìn ở eo biển Hormuz",
   "18:52 Nông sản 4434: Sản lượng ngô của Ukraine vượt 20 triệu tấn tính đến cuối tháng 11 - -",
-  "18:59 Nguyên liệu công nghiệp 4435: Indonesia đảm bảo với người mua Ấn Độ rằng thương mại dầu cọ sẽ không bị gián đoạn"
+  "18:59 Nguyên liệu công nghiệp 4435: Indonesia đảm bảo với người mua Ấn Độ rằng thương mại dầu cọ sẽ không bị gián đoạn",
+  "19:00 Kim loại 4438: Giá vàng T+D Thượng Hải tăng 1,15% lên 784,5 nhân dân tệ/gram khi bắt đầu phiên giao dịch tối thứ Ba ngày 01/12. Bạc T+D tăng 2,38% lên 10.456 nhân dân tệ/kg",
+  "19:04 Vĩ mô 4439: Putin: Nợ công của Nga sẽ dưới 20% GDP vào cuối năm, thuộc nhóm thấp nhất thế giới"
  ]
 }
