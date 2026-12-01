@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11580,
+  "SFI Thông tin FA": 11584,
   "SFI - Báo cáo hàng hóa": 363,
-  "SFI Thông tin Nông sản": 1551
+  "SFI Thông tin Nông sản": 1552
  },
  "hash": [
   "42fcba482763",
@@ -261,12 +261,12 @@
   "1b0c93e8ac1c",
   "0fc914e8bb37",
   "ee5284131dac",
-  "e745df86d987"
+  "e745df86d987",
+  "57ee9c1ed70a",
+  "f868e292c7ac"
  ],
- "luot": "2026-12-01 16:30",
+ "luot": "2026-12-01 16:35",
  "bai": [
-  "Nông sản 3759 (2 tin): Nông dân trồng ngô Mỹ thúc đẩy việc bán xăng E15 quanh năm khi giá nông sản thấp đang bóp nghẹt biên lợi nhuận trang trại",
-  "Năng lượng 3760 (3 tin): Tàu chở dầu bốc cháy sau khi trúng thủy lôi ngoài eo biển Hormuz",
   "Nguyên liệu công nghiệp 3761 (1 tin): Nguồn cung thắt chặt có thể đẩy giá dầu cọ thô (CPO) lên RM4.500 vào năm 2027",
   "Nông sản 3768 (3 tin): Giá dầu đậu tương được giữ ổn định sau khi đàm phán với các nhà nhập khẩu bộ trưởng; Lúa mì tăng do lo ngại nguồn cung và nhu cầu mạnh",
   "Năng lượng 3769 (1 tin): Giá dầu đang hướng đến mức giảm hàng tháng đầu tiên trong năm tháng do xuất khẩu từ Trung Đông",
@@ -464,6 +464,8 @@
   "16:14 Năng lượng 4363: Romania củng cố vị thế trên thị trường hạt hướng dương và dầu hướng dương khu vực",
   "16:25 Vĩ mô 4388: RBC: Trái phiếu Kho bạc Anh kỳ hạn 5 năm có thể tăng giá trong các tháng tới",
   "16:28 Nguyên liệu công nghiệp 4389: Theo USDA, doanh số bán bông Upland của Mỹ tăng 178%, trong khi lượng giao hàng xuống mức thấp kỷ lục",
-  "16:30 Năng lượng 4390: INPEX đồng ý với ADNOC mở rộng khối lượng dầu thô mua/nhận (offtake) từ năm 2027"
+  "16:30 Năng lượng 4390: INPEX đồng ý với ADNOC mở rộng khối lượng dầu thô mua/nhận (offtake) từ năm 2027",
+  "16:30 Vĩ mô 4391: Chỉ số PMI sản xuất (bản cuối) tháng 11 ở Anh: 53,0 | Dự báo: 52,7 ; Kỳ trước: 52,7",
+  "16:33 Nông sản 4399: Nga lên kế hoạch xuất khẩu 600 nghìn tấn ngũ cốc qua tuyến Bắc Cực trong bối cảnh Biển Đen bị hạn chế"
  ]
 }
