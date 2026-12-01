@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11771,
+  "SFI Thông tin FA": 11772,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1578
+  "SFI Thông tin Nông sản": 1579
  },
  "hash": [
   "42fcba482763",
@@ -376,12 +376,12 @@
   "ab9bace63b1e",
   "60c6cac61cc9",
   "dbcadf9b60e2",
-  "c2b03548d8cc"
+  "c2b03548d8cc",
+  "e0e43c7ca3aa",
+  "d1df29ee23d0"
  ],
- "luot": "2026-12-02 01:30",
+ "luot": "2026-12-02 01:35",
  "bai": [
-  "03:13 Nguyên liệu công nghiệp 4111: Giá dầu cọ giảm 8,4% trong tháng 11, đang trên đà có tháng giảm tệ nhất trong 19 tháng",
-  "03:25 Nguyên liệu công nghiệp 4112: Giá bông tiếp tục tăng, tạo cảnh báo chi phí cho Gildan Activewear (NYSE:GIL) và Levi Strauss (NYSE:LEVI)",
   "03:25 Nông sản 4113: Vụ lúa mì Canada đạt về sản lượng và chất lượng dù thu hoạch gặp nhiều khó khăn",
   "03:30 Nông sản 4114: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 24/11/2026",
   "03:49 Năng lượng 4115: BofA dự báo dầu có mức phí bù rủi ro 10–20 USD/thùng vào năm 2027 khi thế giới bổ sung lại dự trữ trong bể chứa",
@@ -579,6 +579,8 @@
   "01:23 Năng lượng 4523: Xuất khẩu dầu thô Venezuela giảm xuống mức thấp nhất kể từ tháng 2",
   "01:23 Năng lượng 4524: Theo dữ liệu vận tải, xuất khẩu dầu thô của Venezuela sang Mỹ trong tháng 11 gần như không đổi, ở mức 454.000 thùng/ngày",
   "01:24 Năng lượng 4525: Theo dữ liệu vận tải, xuất khẩu dầu thô Venezuela sang Ấn Độ tăng lên 320.000 thùng/ngày trong tháng 11, trong khi xuất sang châu Âu giảm xuống 46.000…",
-  "01:24 Năng lượng 4526: Theo dữ liệu vận tải, xuất khẩu dầu thô của Chevron từ Venezuela đạt mức kỷ lục 325.000 thùng/ngày trong tháng 11, trong khi xuất khẩu của các nhà giao dịch…"
+  "01:24 Năng lượng 4526: Theo dữ liệu vận tải, xuất khẩu dầu thô của Chevron từ Venezuela đạt mức kỷ lục 325.000 thùng/ngày trong tháng 11, trong khi xuất khẩu của các nhà giao dịch…",
+  "01:31 Kim loại 4527: Theo Sở Giao dịch Vàng Thượng Hải (SGE), vào phiên tối 1/12, hợp đồng vàng T+D giảm 0,46% xuống 772 nhân dân tệ/gram, trong khi bạc T+D tăng 1,27% lên 10.343…",
+  "01:31 Kim loại 4528: Chốt phiên ban đêm các hợp đồng chính"
  ]
 }
