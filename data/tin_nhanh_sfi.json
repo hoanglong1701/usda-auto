@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11785,
+  "SFI Thông tin FA": 11789,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1581
+  "SFI Thông tin Nông sản": 1582
  },
  "hash": [
   "42fcba482763",
@@ -386,12 +386,12 @@
   "ad49ebfde383",
   "dbb0d182c44e",
   "8913d32df8e6",
-  "bb5a6ae734d4"
+  "bb5a6ae734d4",
+  "7c87fc823589",
+  "10d49ff5ba80"
  ],
- "luot": "2026-12-02 03:40",
+ "luot": "2026-12-02 03:45",
  "bai": [
-  "05:16 Nguyên liệu công nghiệp 4121: CONAB – TIẾN ĐỘ GIEO TRỒNG BRAZIL – TUẦN ĐẾN 27/11/2026",
-  "06:03 Nông sản 4122: Đậu tương giảm nhẹ vào thứ Hai, bất chấp hoạt động xuất khẩu",
   "06:06 Nông sản 4123: Ngô điều chỉnh giảm trở lại vào thứ Hai do xuất khẩu chững lại",
   "06:18 Nông sản 4124: Thương mại đậu tương chuyển dịch khi nhập khẩu của Brazil đạt mức cao nhất trong 23 năm",
   "07:24 Vĩ mô 4125: Theo ước tính, PBOC có thể đặt tỷ giá trung tâm nhân dân tệ ở mức 6,6574 CNY/USD",
@@ -589,6 +589,8 @@
   "02:55 Năng lượng 4535: Giá dầu Brent đóng cửa tăng 4,35 USD, tương đương 4,81%, lên 94,79 USD/thùng",
   "03:06 Năng lượng 4536: Rodriguez (Venezuela): Sản lượng dầu của Venezuela đạt 1,288 triệu thùng/ngày",
   "03:13 Năng lượng 4537: ABC News: Các quan chức Mỹ cho biết không có tàu nào gặp nạn tại eo biển Hormuz trong 24 giờ qua",
-  "03:25 Nông sản 4538: Giá đậu tương kỳ hạn tăng sau khi USDA xác nhận giao dịch bán cho Trung Quốc – Tổng hợp tin ngũ cốc hàng ngày"
+  "03:25 Nông sản 4538: Giá đậu tương kỳ hạn tăng sau khi USDA xác nhận giao dịch bán cho Trung Quốc – Tổng hợp tin ngũ cốc hàng ngày",
+  "03:42 Nông sản 4541: Các nhà trồng lúa mì cho rằng gói hỗ trợ nhiên liệu của USDA sẽ bù đắp ít hơn 5% thiệt hại dự kiến",
+  "03:43 Kim loại 4542: Emirates Global Aluminium dự kiến khôi phục nhà máy lọc alumina Al-Taweelah về công suất vận hành đầy đủ trong quý I/2027, theo hãng thông tấn nhà nước UAE đưa…"
  ]
 }
