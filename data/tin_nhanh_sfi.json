@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11796,
+  "SFI Thông tin FA": 11804,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1584
+  "SFI Thông tin Nông sản": 1585
  },
  "hash": [
   "42fcba482763",
@@ -393,17 +393,17 @@
   "2ff8fbdf0b12",
   "db373ed08770",
   "d26867dfcbde",
-  "c0a59e8ca4c3"
+  "c0a59e8ca4c3",
+  "71fe22ca873d",
+  "cf70a27b5486",
+  "aa7384d7c000",
+  "8b623fd42f2e",
+  "9987a222cb47",
+  "0b46a15e593a",
+  "27cfd5a87fe0"
  ],
- "luot": "2026-12-02 04:35",
+ "luot": "2026-12-02 04:40",
  "bai": [
-  "08:45 Vĩ mô 4128: Chỉ số PMI sản xuất tháng 11 ở Trung Quốc từ §SP§ Global: 51,6 | Dự báo: 51,5 ; Kỳ trước: 52,0",
-  "08:55 Năng lượng 4129: Giá dầu nhích lên khi gián đoạn nguồn cung ở Trung Đông bù đắp lo ngại dư cung",
-  "09:17 Nông sản 4131: Giá ngô Ukraine tại Odesa, ngày 1/12/2026 0,111 EUR/kg FOB",
-  "09:24 Năng lượng 4132: Nhật Bản và Kuwait sẽ mở rộng hợp tác dự trữ dầu thô chung",
-  "10:29 Nguyên liệu công nghiệp 4133: Giá dầu cọ tiếp tục giảm khi các loại dầu ăn cạnh tranh cũng suy yếu",
-  "11:18 Năng lượng 4171: Bangchak sẽ đóng cửa nhà máy lọc dầu Bangkok đến ngày 8/1 sau vụ cháy",
-  "11:47 Nguyên liệu công nghiệp 4172: Xuất khẩu dầu cọ của Indonesia trong tháng 1-10 tăng 5,9% so với cùng kỳ năm trước, theo số liệu chính phủ",
   "11:58 Nông sản 4173: Giá lúa mì phục hồi khi gián đoạn ở Biển Đen bù đắp xuất khẩu yếu của Mỹ",
   "12:05 Nguyên liệu công nghiệp 4174: Dư thừa dầu cọ tại Malaysia làm suy giảm nguồn cung và khiến một số nhà máy xay xát tạm dừng chế biến",
   "12:24 Nông sản 4175: Theo Bộ Quốc phòng Nga, lực lượng Nga tấn công một tàu chở hàng ở Biển Đen",
@@ -596,6 +596,13 @@
   "03:54 Nguyên liệu công nghiệp 4544: Giá đường tăng khi Brazil cắt giảm dự báo nghiền mía",
   "04:06 Kim loại 4545: Emirates Global Aluminium dự kiến nhà máy lọc alumina Taweelah trở lại công suất đầy đủ trong quý I/2027",
   "04:16 Năng lượng 4546: Trump: Mỹ ủng hộ nỗ lực của Thủ tướng Iraq Ali al-Zaidi trong việc khẳng định quyền lực nhà nước trên toàn quốc, kiềm chế buôn lậu dầu mỏ và tham nhũng, đồng…",
-  "04:18 Nông sản 4547: Sản lượng thu hoạch ngô ở vùng Western Visayas (Philippines) giảm 3,4%"
+  "04:18 Nông sản 4547: Sản lượng thu hoạch ngô ở vùng Western Visayas (Philippines) giảm 3,4%",
+  "04:36 Nông sản 4548: Giá đậu tương kỳ hạn tăng khi nhu cầu từ Trung Quốc và thời tiết Nam Mỹ thúc đẩy đà tăng",
+  "04:38 Năng lượng 4549: Theo API, tồn kho dầu thô Mỹ trong tuần kết thúc 27/11 giảm 1,191 triệu thùng (dự báo: giảm 410.000 thùng; kỳ trước: tăng 126.000 thùng)",
+  "04:38 Năng lượng 4550: Theo API, tồn kho xăng Mỹ trong tuần kết thúc 27/11 tăng 2,908 triệu thùng (dự báo: tăng 2,27 triệu thùng; kỳ trước: giảm 47.000 thùng)",
+  "04:39 Năng lượng 4551: Theo API, tồn kho dầu sưởi (heating oil) Mỹ trong tuần kết thúc 27/11 tăng 109.000 thùng (kỳ trước: giảm 90.000 thùng)",
+  "04:39 Năng lượng 4552: Số liệu API tuần kết thúc 27/11 ở Mỹ: API nhập khẩu dầu thô: -0,842M | trước 0,101M",
+  "04:40 Năng lượng 4553: Theo API, sản lượng dầu thô Mỹ trong tuần kết thúc 27/11 giảm 129.000 thùng/ngày, sau mức tăng 436.000 thùng/ngày của tuần trước",
+  "04:40 Năng lượng 4554: Theo API, tồn kho dầu thô tại Cushing trong tuần kết thúc 27/11 giảm 775.000 thùng, sau mức giảm 666.000 thùng của tuần trước"
  ]
 }
