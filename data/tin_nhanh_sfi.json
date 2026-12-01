@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11728,
+  "SFI Thông tin FA": 11731,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1572
  },
@@ -353,12 +353,12 @@
   "098b7289f102",
   "826db3c86a8f",
   "37eb56b3a0a3",
-  "bc69050a91a9"
+  "bc69050a91a9",
+  "a89768df14a0",
+  "0a106846c0bc"
  ],
- "luot": "2026-12-01 22:40",
+ "luot": "2026-12-01 22:45",
  "bai": [
-  "22:06 Vĩ mô 4088: Lagarde (ECB): Lợi suất dài hạn một phần được thúc đẩy bởi các yếu tố toàn cầu",
-  "22:08 Năng lượng 4089: Cheniere thông qua giai đoạn đầu mở rộng nhà máy LNG Sabine Pass",
   "22:15 Năng lượng 4090: Theo các nhà giao dịch và dữ liệu, xuất khẩu dầu CPC Biển Đen trong tháng 11 dự kiến giảm 30% so với kế hoạch bốc xếp ban đầu do bão",
   "22:20 Năng lượng 4091: Ấn Độ giảm thuế lợi nhuận bất ngờ đối với xuất khẩu diesel và nhiên liệu máy bay",
   "22:40 Vĩ mô 4092: Lagarde (ECB): Các công cụ đó sẽ chỉ được sử dụng theo các điều kiện do Hội đồng Thống đốc đặt ra",
@@ -556,6 +556,8 @@
   "22:28 Năng lượng 4498: California kiện đơn vị của Berkshire, cáo buộc thao túng giá xăng",
   "22:33 Nông sản 4499: Brazil giảm xuất khẩu ngô do ngành ethanol sinh học mở rộng nhanh chóng",
   "22:33 Nông sản 4500: Xuất khẩu lúa mì mềm vụ 2026/27 của EU đạt 11,98 triệu tấn tính đến ngày 29/11",
-  "22:37 Vĩ mô 4501: Lợi suất trái phiếu chính phủ Pháp kỳ hạn 10 năm tăng 11 điểm cơ bản lên 4,75%, đà tăng trong ngày lớn nhất kể từ giữa tháng 10"
+  "22:37 Vĩ mô 4501: Lợi suất trái phiếu chính phủ Pháp kỳ hạn 10 năm tăng 11 điểm cơ bản lên 4,75%, đà tăng trong ngày lớn nhất kể từ giữa tháng 10",
+  "22:41 Kim loại 4502: Vale dự kiến nhu cầu quặng sắt đường biển sẽ giảm xuống 1,58 tỷ tấn vào năm 2030",
+  "22:44 Vĩ mô 4503: Apollo Global Management: Fed sẽ mắc \"sai lầm lớn\" nếu tăng lãi suất vào tháng 12"
  ]
 }
