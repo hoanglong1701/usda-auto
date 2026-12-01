@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11560,
+  "SFI Thông tin FA": 11561,
   "SFI - Báo cáo hàng hóa": 363,
-  "SFI Thông tin Nông sản": 1546
+  "SFI Thông tin Nông sản": 1547
  },
  "hash": [
   "42fcba482763",
@@ -244,11 +244,11 @@
   "fca26596df64",
   "156e87a5e074",
   "a2bd5813608f",
-  "eaa9c92c99b2"
+  "eaa9c92c99b2",
+  "86283dee1910"
  ],
- "luot": "2026-12-01 15:37",
+ "luot": "2026-12-01 15:40",
  "bai": [
-  "Năng lượng 3722 (3 tin): Bộ trưởng Ngoại giao Ukraine cho biết:; ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 19/11/2026",
   "Nguyên liệu công nghiệp 3723 (2 tin): Mỹ chuẩn bị áp thuế mới có thể vượt 200% đối với đường Brazil; Giá cà phê tăng khi lực mua chiếm ưu thế và các tín hiệu kỹ thuật tích cực xuất hiện",
   "Kim loại 3728 (1 tin): BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 27/11/2026",
   "Nông sản 3729 (3 tin): Mưa lớn khiến sản lượng lúa mì bang Paraná giảm 39%, đây là vụ mùa nhỏ nhất trong 20 năm qua và làm tăng nhu cầu nhập khẩu",
@@ -447,6 +447,7 @@
   "15:28 Nông sản 4213: Giá lúa mạch FOB Odesa ngày 01/12/2026 ở mức 0,127 EUR/kg, tăng so với mức trước đó khi rủi ro Biển Đen và giá lúa mì hỗ trợ mạnh hơn",
   "15:28 Nông sản 4214: Giá gạo Việt Nam FOB ngày 01/12/2026 giữ ở mức 0,34 EUR/kg (loại trắng 5% tấm) khi hợp đồng gạo thô CBOT tăng nhẹ",
   "15:28 Nông sản 4215: Giá lúa mì Nga FOB Baltic ngày 01/12/2026 giảm so với tuần trước khi hơn 60% xuất khẩu chuyển sang các cảng Baltic, gây áp lực giá nhưng triển vọng ngắn hạn…",
-  "15:32 Nông sản 4216: Đàn lợn EU thu hẹp có thể làm nguồn cung thịt lợn thắt chặt hơn trong năm 2027"
+  "15:32 Nông sản 4216: Đàn lợn EU thu hẹp có thể làm nguồn cung thịt lợn thắt chặt hơn trong năm 2027",
+  "15:40 Nguyên liệu công nghiệp 4217: Giá cao su thô châu Á ngày 01/12"
  ]
 }
