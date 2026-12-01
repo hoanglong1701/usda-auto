@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11710,
+  "SFI Thông tin FA": 11715,
   "SFI - Báo cáo hàng hóa": 363,
-  "SFI Thông tin Nông sản": 1567
+  "SFI Thông tin Nông sản": 1569
  },
  "hash": [
   "42fcba482763",
@@ -338,15 +338,15 @@
   "ddbdd1a10840",
   "aa40dbce0a5c",
   "4440cdcc4ffd",
-  "4e447bc40971"
+  "4e447bc40971",
+  "820c5ecbd100",
+  "bc917c2b0393",
+  "37452be6b080",
+  "fe150e4f68c9",
+  "7ae87c5f5e8f"
  ],
- "luot": "2026-12-01 22:00",
+ "luot": "2026-12-01 22:05",
  "bai": [
-  "19:46 Năng lượng 3962: Niger sẽ phạt các công ty dầu Trung Quốc và thu hồi mỏ dầu do thiếu tiến triển",
-  "19:46 Năng lượng 3965: Tài xế xe tải Bolivia đình công do giá diesel",
-  "19:55 Nông sản 3966: Rủi ro El Nino đối với thị trường sữa toàn cầu",
-  "20:00 Vĩ mô 3968: Lạm phát CPI tháng 11 ở Đức: CPI điều chỉnh hài hòa (HICP) sơ bộ (MoM): -0,6% | dự báo -0,5% | trước -0,1%",
-  "20:19 Nguyên liệu công nghiệp 4077: Cà phê Robusta tăng khi các nhà rang xay mua vào lúc giá giảm và nông dân giữ lại nguồn cung",
   "20:32 Nguyên liệu công nghiệp 4078: Giá dầu cọ Malaysia giảm do tồn kho cao tại Ấn Độ và Trung Quốc",
   "20:32 Năng lượng 4079: Theo khảo sát của Reuters, giá dầu Brent bình quân năm 2026 được dự báo đạt 92,23 USD/thùng, giảm so với mức dự báo 92,88 USD/thùng trong tháng 10",
   "20:37 Nông sản 4080: Lúa mì vùng Vịnh Mỹ đang cạnh tranh gần ngang giá lúa mì Pháp tại Bắc Phi, nhưng Argentina vẫn dẫn đầu thị trường",
@@ -541,6 +541,11 @@
   "21:45 Vĩ mô 4483: PMI Sản xuất Toàn cầu của §SP§ (bản cuối) tháng 11 ở Mỹ: 53,8 | Dự báo: - ; Kỳ trước: 54,5",
   "21:48 Vĩ mô 4484: IMF dự báo tăng trưởng GDP của Uzbekistan đạt 8% trong năm 2026 và 6,7% trong năm 2027",
   "21:50 Nông sản 4485: Cạnh tranh trên thị trường lúa mì toàn cầu gia tăng khi vụ mới từ Australia và Argentina bắt đầu có sẵn",
-  "21:55 Nông sản 4486: Theo Interfax, Nga cho biết đã tấn công một tàu hàng ở Biển Đen"
+  "21:55 Nông sản 4486: Theo Interfax, Nga cho biết đã tấn công một tàu hàng ở Biển Đen",
+  "22:00 Vĩ mô 4487: Số liệu kinh tế tháng 11 ở Mỹ: PMI sản xuất ISM: 55,4 | dự báo 55,0 | trước 55,5",
+  "22:01 Vĩ mô 4488: Chỉ số PMI tháng 11 ở Mỹ: Chỉ số đơn hàng mới ISM: 56,9 | dự báo 55,0 | trước 55,5",
+  "22:01 Vĩ mô 4489: Hợp đồng tương lai hàng hóa chính của Trung Quốc phần lớn tăng vào lúc 23:00 (giờ Bắc Kinh)",
+  "22:03 Nông sản 4490: Các nhà xay xát bột mì đổ lỗi cho sự chậm trễ nhập khẩu khiến giá lúa mì tăng vọt",
+  "22:05 Vĩ mô 4491: USD/JPY vượt mốc 160"
  ]
 }
