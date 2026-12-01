@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11564,
+  "SFI Thông tin FA": 11566,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1548
  },
@@ -248,12 +248,12 @@
   "86283dee1910",
   "718d0516d00f",
   "abdae7547c30",
-  "f6ac29d31a4b"
+  "f6ac29d31a4b",
+  "138d56208ce2",
+  "e81e5064b66c"
  ],
- "luot": "2026-12-01 15:50",
+ "luot": "2026-12-01 15:55",
  "bai": [
-  "Năng lượng 3730 (1 tin): Trans Mountain của Canada sẽ đánh giá mức độ quan tâm vận chuyển đối với dự án mở rộng đường ống dẫn dầu vào đầu tháng 01",
-  "Vĩ mô 3731 (1 tin): Theo S và P, tăng trưởng GDP thực tế của Pháp có thể tiếp tục yếu trong năm 2027, sau hai năm liên tiếp kinh tế suy yếu",
   "Nông sản 3741 (2 tin): Ủy ban Kinh tế Nội các (ECC) Pakistan phê duyệt nâng hạn mức nhập khẩu lúa mì từ 1 triệu lên 2,5 triệu tấn nhằm ổn định giá",
   "Nguyên liệu công nghiệp 3742 (1 tin): Xuất khẩu đường của vùng Đông Bắc Brazil đạt 445,9 triệu USD",
   "Nông sản 3746 (1 tin): Các cuộc tấn công của Nga nhắm vào tàu chở ngũ cốc đe dọa xuất khẩu của Ukraine qua Biển Đen",
@@ -451,6 +451,8 @@
   "15:40 Nguyên liệu công nghiệp 4217: Giá cao su thô châu Á ngày 01/12",
   "15:41 Kim loại 4319: Sàn giao dịch Tương lai Quảng Châu điều chỉnh các kho giao hàng chỉ định cho cacbonat liti",
   "15:42 Năng lượng 4320: Trung Quốc ban hành tiêu chuẩn thống nhất về kế toán chi phí cho pin động lực và pin lưu trữ năng lượng, có hiệu lực từ ngày 1/12",
-  "15:45 Nông sản 4353: Trung Quốc sẽ tổ chức đấu thầu bổ sung dự trữ thịt lợn đông lạnh trung ương vào ngày 02/12/2026, mỗi công ty được mua tối đa 3.000 tấn mỗi phiên"
+  "15:45 Nông sản 4353: Trung Quốc sẽ tổ chức đấu thầu bổ sung dự trữ thịt lợn đông lạnh trung ương vào ngày 02/12/2026, mỗi công ty được mua tối đa 3.000 tấn mỗi phiên",
+  "15:50 Vĩ mô 4354: PMI sản xuất cuối cùng tháng 11 ở Pháp: 47,6 | Dự báo: thấp hơn mức 47,9 của kỳ trước; Kỳ trước: 47,9",
+  "15:51 Vĩ mô 4355: Theo nguồn tin, Chủ tịch ECB Lagarde dự kiến được bổ nhiệm làm chủ tịch Diễn đàn Kinh tế Thế giới (WEF) sau khi quy định của tổ chức này được sửa đổi tại cuộc…"
  ]
 }
