@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11731,
+  "SFI Thông tin FA": 11735,
   "SFI - Báo cáo hàng hóa": 363,
-  "SFI Thông tin Nông sản": 1572
+  "SFI Thông tin Nông sản": 1573
  },
  "hash": [
   "42fcba482763",
@@ -355,12 +355,12 @@
   "37eb56b3a0a3",
   "bc69050a91a9",
   "a89768df14a0",
-  "0a106846c0bc"
+  "0a106846c0bc",
+  "f049b9894340",
+  "fdbc4f28b69d"
  ],
- "luot": "2026-12-01 22:45",
+ "luot": "2026-12-01 22:50",
  "bai": [
-  "22:15 Năng lượng 4090: Theo các nhà giao dịch và dữ liệu, xuất khẩu dầu CPC Biển Đen trong tháng 11 dự kiến giảm 30% so với kế hoạch bốc xếp ban đầu do bão",
-  "22:20 Năng lượng 4091: Ấn Độ giảm thuế lợi nhuận bất ngờ đối với xuất khẩu diesel và nhiên liệu máy bay",
   "22:40 Vĩ mô 4092: Lagarde (ECB): Các công cụ đó sẽ chỉ được sử dụng theo các điều kiện do Hội đồng Thống đốc đặt ra",
   "22:42 Nông sản 4093: Theo USDA công bố mức hỗ trợ nhiên liệu theo mỗi acre, nông dân sẽ nhận được bao nhiêu",
   "22:59 Nông sản 4094: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 26/11/2026",
@@ -558,6 +558,8 @@
   "22:33 Nông sản 4500: Xuất khẩu lúa mì mềm vụ 2026/27 của EU đạt 11,98 triệu tấn tính đến ngày 29/11",
   "22:37 Vĩ mô 4501: Lợi suất trái phiếu chính phủ Pháp kỳ hạn 10 năm tăng 11 điểm cơ bản lên 4,75%, đà tăng trong ngày lớn nhất kể từ giữa tháng 10",
   "22:41 Kim loại 4502: Vale dự kiến nhu cầu quặng sắt đường biển sẽ giảm xuống 1,58 tỷ tấn vào năm 2030",
-  "22:44 Vĩ mô 4503: Apollo Global Management: Fed sẽ mắc \"sai lầm lớn\" nếu tăng lãi suất vào tháng 12"
+  "22:44 Vĩ mô 4503: Apollo Global Management: Fed sẽ mắc \"sai lầm lớn\" nếu tăng lãi suất vào tháng 12",
+  "22:45 Nông sản 4504: Giá hợp đồng tương lai lúa mì Kansas City giữ dưới vùng kháng cự 646,93 USX, biến động mạnh và tín hiệu trái chiều",
+  "22:45 Nông sản 4505: Giá lúa mì Biển Đen ngày 1/12/2026 phần bù rủi ro quay trở lại"
  ]
 }
