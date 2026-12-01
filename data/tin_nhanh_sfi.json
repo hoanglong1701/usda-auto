@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11647,
+  "SFI Thông tin FA": 11649,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1559
  },
@@ -301,11 +301,11 @@
   "b2062961f089",
   "4d1fd36a536b",
   "f13dd556e96e",
-  "0cae83e0fbbd"
+  "0cae83e0fbbd",
+  "60ea801f5fa6"
  ],
- "luot": "2026-12-01 19:45",
+ "luot": "2026-12-01 19:50",
  "bai": [
-  "16:02 Kim loại 3925: Theo LME, tồn kho nhôm giảm 600 tấn, đồng tăng 7.850 tấn, kẽm giảm 575 tấn, thiếc giảm 55 tấn và chì giảm 3.575 tấn; tồn kho niken không đổi",
   "16:13 Nông sản 3926: Tiêu thụ thức ăn chăn nuôi (ngũ cốc) của Australia tăng khi số lượng gia súc trong các trại vỗ béo đạt mức kỷ lục",
   "16:17 Năng lượng 3927: Một lô dầu thô đã hoàn tất bốc xếp kể từ khi sản lượng tại mỏ Johan Castberg được khôi phục, theo Equinor",
   "16:17 Vĩ mô 3928: Lợi suất trái phiếu chính phủ Pháp 10 năm giảm 5 điểm cơ bản xuống 4,65%, thấp nhất kể từ ngày 25/09",
@@ -504,6 +504,7 @@
   "19:22 Kim loại 4446: Vale dự kiến sản lượng đồng đạt khoảng 1 triệu tấn vào năm 2040",
   "19:30 Vĩ mô 4447: MOFCOM: Các biện pháp của Mỹ đi ngược đồng thuận giữa lãnh đạo hai nước và làm gián đoạn chuỗi cung ứng toàn cầu",
   "19:32 Kim loại 4448: Hợp đồng tương lai vàng COMEX tăng hơn 1% trong phiên, lên 3.702,50 USD/oz",
-  "19:32 Vĩ mô 4449: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm vượt 5%, tăng 7,5 điểm cơ bản trong ngày"
+  "19:32 Vĩ mô 4449: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm vượt 5%, tăng 7,5 điểm cơ bản trong ngày",
+  "19:49 Năng lượng 4450: Theo các nguồn tin, sản lượng dầu thô và condensate của Kazakhstan trong tháng 11 giảm 1% so với tháng 10, xuống 2,071 triệu thùng/ngày, do gián đoạn xuất khẩu…"
  ]
 }
