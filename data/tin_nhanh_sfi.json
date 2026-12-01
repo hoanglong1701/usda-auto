@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11683,
+  "SFI Thông tin FA": 11684,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1564
  },
@@ -326,12 +326,12 @@
   "a4db8e73aa5f",
   "732ed1fd3066",
   "9cb9405bf164",
-  "f0c030be09cd"
+  "f0c030be09cd",
+  "15cdcee67b3d",
+  "06c12e2963de"
  ],
- "luot": "2026-12-01 21:15",
+ "luot": "2026-12-01 21:20",
  "bai": [
-  "18:11 Năng lượng 3950: Tàu chở dầu và tàu kéo bị trúng đạn không xác định gần eo biển Hormuz",
-  "18:36 Kim loại 3951: LME sẽ ra mắt sản phẩm dữ liệu lịch sử có phí dành cho khách hàng và theo đuổi mô hình phí công bằng hơn đối với giá chính thức",
   "18:38 Kim loại 3952: LME ra mắt khung cấp phép dữ liệu thị trường được chuẩn hóa mới, cho phép người dùng cuối truy cập miễn phí dữ liệu thị trường điện tử có độ trễ 15 phút và giá…",
   "18:43 Năng lượng 3953: Bharat Petroleum sẽ huy động khoản nợ 823,3 tỷ rupee để tài trợ cho một dự án nhà máy lọc dầu mới",
   "18:50 Nông sản 3954: Giá đậu tương Mỹ-Trung, 30/11/2026 nhu cầu được hỗ trợ nhờ các đợt mua của nhà nước",
@@ -529,6 +529,8 @@
   "21:10 Năng lượng 4471: Giá dầu WTI tăng 4% trong phiên, lên 85,80 USD/thùng",
   "21:12 Kim loại 4472: UBS hạ mục tiêu giá vàng cuối năm 2026 xuống 4.250 USD/oz từ mức 4.500 USD/oz",
   "21:12 Năng lượng 4473: Phó Bộ trưởng Năng lượng Hy Lạp cho biết hy Lạp sẽ hỗ trợ giá khí tự nhiên trong mùa đông này",
-  "21:14 Nông sản 4474: Chỉ số Global Dairy Trade của New Zealand giảm 3,6% tính đến ngày 10/11, sau khi không đổi ở kỳ trước"
+  "21:14 Nông sản 4474: Chỉ số Global Dairy Trade của New Zealand giảm 3,6% tính đến ngày 10/11, sau khi không đổi ở kỳ trước",
+  "21:19 Năng lượng 4475: Iraq cho biết sẽ không để bất cứ điều gì cản trở các công ty dầu khí nước ngoài",
+  "21:19 Năng lượng 4476: Iraq đã tổ chức cuộc họp với các công ty dầu khí quốc tế vào thứ Ba"
  ]
 }
