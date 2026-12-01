@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11782,
+  "SFI Thông tin FA": 11783,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1580
  },
@@ -384,11 +384,11 @@
   "ebe18b91b3e5",
   "3c1fca7d6724",
   "ad49ebfde383",
-  "dbb0d182c44e"
+  "dbb0d182c44e",
+  "8913d32df8e6"
  ],
- "luot": "2026-12-02 03:10",
+ "luot": "2026-12-02 03:15",
  "bai": [
-  "04:05 Nông sản 4119: ĐIỀU KIỆN TỐT–XUẤT SẮC THEO BANG – TUẦN KẾT THÚC 29/11/2026",
   "04:23 Nông sản 4120: Ukraine đang cân nhắc vận chuyển ngũ cốc bằng đường sắt qua Belarus tới các cảng Baltic, theo Reuters",
   "05:16 Nguyên liệu công nghiệp 4121: CONAB – TIẾN ĐỘ GIEO TRỒNG BRAZIL – TUẦN ĐẾN 27/11/2026",
   "06:03 Nông sản 4122: Đậu tương giảm nhẹ vào thứ Hai, bất chấp hoạt động xuất khẩu",
@@ -587,6 +587,7 @@
   "02:31 Năng lượng 4532: Theo NYMEX, hợp đồng tương lai dầu diesel tháng 1 kết phiên ở mức 3,7557 USD/gallon",
   "02:31 Năng lượng 4533: Theo NYMEX, hợp đồng tương lai xăng tháng 1 kết phiên ở mức 2,5338 USD/gallon",
   "02:55 Năng lượng 4535: Giá dầu Brent đóng cửa tăng 4,35 USD, tương đương 4,81%, lên 94,79 USD/thùng",
-  "03:06 Năng lượng 4536: Rodriguez (Venezuela): Sản lượng dầu của Venezuela đạt 1,288 triệu thùng/ngày"
+  "03:06 Năng lượng 4536: Rodriguez (Venezuela): Sản lượng dầu của Venezuela đạt 1,288 triệu thùng/ngày",
+  "03:13 Năng lượng 4537: ABC News: Các quan chức Mỹ cho biết không có tàu nào gặp nạn tại eo biển Hormuz trong 24 giờ qua"
  ]
 }
