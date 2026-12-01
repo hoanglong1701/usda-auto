@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11784,
+  "SFI Thông tin FA": 11785,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1580
+  "SFI Thông tin Nông sản": 1581
  },
  "hash": [
   "42fcba482763",
@@ -385,11 +385,11 @@
   "3c1fca7d6724",
   "ad49ebfde383",
   "dbb0d182c44e",
-  "8913d32df8e6"
+  "8913d32df8e6",
+  "bb5a6ae734d4"
  ],
- "luot": "2026-12-02 03:25",
+ "luot": "2026-12-02 03:30",
  "bai": [
-  "04:23 Nông sản 4120: Ukraine đang cân nhắc vận chuyển ngũ cốc bằng đường sắt qua Belarus tới các cảng Baltic, theo Reuters",
   "05:16 Nguyên liệu công nghiệp 4121: CONAB – TIẾN ĐỘ GIEO TRỒNG BRAZIL – TUẦN ĐẾN 27/11/2026",
   "06:03 Nông sản 4122: Đậu tương giảm nhẹ vào thứ Hai, bất chấp hoạt động xuất khẩu",
   "06:06 Nông sản 4123: Ngô điều chỉnh giảm trở lại vào thứ Hai do xuất khẩu chững lại",
@@ -588,6 +588,7 @@
   "02:31 Năng lượng 4533: Theo NYMEX, hợp đồng tương lai xăng tháng 1 kết phiên ở mức 2,5338 USD/gallon",
   "02:55 Năng lượng 4535: Giá dầu Brent đóng cửa tăng 4,35 USD, tương đương 4,81%, lên 94,79 USD/thùng",
   "03:06 Năng lượng 4536: Rodriguez (Venezuela): Sản lượng dầu của Venezuela đạt 1,288 triệu thùng/ngày",
-  "03:13 Năng lượng 4537: ABC News: Các quan chức Mỹ cho biết không có tàu nào gặp nạn tại eo biển Hormuz trong 24 giờ qua"
+  "03:13 Năng lượng 4537: ABC News: Các quan chức Mỹ cho biết không có tàu nào gặp nạn tại eo biển Hormuz trong 24 giờ qua",
+  "03:25 Nông sản 4538: Giá đậu tương kỳ hạn tăng sau khi USDA xác nhận giao dịch bán cho Trung Quốc – Tổng hợp tin ngũ cốc hàng ngày"
  ]
 }
