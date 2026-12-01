@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11653,
+  "SFI Thông tin FA": 11658,
   "SFI - Báo cáo hàng hóa": 363,
-  "SFI Thông tin Nông sản": 1560
+  "SFI Thông tin Nông sản": 1561
  },
  "hash": [
   "42fcba482763",
@@ -305,15 +305,15 @@
   "60ea801f5fa6",
   "7b0869d974d2",
   "d89825a00227",
-  "44c34375a7d7"
+  "44c34375a7d7",
+  "c0d1709c709f",
+  "37fe35b44b2d",
+  "2f9e8b85ee8e",
+  "1f2f8252763d",
+  "7e46eaf4ad5f"
  ],
- "luot": "2026-12-01 20:00",
+ "luot": "2026-12-01 20:05",
  "bai": [
-  "16:21 Năng lượng 3929: Theo các nguồn tin thị trường, Nhật Bản và UAE đã thống nhất để Nhật Bản thuê thêm tối đa 16 triệu thùng dung lượng lưu trữ dầu thô",
-  "16:23 Năng lượng 3930: Theo bản tuyên bố chung, Nhật Bản sẽ mua tối đa 8 triệu thùng dầu thô từ UAE để bổ sung dự trữ dầu chiến lược, với điều kiện thị trường thuận lợi và hoàn tất…",
-  "16:28 Năng lượng 3931: Người dân Jordan thương tiếc thủy thủ thiệt mạng trong vụ tấn công tại eo biển Hormuz",
-  "16:31 Vĩ mô 3932: Wong (Thủ tướng Singapore): Mỹ sai lầm và gây hiểu lầm khi biện minh cho thuế quan dựa trên lý do dư thừa công suất",
-  "16:36 Vĩ mô 3933: Thủ tướng Singapore Wong bác bỏ cáo buộc dư thừa công suất của Mỹ, đề nghị giảm thuế quan",
   "16:37 Năng lượng 3934: Phụ phí nhiên liệu hàng không nội địa thay đổi từ ngày 05/12",
   "16:38 Năng lượng 3935: Indonesia công bố giá tham chiếu dầu cọ thô tháng 12 ở mức 951,18 USD/tấn",
   "16:48 Nông sản 3936: Iran phủ nhận liên quan vụ tấn công UAV vào cơ sở quân sự Kuwait",
@@ -508,6 +508,11 @@
   "19:49 Năng lượng 4450: Theo các nguồn tin, sản lượng dầu thô và condensate của Kazakhstan trong tháng 11 giảm 1% so với tháng 10, xuống 2,071 triệu thùng/ngày, do gián đoạn xuất khẩu…",
   "19:57 Nông sản 4451: Nghiền đậu tương kỷ lục và nhu cầu nhiên liệu sinh học yếu đè nặng lên giá dầu đậu tương Mỹ",
   "19:57 Năng lượng 4452: Dangote: Công ty lạc quan về nhu cầu nhiên liệu máy bay trung hạn",
-  "19:59 Vĩ mô 4453: Lợi suất trái phiếu Chính phủ Đức kỳ hạn 10 năm tăng 6 điểm cơ bản lên 3,32%, có thể ghi nhận mức tăng một ngày mạnh nhất kể từ ngày 24/9"
+  "19:59 Vĩ mô 4453: Lợi suất trái phiếu Chính phủ Đức kỳ hạn 10 năm tăng 6 điểm cơ bản lên 3,32%, có thể ghi nhận mức tăng một ngày mạnh nhất kể từ ngày 24/9",
+  "20:00 Năng lượng 4454: CEO Dangote refinery cho biết xe hybrid đang thúc đẩy nhu cầu xăng mạnh hơn, đây là xu hướng đáng theo dõi",
+  "20:00 Vĩ mô 4455: Hợp đồng tương lai Trung Quốc đồng loạt tăng khi bắt đầu phiên giao dịch đêm",
+  "20:01 Năng lượng 4456: Các hợp đồng tương lai liên quan đến dầu thô của Trung Quốc đồng loạt tăng trong phiên",
+  "20:01 Vĩ mô 4457: Breeden (Phó Thống đốc BoE): Vẫn còn lý lẽ cho việc tiếp tục tăng lãi suất cơ bản, nhưng quyết định tăng lãi suất vẫn chưa được ngã ngũ",
+  "20:03 Vĩ mô 4458: Breeden (Phó Thống đốc BoE): Chưa thấy dấu hiệu của hiệu ứng vòng hai"
  ]
 }
