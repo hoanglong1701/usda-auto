@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11808,
+  "SFI Thông tin FA": 11809,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1587
  },
@@ -402,11 +402,11 @@
   "0b46a15e593a",
   "27cfd5a87fe0",
   "367d945f08ef",
-  "be09a34c4ab5"
+  "be09a34c4ab5",
+  "f80ab2c0ce0c"
  ],
- "luot": "2026-12-02 05:45",
+ "luot": "2026-12-02 05:50",
  "bai": [
-  "12:24 Nông sản 4175: Theo Bộ Quốc phòng Nga, lực lượng Nga tấn công một tàu chở hàng ở Biển Đen",
   "12:58 Vĩ mô 4176: Chi tiêu vốn của Nga giảm mạnh, đặt mục tiêu đầu tư của Putin vào rủi ro",
   "13:00 Vĩ mô 4177: Chỉ số PMI sản xuất tháng 11 ở Nga từ §SP§ Global 48,9 | Dự báo: 49,9; Kỳ trước: -",
   "13:11 Nông sản 4178: Cổ phiếu ETF đất hiếm Trung Quốc tăng hơn 3%",
@@ -605,6 +605,7 @@
   "04:40 Năng lượng 4553: Theo API, sản lượng dầu thô Mỹ trong tuần kết thúc 27/11 giảm 129.000 thùng/ngày, sau mức tăng 436.000 thùng/ngày của tuần trước",
   "04:40 Năng lượng 4554: Theo API, tồn kho dầu thô tại Cushing trong tuần kết thúc 27/11 giảm 775.000 thùng, sau mức giảm 666.000 thùng của tuần trước",
   "04:54 Nông sản 4555: Lạm phát giữ ở mức 9,7% do giá lúa mì cao",
-  "05:21 Nông sản 4556: Ngô vượt lên trên đường trung bình động 20 ngày, đậu tương tiếp tục tăng giá"
+  "05:21 Nông sản 4556: Ngô vượt lên trên đường trung bình động 20 ngày, đậu tương tiếp tục tăng giá",
+  "05:48 Năng lượng 4557: Hạ viện Mỹ đủ phiếu thông qua dự luật lớn về cấp phép hạ tầng năng lượng"
  ]
 }
