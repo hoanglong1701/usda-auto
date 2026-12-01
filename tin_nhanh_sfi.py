@@ -237,7 +237,8 @@ def dang(cat, v, td, dong):
     s = wp._sess()
     base = wp._cfg()[0] + "/index.php/wp-json/wp/v2/posts"
     r = s.post(base, json={"title": e(td), "content": noi_dung_tin(v, dong), "status": "publish", "categories": [cat],
-                           "date": v.strftime("%Y-%m-%dT%H:%M:%S")}, timeout=60)
+                           # web dat mui gio UTC: gui date_gmt (UTC), gui gio VN se thanh bai hen gio (future) +7h
+                           "date_gmt": v.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")}, timeout=60)
     r.raise_for_status()
     return r.json().get("id")
 
