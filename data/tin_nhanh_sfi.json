@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11584,
+  "SFI Thông tin FA": 11585,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1552
  },
@@ -263,11 +263,11 @@
   "ee5284131dac",
   "e745df86d987",
   "57ee9c1ed70a",
-  "f868e292c7ac"
+  "f868e292c7ac",
+  "600627fba1b4"
  ],
- "luot": "2026-12-01 16:40",
+ "luot": "2026-12-01 16:45",
  "bai": [
-  "Nguyên liệu công nghiệp 3761 (1 tin): Nguồn cung thắt chặt có thể đẩy giá dầu cọ thô (CPO) lên RM4.500 vào năm 2027",
   "Nông sản 3768 (3 tin): Giá dầu đậu tương được giữ ổn định sau khi đàm phán với các nhà nhập khẩu bộ trưởng; Lúa mì tăng do lo ngại nguồn cung và nhu cầu mạnh",
   "Năng lượng 3769 (1 tin): Giá dầu đang hướng đến mức giảm hàng tháng đầu tiên trong năm tháng do xuất khẩu từ Trung Đông",
   "Vĩ mô 3770 (5 tin): Ueda (BoJ):; Chỉ số PMI tháng 11 ở Trung Quốc:",
@@ -466,6 +466,7 @@
   "16:28 Nguyên liệu công nghiệp 4389: Theo USDA, doanh số bán bông Upland của Mỹ tăng 178%, trong khi lượng giao hàng xuống mức thấp kỷ lục",
   "16:30 Năng lượng 4390: INPEX đồng ý với ADNOC mở rộng khối lượng dầu thô mua/nhận (offtake) từ năm 2027",
   "16:30 Vĩ mô 4391: Chỉ số PMI sản xuất (bản cuối) tháng 11 ở Anh: 53,0 | Dự báo: 52,7 ; Kỳ trước: 52,7",
-  "16:33 Nông sản 4399: Nga lên kế hoạch xuất khẩu 600 nghìn tấn ngũ cốc qua tuyến Bắc Cực trong bối cảnh Biển Đen bị hạn chế"
+  "16:33 Nông sản 4399: Nga lên kế hoạch xuất khẩu 600 nghìn tấn ngũ cốc qua tuyến Bắc Cực trong bối cảnh Biển Đen bị hạn chế",
+  "16:43 Vĩ mô 4405: Theo Refinitiv, các quan chức EU đã bày tỏ lo ngại với Bộ trưởng Thương mại Ấn Độ Piyush Goyal và yêu cầu đảm bảo về cách hải quan Ấn Độ sẽ xử lý hàng hóa"
  ]
 }
