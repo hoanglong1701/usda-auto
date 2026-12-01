@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11671,
+  "SFI Thông tin FA": 11673,
   "SFI - Báo cáo hàng hóa": 363,
-  "SFI Thông tin Nông sản": 1561
+  "SFI Thông tin Nông sản": 1562
  },
  "hash": [
   "42fcba482763",
@@ -318,12 +318,12 @@
   "9b46e83acc7f",
   "0e2b4305b835",
   "2bf9d14f7962",
-  "fada178ae966"
+  "fada178ae966",
+  "6e24abb87f91",
+  "906cd15fe470"
  ],
- "luot": "2026-12-01 20:45",
+ "luot": "2026-12-01 20:50",
  "bai": [
-  "17:37 Năng lượng 3942: Theo KazMunayGas, khối lượng dầu xuất khẩu qua CPC của Kazakhstan trong chín tháng đầu năm giảm xuống còn 50,81 triệu tấn",
-  "17:40 Năng lượng 3943: Nhật Bản và UAE nhất trí nâng gấp ba công suất dự trữ dầu chung tại Nhật Bản",
   "17:48 Nông sản 3944: Nga cấm xuất khẩu kiều mạch trong sáu tháng do vụ thu hoạch giảm và giá tăng",
   "17:50 Nông sản 3945: Euronext dự kiến ra mắt hợp đồng tương lai lúa mì và ngô Biển Đen vào ngày 07/06",
   "17:50 Nguyên liệu công nghiệp 3946: Giá dầu cọ đang tiến gần mức giảm theo tháng tệ nhất kể từ tháng 4/2025, do nhu cầu yếu",
@@ -521,6 +521,8 @@
   "20:33 Vĩ mô 4463: Buch (ECB): Tác động của các cú sốc lên bảng cân đối kế toán của ngân hàng có thể xuất hiện với độ trễ đáng kể",
   "20:35 Vĩ mô 4464: Trái phiếu Pháp tiếp tục giảm giá, lợi suất kỳ hạn 10 năm tăng 10 điểm cơ bản trong ngày lên 4,72%",
   "20:41 Vĩ mô 4465: Breeden (BoE): Nhiều tin tức giảm áp lực lạm phát kể từ dự báo tháng 11; yếu tố then chốt là đợt tăng giá trần năng lượng tháng 1",
-  "20:41 Vĩ mô 4466: Breeden (Phó Thống đốc BoE): Các dự báo lạm phát được xây dựng dựa trên giá năng lượng ở mức đỉnh"
+  "20:41 Vĩ mô 4466: Breeden (Phó Thống đốc BoE): Các dự báo lạm phát được xây dựng dựa trên giá năng lượng ở mức đỉnh",
+  "20:45 Năng lượng 4467: Giá khí tự nhiên giao sau Mỹ tăng 5% lên 3,55 USD/MMBtu",
+  "20:46 Nguyên liệu công nghiệp 4468: Các chủ đồn điền dầu cọ Malaysia kêu gọi đẩy nhanh phê duyệt hạn ngạch lao động nước ngoài"
  ]
 }
