@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11661,
+  "SFI Thông tin FA": 11662,
   "SFI - Báo cáo hàng hóa": 363,
   "SFI Thông tin Nông sản": 1561
  },
@@ -312,11 +312,11 @@
   "1f2f8252763d",
   "7e46eaf4ad5f",
   "f60980095452",
-  "363c67edcc6e"
+  "363c67edcc6e",
+  "eb1ad622fefa"
  ],
- "luot": "2026-12-01 20:20",
+ "luot": "2026-12-01 20:25",
  "bai": [
-  "16:48 Nông sản 3936: Iran phủ nhận liên quan vụ tấn công UAV vào cơ sở quân sự Kuwait",
   "17:06 Nông sản 3937: Theo nguồn tin thương mại, Trung Quốc đã mua khoảng 1 triệu tấn đậu tương Mỹ trong tuần trước",
   "17:06 Năng lượng 3938: Birol (IEA): Không dự báo thiếu hụt nguồn cung khí đốt thực tế",
   "17:15 Năng lượng 3939: Nga cam kết nhập khẩu thêm nhiên liệu khi tình trạng thiếu hụt ngày càng trầm trọng",
@@ -515,6 +515,7 @@
   "20:01 Vĩ mô 4457: Breeden (Phó Thống đốc BoE): Vẫn còn lý lẽ cho việc tiếp tục tăng lãi suất cơ bản, nhưng quyết định tăng lãi suất vẫn chưa được ngã ngũ",
   "20:03 Vĩ mô 4458: Breeden (Phó Thống đốc BoE): Chưa thấy dấu hiệu của hiệu ứng vòng hai",
   "20:06 Vĩ mô 4459: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm tăng 5,6 điểm cơ bản lên 4,791%, cao nhất kể từ ngày 20/11",
-  "20:08 Năng lượng 4460: Dangote: Triển vọng công suất vận hành cao tại các nhà máy lọc dầu toàn cầu sẽ duy trì đến năm 2028"
+  "20:08 Năng lượng 4460: Dangote: Triển vọng công suất vận hành cao tại các nhà máy lọc dầu toàn cầu sẽ duy trì đến năm 2028",
+  "20:21 Năng lượng 4461: Theo Tasnim, theo các báo cáo, một tàu chở dầu đã bị nhắm mục tiêu tại eo biển Hormuz"
  ]
 }
