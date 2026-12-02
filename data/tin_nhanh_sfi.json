@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11997,
+  "SFI Thông tin FA": 11999,
   "SFI - Báo cáo hàng hóa": 367,
   "SFI Thông tin Nông sản": 1619
  },
@@ -543,11 +543,11 @@
   "c3931698a844",
   "b1d4577940ae",
   "6ffb4c9215b9",
-  "fb4c6169b041"
+  "fb4c6169b041",
+  "77c991094d4a"
  ],
- "luot": "2026-12-02 21:20",
+ "luot": "2026-12-02 21:25",
  "bai": [
-  "22:07 Vĩ mô 4492: Chỉ số USD tăng hơn 20 điểm sau khi có dữ liệu kinh tế Mỹ, lên đỉnh trong phiên 104.68",
   "22:08 Vĩ mô 4493: Trái phiếu Kho bạc Mỹ tiếp tục giảm giá, lợi suất kỳ hạn 10 năm tăng lên 5,02%",
   "22:09 Nông sản 4494: USDA ấn định mức Hỗ trợ Cứu trợ Nhiên liệu Thu hoạch ở 11,70 USD/acre đối với ngô và 5,31 USD/acre đối với lúa mì",
   "22:16 Vĩ mô 4495: Theo JP Morgan, thị trường trái phiếu gần ở trạng thái 'tốt nhất' trước các đợt tăng lãi suất của Fed",
@@ -746,6 +746,7 @@
   "21:09 Vĩ mô 4777: Theo Citi, Fed sẽ tăng lãi suất vào tháng 12 và tháng 1 (chỉ là dự báo, chưa xác nhận)",
   "21:11 Vĩ mô 4778: Trưởng đàm phán thương mại Canada cho biết mục tiêu là áp mức thuế quan thấp nhất lên danh mục hàng hóa hẹp nhất",
   "21:13 Nguyên liệu công nghiệp 4779: Giá ca cao tăng mạnh khi mở cửa cao hơn và lực mua bền bỉ hỗ trợ thị trường",
-  "21:13 Vĩ mô 4780: Theo Goldman Sachs, lạm phát khu vực đồng euro giảm mạnh hơn dự kiến khi lạm phát lõi suy yếu rõ rệt"
+  "21:13 Vĩ mô 4780: Theo Goldman Sachs, lạm phát khu vực đồng euro giảm mạnh hơn dự kiến khi lạm phát lõi suy yếu rõ rệt",
+  "21:22 Vĩ mô 4781: Trưởng đàm phán thương mại Canada cho biết thỏa thuận thuế quan cần bao phủ toàn bộ các dòng xe tải, không chỉ một phần các loại xe được sản xuất tại Canada"
  ]
 }
