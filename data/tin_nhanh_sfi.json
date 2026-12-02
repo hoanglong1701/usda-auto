@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11818,
+  "SFI Thông tin FA": 11819,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1589
  },
@@ -410,12 +410,12 @@
   "e708053ae9bc",
   "026d8131f58f",
   "a3cb9a7b992b",
-  "a78bf218b1fc"
+  "a78bf218b1fc",
+  "e94b477a5fe1",
+  "3b99a8d0e4d5"
  ],
- "luot": "2026-12-02 08:00",
+ "luot": "2026-12-02 08:05",
  "bai": [
-  "13:23 Kim loại 4183: Theo IRNA, một vụ nổ đường ống dẫn khí tại nhà máy thép ở Iran đã khiến hai nhân viên thiệt mạng",
-  "13:31 Vĩ mô 4184: Xác suất lãi suất Ngân hàng Trung ương Châu Âu (ECB)",
   "13:31 Vĩ mô 4185: Xác suất lãi suất Ngân hàng Anh (BoE)",
   "13:32 Năng lượng 4186: Bộ trưởng Năng lượng Ả Rập Xê Út nhắc lại OPEC đoàn kết, cho biết sự gắn kết là yếu tố then chốt",
   "13:35 Nguyên liệu công nghiệp 4187: Uganda cân nhắc điều tiết xuất khẩu bông thô nhằm thúc đẩy ngành dệt may trong nước",
@@ -613,6 +613,8 @@
   "07:26 Vĩ mô 4561: Theo ước tính, PBOC có khả năng cố định tỷ giá trung tâm nhân dân tệ ở mức 6,6670 CNY/USD",
   "07:32 Vĩ mô 4562: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 2 năm tăng 5,5 điểm cơ bản lên 1,865%",
   "07:41 Vĩ mô 4563: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 20 năm tăng 6,0 điểm cơ bản lên 3,630%, trong khi lợi suất kỳ hạn 30 năm tăng 5,0 điểm cơ bản lên 3,925%",
-  "08:00 Nguyên liệu công nghiệp 4564: Khi mở cửa, hầu hết hợp đồng tương lai tháng gần nhất của Trung Quốc đều tăng giá"
+  "08:00 Nguyên liệu công nghiệp 4564: Khi mở cửa, hầu hết hợp đồng tương lai tháng gần nhất của Trung Quốc đều tăng giá",
+  "08:00 Kim loại 4565: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,85% xuống 769 nhân dân tệ/gram khi mở cửa phiên sáng thứ Tư ngày 02/12, trong khi bạc T+D giảm 1,4% xuống…",
+  "08:00 Kim loại 4566: Thiếc LME giảm hơn 2% trong phiên xuống 40.165 USD/tấn"
  ]
 }
