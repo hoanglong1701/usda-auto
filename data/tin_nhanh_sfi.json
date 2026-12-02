@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11838,
+  "SFI Thông tin FA": 11840,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1594
+  "SFI Thông tin Nông sản": 1595
  },
  "hash": [
   "42fcba482763",
@@ -428,11 +428,11 @@
   "706f48668b1c",
   "4fef7d93d997",
   "f3ea39b52eb0",
-  "9bfae89cc9ad"
+  "9bfae89cc9ad",
+  "8e480410b843"
  ],
- "luot": "2026-12-02 11:15",
+ "luot": "2026-12-02 11:20",
  "bai": [
-  "14:36 Vĩ mô 4201: Lagarde (ECB): Buổi điều trần hôm qua trước Ủy ban Kinh tế Nghị viện châu Âu là buổi cuối cùng của bà với tư cách chủ tịch, đồng thời cho rằng tính độc lập và…",
   "14:36 Nguyên liệu công nghiệp 4202: Hiệp hội Các nhà máy đường Ấn Độ cho biết Ấn Độ đã sản xuất 5,71 triệu tấn đường tính đến ngày 30/11",
   "14:46 Vĩ mô 4203: Một quan chức Ngân hàng Trung ương Nhật Bản (BoJ) nhận định khả năng tăng lãi suất vào tháng 12 là cao",
   "14:46 Vĩ mô 4204: Ngân hàng Trung ương Nga cho biết lạm phát đã tăng trở lại, nhưng điều này chưa đủ để biện minh cho việc thắt chặt tiền tệ",
@@ -631,6 +631,7 @@
   "10:25 Nguyên liệu công nghiệp 4621: Giá dầu cọ tăng khi sức mạnh của dầu thô làm tăng nhu cầu nhiên liệu sinh học",
   "10:31 Nguyên liệu công nghiệp 4625: Khi kết thúc phiên sáng, phần lớn hợp đồng tương lai hàng hóa nội địa có tần suất giao dịch cao đều tăng giá",
   "10:52 Vĩ mô 4626: Bộ Tài chính Trung Quốc đấu thầu trái phiếu kỳ hạn 30 năm với lợi suất 2,0398%, không phải 2,0488%, theo các nhà giao dịch",
-  "11:12 Nguyên liệu công nghiệp 4651: Việc đóng cửa nhà máy Nestlé giúp giải thích sự sụt giảm trong xuất khẩu cà phê hòa tan của Hàn Quốc"
+  "11:12 Nguyên liệu công nghiệp 4651: Việc đóng cửa nhà máy Nestlé giúp giải thích sự sụt giảm trong xuất khẩu cà phê hòa tan của Hàn Quốc",
+  "11:18 Nông sản 4652: Chênh lệch giá đậu tương chuyển sang dương (premium) do Trung Quốc mua hàng, hoạt động nghiền đậu tương tại Mỹ tăng trở lại"
  ]
 }
