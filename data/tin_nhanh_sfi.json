@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11964,
+  "SFI Thông tin FA": 11967,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1612
+  "SFI Thông tin Nông sản": 1614
  },
  "hash": [
   "42fcba482763",
@@ -514,12 +514,12 @@
   "2a5c27db9e53",
   "16e279f62156",
   "23adbc26ea30",
-  "a486a60fbb93"
+  "a486a60fbb93",
+  "83abc8b1af50",
+  "894eea4d1c59"
  ],
- "luot": "2026-12-02 19:55",
+ "luot": "2026-12-02 20:00",
  "bai": [
-  "20:33 Vĩ mô 4463: Buch (ECB): Tác động của các cú sốc lên bảng cân đối kế toán của ngân hàng có thể xuất hiện với độ trễ đáng kể",
-  "20:35 Vĩ mô 4464: Trái phiếu Pháp tiếp tục giảm giá, lợi suất kỳ hạn 10 năm tăng 10 điểm cơ bản trong ngày lên 4,72%",
   "20:41 Vĩ mô 4465: Breeden (BoE): Nhiều tin tức giảm áp lực lạm phát kể từ dự báo tháng 11; yếu tố then chốt là đợt tăng giá trần năng lượng tháng 1",
   "20:41 Vĩ mô 4466: Breeden (Phó Thống đốc BoE): Các dự báo lạm phát được xây dựng dựa trên giá năng lượng ở mức đỉnh",
   "20:45 Năng lượng 4467: Giá khí tự nhiên giao sau Mỹ tăng 5% lên 3,55 USD/MMBtu",
@@ -717,6 +717,8 @@
   "19:35 Nông sản 4747: Thái Lan dự kiến tăng nhập khẩu ngô 44% khi nguồn hàng từ Mỹ được nối lại",
   "19:40 Vĩ mô 4748: Stournaras (ECB): Hiện có rất ít bằng chứng về tác động vòng hai đáng kể",
   "19:49 Năng lượng 4749: Rubio: Xung đột Nga - Ukraine có thể lan rộng hơn nữa",
-  "19:50 Năng lượng 4750: Bão mùa đông làm gián đoạn xuất khẩu dầu thô tại các cảng lớn của Nga"
+  "19:50 Năng lượng 4750: Bão mùa đông làm gián đoạn xuất khẩu dầu thô tại các cảng lớn của Nga",
+  "19:55 Nông sản 4751: Giá lúa mì châu Âu giảm 7% trong tháng 11 khi rủi ro xuất khẩu tại Biển Đen gia tăng",
+  "20:00 Vĩ mô 4752: Các hợp đồng tương lai Trung Quốc được giao dịch sôi động nhất tăng khi phiên đêm mở cửa"
  ]
 }
