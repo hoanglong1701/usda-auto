@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11972,
+  "SFI Thông tin FA": 11976,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1614
  },
@@ -521,14 +521,14 @@
   "aabcfa7b7171",
   "007ce2d50f57",
   "5ffd4b9815c5",
-  "74e15f7388ed"
+  "74e15f7388ed",
+  "ce303d91aff2",
+  "6c94aaa89c4b",
+  "51844b704df8",
+  "20e890329885"
  ],
- "luot": "2026-12-02 20:15",
+ "luot": "2026-12-02 20:20",
  "bai": [
-  "21:05 Năng lượng 4470: California đã kiện Pilot Travel Centers và đơn vị giao dịch của hãng này, cáo buộc thao túng thị trường xăng dầu",
-  "21:10 Năng lượng 4471: Giá dầu WTI tăng 4% trong phiên, lên 85,80 USD/thùng",
-  "21:12 Kim loại 4472: UBS hạ mục tiêu giá vàng cuối năm 2026 xuống 4.250 USD/oz từ mức 4.500 USD/oz",
-  "21:12 Năng lượng 4473: Phó Bộ trưởng Năng lượng Hy Lạp cho biết hy Lạp sẽ hỗ trợ giá khí tự nhiên trong mùa đông này",
   "21:14 Nông sản 4474: Chỉ số Global Dairy Trade của New Zealand giảm 3,6% tính đến ngày 10/11, sau khi không đổi ở kỳ trước",
   "21:19 Năng lượng 4475: Iraq cho biết sẽ không để bất cứ điều gì cản trở các công ty dầu khí nước ngoài",
   "21:19 Năng lượng 4476: Iraq đã tổ chức cuộc họp với các công ty dầu khí quốc tế vào thứ Ba",
@@ -724,6 +724,10 @@
   "20:02 Vĩ mô 4754: Khảo sát Reuters: các nhà phân tích dự kiến đồng rúp Nga sẽ suy yếu xuống 92 rúp/USD trong 12 tháng tới, từ dự báo trước đó là 87,75 rúp/USD",
   "20:02 Vĩ mô 4755: Khảo sát Reuters: các nhà phân tích dự kiến lãi suất chuẩn của Nga ở mức 14% vào cuối năm 2026, không đổi so với khảo sát trước",
   "20:03 Năng lượng 4756: Xuất khẩu dầu của vùng Vịnh giảm nhẹ trong tháng 11 khi các vụ tấn công tàu thuyền vẫn ở mức gần kỷ lục",
-  "20:15 Vĩ mô 4757: USD/JPY giảm 60 pips xuống 161.04. Theo nguồn tin, Bộ trưởng Tài chính Nhật Bản dự kiến gặp Bộ trưởng Tài chính Mỹ Bessent vào ngày mai"
+  "20:15 Vĩ mô 4757: USD/JPY giảm 60 pips xuống 161.04. Theo nguồn tin, Bộ trưởng Tài chính Nhật Bản dự kiến gặp Bộ trưởng Tài chính Mỹ Bessent vào ngày mai",
+  "20:15 Vĩ mô 4758: Việc làm khu vực tư nhân (ADP) tháng 11 ở Mỹ: 76K | Dự báo: 80K ; Kỳ trước: 86K",
+  "20:16 Năng lượng 4759: UKMTO nhận được báo cáo về sự cố liên quan đến tàu chở LNG tại eo biển Hormuz",
+  "20:16 Năng lượng 4760: Cơ quan Thương mại Hàng hải Anh (UKMTO) cho biết tàu chở LNG bị một vật thể không xác định bắn trúng khi đang đi ra khỏi eo biển Hormuz",
+  "20:17 Kim loại 4761: Giá vàng giao ngay nhích lên sau số liệu ADP, tăng hơn 1% trong ngày lên 3.643,66 USD/ounce"
  ]
 }
