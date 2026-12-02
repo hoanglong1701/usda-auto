@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12080,
+  "SFI Thông tin FA": 12081,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1631
  },
@@ -599,11 +599,11 @@
   "d70669ea92c8",
   "059f71a7fb82",
   "ba74b3375e08",
-  "3a42e003cd70"
+  "3a42e003cd70",
+  "8e3f48cea9ba"
  ],
- "luot": "2026-12-03 04:35",
+ "luot": "2026-12-03 04:40",
  "bai": [
-  "04:40 Năng lượng 4554: Theo API, tồn kho dầu thô tại Cushing trong tuần kết thúc 27/11 giảm 775.000 thùng, sau mức giảm 666.000 thùng của tuần trước",
   "04:54 Nông sản 4555: Lạm phát giữ ở mức 9,7% do giá lúa mì cao",
   "05:21 Nông sản 4556: Ngô vượt lên trên đường trung bình động 20 ngày, đậu tương tiếp tục tăng giá",
   "05:48 Năng lượng 4557: Hạ viện Mỹ đủ phiếu thông qua dự luật lớn về cấp phép hạ tầng năng lượng",
@@ -802,6 +802,7 @@
   "02:41 Nông sản 4841: Giá xuất khẩu ngô Ukraine điều chỉnh giảm sau đợt tăng ngắn – APK-Inform",
   "03:52 Năng lượng 4842: Giao tranh Mỹ–Iran ở eo biển Hormuz leo thang, cường độ cao nhất kể từ mùa hè",
   "03:57 Kim loại 4843: Chỉ số đô la Mỹ tăng 0,11%",
-  "04:16 Vĩ mô 4844: Greer (Đại diện Thương mại Mỹ): Thị trường không phản ứng với thuế quan theo Điều 301"
+  "04:16 Vĩ mô 4844: Greer (Đại diện Thương mại Mỹ): Thị trường không phản ứng với thuế quan theo Điều 301",
+  "04:39 Vĩ mô 4845: Hassett (Cố vấn cấp cao Nhà Trắng): Sẽ tổ chức cuộc họp vào thứ Sáu để thảo luận về lạm phát"
  ]
 }
