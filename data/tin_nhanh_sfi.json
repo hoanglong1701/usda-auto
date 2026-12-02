@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12050,
+  "SFI Thông tin FA": 12053,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1625
+  "SFI Thông tin Nông sản": 1626
  },
  "hash": [
   "42fcba482763",
@@ -582,12 +582,12 @@
   "9d122a47ff7d",
   "8affdc69f40e",
   "df507110ee98",
-  "88e69c2e84f5"
+  "88e69c2e84f5",
+  "0c09c3a06100",
+  "12d779c3de60"
  ],
- "luot": "2026-12-03 00:41",
+ "luot": "2026-12-03 00:46",
  "bai": [
-  "02:55 Năng lượng 4535: Giá dầu Brent đóng cửa tăng 4,35 USD, tương đương 4,81%, lên 94,79 USD/thùng",
-  "03:06 Năng lượng 4536: Rodriguez (Venezuela): Sản lượng dầu của Venezuela đạt 1,288 triệu thùng/ngày",
   "03:13 Năng lượng 4537: ABC News: Các quan chức Mỹ cho biết không có tàu nào gặp nạn tại eo biển Hormuz trong 24 giờ qua",
   "03:25 Nông sản 4538: Giá đậu tương kỳ hạn tăng sau khi USDA xác nhận giao dịch bán cho Trung Quốc – Tổng hợp tin ngũ cốc hàng ngày",
   "03:42 Nông sản 4541: Các nhà trồng lúa mì cho rằng gói hỗ trợ nhiên liệu của USDA sẽ bù đắp ít hơn 5% thiệt hại dự kiến",
@@ -785,6 +785,8 @@
   "00:02 Vĩ mô 4816: Moulin (ECB): Việc thiết lập một Kho bạc châu Âu thực sự đã bị trì hoãn từ lâu",
   "00:37 Vĩ mô 4817: Lagarde (ECB): Phản ứng hiện tại của ECB là phù hợp",
   "00:37 Vĩ mô 4818: De Cos (ECB): Hiện chưa cần phản ứng quyết liệt từ ECB ở giai đoạn này",
-  "00:38 Năng lượng 4819: Nhập khẩu dầu thô của Trung Quốc trong tháng 11 đã trở lại mức trước chiến tranh, theo số liệu"
+  "00:38 Năng lượng 4819: Nhập khẩu dầu thô của Trung Quốc trong tháng 11 đã trở lại mức trước chiến tranh, theo số liệu",
+  "00:43 Nông sản 4820: Giá lúa mì Euronext giảm sau khi chạm đỉnh sáu tuần do lo ngại về chiến sự",
+  "00:43 Nguyên liệu công nghiệp 4821: Lo ngại về nguồn cung dịu bớt gây áp lực lên giá đường"
  ]
 }
