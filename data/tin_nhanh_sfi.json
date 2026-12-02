@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12086,
+  "SFI Thông tin FA": 12087,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1633
+  "SFI Thông tin Nông sản": 1634
  },
  "hash": [
   "42fcba482763",
@@ -603,11 +603,11 @@
   "8e3f48cea9ba",
   "bfb9c66be3c4",
   "21564629ec32",
-  "fbb347590399"
+  "fbb347590399",
+  "e3508d76f16c"
  ],
- "luot": "2026-12-03 05:55",
+ "luot": "2026-12-03 06:00",
  "bai": [
-  "05:57 Nông sản 4558: Giá đậu tương phục hồi trong phiên thứ Ba sau khi có thêm một giao dịch xuất khẩu mới",
   "06:04 Năng lượng 4559: Theo AAA, giá xăng trung bình toàn quốc tại Mỹ giảm xuống dưới 3,50 USD/gallon",
   "06:41 Kim loại 4560: Giá vàng giao ngay giảm dưới 3.600 USD/oz, giảm 0,20% trong phiên",
   "07:26 Vĩ mô 4561: Theo ước tính, PBOC có khả năng cố định tỷ giá trung tâm nhân dân tệ ở mức 6,6670 CNY/USD",
@@ -806,6 +806,7 @@
   "04:39 Vĩ mô 4845: Hassett (Cố vấn cấp cao Nhà Trắng): Sẽ tổ chức cuộc họp vào thứ Sáu để thảo luận về lạm phát",
   "04:41 Vĩ mô 4848: Trump: Đang xem xét điều chỉnh lợi nhuận vốn theo lạm phát",
   "05:09 Nông sản 4849: Ấn Độ có thể tái áp dụng hạn chế xuất khẩu gạo tấm khi giá vượt 360 USD/tấn, theo IREF",
-  "05:27 Nguyên liệu công nghiệp 4850: Amran: Tăng cường chế biến sâu nông sản dựa trên lượng xuất khẩu dầu cọ thô (CPO) mạnh"
+  "05:27 Nguyên liệu công nghiệp 4850: Amran: Tăng cường chế biến sâu nông sản dựa trên lượng xuất khẩu dầu cọ thô (CPO) mạnh",
+  "05:56 Nông sản 4851: Giá đậu tương kết phiên tăng nhưng thấp hơn đỉnh 7 tuần, nhờ nhu cầu từ Trung Quốc và giá dầu tăng"
  ]
 }
