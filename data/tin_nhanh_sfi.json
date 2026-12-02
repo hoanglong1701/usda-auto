@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11929,
+  "SFI Thông tin FA": 11930,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1603
+  "SFI Thông tin Nông sản": 1604
  },
  "hash": [
   "42fcba482763",
@@ -481,11 +481,11 @@
   "2ae5a89820d0",
   "790987a94198",
   "85bee1eaf941",
-  "87ad8be74137"
+  "87ad8be74137",
+  "8a696498f1ea"
  ],
- "luot": "2026-12-02 18:10",
+ "luot": "2026-12-02 18:15",
  "bai": [
-  "17:54 Vĩ mô 4424: Theo Commerzbank, lạm phát lõi khu vực đồng euro dự kiến phục hồi",
   "18:04 Nông sản 4425: Diện tích trồng lúa mì của Ấn Độ được dự báo giảm đáng kể",
   "18:08 Nguyên liệu công nghiệp 4426: Indonesia giảm 2,8% giá tham chiếu dầu cọ thô (CPO) tháng 12",
   "18:19 Kim loại 4431: Giá vàng giao ngay tăng 1% trong ngày, lên 3.663,18 USD/oz",
@@ -684,6 +684,7 @@
   "17:34 Vĩ mô 4713: Lý Cường: Trung Quốc tự tin đạt mục tiêu kinh tế năm, tiếp tục hỗ trợ chính sách vĩ mô",
   "17:39 Năng lượng 4714: Ngành y tế Gaza kích hoạt kế hoạch khẩn cấp cấp cao nhất sau khi WHO ngừng cung cấp nhiên liệu",
   "17:54 Nông sản 4715: EU tăng xuất khẩu lúa mì và nhập khẩu ngô nhưng cắt giảm lượng lúa mạch xuất khẩu",
-  "18:09 Vĩ mô 4716: BMO dự báo Fed sẽ tăng lãi suất thêm hai lần trong vài tháng tới"
+  "18:09 Vĩ mô 4716: BMO dự báo Fed sẽ tăng lãi suất thêm hai lần trong vài tháng tới",
+  "18:14 Nguyên liệu công nghiệp 4717: Giá dầu cọ tăng hơn 3% do đồng ringgit yếu hơn và giá dầu thô mạnh lên"
  ]
 }
