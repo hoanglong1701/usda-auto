@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12043,
+  "SFI Thông tin FA": 12044,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1625
  },
@@ -578,11 +578,11 @@
   "7c6f2bf858eb",
   "81827d42464a",
   "1bc219f6bb17",
-  "76f8d5eb4c17"
+  "76f8d5eb4c17",
+  "9d122a47ff7d"
  ],
- "luot": "2026-12-03 00:00",
+ "luot": "2026-12-03 00:06",
  "bai": [
-  "01:56 Nông sản 4529: Theo Hội đồng Ngũ cốc và Sản phẩm sinh học Mỹ, sản lượng thu hoạch ngô năm 2026 được dự báo đạt mức cao thứ hai trong lịch sử",
   "02:12 Năng lượng 4531: Hạ viện Mỹ đã bỏ phiếu thông qua một dự luật cải cách cấp phép hạ tầng năng lượng",
   "02:31 Năng lượng 4532: Theo NYMEX, hợp đồng tương lai dầu diesel tháng 1 kết phiên ở mức 3,7557 USD/gallon",
   "02:31 Năng lượng 4533: Theo NYMEX, hợp đồng tương lai xăng tháng 1 kết phiên ở mức 2,5338 USD/gallon",
@@ -781,6 +781,7 @@
   "23:13 Nông sản 4812: USDA công bố mức chi trả theo mỗi acre cho chương trình Harvest Fuel Aid",
   "23:33 Vĩ mô 4813: Theo đấu thầu, lợi suất cao nhất của tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng là 4,315%, tăng so với mức 4,25% trước đó",
   "23:33 Vĩ mô 4814: Trong phiên đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng ngày 2/12, 35,43% số lượng đặt thầu được trúng thầu ở mức lợi suất cao nhất, tăng so với 34,91% trước…",
-  "23:33 Vĩ mô 4815: Tỷ lệ bao phủ đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng là 2,9 lần, giảm so với 3,01 lần trước đó"
+  "23:33 Vĩ mô 4815: Tỷ lệ bao phủ đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng là 2,9 lần, giảm so với 3,01 lần trước đó",
+  "00:02 Vĩ mô 4816: Moulin (ECB): Việc thiết lập một Kho bạc châu Âu thực sự đã bị trì hoãn từ lâu"
  ]
 }
