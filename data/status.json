@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-02T11:22:08Z",
-  "msg": "44 trang, lan 1 tb 1944 ms, lan 2 tb 1165 ms, 44/44 trang co cache"
+  "at": "2026-12-02T14:01:30Z",
+  "msg": "44 trang, lan 1 tb 1578 ms, lan 2 tb 964 ms, 44/44 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -207,8 +207,8 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-02T11:21:46Z",
-  "msg": "ghi tom tat trang 178"
+  "at": "2026-12-02T14:01:17Z",
+  "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
   "ok": true,
@@ -227,8 +227,8 @@
  },
  "iandm_ca_phe": {
   "ok": true,
-  "at": "2026-12-01T07:06:29Z",
-  "msg": "I&M Smith: doc 1 bao cao (loi 0), COT 169 diem, arabica 292, robusta 2; con 0 bai chua doc"
+  "at": "2026-12-02T13:59:09Z",
+  "msg": "I&M Smith: doc 1 bao cao (loi 0), COT 169 diem, arabica 293, robusta 2; con 0 bai chua doc"
  },
  "gia_ngay": {
   "ok": true,
