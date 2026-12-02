@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12029,
+  "SFI Thông tin FA": 12031,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1623
  },
@@ -570,11 +570,11 @@
   "b585bb41e413",
   "1b931f908bd8",
   "be9355fe51bd",
-  "9ffe0bb7b4c5"
+  "9ffe0bb7b4c5",
+  "9c0727f7211d"
  ],
- "luot": "2026-12-02 22:50",
+ "luot": "2026-12-02 22:55",
  "bai": [
-  "00:57 Năng lượng 4520: Sản lượng dầu của Guyana đạt 886.000 thùng/ngày trong tháng 10",
   "01:16 Nguyên liệu công nghiệp 4522: Giá dầu cọ Indonesia ngày 01/12/2026 chính sách làm giảm nhẹ biên lợi nhuận",
   "01:23 Năng lượng 4523: Xuất khẩu dầu thô Venezuela giảm xuống mức thấp nhất kể từ tháng 2",
   "01:23 Năng lượng 4524: Theo dữ liệu vận tải, xuất khẩu dầu thô của Venezuela sang Mỹ trong tháng 11 gần như không đổi, ở mức 454.000 thùng/ngày",
@@ -773,6 +773,7 @@
   "22:31 Năng lượng 4804: Theo EIA, tỷ lệ vận hành công suất của các nhà máy lọc dầu Mỹ trong tuần kết thúc 27/11 đạt 97,8%, cao hơn dự báo 97,3% và kỳ trước 97,5%",
   "22:37 Nông sản 4805: Lúa mì mùa đông đạt mức cao nhất trong một thập kỷ khi bão đe dọa hoạt động canh tác nông trại",
   "22:47 Vĩ mô 4806: Uganda sẽ công bố ước tính GDP được tính lại theo năm cơ sở mới vào ngày 3/12",
-  "22:49 Năng lượng 4807: Theo EIA, tỷ lệ vận hành công suất các nhà máy lọc dầu tại Vịnh Mỹ tăng lên mức cao kỷ lục trong tuần gần nhất"
+  "22:49 Năng lượng 4807: Theo EIA, tỷ lệ vận hành công suất các nhà máy lọc dầu tại Vịnh Mỹ tăng lên mức cao kỷ lục trong tuần gần nhất",
+  "22:53 Vĩ mô 4808: Lane (ECB): Lạm phát dự kiến sẽ đạt đỉnh vào đầu năm tới, sau đó các điều kiện sẽ cải thiện"
  ]
 }
