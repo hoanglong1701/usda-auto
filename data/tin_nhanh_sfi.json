@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11946,
+  "SFI Thông tin FA": 11948,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1606
+  "SFI Thông tin Nông sản": 1608
  },
  "hash": [
   "42fcba482763",
@@ -496,12 +496,12 @@
   "2446ed0cff27",
   "9e1b2ce44c6a",
   "7b3ca2f1b26c",
-  "4768e36d5be3"
+  "4768e36d5be3",
+  "0896695f799c",
+  "9917b40078f2"
  ],
- "luot": "2026-12-02 18:55",
+ "luot": "2026-12-02 19:00",
  "bai": [
-  "19:20 Năng lượng 4445: Commerzbank dự báo giá dầu diesel sẽ giảm xuống dưới 1.000 USD/tấn sớm nhất vào mùa xuân năm tới và xuống khoảng 700 USD/tấn vào cuối năm sau",
-  "19:22 Kim loại 4446: Vale dự kiến sản lượng đồng đạt khoảng 1 triệu tấn vào năm 2040",
   "19:30 Vĩ mô 4447: MOFCOM: Các biện pháp của Mỹ đi ngược đồng thuận giữa lãnh đạo hai nước và làm gián đoạn chuỗi cung ứng toàn cầu",
   "19:32 Kim loại 4448: Hợp đồng tương lai vàng COMEX tăng hơn 1% trong phiên, lên 3.702,50 USD/oz",
   "19:32 Vĩ mô 4449: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm vượt 5%, tăng 7,5 điểm cơ bản trong ngày",
@@ -699,6 +699,8 @@
   "18:30 Năng lượng 4729: EU sẽ bãi bỏ mục tiêu lưu trữ khí đốt bắt buộc, chuyển sang cơ chế thị trường",
   "18:34 Năng lượng 4730: Iran cảnh báo sẽ trả đũa hạ tầng khu vực nếu nhà máy lọc dầu bị tấn công",
   "18:35 Nông sản 4731: Nguồn cung thịt bò toàn cầu sẽ giảm do sản lượng ở các nước xuất khẩu chủ chốt suy giảm",
-  "18:42 Nông sản 4732: Nga cho rằng đề xuất ngừng bắn trên Biển Đen của Ukraine không thể diễn ra sau vụ tấn công cầu Crimea"
+  "18:42 Nông sản 4732: Nga cho rằng đề xuất ngừng bắn trên Biển Đen của Ukraine không thể diễn ra sau vụ tấn công cầu Crimea",
+  "18:55 Nguyên liệu công nghiệp 4733: Nhập khẩu dầu cọ của Ấn Độ đạt mức cao nhất trong 15 tháng khi lượng mua dầu hướng dương giảm",
+  "18:58 Nguyên liệu công nghiệp 4734: Theo SGS, Malaysia xuất khẩu 941.864 tấn dầu cọ trong ngày 1-30/11/2026, giảm 13,01% so với 1.082.686 tấn cùng kỳ tháng trước"
  ]
 }
