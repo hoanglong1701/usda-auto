@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11939,
+  "SFI Thông tin FA": 11942,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1605
  },
@@ -492,12 +492,12 @@
   "3097fad25370",
   "47ca81079d43",
   "9df1888cda25",
-  "c692293250eb"
+  "c692293250eb",
+  "2446ed0cff27",
+  "9e1b2ce44c6a"
  ],
- "luot": "2026-12-02 18:30",
+ "luot": "2026-12-02 18:35",
  "bai": [
-  "19:06 Kim loại 4441: Vale dự kiến sản lượng quặng sắt cả năm đạt 335 triệu tấn",
-  "19:16 Nguyên liệu công nghiệp 4442: Giá cà phê giảm mạnh khiến nông dân Gia Lai lo lắng khi mùa thu hoạch đến gần",
   "19:17 Năng lượng 4443: Commerzbank dự kiến giá dầu sẽ giảm dần trong năm tới, xuống 75 USD/thùng vào giữa năm và 65 USD/thùng vào cuối năm",
   "19:20 Năng lượng 4444: Theo Commerzbank, kịch bản cơ sở giả định leo thang sẽ giảm dần, cho phép nguồn cung dầu bình thường hóa theo thời gian",
   "19:20 Năng lượng 4445: Commerzbank dự báo giá dầu diesel sẽ giảm xuống dưới 1.000 USD/tấn sớm nhất vào mùa xuân năm tới và xuống khoảng 700 USD/tấn vào cuối năm sau",
@@ -695,6 +695,8 @@
   "18:22 Vĩ mô 4725: Kocher (ECB): Số liệu CPI tháng 11 không làm thay đổi triển vọng",
   "18:25 Năng lượng 4726: Theo Bộ Tài chính Mỹ, kinh tế Iran chịu áp lực ngày càng lớn sau 100 ngày chiến dịch Economic Outcast",
   "18:26 Năng lượng 4727: Ủy ban châu Âu công bố chiến lược năng lượng nhiệt hạch đầu tiên của EU",
-  "18:28 Vĩ mô 4728: Gallardo (Carmignac): Ngân hàng trung ương châu Âu (ECB) đã xử lý lạm phát tốt trong bối cảnh hiện tại, khi bắt đầu thắt chặt sớm hơn và quyết liệt hơn"
+  "18:28 Vĩ mô 4728: Gallardo (Carmignac): Ngân hàng trung ương châu Âu (ECB) đã xử lý lạm phát tốt trong bối cảnh hiện tại, khi bắt đầu thắt chặt sớm hơn và quyết liệt hơn",
+  "18:30 Năng lượng 4729: EU sẽ bãi bỏ mục tiêu lưu trữ khí đốt bắt buộc, chuyển sang cơ chế thị trường",
+  "18:34 Năng lượng 4730: Iran cảnh báo sẽ trả đũa hạ tầng khu vực nếu nhà máy lọc dầu bị tấn công"
  ]
 }
