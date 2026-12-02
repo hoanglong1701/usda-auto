@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11937,
+  "SFI Thông tin FA": 11939,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1605
  },
@@ -490,12 +490,12 @@
   "5066100eb0e9",
   "b51d89d54079",
   "3097fad25370",
-  "47ca81079d43"
+  "47ca81079d43",
+  "9df1888cda25",
+  "c692293250eb"
  ],
- "luot": "2026-12-02 18:25",
+ "luot": "2026-12-02 18:30",
  "bai": [
-  "19:04 Vĩ mô 4439: Putin: Nợ công của Nga sẽ dưới 20% GDP vào cuối năm, thuộc nhóm thấp nhất thế giới",
-  "19:06 Vĩ mô 4440: Trái phiếu Đức tiếp tục giảm giá, lợi suất kỳ hạn 10 năm tăng 6 điểm cơ bản lên 3,31%",
   "19:06 Kim loại 4441: Vale dự kiến sản lượng quặng sắt cả năm đạt 335 triệu tấn",
   "19:16 Nguyên liệu công nghiệp 4442: Giá cà phê giảm mạnh khiến nông dân Gia Lai lo lắng khi mùa thu hoạch đến gần",
   "19:17 Năng lượng 4443: Commerzbank dự kiến giá dầu sẽ giảm dần trong năm tới, xuống 75 USD/thùng vào giữa năm và 65 USD/thùng vào cuối năm",
@@ -693,6 +693,8 @@
   "18:19 Nguyên liệu công nghiệp 4722: Giá bông ICE tăng lên mức cao nhất hơn hai tháng nhờ doanh số xuất khẩu của Mỹ mạnh",
   "18:20 Vĩ mô 4724: Dự trữ ngoại hối của Romania tăng lên 60,98 tỷ euro trong tháng 11, theo ngân hàng trung ương nước này",
   "18:22 Vĩ mô 4725: Kocher (ECB): Số liệu CPI tháng 11 không làm thay đổi triển vọng",
-  "18:25 Năng lượng 4726: Theo Bộ Tài chính Mỹ, kinh tế Iran chịu áp lực ngày càng lớn sau 100 ngày chiến dịch Economic Outcast"
+  "18:25 Năng lượng 4726: Theo Bộ Tài chính Mỹ, kinh tế Iran chịu áp lực ngày càng lớn sau 100 ngày chiến dịch Economic Outcast",
+  "18:26 Năng lượng 4727: Ủy ban châu Âu công bố chiến lược năng lượng nhiệt hạch đầu tiên của EU",
+  "18:28 Vĩ mô 4728: Gallardo (Carmignac): Ngân hàng trung ương châu Âu (ECB) đã xử lý lạm phát tốt trong bối cảnh hiện tại, khi bắt đầu thắt chặt sớm hơn và quyết liệt hơn"
  ]
 }
