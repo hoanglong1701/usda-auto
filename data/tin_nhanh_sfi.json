@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11981,
+  "SFI Thông tin FA": 11983,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1615
+  "SFI Thông tin Nông sản": 1616
  },
  "hash": [
   "42fcba482763",
@@ -531,12 +531,12 @@
   "ead0960c9f9b",
   "9d0811b9b4a7",
   "4059dee56ad6",
-  "19d9aa9b52d5"
+  "19d9aa9b52d5",
+  "64fcf166e4da",
+  "763bbb693c8f"
  ],
- "luot": "2026-12-02 20:40",
+ "luot": "2026-12-02 20:45",
  "bai": [
-  "21:39 Nông sản 4480: Giá lúa mì CPT Ukraine ngày 1/12/2026 EUR 0,152/kg, hơi giảm",
-  "21:42 Nông sản 4481: Số ca giòi ăn thịt (New World screwworm) ở Mỹ tăng gấp ba trong tháng 11",
   "21:44 Năng lượng 4482: Một văn bản khái niệm cho thấy các đồng minh phương Tây sẽ thảo luận về việc tăng cường lên tàu và khám xét các tàu chở dầu thuộc \"đội tàu bóng tối\" của Nga…",
   "21:45 Vĩ mô 4483: PMI Sản xuất Toàn cầu của §SP§ (bản cuối) tháng 11 ở Mỹ: 53,8 | Dự báo: - ; Kỳ trước: 54,5",
   "21:48 Vĩ mô 4484: IMF dự báo tăng trưởng GDP của Uzbekistan đạt 8% trong năm 2026 và 6,7% trong năm 2027",
@@ -734,6 +734,8 @@
   "20:26 Kim loại 4764: Giá palladium giao ngay tiếp tục tăng, nhích gần 5% lên 942,50 USD/ounce",
   "20:28 Vĩ mô 4765: Bộ trưởng Tài chính Nhật Bản dự kiến hội đàm trực tuyến với Bộ trưởng Tài chính Mỹ về đồng yen",
   "20:40 Nông sản 4766: Đậu tương giao dịch tăng ngay từ đầu phiên thứ Tư",
-  "20:40 Nguyên liệu công nghiệp 4767: Bông tăng nhẹ hơn trong phiên thứ Tư"
+  "20:40 Nguyên liệu công nghiệp 4767: Bông tăng nhẹ hơn trong phiên thứ Tư",
+  "20:42 Kim loại 4768: Giá thiếc LME tăng 4% trong phiên, lên 42.720 USD/tấn",
+  "20:43 Nguyên liệu công nghiệp 4769: Giá bông Brazil tăng 6,1% trong tháng 11 nhờ lập trường bán chắc tay của người bán"
  ]
 }
