@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11852,
+  "SFI Thông tin FA": 11853,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1597
  },
@@ -439,11 +439,11 @@
   "b316865d8a14",
   "5687b0b1d374",
   "fc2ae46f00cd",
-  "1b8abb7b9bbd"
+  "1b8abb7b9bbd",
+  "183ea99dc1ad"
  ],
- "luot": "2026-12-02 12:40",
+ "luot": "2026-12-02 12:45",
  "bai": [
-  "15:27 Năng lượng 4212: Các ngân hàng lớn hạ dự báo giá dầu quý 4 năm 26 - WSJ Survey",
   "15:28 Nông sản 4213: Giá lúa mạch FOB Odesa ngày 01/12/2026 ở mức 0,127 EUR/kg, tăng so với mức trước đó khi rủi ro Biển Đen và giá lúa mì hỗ trợ mạnh hơn",
   "15:28 Nông sản 4214: Giá gạo Việt Nam FOB ngày 01/12/2026 giữ ở mức 0,34 EUR/kg (loại trắng 5% tấm) khi hợp đồng gạo thô CBOT tăng nhẹ",
   "15:28 Nông sản 4215: Giá lúa mì Nga FOB Baltic ngày 01/12/2026 giảm so với tuần trước khi hơn 60% xuất khẩu chuyển sang các cảng Baltic, gây áp lực giá nhưng triển vọng ngắn hạn…",
@@ -642,6 +642,7 @@
   "12:12 Nguyên liệu công nghiệp 4671: Việc Nestlé đóng cửa nhà máy Cheongju làm méo mó số liệu xuất khẩu cà phê của Hàn Quốc: xuất khẩu cà phê hòa tan trong 9 tháng đầu năm giảm 44%",
   "12:24 Nông sản 4672: Lúa mì EU tăng giá theo đà phục hồi của Chicago và hy vọng từ Biển Đen suy yếu dần",
   "12:27 Vĩ mô 4673: Thủ tướng Lý Cường tổ chức đối thoại \"1+10\" với lãnh đạo các tổ chức kinh tế quốc tế lớn",
-  "12:30 Vĩ mô 4674: Lý Cường (Trung Quốc): Đóng góp của Trung Quốc cho tăng trưởng toàn cầu đang chuyển từ quy mô và khối lượng sang chất lượng và hiệu quả"
+  "12:30 Vĩ mô 4674: Lý Cường (Trung Quốc): Đóng góp của Trung Quốc cho tăng trưởng toàn cầu đang chuyển từ quy mô và khối lượng sang chất lượng và hiệu quả",
+  "12:41 Vĩ mô 4675: Nagahama: Chính phủ Nhật Bản có thể xem xét sửa đổi thỏa thuận chống giảm phát với BoJ"
  ]
 }
