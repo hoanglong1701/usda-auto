@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11942,
+  "SFI Thông tin FA": 11943,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1605
+  "SFI Thông tin Nông sản": 1606
  },
  "hash": [
   "42fcba482763",
@@ -494,11 +494,11 @@
   "9df1888cda25",
   "c692293250eb",
   "2446ed0cff27",
-  "9e1b2ce44c6a"
+  "9e1b2ce44c6a",
+  "7b3ca2f1b26c"
  ],
- "luot": "2026-12-02 18:35",
+ "luot": "2026-12-02 18:40",
  "bai": [
-  "19:17 Năng lượng 4443: Commerzbank dự kiến giá dầu sẽ giảm dần trong năm tới, xuống 75 USD/thùng vào giữa năm và 65 USD/thùng vào cuối năm",
   "19:20 Năng lượng 4444: Theo Commerzbank, kịch bản cơ sở giả định leo thang sẽ giảm dần, cho phép nguồn cung dầu bình thường hóa theo thời gian",
   "19:20 Năng lượng 4445: Commerzbank dự báo giá dầu diesel sẽ giảm xuống dưới 1.000 USD/tấn sớm nhất vào mùa xuân năm tới và xuống khoảng 700 USD/tấn vào cuối năm sau",
   "19:22 Kim loại 4446: Vale dự kiến sản lượng đồng đạt khoảng 1 triệu tấn vào năm 2040",
@@ -697,6 +697,7 @@
   "18:26 Năng lượng 4727: Ủy ban châu Âu công bố chiến lược năng lượng nhiệt hạch đầu tiên của EU",
   "18:28 Vĩ mô 4728: Gallardo (Carmignac): Ngân hàng trung ương châu Âu (ECB) đã xử lý lạm phát tốt trong bối cảnh hiện tại, khi bắt đầu thắt chặt sớm hơn và quyết liệt hơn",
   "18:30 Năng lượng 4729: EU sẽ bãi bỏ mục tiêu lưu trữ khí đốt bắt buộc, chuyển sang cơ chế thị trường",
-  "18:34 Năng lượng 4730: Iran cảnh báo sẽ trả đũa hạ tầng khu vực nếu nhà máy lọc dầu bị tấn công"
+  "18:34 Năng lượng 4730: Iran cảnh báo sẽ trả đũa hạ tầng khu vực nếu nhà máy lọc dầu bị tấn công",
+  "18:35 Nông sản 4731: Nguồn cung thịt bò toàn cầu sẽ giảm do sản lượng ở các nước xuất khẩu chủ chốt suy giảm"
  ]
 }
