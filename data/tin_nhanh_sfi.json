@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11843,
+  "SFI Thông tin FA": 11844,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1595
  },
@@ -432,11 +432,11 @@
   "8e480410b843",
   "13103a7fa5e4",
   "49caf56b90a0",
-  "e50e1707a230"
+  "e50e1707a230",
+  "fbe5d5e3462c"
  ],
- "luot": "2026-12-02 11:55",
+ "luot": "2026-12-02 12:00",
  "bai": [
-  "14:47 Vĩ mô 4205: Ngân hàng Trung ương Nga cho biết chưa thấy dấu hiệu nền kinh tế suy yếu quá mức",
   "14:49 Năng lượng 4206: Trung Quốc thúc đẩy nhà máy điện ảo tham gia thường xuyên, quy mô lớn vào thị trường điện",
   "14:52 Nguyên liệu công nghiệp 4207: Theo ISMA, Ấn Độ đã sản xuất 5,706 triệu tấn đường (57,06 lakh tấn) tính đến ngày 30/11/2026",
   "14:54 Vĩ mô 4208: Bình luận: Cú sốc dầu mỏ không làm chậm tăng trưởng năm 2026, khiến Fed rơi vào thế lúng túng",
@@ -635,6 +635,7 @@
   "11:18 Nông sản 4652: Chênh lệch giá đậu tương chuyển sang dương (premium) do Trung Quốc mua hàng, hoạt động nghiền đậu tương tại Mỹ tăng trở lại",
   "11:52 Vĩ mô 4665: Trump: một khi công ty của các nhà lãnh đạo này mở cửa, ngay sau khi cơ sở được thành lập, sẽ không có thuế quan đối với các sản phẩm sản xuất tại Mỹ",
   "11:52 Vĩ mô 4666: Nagahama: Chính phủ Nhật Bản có thể xem xét lại tuyên bố chung với BoJ cam kết chống giảm phát",
-  "11:53 Vĩ mô 4667: Trump: Sau khi các công ty nước ngoài này được xây dựng và đi vào hoạt động, sản phẩm họ sản xuất tại Mỹ sẽ ngay lập tức được miễn thuế quan, và thuế quan sẽ…"
+  "11:53 Vĩ mô 4667: Trump: Sau khi các công ty nước ngoài này được xây dựng và đi vào hoạt động, sản phẩm họ sản xuất tại Mỹ sẽ ngay lập tức được miễn thuế quan, và thuế quan sẽ…",
+  "11:57 Vĩ mô 4668: Trump: Thành tựu của Mỹ đều nhờ tôi, thuế quan thúc đẩy đầu tư kỷ lục"
  ]
 }
