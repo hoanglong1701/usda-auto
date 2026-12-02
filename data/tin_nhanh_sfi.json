@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12087,
+  "SFI Thông tin FA": 12088,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1634
  },
@@ -604,11 +604,11 @@
   "bfb9c66be3c4",
   "21564629ec32",
   "fbb347590399",
-  "e3508d76f16c"
+  "e3508d76f16c",
+  "2157ada3636b"
  ],
- "luot": "2026-12-03 06:25",
+ "luot": "2026-12-03 06:30",
  "bai": [
-  "06:04 Năng lượng 4559: Theo AAA, giá xăng trung bình toàn quốc tại Mỹ giảm xuống dưới 3,50 USD/gallon",
   "06:41 Kim loại 4560: Giá vàng giao ngay giảm dưới 3.600 USD/oz, giảm 0,20% trong phiên",
   "07:26 Vĩ mô 4561: Theo ước tính, PBOC có khả năng cố định tỷ giá trung tâm nhân dân tệ ở mức 6,6670 CNY/USD",
   "07:32 Vĩ mô 4562: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 2 năm tăng 5,5 điểm cơ bản lên 1,865%",
@@ -807,6 +807,7 @@
   "04:41 Vĩ mô 4848: Trump: Đang xem xét điều chỉnh lợi nhuận vốn theo lạm phát",
   "05:09 Nông sản 4849: Ấn Độ có thể tái áp dụng hạn chế xuất khẩu gạo tấm khi giá vượt 360 USD/tấn, theo IREF",
   "05:27 Nguyên liệu công nghiệp 4850: Amran: Tăng cường chế biến sâu nông sản dựa trên lượng xuất khẩu dầu cọ thô (CPO) mạnh",
-  "05:56 Nông sản 4851: Giá đậu tương kết phiên tăng nhưng thấp hơn đỉnh 7 tuần, nhờ nhu cầu từ Trung Quốc và giá dầu tăng"
+  "05:56 Nông sản 4851: Giá đậu tương kết phiên tăng nhưng thấp hơn đỉnh 7 tuần, nhờ nhu cầu từ Trung Quốc và giá dầu tăng",
+  "06:25 Năng lượng 4853: Giá điện Australia có thể tăng 20% đến năm 2036 nếu quá trình chuyển đổi năng lượng tái tạo bị đình trệ"
  ]
 }
