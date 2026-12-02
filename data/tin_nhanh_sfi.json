@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11910,
+  "SFI Thông tin FA": 11912,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1601
  },
@@ -470,11 +470,11 @@
   "63ccfb4af2ce",
   "c7738b2ba8bb",
   "9388f33dc6f9",
-  "2d7411cc9aac"
+  "2d7411cc9aac",
+  "534e5520119e"
  ],
- "luot": "2026-12-02 16:45",
+ "luot": "2026-12-02 16:50",
  "bai": [
-  "17:15 Vĩ mô 4413: Hiệp hội Công nghiệp Kim loại màu Trung Quốc ủng hộ đợt tham vấn của MOFCOM về CBAM của EU và đề xuất mở rộng",
   "17:16 Vĩ mô 4414: EU xử lý tranh chấp thuế rượu whisky giữa Anh và Ấn Độ trước thềm thỏa thuận thương mại EU-Ấn Độ",
   "17:17 Vĩ mô 4415: Lạm phát khu vực đồng euro tháng 11 giảm xuống 3,7%, nhiều khả năng không ngăn được ECB tăng lãi suất vào tháng 12",
   "17:33 Năng lượng 4416: Than Ấn Độ: Nguồn cung than tháng 11 cho ngành điện tăng 12% so với cùng kỳ năm ngoái",
@@ -673,6 +673,7 @@
   "16:12 Năng lượng 4702: Theo ước tính sơ bộ của Tổng công ty Dự trữ Chiến lược Sản phẩm Dầu mỏ Tây Ban Nha, nhu cầu nhiên liệu đường bộ giảm 2,8% so với cùng kỳ trong tháng 10 và giảm…",
   "16:16 Năng lượng 4703: Giá điện bán buôn Đức và Pháp tăng gấp đôi lên mức cao nhất bốn năm do sản lượng điện gió giảm mạnh",
   "16:30 Năng lượng 4704: Sản lượng xăng Nga tháng 11 giảm 24% so với tháng 10 xuống 2,5 triệu tấn do tấn công bằng UAV vào các nhà máy lọc dầu",
-  "16:36 Năng lượng 4705: Sản lượng xăng Nga tháng 11 giảm 24% so với tháng 10 do UAV Ukraine tấn công nhà máy lọc dầu"
+  "16:36 Năng lượng 4705: Sản lượng xăng Nga tháng 11 giảm 24% so với tháng 10 do UAV Ukraine tấn công nhà máy lọc dầu",
+  "16:45 Vĩ mô 4706: Nhà phân tích cho biết Đồng Euro có thể kéo dài đà giảm trong bối cảnh thiếu chất xúc tác tích cực"
  ]
 }
