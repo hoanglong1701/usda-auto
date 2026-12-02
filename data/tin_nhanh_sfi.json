@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11985,
+  "SFI Thông tin FA": 11986,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1616
+  "SFI Thông tin Nông sản": 1617
  },
  "hash": [
   "42fcba482763",
@@ -534,11 +534,11 @@
   "19d9aa9b52d5",
   "64fcf166e4da",
   "763bbb693c8f",
-  "e144c43cefcf"
+  "e144c43cefcf",
+  "94c6c961bae8"
  ],
- "luot": "2026-12-02 20:50",
+ "luot": "2026-12-02 20:55",
  "bai": [
-  "21:45 Vĩ mô 4483: PMI Sản xuất Toàn cầu của §SP§ (bản cuối) tháng 11 ở Mỹ: 53,8 | Dự báo: - ; Kỳ trước: 54,5",
   "21:48 Vĩ mô 4484: IMF dự báo tăng trưởng GDP của Uzbekistan đạt 8% trong năm 2026 và 6,7% trong năm 2027",
   "21:50 Nông sản 4485: Cạnh tranh trên thị trường lúa mì toàn cầu gia tăng khi vụ mới từ Australia và Argentina bắt đầu có sẵn",
   "21:55 Nông sản 4486: Theo Interfax, Nga cho biết đã tấn công một tàu hàng ở Biển Đen",
@@ -737,6 +737,7 @@
   "20:40 Nguyên liệu công nghiệp 4767: Bông tăng nhẹ hơn trong phiên thứ Tư",
   "20:42 Kim loại 4768: Giá thiếc LME tăng 4% trong phiên, lên 42.720 USD/tấn",
   "20:43 Nguyên liệu công nghiệp 4769: Giá bông Brazil tăng 6,1% trong tháng 11 nhờ lập trường bán chắc tay của người bán",
-  "20:47 Kim loại 4770: Giá bạc giao ngay tăng 4% trong phiên, lên 44,87 USD/ounce"
+  "20:47 Kim loại 4770: Giá bạc giao ngay tăng 4% trong phiên, lên 44,87 USD/ounce",
+  "20:55 Nông sản 4771: Sản lượng ngũ cốc của Nga đạt 144 triệu tấn trong năm 2026, theo một bộ trưởng Nga"
  ]
 }
