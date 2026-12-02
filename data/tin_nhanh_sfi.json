@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11813,
+  "SFI Thông tin FA": 11814,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1588
  },
@@ -406,11 +406,11 @@
   "f80ab2c0ce0c",
   "243fa4ea52da",
   "995acf086c26",
-  "393ee13bceb4"
+  "393ee13bceb4",
+  "e708053ae9bc"
  ],
- "luot": "2026-12-02 07:25",
+ "luot": "2026-12-02 07:30",
  "bai": [
-  "13:17 Năng lượng 4179: Hợp đồng tương lai dầu nhiên liệu lưu huỳnh thấp (LU) đang giao dịch sôi động nhất tại Trung Quốc tăng 4% trong phiên, lên 4.856 nhân dân tệ/tấn",
   "13:22 Năng lượng 4180: Xuất khẩu dầu của Ả Rập Xê Út vượt xa kỳ vọng, Bộ trưởng Năng lượng cho biết",
   "13:23 Nông sản 4181: Giá gạo Ấn Độ ngày 1/12/2026 0,77 EUR/kg FOB",
   "13:23 Nguyên liệu công nghiệp 4182: Giá đường Ấn Độ ngày 1/12/2026 0,56 EUR/kg FCA (hỗn hợp)",
@@ -609,6 +609,7 @@
   "05:48 Năng lượng 4557: Hạ viện Mỹ đủ phiếu thông qua dự luật lớn về cấp phép hạ tầng năng lượng",
   "05:57 Nông sản 4558: Giá đậu tương phục hồi trong phiên thứ Ba sau khi có thêm một giao dịch xuất khẩu mới",
   "06:04 Năng lượng 4559: Theo AAA, giá xăng trung bình toàn quốc tại Mỹ giảm xuống dưới 3,50 USD/gallon",
-  "06:41 Kim loại 4560: Giá vàng giao ngay giảm dưới 3.600 USD/oz, giảm 0,20% trong phiên"
+  "06:41 Kim loại 4560: Giá vàng giao ngay giảm dưới 3.600 USD/oz, giảm 0,20% trong phiên",
+  "07:26 Vĩ mô 4561: Theo ước tính, PBOC có khả năng cố định tỷ giá trung tâm nhân dân tệ ở mức 6,6670 CNY/USD"
  ]
 }
