@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12053,
+  "SFI Thông tin FA": 12056,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1626
  },
@@ -584,12 +584,12 @@
   "df507110ee98",
   "88e69c2e84f5",
   "0c09c3a06100",
-  "12d779c3de60"
+  "12d779c3de60",
+  "d0d6cfc293bc",
+  "c73e8dea5e3e"
  ],
- "luot": "2026-12-03 00:46",
+ "luot": "2026-12-03 00:48",
  "bai": [
-  "03:13 Năng lượng 4537: ABC News: Các quan chức Mỹ cho biết không có tàu nào gặp nạn tại eo biển Hormuz trong 24 giờ qua",
-  "03:25 Nông sản 4538: Giá đậu tương kỳ hạn tăng sau khi USDA xác nhận giao dịch bán cho Trung Quốc – Tổng hợp tin ngũ cốc hàng ngày",
   "03:42 Nông sản 4541: Các nhà trồng lúa mì cho rằng gói hỗ trợ nhiên liệu của USDA sẽ bù đắp ít hơn 5% thiệt hại dự kiến",
   "03:43 Kim loại 4542: Emirates Global Aluminium dự kiến khôi phục nhà máy lọc alumina Al-Taweelah về công suất vận hành đầy đủ trong quý I/2027, theo hãng thông tấn nhà nước UAE đưa…",
   "03:47 Vĩ mô 4543: Chỉ số đô la Mỹ tăng 0,32%",
@@ -787,6 +787,8 @@
   "00:37 Vĩ mô 4818: De Cos (ECB): Hiện chưa cần phản ứng quyết liệt từ ECB ở giai đoạn này",
   "00:38 Năng lượng 4819: Nhập khẩu dầu thô của Trung Quốc trong tháng 11 đã trở lại mức trước chiến tranh, theo số liệu",
   "00:43 Nông sản 4820: Giá lúa mì Euronext giảm sau khi chạm đỉnh sáu tuần do lo ngại về chiến sự",
-  "00:43 Nguyên liệu công nghiệp 4821: Lo ngại về nguồn cung dịu bớt gây áp lực lên giá đường"
+  "00:43 Nguyên liệu công nghiệp 4821: Lo ngại về nguồn cung dịu bớt gây áp lực lên giá đường",
+  "00:46 Vĩ mô 4822: Brunnermeier (ECB): Lạm phát là thách thức trước mắt nhất",
+  "00:47 Vĩ mô 4823: Brunnermeier (ECB): ECB cần thận trọng hơn khi nhìn nhận các cú sốc cung"
  ]
 }
