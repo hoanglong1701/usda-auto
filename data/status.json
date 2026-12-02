@@ -31,7 +31,7 @@
  ],
  "orgs": {
   "ok": true,
-  "at": "2026-12-01T17:29:51Z",
+  "at": "2026-12-02T22:49:56Z",
   "msg": "khong thay doi"
  },
  "wasde": {
@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-02T22:44:29Z",
-  "msg": "44 trang, lan 1 tb 1038 ms, lan 2 tb 1008 ms, 44/44 trang co cache"
+  "at": "2026-12-02T22:50:16Z",
+  "msg": "44 trang, lan 1 tb 1043 ms, lan 2 tb 907 ms, 44/44 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -207,7 +207,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-02T22:44:16Z",
+  "at": "2026-12-02T22:49:59Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
