@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11858,
+  "SFI Thông tin FA": 11859,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1597
+  "SFI Thông tin Nông sản": 1598
  },
  "hash": [
   "42fcba482763",
@@ -442,11 +442,11 @@
   "1b8abb7b9bbd",
   "183ea99dc1ad",
   "8e2ba677d1ce",
-  "3f91cd4aaa4c"
+  "3f91cd4aaa4c",
+  "06cc97dde627"
  ],
- "luot": "2026-12-02 13:20",
+ "luot": "2026-12-02 13:25",
  "bai": [
-  "15:28 Nông sản 4215: Giá lúa mì Nga FOB Baltic ngày 01/12/2026 giảm so với tuần trước khi hơn 60% xuất khẩu chuyển sang các cảng Baltic, gây áp lực giá nhưng triển vọng ngắn hạn…",
   "15:32 Nông sản 4216: Đàn lợn EU thu hẹp có thể làm nguồn cung thịt lợn thắt chặt hơn trong năm 2027",
   "15:40 Nguyên liệu công nghiệp 4217: Giá cao su thô châu Á ngày 01/12",
   "15:41 Kim loại 4319: Sàn giao dịch Tương lai Quảng Châu điều chỉnh các kho giao hàng chỉ định cho cacbonat liti",
@@ -645,6 +645,7 @@
   "12:30 Vĩ mô 4674: Lý Cường (Trung Quốc): Đóng góp của Trung Quốc cho tăng trưởng toàn cầu đang chuyển từ quy mô và khối lượng sang chất lượng và hiệu quả",
   "12:41 Vĩ mô 4675: Nagahama: Chính phủ Nhật Bản có thể xem xét sửa đổi thỏa thuận chống giảm phát với BoJ",
   "13:01 Vĩ mô 4676: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm tăng 6,5 điểm cơ bản lên 4,165%",
-  "13:10 Năng lượng 4677: Hợp đồng dầu nhiên liệu lưu huỳnh thấp (LU) kỳ hạn giao dịch sôi động nhất Trung Quốc tăng 6% trong phiên lên 5.060 nhân dân tệ/tấn"
+  "13:10 Năng lượng 4677: Hợp đồng dầu nhiên liệu lưu huỳnh thấp (LU) kỳ hạn giao dịch sôi động nhất Trung Quốc tăng 6% trong phiên lên 5.060 nhân dân tệ/tấn",
+  "13:25 Nguyên liệu công nghiệp 4678: Giá dầu cọ tăng nhờ tâm lý tích cực từ nhu cầu mua của Trung Quốc và Ấn Độ"
  ]
 }
