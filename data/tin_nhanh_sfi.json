@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12020,
+  "SFI Thông tin FA": 12024,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1621
+  "SFI Thông tin Nông sản": 1622
  },
  "hash": [
   "42fcba482763",
@@ -562,15 +562,15 @@
   "31dce8c2624d",
   "c68079d8dc94",
   "3a307427c97b",
-  "e4e2d4bad767"
+  "e4e2d4bad767",
+  "befb760c7205",
+  "6e4a06b1bb31",
+  "5e954a782c51",
+  "1fba47985cd2",
+  "b585bb41e413"
  ],
- "luot": "2026-12-02 22:30",
+ "luot": "2026-12-02 22:35",
  "bai": [
-  "23:27 Năng lượng 4511: Exxon tìm cách mở rộng tại Iraq với mỏ dầu công suất 1 triệu thùng/ngày",
-  "23:31 Năng lượng 4512: Giá dầu Brent vượt 95 USD/thùng, tăng 4,86% trong phiên",
-  "23:34 Năng lượng 4513: Dầu WTI vượt 87 USD/thùng, tăng 5,46% trong phiên",
-  "23:47 Vĩ mô 4514: USD/JPY tăng hơn 0,50% trong phiên, lên 160.41",
-  "00:12 Nguyên liệu công nghiệp 4515: Giá cà phê chịu áp lực giảm khi có dấu hiệu nguồn cung dồi dào",
   "00:25 Vĩ mô 4517: Yên giảm xuống mức thấp nhất kể từ cuối tháng 7, làm dấy lại lo ngại can thiệp",
   "00:30 Nguyên liệu công nghiệp 4518: Giá ca cao phục hồi do điều kiện khô hạn tại Bờ Biển Ngà",
   "00:40 Nguyên liệu công nghiệp 4519: Giá đường và cà phê giảm, ca cao nhích tăng",
@@ -765,6 +765,11 @@
   "22:30 Năng lượng 4796: Theo EIA, sản lượng xăng Mỹ trong tuần kết thúc 27/11 giảm 34.000 thùng/ngày (kỳ trước: tăng 258.000 thùng/ngày)",
   "22:30 Năng lượng 4797: Theo EIA, sản lượng nhiên liệu chưng cất Mỹ trong tuần kết thúc 27/11 tăng 308.000 thùng/ngày (kỳ trước: giảm 12.000 thùng/ngày)",
   "22:30 Năng lượng 4798: Theo EIA, tồn kho xăng pha chế lại (RBOB) Mỹ trong tuần kết thúc 27/11 giảm 11.000 thùng, sau khi tăng 3.000 thùng tuần trước đó",
-  "22:30 Năng lượng 4799: Theo EIA, tồn kho xăng Mỹ trong tuần kết thúc 27/11 tăng 1,138 triệu thùng (dự báo: tăng 2,223 triệu thùng; kỳ trước: tăng 1,733 triệu thùng)"
+  "22:30 Năng lượng 4799: Theo EIA, tồn kho xăng Mỹ trong tuần kết thúc 27/11 tăng 1,138 triệu thùng (dự báo: tăng 2,223 triệu thùng; kỳ trước: tăng 1,733 triệu thùng)",
+  "22:30 Năng lượng 4800: Số liệu EIA tuần kết thúc 27/11 ở Mỹ: Nhập khẩu dầu thô của EIA: -0,999M | trước 1,893M",
+  "22:31 Nông sản 4801: USGBC: Vụ thu hoạch ngô của Mỹ là vụ lớn thứ hai trong lịch sử",
+  "22:31 Năng lượng 4802: Theo EIA, nhu cầu dầu thô ngầm định của Mỹ trong tuần kết thúc 27/11 đạt 19,322 triệu thùng/ngày (kỳ trước: 20,157 triệu thùng/ngày)",
+  "22:31 Năng lượng 4803: Theo EIA, nhu cầu xăng ngầm định của Mỹ trong tuần kết thúc 27/11 đạt 9,5719 triệu thùng/ngày (kỳ trước: 9,628 triệu thùng/ngày)",
+  "22:31 Năng lượng 4804: Theo EIA, tỷ lệ vận hành công suất của các nhà máy lọc dầu Mỹ trong tuần kết thúc 27/11 đạt 97,8%, cao hơn dự báo 97,3% và kỳ trước 97,5%"
  ]
 }
