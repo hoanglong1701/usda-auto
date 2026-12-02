@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12061,
+  "SFI Thông tin FA": 12062,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1627
  },
@@ -589,11 +589,11 @@
   "c73e8dea5e3e",
   "179d4d3e5f83",
   "0173afe536e7",
-  "bb355038f387"
+  "bb355038f387",
+  "2c0071f00228"
  ],
- "luot": "2026-12-03 01:25",
+ "luot": "2026-12-03 01:30",
  "bai": [
-  "03:54 Nguyên liệu công nghiệp 4544: Giá đường tăng khi Brazil cắt giảm dự báo nghiền mía",
   "04:06 Kim loại 4545: Emirates Global Aluminium dự kiến nhà máy lọc alumina Taweelah trở lại công suất đầy đủ trong quý I/2027",
   "04:16 Năng lượng 4546: Trump: Mỹ ủng hộ nỗ lực của Thủ tướng Iraq Ali al-Zaidi trong việc khẳng định quyền lực nhà nước trên toàn quốc, kiềm chế buôn lậu dầu mỏ và tham nhũng, đồng…",
   "04:18 Nông sản 4547: Sản lượng thu hoạch ngô ở vùng Western Visayas (Philippines) giảm 3,4%",
@@ -792,6 +792,7 @@
   "00:47 Vĩ mô 4823: Brunnermeier (ECB): ECB cần thận trọng hơn khi nhìn nhận các cú sốc cung",
   "01:05 Vĩ mô 4828: Boone (ECB): Thách thức trung tâm của ECB là ổn định lạm phát ở mức 2%",
   "01:18 Nông sản 4829: Ủy ban Thương mại Liên bang Mỹ (FTC) kết luận ngành ethanol cạnh tranh ở cấp quốc gia nhưng thị trường ngô địa phương chưa được xem xét",
-  "01:23 Năng lượng 4830: Iran cho biết có thể thực hiện mọi biện pháp cần thiết đáp trả phong tỏa hải quân và trừng phạt của Mỹ"
+  "01:23 Năng lượng 4830: Iran cho biết có thể thực hiện mọi biện pháp cần thiết đáp trả phong tỏa hải quân và trừng phạt của Mỹ",
+  "01:30 Kim loại 4833: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,43% lên 782,5 nhân dân tệ/gram khi đóng cửa phiên tối thứ Tư ngày 2/12"
  ]
 }
