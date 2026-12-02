@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11897,
+  "SFI Thông tin FA": 11900,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1601
  },
@@ -465,11 +465,11 @@
   "c12a02679a82",
   "1b39fb0e943f",
   "588b1e515850",
-  "fb50b7892b78"
+  "fb50b7892b78",
+  "e8842cfa9203"
  ],
- "luot": "2026-12-02 16:00",
+ "luot": "2026-12-02 16:05",
  "bai": [
-  "17:01 Vĩ mô 4408: Lạm phát CPI tháng 12 ở Eurozone: CPI hàng năm Flash (YoY) (sơ bộ): 3,7% | dự báo 3,8% | trước 4,0%",
   "17:02 Nguyên liệu công nghiệp 4409: Ấn Độ tăng sản lượng đường 41% kể từ đầu vụ",
   "17:02 Nông sản 4410: Brazil tăng nhập khẩu đậu tương khi cạnh tranh nguyên liệu thô ngày càng gay gắt",
   "17:02 Nông sản 4411: Argentina thu hoạch 171 triệu tấn ngũ cốc và hạt có dầu",
@@ -668,6 +668,7 @@
   "15:39 Vĩ mô 4697: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm tăng lên 4,970%, mức cao nhất trong hai tuần",
   "15:41 Vĩ mô 4698: Lợi suất trái phiếu chính phủ Anh kỳ hạn 10 năm tăng lên 5,279%, mức cao nhất trong hai tuần",
   "15:50 Vĩ mô 4699: USD/JPY tăng lên 161, tăng 0,14% trong ngày",
-  "15:58 Vĩ mô 4700: Pesole (ING): Lạm phát khu vực euro hạ nhiệt có thể cản đà phục hồi của đồng euro"
+  "15:58 Vĩ mô 4700: Pesole (ING): Lạm phát khu vực euro hạ nhiệt có thể cản đà phục hồi của đồng euro",
+  "16:02 Kim loại 4701: Theo LME, tồn kho nhôm giảm 975 tấn; tồn kho đồng tăng 100 tấn, kẽm tăng 175 tấn, thiếc tăng 10 tấn và niken tăng 1.122 tấn; tồn kho chì giảm 1.500 tấn"
  ]
 }
