@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11949,
+  "SFI Thông tin FA": 11950,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1608
+  "SFI Thông tin Nông sản": 1609
  },
  "hash": [
   "42fcba482763",
@@ -499,11 +499,11 @@
   "4768e36d5be3",
   "0896695f799c",
   "9917b40078f2",
-  "d89c3bb71c78"
+  "d89c3bb71c78",
+  "58cc82f9365f"
  ],
- "luot": "2026-12-02 19:05",
+ "luot": "2026-12-02 19:10",
  "bai": [
-  "19:32 Kim loại 4448: Hợp đồng tương lai vàng COMEX tăng hơn 1% trong phiên, lên 3.702,50 USD/oz",
   "19:32 Vĩ mô 4449: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm vượt 5%, tăng 7,5 điểm cơ bản trong ngày",
   "19:49 Năng lượng 4450: Theo các nguồn tin, sản lượng dầu thô và condensate của Kazakhstan trong tháng 11 giảm 1% so với tháng 10, xuống 2,071 triệu thùng/ngày, do gián đoạn xuất khẩu…",
   "19:57 Nông sản 4451: Nghiền đậu tương kỷ lục và nhu cầu nhiên liệu sinh học yếu đè nặng lên giá dầu đậu tương Mỹ",
@@ -702,6 +702,7 @@
   "18:42 Nông sản 4732: Nga cho rằng đề xuất ngừng bắn trên Biển Đen của Ukraine không thể diễn ra sau vụ tấn công cầu Crimea",
   "18:55 Nguyên liệu công nghiệp 4733: Nhập khẩu dầu cọ của Ấn Độ đạt mức cao nhất trong 15 tháng khi lượng mua dầu hướng dương giảm",
   "18:58 Nguyên liệu công nghiệp 4734: Theo SGS, Malaysia xuất khẩu 941.864 tấn dầu cọ trong ngày 1-30/11/2026, giảm 13,01% so với 1.082.686 tấn cùng kỳ tháng trước",
-  "19:01 Kim loại 4735: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải giảm 0,27% xuống 773,49 nhân dân tệ/gram trong phiên chiều tối thứ Tư ngày 2/12, trong khi bạc T+D tăng 2,19% lên…"
+  "19:01 Kim loại 4735: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải giảm 0,27% xuống 773,49 nhân dân tệ/gram trong phiên chiều tối thứ Tư ngày 2/12, trong khi bạc T+D tăng 2,19% lên…",
+  "19:07 Nguyên liệu công nghiệp 4736: Giá dầu cọ rẻ hơn đẩy nhập khẩu của Ấn Độ lên mức cao nhất kể từ tháng 8/2025"
  ]
 }
