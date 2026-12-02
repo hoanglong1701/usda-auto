@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12088,
+  "SFI Thông tin FA": 12089,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1634
  },
@@ -605,11 +605,11 @@
   "21564629ec32",
   "fbb347590399",
   "e3508d76f16c",
-  "2157ada3636b"
+  "2157ada3636b",
+  "c3f78acdb118"
  ],
- "luot": "2026-12-03 06:35",
+ "luot": "2026-12-03 06:40",
  "bai": [
-  "06:41 Kim loại 4560: Giá vàng giao ngay giảm dưới 3.600 USD/oz, giảm 0,20% trong phiên",
   "07:26 Vĩ mô 4561: Theo ước tính, PBOC có khả năng cố định tỷ giá trung tâm nhân dân tệ ở mức 6,6670 CNY/USD",
   "07:32 Vĩ mô 4562: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 2 năm tăng 5,5 điểm cơ bản lên 1,865%",
   "07:41 Vĩ mô 4563: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 20 năm tăng 6,0 điểm cơ bản lên 3,630%, trong khi lợi suất kỳ hạn 30 năm tăng 5,0 điểm cơ bản lên 3,925%",
@@ -808,6 +808,7 @@
   "05:09 Nông sản 4849: Ấn Độ có thể tái áp dụng hạn chế xuất khẩu gạo tấm khi giá vượt 360 USD/tấn, theo IREF",
   "05:27 Nguyên liệu công nghiệp 4850: Amran: Tăng cường chế biến sâu nông sản dựa trên lượng xuất khẩu dầu cọ thô (CPO) mạnh",
   "05:56 Nông sản 4851: Giá đậu tương kết phiên tăng nhưng thấp hơn đỉnh 7 tuần, nhờ nhu cầu từ Trung Quốc và giá dầu tăng",
-  "06:25 Năng lượng 4853: Giá điện Australia có thể tăng 20% đến năm 2036 nếu quá trình chuyển đổi năng lượng tái tạo bị đình trệ"
+  "06:25 Năng lượng 4853: Giá điện Australia có thể tăng 20% đến năm 2036 nếu quá trình chuyển đổi năng lượng tái tạo bị đình trệ",
+  "06:36 Vĩ mô 4854: Greer: Hội nghị thượng đỉnh G20 mở ra cơ hội cho thỏa thuận thương mại giữa Mỹ, Canada và Mexico"
  ]
 }
