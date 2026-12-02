@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11865,
+  "SFI Thông tin FA": 11869,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1598
  },
@@ -449,11 +449,11 @@
   "117012db4c1b",
   "2b83b9af7c0c",
   "4d16e0ac8d31",
-  "677dee1b5454"
+  "677dee1b5454",
+  "388d301ca589"
  ],
- "luot": "2026-12-02 13:50",
+ "luot": "2026-12-02 13:55",
  "bai": [
-  "15:51 Vĩ mô 4355: Theo nguồn tin, Chủ tịch ECB Lagarde dự kiến được bổ nhiệm làm chủ tịch Diễn đàn Kinh tế Thế giới (WEF) sau khi quy định của tổ chức này được sửa đổi tại cuộc…",
   "15:55 Vĩ mô 4356: PMI sản xuất (bản cuối) tháng 11 ở Đức: 55,1 | Dự báo: 55,0 ; Kỳ trước: 55,0",
   "15:56 Vĩ mô 4357: Lagarde được cho là sắp được bổ nhiệm làm chủ tịch Diễn đàn Kinh tế Thế giới",
   "15:57 Vĩ mô 4358: Theo §SP§ Global, sản lượng sản xuất của Đức tăng trong tháng 11 với tốc độ nhanh nhất kể từ tháng 8/2021, trong khi lạm phát giá đầu vào giảm nhẹ so với mức…",
@@ -652,6 +652,7 @@
   "13:42 Vĩ mô 4681: Xác suất lãi suất Fed: thị trường định giá các khả năng thay đổi lãi suất điều hành của Cục Dự trữ Liên bang Mỹ (Fed) trong các cuộc họp sắp tới",
   "13:42 Vĩ mô 4682: Xác suất lãi suất ECB: thị trường định giá các khả năng thay đổi lãi suất điều hành của Ngân hàng Trung ương châu Âu (ECB) trong các cuộc họp sắp tới",
   "13:44 Kim loại 4683: Hợp đồng tương lai có khối lượng giao dịch lớn nhất tại Thượng Hải tăng 4% trong phiên, lên 323.560 nhân dân tệ/tấn",
-  "13:46 Năng lượng 4684: Hải quân IRGC: hai tàu chở dầu trúng thủy lôi đêm qua"
+  "13:46 Năng lượng 4684: Hải quân IRGC: hai tàu chở dầu trúng thủy lôi đêm qua",
+  "13:51 Năng lượng 4685: Vệ binh Cách mạng Iran: Việc một tàu chở dầu lại trúng thủy lôi một lần nữa cho thấy rủi ro khi đi qua tuyến đường thủy chiến lược này bằng các tuyến không…"
  ]
 }
