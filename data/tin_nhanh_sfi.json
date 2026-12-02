@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11850,
+  "SFI Thông tin FA": 11851,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1597
  },
@@ -437,11 +437,11 @@
   "6853c17dbd00",
   "552e44c048a3",
   "b316865d8a14",
-  "5687b0b1d374"
+  "5687b0b1d374",
+  "fc2ae46f00cd"
  ],
- "luot": "2026-12-02 12:25",
+ "luot": "2026-12-02 12:30",
  "bai": [
-  "15:07 Năng lượng 4210: INPEX và Abu Dhabi National Oil Co. (ADNOC) đã đồng ý mở rộng khối lượng dầu thô được mua/nhận (offtake)",
   "15:16 Nguyên liệu công nghiệp 4211: Giá đường củ cải châu Âu (EU) ngày 01/12/2026 0,58 EUR/kg FCA",
   "15:27 Năng lượng 4212: Các ngân hàng lớn hạ dự báo giá dầu quý 4 năm 26 - WSJ Survey",
   "15:28 Nông sản 4213: Giá lúa mạch FOB Odesa ngày 01/12/2026 ở mức 0,127 EUR/kg, tăng so với mức trước đó khi rủi ro Biển Đen và giá lúa mì hỗ trợ mạnh hơn",
@@ -640,6 +640,7 @@
   "12:03 Nông sản 4669: Bộ Quốc phòng Nga cho biết đã tấn công một tàu chở vật tư quân sự của Ukraine ở Biển Đen",
   "12:04 Năng lượng 4670: Bộ Quốc phòng Nga cho biết đã tấn công một trung tâm phân phối khí đốt tại tỉnh Poltava, Ukraine",
   "12:12 Nguyên liệu công nghiệp 4671: Việc Nestlé đóng cửa nhà máy Cheongju làm méo mó số liệu xuất khẩu cà phê của Hàn Quốc: xuất khẩu cà phê hòa tan trong 9 tháng đầu năm giảm 44%",
-  "12:24 Nông sản 4672: Lúa mì EU tăng giá theo đà phục hồi của Chicago và hy vọng từ Biển Đen suy yếu dần"
+  "12:24 Nông sản 4672: Lúa mì EU tăng giá theo đà phục hồi của Chicago và hy vọng từ Biển Đen suy yếu dần",
+  "12:27 Vĩ mô 4673: Thủ tướng Lý Cường tổ chức đối thoại \"1+10\" với lãnh đạo các tổ chức kinh tế quốc tế lớn"
  ]
 }
