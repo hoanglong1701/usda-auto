@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11890,
+  "SFI Thông tin FA": 11891,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1601
  },
@@ -461,11 +461,11 @@
   "fe2584085b6e",
   "d1a05f03fab7",
   "f3bae16f54d7",
-  "471092623f02"
+  "471092623f02",
+  "c12a02679a82"
  ],
- "luot": "2026-12-02 15:35",
+ "luot": "2026-12-02 15:40",
  "bai": [
-  "16:30 Vĩ mô 4391: Chỉ số PMI sản xuất (bản cuối) tháng 11 ở Anh: 53,0 | Dự báo: 52,7 ; Kỳ trước: 52,7",
   "16:33 Nông sản 4399: Nga lên kế hoạch xuất khẩu 600 nghìn tấn ngũ cốc qua tuyến Bắc Cực trong bối cảnh Biển Đen bị hạn chế",
   "16:43 Vĩ mô 4405: Theo Refinitiv, các quan chức EU đã bày tỏ lo ngại với Bộ trưởng Thương mại Ấn Độ Piyush Goyal và yêu cầu đảm bảo về cách hải quan Ấn Độ sẽ xử lý hàng hóa",
   "17:00 Vĩ mô 4407: Lạm phát CPI tháng 11 ở Eurozone: Flash CPI lõi (YoY) (sơ bộ): 2,1% | dự báo 2,3% | trước 2,2%",
@@ -664,6 +664,7 @@
   "14:36 Nông sản 4693: Xuất khẩu lúa mì mềm của EU niên vụ 2026/27 tính đến ngày 29/11 tăng 6%",
   "15:01 Vĩ mô 4694: Trung Quốc sẽ tăng cường thực thi luật chống độc quyền trong các lĩnh vực trọng điểm",
   "15:13 Nguyên liệu công nghiệp 4695: Giá dầu cọ BMD giao dịch kỳ hạn tăng hơn 4% trong phiên, lên 4.411 ringgit/tấn",
-  "15:18 Vĩ mô 4696: Theo HSBC, thị trường đang đánh giá lại mức lãi suất dài hạn của Mỹ"
+  "15:18 Vĩ mô 4696: Theo HSBC, thị trường đang đánh giá lại mức lãi suất dài hạn của Mỹ",
+  "15:39 Vĩ mô 4697: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm tăng lên 4,970%, mức cao nhất trong hai tuần"
  ]
 }
