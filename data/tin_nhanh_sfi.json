@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11875,
+  "SFI Thông tin FA": 11876,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1599
  },
@@ -454,11 +454,11 @@
   "04bd7beab122",
   "ec3cea7e6752",
   "4e8ca9585437",
-  "9c1667a2dafa"
+  "9c1667a2dafa",
+  "f9d4e7cc65db"
  ],
- "luot": "2026-12-02 14:15",
+ "luot": "2026-12-02 14:20",
  "bai": [
-  "16:00 Vĩ mô 4360: Chỉ số PMI sản xuất (bản cuối) tháng 11 ở Eurozone: 53,0 | Dự báo: 52,9 ; Kỳ trước: 52,9",
   "16:01 Kim loại 4361: Theo LME, tồn kho nhôm giảm 2.000 tấn, đồng tăng 6.100 tấn, kẽm không đổi, thiếc giảm 160 tấn, chì giảm 4.625 tấn và niken tăng 1.530 tấn",
   "16:14 Nông sản 4362: Mỹ thúc đẩy sử dụng ethanol từ ngô làm nhiên liệu hàng hải",
   "16:14 Năng lượng 4363: Romania củng cố vị thế trên thị trường hạt hướng dương và dầu hướng dương khu vực",
@@ -657,6 +657,7 @@
   "13:58 Năng lượng 4686: Vệ binh Cách mạng Iran (IRGC): Hải quân có hệ thống giám sát thông minh, mạng lưới tình báo toàn diện và kiểm soát hoạt động hoàn toàn tại eo biển Hormuz, từ…",
   "14:00 Vĩ mô 4687: Giá hợp đồng tương lai hàng hóa nội địa Trung Quốc đa số tăng vào giữa phiên",
   "14:11 Vĩ mô 4688: Yên Nhật giảm xuống dưới 160, gây sức ép buộc BOJ phát tín hiệu tăng lãi suất mạnh hơn",
-  "14:13 Năng lượng 4689: Điện than của Nhật Bản sắp vượt điện khí; nhập khẩu LNG giảm hơn 5%"
+  "14:13 Năng lượng 4689: Điện than của Nhật Bản sắp vượt điện khí; nhập khẩu LNG giảm hơn 5%",
+  "14:15 Năng lượng 4690: Equinor ước tính phát hiện mỏ Rav Beta chứa từ 19 triệu đến 44 triệu thùng dầu quy đổi"
  ]
 }
