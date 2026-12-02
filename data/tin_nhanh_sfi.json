@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12006,
+  "SFI Thông tin FA": 12011,
   "SFI - Báo cáo hàng hóa": 367,
   "SFI Thông tin Nông sản": 1620
  },
@@ -548,14 +548,14 @@
   "23b4911bb661",
   "870eeeb17334",
   "4b596526b4b1",
-  "bf94b56d9bee"
+  "bf94b56d9bee",
+  "3ad81c359ef3",
+  "22aee65db1e4",
+  "e30d77879258",
+  "407966469051"
  ],
- "luot": "2026-12-02 22:00",
+ "luot": "2026-12-02 22:05",
  "bai": [
-  "22:23 Năng lượng 4497: Bộ Năng lượng Mỹ (DOE) phê duyệt tăng 15,45% khối lượng xuất khẩu LNG từ cơ sở Texas của Cheniere Energy",
-  "22:28 Năng lượng 4498: California kiện đơn vị của Berkshire, cáo buộc thao túng giá xăng",
-  "22:33 Nông sản 4499: Brazil giảm xuất khẩu ngô do ngành ethanol sinh học mở rộng nhanh chóng",
-  "22:33 Nông sản 4500: Xuất khẩu lúa mì mềm vụ 2026/27 của EU đạt 11,98 triệu tấn tính đến ngày 29/11",
   "22:37 Vĩ mô 4501: Lợi suất trái phiếu chính phủ Pháp kỳ hạn 10 năm tăng 11 điểm cơ bản lên 4,75%, đà tăng trong ngày lớn nhất kể từ giữa tháng 10",
   "22:41 Kim loại 4502: Vale dự kiến nhu cầu quặng sắt đường biển sẽ giảm xuống 1,58 tỷ tấn vào năm 2030",
   "22:44 Vĩ mô 4503: Apollo Global Management: Fed sẽ mắc \"sai lầm lớn\" nếu tăng lãi suất vào tháng 12",
@@ -751,6 +751,10 @@
   "21:31 Nông sản 4782: Bộ trưởng Nga cho biết nga muốn duy trì vị trí dẫn đầu về xuất khẩu lúa mì",
   "21:52 Kim loại 4783: Hợp đồng bạc tương lai Thượng Hải được giao dịch nhiều nhất tăng 4% trong phiên, lên 10.645 nhân dân tệ/kg",
   "21:54 Năng lượng 4784: Tây Ban Nha: quy định về trung tâm dữ liệu có thể khiến 67 tỷ euro đầu tư gặp rủi ro",
-  "21:56 Kim loại 4785: Nga khởi động giai đoạn một dự án kim loại nhóm bạch kim tại Bắc Cực"
+  "21:56 Kim loại 4785: Nga khởi động giai đoạn một dự án kim loại nhóm bạch kim tại Bắc Cực",
+  "22:02 Vĩ mô 4786: Lane (ECB): Lợi suất dài hạn đã tăng đáng kể",
+  "22:02 Vĩ mô 4787: Lane (ECB): Lợi suất dài hạn đã tăng mạnh",
+  "22:04 Vĩ mô 4788: Lane (ECB): Phần lớn mức tăng lãi suất dường như phản ánh sự gia tăng của phần bù rủi ro thực",
+  "22:04 Vĩ mô 4789: Lane (ECB): Lợi suất dài hạn tăng cao sẽ làm giảm nhu cầu và hạ nhiệt lạm phát"
  ]
 }
