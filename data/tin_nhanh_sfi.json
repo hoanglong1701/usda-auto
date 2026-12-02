@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11953,
+  "SFI Thông tin FA": 11957,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1611
  },
@@ -505,15 +505,15 @@
   "9e85d7c9dfb7",
   "e45a44c9c8b9",
   "2d597f0694d5",
-  "07d0691918ea"
+  "07d0691918ea",
+  "ad14c2cd0b1d",
+  "194cf359d546",
+  "4304f462e0fd",
+  "75d22a42345b",
+  "8fa1abde3848"
  ],
- "luot": "2026-12-02 19:20",
+ "luot": "2026-12-02 19:25",
  "bai": [
-  "20:00 Năng lượng 4454: CEO Dangote refinery cho biết xe hybrid đang thúc đẩy nhu cầu xăng mạnh hơn, đây là xu hướng đáng theo dõi",
-  "20:00 Vĩ mô 4455: Hợp đồng tương lai Trung Quốc đồng loạt tăng khi bắt đầu phiên giao dịch đêm",
-  "20:01 Năng lượng 4456: Các hợp đồng tương lai liên quan đến dầu thô của Trung Quốc đồng loạt tăng trong phiên",
-  "20:01 Vĩ mô 4457: Breeden (Phó Thống đốc BoE): Vẫn còn lý lẽ cho việc tiếp tục tăng lãi suất cơ bản, nhưng quyết định tăng lãi suất vẫn chưa được ngã ngũ",
-  "20:03 Vĩ mô 4458: Breeden (Phó Thống đốc BoE): Chưa thấy dấu hiệu của hiệu ứng vòng hai",
   "20:06 Vĩ mô 4459: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm tăng 5,6 điểm cơ bản lên 4,791%, cao nhất kể từ ngày 20/11",
   "20:08 Năng lượng 4460: Dangote: Triển vọng công suất vận hành cao tại các nhà máy lọc dầu toàn cầu sẽ duy trì đến năm 2028",
   "20:21 Năng lượng 4461: Theo Tasnim, theo các báo cáo, một tàu chở dầu đã bị nhắm mục tiêu tại eo biển Hormuz",
@@ -708,6 +708,11 @@
   "19:13 Nguyên liệu công nghiệp 4738: Chuyến dừng chân ngoài kế hoạch biến khách du lịch nước ngoài thành người hái cà phê tại Tây Nguyên, Việt Nam",
   "19:13 Nguyên liệu công nghiệp 4739: Phiên bán đấu giá cà phê Sàn Nairobi lần thứ 9: nguồn cung tăng, giá giảm nhẹ",
   "19:18 Vĩ mô 4740: Citigroup dự báo Fed sẽ tăng lãi suất 25 điểm cơ bản vào tháng 1/2027, điều chỉnh so với dự báo trước đó là không tăng lãi suất trong năm đó",
-  "19:19 Nông sản 4741: Vụ ngô Mỹ năm 2026 đạt sản lượng lớn thứ hai trong lịch sử, hàm lượng protein tăng"
+  "19:19 Nông sản 4741: Vụ ngô Mỹ năm 2026 đạt sản lượng lớn thứ hai trong lịch sử, hàm lượng protein tăng",
+  "19:22 Kim loại 4742: Giá vàng kỳ hạn New York tăng 1% trong phiên giao dịch, lên 3.664 USD/ounce",
+  "19:22 Vĩ mô 4743: Khảo sát Reuters: cả 93 nhà kinh tế dự báo Fed sẽ nâng lãi suất quỹ liên bang lên 4%-4,25% vào ngày 9/12",
+  "19:22 Vĩ mô 4744: Khảo sát Reuters: 44 trong số 55 nhà kinh tế cho biết rủi ro đối với triển vọng lãi suất cuối cùng của lãi suất quỹ liên bang nghiêng về mức đỉnh cao hơn dự…",
+  "19:23 Vĩ mô 4745: Khảo sát: 52 trong số 93 nhà kinh tế cho biết lãi suất quỹ liên bang của Fed sẽ đạt đỉnh 4,25%-4,50% trong chu kỳ tăng lãi suất hiện tại (so với 4%-4,25% trong…",
+  "19:24 Vĩ mô 4746: CPCA ước tính doanh số bán sỉ xe năng lượng mới của Trung Quốc tháng 11/2026 đạt 1,85 triệu xe, tăng 8% so với cùng kỳ"
  ]
 }
