@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12070,
+  "SFI Thông tin FA": 12073,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1630
  },
@@ -597,7 +597,7 @@
   "08f6a49a4844",
   "abfc33d7f5a7"
  ],
- "luot": "2026-12-03 02:35",
+ "luot": "2026-12-03 02:40",
  "bai": [
   "04:38 Năng lượng 4550: Theo API, tồn kho xăng Mỹ trong tuần kết thúc 27/11 tăng 2,908 triệu thùng (dự báo: tăng 2,27 triệu thùng; kỳ trước: giảm 47.000 thùng)",
   "04:39 Năng lượng 4551: Theo API, tồn kho dầu sưởi (heating oil) Mỹ trong tuần kết thúc 27/11 tăng 109.000 thùng (kỳ trước: giảm 90.000 thùng)",
