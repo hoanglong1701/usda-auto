@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11959,
+  "SFI Thông tin FA": 11962,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1612
  },
@@ -511,11 +511,11 @@
   "4304f462e0fd",
   "75d22a42345b",
   "8fa1abde3848",
-  "2a5c27db9e53"
+  "2a5c27db9e53",
+  "16e279f62156"
  ],
- "luot": "2026-12-02 19:40",
+ "luot": "2026-12-02 19:45",
  "bai": [
-  "20:08 Năng lượng 4460: Dangote: Triển vọng công suất vận hành cao tại các nhà máy lọc dầu toàn cầu sẽ duy trì đến năm 2028",
   "20:21 Năng lượng 4461: Theo Tasnim, theo các báo cáo, một tàu chở dầu đã bị nhắm mục tiêu tại eo biển Hormuz",
   "20:29 Vĩ mô 4462: Breeden (BoE): Có thể tăng lãi suất vào tháng 12 nhưng chưa chắc chắn",
   "20:33 Vĩ mô 4463: Buch (ECB): Tác động của các cú sốc lên bảng cân đối kế toán của ngân hàng có thể xuất hiện với độ trễ đáng kể",
@@ -714,6 +714,7 @@
   "19:22 Vĩ mô 4744: Khảo sát Reuters: 44 trong số 55 nhà kinh tế cho biết rủi ro đối với triển vọng lãi suất cuối cùng của lãi suất quỹ liên bang nghiêng về mức đỉnh cao hơn dự…",
   "19:23 Vĩ mô 4745: Khảo sát: 52 trong số 93 nhà kinh tế cho biết lãi suất quỹ liên bang của Fed sẽ đạt đỉnh 4,25%-4,50% trong chu kỳ tăng lãi suất hiện tại (so với 4%-4,25% trong…",
   "19:24 Vĩ mô 4746: CPCA ước tính doanh số bán sỉ xe năng lượng mới của Trung Quốc tháng 11/2026 đạt 1,85 triệu xe, tăng 8% so với cùng kỳ",
-  "19:35 Nông sản 4747: Thái Lan dự kiến tăng nhập khẩu ngô 44% khi nguồn hàng từ Mỹ được nối lại"
+  "19:35 Nông sản 4747: Thái Lan dự kiến tăng nhập khẩu ngô 44% khi nguồn hàng từ Mỹ được nối lại",
+  "19:40 Vĩ mô 4748: Stournaras (ECB): Hiện có rất ít bằng chứng về tác động vòng hai đáng kể"
  ]
 }
