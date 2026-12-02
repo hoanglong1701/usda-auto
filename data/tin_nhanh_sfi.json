@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11844,
+  "SFI Thông tin FA": 11847,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1595
  },
@@ -433,12 +433,12 @@
   "13103a7fa5e4",
   "49caf56b90a0",
   "e50e1707a230",
-  "fbe5d5e3462c"
+  "fbe5d5e3462c",
+  "6853c17dbd00",
+  "552e44c048a3"
  ],
- "luot": "2026-12-02 12:00",
+ "luot": "2026-12-02 12:05",
  "bai": [
-  "14:49 Năng lượng 4206: Trung Quốc thúc đẩy nhà máy điện ảo tham gia thường xuyên, quy mô lớn vào thị trường điện",
-  "14:52 Nguyên liệu công nghiệp 4207: Theo ISMA, Ấn Độ đã sản xuất 5,706 triệu tấn đường (57,06 lakh tấn) tính đến ngày 30/11/2026",
   "14:54 Vĩ mô 4208: Bình luận: Cú sốc dầu mỏ không làm chậm tăng trưởng năm 2026, khiến Fed rơi vào thế lúng túng",
   "15:06 Vĩ mô 4209: Theo nguồn tin, các quan chức BOJ thấy khả năng cao sẽ tăng lãi suất trong tháng này",
   "15:07 Năng lượng 4210: INPEX và Abu Dhabi National Oil Co. (ADNOC) đã đồng ý mở rộng khối lượng dầu thô được mua/nhận (offtake)",
@@ -636,6 +636,8 @@
   "11:52 Vĩ mô 4665: Trump: một khi công ty của các nhà lãnh đạo này mở cửa, ngay sau khi cơ sở được thành lập, sẽ không có thuế quan đối với các sản phẩm sản xuất tại Mỹ",
   "11:52 Vĩ mô 4666: Nagahama: Chính phủ Nhật Bản có thể xem xét lại tuyên bố chung với BoJ cam kết chống giảm phát",
   "11:53 Vĩ mô 4667: Trump: Sau khi các công ty nước ngoài này được xây dựng và đi vào hoạt động, sản phẩm họ sản xuất tại Mỹ sẽ ngay lập tức được miễn thuế quan, và thuế quan sẽ…",
-  "11:57 Vĩ mô 4668: Trump: Thành tựu của Mỹ đều nhờ tôi, thuế quan thúc đẩy đầu tư kỷ lục"
+  "11:57 Vĩ mô 4668: Trump: Thành tựu của Mỹ đều nhờ tôi, thuế quan thúc đẩy đầu tư kỷ lục",
+  "12:03 Nông sản 4669: Bộ Quốc phòng Nga cho biết đã tấn công một tàu chở vật tư quân sự của Ukraine ở Biển Đen",
+  "12:04 Năng lượng 4670: Bộ Quốc phòng Nga cho biết đã tấn công một trung tâm phân phối khí đốt tại tỉnh Poltava, Ukraine"
  ]
 }
