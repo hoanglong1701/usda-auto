@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11857,
+  "SFI Thông tin FA": 11858,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1597
  },
@@ -441,11 +441,11 @@
   "fc2ae46f00cd",
   "1b8abb7b9bbd",
   "183ea99dc1ad",
-  "8e2ba677d1ce"
+  "8e2ba677d1ce",
+  "3f91cd4aaa4c"
  ],
- "luot": "2026-12-02 13:10",
+ "luot": "2026-12-02 13:15",
  "bai": [
-  "15:28 Nông sản 4214: Giá gạo Việt Nam FOB ngày 01/12/2026 giữ ở mức 0,34 EUR/kg (loại trắng 5% tấm) khi hợp đồng gạo thô CBOT tăng nhẹ",
   "15:28 Nông sản 4215: Giá lúa mì Nga FOB Baltic ngày 01/12/2026 giảm so với tuần trước khi hơn 60% xuất khẩu chuyển sang các cảng Baltic, gây áp lực giá nhưng triển vọng ngắn hạn…",
   "15:32 Nông sản 4216: Đàn lợn EU thu hẹp có thể làm nguồn cung thịt lợn thắt chặt hơn trong năm 2027",
   "15:40 Nguyên liệu công nghiệp 4217: Giá cao su thô châu Á ngày 01/12",
@@ -644,6 +644,7 @@
   "12:27 Vĩ mô 4673: Thủ tướng Lý Cường tổ chức đối thoại \"1+10\" với lãnh đạo các tổ chức kinh tế quốc tế lớn",
   "12:30 Vĩ mô 4674: Lý Cường (Trung Quốc): Đóng góp của Trung Quốc cho tăng trưởng toàn cầu đang chuyển từ quy mô và khối lượng sang chất lượng và hiệu quả",
   "12:41 Vĩ mô 4675: Nagahama: Chính phủ Nhật Bản có thể xem xét sửa đổi thỏa thuận chống giảm phát với BoJ",
-  "13:01 Vĩ mô 4676: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm tăng 6,5 điểm cơ bản lên 4,165%"
+  "13:01 Vĩ mô 4676: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm tăng 6,5 điểm cơ bản lên 4,165%",
+  "13:10 Năng lượng 4677: Hợp đồng dầu nhiên liệu lưu huỳnh thấp (LU) kỳ hạn giao dịch sôi động nhất Trung Quốc tăng 6% trong phiên lên 5.060 nhân dân tệ/tấn"
  ]
 }
