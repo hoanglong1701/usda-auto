@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11917,
+  "SFI Thông tin FA": 11919,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1602
  },
@@ -476,11 +476,11 @@
   "5ce9f2876248",
   "a0abc0a5a16c",
   "f6a5f7c5781f",
-  "31c3e45c9385"
+  "31c3e45c9385",
+  "786fabc9b951"
  ],
- "luot": "2026-12-02 17:25",
+ "luot": "2026-12-02 17:30",
  "bai": [
-  "17:41 Năng lượng 4419: QatarEnergy: Nguồn cung LNG sẽ được lấy từ danh mục đầu tư toàn cầu của QatarEnergy Trading và được chuyển đến Ấn Độ",
   "17:47 Vĩ mô 4420: Tổ chức: Lạm phát khu vực đồng euro hạ nhiệt, nhưng triển vọng tăng lãi suất của ECB không đổi",
   "17:49 Năng lượng 4421: Iran cho biết một tàu chở dầu nữa trúng mìn ở vùng biển gần Oman và eo biển Hormuz",
   "17:49 Vĩ mô 4422: Lợi suất trái phiếu Chính phủ Anh kỳ hạn 10 năm tăng lên 5,235%, cao nhất trong một tuần",
@@ -679,6 +679,7 @@
   "17:14 Nông sản 4708: Giá ngũ cốc tăng khi thu hoạch chậm trễ ảnh hưởng đến thị trường",
   "17:14 Nông sản 4709: Nga mở rộng xuất khẩu lúa mì Bắc Cực với thỏa thuận 600.000 tấn tại Murmansk",
   "17:16 Vĩ mô 4710: Mann (BoE): Nhiều bất định lạm phát năm 2027 mang tính hành vi",
-  "17:24 Vĩ mô 4711: Lợi suất trái phiếu chính phủ Pháp kỳ hạn 10 năm giảm 7 điểm cơ bản xuống 4,66%"
+  "17:24 Vĩ mô 4711: Lợi suất trái phiếu chính phủ Pháp kỳ hạn 10 năm giảm 7 điểm cơ bản xuống 4,66%",
+  "17:29 Vĩ mô 4712: Chỉ số USD (DXY) tăng lên 104,794, mức cao nhất kể từ tháng 3/2025"
  ]
 }
