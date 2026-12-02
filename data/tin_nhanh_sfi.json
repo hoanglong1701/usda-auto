@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12038,
+  "SFI Thông tin FA": 12040,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1625
  },
@@ -575,13 +575,13 @@
   "29748fbd848d",
   "2c462acdcc05",
   "65186d2a53f5",
-  "7c6f2bf858eb"
+  "7c6f2bf858eb",
+  "81827d42464a",
+  "1bc219f6bb17",
+  "76f8d5eb4c17"
  ],
- "luot": "2026-12-02 23:30",
+ "luot": "2026-12-02 23:35",
  "bai": [
-  "01:24 Năng lượng 4526: Theo dữ liệu vận tải, xuất khẩu dầu thô của Chevron từ Venezuela đạt mức kỷ lục 325.000 thùng/ngày trong tháng 11, trong khi xuất khẩu của các nhà giao dịch…",
-  "01:31 Kim loại 4527: Theo Sở Giao dịch Vàng Thượng Hải (SGE), vào phiên tối 1/12, hợp đồng vàng T+D giảm 0,46% xuống 772 nhân dân tệ/gram, trong khi bạc T+D tăng 1,27% lên 10.343…",
-  "01:31 Kim loại 4528: Chốt phiên ban đêm các hợp đồng chính",
   "01:56 Nông sản 4529: Theo Hội đồng Ngũ cốc và Sản phẩm sinh học Mỹ, sản lượng thu hoạch ngô năm 2026 được dự báo đạt mức cao thứ hai trong lịch sử",
   "02:12 Năng lượng 4531: Hạ viện Mỹ đã bỏ phiếu thông qua một dự luật cải cách cấp phép hạ tầng năng lượng",
   "02:31 Năng lượng 4532: Theo NYMEX, hợp đồng tương lai dầu diesel tháng 1 kết phiên ở mức 3,7557 USD/gallon",
@@ -778,6 +778,9 @@
   "22:55 Nông sản 4809: Giá lúa mì KC giằng co quanh vùng kháng cự 647,84 khi lực mua hỗ trợ giữ nguyên biên độ dao động",
   "22:55 Vĩ mô 4810: Lane (ECB): Nếu không có diễn biến bất ngờ nào, tôi cho rằng việc tăng lãi suất tại cuộc họp tiếp theo sẽ là thận trọng",
   "22:56 Năng lượng 4811: Theo EIA, sản lượng dầu thô Mỹ tăng lên mức kỷ lục trong tuần thứ sáu liên tiếp",
-  "23:13 Nông sản 4812: USDA công bố mức chi trả theo mỗi acre cho chương trình Harvest Fuel Aid"
+  "23:13 Nông sản 4812: USDA công bố mức chi trả theo mỗi acre cho chương trình Harvest Fuel Aid",
+  "23:33 Vĩ mô 4813: Theo đấu thầu, lợi suất cao nhất của tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng là 4,315%, tăng so với mức 4,25% trước đó",
+  "23:33 Vĩ mô 4814: Trong phiên đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng ngày 2/12, 35,43% số lượng đặt thầu được trúng thầu ở mức lợi suất cao nhất, tăng so với 34,91% trước…",
+  "23:33 Vĩ mô 4815: Tỷ lệ bao phủ đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng là 2,9 lần, giảm so với 3,01 lần trước đó"
  ]
 }
