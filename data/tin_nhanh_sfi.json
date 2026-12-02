@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11825,
+  "SFI Thông tin FA": 11827,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1591
  },
@@ -418,12 +418,12 @@
   "64c75814977d",
   "98540d7833f1",
   "a4551306c20f",
-  "9fdf11e7b252"
+  "9fdf11e7b252",
+  "71305f52d43f",
+  "e49651fc8681"
  ],
- "luot": "2026-12-02 09:00",
+ "luot": "2026-12-02 09:05",
  "bai": [
-  "14:00 Năng lượng 4191: Vào giữa phiên, hầu hết các hợp đồng tương lai nội địa hoạt động sôi động có xu hướng tăng",
-  "14:02 Năng lượng 4192: IRGC cảnh báo tàu thuyền tin vào cam kết của Mỹ có nguy cơ gặp mìn ở eo biển Hormuz",
   "14:03 Năng lượng 4193: Iran tuyên bố 2 tàu chở dầu trúng thủy lôi ngoài khơi Khasab, Musandam của Oman",
   "14:09 Nông sản 4194: Trung Quốc cắt giảm dự báo nghiền đậu tương tháng 11 xuống 1 triệu tấn do nhu cầu khô đậu tương yếu",
   "14:10 Nguyên liệu công nghiệp 4195: Theo ICE, hợp đồng bông tăng phiên thứ năm liên tiếp, tăng 4% trong tháng 11",
@@ -621,6 +621,8 @@
   "08:22 Vĩ mô 4569: Ngân hàng trung ương Trung Quốc bơm 706 tỷ nhân dân tệ qua repo đảo ngược kỳ hạn qua đêm với lãi suất 1,25%: thông báo",
   "08:22 Vĩ mô 4570: PBOC tiêu tốn 1,191 tỷ nhân dân tệ thông qua các hoạt động thị trường mở",
   "08:32 Nông sản 4571: Giá đậu tương tăng nhờ dầu đậu tương và khô đậu tương đi lên",
-  "08:41 Vĩ mô 4572: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 5 năm tăng 7 điểm cơ bản lên 2,165%"
+  "08:41 Vĩ mô 4572: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 5 năm tăng 7 điểm cơ bản lên 2,165%",
+  "09:03 Kim loại 4573: Hợp đồng liti hydroxit kỳ hạn giao dịch sôi động nhất tăng 6,56% lên 78.360 nhân dân tệ/tấn, khối lượng vị thế mở tăng hơn 7.800 lô",
+  "09:04 Kim loại 4574: Hợp đồng liti cacbonat kỳ hạn giao dịch sôi động nhất của Trung Quốc tăng 4% trong phiên lên 87.540 nhân dân tệ/tấn"
  ]
 }
