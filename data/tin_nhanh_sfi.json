@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11951,
+  "SFI Thông tin FA": 11953,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1610
+  "SFI Thông tin Nông sản": 1611
  },
  "hash": [
   "42fcba482763",
@@ -503,12 +503,12 @@
   "58cc82f9365f",
   "4afda03f5402",
   "9e85d7c9dfb7",
-  "e45a44c9c8b9"
+  "e45a44c9c8b9",
+  "2d597f0694d5",
+  "07d0691918ea"
  ],
- "luot": "2026-12-02 19:15",
+ "luot": "2026-12-02 19:20",
  "bai": [
-  "19:57 Năng lượng 4452: Dangote: Công ty lạc quan về nhu cầu nhiên liệu máy bay trung hạn",
-  "19:59 Vĩ mô 4453: Lợi suất trái phiếu Chính phủ Đức kỳ hạn 10 năm tăng 6 điểm cơ bản lên 3,32%, có thể ghi nhận mức tăng một ngày mạnh nhất kể từ ngày 24/9",
   "20:00 Năng lượng 4454: CEO Dangote refinery cho biết xe hybrid đang thúc đẩy nhu cầu xăng mạnh hơn, đây là xu hướng đáng theo dõi",
   "20:00 Vĩ mô 4455: Hợp đồng tương lai Trung Quốc đồng loạt tăng khi bắt đầu phiên giao dịch đêm",
   "20:01 Năng lượng 4456: Các hợp đồng tương lai liên quan đến dầu thô của Trung Quốc đồng loạt tăng trong phiên",
@@ -706,6 +706,8 @@
   "19:07 Nguyên liệu công nghiệp 4736: Giá dầu cọ rẻ hơn đẩy nhập khẩu của Ấn Độ lên mức cao nhất kể từ tháng 8/2025",
   "19:13 Nông sản 4737: Giá lúa mì Biển Đen, 2/12/2026 dòng chảy dịch chuyển khỏi Ukraine",
   "19:13 Nguyên liệu công nghiệp 4738: Chuyến dừng chân ngoài kế hoạch biến khách du lịch nước ngoài thành người hái cà phê tại Tây Nguyên, Việt Nam",
-  "19:13 Nguyên liệu công nghiệp 4739: Phiên bán đấu giá cà phê Sàn Nairobi lần thứ 9: nguồn cung tăng, giá giảm nhẹ"
+  "19:13 Nguyên liệu công nghiệp 4739: Phiên bán đấu giá cà phê Sàn Nairobi lần thứ 9: nguồn cung tăng, giá giảm nhẹ",
+  "19:18 Vĩ mô 4740: Citigroup dự báo Fed sẽ tăng lãi suất 25 điểm cơ bản vào tháng 1/2027, điều chỉnh so với dự báo trước đó là không tăng lãi suất trong năm đó",
+  "19:19 Nông sản 4741: Vụ ngô Mỹ năm 2026 đạt sản lượng lớn thứ hai trong lịch sử, hàm lượng protein tăng"
  ]
 }
