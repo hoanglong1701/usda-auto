@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12031,
+  "SFI Thông tin FA": 12034,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1623
+  "SFI Thông tin Nông sản": 1624
  },
  "hash": [
   "42fcba482763",
@@ -571,13 +571,13 @@
   "1b931f908bd8",
   "be9355fe51bd",
   "9ffe0bb7b4c5",
-  "9c0727f7211d"
+  "9c0727f7211d",
+  "29748fbd848d",
+  "2c462acdcc05",
+  "65186d2a53f5"
  ],
- "luot": "2026-12-02 22:55",
+ "luot": "2026-12-02 23:00",
  "bai": [
-  "01:16 Nguyên liệu công nghiệp 4522: Giá dầu cọ Indonesia ngày 01/12/2026 chính sách làm giảm nhẹ biên lợi nhuận",
-  "01:23 Năng lượng 4523: Xuất khẩu dầu thô Venezuela giảm xuống mức thấp nhất kể từ tháng 2",
-  "01:23 Năng lượng 4524: Theo dữ liệu vận tải, xuất khẩu dầu thô của Venezuela sang Mỹ trong tháng 11 gần như không đổi, ở mức 454.000 thùng/ngày",
   "01:24 Năng lượng 4525: Theo dữ liệu vận tải, xuất khẩu dầu thô Venezuela sang Ấn Độ tăng lên 320.000 thùng/ngày trong tháng 11, trong khi xuất sang châu Âu giảm xuống 46.000…",
   "01:24 Năng lượng 4526: Theo dữ liệu vận tải, xuất khẩu dầu thô của Chevron từ Venezuela đạt mức kỷ lục 325.000 thùng/ngày trong tháng 11, trong khi xuất khẩu của các nhà giao dịch…",
   "01:31 Kim loại 4527: Theo Sở Giao dịch Vàng Thượng Hải (SGE), vào phiên tối 1/12, hợp đồng vàng T+D giảm 0,46% xuống 772 nhân dân tệ/gram, trong khi bạc T+D tăng 1,27% lên 10.343…",
@@ -774,6 +774,9 @@
   "22:37 Nông sản 4805: Lúa mì mùa đông đạt mức cao nhất trong một thập kỷ khi bão đe dọa hoạt động canh tác nông trại",
   "22:47 Vĩ mô 4806: Uganda sẽ công bố ước tính GDP được tính lại theo năm cơ sở mới vào ngày 3/12",
   "22:49 Năng lượng 4807: Theo EIA, tỷ lệ vận hành công suất các nhà máy lọc dầu tại Vịnh Mỹ tăng lên mức cao kỷ lục trong tuần gần nhất",
-  "22:53 Vĩ mô 4808: Lane (ECB): Lạm phát dự kiến sẽ đạt đỉnh vào đầu năm tới, sau đó các điều kiện sẽ cải thiện"
+  "22:53 Vĩ mô 4808: Lane (ECB): Lạm phát dự kiến sẽ đạt đỉnh vào đầu năm tới, sau đó các điều kiện sẽ cải thiện",
+  "22:55 Nông sản 4809: Giá lúa mì KC giằng co quanh vùng kháng cự 647,84 khi lực mua hỗ trợ giữ nguyên biên độ dao động",
+  "22:55 Vĩ mô 4810: Lane (ECB): Nếu không có diễn biến bất ngờ nào, tôi cho rằng việc tăng lãi suất tại cuộc họp tiếp theo sẽ là thận trọng",
+  "22:56 Năng lượng 4811: Theo EIA, sản lượng dầu thô Mỹ tăng lên mức kỷ lục trong tuần thứ sáu liên tiếp"
  ]
 }
