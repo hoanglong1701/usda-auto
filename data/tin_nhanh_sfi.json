@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11859,
+  "SFI Thông tin FA": 11860,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1598
  },
@@ -443,11 +443,11 @@
   "183ea99dc1ad",
   "8e2ba677d1ce",
   "3f91cd4aaa4c",
-  "06cc97dde627"
+  "06cc97dde627",
+  "1aabdabc81d1"
  ],
- "luot": "2026-12-02 13:25",
+ "luot": "2026-12-02 13:30",
  "bai": [
-  "15:32 Nông sản 4216: Đàn lợn EU thu hẹp có thể làm nguồn cung thịt lợn thắt chặt hơn trong năm 2027",
   "15:40 Nguyên liệu công nghiệp 4217: Giá cao su thô châu Á ngày 01/12",
   "15:41 Kim loại 4319: Sàn giao dịch Tương lai Quảng Châu điều chỉnh các kho giao hàng chỉ định cho cacbonat liti",
   "15:42 Năng lượng 4320: Trung Quốc ban hành tiêu chuẩn thống nhất về kế toán chi phí cho pin động lực và pin lưu trữ năng lượng, có hiệu lực từ ngày 1/12",
@@ -646,6 +646,7 @@
   "12:41 Vĩ mô 4675: Nagahama: Chính phủ Nhật Bản có thể xem xét sửa đổi thỏa thuận chống giảm phát với BoJ",
   "13:01 Vĩ mô 4676: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm tăng 6,5 điểm cơ bản lên 4,165%",
   "13:10 Năng lượng 4677: Hợp đồng dầu nhiên liệu lưu huỳnh thấp (LU) kỳ hạn giao dịch sôi động nhất Trung Quốc tăng 6% trong phiên lên 5.060 nhân dân tệ/tấn",
-  "13:25 Nguyên liệu công nghiệp 4678: Giá dầu cọ tăng nhờ tâm lý tích cực từ nhu cầu mua của Trung Quốc và Ấn Độ"
+  "13:25 Nguyên liệu công nghiệp 4678: Giá dầu cọ tăng nhờ tâm lý tích cực từ nhu cầu mua của Trung Quốc và Ấn Độ",
+  "13:27 Năng lượng 4679: Vitol: Phần bù rủi ro nguồn cung LNG có thể kéo dài, định hình lại các hợp đồng tương lai"
  ]
 }
