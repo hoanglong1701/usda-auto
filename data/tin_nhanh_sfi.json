@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11848,
+  "SFI Thông tin FA": 11849,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1595
+  "SFI Thông tin Nông sản": 1596
  },
  "hash": [
   "42fcba482763",
@@ -435,11 +435,11 @@
   "e50e1707a230",
   "fbe5d5e3462c",
   "6853c17dbd00",
-  "552e44c048a3"
+  "552e44c048a3",
+  "b316865d8a14"
  ],
- "luot": "2026-12-02 12:10",
+ "luot": "2026-12-02 12:15",
  "bai": [
-  "14:54 Vĩ mô 4208: Bình luận: Cú sốc dầu mỏ không làm chậm tăng trưởng năm 2026, khiến Fed rơi vào thế lúng túng",
   "15:06 Vĩ mô 4209: Theo nguồn tin, các quan chức BOJ thấy khả năng cao sẽ tăng lãi suất trong tháng này",
   "15:07 Năng lượng 4210: INPEX và Abu Dhabi National Oil Co. (ADNOC) đã đồng ý mở rộng khối lượng dầu thô được mua/nhận (offtake)",
   "15:16 Nguyên liệu công nghiệp 4211: Giá đường củ cải châu Âu (EU) ngày 01/12/2026 0,58 EUR/kg FCA",
@@ -638,6 +638,7 @@
   "11:53 Vĩ mô 4667: Trump: Sau khi các công ty nước ngoài này được xây dựng và đi vào hoạt động, sản phẩm họ sản xuất tại Mỹ sẽ ngay lập tức được miễn thuế quan, và thuế quan sẽ…",
   "11:57 Vĩ mô 4668: Trump: Thành tựu của Mỹ đều nhờ tôi, thuế quan thúc đẩy đầu tư kỷ lục",
   "12:03 Nông sản 4669: Bộ Quốc phòng Nga cho biết đã tấn công một tàu chở vật tư quân sự của Ukraine ở Biển Đen",
-  "12:04 Năng lượng 4670: Bộ Quốc phòng Nga cho biết đã tấn công một trung tâm phân phối khí đốt tại tỉnh Poltava, Ukraine"
+  "12:04 Năng lượng 4670: Bộ Quốc phòng Nga cho biết đã tấn công một trung tâm phân phối khí đốt tại tỉnh Poltava, Ukraine",
+  "12:12 Nguyên liệu công nghiệp 4671: Việc Nestlé đóng cửa nhà máy Cheongju làm méo mó số liệu xuất khẩu cà phê của Hàn Quốc: xuất khẩu cà phê hòa tan trong 9 tháng đầu năm giảm 44%"
  ]
 }
