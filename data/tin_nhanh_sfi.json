@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11834,
+  "SFI Thông tin FA": 11835,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1591
+  "SFI Thông tin Nông sản": 1592
  },
  "hash": [
   "42fcba482763",
@@ -424,11 +424,11 @@
   "2d1b4b17594c",
   "66c575c8c055",
   "dcc8f818515f",
-  "486c9e6c22e6"
+  "486c9e6c22e6",
+  "706f48668b1c"
  ],
- "luot": "2026-12-02 10:20",
+ "luot": "2026-12-02 10:25",
  "bai": [
-  "14:22 Nông sản 4197: Giá đậu tương toàn cầu ngày 01/12/2026 0,52 EUR/kg FOB",
   "14:22 Nông sản 4198: Australia nâng dự báo sản lượng lúa mì thêm 2 triệu tấn",
   "14:31 Năng lượng 4199: Ấn Độ sẽ quyết định trong tuần này về việc gia hạn miễn trừ đối với pin mặt trời nhập khẩu trong một số dự án",
   "14:32 Vĩ mô 4200: Jefferies dự báo ECB sẽ tăng lãi suất vào tháng 12, các đợt tăng tiếp theo phụ thuộc vào giá dầu",
@@ -627,6 +627,7 @@
   "09:07 Năng lượng 4575: WSJ: Phong tỏa của Mỹ không ngăn được xuất khẩu dầu của Iran, hơn 180 lô hàng đã được vận chuyển",
   "09:20 Vĩ mô 4576: Kihara (Chánh văn phòng Nội các Nhật Bản): Ngân hàng Trung ương Nhật Bản dự kiến sẽ phối hợp chặt chẽ với chính phủ để đạt mục tiêu lạm phát 2% một cách ổn định",
   "09:32 Năng lượng 4577: Giá dầu tiếp tục tăng do các vụ tấn công tàu thuyền tại eo biển Hormuz",
-  "09:50 Kim loại 4578: Đô la gần đỉnh 21 tháng, yen vượt mốc 160"
+  "09:50 Kim loại 4578: Đô la gần đỉnh 21 tháng, yen vượt mốc 160",
+  "10:25 Nguyên liệu công nghiệp 4621: Giá dầu cọ tăng khi sức mạnh của dầu thô làm tăng nhu cầu nhiên liệu sinh học"
  ]
 }
