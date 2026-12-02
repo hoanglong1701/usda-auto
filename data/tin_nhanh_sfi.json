@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11821,
+  "SFI Thông tin FA": 11822,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1590
  },
@@ -414,12 +414,12 @@
   "e94b477a5fe1",
   "3b99a8d0e4d5",
   "280b38a91c48",
-  "55dc4b2f01d0"
+  "55dc4b2f01d0",
+  "64c75814977d",
+  "98540d7833f1"
  ],
- "luot": "2026-12-02 08:20",
+ "luot": "2026-12-02 08:25",
  "bai": [
-  "13:35 Nguyên liệu công nghiệp 4187: Uganda cân nhắc điều tiết xuất khẩu bông thô nhằm thúc đẩy ngành dệt may trong nước",
-  "13:41 Nông sản 4188: Giá đậu tương FOB Bắc Kinh ngày 1/12/2026 0,80 EUR/kg",
   "13:55 Kim loại 4189: Giá vàng giảm tối đa 1% trong phiên thứ Ba trước khi thu hẹp đà giảm và ổn định, khi thị trường chờ dữ liệu việc làm Mỹ để tìm manh mối về lộ trình lãi suất…",
   "13:55 Nông sản 4190: EU đạt thỏa thuận sơ bộ tăng cường cơ chế điều chỉnh biên giới carbon",
   "14:00 Năng lượng 4191: Vào giữa phiên, hầu hết các hợp đồng tương lai nội địa hoạt động sôi động có xu hướng tăng",
@@ -617,6 +617,8 @@
   "08:00 Kim loại 4565: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,85% xuống 769 nhân dân tệ/gram khi mở cửa phiên sáng thứ Tư ngày 02/12, trong khi bạc T+D giảm 1,4% xuống…",
   "08:00 Kim loại 4566: Thiếc LME giảm hơn 2% trong phiên xuống 40.165 USD/tấn",
   "08:06 Nông sản 4567: Hợp đồng ngũ cốc đóng cửa tăng khi các giao dịch bán nhanh đậu tương vượt 1 triệu tấn",
-  "08:07 Năng lượng 4568: Dầu Brent vượt mốc 95 USD/thùng, tăng 0,42% trong phiên"
+  "08:07 Năng lượng 4568: Dầu Brent vượt mốc 95 USD/thùng, tăng 0,42% trong phiên",
+  "08:22 Vĩ mô 4569: Ngân hàng trung ương Trung Quốc bơm 706 tỷ nhân dân tệ qua repo đảo ngược kỳ hạn qua đêm với lãi suất 1,25%: thông báo",
+  "08:22 Vĩ mô 4570: PBOC tiêu tốn 1,191 tỷ nhân dân tệ thông qua các hoạt động thị trường mở"
  ]
 }
