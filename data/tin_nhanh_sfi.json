@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11916,
+  "SFI Thông tin FA": 11917,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1602
  },
@@ -475,11 +475,11 @@
   "bb035be464d8",
   "5ce9f2876248",
   "a0abc0a5a16c",
-  "f6a5f7c5781f"
+  "f6a5f7c5781f",
+  "31c3e45c9385"
  ],
- "luot": "2026-12-02 17:20",
+ "luot": "2026-12-02 17:25",
  "bai": [
-  "17:41 Vĩ mô 4418: Theo Capital Economics, lạm phát khu vực đồng euro tháng 11 giảm, tác động gián tiếp từ năng lượng hạn chế",
   "17:41 Năng lượng 4419: QatarEnergy: Nguồn cung LNG sẽ được lấy từ danh mục đầu tư toàn cầu của QatarEnergy Trading và được chuyển đến Ấn Độ",
   "17:47 Vĩ mô 4420: Tổ chức: Lạm phát khu vực đồng euro hạ nhiệt, nhưng triển vọng tăng lãi suất của ECB không đổi",
   "17:49 Năng lượng 4421: Iran cho biết một tàu chở dầu nữa trúng mìn ở vùng biển gần Oman và eo biển Hormuz",
@@ -678,6 +678,7 @@
   "17:12 Năng lượng 4707: Lực lượng EU lên tàu chở dầu nghi thuộc đội tàu bóng tối của Nga ở Biển Ả Rập",
   "17:14 Nông sản 4708: Giá ngũ cốc tăng khi thu hoạch chậm trễ ảnh hưởng đến thị trường",
   "17:14 Nông sản 4709: Nga mở rộng xuất khẩu lúa mì Bắc Cực với thỏa thuận 600.000 tấn tại Murmansk",
-  "17:16 Vĩ mô 4710: Mann (BoE): Nhiều bất định lạm phát năm 2027 mang tính hành vi"
+  "17:16 Vĩ mô 4710: Mann (BoE): Nhiều bất định lạm phát năm 2027 mang tính hành vi",
+  "17:24 Vĩ mô 4711: Lợi suất trái phiếu chính phủ Pháp kỳ hạn 10 năm giảm 7 điểm cơ bản xuống 4,66%"
  ]
 }
