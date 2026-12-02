@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11967,
+  "SFI Thông tin FA": 11971,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1614
  },
@@ -516,14 +516,14 @@
   "23adbc26ea30",
   "a486a60fbb93",
   "83abc8b1af50",
-  "894eea4d1c59"
+  "894eea4d1c59",
+  "df149a5399be",
+  "aabcfa7b7171",
+  "007ce2d50f57",
+  "5ffd4b9815c5"
  ],
- "luot": "2026-12-02 20:00",
+ "luot": "2026-12-02 20:05",
  "bai": [
-  "20:41 Vĩ mô 4465: Breeden (BoE): Nhiều tin tức giảm áp lực lạm phát kể từ dự báo tháng 11; yếu tố then chốt là đợt tăng giá trần năng lượng tháng 1",
-  "20:41 Vĩ mô 4466: Breeden (Phó Thống đốc BoE): Các dự báo lạm phát được xây dựng dựa trên giá năng lượng ở mức đỉnh",
-  "20:45 Năng lượng 4467: Giá khí tự nhiên giao sau Mỹ tăng 5% lên 3,55 USD/MMBtu",
-  "20:46 Nguyên liệu công nghiệp 4468: Các chủ đồn điền dầu cọ Malaysia kêu gọi đẩy nhanh phê duyệt hạn ngạch lao động nước ngoài",
   "20:57 Nông sản 4469: Nhập khẩu đậu tương kỷ lục của Brazil làm thay đổi dòng thương mại Nam Mỹ",
   "21:05 Năng lượng 4470: California đã kiện Pilot Travel Centers và đơn vị giao dịch của hãng này, cáo buộc thao túng thị trường xăng dầu",
   "21:10 Năng lượng 4471: Giá dầu WTI tăng 4% trong phiên, lên 85,80 USD/thùng",
@@ -719,6 +719,10 @@
   "19:49 Năng lượng 4749: Rubio: Xung đột Nga - Ukraine có thể lan rộng hơn nữa",
   "19:50 Năng lượng 4750: Bão mùa đông làm gián đoạn xuất khẩu dầu thô tại các cảng lớn của Nga",
   "19:55 Nông sản 4751: Giá lúa mì châu Âu giảm 7% trong tháng 11 khi rủi ro xuất khẩu tại Biển Đen gia tăng",
-  "20:00 Vĩ mô 4752: Các hợp đồng tương lai Trung Quốc được giao dịch sôi động nhất tăng khi phiên đêm mở cửa"
+  "20:00 Vĩ mô 4752: Các hợp đồng tương lai Trung Quốc được giao dịch sôi động nhất tăng khi phiên đêm mở cửa",
+  "20:01 Vĩ mô 4753: Lợi suất trái phiếu chính phủ Pháp kỳ hạn 10 năm giảm 12 điểm cơ bản trong phiên, xuống 4,61%",
+  "20:02 Vĩ mô 4754: Khảo sát Reuters: các nhà phân tích dự kiến đồng rúp Nga sẽ suy yếu xuống 92 rúp/USD trong 12 tháng tới, từ dự báo trước đó là 87,75 rúp/USD",
+  "20:02 Vĩ mô 4755: Khảo sát Reuters: các nhà phân tích dự kiến lãi suất chuẩn của Nga ở mức 14% vào cuối năm 2026, không đổi so với khảo sát trước",
+  "20:03 Năng lượng 4756: Xuất khẩu dầu của vùng Vịnh giảm nhẹ trong tháng 11 khi các vụ tấn công tàu thuyền vẫn ở mức gần kỷ lục"
  ]
 }
