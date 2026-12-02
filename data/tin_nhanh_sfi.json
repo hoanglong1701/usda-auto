@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11841,
+  "SFI Thông tin FA": 11843,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1595
  },
@@ -429,13 +429,13 @@
   "4fef7d93d997",
   "f3ea39b52eb0",
   "9bfae89cc9ad",
-  "8e480410b843"
+  "8e480410b843",
+  "13103a7fa5e4",
+  "49caf56b90a0",
+  "e50e1707a230"
  ],
- "luot": "2026-12-02 11:50",
+ "luot": "2026-12-02 11:55",
  "bai": [
-  "14:36 Nguyên liệu công nghiệp 4202: Hiệp hội Các nhà máy đường Ấn Độ cho biết Ấn Độ đã sản xuất 5,71 triệu tấn đường tính đến ngày 30/11",
-  "14:46 Vĩ mô 4203: Một quan chức Ngân hàng Trung ương Nhật Bản (BoJ) nhận định khả năng tăng lãi suất vào tháng 12 là cao",
-  "14:46 Vĩ mô 4204: Ngân hàng Trung ương Nga cho biết lạm phát đã tăng trở lại, nhưng điều này chưa đủ để biện minh cho việc thắt chặt tiền tệ",
   "14:47 Vĩ mô 4205: Ngân hàng Trung ương Nga cho biết chưa thấy dấu hiệu nền kinh tế suy yếu quá mức",
   "14:49 Năng lượng 4206: Trung Quốc thúc đẩy nhà máy điện ảo tham gia thường xuyên, quy mô lớn vào thị trường điện",
   "14:52 Nguyên liệu công nghiệp 4207: Theo ISMA, Ấn Độ đã sản xuất 5,706 triệu tấn đường (57,06 lakh tấn) tính đến ngày 30/11/2026",
@@ -632,6 +632,9 @@
   "10:31 Nguyên liệu công nghiệp 4625: Khi kết thúc phiên sáng, phần lớn hợp đồng tương lai hàng hóa nội địa có tần suất giao dịch cao đều tăng giá",
   "10:52 Vĩ mô 4626: Bộ Tài chính Trung Quốc đấu thầu trái phiếu kỳ hạn 30 năm với lợi suất 2,0398%, không phải 2,0488%, theo các nhà giao dịch",
   "11:12 Nguyên liệu công nghiệp 4651: Việc đóng cửa nhà máy Nestlé giúp giải thích sự sụt giảm trong xuất khẩu cà phê hòa tan của Hàn Quốc",
-  "11:18 Nông sản 4652: Chênh lệch giá đậu tương chuyển sang dương (premium) do Trung Quốc mua hàng, hoạt động nghiền đậu tương tại Mỹ tăng trở lại"
+  "11:18 Nông sản 4652: Chênh lệch giá đậu tương chuyển sang dương (premium) do Trung Quốc mua hàng, hoạt động nghiền đậu tương tại Mỹ tăng trở lại",
+  "11:52 Vĩ mô 4665: Trump: một khi công ty của các nhà lãnh đạo này mở cửa, ngay sau khi cơ sở được thành lập, sẽ không có thuế quan đối với các sản phẩm sản xuất tại Mỹ",
+  "11:52 Vĩ mô 4666: Nagahama: Chính phủ Nhật Bản có thể xem xét lại tuyên bố chung với BoJ cam kết chống giảm phát",
+  "11:53 Vĩ mô 4667: Trump: Sau khi các công ty nước ngoài này được xây dựng và đi vào hoạt động, sản phẩm họ sản xuất tại Mỹ sẽ ngay lập tức được miễn thuế quan, và thuế quan sẽ…"
  ]
 }
