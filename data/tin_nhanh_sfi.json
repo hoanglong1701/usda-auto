@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12066,
+  "SFI Thông tin FA": 12068,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1629
  },
@@ -592,12 +592,12 @@
   "bb355038f387",
   "2c0071f00228",
   "d7b190f132aa",
-  "2f1feef4ac1a"
+  "2f1feef4ac1a",
+  "4663f9e912d8",
+  "08f6a49a4844"
  ],
- "luot": "2026-12-03 02:20",
+ "luot": "2026-12-03 02:30",
  "bai": [
-  "04:18 Nông sản 4547: Sản lượng thu hoạch ngô ở vùng Western Visayas (Philippines) giảm 3,4%",
-  "04:36 Nông sản 4548: Giá đậu tương kỳ hạn tăng khi nhu cầu từ Trung Quốc và thời tiết Nam Mỹ thúc đẩy đà tăng",
   "04:38 Năng lượng 4549: Theo API, tồn kho dầu thô Mỹ trong tuần kết thúc 27/11 giảm 1,191 triệu thùng (dự báo: giảm 410.000 thùng; kỳ trước: tăng 126.000 thùng)",
   "04:38 Năng lượng 4550: Theo API, tồn kho xăng Mỹ trong tuần kết thúc 27/11 tăng 2,908 triệu thùng (dự báo: tăng 2,27 triệu thùng; kỳ trước: giảm 47.000 thùng)",
   "04:39 Năng lượng 4551: Theo API, tồn kho dầu sưởi (heating oil) Mỹ trong tuần kết thúc 27/11 tăng 109.000 thùng (kỳ trước: giảm 90.000 thùng)",
@@ -795,6 +795,8 @@
   "01:23 Năng lượng 4830: Iran cho biết có thể thực hiện mọi biện pháp cần thiết đáp trả phong tỏa hải quân và trừng phạt của Mỹ",
   "01:30 Kim loại 4833: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,43% lên 782,5 nhân dân tệ/gram khi đóng cửa phiên tối thứ Tư ngày 2/12",
   "01:31 Nông sản 4834: Giá đậu tương đạt mức cao nhất trong bảy tuần nhờ nhu cầu từ Trung Quốc và đà tăng của giá dầu",
-  "01:43 Nông sản 4835: Giá ngô tại Benin tăng tới 36,7% chỉ trong một tuần"
+  "01:43 Nông sản 4835: Giá ngô tại Benin tăng tới 36,7% chỉ trong một tuần",
+  "02:26 Năng lượng 4838: Exxon kiểm tra dự án dầu mỏ lớn của Venezuela mà Nga có cổ phần, các nguồn tin cho biết",
+  "02:26 Vĩ mô 4839: Ngân hàng United Bank Limited cho biết sẽ làm việc với Ngân hàng Nhà nước Pakistan, Ngân hàng Trung ương UAE và chính quyền Mỹ sau khi Bộ Tài chính Mỹ có hành…"
  ]
 }
