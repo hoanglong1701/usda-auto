@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12013,
+  "SFI Thông tin FA": 12014,
   "SFI - Báo cáo hàng hóa": 367,
-  "SFI Thông tin Nông sản": 1620
+  "SFI Thông tin Nông sản": 1621
  },
  "hash": [
   "42fcba482763",
@@ -553,11 +553,11 @@
   "22aee65db1e4",
   "e30d77879258",
   "407966469051",
-  "34d608dbe747"
+  "34d608dbe747",
+  "e166df404f80"
  ],
- "luot": "2026-12-02 22:15",
+ "luot": "2026-12-02 22:20",
  "bai": [
-  "22:41 Kim loại 4502: Vale dự kiến nhu cầu quặng sắt đường biển sẽ giảm xuống 1,58 tỷ tấn vào năm 2030",
   "22:44 Vĩ mô 4503: Apollo Global Management: Fed sẽ mắc \"sai lầm lớn\" nếu tăng lãi suất vào tháng 12",
   "22:45 Nông sản 4504: Giá hợp đồng tương lai lúa mì Kansas City giữ dưới vùng kháng cự 646,93 USX, biến động mạnh và tín hiệu trái chiều",
   "22:45 Nông sản 4505: Giá lúa mì Biển Đen ngày 1/12/2026 phần bù rủi ro quay trở lại",
@@ -756,6 +756,7 @@
   "22:02 Vĩ mô 4787: Lane (ECB): Lợi suất dài hạn đã tăng mạnh",
   "22:04 Vĩ mô 4788: Lane (ECB): Phần lớn mức tăng lãi suất dường như phản ánh sự gia tăng của phần bù rủi ro thực",
   "22:04 Vĩ mô 4789: Lane (ECB): Lợi suất dài hạn tăng cao sẽ làm giảm nhu cầu và hạ nhiệt lạm phát",
-  "22:08 Vĩ mô 4790: Lane (ECB): Lợi suất trái phiếu Pháp cũng đang chịu tác động từ sự bất định về ngân sách"
+  "22:08 Vĩ mô 4790: Lane (ECB): Lợi suất trái phiếu Pháp cũng đang chịu tác động từ sự bất định về ngân sách",
+  "22:18 Nông sản 4791: Diện tích trồng lúa mì của Ấn Độ gặp trở ngại sau mùa gió mùa yếu"
  ]
 }
