@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11883,
+  "SFI Thông tin FA": 11884,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1600
  },
@@ -458,11 +458,11 @@
   "f9d4e7cc65db",
   "d1115fc44929",
   "ccffb3a8922c",
-  "fe2584085b6e"
+  "fe2584085b6e",
+  "d1a05f03fab7"
  ],
- "luot": "2026-12-02 15:00",
+ "luot": "2026-12-02 15:05",
  "bai": [
-  "16:25 Vĩ mô 4388: RBC: Trái phiếu Kho bạc Anh kỳ hạn 5 năm có thể tăng giá trong các tháng tới",
   "16:28 Nguyên liệu công nghiệp 4389: Theo USDA, doanh số bán bông Upland của Mỹ tăng 178%, trong khi lượng giao hàng xuống mức thấp kỷ lục",
   "16:30 Năng lượng 4390: INPEX đồng ý với ADNOC mở rộng khối lượng dầu thô mua/nhận (offtake) từ năm 2027",
   "16:30 Vĩ mô 4391: Chỉ số PMI sản xuất (bản cuối) tháng 11 ở Anh: 53,0 | Dự báo: 52,7 ; Kỳ trước: 52,7",
@@ -661,6 +661,7 @@
   "14:15 Năng lượng 4690: Equinor ước tính phát hiện mỏ Rav Beta chứa từ 19 triệu đến 44 triệu thùng dầu quy đổi",
   "14:26 Kim loại 4691: Đồng rand Nam Phi suy yếu khi dầu hồi phục và vàng giảm giá",
   "14:30 Kim loại 4692: Giá vàng giao dịch kỳ hạn (T+D) trên Sở Giao dịch Vàng Thượng Hải giảm 0,27% xuống 773,49 nhân dân tệ/gram trong phiên đóng cửa ngày 2/12, trong khi giá bạc…",
-  "14:36 Nông sản 4693: Xuất khẩu lúa mì mềm của EU niên vụ 2026/27 tính đến ngày 29/11 tăng 6%"
+  "14:36 Nông sản 4693: Xuất khẩu lúa mì mềm của EU niên vụ 2026/27 tính đến ngày 29/11 tăng 6%",
+  "15:01 Vĩ mô 4694: Trung Quốc sẽ tăng cường thực thi luật chống độc quyền trong các lĩnh vực trọng điểm"
  ]
 }
