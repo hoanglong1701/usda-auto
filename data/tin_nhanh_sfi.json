@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11817,
+  "SFI Thông tin FA": 11818,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1588
+  "SFI Thông tin Nông sản": 1589
  },
  "hash": [
   "42fcba482763",
@@ -409,11 +409,11 @@
   "393ee13bceb4",
   "e708053ae9bc",
   "026d8131f58f",
-  "a3cb9a7b992b"
+  "a3cb9a7b992b",
+  "a78bf218b1fc"
  ],
- "luot": "2026-12-02 07:55",
+ "luot": "2026-12-02 08:00",
  "bai": [
-  "13:23 Nguyên liệu công nghiệp 4182: Giá đường Ấn Độ ngày 1/12/2026 0,56 EUR/kg FCA (hỗn hợp)",
   "13:23 Kim loại 4183: Theo IRNA, một vụ nổ đường ống dẫn khí tại nhà máy thép ở Iran đã khiến hai nhân viên thiệt mạng",
   "13:31 Vĩ mô 4184: Xác suất lãi suất Ngân hàng Trung ương Châu Âu (ECB)",
   "13:31 Vĩ mô 4185: Xác suất lãi suất Ngân hàng Anh (BoE)",
@@ -612,6 +612,7 @@
   "06:41 Kim loại 4560: Giá vàng giao ngay giảm dưới 3.600 USD/oz, giảm 0,20% trong phiên",
   "07:26 Vĩ mô 4561: Theo ước tính, PBOC có khả năng cố định tỷ giá trung tâm nhân dân tệ ở mức 6,6670 CNY/USD",
   "07:32 Vĩ mô 4562: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 2 năm tăng 5,5 điểm cơ bản lên 1,865%",
-  "07:41 Vĩ mô 4563: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 20 năm tăng 6,0 điểm cơ bản lên 3,630%, trong khi lợi suất kỳ hạn 30 năm tăng 5,0 điểm cơ bản lên 3,925%"
+  "07:41 Vĩ mô 4563: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 20 năm tăng 6,0 điểm cơ bản lên 3,630%, trong khi lợi suất kỳ hạn 30 năm tăng 5,0 điểm cơ bản lên 3,925%",
+  "08:00 Nguyên liệu công nghiệp 4564: Khi mở cửa, hầu hết hợp đồng tương lai tháng gần nhất của Trung Quốc đều tăng giá"
  ]
 }
