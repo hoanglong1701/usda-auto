@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11901,
+  "SFI Thông tin FA": 11902,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1601
  },
@@ -467,11 +467,11 @@
   "588b1e515850",
   "fb50b7892b78",
   "e8842cfa9203",
-  "63ccfb4af2ce"
+  "63ccfb4af2ce",
+  "c7738b2ba8bb"
  ],
- "luot": "2026-12-02 16:15",
+ "luot": "2026-12-02 16:20",
  "bai": [
-  "17:02 Nông sản 4410: Brazil tăng nhập khẩu đậu tương khi cạnh tranh nguyên liệu thô ngày càng gay gắt",
   "17:02 Nông sản 4411: Argentina thu hoạch 171 triệu tấn ngũ cốc và hạt có dầu",
   "17:14 Năng lượng 4412: Úc tạm dừng dự án nhiên liệu sinh học từ dầu hạt cải lớn nhất",
   "17:15 Vĩ mô 4413: Hiệp hội Công nghiệp Kim loại màu Trung Quốc ủng hộ đợt tham vấn của MOFCOM về CBAM của EU và đề xuất mở rộng",
@@ -670,6 +670,7 @@
   "15:50 Vĩ mô 4699: USD/JPY tăng lên 161, tăng 0,14% trong ngày",
   "15:58 Vĩ mô 4700: Pesole (ING): Lạm phát khu vực euro hạ nhiệt có thể cản đà phục hồi của đồng euro",
   "16:02 Kim loại 4701: Theo LME, tồn kho nhôm giảm 975 tấn; tồn kho đồng tăng 100 tấn, kẽm tăng 175 tấn, thiếc tăng 10 tấn và niken tăng 1.122 tấn; tồn kho chì giảm 1.500 tấn",
-  "16:12 Năng lượng 4702: Theo ước tính sơ bộ của Tổng công ty Dự trữ Chiến lược Sản phẩm Dầu mỏ Tây Ban Nha, nhu cầu nhiên liệu đường bộ giảm 2,8% so với cùng kỳ trong tháng 10 và giảm…"
+  "16:12 Năng lượng 4702: Theo ước tính sơ bộ của Tổng công ty Dự trữ Chiến lược Sản phẩm Dầu mỏ Tây Ban Nha, nhu cầu nhiên liệu đường bộ giảm 2,8% so với cùng kỳ trong tháng 10 và giảm…",
+  "16:16 Năng lượng 4703: Giá điện bán buôn Đức và Pháp tăng gấp đôi lên mức cao nhất bốn năm do sản lượng điện gió giảm mạnh"
  ]
 }
