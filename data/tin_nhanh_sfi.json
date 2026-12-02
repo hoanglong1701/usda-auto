@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11930,
+  "SFI Thông tin FA": 11934,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1604
+  "SFI Thông tin Nông sản": 1605
  },
  "hash": [
   "42fcba482763",
@@ -482,15 +482,15 @@
   "790987a94198",
   "85bee1eaf941",
   "87ad8be74137",
-  "8a696498f1ea"
+  "8a696498f1ea",
+  "b111c3ac30ef",
+  "a9b6bd58c50d",
+  "91eb357d2bd9",
+  "2803b72adcb6",
+  "5066100eb0e9"
  ],
- "luot": "2026-12-02 18:15",
+ "luot": "2026-12-02 18:20",
  "bai": [
-  "18:04 Nông sản 4425: Diện tích trồng lúa mì của Ấn Độ được dự báo giảm đáng kể",
-  "18:08 Nguyên liệu công nghiệp 4426: Indonesia giảm 2,8% giá tham chiếu dầu cọ thô (CPO) tháng 12",
-  "18:19 Kim loại 4431: Giá vàng giao ngay tăng 1% trong ngày, lên 3.663,18 USD/oz",
-  "18:47 Vĩ mô 4432: Doanh số xe điện Trung Quốc tháng 11: BYD vượt 500.000 xe, Xpeng lập kỷ lục giao hàng mới",
-  "18:51 Năng lượng 4433: Iran cho biết ba tàu chở dầu trúng mìn ở eo biển Hormuz",
   "18:52 Nông sản 4434: Sản lượng ngô của Ukraine vượt 20 triệu tấn tính đến cuối tháng 11 - -",
   "18:59 Nguyên liệu công nghiệp 4435: Indonesia đảm bảo với người mua Ấn Độ rằng thương mại dầu cọ sẽ không bị gián đoạn",
   "19:00 Kim loại 4438: Giá vàng T+D Thượng Hải tăng 1,15% lên 784,5 nhân dân tệ/gram khi bắt đầu phiên giao dịch tối thứ Ba ngày 01/12. Bạc T+D tăng 2,38% lên 10.456 nhân dân tệ/kg",
@@ -685,6 +685,11 @@
   "17:39 Năng lượng 4714: Ngành y tế Gaza kích hoạt kế hoạch khẩn cấp cấp cao nhất sau khi WHO ngừng cung cấp nhiên liệu",
   "17:54 Nông sản 4715: EU tăng xuất khẩu lúa mì và nhập khẩu ngô nhưng cắt giảm lượng lúa mạch xuất khẩu",
   "18:09 Vĩ mô 4716: BMO dự báo Fed sẽ tăng lãi suất thêm hai lần trong vài tháng tới",
-  "18:14 Nguyên liệu công nghiệp 4717: Giá dầu cọ tăng hơn 3% do đồng ringgit yếu hơn và giá dầu thô mạnh lên"
+  "18:14 Nguyên liệu công nghiệp 4717: Giá dầu cọ tăng hơn 3% do đồng ringgit yếu hơn và giá dầu thô mạnh lên",
+  "18:16 Vĩ mô 4718: Kocher (ECB): Kỳ vọng sẽ có tác động vòng hai đáng kể trong những tháng tới",
+  "18:17 Năng lượng 4719: Bộ Tài chính Mỹ cho biết dầu xuất khẩu của Iran trong nhiều thập kỷ đã tài trợ cho chương trình quân sự và vũ khí của nước này",
+  "18:18 Năng lượng 4720: Theo Bộ Tài chính Mỹ, Iran chưa nạp dầu lên tàu nào kể từ ngày 25/8",
+  "18:18 Năng lượng 4721: Bộ Tài chính Mỹ cho biết hiện không có dầu Iran nào ở vùng biển bên ngoài tuyến phong tỏa",
+  "18:19 Nguyên liệu công nghiệp 4722: Giá bông ICE tăng lên mức cao nhất hơn hai tháng nhờ doanh số xuất khẩu của Mỹ mạnh"
  ]
 }
