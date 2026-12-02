@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11928,
+  "SFI Thông tin FA": 11929,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1603
  },
@@ -480,11 +480,11 @@
   "786fabc9b951",
   "2ae5a89820d0",
   "790987a94198",
-  "85bee1eaf941"
+  "85bee1eaf941",
+  "87ad8be74137"
  ],
- "luot": "2026-12-02 18:05",
+ "luot": "2026-12-02 18:10",
  "bai": [
-  "17:49 Vĩ mô 4423: Lợi suất trái phiếu Chính phủ Anh kỳ hạn 2 năm tăng lên 4,941%, mức cao nhất trong 12 ngày",
   "17:54 Vĩ mô 4424: Theo Commerzbank, lạm phát lõi khu vực đồng euro dự kiến phục hồi",
   "18:04 Nông sản 4425: Diện tích trồng lúa mì của Ấn Độ được dự báo giảm đáng kể",
   "18:08 Nguyên liệu công nghiệp 4426: Indonesia giảm 2,8% giá tham chiếu dầu cọ thô (CPO) tháng 12",
@@ -683,6 +683,7 @@
   "17:29 Vĩ mô 4712: Chỉ số USD (DXY) tăng lên 104,794, mức cao nhất kể từ tháng 3/2025",
   "17:34 Vĩ mô 4713: Lý Cường: Trung Quốc tự tin đạt mục tiêu kinh tế năm, tiếp tục hỗ trợ chính sách vĩ mô",
   "17:39 Năng lượng 4714: Ngành y tế Gaza kích hoạt kế hoạch khẩn cấp cấp cao nhất sau khi WHO ngừng cung cấp nhiên liệu",
-  "17:54 Nông sản 4715: EU tăng xuất khẩu lúa mì và nhập khẩu ngô nhưng cắt giảm lượng lúa mạch xuất khẩu"
+  "17:54 Nông sản 4715: EU tăng xuất khẩu lúa mì và nhập khẩu ngô nhưng cắt giảm lượng lúa mạch xuất khẩu",
+  "18:09 Vĩ mô 4716: BMO dự báo Fed sẽ tăng lãi suất thêm hai lần trong vài tháng tới"
  ]
 }
