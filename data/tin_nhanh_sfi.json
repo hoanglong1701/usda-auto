@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12001,
+  "SFI Thông tin FA": 12005,
   "SFI - Báo cáo hàng hóa": 367,
   "SFI Thông tin Nông sản": 1620
  },
@@ -545,12 +545,12 @@
   "6ffb4c9215b9",
   "fb4c6169b041",
   "77c991094d4a",
-  "23b4911bb661"
+  "23b4911bb661",
+  "870eeeb17334",
+  "4b596526b4b1"
  ],
- "luot": "2026-12-02 21:50",
+ "luot": "2026-12-02 21:55",
  "bai": [
-  "22:09 Nông sản 4494: USDA ấn định mức Hỗ trợ Cứu trợ Nhiên liệu Thu hoạch ở 11,70 USD/acre đối với ngô và 5,31 USD/acre đối với lúa mì",
-  "22:16 Vĩ mô 4495: Theo JP Morgan, thị trường trái phiếu gần ở trạng thái 'tốt nhất' trước các đợt tăng lãi suất của Fed",
   "22:21 Nông sản 4496: CEO Kansas Wheat kêu gọi USDA công bố số liệu lúa mì chi tiết hơn",
   "22:23 Năng lượng 4497: Bộ Năng lượng Mỹ (DOE) phê duyệt tăng 15,45% khối lượng xuất khẩu LNG từ cơ sở Texas của Cheniere Energy",
   "22:28 Năng lượng 4498: California kiện đơn vị của Berkshire, cáo buộc thao túng giá xăng",
@@ -748,6 +748,8 @@
   "21:13 Nguyên liệu công nghiệp 4779: Giá ca cao tăng mạnh khi mở cửa cao hơn và lực mua bền bỉ hỗ trợ thị trường",
   "21:13 Vĩ mô 4780: Theo Goldman Sachs, lạm phát khu vực đồng euro giảm mạnh hơn dự kiến khi lạm phát lõi suy yếu rõ rệt",
   "21:22 Vĩ mô 4781: Trưởng đàm phán thương mại Canada cho biết thỏa thuận thuế quan cần bao phủ toàn bộ các dòng xe tải, không chỉ một phần các loại xe được sản xuất tại Canada",
-  "21:31 Nông sản 4782: Bộ trưởng Nga cho biết nga muốn duy trì vị trí dẫn đầu về xuất khẩu lúa mì"
+  "21:31 Nông sản 4782: Bộ trưởng Nga cho biết nga muốn duy trì vị trí dẫn đầu về xuất khẩu lúa mì",
+  "21:52 Kim loại 4783: Hợp đồng bạc tương lai Thượng Hải được giao dịch nhiều nhất tăng 4% trong phiên, lên 10.645 nhân dân tệ/kg",
+  "21:54 Năng lượng 4784: Tây Ban Nha: quy định về trung tâm dữ liệu có thể khiến 67 tỷ euro đầu tư gặp rủi ro"
  ]
 }
