@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11827,
+  "SFI Thông tin FA": 11828,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1591
  },
@@ -420,11 +420,11 @@
   "a4551306c20f",
   "9fdf11e7b252",
   "71305f52d43f",
-  "e49651fc8681"
+  "e49651fc8681",
+  "2d1b4b17594c"
  ],
- "luot": "2026-12-02 09:05",
+ "luot": "2026-12-02 09:10",
  "bai": [
-  "14:03 Năng lượng 4193: Iran tuyên bố 2 tàu chở dầu trúng thủy lôi ngoài khơi Khasab, Musandam của Oman",
   "14:09 Nông sản 4194: Trung Quốc cắt giảm dự báo nghiền đậu tương tháng 11 xuống 1 triệu tấn do nhu cầu khô đậu tương yếu",
   "14:10 Nguyên liệu công nghiệp 4195: Theo ICE, hợp đồng bông tăng phiên thứ năm liên tiếp, tăng 4% trong tháng 11",
   "14:21 Vĩ mô 4196: Trung Quốc quyết định gia hạn chính sách miễn thị thực đơn phương đối với công dân 49 quốc gia, bao gồm Pháp, đến hết ngày 31/12/2028",
@@ -623,6 +623,7 @@
   "08:32 Nông sản 4571: Giá đậu tương tăng nhờ dầu đậu tương và khô đậu tương đi lên",
   "08:41 Vĩ mô 4572: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 5 năm tăng 7 điểm cơ bản lên 2,165%",
   "09:03 Kim loại 4573: Hợp đồng liti hydroxit kỳ hạn giao dịch sôi động nhất tăng 6,56% lên 78.360 nhân dân tệ/tấn, khối lượng vị thế mở tăng hơn 7.800 lô",
-  "09:04 Kim loại 4574: Hợp đồng liti cacbonat kỳ hạn giao dịch sôi động nhất của Trung Quốc tăng 4% trong phiên lên 87.540 nhân dân tệ/tấn"
+  "09:04 Kim loại 4574: Hợp đồng liti cacbonat kỳ hạn giao dịch sôi động nhất của Trung Quốc tăng 4% trong phiên lên 87.540 nhân dân tệ/tấn",
+  "09:07 Năng lượng 4575: WSJ: Phong tỏa của Mỹ không ngăn được xuất khẩu dầu của Iran, hơn 180 lô hàng đã được vận chuyển"
  ]
 }
