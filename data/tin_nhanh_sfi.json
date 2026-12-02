@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11885,
+  "SFI Thông tin FA": 11888,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1600
+  "SFI Thông tin Nông sản": 1601
  },
  "hash": [
   "42fcba482763",
@@ -459,11 +459,11 @@
   "d1115fc44929",
   "ccffb3a8922c",
   "fe2584085b6e",
-  "d1a05f03fab7"
+  "d1a05f03fab7",
+  "f3bae16f54d7"
  ],
- "luot": "2026-12-02 15:10",
+ "luot": "2026-12-02 15:15",
  "bai": [
-  "16:28 Nguyên liệu công nghiệp 4389: Theo USDA, doanh số bán bông Upland của Mỹ tăng 178%, trong khi lượng giao hàng xuống mức thấp kỷ lục",
   "16:30 Năng lượng 4390: INPEX đồng ý với ADNOC mở rộng khối lượng dầu thô mua/nhận (offtake) từ năm 2027",
   "16:30 Vĩ mô 4391: Chỉ số PMI sản xuất (bản cuối) tháng 11 ở Anh: 53,0 | Dự báo: 52,7 ; Kỳ trước: 52,7",
   "16:33 Nông sản 4399: Nga lên kế hoạch xuất khẩu 600 nghìn tấn ngũ cốc qua tuyến Bắc Cực trong bối cảnh Biển Đen bị hạn chế",
@@ -662,6 +662,7 @@
   "14:26 Kim loại 4691: Đồng rand Nam Phi suy yếu khi dầu hồi phục và vàng giảm giá",
   "14:30 Kim loại 4692: Giá vàng giao dịch kỳ hạn (T+D) trên Sở Giao dịch Vàng Thượng Hải giảm 0,27% xuống 773,49 nhân dân tệ/gram trong phiên đóng cửa ngày 2/12, trong khi giá bạc…",
   "14:36 Nông sản 4693: Xuất khẩu lúa mì mềm của EU niên vụ 2026/27 tính đến ngày 29/11 tăng 6%",
-  "15:01 Vĩ mô 4694: Trung Quốc sẽ tăng cường thực thi luật chống độc quyền trong các lĩnh vực trọng điểm"
+  "15:01 Vĩ mô 4694: Trung Quốc sẽ tăng cường thực thi luật chống độc quyền trong các lĩnh vực trọng điểm",
+  "15:13 Nguyên liệu công nghiệp 4695: Giá dầu cọ BMD giao dịch kỳ hạn tăng hơn 4% trong phiên, lên 4.411 ringgit/tấn"
  ]
 }
