@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12084,
+  "SFI Thông tin FA": 12085,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1632
+  "SFI Thông tin Nông sản": 1633
  },
  "hash": [
   "42fcba482763",
@@ -602,11 +602,11 @@
   "3a42e003cd70",
   "8e3f48cea9ba",
   "bfb9c66be3c4",
-  "21564629ec32"
+  "21564629ec32",
+  "fbb347590399"
  ],
- "luot": "2026-12-03 05:25",
+ "luot": "2026-12-03 05:30",
  "bai": [
-  "05:48 Năng lượng 4557: Hạ viện Mỹ đủ phiếu thông qua dự luật lớn về cấp phép hạ tầng năng lượng",
   "05:57 Nông sản 4558: Giá đậu tương phục hồi trong phiên thứ Ba sau khi có thêm một giao dịch xuất khẩu mới",
   "06:04 Năng lượng 4559: Theo AAA, giá xăng trung bình toàn quốc tại Mỹ giảm xuống dưới 3,50 USD/gallon",
   "06:41 Kim loại 4560: Giá vàng giao ngay giảm dưới 3.600 USD/oz, giảm 0,20% trong phiên",
@@ -805,6 +805,7 @@
   "04:16 Vĩ mô 4844: Greer (Đại diện Thương mại Mỹ): Thị trường không phản ứng với thuế quan theo Điều 301",
   "04:39 Vĩ mô 4845: Hassett (Cố vấn cấp cao Nhà Trắng): Sẽ tổ chức cuộc họp vào thứ Sáu để thảo luận về lạm phát",
   "04:41 Vĩ mô 4848: Trump: Đang xem xét điều chỉnh lợi nhuận vốn theo lạm phát",
-  "05:09 Nông sản 4849: Ấn Độ có thể tái áp dụng hạn chế xuất khẩu gạo tấm khi giá vượt 360 USD/tấn, theo IREF"
+  "05:09 Nông sản 4849: Ấn Độ có thể tái áp dụng hạn chế xuất khẩu gạo tấm khi giá vượt 360 USD/tấn, theo IREF",
+  "05:27 Nguyên liệu công nghiệp 4850: Amran: Tăng cường chế biến sâu nông sản dựa trên lượng xuất khẩu dầu cọ thô (CPO) mạnh"
  ]
 }
