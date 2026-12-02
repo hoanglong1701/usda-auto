@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12024,
+  "SFI Thông tin FA": 12025,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1622
+  "SFI Thông tin Nông sản": 1623
  },
  "hash": [
   "42fcba482763",
@@ -567,11 +567,11 @@
   "6e4a06b1bb31",
   "5e954a782c51",
   "1fba47985cd2",
-  "b585bb41e413"
+  "b585bb41e413",
+  "1b931f908bd8"
  ],
- "luot": "2026-12-02 22:35",
+ "luot": "2026-12-02 22:40",
  "bai": [
-  "00:25 Vĩ mô 4517: Yên giảm xuống mức thấp nhất kể từ cuối tháng 7, làm dấy lại lo ngại can thiệp",
   "00:30 Nguyên liệu công nghiệp 4518: Giá ca cao phục hồi do điều kiện khô hạn tại Bờ Biển Ngà",
   "00:40 Nguyên liệu công nghiệp 4519: Giá đường và cà phê giảm, ca cao nhích tăng",
   "00:57 Năng lượng 4520: Sản lượng dầu của Guyana đạt 886.000 thùng/ngày trong tháng 10",
@@ -770,6 +770,7 @@
   "22:31 Nông sản 4801: USGBC: Vụ thu hoạch ngô của Mỹ là vụ lớn thứ hai trong lịch sử",
   "22:31 Năng lượng 4802: Theo EIA, nhu cầu dầu thô ngầm định của Mỹ trong tuần kết thúc 27/11 đạt 19,322 triệu thùng/ngày (kỳ trước: 20,157 triệu thùng/ngày)",
   "22:31 Năng lượng 4803: Theo EIA, nhu cầu xăng ngầm định của Mỹ trong tuần kết thúc 27/11 đạt 9,5719 triệu thùng/ngày (kỳ trước: 9,628 triệu thùng/ngày)",
-  "22:31 Năng lượng 4804: Theo EIA, tỷ lệ vận hành công suất của các nhà máy lọc dầu Mỹ trong tuần kết thúc 27/11 đạt 97,8%, cao hơn dự báo 97,3% và kỳ trước 97,5%"
+  "22:31 Năng lượng 4804: Theo EIA, tỷ lệ vận hành công suất của các nhà máy lọc dầu Mỹ trong tuần kết thúc 27/11 đạt 97,8%, cao hơn dự báo 97,3% và kỳ trước 97,5%",
+  "22:37 Nông sản 4805: Lúa mì mùa đông đạt mức cao nhất trong một thập kỷ khi bão đe dọa hoạt động canh tác nông trại"
  ]
 }
