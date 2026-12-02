@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11913,
+  "SFI Thông tin FA": 11915,
   "SFI - Báo cáo hàng hóa": 365,
-  "SFI Thông tin Nông sản": 1601
+  "SFI Thông tin Nông sản": 1602
  },
  "hash": [
   "42fcba482763",
@@ -471,13 +471,13 @@
   "c7738b2ba8bb",
   "9388f33dc6f9",
   "2d7411cc9aac",
-  "534e5520119e"
+  "534e5520119e",
+  "bb035be464d8",
+  "5ce9f2876248",
+  "a0abc0a5a16c"
  ],
- "luot": "2026-12-02 17:10",
+ "luot": "2026-12-02 17:15",
  "bai": [
-  "17:16 Vĩ mô 4414: EU xử lý tranh chấp thuế rượu whisky giữa Anh và Ấn Độ trước thềm thỏa thuận thương mại EU-Ấn Độ",
-  "17:17 Vĩ mô 4415: Lạm phát khu vực đồng euro tháng 11 giảm xuống 3,7%, nhiều khả năng không ngăn được ECB tăng lãi suất vào tháng 12",
-  "17:33 Năng lượng 4416: Than Ấn Độ: Nguồn cung than tháng 11 cho ngành điện tăng 12% so với cùng kỳ năm ngoái",
   "17:40 Nguyên liệu công nghiệp 4417: Dầu cọ giảm khi olein Đại Liên suy yếu và hợp đồng sắp đáo hạn",
   "17:41 Vĩ mô 4418: Theo Capital Economics, lạm phát khu vực đồng euro tháng 11 giảm, tác động gián tiếp từ năng lượng hạn chế",
   "17:41 Năng lượng 4419: QatarEnergy: Nguồn cung LNG sẽ được lấy từ danh mục đầu tư toàn cầu của QatarEnergy Trading và được chuyển đến Ấn Độ",
@@ -674,6 +674,9 @@
   "16:16 Năng lượng 4703: Giá điện bán buôn Đức và Pháp tăng gấp đôi lên mức cao nhất bốn năm do sản lượng điện gió giảm mạnh",
   "16:30 Năng lượng 4704: Sản lượng xăng Nga tháng 11 giảm 24% so với tháng 10 xuống 2,5 triệu tấn do tấn công bằng UAV vào các nhà máy lọc dầu",
   "16:36 Năng lượng 4705: Sản lượng xăng Nga tháng 11 giảm 24% so với tháng 10 do UAV Ukraine tấn công nhà máy lọc dầu",
-  "16:45 Vĩ mô 4706: Nhà phân tích cho biết Đồng Euro có thể kéo dài đà giảm trong bối cảnh thiếu chất xúc tác tích cực"
+  "16:45 Vĩ mô 4706: Nhà phân tích cho biết Đồng Euro có thể kéo dài đà giảm trong bối cảnh thiếu chất xúc tác tích cực",
+  "17:12 Năng lượng 4707: Lực lượng EU lên tàu chở dầu nghi thuộc đội tàu bóng tối của Nga ở Biển Ả Rập",
+  "17:14 Nông sản 4708: Giá ngũ cốc tăng khi thu hoạch chậm trễ ảnh hưởng đến thị trường",
+  "17:14 Nông sản 4709: Nga mở rộng xuất khẩu lúa mì Bắc Cực với thỏa thuận 600.000 tấn tại Murmansk"
  ]
 }
