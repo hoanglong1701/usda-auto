@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 11877,
+  "SFI Thông tin FA": 11879,
   "SFI - Báo cáo hàng hóa": 365,
   "SFI Thông tin Nông sản": 1599
  },
@@ -456,11 +456,11 @@
   "4e8ca9585437",
   "9c1667a2dafa",
   "f9d4e7cc65db",
-  "d1115fc44929"
+  "d1115fc44929",
+  "ccffb3a8922c"
  ],
- "luot": "2026-12-02 14:30",
+ "luot": "2026-12-02 14:35",
  "bai": [
-  "16:14 Nông sản 4362: Mỹ thúc đẩy sử dụng ethanol từ ngô làm nhiên liệu hàng hải",
   "16:14 Năng lượng 4363: Romania củng cố vị thế trên thị trường hạt hướng dương và dầu hướng dương khu vực",
   "16:25 Vĩ mô 4388: RBC: Trái phiếu Kho bạc Anh kỳ hạn 5 năm có thể tăng giá trong các tháng tới",
   "16:28 Nguyên liệu công nghiệp 4389: Theo USDA, doanh số bán bông Upland của Mỹ tăng 178%, trong khi lượng giao hàng xuống mức thấp kỷ lục",
@@ -659,6 +659,7 @@
   "14:11 Vĩ mô 4688: Yên Nhật giảm xuống dưới 160, gây sức ép buộc BOJ phát tín hiệu tăng lãi suất mạnh hơn",
   "14:13 Năng lượng 4689: Điện than của Nhật Bản sắp vượt điện khí; nhập khẩu LNG giảm hơn 5%",
   "14:15 Năng lượng 4690: Equinor ước tính phát hiện mỏ Rav Beta chứa từ 19 triệu đến 44 triệu thùng dầu quy đổi",
-  "14:26 Kim loại 4691: Đồng rand Nam Phi suy yếu khi dầu hồi phục và vàng giảm giá"
+  "14:26 Kim loại 4691: Đồng rand Nam Phi suy yếu khi dầu hồi phục và vàng giảm giá",
+  "14:30 Kim loại 4692: Giá vàng giao dịch kỳ hạn (T+D) trên Sở Giao dịch Vàng Thượng Hải giảm 0,27% xuống 773,49 nhân dân tệ/gram trong phiên đóng cửa ngày 2/12, trong khi giá bạc…"
  ]
 }
