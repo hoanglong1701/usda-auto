@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12059,
+  "SFI Thông tin FA": 12060,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1626
+  "SFI Thông tin Nông sản": 1627
  },
  "hash": [
   "42fcba482763",
@@ -587,11 +587,11 @@
   "12d779c3de60",
   "d0d6cfc293bc",
   "c73e8dea5e3e",
-  "179d4d3e5f83"
+  "179d4d3e5f83",
+  "0173afe536e7"
  ],
- "luot": "2026-12-03 01:15",
+ "luot": "2026-12-03 01:20",
  "bai": [
-  "03:43 Kim loại 4542: Emirates Global Aluminium dự kiến khôi phục nhà máy lọc alumina Al-Taweelah về công suất vận hành đầy đủ trong quý I/2027, theo hãng thông tấn nhà nước UAE đưa…",
   "03:47 Vĩ mô 4543: Chỉ số đô la Mỹ tăng 0,32%",
   "03:54 Nguyên liệu công nghiệp 4544: Giá đường tăng khi Brazil cắt giảm dự báo nghiền mía",
   "04:06 Kim loại 4545: Emirates Global Aluminium dự kiến nhà máy lọc alumina Taweelah trở lại công suất đầy đủ trong quý I/2027",
@@ -790,6 +790,7 @@
   "00:43 Nguyên liệu công nghiệp 4821: Lo ngại về nguồn cung dịu bớt gây áp lực lên giá đường",
   "00:46 Vĩ mô 4822: Brunnermeier (ECB): Lạm phát là thách thức trước mắt nhất",
   "00:47 Vĩ mô 4823: Brunnermeier (ECB): ECB cần thận trọng hơn khi nhìn nhận các cú sốc cung",
-  "01:05 Vĩ mô 4828: Boone (ECB): Thách thức trung tâm của ECB là ổn định lạm phát ở mức 2%"
+  "01:05 Vĩ mô 4828: Boone (ECB): Thách thức trung tâm của ECB là ổn định lạm phát ở mức 2%",
+  "01:18 Nông sản 4829: Ủy ban Thương mại Liên bang Mỹ (FTC) kết luận ngành ethanol cạnh tranh ở cấp quốc gia nhưng thị trường ngô địa phương chưa được xem xét"
  ]
 }
