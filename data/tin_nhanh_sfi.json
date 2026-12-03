@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12126,
+  "SFI Thông tin FA": 12130,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1635
  },
@@ -636,18 +636,18 @@
   "5b5917aa17be",
   "158943328e4d",
   "447a5176d429",
-  "3929e17090e4"
+  "3929e17090e4",
+  "d6f8004f1d3f",
+  "c6996c707d72",
+  "629a0bdd345c",
+  "8031bea64eae",
+  "c7cbd14fe174",
+  "75520bb382a3",
+  "821cfa897c5f",
+  "48b454a3fd56"
  ],
- "luot": "2026-12-03 11:30",
+ "luot": "2026-12-03 11:36",
  "bai": [
-  "12:24 Nông sản 4672: Lúa mì EU tăng giá theo đà phục hồi của Chicago và hy vọng từ Biển Đen suy yếu dần",
-  "12:27 Vĩ mô 4673: Thủ tướng Lý Cường tổ chức đối thoại \"1+10\" với lãnh đạo các tổ chức kinh tế quốc tế lớn",
-  "12:30 Vĩ mô 4674: Lý Cường (Trung Quốc): Đóng góp của Trung Quốc cho tăng trưởng toàn cầu đang chuyển từ quy mô và khối lượng sang chất lượng và hiệu quả",
-  "12:41 Vĩ mô 4675: Nagahama: Chính phủ Nhật Bản có thể xem xét sửa đổi thỏa thuận chống giảm phát với BoJ",
-  "13:01 Vĩ mô 4676: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm tăng 6,5 điểm cơ bản lên 4,165%",
-  "13:10 Năng lượng 4677: Hợp đồng dầu nhiên liệu lưu huỳnh thấp (LU) kỳ hạn giao dịch sôi động nhất Trung Quốc tăng 6% trong phiên lên 5.060 nhân dân tệ/tấn",
-  "13:25 Nguyên liệu công nghiệp 4678: Giá dầu cọ tăng nhờ tâm lý tích cực từ nhu cầu mua của Trung Quốc và Ấn Độ",
-  "13:27 Năng lượng 4679: Vitol: Phần bù rủi ro nguồn cung LNG có thể kéo dài, định hình lại các hợp đồng tương lai",
   "13:34 Kim loại 4680: Giá thiếc LME tăng hơn 2% trong phiên, lên 41.925 USD/tấn",
   "13:42 Vĩ mô 4681: Xác suất lãi suất Fed: thị trường định giá các khả năng thay đổi lãi suất điều hành của Cục Dự trữ Liên bang Mỹ (Fed) trong các cuộc họp sắp tới",
   "13:42 Vĩ mô 4682: Xác suất lãi suất ECB: thị trường định giá các khả năng thay đổi lãi suất điều hành của Ngân hàng Trung ương châu Âu (ECB) trong các cuộc họp sắp tới",
@@ -839,6 +839,14 @@
   "10:30 Kim loại 4910: Tại phiên nghỉ trưa, hầu hết các hợp đồng tương lai hoạt động mạnh nhất của Trung Quốc tăng",
   "10:36 Năng lượng 4911: Theo Bộ Ngoại giao Iran, phải tôn trọng tự do hàng hải và an ninh xuất khẩu dầu của các nước trong khu vực",
   "10:43 Vĩ mô 4912: Đồng yen tiếp tục giảm sau khi vượt mốc 160 USD/JPY, chính quyền Nhật Bản đứng trước thế khó can thiệp",
-  "11:17 Vĩ mô 4913: Cặp NZD/USD giảm xuống 0,54, mức thấp nhất kể từ năm 2009, giảm 0,50% trong phiên"
+  "11:17 Vĩ mô 4913: Cặp NZD/USD giảm xuống 0,54, mức thấp nhất kể từ năm 2009, giảm 0,50% trong phiên",
+  "11:30 Năng lượng 4914: Theo Viện Kinh tế và Công nghệ CNPC, nhu cầu dầu mỏ toàn cầu sẽ đạt đỉnh khoảng 4,8 tỷ tấn vào năm 2035 trong kịch bản cơ sở",
+  "11:30 Năng lượng 4915: Nhu cầu dầu của Trung Quốc dự kiến đạt đỉnh trong giai đoạn 2026-30 ở mức khoảng 700 triệu tấn vào năm 2030 do dân số đạt đỉnh và chuyển dịch kinh tế hạn chế…",
+  "11:30 Năng lượng 4916: Theo Viện nghiên cứu của CNPC, tiêu thụ dầu mỏ của Trung Quốc sẽ giảm xuống 290 triệu tấn vào năm 2060 khi chuyển dịch năng lượng tiến triển",
+  "11:30 Năng lượng 4917: Theo Viện nghiên cứu của CNPC, nhu cầu dầu mỏ của Trung Quốc sẽ chuyển từ nhiên liệu vận tải sang nguyên liệu hóa dầu khi quá trình điện hóa phương tiện diễn…",
+  "11:30 Năng lượng 4918: Theo Viện nghiên cứu của CNPC, nhu cầu dầu mỏ làm nguyên liệu hóa dầu của Trung Quốc sẽ đạt đỉnh đi ngang sau năm 2045 ở mức khoảng 290 triệu tấn, tăng 58% so…",
+  "11:31 Năng lượng 4919: Theo Viện nghiên cứu CNPC, nhu cầu dầu làm nguyên liệu hóa dầu của Trung Quốc sẽ vượt hơn 50% tổng nhu cầu dầu của nước này vào thời điểm đó",
+  "11:31 Năng lượng 4920: Theo Viện nghiên cứu CNPC, ngành giao thông vận tải sẽ chiếm khoảng 33% lượng dầu tiêu thụ của Trung Quốc vào năm 2040 và gần 20% vào năm 2060",
+  "11:31 Năng lượng 4921: Theo Viện nghiên cứu CNPC, nhu cầu khí tự nhiên của Trung Quốc sẽ đạt 600-650 tỷ mét khối vào giai đoạn 2035-2040 trong kịch bản cơ sở"
  ]
 }
