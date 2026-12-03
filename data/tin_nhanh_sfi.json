@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12112,
+  "SFI Thông tin FA": 12114,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1634
  },
@@ -625,12 +625,12 @@
   "a6f8ad545c9a",
   "13245803d53d",
   "349ed20ba0f6",
-  "17f5fddef72a"
+  "17f5fddef72a",
+  "03cdb745abab",
+  "2914dbb17b77"
  ],
- "luot": "2026-12-03 09:20",
+ "luot": "2026-12-03 09:25",
  "bai": [
-  "10:31 Nguyên liệu công nghiệp 4625: Khi kết thúc phiên sáng, phần lớn hợp đồng tương lai hàng hóa nội địa có tần suất giao dịch cao đều tăng giá",
-  "10:52 Vĩ mô 4626: Bộ Tài chính Trung Quốc đấu thầu trái phiếu kỳ hạn 30 năm với lợi suất 2,0398%, không phải 2,0488%, theo các nhà giao dịch",
   "11:12 Nguyên liệu công nghiệp 4651: Việc đóng cửa nhà máy Nestlé giúp giải thích sự sụt giảm trong xuất khẩu cà phê hòa tan của Hàn Quốc",
   "11:18 Nông sản 4652: Chênh lệch giá đậu tương chuyển sang dương (premium) do Trung Quốc mua hàng, hoạt động nghiền đậu tương tại Mỹ tăng trở lại",
   "11:52 Vĩ mô 4665: Trump: một khi công ty của các nhà lãnh đạo này mở cửa, ngay sau khi cơ sở được thành lập, sẽ không có thuế quan đối với các sản phẩm sản xuất tại Mỹ",
@@ -828,6 +828,8 @@
   "09:02 Kim loại 4873: Giá vàng giảm khiến người vay vốn bằng vàng ở Ấn Độ phải bổ sung tài sản thế chấp hoặc trả nợ sớm",
   "09:04 Nguyên liệu công nghiệp 4874: Theo Tổng cục Thống kê Việt Nam, xuất khẩu cà phê của Việt Nam tăng 18% so với cùng kỳ, đạt 1,67 triệu tấn trong giai đoạn tháng 1 đến tháng 11",
   "09:07 Nông sản 4875: Theo Tổng cục Thống kê Việt Nam, xuất khẩu gạo trong tháng 11 tăng 85% lên 689.000 tấn",
-  "09:15 Vĩ mô 4876: Cặp GBP/USD giảm xuống dưới 1,30 lần đầu tiên kể từ tháng 4/2025"
+  "09:15 Vĩ mô 4876: Cặp GBP/USD giảm xuống dưới 1,30 lần đầu tiên kể từ tháng 4/2025",
+  "09:20 Năng lượng 4877: Bessent (Bộ trưởng Tài chính Mỹ): Mỹ sẽ tiếp tục cô lập Iran và làm suy yếu khả năng hỗ trợ các nhóm ủy nhiệm",
+  "09:22 Năng lượng 4878: Giá dầu tăng phiên thứ ba liên tiếp khi các cuộc tấn công vào tàu thuyền ở Vùng Vịnh làm gia tăng lo ngại về nguồn cung"
  ]
 }
