@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12169,
+  "SFI Thông tin FA": 12170,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1644
  },
@@ -681,11 +681,11 @@
   "f01b854d588e",
   "3d8755525f70",
   "2ed829c82a20",
-  "20c14d46a99d"
+  "20c14d46a99d",
+  "47c868845739"
  ],
- "luot": "2026-12-03 16:20",
+ "luot": "2026-12-03 16:25",
  "bai": [
-  "18:14 Nguyên liệu công nghiệp 4717: Giá dầu cọ tăng hơn 3% do đồng ringgit yếu hơn và giá dầu thô mạnh lên",
   "18:16 Vĩ mô 4718: Kocher (ECB): Kỳ vọng sẽ có tác động vòng hai đáng kể trong những tháng tới",
   "18:17 Năng lượng 4719: Bộ Tài chính Mỹ cho biết dầu xuất khẩu của Iran trong nhiều thập kỷ đã tài trợ cho chương trình quân sự và vũ khí của nước này",
   "18:18 Năng lượng 4720: Theo Bộ Tài chính Mỹ, Iran chưa nạp dầu lên tàu nào kể từ ngày 25/8",
@@ -884,6 +884,7 @@
   "16:06 Nông sản 4955: Giá ngô châu Âu, ngày 3/12/2026 0,285 EUR/kg EXW",
   "16:06 Nguyên liệu công nghiệp 4956: Giá cà phê giảm tháng thứ 4 liên tiếp do lo ngại về nguồn cung và tăng trưởng",
   "16:18 Nguyên liệu công nghiệp 4957: Giá đường củ cải châu Âu ngày 03/12/2026 ở mức 0,58 EUR/kg FCA",
-  "16:18 Nguyên liệu công nghiệp 4958: Giá đường tinh luyện Brazil ngày 03/12/2026 ở mức 0,514 EUR/kg FOB"
+  "16:18 Nguyên liệu công nghiệp 4958: Giá đường tinh luyện Brazil ngày 03/12/2026 ở mức 0,514 EUR/kg FOB",
+  "16:21 Vĩ mô 4959: Chỉ số USD tăng lên mức cao nhất 21 tháng ở 105,099, trong khi EUR/USD giảm xuống mức thấp nhất 20 tháng ở 1.0810"
  ]
 }
