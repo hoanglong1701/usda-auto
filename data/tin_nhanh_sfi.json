@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12271,
+  "SFI Thông tin FA": 12272,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1657
  },
@@ -741,11 +741,11 @@
   "a52c7bc88224",
   "3f14d12c464a",
   "af7fe6ecefc0",
-  "55e980eb5bed"
+  "55e980eb5bed",
+  "c9bda924b649"
  ],
- "luot": "2026-12-03 22:25",
+ "luot": "2026-12-03 22:30",
  "bai": [
-  "21:13 Nguyên liệu công nghiệp 4779: Giá ca cao tăng mạnh khi mở cửa cao hơn và lực mua bền bỉ hỗ trợ thị trường",
   "21:13 Vĩ mô 4780: Theo Goldman Sachs, lạm phát khu vực đồng euro giảm mạnh hơn dự kiến khi lạm phát lõi suy yếu rõ rệt",
   "21:22 Vĩ mô 4781: Trưởng đàm phán thương mại Canada cho biết thỏa thuận thuế quan cần bao phủ toàn bộ các dòng xe tải, không chỉ một phần các loại xe được sản xuất tại Canada",
   "21:31 Nông sản 4782: Bộ trưởng Nga cho biết nga muốn duy trì vị trí dẫn đầu về xuất khẩu lúa mì",
@@ -944,6 +944,7 @@
   "21:57 Năng lượng 5015: Hợp đồng than cốc luyện kim giao dịch nhiều nhất tăng 2% lên 2.162,50 nhân dân tệ/tấn",
   "22:00 Vĩ mô 5016: Chỉ số PMI tháng 11 ở Mỹ: Chỉ số đơn đặt hàng mới của dịch vụ ISM: 61,9 | trước 55,9",
   "22:00 Nguyên liệu công nghiệp 5017: Phần lớn hợp đồng tương lai hàng hóa kỳ hạn chính của Trung Quốc giảm khi đóng cửa phiên 11 giờ tối",
-  "22:16 Nông sản 5018: Theo dự báo thời tiết nông nghiệp Mỹ, hai đợt bão có thể làm ảnh hưởng đến lợi nhuận thu hoạch và biên lợi nhuận của nông dân"
+  "22:16 Nông sản 5018: Theo dự báo thời tiết nông nghiệp Mỹ, hai đợt bão có thể làm ảnh hưởng đến lợi nhuận thu hoạch và biên lợi nhuận của nông dân",
+  "22:30 Năng lượng 5019: Theo EIA, tồn kho khí tự nhiên Mỹ trong tuần kết thúc 27/11 giảm 24 bcf (dự báo: giảm 23 bcf; kỳ trước: giảm 24 bcf)"
  ]
 }
