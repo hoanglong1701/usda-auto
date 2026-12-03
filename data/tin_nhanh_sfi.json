@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12114,
+  "SFI Thông tin FA": 12116,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1634
  },
@@ -627,13 +627,13 @@
   "349ed20ba0f6",
   "17f5fddef72a",
   "03cdb745abab",
-  "2914dbb17b77"
+  "2914dbb17b77",
+  "75131152bda6",
+  "d3e0fb8da739",
+  "ac634ddb8e64"
  ],
- "luot": "2026-12-03 09:35",
+ "luot": "2026-12-03 09:40",
  "bai": [
-  "11:12 Nguyên liệu công nghiệp 4651: Việc đóng cửa nhà máy Nestlé giúp giải thích sự sụt giảm trong xuất khẩu cà phê hòa tan của Hàn Quốc",
-  "11:18 Nông sản 4652: Chênh lệch giá đậu tương chuyển sang dương (premium) do Trung Quốc mua hàng, hoạt động nghiền đậu tương tại Mỹ tăng trở lại",
-  "11:52 Vĩ mô 4665: Trump: một khi công ty của các nhà lãnh đạo này mở cửa, ngay sau khi cơ sở được thành lập, sẽ không có thuế quan đối với các sản phẩm sản xuất tại Mỹ",
   "11:52 Vĩ mô 4666: Nagahama: Chính phủ Nhật Bản có thể xem xét lại tuyên bố chung với BoJ cam kết chống giảm phát",
   "11:53 Vĩ mô 4667: Trump: Sau khi các công ty nước ngoài này được xây dựng và đi vào hoạt động, sản phẩm họ sản xuất tại Mỹ sẽ ngay lập tức được miễn thuế quan, và thuế quan sẽ…",
   "11:57 Vĩ mô 4668: Trump: Thành tựu của Mỹ đều nhờ tôi, thuế quan thúc đẩy đầu tư kỷ lục",
@@ -830,6 +830,9 @@
   "09:07 Nông sản 4875: Theo Tổng cục Thống kê Việt Nam, xuất khẩu gạo trong tháng 11 tăng 85% lên 689.000 tấn",
   "09:15 Vĩ mô 4876: Cặp GBP/USD giảm xuống dưới 1,30 lần đầu tiên kể từ tháng 4/2025",
   "09:20 Năng lượng 4877: Bessent (Bộ trưởng Tài chính Mỹ): Mỹ sẽ tiếp tục cô lập Iran và làm suy yếu khả năng hỗ trợ các nhóm ủy nhiệm",
-  "09:22 Năng lượng 4878: Giá dầu tăng phiên thứ ba liên tiếp khi các cuộc tấn công vào tàu thuyền ở Vùng Vịnh làm gia tăng lo ngại về nguồn cung"
+  "09:22 Năng lượng 4878: Giá dầu tăng phiên thứ ba liên tiếp khi các cuộc tấn công vào tàu thuyền ở Vùng Vịnh làm gia tăng lo ngại về nguồn cung",
+  "09:38 Kim loại 4879: BHP kỳ vọng mỏ Josemaria và Filo sản xuất khoảng 97 triệu oz vàng và 1,8 tỷ oz bạc",
+  "09:38 Kim loại 4880: BHP: Dự án Vicuña đang được tiến hành dưới dạng phát triển tích hợp gồm ba giai đoạn. Tinh quặng đồng giai đoạn 1 sẽ được vận chuyển đến các cảng Chile",
+  "09:38 Kim loại 4881: BHP kỳ vọng mỏ Josemaria và Filo sản xuất khoảng 47 triệu tấn đồng trong hơn 70 năm"
  ]
 }
