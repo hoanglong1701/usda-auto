@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12219,
+  "SFI Thông tin FA": 12220,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1649
+  "SFI Thông tin Nông sản": 1650
  },
  "hash": [
   "42fcba482763",
@@ -712,11 +712,11 @@
   "4683dbc1d1ea",
   "396697006933",
   "520918ecdff5",
-  "c0dfaa71cd51"
+  "c0dfaa71cd51",
+  "04a02fbc2e2a"
  ],
- "luot": "2026-12-03 19:15",
+ "luot": "2026-12-03 19:20",
  "bai": [
-  "19:49 Năng lượng 4749: Rubio: Xung đột Nga - Ukraine có thể lan rộng hơn nữa",
   "19:50 Năng lượng 4750: Bão mùa đông làm gián đoạn xuất khẩu dầu thô tại các cảng lớn của Nga",
   "19:55 Nông sản 4751: Giá lúa mì châu Âu giảm 7% trong tháng 11 khi rủi ro xuất khẩu tại Biển Đen gia tăng",
   "20:00 Vĩ mô 4752: Các hợp đồng tương lai Trung Quốc được giao dịch sôi động nhất tăng khi phiên đêm mở cửa",
@@ -915,6 +915,7 @@
   "18:58 Vĩ mô 4986: Pesole (ING): Đồng USD có thể gần đỉnh ngắn hạn nhưng vẫn còn dư địa tăng khi thị trường định giá thêm các đợt tăng lãi suất của Fed",
   "19:01 Kim loại 4987: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 1,78% lên 785,21 nhân dân tệ/gram vào đầu phiên giao dịch buổi tối thứ Năm ngày 3/12",
   "19:06 Năng lượng 4988: Trung Quốc thử nghiệm đồng đốt amoniac xanh trong nhà máy nhiệt điện than 300 MW",
-  "19:12 Vĩ mô 4989: Trái phiếu Đức tiếp tục tăng giá nhờ nhu cầu trú ẩn an toàn, lợi suất kỳ hạn 10 năm giảm 5 điểm cơ bản trong ngày xuống 3,26%"
+  "19:12 Vĩ mô 4989: Trái phiếu Đức tiếp tục tăng giá nhờ nhu cầu trú ẩn an toàn, lợi suất kỳ hạn 10 năm giảm 5 điểm cơ bản trong ngày xuống 3,26%",
+  "19:16 Nguyên liệu công nghiệp 4990: Giá dầu cọ giảm do triển vọng tồn kho kỷ lục"
  ]
 }
