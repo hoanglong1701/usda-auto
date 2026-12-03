@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12214,
+  "SFI Thông tin FA": 12217,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1649
  },
@@ -709,11 +709,11 @@
   "335ea8ca2fa4",
   "0ebcc1a9a092",
   "50a863ba823b",
-  "4683dbc1d1ea"
+  "4683dbc1d1ea",
+  "396697006933"
  ],
- "luot": "2026-12-03 19:00",
+ "luot": "2026-12-03 19:05",
  "bai": [
-  "19:24 Vĩ mô 4746: CPCA ước tính doanh số bán sỉ xe năng lượng mới của Trung Quốc tháng 11/2026 đạt 1,85 triệu xe, tăng 8% so với cùng kỳ",
   "19:35 Nông sản 4747: Thái Lan dự kiến tăng nhập khẩu ngô 44% khi nguồn hàng từ Mỹ được nối lại",
   "19:40 Vĩ mô 4748: Stournaras (ECB): Hiện có rất ít bằng chứng về tác động vòng hai đáng kể",
   "19:49 Năng lượng 4749: Rubio: Xung đột Nga - Ukraine có thể lan rộng hơn nữa",
@@ -912,6 +912,7 @@
   "18:29 Nông sản 4983: Theo các nguồn tin thị trường, hơn 20.000 ha cây trồng tại Ukraine đã bị mất trong năm nay",
   "18:43 Năng lượng 4984: Theo KazTransOil, Kazakhstan vận chuyển 42 triệu tấn dầu thô trong tháng 1–11, tăng 3% so với cùng kỳ năm trước",
   "18:46 Nguyên liệu công nghiệp 4985: Giá dầu cọ giảm hơn 1% do lo ngại tồn kho, đồng ringgit yếu hơn giúp hạn chế đà giảm",
-  "18:58 Vĩ mô 4986: Pesole (ING): Đồng USD có thể gần đỉnh ngắn hạn nhưng vẫn còn dư địa tăng khi thị trường định giá thêm các đợt tăng lãi suất của Fed"
+  "18:58 Vĩ mô 4986: Pesole (ING): Đồng USD có thể gần đỉnh ngắn hạn nhưng vẫn còn dư địa tăng khi thị trường định giá thêm các đợt tăng lãi suất của Fed",
+  "19:01 Kim loại 4987: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 1,78% lên 785,21 nhân dân tệ/gram vào đầu phiên giao dịch buổi tối thứ Năm ngày 3/12"
  ]
 }
