@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12250,
+  "SFI Thông tin FA": 12251,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1654
  },
@@ -732,11 +732,11 @@
   "32659be304aa",
   "301dd0c6b616",
   "9b4dbbde8f88",
-  "341ca9e1b9a6"
+  "341ca9e1b9a6",
+  "bd64b2db4554"
  ],
- "luot": "2026-12-03 21:10",
+ "luot": "2026-12-03 21:15",
  "bai": [
-  "20:43 Nguyên liệu công nghiệp 4769: Giá bông Brazil tăng 6,1% trong tháng 11 nhờ lập trường bán chắc tay của người bán",
   "20:47 Kim loại 4770: Giá bạc giao ngay tăng 4% trong phiên, lên 44,87 USD/ounce",
   "20:55 Nông sản 4771: Sản lượng ngũ cốc của Nga đạt 144 triệu tấn trong năm 2026, theo một bộ trưởng Nga",
   "20:57 Nông sản 4772: Ngày 30/11/2026, USDA xác nhận hợp đồng xuất khẩu 540.000 tấn đậu tương của Mỹ đến Trung Quốc, giao trong niên vụ 2026/27",
@@ -935,6 +935,7 @@
   "20:35 Vĩ mô 5006: Lợi suất trái phiếu Kho bạc Mỹ tiếp tục giảm sau khi có số liệu",
   "20:38 Năng lượng 5007: Bộ trưởng Tài chính Séc và Ba Lan sẽ thảo luận về kế hoạch của Praha đánh thuế lợi nhuận đột biến đối với ngành lọc dầu, động thái có thể ảnh hưởng đến tập…",
   "20:44 Vĩ mô 5008: Revelio Labs (công ty dữ liệu thị trường lao động Mỹ) cho biết số việc làm phi nông nghiệp tăng 37.600 trong tháng 11 so với tháng trước",
-  "21:07 Vĩ mô 5009: Credit Agricole: Việc làm phi nông nghiệp tháng 11 của Mỹ được dự báo hạ nhiệt nhưng vẫn ở mức vững chắc"
+  "21:07 Vĩ mô 5009: Credit Agricole: Việc làm phi nông nghiệp tháng 11 của Mỹ được dự báo hạ nhiệt nhưng vẫn ở mức vững chắc",
+  "21:13 Vĩ mô 5010: Doanh số bán lẻ ô tô con Trung Quốc giảm 24% so với cùng kỳ trong 1–30/11"
  ]
 }
