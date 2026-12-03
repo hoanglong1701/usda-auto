@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12320,
+  "SFI Thông tin FA": 12321,
   "SFI - Báo cáo hàng hóa": 375,
-  "SFI Thông tin Nông sản": 1662
+  "SFI Thông tin Nông sản": 1663
  },
  "hash": [
   "42fcba482763",
@@ -764,12 +764,12 @@
   "fc6a7c6920be",
   "0d3079530a72",
   "87095e1a9def",
-  "ab817cf51b50"
+  "ab817cf51b50",
+  "0aea0d6f94d2",
+  "7af34ef87aab"
  ],
- "luot": "2026-12-04 04:40",
+ "luot": "2026-12-04 04:45",
  "bai": [
-  "22:31 Năng lượng 4802: Theo EIA, nhu cầu dầu thô ngầm định của Mỹ trong tuần kết thúc 27/11 đạt 19,322 triệu thùng/ngày (kỳ trước: 20,157 triệu thùng/ngày)",
-  "22:31 Năng lượng 4803: Theo EIA, nhu cầu xăng ngầm định của Mỹ trong tuần kết thúc 27/11 đạt 9,5719 triệu thùng/ngày (kỳ trước: 9,628 triệu thùng/ngày)",
   "22:31 Năng lượng 4804: Theo EIA, tỷ lệ vận hành công suất của các nhà máy lọc dầu Mỹ trong tuần kết thúc 27/11 đạt 97,8%, cao hơn dự báo 97,3% và kỳ trước 97,5%",
   "22:37 Nông sản 4805: Lúa mì mùa đông đạt mức cao nhất trong một thập kỷ khi bão đe dọa hoạt động canh tác nông trại",
   "22:47 Vĩ mô 4806: Uganda sẽ công bố ước tính GDP được tính lại theo năm cơ sở mới vào ngày 3/12",
@@ -967,6 +967,8 @@
   "03:27 Nông sản 5040: Sản lượng ngô Mỹ đứng thứ hai trong lịch sử, đạt 15,9 tỷ giạ",
   "03:41 Vĩ mô 5041: Trump: Chủ tịch Fed Warsh ca ngợi kinh tế Mỹ, đùa có thể sẽ tăng lãi suất",
   "03:56 Nguyên liệu công nghiệp 5042: Xuất khẩu cà phê robusta của Brazil tăng 72,5%",
-  "04:22 Vĩ mô 5043: Hộ gia đình Nhật Bản tăng mua trái phiếu chính phủ khi lợi suất tăng"
+  "04:22 Vĩ mô 5043: Hộ gia đình Nhật Bản tăng mua trái phiếu chính phủ khi lợi suất tăng",
+  "04:42 Nguyên liệu công nghiệp 5044: Cocatrel đặt mục tiêu khôi phục xuất khẩu cà phê trong năm 2027",
+  "04:42 Nông sản 5045: Người trồng ngô Brazil đối mặt với sự đánh đổi phân bón tồi tệ nhất trong gần 5 năm"
  ]
 }
