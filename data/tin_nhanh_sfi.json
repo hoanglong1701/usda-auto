@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12095,
+  "SFI Thông tin FA": 12097,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1634
  },
@@ -610,12 +610,12 @@
   "53573a516d89",
   "496d95049a10",
   "49e3e25fe732",
-  "8950a68e6a06"
+  "8950a68e6a06",
+  "ce933925924d",
+  "bc83bef2f16d"
  ],
- "luot": "2026-12-03 08:00",
+ "luot": "2026-12-03 08:05",
  "bai": [
-  "08:00 Kim loại 4565: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,85% xuống 769 nhân dân tệ/gram khi mở cửa phiên sáng thứ Tư ngày 02/12, trong khi bạc T+D giảm 1,4% xuống…",
-  "08:00 Kim loại 4566: Thiếc LME giảm hơn 2% trong phiên xuống 40.165 USD/tấn",
   "08:06 Nông sản 4567: Hợp đồng ngũ cốc đóng cửa tăng khi các giao dịch bán nhanh đậu tương vượt 1 triệu tấn",
   "08:07 Năng lượng 4568: Dầu Brent vượt mốc 95 USD/thùng, tăng 0,42% trong phiên",
   "08:22 Vĩ mô 4569: Ngân hàng trung ương Trung Quốc bơm 706 tỷ nhân dân tệ qua repo đảo ngược kỳ hạn qua đêm với lãi suất 1,25%: thông báo",
@@ -813,6 +813,8 @@
   "06:41 Kim loại 4855: Theo Công ty vốn quốc tế Trung Quốc, sự phục hồi kim loại quý có thể chờ đợi bước ngoặt tỷ giá; Giá vàng trung bình năm 2027 đạt mức 4.300 USD/oz",
   "07:14 Vĩ mô 4856: Theo ước tính, Ngân hàng Nhân dân Trung Quốc (PBOC) có thể cố định tỷ giá tham chiếu nhân dân tệ ở mức 6,6606 CNY/USD",
   "07:30 Vĩ mô 4857: Chỉ số PMI sản xuất tháng 11 ở Hong Kong từ §SP§ Global 49,2 | Dự báo: -; Kỳ trước: 50,2",
-  "07:30 Vĩ mô 4858: Chỉ số PMI tháng 11 ở Nhật Bản: PMI tổng hợp (bản cuối): 51,7 | trước 51,5"
+  "07:30 Vĩ mô 4858: Chỉ số PMI tháng 11 ở Nhật Bản: PMI tổng hợp (bản cuối): 51,7 | trước 51,5",
+  "08:01 Kim loại 4860: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,43% lên 782,5 nhân dân tệ/gram và bạc T+D tăng 4,25% lên 10.558 nhân dân tệ/kg trong phiên giao dịch đầu…",
+  "08:03 Kim loại 4861: Hợp đồng palladium tương lai được giao dịch nhiều nhất tại Trung Quốc tăng 6% lên 223 nhân dân tệ/gram, trong khi bạch kim tăng hơn 2% lên 320,70 nhân dân…"
  ]
 }
