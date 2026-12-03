@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12151,
+  "SFI Thông tin FA": 12152,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1637
  },
@@ -659,11 +659,11 @@
   "7536eba0404c",
   "e49efbae4ac3",
   "607606da1bff",
-  "cb20bd4b1638"
+  "cb20bd4b1638",
+  "c206fce3ddd5"
  ],
- "luot": "2026-12-03 15:00",
+ "luot": "2026-12-03 15:05",
  "bai": [
-  "15:13 Nguyên liệu công nghiệp 4695: Giá dầu cọ BMD giao dịch kỳ hạn tăng hơn 4% trong phiên, lên 4.411 ringgit/tấn",
   "15:18 Vĩ mô 4696: Theo HSBC, thị trường đang đánh giá lại mức lãi suất dài hạn của Mỹ",
   "15:39 Vĩ mô 4697: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm tăng lên 4,970%, mức cao nhất trong hai tuần",
   "15:41 Vĩ mô 4698: Lợi suất trái phiếu chính phủ Anh kỳ hạn 10 năm tăng lên 5,279%, mức cao nhất trong hai tuần",
@@ -862,6 +862,7 @@
   "14:31 Kim loại 4933: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,78% lên 785,21 nhân dân tệ/gram vào thứ Năm ngày 3/12. Bạc T+D tăng 7,42% lên 10.880 nhân dân tệ/kg",
   "14:33 Năng lượng 4934: Các tập đoàn năng lượng vùng Vịnh mở rộng đầu tư ra nước ngoài để phòng ngừa rủi ro chiến sự Iran",
   "14:46 Vĩ mô 4935: Rehn (ECB): ECB có thể kết luận rằng việc tăng lãi suất vào tháng 12 là cần thiết",
-  "14:56 Năng lượng 4936: Viện nghiên cứu CNPC dự báo nhu cầu dầu mỏ toàn cầu đạt đỉnh vào năm 2035"
+  "14:56 Năng lượng 4936: Viện nghiên cứu CNPC dự báo nhu cầu dầu mỏ toàn cầu đạt đỉnh vào năm 2035",
+  "15:01 Năng lượng 4937: Theo Enterprise Singapore, tồn kho nhiên liệu chưng cất nhẹ tăng 1,566 triệu thùng lên 13,08 triệu thùng trong tuần kết thúc ngày 02/12, mức cao nhất trong bảy…"
  ]
 }
