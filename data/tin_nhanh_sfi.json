@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12104,
+  "SFI Thông tin FA": 12106,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1634
  },
@@ -618,12 +618,12 @@
   "5237ae42002e",
   "6138c3d8ff04",
   "bb1370faa296",
-  "2c7eab568979"
+  "2c7eab568979",
+  "7e2779d1014c",
+  "933aef405dbe"
  ],
- "luot": "2026-12-03 08:45",
+ "luot": "2026-12-03 08:50",
  "bai": [
-  "09:03 Kim loại 4573: Hợp đồng liti hydroxit kỳ hạn giao dịch sôi động nhất tăng 6,56% lên 78.360 nhân dân tệ/tấn, khối lượng vị thế mở tăng hơn 7.800 lô",
-  "09:04 Kim loại 4574: Hợp đồng liti cacbonat kỳ hạn giao dịch sôi động nhất của Trung Quốc tăng 4% trong phiên lên 87.540 nhân dân tệ/tấn",
   "09:07 Năng lượng 4575: WSJ: Phong tỏa của Mỹ không ngăn được xuất khẩu dầu của Iran, hơn 180 lô hàng đã được vận chuyển",
   "09:20 Vĩ mô 4576: Kihara (Chánh văn phòng Nội các Nhật Bản): Ngân hàng Trung ương Nhật Bản dự kiến sẽ phối hợp chặt chẽ với chính phủ để đạt mục tiêu lạm phát 2% một cách ổn định",
   "09:32 Năng lượng 4577: Giá dầu tiếp tục tăng do các vụ tấn công tàu thuyền tại eo biển Hormuz",
@@ -821,6 +821,8 @@
   "08:22 Vĩ mô 4864: PBOC rút 255 tỷ nhân dân tệ khỏi thị trường thông qua hoạt động thị trường mở",
   "08:28 Vĩ mô 4865: Hợp đồng ethylene glycol tương lai được giao dịch nhiều nhất tại Trung Quốc tăng 4% trong phiên lên 5.509 nhân dân tệ/tấn",
   "08:42 Kim loại 4866: Hợp đồng palladium tương lai được giao dịch nhiều nhất tại Trung Quốc tăng hơn 8% trong phiên, lên 227,20 nhân dân tệ/gram",
-  "08:42 Kim loại 4867: Hợp đồng bạc tương lai được giao dịch nhiều nhất tại Thượng Hải tăng 4% lên 10.636 nhân dân tệ/kg"
+  "08:42 Kim loại 4867: Hợp đồng bạc tương lai được giao dịch nhiều nhất tại Thượng Hải tăng 4% lên 10.636 nhân dân tệ/kg",
+  "08:45 Vĩ mô 4868: Chỉ số PMI tháng 11 ở Trung Quốc: §SP§ Global/Xếp hạng PMI Dịch vụ Tổng hợp Trung Quốc: 51,4 | dự báo 50,6 | trước 50,8",
+  "08:46 Vĩ mô 4869: Thống đốc PBOC Pan Gongsheng cho biết ngân hàng trung ương sẽ tiếp tục đánh giá tác động của AI đối với tăng trưởng kinh tế, chính sách tiền tệ và ổn định tài…"
  ]
 }
