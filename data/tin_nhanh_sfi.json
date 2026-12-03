@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12189,
+  "SFI Thông tin FA": 12195,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1645
  },
@@ -693,13 +693,13 @@
   "01a9eb50862f",
   "0bc6478859a1",
   "3b9d36e5da9f",
-  "394bcf3a9572"
+  "394bcf3a9572",
+  "5dcaa3b9b0a1",
+  "46708de9650a",
+  "0f946a3f5246"
  ],
- "luot": "2026-12-03 17:15",
+ "luot": "2026-12-03 17:20",
  "bai": [
-  "18:34 Năng lượng 4730: Iran cảnh báo sẽ trả đũa hạ tầng khu vực nếu nhà máy lọc dầu bị tấn công",
-  "18:35 Nông sản 4731: Nguồn cung thịt bò toàn cầu sẽ giảm do sản lượng ở các nước xuất khẩu chủ chốt suy giảm",
-  "18:42 Nông sản 4732: Nga cho rằng đề xuất ngừng bắn trên Biển Đen của Ukraine không thể diễn ra sau vụ tấn công cầu Crimea",
   "18:55 Nguyên liệu công nghiệp 4733: Nhập khẩu dầu cọ của Ấn Độ đạt mức cao nhất trong 15 tháng khi lượng mua dầu hướng dương giảm",
   "18:58 Nguyên liệu công nghiệp 4734: Theo SGS, Malaysia xuất khẩu 941.864 tấn dầu cọ trong ngày 1-30/11/2026, giảm 13,01% so với 1.082.686 tấn cùng kỳ tháng trước",
   "19:01 Kim loại 4735: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải giảm 0,27% xuống 773,49 nhân dân tệ/gram trong phiên chiều tối thứ Tư ngày 2/12, trong khi bạc T+D tăng 2,19% lên…",
@@ -896,6 +896,9 @@
   "17:04 Vĩ mô 4967: Lagarde (ECB): Hiện đang xử lý hồ sơ từ khoảng 30 tổ chức tìm kiếm hạn mức repo từ ngân hàng trung ương",
   "17:07 Vĩ mô 4968: Trái phiếu Kho bạc Mỹ tiếp tục tăng giá, lợi suất kỳ hạn 2 năm giảm 5 điểm cơ bản trong ngày xuống 4,81%",
   "17:07 Vĩ mô 4969: Stournaras (ECB): Khả năng ECB tăng lãi suất 25 điểm cơ bản vào tháng 12 là rất cao, lộ trình lãi suất 2027 vẫn chưa rõ",
-  "17:12 Kim loại 4970: Giá vàng và bạc cùng tăng, bạc giao ngay tăng hơn 4%"
+  "17:12 Kim loại 4970: Giá vàng và bạc cùng tăng, bạc giao ngay tăng hơn 4%",
+  "17:16 Vĩ mô 4971: Tanguy, cố vấn kinh tế của Le Pen, cho biết thị trường sẽ trừng phạt nước Pháp nếu bà Le Pen không thực hiện kế hoạch tiết kiệm ngân sách",
+  "17:18 Kim loại 4972: Scotiabank hạ xếp hạng vàng từ overweight xuống underweight",
+  "17:18 Vĩ mô 4973: Chi phí phòng hộ biến động USD lên mức cao nhất tám tháng trước dữ liệu việc làm Mỹ và quyết định của Fed"
  ]
 }
