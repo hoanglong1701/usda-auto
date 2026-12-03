@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12117,
+  "SFI Thông tin FA": 12118,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1634
+  "SFI Thông tin Nông sản": 1635
  },
  "hash": [
   "42fcba482763",
@@ -630,11 +630,11 @@
   "2914dbb17b77",
   "75131152bda6",
   "d3e0fb8da739",
-  "ac634ddb8e64"
+  "ac634ddb8e64",
+  "8d48e35eb364"
  ],
- "luot": "2026-12-03 10:05",
+ "luot": "2026-12-03 10:10",
  "bai": [
-  "11:52 Vĩ mô 4666: Nagahama: Chính phủ Nhật Bản có thể xem xét lại tuyên bố chung với BoJ cam kết chống giảm phát",
   "11:53 Vĩ mô 4667: Trump: Sau khi các công ty nước ngoài này được xây dựng và đi vào hoạt động, sản phẩm họ sản xuất tại Mỹ sẽ ngay lập tức được miễn thuế quan, và thuế quan sẽ…",
   "11:57 Vĩ mô 4668: Trump: Thành tựu của Mỹ đều nhờ tôi, thuế quan thúc đẩy đầu tư kỷ lục",
   "12:03 Nông sản 4669: Bộ Quốc phòng Nga cho biết đã tấn công một tàu chở vật tư quân sự của Ukraine ở Biển Đen",
@@ -833,6 +833,7 @@
   "09:22 Năng lượng 4878: Giá dầu tăng phiên thứ ba liên tiếp khi các cuộc tấn công vào tàu thuyền ở Vùng Vịnh làm gia tăng lo ngại về nguồn cung",
   "09:38 Kim loại 4879: BHP kỳ vọng mỏ Josemaria và Filo sản xuất khoảng 97 triệu oz vàng và 1,8 tỷ oz bạc",
   "09:38 Kim loại 4880: BHP: Dự án Vicuña đang được tiến hành dưới dạng phát triển tích hợp gồm ba giai đoạn. Tinh quặng đồng giai đoạn 1 sẽ được vận chuyển đến các cảng Chile",
-  "09:38 Kim loại 4881: BHP kỳ vọng mỏ Josemaria và Filo sản xuất khoảng 47 triệu tấn đồng trong hơn 70 năm"
+  "09:38 Kim loại 4881: BHP kỳ vọng mỏ Josemaria và Filo sản xuất khoảng 47 triệu tấn đồng trong hơn 70 năm",
+  "10:08 Nông sản 4896: Giá lúa mì tăng khi băng giá mùa đông đe dọa xuất khẩu của Nga"
  ]
 }
