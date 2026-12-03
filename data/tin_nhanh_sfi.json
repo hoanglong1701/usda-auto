@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12187,
+  "SFI Thông tin FA": 12189,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1645
  },
@@ -692,11 +692,11 @@
   "a83b88aa8c97",
   "01a9eb50862f",
   "0bc6478859a1",
-  "3b9d36e5da9f"
+  "3b9d36e5da9f",
+  "394bcf3a9572"
  ],
- "luot": "2026-12-03 17:10",
+ "luot": "2026-12-03 17:15",
  "bai": [
-  "18:30 Năng lượng 4729: EU sẽ bãi bỏ mục tiêu lưu trữ khí đốt bắt buộc, chuyển sang cơ chế thị trường",
   "18:34 Năng lượng 4730: Iran cảnh báo sẽ trả đũa hạ tầng khu vực nếu nhà máy lọc dầu bị tấn công",
   "18:35 Nông sản 4731: Nguồn cung thịt bò toàn cầu sẽ giảm do sản lượng ở các nước xuất khẩu chủ chốt suy giảm",
   "18:42 Nông sản 4732: Nga cho rằng đề xuất ngừng bắn trên Biển Đen của Ukraine không thể diễn ra sau vụ tấn công cầu Crimea",
@@ -895,6 +895,7 @@
   "16:59 Kim loại 4966: Giá vàng giao ngay tăng hơn 1% trong ngày, lên 3.697,29 USD/ounce",
   "17:04 Vĩ mô 4967: Lagarde (ECB): Hiện đang xử lý hồ sơ từ khoảng 30 tổ chức tìm kiếm hạn mức repo từ ngân hàng trung ương",
   "17:07 Vĩ mô 4968: Trái phiếu Kho bạc Mỹ tiếp tục tăng giá, lợi suất kỳ hạn 2 năm giảm 5 điểm cơ bản trong ngày xuống 4,81%",
-  "17:07 Vĩ mô 4969: Stournaras (ECB): Khả năng ECB tăng lãi suất 25 điểm cơ bản vào tháng 12 là rất cao, lộ trình lãi suất 2027 vẫn chưa rõ"
+  "17:07 Vĩ mô 4969: Stournaras (ECB): Khả năng ECB tăng lãi suất 25 điểm cơ bản vào tháng 12 là rất cao, lộ trình lãi suất 2027 vẫn chưa rõ",
+  "17:12 Kim loại 4970: Giá vàng và bạc cùng tăng, bạc giao ngay tăng hơn 4%"
  ]
 }
