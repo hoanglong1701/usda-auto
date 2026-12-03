@@ -5,8 +5,8 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12237,
-  "SFI - Báo cáo hàng hóa": 369,
+  "SFI Thông tin FA": 12245,
+  "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1654
  },
  "hash": [
@@ -726,12 +726,12 @@
   "c67f9648051a",
   "8a317a55aed3",
   "adeb5a28ff59",
-  "ac552ba9b127"
+  "ac552ba9b127",
+  "acb1060b07ca",
+  "c8f8fe67c246"
  ],
- "luot": "2026-12-03 20:30",
+ "luot": "2026-12-03 20:35",
  "bai": [
-  "20:22 Kim loại 4763: Theo Asahi News, Bộ trưởng Tài chính Nhật Bản Katayama và Bessent dự kiến gặp nhau hôm nay để trao đổi quan điểm về tỷ giá đồng yen",
-  "20:26 Kim loại 4764: Giá palladium giao ngay tiếp tục tăng, nhích gần 5% lên 942,50 USD/ounce",
   "20:28 Vĩ mô 4765: Bộ trưởng Tài chính Nhật Bản dự kiến hội đàm trực tuyến với Bộ trưởng Tài chính Mỹ về đồng yen",
   "20:40 Nông sản 4766: Đậu tương giao dịch tăng ngay từ đầu phiên thứ Tư",
   "20:40 Nguyên liệu công nghiệp 4767: Bông tăng nhẹ hơn trong phiên thứ Tư",
@@ -929,6 +929,8 @@
   "20:11 Kim loại 5000: Vàng giao ngay nới đà tăng trong phiên lên 3%",
   "20:12 Năng lượng 5001: Theo MarketWatch/TradingView, dầu WTI giảm xuống dưới 85 USD/thùng, giảm 2,77% trong phiên",
   "20:19 Năng lượng 5002: RBC: Eni có thể nâng dự báo sản lượng",
-  "20:27 Nông sản 5003: El Niño mạnh có thể thúc đẩy giá lúa mì và làm giảm nguồn cung lương thực toàn cầu"
+  "20:27 Nông sản 5003: El Niño mạnh có thể thúc đẩy giá lúa mì và làm giảm nguồn cung lương thực toàn cầu",
+  "20:33 Nông sản 5004: BÁO CÁO DOANH SỐ XUẤT KHẨU – TUẦN KẾT THÚC 26/11/2026",
+  "20:33 Nông sản 5005: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 26/11/2026"
  ]
 }
