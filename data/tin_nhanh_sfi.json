@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12206,
+  "SFI Thông tin FA": 12207,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1647
  },
@@ -704,11 +704,11 @@
   "d623ab01ef34",
   "e0f935d7a5c7",
   "4ac697b60ea7",
-  "be4fee9b5843"
+  "be4fee9b5843",
+  "4e63e6a2a818"
  ],
- "luot": "2026-12-03 18:20",
+ "luot": "2026-12-03 18:25",
  "bai": [
-  "19:19 Nông sản 4741: Vụ ngô Mỹ năm 2026 đạt sản lượng lớn thứ hai trong lịch sử, hàm lượng protein tăng",
   "19:22 Kim loại 4742: Giá vàng kỳ hạn New York tăng 1% trong phiên giao dịch, lên 3.664 USD/ounce",
   "19:22 Vĩ mô 4743: Khảo sát Reuters: cả 93 nhà kinh tế dự báo Fed sẽ nâng lãi suất quỹ liên bang lên 4%-4,25% vào ngày 9/12",
   "19:22 Vĩ mô 4744: Khảo sát Reuters: 44 trong số 55 nhà kinh tế cho biết rủi ro đối với triển vọng lãi suất cuối cùng của lãi suất quỹ liên bang nghiêng về mức đỉnh cao hơn dự…",
@@ -907,6 +907,7 @@
   "17:54 Kim loại 4978: Vàng giao ngay tăng 2% trong phiên",
   "18:00 Vĩ mô 4979: Chuyên gia Convera cho rằng euro có thể phục hồi nếu kỳ vọng tăng lãi suất Fed giảm",
   "18:03 Năng lượng 4980: Quân đội Ukraine cho biết đã tấn công một nhà máy lọc dầu ở vùng Tatarstan của Nga",
-  "18:17 Nguyên liệu công nghiệp 4981: MPOB: Hoạt động pha trộn dầu cọ tuân thủ quy định"
+  "18:17 Nguyên liệu công nghiệp 4981: MPOB: Hoạt động pha trộn dầu cọ tuân thủ quy định",
+  "18:25 Năng lượng 4982: Tập đoàn CNNC Mining Technology cho biết ngày 2/12 Viện Nghiên cứu Hóa công và Luyện kim Bắc Kinh, CNNC Overseas, CNNC Guangdong Mining và CNNC Jiangxi Mining…"
  ]
 }
