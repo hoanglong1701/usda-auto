@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12132,
+  "SFI Thông tin FA": 12133,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1635
  },
@@ -646,11 +646,11 @@
   "821cfa897c5f",
   "48b454a3fd56",
   "7435168397c6",
-  "0dfb696c4a5a"
+  "0dfb696c4a5a",
+  "07f41e569882"
  ],
- "luot": "2026-12-03 12:10",
+ "luot": "2026-12-03 12:15",
  "bai": [
-  "13:42 Vĩ mô 4682: Xác suất lãi suất ECB: thị trường định giá các khả năng thay đổi lãi suất điều hành của Ngân hàng Trung ương châu Âu (ECB) trong các cuộc họp sắp tới",
   "13:44 Kim loại 4683: Hợp đồng tương lai có khối lượng giao dịch lớn nhất tại Thượng Hải tăng 4% trong phiên, lên 323.560 nhân dân tệ/tấn",
   "13:46 Năng lượng 4684: Hải quân IRGC: hai tàu chở dầu trúng thủy lôi đêm qua",
   "13:51 Năng lượng 4685: Vệ binh Cách mạng Iran: Việc một tàu chở dầu lại trúng thủy lôi một lần nữa cho thấy rủi ro khi đi qua tuyến đường thủy chiến lược này bằng các tuyến không…",
@@ -849,6 +849,7 @@
   "11:31 Năng lượng 4920: Theo Viện nghiên cứu CNPC, ngành giao thông vận tải sẽ chiếm khoảng 33% lượng dầu tiêu thụ của Trung Quốc vào năm 2040 và gần 20% vào năm 2060",
   "11:31 Năng lượng 4921: Theo Viện nghiên cứu CNPC, nhu cầu khí tự nhiên của Trung Quốc sẽ đạt 600-650 tỷ mét khối vào giai đoạn 2035-2040 trong kịch bản cơ sở",
   "11:53 Vĩ mô 4922: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 20 năm tăng 6,5 điểm cơ bản lên 3,705%",
-  "12:10 Nông sản 4923: Interfax, dẫn lời Bộ Quốc phòng Nga, đưa tin Nga đã tấn công hai tàu gần Odesa, Ukraine"
+  "12:10 Nông sản 4923: Interfax, dẫn lời Bộ Quốc phòng Nga, đưa tin Nga đã tấn công hai tàu gần Odesa, Ukraine",
+  "12:10 Nông sản 4924: Theo Interfax, dẫn lời Bộ Quốc phòng Nga, Nga đã tấn công hai tàu gần Odesa, Ukraine. (Chưa được xác nhận độc lập.)"
  ]
 }
