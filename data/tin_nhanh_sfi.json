@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12306,
+  "SFI Thông tin FA": 12307,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1660
  },
@@ -753,11 +753,11 @@
   "8ff7f98a9fde",
   "8b22cc108abe",
   "d15d5adb51fc",
-  "7c5dcc400cfc"
+  "7c5dcc400cfc",
+  "ec7892d43c23"
  ],
- "luot": "2026-12-04 01:55",
+ "luot": "2026-12-04 02:00",
  "bai": [
-  "22:18 Nông sản 4791: Diện tích trồng lúa mì của Ấn Độ gặp trở ngại sau mùa gió mùa yếu",
   "22:25 Năng lượng 4792: Theo The Telegraph, Thủ tướng Anh Burnham sẽ trì hoãn quyết định về mỏ dầu Rosebank đến năm sau",
   "22:30 Năng lượng 4793: Theo EIA, tồn kho dầu thô tại Cushing (Mỹ) trong tuần kết thúc 27/11 giảm 590.000 thùng (kỳ trước: giảm 534.000 thùng)",
   "22:30 Năng lượng 4794: Theo EIA, lượng dầu thô đưa vào chế biến tại các nhà máy lọc dầu Mỹ trong tuần kết thúc 27/11 tăng 59.000 thùng/ngày (kỳ trước: tăng 428.000 thùng/ngày)",
@@ -956,6 +956,7 @@
   "01:15 Nông sản 5027: Doanh số xuất khẩu đậu tương Mỹ phục hồi trong tuần kết thúc 26/11",
   "01:30 Kim loại 5029: Giá vàng giao dịch T+D tại Sở Giao dịch Vàng Thượng Hải tăng 2,42% lên 803,42 nhân dân tệ/gram trong phiên tối thứ Năm. Bạc T+D tăng 2,23% lên 10.983 nhân dân…",
   "01:39 Nguyên liệu công nghiệp 5030: Ngân hàng Nhà nước Pakistan (SBP) cho phép các ngân hàng xử lý thêm 416.000 tấn xuất khẩu đường",
-  "01:52 Năng lượng 5031: ENI đã bắt đầu khoan tại lô dầu Junin 5 của Venezuela theo một hợp đồng mới"
+  "01:52 Năng lượng 5031: ENI đã bắt đầu khoan tại lô dầu Junin 5 của Venezuela theo một hợp đồng mới",
+  "01:58 Nông sản 5032: Quân đội Nga cho biết đã tấn công trung tâm dữ liệu, xưởng sản xuất UAV và một tàu tại Ukraine"
  ]
 }
