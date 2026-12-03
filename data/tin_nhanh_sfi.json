@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12224,
+  "SFI Thông tin FA": 12225,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1652
+  "SFI Thông tin Nông sản": 1653
  },
  "hash": [
   "42fcba482763",
@@ -717,11 +717,11 @@
   "8e0d46e6314d",
   "01e08aa6865e",
   "756601a209fe",
-  "2fcb5cf70c4d"
+  "2fcb5cf70c4d",
+  "e0427ac5c437"
  ],
- "luot": "2026-12-03 19:55",
+ "luot": "2026-12-03 20:00",
  "bai": [
-  "20:02 Vĩ mô 4754: Khảo sát Reuters: các nhà phân tích dự kiến đồng rúp Nga sẽ suy yếu xuống 92 rúp/USD trong 12 tháng tới, từ dự báo trước đó là 87,75 rúp/USD",
   "20:02 Vĩ mô 4755: Khảo sát Reuters: các nhà phân tích dự kiến lãi suất chuẩn của Nga ở mức 14% vào cuối năm 2026, không đổi so với khảo sát trước",
   "20:03 Năng lượng 4756: Xuất khẩu dầu của vùng Vịnh giảm nhẹ trong tháng 11 khi các vụ tấn công tàu thuyền vẫn ở mức gần kỷ lục",
   "20:15 Vĩ mô 4757: USD/JPY giảm 60 pips xuống 161.04. Theo nguồn tin, Bộ trưởng Tài chính Nhật Bản dự kiến gặp Bộ trưởng Tài chính Mỹ Bessent vào ngày mai",
@@ -920,6 +920,7 @@
   "19:22 Kim loại 4991: Giá vàng giao ngay tăng 2,45% trong ngày, vượt mốc 3.750 USD/ounce",
   "19:23 Năng lượng 4992: Theo ICE, giá khí tự nhiên bán buôn tháng gần nhất tại Anh giảm 5% xuống 206,50 pence/therm",
   "19:27 Nông sản 4993: Sản lượng đậu tương của Ukraine năm 2026 giảm 29%",
-  "19:50 Nông sản 4994: Giá dầu đậu tương tăng làm biên lợi nhuận nghiền đậu tương tại Brazil được cải thiện"
+  "19:50 Nông sản 4994: Giá dầu đậu tương tăng làm biên lợi nhuận nghiền đậu tương tại Brazil được cải thiện",
+  "20:00 Vĩ mô 4995: Giá các hợp đồng tương lai trong nước Trung Quốc mở cửa phiên đêm đa phần giảm"
  ]
 }
