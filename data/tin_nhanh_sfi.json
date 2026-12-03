@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12144,
+  "SFI Thông tin FA": 12147,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1637
  },
@@ -655,12 +655,12 @@
   "14eafd9c3030",
   "8d42d0384a5c",
   "df63317010ca",
-  "385ceaebee1e"
+  "385ceaebee1e",
+  "7536eba0404c",
+  "e49efbae4ac3"
  ],
- "luot": "2026-12-03 14:30",
+ "luot": "2026-12-03 14:35",
  "bai": [
-  "14:26 Kim loại 4691: Đồng rand Nam Phi suy yếu khi dầu hồi phục và vàng giảm giá",
-  "14:30 Kim loại 4692: Giá vàng giao dịch kỳ hạn (T+D) trên Sở Giao dịch Vàng Thượng Hải giảm 0,27% xuống 773,49 nhân dân tệ/gram trong phiên đóng cửa ngày 2/12, trong khi giá bạc…",
   "14:36 Nông sản 4693: Xuất khẩu lúa mì mềm của EU niên vụ 2026/27 tính đến ngày 29/11 tăng 6%",
   "15:01 Vĩ mô 4694: Trung Quốc sẽ tăng cường thực thi luật chống độc quyền trong các lĩnh vực trọng điểm",
   "15:13 Nguyên liệu công nghiệp 4695: Giá dầu cọ BMD giao dịch kỳ hạn tăng hơn 4% trong phiên, lên 4.411 ringgit/tấn",
@@ -858,6 +858,8 @@
   "13:18 Nông sản 4929: Giá lúa mì Ấn Độ ngày 03/12/2026 ở mức 0,247 EUR/kg EXW, giảm nhẹ do việc bán ngũ cốc của nhà nước làm dịu giá bán buôn, trong khi giá bán lẻ bột mì vẫn duy…",
   "13:18 Nguyên liệu công nghiệp 4930: Giá đường tinh luyện tại châu Âu ngày 03/12/2026 ở mức 0,535 EUR/kg FCA, giảm nhẹ, trong khi giá bán buôn tại Ấn Độ tăng do nguồn cung ngắn hạn thắt chặt và…",
   "14:01 Vĩ mô 4931: Theo khảo sát của Reuters, Ngân hàng Trung ương Kazakhstan dự kiến giữ nguyên lãi suất chuẩn ở mức 15,75% vào thứ Sáu",
-  "14:19 Năng lượng 4932: Các nhà sản xuất dầu khí Trung Đông đẩy nhanh đầu tư ra nước ngoài, chuẩn bị cho gián đoạn nguồn cung kéo dài"
+  "14:19 Năng lượng 4932: Các nhà sản xuất dầu khí Trung Đông đẩy nhanh đầu tư ra nước ngoài, chuẩn bị cho gián đoạn nguồn cung kéo dài",
+  "14:31 Kim loại 4933: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,78% lên 785,21 nhân dân tệ/gram vào thứ Năm ngày 3/12. Bạc T+D tăng 7,42% lên 10.880 nhân dân tệ/kg",
+  "14:33 Năng lượng 4934: Các tập đoàn năng lượng vùng Vịnh mở rộng đầu tư ra nước ngoài để phòng ngừa rủi ro chiến sự Iran"
  ]
 }
