@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12167,
+  "SFI Thông tin FA": 12168,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1642
+  "SFI Thông tin Nông sản": 1643
  },
  "hash": [
   "42fcba482763",
@@ -675,14 +675,14 @@
   "679c21b90154",
   "661a240be719",
   "ce01fe493025",
-  "5735f76dc1dc"
+  "5735f76dc1dc",
+  "ebd5f2c87bd6",
+  "fb12d3d63f59",
+  "f01b854d588e",
+  "3d8755525f70"
  ],
- "luot": "2026-12-03 16:05",
+ "luot": "2026-12-03 16:10",
  "bai": [
-  "17:24 Vĩ mô 4711: Lợi suất trái phiếu chính phủ Pháp kỳ hạn 10 năm giảm 7 điểm cơ bản xuống 4,66%",
-  "17:29 Vĩ mô 4712: Chỉ số USD (DXY) tăng lên 104,794, mức cao nhất kể từ tháng 3/2025",
-  "17:34 Vĩ mô 4713: Lý Cường: Trung Quốc tự tin đạt mục tiêu kinh tế năm, tiếp tục hỗ trợ chính sách vĩ mô",
-  "17:39 Năng lượng 4714: Ngành y tế Gaza kích hoạt kế hoạch khẩn cấp cấp cao nhất sau khi WHO ngừng cung cấp nhiên liệu",
   "17:54 Nông sản 4715: EU tăng xuất khẩu lúa mì và nhập khẩu ngô nhưng cắt giảm lượng lúa mạch xuất khẩu",
   "18:09 Vĩ mô 4716: BMO dự báo Fed sẽ tăng lãi suất thêm hai lần trong vài tháng tới",
   "18:14 Nguyên liệu công nghiệp 4717: Giá dầu cọ tăng hơn 3% do đồng ringgit yếu hơn và giá dầu thô mạnh lên",
@@ -878,6 +878,10 @@
   "16:00 Vĩ mô 4949: Chỉ số PMI tháng 11 ở Eurozone: Bản tóm tắt PMI dịch vụ (bản cuối): 51,4 | dự báo 51,2 | trước 51,2",
   "16:01 Năng lượng 4950: Công ty dầu khí NIS của Serbia thuộc sở hữu Nga đang tìm cách gia hạn giấy phép miễn trừ trừng phạt của Mỹ",
   "16:01 Vĩ mô 4951: Ngân hàng Nhân dân Trung Quốc sẽ tiến hành hoạt động repo ngược hoàn toàn trị giá 800 tỷ nhân dân tệ trong ba tháng (91 ngày) vào ngày 4 tháng 12 năm 2026, sử…",
-  "16:02 Kim loại 4952: Tồn kho LME: nhôm giảm 225 tấn, đồng giảm 4.850 tấn, kẽm giảm 375 tấn, thiếc tăng 10 tấn, chì giảm 1.500 tấn và niken giảm 216 tấn"
+  "16:02 Kim loại 4952: Tồn kho LME: nhôm giảm 225 tấn, đồng giảm 4.850 tấn, kẽm giảm 375 tấn, thiếc tăng 10 tấn, chì giảm 1.500 tấn và niken giảm 216 tấn",
+  "16:06 Nông sản 4953: Giá gạo FOB Ấn Độ, ngày 3/12/2026 0,51 EUR/kg FOB",
+  "16:06 Nông sản 4954: Giá lúa mạch EU và Biển Đen, ngày 3/12/2026 0,12 EUR/kg CPT",
+  "16:06 Nông sản 4955: Giá ngô châu Âu, ngày 3/12/2026 0,285 EUR/kg EXW",
+  "16:06 Nguyên liệu công nghiệp 4956: Giá cà phê giảm tháng thứ 4 liên tiếp do lo ngại về nguồn cung và tăng trưởng"
  ]
 }
