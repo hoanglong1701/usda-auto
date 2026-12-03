@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12220,
+  "SFI Thông tin FA": 12222,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1650
  },
@@ -713,12 +713,12 @@
   "396697006933",
   "520918ecdff5",
   "c0dfaa71cd51",
-  "04a02fbc2e2a"
+  "04a02fbc2e2a",
+  "8e0d46e6314d",
+  "01e08aa6865e"
  ],
- "luot": "2026-12-03 19:20",
+ "luot": "2026-12-03 19:25",
  "bai": [
-  "19:50 Năng lượng 4750: Bão mùa đông làm gián đoạn xuất khẩu dầu thô tại các cảng lớn của Nga",
-  "19:55 Nông sản 4751: Giá lúa mì châu Âu giảm 7% trong tháng 11 khi rủi ro xuất khẩu tại Biển Đen gia tăng",
   "20:00 Vĩ mô 4752: Các hợp đồng tương lai Trung Quốc được giao dịch sôi động nhất tăng khi phiên đêm mở cửa",
   "20:01 Vĩ mô 4753: Lợi suất trái phiếu chính phủ Pháp kỳ hạn 10 năm giảm 12 điểm cơ bản trong phiên, xuống 4,61%",
   "20:02 Vĩ mô 4754: Khảo sát Reuters: các nhà phân tích dự kiến đồng rúp Nga sẽ suy yếu xuống 92 rúp/USD trong 12 tháng tới, từ dự báo trước đó là 87,75 rúp/USD",
@@ -916,6 +916,8 @@
   "19:01 Kim loại 4987: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 1,78% lên 785,21 nhân dân tệ/gram vào đầu phiên giao dịch buổi tối thứ Năm ngày 3/12",
   "19:06 Năng lượng 4988: Trung Quốc thử nghiệm đồng đốt amoniac xanh trong nhà máy nhiệt điện than 300 MW",
   "19:12 Vĩ mô 4989: Trái phiếu Đức tiếp tục tăng giá nhờ nhu cầu trú ẩn an toàn, lợi suất kỳ hạn 10 năm giảm 5 điểm cơ bản trong ngày xuống 3,26%",
-  "19:16 Nguyên liệu công nghiệp 4990: Giá dầu cọ giảm do triển vọng tồn kho kỷ lục"
+  "19:16 Nguyên liệu công nghiệp 4990: Giá dầu cọ giảm do triển vọng tồn kho kỷ lục",
+  "19:22 Kim loại 4991: Giá vàng giao ngay tăng 2,45% trong ngày, vượt mốc 3.750 USD/ounce",
+  "19:23 Năng lượng 4992: Theo ICE, giá khí tự nhiên bán buôn tháng gần nhất tại Anh giảm 5% xuống 206,50 pence/therm"
  ]
 }
