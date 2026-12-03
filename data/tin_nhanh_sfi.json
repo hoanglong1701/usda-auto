@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12218,
+  "SFI Thông tin FA": 12219,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1649
  },
@@ -711,11 +711,11 @@
   "50a863ba823b",
   "4683dbc1d1ea",
   "396697006933",
-  "520918ecdff5"
+  "520918ecdff5",
+  "c0dfaa71cd51"
  ],
- "luot": "2026-12-03 19:10",
+ "luot": "2026-12-03 19:15",
  "bai": [
-  "19:40 Vĩ mô 4748: Stournaras (ECB): Hiện có rất ít bằng chứng về tác động vòng hai đáng kể",
   "19:49 Năng lượng 4749: Rubio: Xung đột Nga - Ukraine có thể lan rộng hơn nữa",
   "19:50 Năng lượng 4750: Bão mùa đông làm gián đoạn xuất khẩu dầu thô tại các cảng lớn của Nga",
   "19:55 Nông sản 4751: Giá lúa mì châu Âu giảm 7% trong tháng 11 khi rủi ro xuất khẩu tại Biển Đen gia tăng",
@@ -914,6 +914,7 @@
   "18:46 Nguyên liệu công nghiệp 4985: Giá dầu cọ giảm hơn 1% do lo ngại tồn kho, đồng ringgit yếu hơn giúp hạn chế đà giảm",
   "18:58 Vĩ mô 4986: Pesole (ING): Đồng USD có thể gần đỉnh ngắn hạn nhưng vẫn còn dư địa tăng khi thị trường định giá thêm các đợt tăng lãi suất của Fed",
   "19:01 Kim loại 4987: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 1,78% lên 785,21 nhân dân tệ/gram vào đầu phiên giao dịch buổi tối thứ Năm ngày 3/12",
-  "19:06 Năng lượng 4988: Trung Quốc thử nghiệm đồng đốt amoniac xanh trong nhà máy nhiệt điện than 300 MW"
+  "19:06 Năng lượng 4988: Trung Quốc thử nghiệm đồng đốt amoniac xanh trong nhà máy nhiệt điện than 300 MW",
+  "19:12 Vĩ mô 4989: Trái phiếu Đức tiếp tục tăng giá nhờ nhu cầu trú ẩn an toàn, lợi suất kỳ hạn 10 năm giảm 5 điểm cơ bản trong ngày xuống 3,26%"
  ]
 }
