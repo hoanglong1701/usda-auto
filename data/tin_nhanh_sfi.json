@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12148,
+  "SFI Thông tin FA": 12150,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1637
  },
@@ -657,11 +657,11 @@
   "df63317010ca",
   "385ceaebee1e",
   "7536eba0404c",
-  "e49efbae4ac3"
+  "e49efbae4ac3",
+  "607606da1bff"
  ],
- "luot": "2026-12-03 14:45",
+ "luot": "2026-12-03 14:50",
  "bai": [
-  "14:36 Nông sản 4693: Xuất khẩu lúa mì mềm của EU niên vụ 2026/27 tính đến ngày 29/11 tăng 6%",
   "15:01 Vĩ mô 4694: Trung Quốc sẽ tăng cường thực thi luật chống độc quyền trong các lĩnh vực trọng điểm",
   "15:13 Nguyên liệu công nghiệp 4695: Giá dầu cọ BMD giao dịch kỳ hạn tăng hơn 4% trong phiên, lên 4.411 ringgit/tấn",
   "15:18 Vĩ mô 4696: Theo HSBC, thị trường đang đánh giá lại mức lãi suất dài hạn của Mỹ",
@@ -860,6 +860,7 @@
   "14:01 Vĩ mô 4931: Theo khảo sát của Reuters, Ngân hàng Trung ương Kazakhstan dự kiến giữ nguyên lãi suất chuẩn ở mức 15,75% vào thứ Sáu",
   "14:19 Năng lượng 4932: Các nhà sản xuất dầu khí Trung Đông đẩy nhanh đầu tư ra nước ngoài, chuẩn bị cho gián đoạn nguồn cung kéo dài",
   "14:31 Kim loại 4933: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,78% lên 785,21 nhân dân tệ/gram vào thứ Năm ngày 3/12. Bạc T+D tăng 7,42% lên 10.880 nhân dân tệ/kg",
-  "14:33 Năng lượng 4934: Các tập đoàn năng lượng vùng Vịnh mở rộng đầu tư ra nước ngoài để phòng ngừa rủi ro chiến sự Iran"
+  "14:33 Năng lượng 4934: Các tập đoàn năng lượng vùng Vịnh mở rộng đầu tư ra nước ngoài để phòng ngừa rủi ro chiến sự Iran",
+  "14:46 Vĩ mô 4935: Rehn (ECB): ECB có thể kết luận rằng việc tăng lãi suất vào tháng 12 là cần thiết"
  ]
 }
