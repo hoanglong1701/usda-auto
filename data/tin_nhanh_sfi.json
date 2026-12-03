@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12137,
+  "SFI Thông tin FA": 12138,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1635
  },
@@ -649,11 +649,11 @@
   "0dfb696c4a5a",
   "07f41e569882",
   "049819bb86e1",
-  "989205e52d41"
+  "989205e52d41",
+  "9b1cadded301"
  ],
- "luot": "2026-12-03 13:05",
+ "luot": "2026-12-03 13:10",
  "bai": [
-  "13:51 Năng lượng 4685: Vệ binh Cách mạng Iran: Việc một tàu chở dầu lại trúng thủy lôi một lần nữa cho thấy rủi ro khi đi qua tuyến đường thủy chiến lược này bằng các tuyến không…",
   "13:58 Năng lượng 4686: Vệ binh Cách mạng Iran (IRGC): Hải quân có hệ thống giám sát thông minh, mạng lưới tình báo toàn diện và kiểm soát hoạt động hoàn toàn tại eo biển Hormuz, từ…",
   "14:00 Vĩ mô 4687: Giá hợp đồng tương lai hàng hóa nội địa Trung Quốc đa số tăng vào giữa phiên",
   "14:11 Vĩ mô 4688: Yên Nhật giảm xuống dưới 160, gây sức ép buộc BOJ phát tín hiệu tăng lãi suất mạnh hơn",
@@ -852,6 +852,7 @@
   "12:10 Nông sản 4923: Interfax, dẫn lời Bộ Quốc phòng Nga, đưa tin Nga đã tấn công hai tàu gần Odesa, Ukraine",
   "12:10 Nông sản 4924: Theo Interfax, dẫn lời Bộ Quốc phòng Nga, Nga đã tấn công hai tàu gần Odesa, Ukraine. (Chưa được xác nhận độc lập.)",
   "12:37 Năng lượng 4925: Một nhà lập pháp cho biết đám cháy đã bùng phát tại một nhà máy hóa dầu ở tỉnh Chubut, Argentina",
-  "13:01 Vĩ mô 4926: Chỉ số PMI dịch vụ tháng 11 ở Nga từ §SP§ Global 49,2 | Dự báo: 50,1; Kỳ trước: 50,1"
+  "13:01 Vĩ mô 4926: Chỉ số PMI dịch vụ tháng 11 ở Nga từ §SP§ Global 49,2 | Dự báo: 50,1; Kỳ trước: 50,1",
+  "13:08 Năng lượng 4927: Nhu cầu dầu mỏ làm nguyên liệu hóa dầu của Trung Quốc dự kiến đạt đỉnh đi ngang sau năm 2045 ở mức khoảng 290 triệu tấn, tăng 58% so với mức năm 2025"
  ]
 }
