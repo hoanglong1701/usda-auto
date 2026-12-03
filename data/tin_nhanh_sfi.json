@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12209,
+  "SFI Thông tin FA": 12211,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1648
+  "SFI Thông tin Nông sản": 1649
  },
  "hash": [
   "42fcba482763",
@@ -707,11 +707,11 @@
   "be4fee9b5843",
   "4e63e6a2a818",
   "335ea8ca2fa4",
-  "0ebcc1a9a092"
+  "0ebcc1a9a092",
+  "50a863ba823b"
  ],
- "luot": "2026-12-03 18:45",
+ "luot": "2026-12-03 18:50",
  "bai": [
-  "19:22 Vĩ mô 4744: Khảo sát Reuters: 44 trong số 55 nhà kinh tế cho biết rủi ro đối với triển vọng lãi suất cuối cùng của lãi suất quỹ liên bang nghiêng về mức đỉnh cao hơn dự…",
   "19:23 Vĩ mô 4745: Khảo sát: 52 trong số 93 nhà kinh tế cho biết lãi suất quỹ liên bang của Fed sẽ đạt đỉnh 4,25%-4,50% trong chu kỳ tăng lãi suất hiện tại (so với 4%-4,25% trong…",
   "19:24 Vĩ mô 4746: CPCA ước tính doanh số bán sỉ xe năng lượng mới của Trung Quốc tháng 11/2026 đạt 1,85 triệu xe, tăng 8% so với cùng kỳ",
   "19:35 Nông sản 4747: Thái Lan dự kiến tăng nhập khẩu ngô 44% khi nguồn hàng từ Mỹ được nối lại",
@@ -910,6 +910,7 @@
   "18:17 Nguyên liệu công nghiệp 4981: MPOB: Hoạt động pha trộn dầu cọ tuân thủ quy định",
   "18:25 Năng lượng 4982: Tập đoàn CNNC Mining Technology cho biết ngày 2/12 Viện Nghiên cứu Hóa công và Luyện kim Bắc Kinh, CNNC Overseas, CNNC Guangdong Mining và CNNC Jiangxi Mining…",
   "18:29 Nông sản 4983: Theo các nguồn tin thị trường, hơn 20.000 ha cây trồng tại Ukraine đã bị mất trong năm nay",
-  "18:43 Năng lượng 4984: Theo KazTransOil, Kazakhstan vận chuyển 42 triệu tấn dầu thô trong tháng 1–11, tăng 3% so với cùng kỳ năm trước"
+  "18:43 Năng lượng 4984: Theo KazTransOil, Kazakhstan vận chuyển 42 triệu tấn dầu thô trong tháng 1–11, tăng 3% so với cùng kỳ năm trước",
+  "18:46 Nguyên liệu công nghiệp 4985: Giá dầu cọ giảm hơn 1% do lo ngại tồn kho, đồng ringgit yếu hơn giúp hạn chế đà giảm"
  ]
 }
