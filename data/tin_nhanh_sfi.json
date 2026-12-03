@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12168,
+  "SFI Thông tin FA": 12169,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1643
+  "SFI Thông tin Nông sản": 1644
  },
  "hash": [
   "42fcba482763",
@@ -679,12 +679,12 @@
   "ebd5f2c87bd6",
   "fb12d3d63f59",
   "f01b854d588e",
-  "3d8755525f70"
+  "3d8755525f70",
+  "2ed829c82a20",
+  "20c14d46a99d"
  ],
- "luot": "2026-12-03 16:15",
+ "luot": "2026-12-03 16:20",
  "bai": [
-  "17:54 Nông sản 4715: EU tăng xuất khẩu lúa mì và nhập khẩu ngô nhưng cắt giảm lượng lúa mạch xuất khẩu",
-  "18:09 Vĩ mô 4716: BMO dự báo Fed sẽ tăng lãi suất thêm hai lần trong vài tháng tới",
   "18:14 Nguyên liệu công nghiệp 4717: Giá dầu cọ tăng hơn 3% do đồng ringgit yếu hơn và giá dầu thô mạnh lên",
   "18:16 Vĩ mô 4718: Kocher (ECB): Kỳ vọng sẽ có tác động vòng hai đáng kể trong những tháng tới",
   "18:17 Năng lượng 4719: Bộ Tài chính Mỹ cho biết dầu xuất khẩu của Iran trong nhiều thập kỷ đã tài trợ cho chương trình quân sự và vũ khí của nước này",
@@ -882,6 +882,8 @@
   "16:06 Nông sản 4953: Giá gạo FOB Ấn Độ, ngày 3/12/2026 0,51 EUR/kg FOB",
   "16:06 Nông sản 4954: Giá lúa mạch EU và Biển Đen, ngày 3/12/2026 0,12 EUR/kg CPT",
   "16:06 Nông sản 4955: Giá ngô châu Âu, ngày 3/12/2026 0,285 EUR/kg EXW",
-  "16:06 Nguyên liệu công nghiệp 4956: Giá cà phê giảm tháng thứ 4 liên tiếp do lo ngại về nguồn cung và tăng trưởng"
+  "16:06 Nguyên liệu công nghiệp 4956: Giá cà phê giảm tháng thứ 4 liên tiếp do lo ngại về nguồn cung và tăng trưởng",
+  "16:18 Nguyên liệu công nghiệp 4957: Giá đường củ cải châu Âu ngày 03/12/2026 ở mức 0,58 EUR/kg FCA",
+  "16:18 Nguyên liệu công nghiệp 4958: Giá đường tinh luyện Brazil ngày 03/12/2026 ở mức 0,514 EUR/kg FOB"
  ]
 }
