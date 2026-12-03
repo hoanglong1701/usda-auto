@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12124,
+  "SFI Thông tin FA": 12125,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1635
  },
@@ -634,11 +634,11 @@
   "8d48e35eb364",
   "0588d9abe6de",
   "5b5917aa17be",
-  "158943328e4d"
+  "158943328e4d",
+  "447a5176d429"
  ],
- "luot": "2026-12-03 10:40",
+ "luot": "2026-12-03 10:45",
  "bai": [
-  "12:04 Năng lượng 4670: Bộ Quốc phòng Nga cho biết đã tấn công một trung tâm phân phối khí đốt tại tỉnh Poltava, Ukraine",
   "12:12 Nguyên liệu công nghiệp 4671: Việc Nestlé đóng cửa nhà máy Cheongju làm méo mó số liệu xuất khẩu cà phê của Hàn Quốc: xuất khẩu cà phê hòa tan trong 9 tháng đầu năm giảm 44%",
   "12:24 Nông sản 4672: Lúa mì EU tăng giá theo đà phục hồi của Chicago và hy vọng từ Biển Đen suy yếu dần",
   "12:27 Vĩ mô 4673: Thủ tướng Lý Cường tổ chức đối thoại \"1+10\" với lãnh đạo các tổ chức kinh tế quốc tế lớn",
@@ -837,6 +837,7 @@
   "10:08 Nông sản 4896: Giá lúa mì tăng khi băng giá mùa đông đe dọa xuất khẩu của Nga",
   "10:12 Vĩ mô 4909: Lợi suất trái phiếu chính phủ Trung Quốc kỳ hạn 30 năm giảm xuống dưới 2%, thấp nhất kể từ tháng 8/2025",
   "10:30 Kim loại 4910: Tại phiên nghỉ trưa, hầu hết các hợp đồng tương lai hoạt động mạnh nhất của Trung Quốc tăng",
-  "10:36 Năng lượng 4911: Theo Bộ Ngoại giao Iran, phải tôn trọng tự do hàng hải và an ninh xuất khẩu dầu của các nước trong khu vực"
+  "10:36 Năng lượng 4911: Theo Bộ Ngoại giao Iran, phải tôn trọng tự do hàng hải và an ninh xuất khẩu dầu của các nước trong khu vực",
+  "10:43 Vĩ mô 4912: Đồng yen tiếp tục giảm sau khi vượt mốc 160 USD/JPY, chính quyền Nhật Bản đứng trước thế khó can thiệp"
  ]
 }
