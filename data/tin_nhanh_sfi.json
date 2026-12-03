@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12158,
+  "SFI Thông tin FA": 12161,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1640
+  "SFI Thông tin Nông sản": 1641
  },
  "hash": [
   "42fcba482763",
@@ -664,14 +664,14 @@
   "0fcf5f1bad42",
   "e6f1b40ed671",
   "ab41877fd606",
-  "474a0ec447ae"
+  "474a0ec447ae",
+  "65b786144077",
+  "53519c9a93a0",
+  "a2583798569e",
+  "1b3311c6d8d6"
  ],
- "luot": "2026-12-03 15:50",
+ "luot": "2026-12-03 15:55",
  "bai": [
-  "15:58 Vĩ mô 4700: Pesole (ING): Lạm phát khu vực euro hạ nhiệt có thể cản đà phục hồi của đồng euro",
-  "16:02 Kim loại 4701: Theo LME, tồn kho nhôm giảm 975 tấn; tồn kho đồng tăng 100 tấn, kẽm tăng 175 tấn, thiếc tăng 10 tấn và niken tăng 1.122 tấn; tồn kho chì giảm 1.500 tấn",
-  "16:12 Năng lượng 4702: Theo ước tính sơ bộ của Tổng công ty Dự trữ Chiến lược Sản phẩm Dầu mỏ Tây Ban Nha, nhu cầu nhiên liệu đường bộ giảm 2,8% so với cùng kỳ trong tháng 10 và giảm…",
-  "16:16 Năng lượng 4703: Giá điện bán buôn Đức và Pháp tăng gấp đôi lên mức cao nhất bốn năm do sản lượng điện gió giảm mạnh",
   "16:30 Năng lượng 4704: Sản lượng xăng Nga tháng 11 giảm 24% so với tháng 10 xuống 2,5 triệu tấn do tấn công bằng UAV vào các nhà máy lọc dầu",
   "16:36 Năng lượng 4705: Sản lượng xăng Nga tháng 11 giảm 24% so với tháng 10 do UAV Ukraine tấn công nhà máy lọc dầu",
   "16:45 Vĩ mô 4706: Nhà phân tích cho biết Đồng Euro có thể kéo dài đà giảm trong bối cảnh thiếu chất xúc tác tích cực",
@@ -867,6 +867,10 @@
   "15:20 Năng lượng 4938: Consortium đường ống dầu Caspian (CPC) đã vận chuyển gần 62,5 triệu tấn dầu từ đầu năm đến hết ngày 30/11",
   "15:30 Nông sản 4939: Xuất khẩu gạo sang Trung Quốc tăng mạnh trong 11 tháng đầu năm 2026",
   "15:41 Năng lượng 4940: Lực lượng Vệ binh Cách mạng Iran cho biết một tàu chở dầu đã trúng thủy lôi khi đi qua eo biển Hormuz",
-  "15:48 Nông sản 4941: Giá ngô Mỹ, ngày 03/12/2026 vụ thu hoạch gần kỷ lục tạo áp lực lên thị trường"
+  "15:48 Nông sản 4941: Giá ngô Mỹ, ngày 03/12/2026 vụ thu hoạch gần kỷ lục tạo áp lực lên thị trường",
+  "15:50 Vĩ mô 4942: PMI tổng hợp cuối cùng tháng 11 của Pháp đạt 47,1, thấp hơn dự báo và cao hơn kỳ trước 46,2 | Dự báo: -; Kỳ trước: 46,2",
+  "15:50 Vĩ mô 4943: PMI dịch vụ tháng 11 của Pháp được điều chỉnh tăng lên 47,7 từ 46,6, cao hơn mức dự báo 46.6",
+  "15:55 Nguyên liệu công nghiệp 4944: Giá dầu cọ Indonesia, ngày 3 tháng 12 năm 2026 phép thử từ xuất khẩu",
+  "15:55 Vĩ mô 4945: Khu vực dịch vụ Pháp suy giảm lần thứ 10 trong 11 tháng, theo PMI"
  ]
 }
