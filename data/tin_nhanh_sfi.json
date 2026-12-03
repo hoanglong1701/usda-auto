@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12288,
+  "SFI Thông tin FA": 12289,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1657
  },
@@ -745,12 +745,12 @@
   "c9bda924b649",
   "4c2ced3675d3",
   "9ebf42149489",
-  "0087e951fb76"
+  "0087e951fb76",
+  "7b3468484b2b",
+  "cdddb4d75c93"
  ],
- "luot": "2026-12-03 23:30",
+ "luot": "2026-12-03 23:35",
  "bai": [
-  "21:52 Kim loại 4783: Hợp đồng bạc tương lai Thượng Hải được giao dịch nhiều nhất tăng 4% trong phiên, lên 10.645 nhân dân tệ/kg",
-  "21:54 Năng lượng 4784: Tây Ban Nha: quy định về trung tâm dữ liệu có thể khiến 67 tỷ euro đầu tư gặp rủi ro",
   "21:56 Kim loại 4785: Nga khởi động giai đoạn một dự án kim loại nhóm bạch kim tại Bắc Cực",
   "22:02 Vĩ mô 4786: Lane (ECB): Lợi suất dài hạn đã tăng đáng kể",
   "22:02 Vĩ mô 4787: Lane (ECB): Lợi suất dài hạn đã tăng mạnh",
@@ -948,6 +948,8 @@
   "22:30 Năng lượng 5019: Theo EIA, tồn kho khí tự nhiên Mỹ trong tuần kết thúc 27/11 giảm 24 bcf (dự báo: giảm 23 bcf; kỳ trước: giảm 24 bcf)",
   "22:58 Vĩ mô 5020: Thủ tướng Italy Meloni đề xuất tài khoản tiết kiệm kiểu Trump cho trẻ sơ sinh",
   "23:05 Kim loại 5021: Giá bạc giao ngay tăng 5% lên 46,74 USD/ounce",
-  "23:12 Năng lượng 5022: Houthi tuyên bố tấn công trạm bơm đường ống dầu Đông–Tây và nhà máy điện Shuqaiq ở Saudi Arabia"
+  "23:12 Năng lượng 5022: Houthi tuyên bố tấn công trạm bơm đường ống dầu Đông–Tây và nhà máy điện Shuqaiq ở Saudi Arabia",
+  "23:32 Vĩ mô 5023: Lãi suất đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tuần: mức lãi suất cao nhất 4,10%, so với 4,12% trước đó",
+  "23:32 Vĩ mô 5024: Đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tuần (ngày 3/12): tỷ lệ các lệnh đặt thầu được phân bổ ở mức lợi suất cao nhất là 68,93%, giảm so với 97,61% trước đó"
  ]
 }
