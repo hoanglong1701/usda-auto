@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12200,
+  "SFI Thông tin FA": 12201,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1645
+  "SFI Thông tin Nông sản": 1646
  },
  "hash": [
   "42fcba482763",
@@ -699,11 +699,11 @@
   "0f946a3f5246",
   "0779d10ece0d",
   "ce1b4bf2ff6b",
-  "f5e2b92b8e13"
+  "f5e2b92b8e13",
+  "24bbb97098b9"
  ],
- "luot": "2026-12-03 17:40",
+ "luot": "2026-12-03 17:45",
  "bai": [
-  "19:07 Nguyên liệu công nghiệp 4736: Giá dầu cọ rẻ hơn đẩy nhập khẩu của Ấn Độ lên mức cao nhất kể từ tháng 8/2025",
   "19:13 Nông sản 4737: Giá lúa mì Biển Đen, 2/12/2026 dòng chảy dịch chuyển khỏi Ukraine",
   "19:13 Nguyên liệu công nghiệp 4738: Chuyến dừng chân ngoài kế hoạch biến khách du lịch nước ngoài thành người hái cà phê tại Tây Nguyên, Việt Nam",
   "19:13 Nguyên liệu công nghiệp 4739: Phiên bán đấu giá cà phê Sàn Nairobi lần thứ 9: nguồn cung tăng, giá giảm nhẹ",
@@ -902,6 +902,7 @@
   "17:18 Vĩ mô 4973: Chi phí phòng hộ biến động USD lên mức cao nhất tám tháng trước dữ liệu việc làm Mỹ và quyết định của Fed",
   "17:25 Vĩ mô 4974: Cố vấn kinh tế của Le Pen cảnh báo Pháp có thể bị thị trường trừng phạt nếu không cắt giảm thâm hụt",
   "17:30 Vĩ mô 4975: Theo Challenger, số lượng cắt giảm việc làm tại Mỹ trong tháng 11 đạt 75,321, tăng từ 43.994 của kỳ trước",
-  "17:37 Vĩ mô 4976: Theo Challenger, số lượng cắt giảm việc làm tại Mỹ trong tháng 11 đạt 75,321, cao nhất đối với tháng 11 kể từ năm 2022"
+  "17:37 Vĩ mô 4976: Theo Challenger, số lượng cắt giảm việc làm tại Mỹ trong tháng 11 đạt 75,321, cao nhất đối với tháng 11 kể từ năm 2022",
+  "17:41 Nguyên liệu công nghiệp 4977: Giá bông ICE kết thúc chuỗi sáu phiên tăng, duy trì gần mức cao nhất ba tháng"
  ]
 }
