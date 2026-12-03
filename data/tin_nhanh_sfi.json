@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12269,
+  "SFI Thông tin FA": 12270,
   "SFI - Báo cáo hàng hóa": 375,
-  "SFI Thông tin Nông sản": 1656
+  "SFI Thông tin Nông sản": 1657
  },
  "hash": [
   "42fcba482763",
@@ -740,11 +740,11 @@
   "9950e34a3814",
   "a52c7bc88224",
   "3f14d12c464a",
-  "af7fe6ecefc0"
+  "af7fe6ecefc0",
+  "55e980eb5bed"
  ],
- "luot": "2026-12-03 22:15",
+ "luot": "2026-12-03 22:20",
  "bai": [
-  "21:11 Vĩ mô 4778: Trưởng đàm phán thương mại Canada cho biết mục tiêu là áp mức thuế quan thấp nhất lên danh mục hàng hóa hẹp nhất",
   "21:13 Nguyên liệu công nghiệp 4779: Giá ca cao tăng mạnh khi mở cửa cao hơn và lực mua bền bỉ hỗ trợ thị trường",
   "21:13 Vĩ mô 4780: Theo Goldman Sachs, lạm phát khu vực đồng euro giảm mạnh hơn dự kiến khi lạm phát lõi suy yếu rõ rệt",
   "21:22 Vĩ mô 4781: Trưởng đàm phán thương mại Canada cho biết thỏa thuận thuế quan cần bao phủ toàn bộ các dòng xe tải, không chỉ một phần các loại xe được sản xuất tại Canada",
@@ -943,6 +943,7 @@
   "21:45 Vĩ mô 5014: Chỉ số PMI tháng 11 ở Mỹ: Chỉ số PMI dịch vụ (bản cuối): 53,8 | trước 54,7",
   "21:57 Năng lượng 5015: Hợp đồng than cốc luyện kim giao dịch nhiều nhất tăng 2% lên 2.162,50 nhân dân tệ/tấn",
   "22:00 Vĩ mô 5016: Chỉ số PMI tháng 11 ở Mỹ: Chỉ số đơn đặt hàng mới của dịch vụ ISM: 61,9 | trước 55,9",
-  "22:00 Nguyên liệu công nghiệp 5017: Phần lớn hợp đồng tương lai hàng hóa kỳ hạn chính của Trung Quốc giảm khi đóng cửa phiên 11 giờ tối"
+  "22:00 Nguyên liệu công nghiệp 5017: Phần lớn hợp đồng tương lai hàng hóa kỳ hạn chính của Trung Quốc giảm khi đóng cửa phiên 11 giờ tối",
+  "22:16 Nông sản 5018: Theo dự báo thời tiết nông nghiệp Mỹ, hai đợt bão có thể làm ảnh hưởng đến lợi nhuận thu hoạch và biên lợi nhuận của nông dân"
  ]
 }
