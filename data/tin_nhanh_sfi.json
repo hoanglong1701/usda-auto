@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12261,
+  "SFI Thông tin FA": 12264,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1655
  },
@@ -737,11 +737,11 @@
   "97272625575f",
   "23f90974830b",
   "82b4e8ba6a0f",
-  "9950e34a3814"
+  "9950e34a3814",
+  "a52c7bc88224"
  ],
- "luot": "2026-12-03 21:55",
+ "luot": "2026-12-03 22:00",
  "bai": [
-  "21:01 Nguyên liệu công nghiệp 4775: Các thương nhân yêu cầu đình chỉ lệnh cấm xuất khẩu cao su kéo dài 10 năm và áp dụng hệ thống hạn ngạch xuất khẩu",
   "21:03 Vĩ mô 4776: Việc làm khu vực tư nhân Mỹ mạnh hơn dự kiến, lợi suất trái phiếu Kho bạc Mỹ tăng",
   "21:09 Vĩ mô 4777: Theo Citi, Fed sẽ tăng lãi suất vào tháng 12 và tháng 1 (chỉ là dự báo, chưa xác nhận)",
   "21:11 Vĩ mô 4778: Trưởng đàm phán thương mại Canada cho biết mục tiêu là áp mức thuế quan thấp nhất lên danh mục hàng hóa hẹp nhất",
@@ -940,6 +940,7 @@
   "21:26 Vĩ mô 5011: Greene (BoE): Lạm phát có nhiều khả năng làm thay đổi tiền lương và giá cả hơn",
   "21:27 Nguyên liệu công nghiệp 5012: Giá đường thô futures vẫn dao động trong biên độ hẹp khi củng cố kéo dài gần vùng hỗ trợ quan trọng",
   "21:40 Vĩ mô 5013: TD Bank dự báo Fed sẽ nâng lãi suất lên 4,25%-4,5% trước quý I/2027",
-  "21:45 Vĩ mô 5014: Chỉ số PMI tháng 11 ở Mỹ: Chỉ số PMI dịch vụ (bản cuối): 53,8 | trước 54,7"
+  "21:45 Vĩ mô 5014: Chỉ số PMI tháng 11 ở Mỹ: Chỉ số PMI dịch vụ (bản cuối): 53,8 | trước 54,7",
+  "21:57 Năng lượng 5015: Hợp đồng than cốc luyện kim giao dịch nhiều nhất tăng 2% lên 2.162,50 nhân dân tệ/tấn"
  ]
 }
