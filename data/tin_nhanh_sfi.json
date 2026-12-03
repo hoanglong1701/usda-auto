@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12153,
+  "SFI Thông tin FA": 12156,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1637
+  "SFI Thông tin Nông sản": 1638
  },
  "hash": [
   "42fcba482763",
@@ -661,11 +661,11 @@
   "607606da1bff",
   "cb20bd4b1638",
   "c206fce3ddd5",
-  "0fcf5f1bad42"
+  "0fcf5f1bad42",
+  "e6f1b40ed671"
  ],
- "luot": "2026-12-03 15:30",
+ "luot": "2026-12-03 15:35",
  "bai": [
-  "15:39 Vĩ mô 4697: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm tăng lên 4,970%, mức cao nhất trong hai tuần",
   "15:41 Vĩ mô 4698: Lợi suất trái phiếu chính phủ Anh kỳ hạn 10 năm tăng lên 5,279%, mức cao nhất trong hai tuần",
   "15:50 Vĩ mô 4699: USD/JPY tăng lên 161, tăng 0,14% trong ngày",
   "15:58 Vĩ mô 4700: Pesole (ING): Lạm phát khu vực euro hạ nhiệt có thể cản đà phục hồi của đồng euro",
@@ -864,6 +864,7 @@
   "14:46 Vĩ mô 4935: Rehn (ECB): ECB có thể kết luận rằng việc tăng lãi suất vào tháng 12 là cần thiết",
   "14:56 Năng lượng 4936: Viện nghiên cứu CNPC dự báo nhu cầu dầu mỏ toàn cầu đạt đỉnh vào năm 2035",
   "15:01 Năng lượng 4937: Theo Enterprise Singapore, tồn kho nhiên liệu chưng cất nhẹ tăng 1,566 triệu thùng lên 13,08 triệu thùng trong tuần kết thúc ngày 02/12, mức cao nhất trong bảy…",
-  "15:20 Năng lượng 4938: Consortium đường ống dầu Caspian (CPC) đã vận chuyển gần 62,5 triệu tấn dầu từ đầu năm đến hết ngày 30/11"
+  "15:20 Năng lượng 4938: Consortium đường ống dầu Caspian (CPC) đã vận chuyển gần 62,5 triệu tấn dầu từ đầu năm đến hết ngày 30/11",
+  "15:30 Nông sản 4939: Xuất khẩu gạo sang Trung Quốc tăng mạnh trong 11 tháng đầu năm 2026"
  ]
 }
