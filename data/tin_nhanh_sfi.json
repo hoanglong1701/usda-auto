@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12305,
+  "SFI Thông tin FA": 12306,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1660
  },
@@ -752,11 +752,11 @@
   "5ebdf32877d5",
   "8ff7f98a9fde",
   "8b22cc108abe",
-  "d15d5adb51fc"
+  "d15d5adb51fc",
+  "7c5dcc400cfc"
  ],
- "luot": "2026-12-04 01:50",
+ "luot": "2026-12-04 01:55",
  "bai": [
-  "22:08 Vĩ mô 4790: Lane (ECB): Lợi suất trái phiếu Pháp cũng đang chịu tác động từ sự bất định về ngân sách",
   "22:18 Nông sản 4791: Diện tích trồng lúa mì của Ấn Độ gặp trở ngại sau mùa gió mùa yếu",
   "22:25 Năng lượng 4792: Theo The Telegraph, Thủ tướng Anh Burnham sẽ trì hoãn quyết định về mỏ dầu Rosebank đến năm sau",
   "22:30 Năng lượng 4793: Theo EIA, tồn kho dầu thô tại Cushing (Mỹ) trong tuần kết thúc 27/11 giảm 590.000 thùng (kỳ trước: giảm 534.000 thùng)",
@@ -955,6 +955,7 @@
   "00:30 Nguyên liệu công nghiệp 5026: Giá đường phục hồi khi Ấn Độ gia hạn cho phép nhập khẩu đường thô miễn thuế",
   "01:15 Nông sản 5027: Doanh số xuất khẩu đậu tương Mỹ phục hồi trong tuần kết thúc 26/11",
   "01:30 Kim loại 5029: Giá vàng giao dịch T+D tại Sở Giao dịch Vàng Thượng Hải tăng 2,42% lên 803,42 nhân dân tệ/gram trong phiên tối thứ Năm. Bạc T+D tăng 2,23% lên 10.983 nhân dân…",
-  "01:39 Nguyên liệu công nghiệp 5030: Ngân hàng Nhà nước Pakistan (SBP) cho phép các ngân hàng xử lý thêm 416.000 tấn xuất khẩu đường"
+  "01:39 Nguyên liệu công nghiệp 5030: Ngân hàng Nhà nước Pakistan (SBP) cho phép các ngân hàng xử lý thêm 416.000 tấn xuất khẩu đường",
+  "01:52 Năng lượng 5031: ENI đã bắt đầu khoan tại lô dầu Junin 5 của Venezuela theo một hợp đồng mới"
  ]
 }
