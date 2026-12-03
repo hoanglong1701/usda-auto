@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12106,
+  "SFI Thông tin FA": 12107,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1634
  },
@@ -620,11 +620,11 @@
   "bb1370faa296",
   "2c7eab568979",
   "7e2779d1014c",
-  "933aef405dbe"
+  "933aef405dbe",
+  "5c3e373d70c4"
  ],
- "luot": "2026-12-03 08:55",
+ "luot": "2026-12-03 09:00",
  "bai": [
-  "09:07 Năng lượng 4575: WSJ: Phong tỏa của Mỹ không ngăn được xuất khẩu dầu của Iran, hơn 180 lô hàng đã được vận chuyển",
   "09:20 Vĩ mô 4576: Kihara (Chánh văn phòng Nội các Nhật Bản): Ngân hàng Trung ương Nhật Bản dự kiến sẽ phối hợp chặt chẽ với chính phủ để đạt mục tiêu lạm phát 2% một cách ổn định",
   "09:32 Năng lượng 4577: Giá dầu tiếp tục tăng do các vụ tấn công tàu thuyền tại eo biển Hormuz",
   "09:50 Kim loại 4578: Đô la gần đỉnh 21 tháng, yen vượt mốc 160",
@@ -823,6 +823,7 @@
   "08:42 Kim loại 4866: Hợp đồng palladium tương lai được giao dịch nhiều nhất tại Trung Quốc tăng hơn 8% trong phiên, lên 227,20 nhân dân tệ/gram",
   "08:42 Kim loại 4867: Hợp đồng bạc tương lai được giao dịch nhiều nhất tại Thượng Hải tăng 4% lên 10.636 nhân dân tệ/kg",
   "08:45 Vĩ mô 4868: Chỉ số PMI tháng 11 ở Trung Quốc: §SP§ Global/Xếp hạng PMI Dịch vụ Tổng hợp Trung Quốc: 51,4 | dự báo 50,6 | trước 50,8",
-  "08:46 Vĩ mô 4869: Thống đốc PBOC Pan Gongsheng cho biết ngân hàng trung ương sẽ tiếp tục đánh giá tác động của AI đối với tăng trưởng kinh tế, chính sách tiền tệ và ổn định tài…"
+  "08:46 Vĩ mô 4869: Thống đốc PBOC Pan Gongsheng cho biết ngân hàng trung ương sẽ tiếp tục đánh giá tác động của AI đối với tăng trưởng kinh tế, chính sách tiền tệ và ổn định tài…",
+  "08:58 Kim loại 4872: Hợp đồng lithium carbonate tương lai được giao dịch nhiều nhất tăng 4% trong phiên lên 89.780 nhân dân tệ/tấn"
  ]
 }
