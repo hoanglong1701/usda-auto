@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12141,
+  "SFI Thông tin FA": 12142,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1637
  },
@@ -653,11 +653,11 @@
   "9b1cadded301",
   "5d2e07a085d2",
   "14eafd9c3030",
-  "8d42d0384a5c"
+  "8d42d0384a5c",
+  "df63317010ca"
  ],
- "luot": "2026-12-03 14:00",
+ "luot": "2026-12-03 14:05",
  "bai": [
-  "14:13 Năng lượng 4689: Điện than của Nhật Bản sắp vượt điện khí; nhập khẩu LNG giảm hơn 5%",
   "14:15 Năng lượng 4690: Equinor ước tính phát hiện mỏ Rav Beta chứa từ 19 triệu đến 44 triệu thùng dầu quy đổi",
   "14:26 Kim loại 4691: Đồng rand Nam Phi suy yếu khi dầu hồi phục và vàng giảm giá",
   "14:30 Kim loại 4692: Giá vàng giao dịch kỳ hạn (T+D) trên Sở Giao dịch Vàng Thượng Hải giảm 0,27% xuống 773,49 nhân dân tệ/gram trong phiên đóng cửa ngày 2/12, trong khi giá bạc…",
@@ -856,6 +856,7 @@
   "13:08 Năng lượng 4927: Nhu cầu dầu mỏ làm nguyên liệu hóa dầu của Trung Quốc dự kiến đạt đỉnh đi ngang sau năm 2045 ở mức khoảng 290 triệu tấn, tăng 58% so với mức năm 2025",
   "13:12 Nông sản 4928: Giá lúa mì châu Âu, ngày 3/12/2026 0,247 EUR/kg EXW",
   "13:18 Nông sản 4929: Giá lúa mì Ấn Độ ngày 03/12/2026 ở mức 0,247 EUR/kg EXW, giảm nhẹ do việc bán ngũ cốc của nhà nước làm dịu giá bán buôn, trong khi giá bán lẻ bột mì vẫn duy…",
-  "13:18 Nguyên liệu công nghiệp 4930: Giá đường tinh luyện tại châu Âu ngày 03/12/2026 ở mức 0,535 EUR/kg FCA, giảm nhẹ, trong khi giá bán buôn tại Ấn Độ tăng do nguồn cung ngắn hạn thắt chặt và…"
+  "13:18 Nguyên liệu công nghiệp 4930: Giá đường tinh luyện tại châu Âu ngày 03/12/2026 ở mức 0,535 EUR/kg FCA, giảm nhẹ, trong khi giá bán buôn tại Ấn Độ tăng do nguồn cung ngắn hạn thắt chặt và…",
+  "14:01 Vĩ mô 4931: Theo khảo sát của Reuters, Ngân hàng Trung ương Kazakhstan dự kiến giữ nguyên lãi suất chuẩn ở mức 15,75% vào thứ Sáu"
  ]
 }
