@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12091,
+  "SFI Thông tin FA": 12092,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1634
  },
@@ -607,11 +607,11 @@
   "e3508d76f16c",
   "2157ada3636b",
   "c3f78acdb118",
-  "53573a516d89"
+  "53573a516d89",
+  "496d95049a10"
  ],
- "luot": "2026-12-03 07:10",
+ "luot": "2026-12-03 07:15",
  "bai": [
-  "07:32 Vĩ mô 4562: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 2 năm tăng 5,5 điểm cơ bản lên 1,865%",
   "07:41 Vĩ mô 4563: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 20 năm tăng 6,0 điểm cơ bản lên 3,630%, trong khi lợi suất kỳ hạn 30 năm tăng 5,0 điểm cơ bản lên 3,925%",
   "08:00 Nguyên liệu công nghiệp 4564: Khi mở cửa, hầu hết hợp đồng tương lai tháng gần nhất của Trung Quốc đều tăng giá",
   "08:00 Kim loại 4565: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,85% xuống 769 nhân dân tệ/gram khi mở cửa phiên sáng thứ Tư ngày 02/12, trong khi bạc T+D giảm 1,4% xuống…",
@@ -810,6 +810,7 @@
   "05:56 Nông sản 4851: Giá đậu tương kết phiên tăng nhưng thấp hơn đỉnh 7 tuần, nhờ nhu cầu từ Trung Quốc và giá dầu tăng",
   "06:25 Năng lượng 4853: Giá điện Australia có thể tăng 20% đến năm 2036 nếu quá trình chuyển đổi năng lượng tái tạo bị đình trệ",
   "06:36 Vĩ mô 4854: Greer: Hội nghị thượng đỉnh G20 mở ra cơ hội cho thỏa thuận thương mại giữa Mỹ, Canada và Mexico",
-  "06:41 Kim loại 4855: Theo Công ty vốn quốc tế Trung Quốc, sự phục hồi kim loại quý có thể chờ đợi bước ngoặt tỷ giá; Giá vàng trung bình năm 2027 đạt mức 4.300 USD/oz"
+  "06:41 Kim loại 4855: Theo Công ty vốn quốc tế Trung Quốc, sự phục hồi kim loại quý có thể chờ đợi bước ngoặt tỷ giá; Giá vàng trung bình năm 2027 đạt mức 4.300 USD/oz",
+  "07:14 Vĩ mô 4856: Theo ước tính, Ngân hàng Nhân dân Trung Quốc (PBOC) có thể cố định tỷ giá tham chiếu nhân dân tệ ở mức 6,6606 CNY/USD"
  ]
 }
