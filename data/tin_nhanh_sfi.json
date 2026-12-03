@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12134,
+  "SFI Thông tin FA": 12135,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1635
  },
@@ -647,11 +647,11 @@
   "48b454a3fd56",
   "7435168397c6",
   "0dfb696c4a5a",
-  "07f41e569882"
+  "07f41e569882",
+  "049819bb86e1"
  ],
- "luot": "2026-12-03 12:35",
+ "luot": "2026-12-03 12:40",
  "bai": [
-  "13:44 Kim loại 4683: Hợp đồng tương lai có khối lượng giao dịch lớn nhất tại Thượng Hải tăng 4% trong phiên, lên 323.560 nhân dân tệ/tấn",
   "13:46 Năng lượng 4684: Hải quân IRGC: hai tàu chở dầu trúng thủy lôi đêm qua",
   "13:51 Năng lượng 4685: Vệ binh Cách mạng Iran: Việc một tàu chở dầu lại trúng thủy lôi một lần nữa cho thấy rủi ro khi đi qua tuyến đường thủy chiến lược này bằng các tuyến không…",
   "13:58 Năng lượng 4686: Vệ binh Cách mạng Iran (IRGC): Hải quân có hệ thống giám sát thông minh, mạng lưới tình báo toàn diện và kiểm soát hoạt động hoàn toàn tại eo biển Hormuz, từ…",
@@ -850,6 +850,7 @@
   "11:31 Năng lượng 4921: Theo Viện nghiên cứu CNPC, nhu cầu khí tự nhiên của Trung Quốc sẽ đạt 600-650 tỷ mét khối vào giai đoạn 2035-2040 trong kịch bản cơ sở",
   "11:53 Vĩ mô 4922: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 20 năm tăng 6,5 điểm cơ bản lên 3,705%",
   "12:10 Nông sản 4923: Interfax, dẫn lời Bộ Quốc phòng Nga, đưa tin Nga đã tấn công hai tàu gần Odesa, Ukraine",
-  "12:10 Nông sản 4924: Theo Interfax, dẫn lời Bộ Quốc phòng Nga, Nga đã tấn công hai tàu gần Odesa, Ukraine. (Chưa được xác nhận độc lập.)"
+  "12:10 Nông sản 4924: Theo Interfax, dẫn lời Bộ Quốc phòng Nga, Nga đã tấn công hai tàu gần Odesa, Ukraine. (Chưa được xác nhận độc lập.)",
+  "12:37 Năng lượng 4925: Một nhà lập pháp cho biết đám cháy đã bùng phát tại một nhà máy hóa dầu ở tỉnh Chubut, Argentina"
  ]
 }
