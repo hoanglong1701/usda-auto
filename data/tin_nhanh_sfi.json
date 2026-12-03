@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12225,
+  "SFI Thông tin FA": 12228,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1653
  },
@@ -718,12 +718,12 @@
   "01e08aa6865e",
   "756601a209fe",
   "2fcb5cf70c4d",
-  "e0427ac5c437"
+  "e0427ac5c437",
+  "38f2a112561a",
+  "e58bccfd1d3d"
  ],
- "luot": "2026-12-03 20:00",
+ "luot": "2026-12-03 20:05",
  "bai": [
-  "20:02 Vĩ mô 4755: Khảo sát Reuters: các nhà phân tích dự kiến lãi suất chuẩn của Nga ở mức 14% vào cuối năm 2026, không đổi so với khảo sát trước",
-  "20:03 Năng lượng 4756: Xuất khẩu dầu của vùng Vịnh giảm nhẹ trong tháng 11 khi các vụ tấn công tàu thuyền vẫn ở mức gần kỷ lục",
   "20:15 Vĩ mô 4757: USD/JPY giảm 60 pips xuống 161.04. Theo nguồn tin, Bộ trưởng Tài chính Nhật Bản dự kiến gặp Bộ trưởng Tài chính Mỹ Bessent vào ngày mai",
   "20:15 Vĩ mô 4758: Việc làm khu vực tư nhân (ADP) tháng 11 ở Mỹ: 76K | Dự báo: 80K ; Kỳ trước: 86K",
   "20:16 Năng lượng 4759: UKMTO nhận được báo cáo về sự cố liên quan đến tàu chở LNG tại eo biển Hormuz",
@@ -921,6 +921,8 @@
   "19:23 Năng lượng 4992: Theo ICE, giá khí tự nhiên bán buôn tháng gần nhất tại Anh giảm 5% xuống 206,50 pence/therm",
   "19:27 Nông sản 4993: Sản lượng đậu tương của Ukraine năm 2026 giảm 29%",
   "19:50 Nông sản 4994: Giá dầu đậu tương tăng làm biên lợi nhuận nghiền đậu tương tại Brazil được cải thiện",
-  "20:00 Vĩ mô 4995: Giá các hợp đồng tương lai trong nước Trung Quốc mở cửa phiên đêm đa phần giảm"
+  "20:00 Vĩ mô 4995: Giá các hợp đồng tương lai trong nước Trung Quốc mở cửa phiên đêm đa phần giảm",
+  "20:00 Vĩ mô 4996: Ngân hàng Trung ương Ukraine đã bắt đầu triển khai kế hoạch chuyển đồng tiền tham chiếu chính từ USD sang euro",
+  "20:02 Kim loại 4997: Vàng giao ngay tăng 100 USD trong ngày"
  ]
 }
