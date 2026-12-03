@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12279,
+  "SFI Thông tin FA": 12284,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1657
  },
@@ -744,11 +744,11 @@
   "55e980eb5bed",
   "c9bda924b649",
   "4c2ced3675d3",
-  "9ebf42149489"
+  "9ebf42149489",
+  "0087e951fb76"
  ],
- "luot": "2026-12-03 23:10",
+ "luot": "2026-12-03 23:15",
  "bai": [
-  "21:31 Nông sản 4782: Bộ trưởng Nga cho biết nga muốn duy trì vị trí dẫn đầu về xuất khẩu lúa mì",
   "21:52 Kim loại 4783: Hợp đồng bạc tương lai Thượng Hải được giao dịch nhiều nhất tăng 4% trong phiên, lên 10.645 nhân dân tệ/kg",
   "21:54 Năng lượng 4784: Tây Ban Nha: quy định về trung tâm dữ liệu có thể khiến 67 tỷ euro đầu tư gặp rủi ro",
   "21:56 Kim loại 4785: Nga khởi động giai đoạn một dự án kim loại nhóm bạch kim tại Bắc Cực",
@@ -947,6 +947,7 @@
   "22:16 Nông sản 5018: Theo dự báo thời tiết nông nghiệp Mỹ, hai đợt bão có thể làm ảnh hưởng đến lợi nhuận thu hoạch và biên lợi nhuận của nông dân",
   "22:30 Năng lượng 5019: Theo EIA, tồn kho khí tự nhiên Mỹ trong tuần kết thúc 27/11 giảm 24 bcf (dự báo: giảm 23 bcf; kỳ trước: giảm 24 bcf)",
   "22:58 Vĩ mô 5020: Thủ tướng Italy Meloni đề xuất tài khoản tiết kiệm kiểu Trump cho trẻ sơ sinh",
-  "23:05 Kim loại 5021: Giá bạc giao ngay tăng 5% lên 46,74 USD/ounce"
+  "23:05 Kim loại 5021: Giá bạc giao ngay tăng 5% lên 46,74 USD/ounce",
+  "23:12 Năng lượng 5022: Houthi tuyên bố tấn công trạm bơm đường ống dầu Đông–Tây và nhà máy điện Shuqaiq ở Saudi Arabia"
  ]
 }
