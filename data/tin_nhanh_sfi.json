@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12234,
+  "SFI Thông tin FA": 12235,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1653
  },
@@ -724,11 +724,11 @@
   "64dfc46138b3",
   "bdf2a2835efe",
   "c67f9648051a",
-  "8a317a55aed3"
+  "8a317a55aed3",
+  "adeb5a28ff59"
  ],
- "luot": "2026-12-03 20:15",
+ "luot": "2026-12-03 20:20",
  "bai": [
-  "20:17 Kim loại 4761: Giá vàng giao ngay nhích lên sau số liệu ADP, tăng hơn 1% trong ngày lên 3.643,66 USD/ounce",
   "20:22 Vĩ mô 4762: Chỉ số USD (DXY) hầu như không đổi sau báo cáo việc làm khu vực tư nhân ADP, hiện ở mức 104.73",
   "20:22 Kim loại 4763: Theo Asahi News, Bộ trưởng Tài chính Nhật Bản Katayama và Bessent dự kiến gặp nhau hôm nay để trao đổi quan điểm về tỷ giá đồng yen",
   "20:26 Kim loại 4764: Giá palladium giao ngay tiếp tục tăng, nhích gần 5% lên 942,50 USD/ounce",
@@ -927,6 +927,7 @@
   "20:08 Kim loại 4998: Giá vàng futures New York tăng 3% trong phiên lên 3.789,90 USD/ounce",
   "20:08 Vĩ mô 4999: Ukraine sẽ chuyển đồng tiền tham chiếu hryvnia từ USD sang euro",
   "20:11 Kim loại 5000: Vàng giao ngay nới đà tăng trong phiên lên 3%",
-  "20:12 Năng lượng 5001: Theo MarketWatch/TradingView, dầu WTI giảm xuống dưới 85 USD/thùng, giảm 2,77% trong phiên"
+  "20:12 Năng lượng 5001: Theo MarketWatch/TradingView, dầu WTI giảm xuống dưới 85 USD/thùng, giảm 2,77% trong phiên",
+  "20:19 Năng lượng 5002: RBC: Eni có thể nâng dự báo sản lượng"
  ]
 }
