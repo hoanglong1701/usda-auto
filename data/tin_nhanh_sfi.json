@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12316,
+  "SFI Thông tin FA": 12317,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1661
  },
@@ -761,11 +761,11 @@
   "f8dbe24b85fb",
   "363ede1eab10",
   "eaa7fef2d1ee",
-  "fc6a7c6920be"
+  "fc6a7c6920be",
+  "0d3079530a72"
  ],
- "luot": "2026-12-04 03:40",
+ "luot": "2026-12-04 03:45",
  "bai": [
-  "22:30 Năng lượng 4799: Theo EIA, tồn kho xăng Mỹ trong tuần kết thúc 27/11 tăng 1,138 triệu thùng (dự báo: tăng 2,223 triệu thùng; kỳ trước: tăng 1,733 triệu thùng)",
   "22:30 Năng lượng 4800: Số liệu EIA tuần kết thúc 27/11 ở Mỹ: Nhập khẩu dầu thô của EIA: -0,999M | trước 1,893M",
   "22:31 Nông sản 4801: USGBC: Vụ thu hoạch ngô của Mỹ là vụ lớn thứ hai trong lịch sử",
   "22:31 Năng lượng 4802: Theo EIA, nhu cầu dầu thô ngầm định của Mỹ trong tuần kết thúc 27/11 đạt 19,322 triệu thùng/ngày (kỳ trước: 20,157 triệu thùng/ngày)",
@@ -964,6 +964,7 @@
   "03:08 Vĩ mô 5037: Trump: Tổng thống Trump đã ký ban hành Đạo luật Khả năng chi trả và việc làm của Mỹ mang tính lưỡng đảng",
   "03:09 Năng lượng 5038: Trump ký dự luật cấp phép để đẩy nhanh việc phê duyệt dự án năng lượng",
   "03:22 Kim loại 5039: Chỉ số đô la Mỹ tăng vào ngày 3",
-  "03:27 Nông sản 5040: Sản lượng ngô Mỹ đứng thứ hai trong lịch sử, đạt 15,9 tỷ giạ"
+  "03:27 Nông sản 5040: Sản lượng ngô Mỹ đứng thứ hai trong lịch sử, đạt 15,9 tỷ giạ",
+  "03:41 Vĩ mô 5041: Trump: Chủ tịch Fed Warsh ca ngợi kinh tế Mỹ, đùa có thể sẽ tăng lãi suất"
  ]
 }
