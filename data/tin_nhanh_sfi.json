@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12177,
+  "SFI Thông tin FA": 12179,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1644
+  "SFI Thông tin Nông sản": 1645
  },
  "hash": [
   "42fcba482763",
@@ -687,11 +687,11 @@
   "bacbf3e52275",
   "e3a7a79749aa",
   "fdf66b1ad582",
-  "dd51127c2b8e"
+  "dd51127c2b8e",
+  "2c129f6ccfb4"
  ],
- "luot": "2026-12-03 16:50",
+ "luot": "2026-12-03 16:55",
  "bai": [
-  "18:20 Vĩ mô 4724: Dự trữ ngoại hối của Romania tăng lên 60,98 tỷ euro trong tháng 11, theo ngân hàng trung ương nước này",
   "18:22 Vĩ mô 4725: Kocher (ECB): Số liệu CPI tháng 11 không làm thay đổi triển vọng",
   "18:25 Năng lượng 4726: Theo Bộ Tài chính Mỹ, kinh tế Iran chịu áp lực ngày càng lớn sau 100 ngày chiến dịch Economic Outcast",
   "18:26 Năng lượng 4727: Ủy ban châu Âu công bố chiến lược năng lượng nhiệt hạch đầu tiên của EU",
@@ -890,6 +890,7 @@
   "16:35 Vĩ mô 4961: Stournaras (ECB): Tôi thấy có các yếu tố cú sốc cầu trong lạm phát",
   "16:36 Vĩ mô 4962: Chỉ số USD lên đỉnh 21 tháng nhưng đà tăng có thể không kéo dài",
   "16:42 Vĩ mô 4963: Mitsubishi UFJ Financial Group: Yen có thể phục hồi sau quyết định của Fed khi thị trường định giá quá cao khả năng Mỹ tăng lãi suất",
-  "16:44 Kim loại 4964: Citigroup hạ mục tiêu giá vàng 0–3 tháng xuống 3.700 USD/oz từ 4.500 USD/oz"
+  "16:44 Kim loại 4964: Citigroup hạ mục tiêu giá vàng 0–3 tháng xuống 3.700 USD/oz từ 4.500 USD/oz",
+  "16:54 Nông sản 4965: Xuất khẩu ngũ cốc của Nga chậm lại có thể mở ra cơ hội cho lúa mì Mỹ"
  ]
 }
