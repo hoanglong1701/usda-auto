@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12313,
+  "SFI Thông tin FA": 12315,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1660
  },
@@ -759,11 +759,11 @@
   "0a356034514c",
   "a0f3d2b42e9e",
   "f8dbe24b85fb",
-  "363ede1eab10"
+  "363ede1eab10",
+  "eaa7fef2d1ee"
  ],
- "luot": "2026-12-04 03:20",
+ "luot": "2026-12-04 03:25",
  "bai": [
-  "22:30 Năng lượng 4797: Theo EIA, sản lượng nhiên liệu chưng cất Mỹ trong tuần kết thúc 27/11 tăng 308.000 thùng/ngày (kỳ trước: giảm 12.000 thùng/ngày)",
   "22:30 Năng lượng 4798: Theo EIA, tồn kho xăng pha chế lại (RBOB) Mỹ trong tuần kết thúc 27/11 giảm 11.000 thùng, sau khi tăng 3.000 thùng tuần trước đó",
   "22:30 Năng lượng 4799: Theo EIA, tồn kho xăng Mỹ trong tuần kết thúc 27/11 tăng 1,138 triệu thùng (dự báo: tăng 2,223 triệu thùng; kỳ trước: tăng 1,733 triệu thùng)",
   "22:30 Năng lượng 4800: Số liệu EIA tuần kết thúc 27/11 ở Mỹ: Nhập khẩu dầu thô của EIA: -0,999M | trước 1,893M",
@@ -962,6 +962,7 @@
   "02:33 Năng lượng 5035: Giá hợp đồng tương lai dầu diesel NYMEX tháng 1 đóng cửa ở mức 3,5901 USD/gallon",
   "02:57 Vĩ mô 5036: Trump: Warsh đã gọi điện sáng nay",
   "03:08 Vĩ mô 5037: Trump: Tổng thống Trump đã ký ban hành Đạo luật Khả năng chi trả và việc làm của Mỹ mang tính lưỡng đảng",
-  "03:09 Năng lượng 5038: Trump ký dự luật cấp phép để đẩy nhanh việc phê duyệt dự án năng lượng"
+  "03:09 Năng lượng 5038: Trump ký dự luật cấp phép để đẩy nhanh việc phê duyệt dự án năng lượng",
+  "03:22 Kim loại 5039: Chỉ số đô la Mỹ tăng vào ngày 3"
  ]
 }
