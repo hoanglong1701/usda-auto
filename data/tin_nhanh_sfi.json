@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12123,
+  "SFI Thông tin FA": 12124,
   "SFI - Báo cáo hàng hóa": 369,
   "SFI Thông tin Nông sản": 1635
  },
@@ -633,11 +633,11 @@
   "ac634ddb8e64",
   "8d48e35eb364",
   "0588d9abe6de",
-  "5b5917aa17be"
+  "5b5917aa17be",
+  "158943328e4d"
  ],
- "luot": "2026-12-03 10:35",
+ "luot": "2026-12-03 10:40",
  "bai": [
-  "12:03 Nông sản 4669: Bộ Quốc phòng Nga cho biết đã tấn công một tàu chở vật tư quân sự của Ukraine ở Biển Đen",
   "12:04 Năng lượng 4670: Bộ Quốc phòng Nga cho biết đã tấn công một trung tâm phân phối khí đốt tại tỉnh Poltava, Ukraine",
   "12:12 Nguyên liệu công nghiệp 4671: Việc Nestlé đóng cửa nhà máy Cheongju làm méo mó số liệu xuất khẩu cà phê của Hàn Quốc: xuất khẩu cà phê hòa tan trong 9 tháng đầu năm giảm 44%",
   "12:24 Nông sản 4672: Lúa mì EU tăng giá theo đà phục hồi của Chicago và hy vọng từ Biển Đen suy yếu dần",
@@ -836,6 +836,7 @@
   "09:38 Kim loại 4881: BHP kỳ vọng mỏ Josemaria và Filo sản xuất khoảng 47 triệu tấn đồng trong hơn 70 năm",
   "10:08 Nông sản 4896: Giá lúa mì tăng khi băng giá mùa đông đe dọa xuất khẩu của Nga",
   "10:12 Vĩ mô 4909: Lợi suất trái phiếu chính phủ Trung Quốc kỳ hạn 30 năm giảm xuống dưới 2%, thấp nhất kể từ tháng 8/2025",
-  "10:30 Kim loại 4910: Tại phiên nghỉ trưa, hầu hết các hợp đồng tương lai hoạt động mạnh nhất của Trung Quốc tăng"
+  "10:30 Kim loại 4910: Tại phiên nghỉ trưa, hầu hết các hợp đồng tương lai hoạt động mạnh nhất của Trung Quốc tăng",
+  "10:36 Năng lượng 4911: Theo Bộ Ngoại giao Iran, phải tôn trọng tự do hàng hải và an ninh xuất khẩu dầu của các nước trong khu vực"
  ]
 }
