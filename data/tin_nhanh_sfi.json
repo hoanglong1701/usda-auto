@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12161,
+  "SFI Thông tin FA": 12163,
   "SFI - Báo cáo hàng hóa": 369,
-  "SFI Thông tin Nông sản": 1641
+  "SFI Thông tin Nông sản": 1642
  },
  "hash": [
   "42fcba482763",
@@ -668,13 +668,13 @@
   "65b786144077",
   "53519c9a93a0",
   "a2583798569e",
-  "1b3311c6d8d6"
+  "1b3311c6d8d6",
+  "843d11ccacce",
+  "f44e72a1fe8f",
+  "e4b7a1f5c9fd"
  ],
- "luot": "2026-12-03 15:55",
+ "luot": "2026-12-03 16:00",
  "bai": [
-  "16:30 Năng lượng 4704: Sản lượng xăng Nga tháng 11 giảm 24% so với tháng 10 xuống 2,5 triệu tấn do tấn công bằng UAV vào các nhà máy lọc dầu",
-  "16:36 Năng lượng 4705: Sản lượng xăng Nga tháng 11 giảm 24% so với tháng 10 do UAV Ukraine tấn công nhà máy lọc dầu",
-  "16:45 Vĩ mô 4706: Nhà phân tích cho biết Đồng Euro có thể kéo dài đà giảm trong bối cảnh thiếu chất xúc tác tích cực",
   "17:12 Năng lượng 4707: Lực lượng EU lên tàu chở dầu nghi thuộc đội tàu bóng tối của Nga ở Biển Ả Rập",
   "17:14 Nông sản 4708: Giá ngũ cốc tăng khi thu hoạch chậm trễ ảnh hưởng đến thị trường",
   "17:14 Nông sản 4709: Nga mở rộng xuất khẩu lúa mì Bắc Cực với thỏa thuận 600.000 tấn tại Murmansk",
@@ -871,6 +871,9 @@
   "15:50 Vĩ mô 4942: PMI tổng hợp cuối cùng tháng 11 của Pháp đạt 47,1, thấp hơn dự báo và cao hơn kỳ trước 46,2 | Dự báo: -; Kỳ trước: 46,2",
   "15:50 Vĩ mô 4943: PMI dịch vụ tháng 11 của Pháp được điều chỉnh tăng lên 47,7 từ 46,6, cao hơn mức dự báo 46.6",
   "15:55 Nguyên liệu công nghiệp 4944: Giá dầu cọ Indonesia, ngày 3 tháng 12 năm 2026 phép thử từ xuất khẩu",
-  "15:55 Vĩ mô 4945: Khu vực dịch vụ Pháp suy giảm lần thứ 10 trong 11 tháng, theo PMI"
+  "15:55 Vĩ mô 4945: Khu vực dịch vụ Pháp suy giảm lần thứ 10 trong 11 tháng, theo PMI",
+  "15:55 Vĩ mô 4946: Chỉ số PMI tháng 11 ở Đức: Bản tóm tắt PMI dịch vụ (bản cuối): 55,1 | dự báo 54,0 | trước 54,0",
+  "16:00 Nông sản 4947: Giá đậu tương CPT Odesa ngày 3/12/2026 ở mức 0,386 EUR/kg, ổn định khi CBOT lên mức cao nhất bảy tuần nhờ lực mua từ Trung Quốc",
+  "16:00 Nông sản 4948: Giá lúa mì Biển Đen–EU, ngày 3/12/2026 0,152 EUR/kg CPT"
  ]
 }
