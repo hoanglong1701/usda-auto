@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12245,
+  "SFI Thông tin FA": 12248,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1654
  },
@@ -728,12 +728,12 @@
   "adeb5a28ff59",
   "ac552ba9b127",
   "acb1060b07ca",
-  "c8f8fe67c246"
+  "c8f8fe67c246",
+  "32659be304aa",
+  "301dd0c6b616"
  ],
- "luot": "2026-12-03 20:35",
+ "luot": "2026-12-03 20:40",
  "bai": [
-  "20:28 Vĩ mô 4765: Bộ trưởng Tài chính Nhật Bản dự kiến hội đàm trực tuyến với Bộ trưởng Tài chính Mỹ về đồng yen",
-  "20:40 Nông sản 4766: Đậu tương giao dịch tăng ngay từ đầu phiên thứ Tư",
   "20:40 Nguyên liệu công nghiệp 4767: Bông tăng nhẹ hơn trong phiên thứ Tư",
   "20:42 Kim loại 4768: Giá thiếc LME tăng 4% trong phiên, lên 42.720 USD/tấn",
   "20:43 Nguyên liệu công nghiệp 4769: Giá bông Brazil tăng 6,1% trong tháng 11 nhờ lập trường bán chắc tay của người bán",
@@ -931,6 +931,8 @@
   "20:19 Năng lượng 5002: RBC: Eni có thể nâng dự báo sản lượng",
   "20:27 Nông sản 5003: El Niño mạnh có thể thúc đẩy giá lúa mì và làm giảm nguồn cung lương thực toàn cầu",
   "20:33 Nông sản 5004: BÁO CÁO DOANH SỐ XUẤT KHẨU – TUẦN KẾT THÚC 26/11/2026",
-  "20:33 Nông sản 5005: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 26/11/2026"
+  "20:33 Nông sản 5005: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 26/11/2026",
+  "20:35 Vĩ mô 5006: Lợi suất trái phiếu Kho bạc Mỹ tiếp tục giảm sau khi có số liệu",
+  "20:38 Năng lượng 5007: Bộ trưởng Tài chính Séc và Ba Lan sẽ thảo luận về kế hoạch của Praha đánh thuế lợi nhuận đột biến đối với ngành lọc dầu, động thái có thể ảnh hưởng đến tập…"
  ]
 }
