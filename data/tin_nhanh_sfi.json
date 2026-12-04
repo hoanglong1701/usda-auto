@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12540,
+  "SFI Thông tin FA": 12542,
   "SFI - Báo cáo hàng hóa": 378,
   "SFI Thông tin Nông sản": 1699
  },
@@ -934,11 +934,11 @@
   "2eb1a1e90744",
   "fe30c1e99298",
   "63c5c0e66a68",
-  "a827a8287c1a"
+  "a827a8287c1a",
+  "16ec04fbba71"
  ],
- "luot": "2026-12-04 23:00",
+ "luot": "2026-12-04 23:05",
  "bai": [
-  "21:27 Nguyên liệu công nghiệp 5012: Giá đường thô futures vẫn dao động trong biên độ hẹp khi củng cố kéo dài gần vùng hỗ trợ quan trọng",
   "21:40 Vĩ mô 5013: TD Bank dự báo Fed sẽ nâng lãi suất lên 4,25%-4,5% trước quý I/2027",
   "21:45 Vĩ mô 5014: Chỉ số PMI tháng 11 ở Mỹ: Chỉ số PMI dịch vụ (bản cuối): 53,8 | trước 54,7",
   "21:57 Năng lượng 5015: Hợp đồng than cốc luyện kim giao dịch nhiều nhất tăng 2% lên 2.162,50 nhân dân tệ/tấn",
@@ -1137,6 +1137,7 @@
   "22:28 Nông sản 5260: Von der Leyen: EU tiếp tục hỗ trợ các tuyến đường thay thế cho xuất khẩu ngũ cốc của Ukraine",
   "22:30 Nông sản 5261: Độ ẩm đất ở miền trung Brazil thấp hơn bình thường nhưng chưa đáng lo ngại đối với giai đoạn đậu tương hình thành quả",
   "22:44 Vĩ mô 5262: Hassett: Báo cáo việc làm tháng 11 của Mỹ không phải là con số gây nhầm lẫn",
-  "22:55 Nông sản 5263: Dự báo giá ngô: Giao dịch trong vùng giá, người mua giữ trên ngưỡng hỗ trợ 460,69"
+  "22:55 Nông sản 5263: Dự báo giá ngô: Giao dịch trong vùng giá, người mua giữ trên ngưỡng hỗ trợ 460,69",
+  "23:00 Nông sản 5264: Nga tuyên bố tấn công một tàu chở hàng ở Biển Đen"
  ]
 }
