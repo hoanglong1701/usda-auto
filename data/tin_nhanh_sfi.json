@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12332,
+  "SFI Thông tin FA": 12333,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1665
  },
@@ -772,11 +772,11 @@
   "02a60daa33ac",
   "e5ec65823ec2",
   "932b3bdee29a",
-  "38c6d71d8d06"
+  "38c6d71d8d06",
+  "1cbaed155e00"
  ],
- "luot": "2026-12-04 07:45",
+ "luot": "2026-12-04 07:52",
  "bai": [
-  "22:55 Vĩ mô 4810: Lane (ECB): Nếu không có diễn biến bất ngờ nào, tôi cho rằng việc tăng lãi suất tại cuộc họp tiếp theo sẽ là thận trọng",
   "22:56 Năng lượng 4811: Theo EIA, sản lượng dầu thô Mỹ tăng lên mức kỷ lục trong tuần thứ sáu liên tiếp",
   "23:13 Nông sản 4812: USDA công bố mức chi trả theo mỗi acre cho chương trình Harvest Fuel Aid",
   "23:33 Vĩ mô 4813: Theo đấu thầu, lợi suất cao nhất của tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng là 4,315%, tăng so với mức 4,25% trước đó",
@@ -975,6 +975,7 @@
   "06:58 Nguyên liệu công nghiệp 5054: Đêm ấm hơn có thể làm giảm chất lượng cà phê đặc sản và khiến người trồng mất tiền",
   "07:09 Vĩ mô 5055: Theo CITIC Securities, fed vẫn ở giai đoạn đầu của chu kỳ thắt chặt, danh mục có thể nghiêng nhẹ về tài sản trú ẩn",
   "07:11 Kim loại 5056: Huatai Securities: giá thép thông thường Trung Quốc có thể chịu áp lực năm 2027, biên lợi nhuận mỗi tấn có thể phục hồi nhẹ",
-  "07:17 Vĩ mô 5057: Theo ước tính, PBOC có khả năng đặt tỷ giá trung điểm đồng nhân dân tệ ở mức 6,6575 CNY/USD"
+  "07:17 Vĩ mô 5057: Theo ước tính, PBOC có khả năng đặt tỷ giá trung điểm đồng nhân dân tệ ở mức 6,6575 CNY/USD",
+  "07:45 Vĩ mô 5058: Satsuki Katayama (Bộ trưởng Tài chính Nhật Bản): Bà sẽ nỗ lực làm cho trái phiếu chính phủ Nhật Bản hấp dẫn hơn đối với nhà đầu tư cá nhân"
  ]
 }
