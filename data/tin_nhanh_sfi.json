@@ -5,8 +5,8 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12570,
-  "SFI - Báo cáo hàng hóa": 381,
+  "SFI Thông tin FA": 12573,
+  "SFI - Báo cáo hàng hóa": 383,
   "SFI Thông tin Nông sản": 1700
  },
  "hash": [
@@ -948,12 +948,12 @@
   "668feab6aa9c",
   "04a2a76e1948",
   "cf77a2868294",
-  "df180de4bd96"
+  "df180de4bd96",
+  "863e2e55f6dc",
+  "e779b7821ca2"
  ],
- "luot": "2026-12-05 01:25",
+ "luot": "2026-12-05 01:30",
  "bai": [
-  "00:30 Nguyên liệu công nghiệp 5026: Giá đường phục hồi khi Ấn Độ gia hạn cho phép nhập khẩu đường thô miễn thuế",
-  "01:15 Nông sản 5027: Doanh số xuất khẩu đậu tương Mỹ phục hồi trong tuần kết thúc 26/11",
   "01:30 Kim loại 5029: Giá vàng giao dịch T+D tại Sở Giao dịch Vàng Thượng Hải tăng 2,42% lên 803,42 nhân dân tệ/gram trong phiên tối thứ Năm. Bạc T+D tăng 2,23% lên 10.983 nhân dân…",
   "01:39 Nguyên liệu công nghiệp 5030: Ngân hàng Nhà nước Pakistan (SBP) cho phép các ngân hàng xử lý thêm 416.000 tấn xuất khẩu đường",
   "01:52 Năng lượng 5031: ENI đã bắt đầu khoan tại lô dầu Junin 5 của Venezuela theo một hợp đồng mới",
@@ -1151,6 +1151,8 @@
   "01:03 Năng lượng 5278: Theo Baker Hughes, số giàn khoan khí tự nhiên đang hoạt động của Mỹ trong tuần kết thúc 04/12 đạt 127 giàn, không đổi so với tuần trước",
   "01:03 Năng lượng 5279: Centcom cho biết đã tấn công một tàu UAV hải quân Iran khác đang cố gắng rải mìn biển tại eo biển Hormuz vào ngày 3/12",
   "01:03 Năng lượng 5280: Theo Baker Hughes, số giàn khoan dầu của các công ty năng lượng Mỹ giữ nguyên trong tuần thứ hai liên tiếp",
-  "01:06 Nông sản 5281: XUẤT KHẨU BRAZIL – THÁNG 11/2026"
+  "01:06 Nông sản 5281: XUẤT KHẨU BRAZIL – THÁNG 11/2026",
+  "01:27 Nông sản 5282: XUẤT KHẨU BRAZIL – TUẦN 5 THÁNG 11/2026",
+  "01:28 Vĩ mô 5283: Trump: TSMC sẽ đầu tư 265 tỷ USD vào Mỹ"
  ]
 }
