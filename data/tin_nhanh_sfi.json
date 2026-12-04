@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12529,
+  "SFI Thông tin FA": 12532,
   "SFI - Báo cáo hàng hóa": 378,
   "SFI Thông tin Nông sản": 1697
  },
@@ -925,12 +925,12 @@
   "67ca2b61582d",
   "2ae5990cfb33",
   "d649ba413f63",
-  "457bb7c1ff4d"
+  "457bb7c1ff4d",
+  "4820fa24f18f",
+  "e2ce5af0ece3"
  ],
- "luot": "2026-12-04 22:10",
+ "luot": "2026-12-04 22:15",
  "bai": [
-  "20:27 Nông sản 5003: El Niño mạnh có thể thúc đẩy giá lúa mì và làm giảm nguồn cung lương thực toàn cầu",
-  "20:33 Nông sản 5004: BÁO CÁO DOANH SỐ XUẤT KHẨU – TUẦN KẾT THÚC 26/11/2026",
   "20:33 Nông sản 5005: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 26/11/2026",
   "20:35 Vĩ mô 5006: Lợi suất trái phiếu Kho bạc Mỹ tiếp tục giảm sau khi có số liệu",
   "20:38 Năng lượng 5007: Bộ trưởng Tài chính Séc và Ba Lan sẽ thảo luận về kế hoạch của Praha đánh thuế lợi nhuận đột biến đối với ngành lọc dầu, động thái có thể ảnh hưởng đến tập…",
@@ -1128,6 +1128,8 @@
   "21:55 Vĩ mô 5251: Lợi suất trái phiếu Kho bạc Mỹ tiếp tục giảm, giảm 6-9 điểm cơ bản trong phiên",
   "22:00 Vĩ mô 5252: Kỳ vọng lạm phát 1 năm sơ bộ tháng 12 của Mỹ: 3,5% | Dự báo: 3,5%; Kỳ trước: 3,7%",
   "22:01 Vĩ mô 5253: Phần lớn hợp đồng tương lai trong nước của Trung Quốc giảm tại thời điểm đóng cửa lúc 11 giờ tối",
-  "22:08 Vĩ mô 5254: Hassett: Số lượng việc làm mở tuyển cao hơn dự kiến"
+  "22:08 Vĩ mô 5254: Hassett: Số lượng việc làm mở tuyển cao hơn dự kiến",
+  "22:10 Vĩ mô 5255: Hassett: Tăng trưởng năng suất lao động có thể vượt 2,5%",
+  "22:13 Năng lượng 5256: Dầu WTI và Brent giảm gần 1 USD trong biến động ngắn hạn"
  ]
 }
