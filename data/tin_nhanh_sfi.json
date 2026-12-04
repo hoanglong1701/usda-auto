@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12608,
+  "SFI Thông tin FA": 12609,
   "SFI - Báo cáo hàng hóa": 390,
-  "SFI Thông tin Nông sản": 1705
+  "SFI Thông tin Nông sản": 1706
  },
  "hash": [
   "42fcba482763",
@@ -972,11 +972,11 @@
   "bfcb3dc88081",
   "b48cc95f719b",
   "2b556e4cf772",
-  "82e623cc0f10"
+  "82e623cc0f10",
+  "95b23bcf61e3"
  ],
- "luot": "2026-12-05 06:20",
+ "luot": "2026-12-05 06:25",
  "bai": [
-  "07:45 Vĩ mô 5058: Satsuki Katayama (Bộ trưởng Tài chính Nhật Bản): Bà sẽ nỗ lực làm cho trái phiếu chính phủ Nhật Bản hấp dẫn hơn đối với nhà đầu tư cá nhân",
   "08:00 Vĩ mô 5061: Phiên mở cửa hàng hóa Trung Quốc: dầu nhiên liệu và dầu thô SC giảm gần 3%; dầu nhiên liệu lưu huỳnh thấp (LU), hydroxide liti, dầu cọ và benzen nguyên chất…",
   "08:00 Kim loại 5062: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 2,42% lên 803,42 nhân dân tệ/gram trong phiên giao dịch sáng thứ Sáu. Bạc T+D tăng 1,52% lên 10.906 nhân…",
   "08:19 Vĩ mô 5063: PBOC cho biết tỷ giá trung điểm đồng nhân dân tệ được đặt ở mức mạnh nhất kể từ tháng 7/2022",
@@ -1175,6 +1175,7 @@
   "05:57 Nông sản 5304: Giá gạo Việt Nam có khả năng chịu áp lực giảm khi Philippines tạm ngừng mua",
   "05:59 Năng lượng 5305: Theo WSJ, một máy bay chiến đấu F-16 đã rơi gần eo biển Hormuz vào thứ Sáu; phi công được cứu bởi một tàu không người lái của Mỹ",
   "06:01 Năng lượng 5306: Theo WSJ, một máy bay chiến đấu F-16 của Mỹ đã rơi gần eo biển Hormuz vào thứ Sáu; Mỹ vẫn đang xác định nguyên nhân vụ rơi máy bay ở gần Iran",
-  "06:03 Nông sản 5307: Thời tiết nông nghiệp: Mưa lớn làm chậm tiến độ thu hoạch khi tình trạng hạn hán ở miền Tây giảm bớt"
+  "06:03 Nông sản 5307: Thời tiết nông nghiệp: Mưa lớn làm chậm tiến độ thu hoạch khi tình trạng hạn hán ở miền Tây giảm bớt",
+  "06:20 Nông sản 5308: Triển vọng đậu tương Brazil vẫn ổn định dù độ ẩm đất giảm"
  ]
 }
