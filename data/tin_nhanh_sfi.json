@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12426,
+  "SFI Thông tin FA": 12431,
   "SFI - Báo cáo hàng hóa": 376,
-  "SFI Thông tin Nông sản": 1680
+  "SFI Thông tin Nông sản": 1681
  },
  "hash": [
   "42fcba482763",
@@ -853,12 +853,12 @@
   "13f3073a509e",
   "226f69b8c8e0",
   "3eb0f6667cc9",
-  "82f1a93eee0b"
+  "82f1a93eee0b",
+  "0dc0b65dd146",
+  "2f30f06b1e01"
  ],
- "luot": "2026-12-04 16:40",
+ "luot": "2026-12-04 16:45",
  "bai": [
-  "14:01 Vĩ mô 4931: Theo khảo sát của Reuters, Ngân hàng Trung ương Kazakhstan dự kiến giữ nguyên lãi suất chuẩn ở mức 15,75% vào thứ Sáu",
-  "14:19 Năng lượng 4932: Các nhà sản xuất dầu khí Trung Đông đẩy nhanh đầu tư ra nước ngoài, chuẩn bị cho gián đoạn nguồn cung kéo dài",
   "14:31 Kim loại 4933: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,78% lên 785,21 nhân dân tệ/gram vào thứ Năm ngày 3/12. Bạc T+D tăng 7,42% lên 10.880 nhân dân tệ/kg",
   "14:33 Năng lượng 4934: Các tập đoàn năng lượng vùng Vịnh mở rộng đầu tư ra nước ngoài để phòng ngừa rủi ro chiến sự Iran",
   "14:46 Vĩ mô 4935: Rehn (ECB): ECB có thể kết luận rằng việc tăng lãi suất vào tháng 12 là cần thiết",
@@ -1056,6 +1056,8 @@
   "16:30 Vĩ mô 5169: Chỉ số PMI xây dựng tháng 11 ở Anh: 43,0 | Dự báo: 44,3 ; Kỳ trước: 43,6",
   "16:32 Vĩ mô 5170: CPCA: Doanh số xe khách Trung Quốc tháng 10 giảm 24% so với cùng kỳ xuống 1,598 triệu chiếc",
   "16:33 Vĩ mô 5171: Theo Ngân hàng Trung ương Anh (BoE), các doanh nghiệp Anh kỳ vọng giá cả tăng 3,8% và tiền lương tăng 3,4% trong năm tới",
-  "16:38 Vĩ mô 5172: AUD/USD giảm hơn 1% trong ngày xuống 0,6554, thấp nhất kể từ tháng 12"
+  "16:38 Vĩ mô 5172: AUD/USD giảm hơn 1% trong ngày xuống 0,6554, thấp nhất kể từ tháng 12",
+  "16:41 Năng lượng 5173: Kremlin: Mọi nỗ lực hạn chế nhập khẩu dầu thô Nga, như được NATO đề xuất, sẽ là hành động cướp bóc",
+  "16:44 Nguyên liệu công nghiệp 5174: Bông ICE giữ gần mức cao nhất 3 tháng nhờ nhu cầu xuất khẩu và lo ngại về vụ mùa"
  ]
 }
