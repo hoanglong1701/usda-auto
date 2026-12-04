@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12448,
+  "SFI Thông tin FA": 12449,
   "SFI - Báo cáo hàng hóa": 376,
-  "SFI Thông tin Nông sản": 1683
+  "SFI Thông tin Nông sản": 1684
  },
  "hash": [
   "42fcba482763",
@@ -868,11 +868,11 @@
   "29bd314d3ae9",
   "945998ed277d",
   "5a69a5f63f10",
-  "8cc66679c65e"
+  "8cc66679c65e",
+  "9dd703e6f3c1"
  ],
- "luot": "2026-12-04 17:40",
+ "luot": "2026-12-04 17:45",
  "bai": [
-  "15:55 Vĩ mô 4946: Chỉ số PMI tháng 11 ở Đức: Bản tóm tắt PMI dịch vụ (bản cuối): 55,1 | dự báo 54,0 | trước 54,0",
   "16:00 Nông sản 4947: Giá đậu tương CPT Odesa ngày 3/12/2026 ở mức 0,386 EUR/kg, ổn định khi CBOT lên mức cao nhất bảy tuần nhờ lực mua từ Trung Quốc",
   "16:00 Nông sản 4948: Giá lúa mì Biển Đen–EU, ngày 3/12/2026 0,152 EUR/kg CPT",
   "16:00 Vĩ mô 4949: Chỉ số PMI tháng 11 ở Eurozone: Bản tóm tắt PMI dịch vụ (bản cuối): 51,4 | dự báo 51,2 | trước 51,2",
@@ -1071,6 +1071,7 @@
   "17:30 Vĩ mô 5185: Radev (ECB): Một đợt tăng lãi suất khác chắc chắn có thể xảy ra",
   "17:32 Năng lượng 5186: Nhập khẩu dầu thô Venezuela của Tây Ban Nha đạt mức kỷ lục",
   "17:38 Nguyên liệu công nghiệp 5187: Giá dầu cọ thô Malaysia giảm do nhu cầu xuất khẩu yếu",
-  "17:39 Năng lượng 5188: Nhập khẩu dầu thô Venezuela của Tây Ban Nha tiếp tục đà tăng kỷ lục"
+  "17:39 Năng lượng 5188: Nhập khẩu dầu thô Venezuela của Tây Ban Nha tiếp tục đà tăng kỷ lục",
+  "17:41 Nông sản 5189: Theo Bộ Nông nghiệp Argentina, dự báo sản lượng lúa mì nước này được nâng lên 25 triệu tấn"
  ]
 }
