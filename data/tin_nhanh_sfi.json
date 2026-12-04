@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12368,
+  "SFI Thông tin FA": 12370,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1670
  },
@@ -807,12 +807,12 @@
   "f42b452c8343",
   "b316c6c378cd",
   "29c529fd60cc",
-  "e1d855de4dd2"
+  "e1d855de4dd2",
+  "52da7ad150d6",
+  "31045cb034ac"
  ],
- "luot": "2026-12-04 12:30",
+ "luot": "2026-12-04 12:35",
  "bai": [
-  "07:14 Vĩ mô 4856: Theo ước tính, Ngân hàng Nhân dân Trung Quốc (PBOC) có thể cố định tỷ giá tham chiếu nhân dân tệ ở mức 6,6606 CNY/USD",
-  "07:30 Vĩ mô 4857: Chỉ số PMI sản xuất tháng 11 ở Hong Kong từ §SP§ Global 49,2 | Dự báo: -; Kỳ trước: 50,2",
   "07:30 Vĩ mô 4858: Chỉ số PMI tháng 11 ở Nhật Bản: PMI tổng hợp (bản cuối): 51,7 | trước 51,5",
   "08:01 Kim loại 4860: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,43% lên 782,5 nhân dân tệ/gram và bạc T+D tăng 4,25% lên 10.558 nhân dân tệ/kg trong phiên giao dịch đầu…",
   "08:03 Kim loại 4861: Hợp đồng palladium tương lai được giao dịch nhiều nhất tại Trung Quốc tăng 6% lên 223 nhân dân tệ/gram, trong khi bạch kim tăng hơn 2% lên 320,70 nhân dân…",
@@ -1010,6 +1010,8 @@
   "11:56 Nông sản 5121: Hãng thông tấn Nga dẫn lời Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công một tàu chở hàng mang theo thiết bị quân sự ở Biển Đen",
   "12:01 Kim loại 5122: Giá vàng COMEX New York giảm 2% trong phiên xuống 3.695,30 USD/ounce",
   "12:11 Năng lượng 5123: CEO Công ty Hóa dầu Quốc gia Iran cho biết: Hoàn thiện chuỗi giá trị và đảm bảo nguồn cung nguyên liệu ổn định là hai ưu tiên chiến lược của ngành hóa dầu",
-  "12:18 Kim loại 5124: Giá bạc giao ngay giảm 4% xuống 44,08 USD/ounce, giá vàng giao ngay giảm hơn 1,5%, giảm hơn 60 USD trong phiên"
+  "12:18 Kim loại 5124: Giá bạc giao ngay giảm 4% xuống 44,08 USD/ounce, giá vàng giao ngay giảm hơn 1,5%, giảm hơn 60 USD trong phiên",
+  "12:31 Kim loại 5125: Hợp đồng lithium carbonate giao dịch sôi động nhất của Trung Quốc giảm 4% trong phiên xuống 85.320 nhân dân tệ/tấn",
+  "12:32 Kim loại 5126: Giá vàng giao ngay giảm 2% trong phiên, xuống dưới 3.660 USD/ounce, hiện ở mức 3.658,26 USD/ounce"
  ]
 }
