@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12440,
+  "SFI Thông tin FA": 12441,
   "SFI - Báo cáo hàng hóa": 376,
   "SFI Thông tin Nông sản": 1682
  },
@@ -861,11 +861,11 @@
   "8ea17d6e8877",
   "22cfa840c0e0",
   "53fa94aa15d2",
-  "fbfdcf978e2e"
+  "fbfdcf978e2e",
+  "d8cbb7dfed85"
  ],
- "luot": "2026-12-04 17:05",
+ "luot": "2026-12-04 17:10",
  "bai": [
-  "15:30 Nông sản 4939: Xuất khẩu gạo sang Trung Quốc tăng mạnh trong 11 tháng đầu năm 2026",
   "15:41 Năng lượng 4940: Lực lượng Vệ binh Cách mạng Iran cho biết một tàu chở dầu đã trúng thủy lôi khi đi qua eo biển Hormuz",
   "15:48 Nông sản 4941: Giá ngô Mỹ, ngày 03/12/2026 vụ thu hoạch gần kỷ lục tạo áp lực lên thị trường",
   "15:50 Vĩ mô 4942: PMI tổng hợp cuối cùng tháng 11 của Pháp đạt 47,1, thấp hơn dự báo và cao hơn kỳ trước 46,2 | Dự báo: -; Kỳ trước: 46,2",
@@ -1064,6 +1064,7 @@
   "17:00 Vĩ mô 5177: OECD dự báo Fed sẽ tăng lãi suất thêm hai lần nữa, sau đó cắt giảm vào năm 2028",
   "17:02 Vĩ mô 5178: OECD dự báo tăng trưởng GDP của Trung Quốc đạt 4,6% năm 2026 (so với 4,5% dự báo hồi tháng 9), 4,3% năm 2027 (so với 4,2%) và 4,1% năm 2028",
   "17:02 Vĩ mô 5179: OECD dự báo tăng trưởng GDP của Mỹ đạt 2,5% năm 2026 (so với 2,2% dự báo hồi tháng 9), 2,4% năm 2027 (so với 2,1%) và 2,2% năm 2028",
-  "17:03 Vĩ mô 5180: OECD dự báo Ngân hàng Trung ương Châu Âu (ECB) và Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất thêm một lần nữa"
+  "17:03 Vĩ mô 5180: OECD dự báo Ngân hàng Trung ương Châu Âu (ECB) và Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất thêm một lần nữa",
+  "17:05 Năng lượng 5181: Trung Quốc ban hành quy định xác định thu nhập bất hợp pháp trong xử phạt hành chính lĩnh vực năng lượng"
  ]
 }
