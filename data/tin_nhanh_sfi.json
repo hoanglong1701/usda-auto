@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12375,
+  "SFI Thông tin FA": 12376,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1671
  },
@@ -812,11 +812,11 @@
   "31045cb034ac",
   "10337f23b1a8",
   "65c28c0e0ed8",
-  "50863d7197f7"
+  "50863d7197f7",
+  "151d34c2fb76"
  ],
- "luot": "2026-12-04 13:20",
+ "luot": "2026-12-04 13:25",
  "bai": [
-  "08:18 Kim loại 4862: Hợp đồng bạch kim tương lai được giao dịch nhiều nhất tăng 4% trong phiên, lên 326,90 nhân dân tệ/gram",
   "08:19 Vĩ mô 4863: PBOC đặt điểm trung bình của đồng nhân dân tệ ở mức mạnh nhất kể từ ngày 11 tháng 7 năm 2022",
   "08:22 Vĩ mô 4864: PBOC rút 255 tỷ nhân dân tệ khỏi thị trường thông qua hoạt động thị trường mở",
   "08:28 Vĩ mô 4865: Hợp đồng ethylene glycol tương lai được giao dịch nhiều nhất tại Trung Quốc tăng 4% trong phiên lên 5.509 nhân dân tệ/tấn",
@@ -1015,6 +1015,7 @@
   "12:32 Kim loại 5126: Giá vàng giao ngay giảm 2% trong phiên, xuống dưới 3.660 USD/ounce, hiện ở mức 3.658,26 USD/ounce",
   "12:49 Kim loại 5127: Giá bạc COMEX New York giảm 6% trong phiên xuống 43,60 USD/ounce",
   "12:56 Kim loại 5128: Hợp đồng thiếc giao dịch sôi động nhất của Trung Quốc trên Sở Giao dịch Thượng Hải giảm 6% trong phiên xuống 306.430 nhân dân tệ/tấn",
-  "13:15 Vĩ mô 5129: Giá dầu cọ tiêu điểm Trung Quốc, 04/12/2026 nhu cầu chịu áp lực"
+  "13:15 Vĩ mô 5129: Giá dầu cọ tiêu điểm Trung Quốc, 04/12/2026 nhu cầu chịu áp lực",
+  "13:21 Năng lượng 5130: Chủ tịch C.BANK ngành khai khoáng Iran cho biết thiếu thuốc nổ và nhiên liệu vẫn kéo dài, cần đảm bảo dự trữ"
  ]
 }
