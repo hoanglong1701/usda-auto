@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12455,
+  "SFI Thông tin FA": 12458,
   "SFI - Báo cáo hàng hóa": 376,
-  "SFI Thông tin Nông sản": 1685
+  "SFI Thông tin Nông sản": 1687
  },
  "hash": [
   "42fcba482763",
@@ -871,14 +871,14 @@
   "8cc66679c65e",
   "9dd703e6f3c1",
   "12ad0dbacc92",
-  "71bb0f6fb270"
+  "71bb0f6fb270",
+  "6a88f084e1ce",
+  "384424e25a77",
+  "edfaabeb1e0d",
+  "259a63c4c3d8"
  ],
- "luot": "2026-12-04 18:10",
+ "luot": "2026-12-04 18:15",
  "bai": [
-  "16:00 Vĩ mô 4949: Chỉ số PMI tháng 11 ở Eurozone: Bản tóm tắt PMI dịch vụ (bản cuối): 51,4 | dự báo 51,2 | trước 51,2",
-  "16:01 Năng lượng 4950: Công ty dầu khí NIS của Serbia thuộc sở hữu Nga đang tìm cách gia hạn giấy phép miễn trừ trừng phạt của Mỹ",
-  "16:01 Vĩ mô 4951: Ngân hàng Nhân dân Trung Quốc sẽ tiến hành hoạt động repo ngược hoàn toàn trị giá 800 tỷ nhân dân tệ trong ba tháng (91 ngày) vào ngày 4 tháng 12 năm 2026, sử…",
-  "16:02 Kim loại 4952: Tồn kho LME: nhôm giảm 225 tấn, đồng giảm 4.850 tấn, kẽm giảm 375 tấn, thiếc tăng 10 tấn, chì giảm 1.500 tấn và niken giảm 216 tấn",
   "16:06 Nông sản 4953: Giá gạo FOB Ấn Độ, ngày 3/12/2026 0,51 EUR/kg FOB",
   "16:06 Nông sản 4954: Giá lúa mạch EU và Biển Đen, ngày 3/12/2026 0,12 EUR/kg CPT",
   "16:06 Nông sản 4955: Giá ngô châu Âu, ngày 3/12/2026 0,285 EUR/kg EXW",
@@ -1074,6 +1074,10 @@
   "17:39 Năng lượng 5188: Nhập khẩu dầu thô Venezuela của Tây Ban Nha tiếp tục đà tăng kỷ lục",
   "17:41 Nông sản 5189: Theo Bộ Nông nghiệp Argentina, dự báo sản lượng lúa mì nước này được nâng lên 25 triệu tấn",
   "17:50 Vĩ mô 5190: PBOC và IMF tổ chức cuộc họp cấp cao về AI, chính sách tiền tệ và ổn định tài chính",
-  "18:07 Nguyên liệu công nghiệp 5191: Giá đường cao hơn giúp các nhà máy đường duy trì lợi nhuận, bất chấp rủi ro El Niño làm giảm năng suất mía"
+  "18:07 Nguyên liệu công nghiệp 5191: Giá đường cao hơn giúp các nhà máy đường duy trì lợi nhuận, bất chấp rủi ro El Niño làm giảm năng suất mía",
+  "18:13 Nguyên liệu công nghiệp 5192: Sri Trang: doanh số cao su đạt chuẩn EUDR tăng gần gấp ba trong quý III",
+  "18:14 Nông sản 5193: Giá dầu cọ futures Malaysia giảm trong tuần do dầu đậu tương yếu và nhu cầu chậm, dù đồng ringgit yếu hơn đã hạn chế đà giảm",
+  "18:14 Nguyên liệu công nghiệp 5194: Các nhà sản xuất dầu cọ thách thức quy định chống phá rừng của EU khi CPOPC kêu gọi phản ứng thống nhất",
+  "18:14 Vĩ mô 5195: Radev (ECB): Khả năng tăng lãi suất thêm là có thật"
  ]
 }
