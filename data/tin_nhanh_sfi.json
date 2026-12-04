@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12349,
+  "SFI Thông tin FA": 12351,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1669
  },
@@ -786,12 +786,12 @@
   "d87c18323d1b",
   "0731390a92e9",
   "f9319f0bfbca",
-  "3c2bfb3dfc91"
+  "3c2bfb3dfc91",
+  "70d6c57e12e1",
+  "f702e708f224"
  ],
- "luot": "2026-12-04 10:20",
+ "luot": "2026-12-04 10:25",
  "bai": [
-  "01:05 Vĩ mô 4828: Boone (ECB): Thách thức trung tâm của ECB là ổn định lạm phát ở mức 2%",
-  "01:18 Nông sản 4829: Ủy ban Thương mại Liên bang Mỹ (FTC) kết luận ngành ethanol cạnh tranh ở cấp quốc gia nhưng thị trường ngô địa phương chưa được xem xét",
   "01:23 Năng lượng 4830: Iran cho biết có thể thực hiện mọi biện pháp cần thiết đáp trả phong tỏa hải quân và trừng phạt của Mỹ",
   "01:30 Kim loại 4833: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,43% lên 782,5 nhân dân tệ/gram khi đóng cửa phiên tối thứ Tư ngày 2/12",
   "01:31 Nông sản 4834: Giá đậu tương đạt mức cao nhất trong bảy tuần nhờ nhu cầu từ Trung Quốc và đà tăng của giá dầu",
@@ -989,6 +989,8 @@
   "09:56 Năng lượng 5072: Hợp đồng tương lai dầu thô SC chính của Trung Quốc giảm 4% trong phiên xuống 597,90 nhân dân tệ/thùng",
   "10:01 Kim loại 5073: Giá vàng giao ngay giảm xuống 3.700 USD/ounce, giảm hơn 1% trong phiên",
   "10:07 Vĩ mô 5074: Himino (Phó Thống đốc BoJ): Việc nới lỏng tiền tệ trước đây, kết hợp với các biện pháp của chính phủ, đã kích thích nền kinh tế và góp phần nâng đỡ tiền lương…",
-  "10:16 Năng lượng 5075: Hợp đồng dầu nhiên liệu có khối lượng giao dịch lớn nhất giảm 4% trong phiên xuống 3.873 nhân dân tệ/tấn"
+  "10:16 Năng lượng 5075: Hợp đồng dầu nhiên liệu có khối lượng giao dịch lớn nhất giảm 4% trong phiên xuống 3.873 nhân dân tệ/tấn",
+  "10:21 Kim loại 5076: Giá vàng giao ngay giảm xuống dưới 3.690 USD/ounce, giảm 1,16% trong phiên",
+  "10:21 Kim loại 5077: Hợp đồng thiếc giao dịch sôi động nhất trên Sở Giao dịch Thượng Hải giảm 4% trong phiên trong ngày xuống 313.010 nhân dân tệ/tấn"
  ]
 }
