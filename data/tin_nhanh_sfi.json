@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12534,
+  "SFI Thông tin FA": 12536,
   "SFI - Báo cáo hàng hóa": 378,
   "SFI Thông tin Nông sản": 1697
  },
@@ -929,12 +929,12 @@
   "4820fa24f18f",
   "e2ce5af0ece3",
   "c00886957920",
-  "1b7051692359"
+  "1b7051692359",
+  "d048d440ec2b",
+  "2eb1a1e90744"
  ],
- "luot": "2026-12-04 22:25",
+ "luot": "2026-12-04 22:30",
  "bai": [
-  "20:38 Năng lượng 5007: Bộ trưởng Tài chính Séc và Ba Lan sẽ thảo luận về kế hoạch của Praha đánh thuế lợi nhuận đột biến đối với ngành lọc dầu, động thái có thể ảnh hưởng đến tập…",
-  "20:44 Vĩ mô 5008: Revelio Labs (công ty dữ liệu thị trường lao động Mỹ) cho biết số việc làm phi nông nghiệp tăng 37.600 trong tháng 11 so với tháng trước",
   "21:07 Vĩ mô 5009: Credit Agricole: Việc làm phi nông nghiệp tháng 11 của Mỹ được dự báo hạ nhiệt nhưng vẫn ở mức vững chắc",
   "21:13 Vĩ mô 5010: Doanh số bán lẻ ô tô con Trung Quốc giảm 24% so với cùng kỳ trong 1–30/11",
   "21:26 Vĩ mô 5011: Greene (BoE): Lạm phát có nhiều khả năng làm thay đổi tiền lương và giá cả hơn",
@@ -1132,6 +1132,8 @@
   "22:10 Vĩ mô 5255: Hassett: Tăng trưởng năng suất lao động có thể vượt 2,5%",
   "22:13 Năng lượng 5256: Dầu WTI và Brent giảm gần 1 USD trong biến động ngắn hạn",
   "22:16 Nông sản 5257: Chủ tịch Ủy ban châu Âu Ursula von der Leyen cho biết đã thảo luận các bước để bảo vệ hàng hải trên Biển Đen với Tổng thống Ukraine Volodymyr Zelensky",
-  "22:24 Vĩ mô 5258: Theo dữ liệu Tradeweb, lợi suất trái phiếu USD kỳ hạn 2031 của Oracle tăng lên mức cao kỷ lục 8,47%"
+  "22:24 Vĩ mô 5258: Theo dữ liệu Tradeweb, lợi suất trái phiếu USD kỳ hạn 2031 của Oracle tăng lên mức cao kỷ lục 8,47%",
+  "22:25 Vĩ mô 5259: Ngân hàng Trung ương Các quốc gia Tây Phi (BCEAO) giữ nguyên lãi suất chính sách ở mức 3%",
+  "22:28 Nông sản 5260: Von der Leyen: EU tiếp tục hỗ trợ các tuyến đường thay thế cho xuất khẩu ngũ cốc của Ukraine"
  ]
 }
