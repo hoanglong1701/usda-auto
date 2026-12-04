@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12453,
+  "SFI Thông tin FA": 12455,
   "SFI - Báo cáo hàng hóa": 376,
-  "SFI Thông tin Nông sản": 1684
+  "SFI Thông tin Nông sản": 1685
  },
  "hash": [
   "42fcba482763",
@@ -870,11 +870,11 @@
   "5a69a5f63f10",
   "8cc66679c65e",
   "9dd703e6f3c1",
-  "12ad0dbacc92"
+  "12ad0dbacc92",
+  "71bb0f6fb270"
  ],
- "luot": "2026-12-04 18:05",
+ "luot": "2026-12-04 18:10",
  "bai": [
-  "16:00 Nông sản 4948: Giá lúa mì Biển Đen–EU, ngày 3/12/2026 0,152 EUR/kg CPT",
   "16:00 Vĩ mô 4949: Chỉ số PMI tháng 11 ở Eurozone: Bản tóm tắt PMI dịch vụ (bản cuối): 51,4 | dự báo 51,2 | trước 51,2",
   "16:01 Năng lượng 4950: Công ty dầu khí NIS của Serbia thuộc sở hữu Nga đang tìm cách gia hạn giấy phép miễn trừ trừng phạt của Mỹ",
   "16:01 Vĩ mô 4951: Ngân hàng Nhân dân Trung Quốc sẽ tiến hành hoạt động repo ngược hoàn toàn trị giá 800 tỷ nhân dân tệ trong ba tháng (91 ngày) vào ngày 4 tháng 12 năm 2026, sử…",
@@ -1073,6 +1073,7 @@
   "17:38 Nguyên liệu công nghiệp 5187: Giá dầu cọ thô Malaysia giảm do nhu cầu xuất khẩu yếu",
   "17:39 Năng lượng 5188: Nhập khẩu dầu thô Venezuela của Tây Ban Nha tiếp tục đà tăng kỷ lục",
   "17:41 Nông sản 5189: Theo Bộ Nông nghiệp Argentina, dự báo sản lượng lúa mì nước này được nâng lên 25 triệu tấn",
-  "17:50 Vĩ mô 5190: PBOC và IMF tổ chức cuộc họp cấp cao về AI, chính sách tiền tệ và ổn định tài chính"
+  "17:50 Vĩ mô 5190: PBOC và IMF tổ chức cuộc họp cấp cao về AI, chính sách tiền tệ và ổn định tài chính",
+  "18:07 Nguyên liệu công nghiệp 5191: Giá đường cao hơn giúp các nhà máy đường duy trì lợi nhuận, bất chấp rủi ro El Niño làm giảm năng suất mía"
  ]
 }
