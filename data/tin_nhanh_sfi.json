@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12347,
+  "SFI Thông tin FA": 12348,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1669
  },
@@ -784,11 +784,11 @@
   "4aa7859613c9",
   "4f29b3618daa",
   "d87c18323d1b",
-  "0731390a92e9"
+  "0731390a92e9",
+  "f9319f0bfbca"
  ],
- "luot": "2026-12-04 10:05",
+ "luot": "2026-12-04 10:10",
  "bai": [
-  "00:46 Vĩ mô 4822: Brunnermeier (ECB): Lạm phát là thách thức trước mắt nhất",
   "00:47 Vĩ mô 4823: Brunnermeier (ECB): ECB cần thận trọng hơn khi nhìn nhận các cú sốc cung",
   "01:05 Vĩ mô 4828: Boone (ECB): Thách thức trung tâm của ECB là ổn định lạm phát ở mức 2%",
   "01:18 Nông sản 4829: Ủy ban Thương mại Liên bang Mỹ (FTC) kết luận ngành ethanol cạnh tranh ở cấp quốc gia nhưng thị trường ngô địa phương chưa được xem xét",
@@ -987,6 +987,7 @@
   "09:37 Kim loại 5070: Giá bạc giao ngay giảm xuống dưới 45 USD/ounce, giảm 2,07% trong phiên",
   "09:51 Nông sản 5071: Giá đậu tương Canada ngày 4/12/2026 0,498 EUR/kg FCA",
   "09:56 Năng lượng 5072: Hợp đồng tương lai dầu thô SC chính của Trung Quốc giảm 4% trong phiên xuống 597,90 nhân dân tệ/thùng",
-  "10:01 Kim loại 5073: Giá vàng giao ngay giảm xuống 3.700 USD/ounce, giảm hơn 1% trong phiên"
+  "10:01 Kim loại 5073: Giá vàng giao ngay giảm xuống 3.700 USD/ounce, giảm hơn 1% trong phiên",
+  "10:07 Vĩ mô 5074: Himino (Phó Thống đốc BoJ): Việc nới lỏng tiền tệ trước đây, kết hợp với các biện pháp của chính phủ, đã kích thích nền kinh tế và góp phần nâng đỡ tiền lương…"
  ]
 }
