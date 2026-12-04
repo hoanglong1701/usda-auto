@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12604,
+  "SFI Thông tin FA": 12606,
   "SFI - Báo cáo hàng hóa": 390,
   "SFI Thông tin Nông sản": 1704
  },
@@ -968,12 +968,12 @@
   "c0716c7159ce",
   "e72d000a5e81",
   "1337a4ce3eec",
-  "8b006863fd15"
+  "8b006863fd15",
+  "bfcb3dc88081",
+  "b48cc95f719b"
  ],
- "luot": "2026-12-05 05:55",
+ "luot": "2026-12-05 06:00",
  "bai": [
-  "06:58 Nguyên liệu công nghiệp 5054: Đêm ấm hơn có thể làm giảm chất lượng cà phê đặc sản và khiến người trồng mất tiền",
-  "07:09 Vĩ mô 5055: Theo CITIC Securities, fed vẫn ở giai đoạn đầu của chu kỳ thắt chặt, danh mục có thể nghiêng nhẹ về tài sản trú ẩn",
   "07:11 Kim loại 5056: Huatai Securities: giá thép thông thường Trung Quốc có thể chịu áp lực năm 2027, biên lợi nhuận mỗi tấn có thể phục hồi nhẹ",
   "07:17 Vĩ mô 5057: Theo ước tính, PBOC có khả năng đặt tỷ giá trung điểm đồng nhân dân tệ ở mức 6,6575 CNY/USD",
   "07:45 Vĩ mô 5058: Satsuki Katayama (Bộ trưởng Tài chính Nhật Bản): Bà sẽ nỗ lực làm cho trái phiếu chính phủ Nhật Bản hấp dẫn hơn đối với nhà đầu tư cá nhân",
@@ -1171,6 +1171,8 @@
   "03:35 Nông sản 5298: Giá lúa mì Argentina và Australia, ngày 4/12/2026 xu hướng giảm do vụ mùa lớn hơn",
   "03:41 Vĩ mô 5299: Hassett: Cho rằng Fed sẽ tăng lãi suất, nhưng không nên làm vậy",
   "04:07 Năng lượng 5300: Các nguồn tin cho biết Exxon đã kiểm tra dự án dầu mỏ quan trọng của Venezuela mà Trung Quốc có cổ phần",
-  "04:10 Năng lượng 5303: Theo CFTC, vị thế đầu cơ đối với dầu WTI trong tuần kết thúc ngày 01/12 được ghi nhận, xem bảng vị thế chi tiết"
+  "04:10 Năng lượng 5303: Theo CFTC, vị thế đầu cơ đối với dầu WTI trong tuần kết thúc ngày 01/12 được ghi nhận, xem bảng vị thế chi tiết",
+  "05:57 Nông sản 5304: Giá gạo Việt Nam có khả năng chịu áp lực giảm khi Philippines tạm ngừng mua",
+  "05:59 Năng lượng 5305: Theo WSJ, một máy bay chiến đấu F-16 đã rơi gần eo biển Hormuz vào thứ Sáu; phi công được cứu bởi một tàu không người lái của Mỹ"
  ]
 }
