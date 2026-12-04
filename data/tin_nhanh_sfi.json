@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12577,
+  "SFI Thông tin FA": 12578,
   "SFI - Báo cáo hàng hóa": 383,
   "SFI Thông tin Nông sản": 1700
  },
@@ -954,11 +954,11 @@
   "46474c5b9e36",
   "30a887b1c012",
   "69a37f16014d",
-  "dc2de8fcfda2"
+  "dc2de8fcfda2",
+  "ad1829ec47d4"
  ],
- "luot": "2026-12-05 02:20",
+ "luot": "2026-12-05 02:25",
  "bai": [
-  "02:06 Vĩ mô 5034: Kho bạc Mỹ nhận 25,653 tỷ USD chào mua trong đợt mua lại trái phiếu, chấp nhận 12,5 tỷ USD",
   "02:33 Năng lượng 5035: Giá hợp đồng tương lai dầu diesel NYMEX tháng 1 đóng cửa ở mức 3,5901 USD/gallon",
   "02:57 Vĩ mô 5036: Trump: Warsh đã gọi điện sáng nay",
   "03:08 Vĩ mô 5037: Trump: Tổng thống Trump đã ký ban hành Đạo luật Khả năng chi trả và việc làm của Mỹ mang tính lưỡng đảng",
@@ -1157,6 +1157,7 @@
   "01:32 Kim loại 5284: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 1,53% lên 806 nhân dân tệ/gram khi đóng cửa phiên tối thứ Sáu. Bạc T+D tăng 2,52% lên 10.893 nhân dân tệ/kg",
   "01:34 Năng lượng 5285: Theo ICE, vị thế mua ròng đầu cơ đối với dầu diesel trong tuần kết thúc ngày 01/12 tăng thêm 3.281 hợp đồng lên 51.457 hợp đồng",
   "01:35 Năng lượng 5286: Theo ICE, trong tuần kết thúc ngày 01/12, nhà đầu cơ tăng vị thế mua ròng đối với dầu Brent 45.351 hợp đồng lên 175.264 hợp đồng",
-  "02:08 Kim loại 5287: Giá vàng kỳ hạn New York vượt mốc 3.800 USD/oz, tăng 0,77% trong ngày"
+  "02:08 Kim loại 5287: Giá vàng kỳ hạn New York vượt mốc 3.800 USD/oz, tăng 0,77% trong ngày",
+  "02:24 Năng lượng 5288: IRGC: Tàu chở dầu liên quan đến chuyển dầu bất hợp pháp phát nổ ở phía đông eo biển Hormuz"
  ]
 }
