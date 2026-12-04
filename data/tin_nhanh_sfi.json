@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12510,
+  "SFI Thông tin FA": 12513,
   "SFI - Báo cáo hàng hóa": 377,
   "SFI Thông tin Nông sản": 1696
  },
@@ -914,13 +914,13 @@
   "7e9cc01b5208",
   "08335a72ae64",
   "c8f9b67ecbee",
-  "109d50d77f14"
+  "109d50d77f14",
+  "8942e831528c",
+  "5323cfc0c39f",
+  "c0a4107616b5"
  ],
- "luot": "2026-12-04 21:15",
+ "luot": "2026-12-04 21:20",
  "bai": [
-  "19:23 Năng lượng 4992: Theo ICE, giá khí tự nhiên bán buôn tháng gần nhất tại Anh giảm 5% xuống 206,50 pence/therm",
-  "19:27 Nông sản 4993: Sản lượng đậu tương của Ukraine năm 2026 giảm 29%",
-  "19:50 Nông sản 4994: Giá dầu đậu tương tăng làm biên lợi nhuận nghiền đậu tương tại Brazil được cải thiện",
   "20:00 Vĩ mô 4995: Giá các hợp đồng tương lai trong nước Trung Quốc mở cửa phiên đêm đa phần giảm",
   "20:00 Vĩ mô 4996: Ngân hàng Trung ương Ukraine đã bắt đầu triển khai kế hoạch chuyển đồng tiền tham chiếu chính từ USD sang euro",
   "20:02 Kim loại 4997: Vàng giao ngay tăng 100 USD trong ngày",
@@ -1117,6 +1117,9 @@
   "21:08 Nguyên liệu công nghiệp 5240: Một số nhà máy xay dầu cọ ở Malaysia buộc tạm dừng hoạt động khi kho chứa đã cạn",
   "21:10 Năng lượng 5241: Xuất khẩu diesel của Nga đạt mức cao nhất trong 5 tháng",
   "21:13 Vĩ mô 5242: Timiraos: Báo cáo việc làm gây nhiều tranh cãi, Fed vẫn có khả năng tăng lãi suất tuần tới",
-  "21:14 Vĩ mô 5243: Nagel (ECB): Lạm phát đang quá cao"
+  "21:14 Vĩ mô 5243: Nagel (ECB): Lạm phát đang quá cao",
+  "21:15 Năng lượng 5244: Dầu Nga vận chuyển qua eo biển Thổ Nhĩ Kỳ chịu độ trễ dài nhất kể từ tháng 1",
+  "21:15 Vĩ mô 5245: Nagel (ECB): Chính sách có thể sẽ đi vào vùng hơi thắt chặt",
+  "21:17 Vĩ mô 5246: Carl Weinberg: Không lo ngại việc làm phi nông nghiệp giảm vì Mỹ gần toàn dụng lao động"
  ]
 }
