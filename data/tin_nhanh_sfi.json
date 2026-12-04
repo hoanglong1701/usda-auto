@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12335,
+  "SFI Thông tin FA": 12336,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1666
  },
@@ -775,11 +775,11 @@
   "38c6d71d8d06",
   "1cbaed155e00",
   "5930e582da11",
-  "d6128ed033d3"
+  "d6128ed033d3",
+  "4603e18be4db"
  ],
- "luot": "2026-12-04 08:16",
+ "luot": "2026-12-04 08:20",
  "bai": [
-  "23:33 Vĩ mô 4813: Theo đấu thầu, lợi suất cao nhất của tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng là 4,315%, tăng so với mức 4,25% trước đó",
   "23:33 Vĩ mô 4814: Trong phiên đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng ngày 2/12, 35,43% số lượng đặt thầu được trúng thầu ở mức lợi suất cao nhất, tăng so với 34,91% trước…",
   "23:33 Vĩ mô 4815: Tỷ lệ bao phủ đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng là 2,9 lần, giảm so với 3,01 lần trước đó",
   "00:02 Vĩ mô 4816: Moulin (ECB): Việc thiết lập một Kho bạc châu Âu thực sự đã bị trì hoãn từ lâu",
@@ -978,6 +978,7 @@
   "07:17 Vĩ mô 5057: Theo ước tính, PBOC có khả năng đặt tỷ giá trung điểm đồng nhân dân tệ ở mức 6,6575 CNY/USD",
   "07:45 Vĩ mô 5058: Satsuki Katayama (Bộ trưởng Tài chính Nhật Bản): Bà sẽ nỗ lực làm cho trái phiếu chính phủ Nhật Bản hấp dẫn hơn đối với nhà đầu tư cá nhân",
   "08:00 Vĩ mô 5061: Phiên mở cửa hàng hóa Trung Quốc: dầu nhiên liệu và dầu thô SC giảm gần 3%; dầu nhiên liệu lưu huỳnh thấp (LU), hydroxide liti, dầu cọ và benzen nguyên chất…",
-  "08:00 Kim loại 5062: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 2,42% lên 803,42 nhân dân tệ/gram trong phiên giao dịch sáng thứ Sáu. Bạc T+D tăng 1,52% lên 10.906 nhân…"
+  "08:00 Kim loại 5062: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 2,42% lên 803,42 nhân dân tệ/gram trong phiên giao dịch sáng thứ Sáu. Bạc T+D tăng 1,52% lên 10.906 nhân…",
+  "08:19 Vĩ mô 5063: PBOC cho biết tỷ giá trung điểm đồng nhân dân tệ được đặt ở mức mạnh nhất kể từ tháng 7/2022"
  ]
 }
