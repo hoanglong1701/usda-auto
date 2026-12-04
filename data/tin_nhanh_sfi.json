@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12406,
+  "SFI Thông tin FA": 12408,
   "SFI - Báo cáo hàng hóa": 376,
-  "SFI Thông tin Nông sản": 1676
+  "SFI Thông tin Nông sản": 1677
  },
  "hash": [
   "42fcba482763",
@@ -838,13 +838,13 @@
   "808133d1395a",
   "e1688128c1de",
   "f87fd484c554",
-  "d934150b6e9e"
+  "d934150b6e9e",
+  "f3244b6a944c",
+  "15f308831afd",
+  "bda842268d7d"
  ],
- "luot": "2026-12-04 15:25",
+ "luot": "2026-12-04 15:30",
  "bai": [
-  "11:30 Năng lượng 4916: Theo Viện nghiên cứu của CNPC, tiêu thụ dầu mỏ của Trung Quốc sẽ giảm xuống 290 triệu tấn vào năm 2060 khi chuyển dịch năng lượng tiến triển",
-  "11:30 Năng lượng 4917: Theo Viện nghiên cứu của CNPC, nhu cầu dầu mỏ của Trung Quốc sẽ chuyển từ nhiên liệu vận tải sang nguyên liệu hóa dầu khi quá trình điện hóa phương tiện diễn…",
-  "11:30 Năng lượng 4918: Theo Viện nghiên cứu của CNPC, nhu cầu dầu mỏ làm nguyên liệu hóa dầu của Trung Quốc sẽ đạt đỉnh đi ngang sau năm 2045 ở mức khoảng 290 triệu tấn, tăng 58% so…",
   "11:31 Năng lượng 4919: Theo Viện nghiên cứu CNPC, nhu cầu dầu làm nguyên liệu hóa dầu của Trung Quốc sẽ vượt hơn 50% tổng nhu cầu dầu của nước này vào thời điểm đó",
   "11:31 Năng lượng 4920: Theo Viện nghiên cứu CNPC, ngành giao thông vận tải sẽ chiếm khoảng 33% lượng dầu tiêu thụ của Trung Quốc vào năm 2040 và gần 20% vào năm 2060",
   "11:31 Năng lượng 4921: Theo Viện nghiên cứu CNPC, nhu cầu khí tự nhiên của Trung Quốc sẽ đạt 600-650 tỷ mét khối vào giai đoạn 2035-2040 trong kịch bản cơ sở",
@@ -1041,6 +1041,9 @@
   "15:09 Vĩ mô 5154: Lợi suất trái phiếu Anh giảm lợi suất kỳ hạn 10 năm giảm 5 điểm cơ bản xuống 5,21%, trong khi giá trái phiếu tăng",
   "15:09 Năng lượng 5155: Cơ quan giám sát năng lượng của Vương quốc Anh phê duyệt các dự án lưu trữ năng lượng tái tạo lâu dài",
   "15:16 Năng lượng 5156: Giá khí tự nhiên bán buôn kỳ hạn tháng gần nhất tại Anh giảm 5,38% xuống 191,30 pence/therm",
-  "15:20 Nông sản 5157: Giá gạo FOB Ấn Độ, 04/12/2026 0,39 EUR/kg FOB"
+  "15:20 Nông sản 5157: Giá gạo FOB Ấn Độ, 04/12/2026 0,39 EUR/kg FOB",
+  "15:26 Nông sản 5158: Giá ngô châu Âu, 4/12/2026 0,15 EUR/kg FCA",
+  "15:26 Nguyên liệu công nghiệp 5159: Củ cải đường và đường tinh luyện EU, 4/12/2026: 0,58 EUR/kg FCA",
+  "15:28 Kim loại 5160: Ngân hàng trung ương Ấn Độ nhận thấy không có rủi ro hệ thống trong các khoản vay vàng, kêu gọi hạn chế đấu giá"
  ]
 }
