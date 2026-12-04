@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12413,
+  "SFI Thông tin FA": 12417,
   "SFI - Báo cáo hàng hóa": 376,
   "SFI Thông tin Nông sản": 1679
  },
@@ -845,11 +845,11 @@
   "71726557a790",
   "bc74bb49f911",
   "def11907a51f",
-  "919959e87418"
+  "919959e87418",
+  "559af6c08874"
  ],
- "luot": "2026-12-04 15:55",
+ "luot": "2026-12-04 16:01",
  "bai": [
-  "12:10 Nông sản 4923: Interfax, dẫn lời Bộ Quốc phòng Nga, đưa tin Nga đã tấn công hai tàu gần Odesa, Ukraine",
   "12:10 Nông sản 4924: Theo Interfax, dẫn lời Bộ Quốc phòng Nga, Nga đã tấn công hai tàu gần Odesa, Ukraine. (Chưa được xác nhận độc lập.)",
   "12:37 Năng lượng 4925: Một nhà lập pháp cho biết đám cháy đã bùng phát tại một nhà máy hóa dầu ở tỉnh Chubut, Argentina",
   "13:01 Vĩ mô 4926: Chỉ số PMI dịch vụ tháng 11 ở Nga từ §SP§ Global 49,2 | Dự báo: 50,1; Kỳ trước: 50,1",
@@ -1048,6 +1048,7 @@
   "15:30 Vĩ mô 5161: PMI xây dựng tháng 11 ở Đức: 42,6 | Dự báo: - ; Kỳ trước: 41,6",
   "15:32 Nông sản 5162: Giá ngô Ukraine, 04/12/2026 0,15 EUR/kg FCA",
   "15:38 Nông sản 5163: Ấn Độ mở rộng năng lực sản xuất urê có thể hạ chi phí đạm toàn cầu",
-  "15:45 Năng lượng 5164: Bộ trưởng Ngoại giao Pháp cho biết các đồng minh sẽ thảo luận về việc nhắm vào nguồn cung nhiên liệu cho Nga"
+  "15:45 Năng lượng 5164: Bộ trưởng Ngoại giao Pháp cho biết các đồng minh sẽ thảo luận về việc nhắm vào nguồn cung nhiên liệu cho Nga",
+  "15:59 Năng lượng 5165: IRGC: Ba tàu chở dầu trúng mìn ở eo biển Hormuz, bốc cháy; hai tàu khác quay đầu"
  ]
 }
