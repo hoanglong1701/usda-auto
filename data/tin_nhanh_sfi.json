@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12357,
+  "SFI Thông tin FA": 12361,
   "SFI - Báo cáo hàng hóa": 375,
-  "SFI Thông tin Nông sản": 1669
+  "SFI Thông tin Nông sản": 1670
  },
  "hash": [
   "42fcba482763",
@@ -794,16 +794,16 @@
   "6f4623bb22a7",
   "7a5aaf77dd30",
   "7b21a32da1be",
-  "fb5352d5284a"
+  "fb5352d5284a",
+  "220e6ad9f91b",
+  "b69c4af89302",
+  "32be4eddf365",
+  "187172b8024f",
+  "9629380b8e5a",
+  "7ce3b5fc2e26"
  ],
- "luot": "2026-12-04 11:40",
+ "luot": "2026-12-04 11:45",
  "bai": [
-  "02:32 Nguyên liệu công nghiệp 4840: Cập nhật thị trường: Giá cà phê đóng cửa cao hơn do nhà đầu cơ mua bù vị thế bán ở mức nhẹ",
-  "02:41 Nông sản 4841: Giá xuất khẩu ngô Ukraine điều chỉnh giảm sau đợt tăng ngắn – APK-Inform",
-  "03:52 Năng lượng 4842: Giao tranh Mỹ–Iran ở eo biển Hormuz leo thang, cường độ cao nhất kể từ mùa hè",
-  "03:57 Kim loại 4843: Chỉ số đô la Mỹ tăng 0,11%",
-  "04:16 Vĩ mô 4844: Greer (Đại diện Thương mại Mỹ): Thị trường không phản ứng với thuế quan theo Điều 301",
-  "04:39 Vĩ mô 4845: Hassett (Cố vấn cấp cao Nhà Trắng): Sẽ tổ chức cuộc họp vào thứ Sáu để thảo luận về lạm phát",
   "04:41 Vĩ mô 4848: Trump: Đang xem xét điều chỉnh lợi nhuận vốn theo lạm phát",
   "05:09 Nông sản 4849: Ấn Độ có thể tái áp dụng hạn chế xuất khẩu gạo tấm khi giá vượt 360 USD/tấn, theo IREF",
   "05:27 Nguyên liệu công nghiệp 4850: Amran: Tăng cường chế biến sâu nông sản dựa trên lượng xuất khẩu dầu cọ thô (CPO) mạnh",
@@ -997,6 +997,12 @@
   "11:06 Kim loại 5083: Citigroup trung lập với kim loại cơ bản đến hết năm; giá đồng, nhôm giảm sau đợt bán tháo cổ phiếu công nghệ",
   "11:36 Kim loại 5084: Giá vàng giao ngay giảm 50 USD trong phiên xuống 3.683,35 USD/ounce, giảm 1,34%",
   "11:36 Vĩ mô 5085: Ipc: Tăng trưởng trong nước và động lực lạm phát đã thay đổi phần nào kể từ chính sách trước",
-  "11:36 Vĩ mô 5086: Lạm phát tiêu đề dự kiến sẽ duy trì trên hoặc gần mức 6% trong ba quý tới"
+  "11:36 Vĩ mô 5086: Lạm phát tiêu đề dự kiến sẽ duy trì trên hoặc gần mức 6% trong ba quý tới",
+  "11:41 Vĩ mô 5088: Dự báo tăng trưởng GDP thực tế năm tài khóa 2027 ở mức 7,5% (trước đó là 6,9%)",
+  "11:43 Vĩ mô 5089: Lạm phát lương thực tăng trên diện rộng",
+  "11:43 Vĩ mô 5090: Dự báo tăng trưởng GDP thực tế quý I và quý II lần lượt đạt 7,2% và 7,3%",
+  "11:43 Vĩ mô 5091: Lạm phát tăng do giá lương thực, lạm phát lõi cũng tăng",
+  "11:43 Vĩ mô 5092: Dự báo lạm phát CPI năm tài khóa 2027 ở mức 6,3%, tăng từ mức 6,0% trước đó",
+  "11:45 Nguyên liệu công nghiệp 5093: Giá dầu cọ Malaysia có thể giảm trong tuần do dầu thực vật cạnh tranh suy yếu"
  ]
 }
