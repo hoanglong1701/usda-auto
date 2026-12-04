@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12327,
+  "SFI Thông tin FA": 12328,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1665
  },
@@ -769,11 +769,11 @@
   "7af34ef87aab",
   "6b414093a620",
   "49264f643595",
-  "02a60daa33ac"
+  "02a60daa33ac",
+  "e5ec65823ec2"
  ],
- "luot": "2026-12-04 07:05",
+ "luot": "2026-12-04 07:10",
  "bai": [
-  "22:49 Năng lượng 4807: Theo EIA, tỷ lệ vận hành công suất các nhà máy lọc dầu tại Vịnh Mỹ tăng lên mức cao kỷ lục trong tuần gần nhất",
   "22:53 Vĩ mô 4808: Lane (ECB): Lạm phát dự kiến sẽ đạt đỉnh vào đầu năm tới, sau đó các điều kiện sẽ cải thiện",
   "22:55 Nông sản 4809: Giá lúa mì KC giằng co quanh vùng kháng cự 647,84 khi lực mua hỗ trợ giữ nguyên biên độ dao động",
   "22:55 Vĩ mô 4810: Lane (ECB): Nếu không có diễn biến bất ngờ nào, tôi cho rằng việc tăng lãi suất tại cuộc họp tiếp theo sẽ là thận trọng",
@@ -972,6 +972,7 @@
   "04:42 Nông sản 5045: Người trồng ngô Brazil đối mặt với sự đánh đổi phân bón tồi tệ nhất trong gần 5 năm",
   "05:29 Nông sản 5052: Chất lượng ngô Mỹ vụ thu hoạch này vượt kỳ vọng",
   "05:58 Vĩ mô 5053: Chủ tịch Ngân hàng Trung ương Venezuela cho biết venezuela sẽ đáp ứng các nghĩa vụ theo Điều IV của IMF vào giữa năm 2027",
-  "06:58 Nguyên liệu công nghiệp 5054: Đêm ấm hơn có thể làm giảm chất lượng cà phê đặc sản và khiến người trồng mất tiền"
+  "06:58 Nguyên liệu công nghiệp 5054: Đêm ấm hơn có thể làm giảm chất lượng cà phê đặc sản và khiến người trồng mất tiền",
+  "07:09 Vĩ mô 5055: Theo CITIC Securities, fed vẫn ở giai đoạn đầu của chu kỳ thắt chặt, danh mục có thể nghiêng nhẹ về tài sản trú ẩn"
  ]
 }
