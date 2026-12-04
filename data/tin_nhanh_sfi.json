@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12558,
+  "SFI Thông tin FA": 12559,
   "SFI - Báo cáo hàng hóa": 378,
   "SFI Thông tin Nông sản": 1700
  },
@@ -942,11 +942,11 @@
   "17a4ceaca235",
   "56f27378e10a",
   "13aa635ff1fc",
-  "1c3be504ecb0"
+  "1c3be504ecb0",
+  "c8b55d3378d3"
  ],
- "luot": "2026-12-05 00:45",
+ "luot": "2026-12-05 00:50",
  "bai": [
-  "22:58 Vĩ mô 5020: Thủ tướng Italy Meloni đề xuất tài khoản tiết kiệm kiểu Trump cho trẻ sơ sinh",
   "23:05 Kim loại 5021: Giá bạc giao ngay tăng 5% lên 46,74 USD/ounce",
   "23:12 Năng lượng 5022: Houthi tuyên bố tấn công trạm bơm đường ống dầu Đông–Tây và nhà máy điện Shuqaiq ở Saudi Arabia",
   "23:32 Vĩ mô 5023: Lãi suất đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tuần: mức lãi suất cao nhất 4,10%, so với 4,12% trước đó",
@@ -1145,6 +1145,7 @@
   "23:54 Năng lượng 5268: Cố vấn của phe đối lập Venezuela cho biết luật mới sẽ cho phép các công ty dầu mỏ lựa chọn có chuyển đổi hợp đồng hay không",
   "23:54 Năng lượng 5269: Cố vấn của phe đối lập Venezuela cho biết các hợp đồng dầu mỏ đã bị thu hồi có thể được đưa ra đấu thầu công khai trở lại",
   "00:08 Năng lượng 5270: Cố vấn năng lượng của phe đối lập Venezuela cho biết các hợp đồng dầu mỏ sẽ được xem xét lại, có thể bị thay đổi nếu phe đối lập thắng cử",
-  "00:22 Kim loại 5273: Giá vào spot tăng trên 3.770 USD/oz, tăng 1% trong ngày"
+  "00:22 Kim loại 5273: Giá vào spot tăng trên 3.770 USD/oz, tăng 1% trong ngày",
+  "00:47 Kim loại 5276: Vàng tăng hơn 100 USD sau số liệu việc làm yếu, đặt đà tăng tuần"
  ]
 }
