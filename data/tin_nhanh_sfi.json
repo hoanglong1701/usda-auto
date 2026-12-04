@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12331,
+  "SFI Thông tin FA": 12332,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1665
  },
@@ -771,11 +771,11 @@
   "49264f643595",
   "02a60daa33ac",
   "e5ec65823ec2",
-  "932b3bdee29a"
+  "932b3bdee29a",
+  "38c6d71d8d06"
  ],
- "luot": "2026-12-04 07:15",
+ "luot": "2026-12-04 07:20",
  "bai": [
-  "22:55 Nông sản 4809: Giá lúa mì KC giằng co quanh vùng kháng cự 647,84 khi lực mua hỗ trợ giữ nguyên biên độ dao động",
   "22:55 Vĩ mô 4810: Lane (ECB): Nếu không có diễn biến bất ngờ nào, tôi cho rằng việc tăng lãi suất tại cuộc họp tiếp theo sẽ là thận trọng",
   "22:56 Năng lượng 4811: Theo EIA, sản lượng dầu thô Mỹ tăng lên mức kỷ lục trong tuần thứ sáu liên tiếp",
   "23:13 Nông sản 4812: USDA công bố mức chi trả theo mỗi acre cho chương trình Harvest Fuel Aid",
@@ -974,6 +974,7 @@
   "05:58 Vĩ mô 5053: Chủ tịch Ngân hàng Trung ương Venezuela cho biết venezuela sẽ đáp ứng các nghĩa vụ theo Điều IV của IMF vào giữa năm 2027",
   "06:58 Nguyên liệu công nghiệp 5054: Đêm ấm hơn có thể làm giảm chất lượng cà phê đặc sản và khiến người trồng mất tiền",
   "07:09 Vĩ mô 5055: Theo CITIC Securities, fed vẫn ở giai đoạn đầu của chu kỳ thắt chặt, danh mục có thể nghiêng nhẹ về tài sản trú ẩn",
-  "07:11 Kim loại 5056: Huatai Securities: giá thép thông thường Trung Quốc có thể chịu áp lực năm 2027, biên lợi nhuận mỗi tấn có thể phục hồi nhẹ"
+  "07:11 Kim loại 5056: Huatai Securities: giá thép thông thường Trung Quốc có thể chịu áp lực năm 2027, biên lợi nhuận mỗi tấn có thể phục hồi nhẹ",
+  "07:17 Vĩ mô 5057: Theo ước tính, PBOC có khả năng đặt tỷ giá trung điểm đồng nhân dân tệ ở mức 6,6575 CNY/USD"
  ]
 }
