@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12404,
+  "SFI Thông tin FA": 12406,
   "SFI - Báo cáo hàng hóa": 376,
-  "SFI Thông tin Nông sản": 1675
+  "SFI Thông tin Nông sản": 1676
  },
  "hash": [
   "42fcba482763",
@@ -836,12 +836,12 @@
   "79e006df4e07",
   "e67f9494056e",
   "808133d1395a",
-  "e1688128c1de"
+  "e1688128c1de",
+  "f87fd484c554",
+  "d934150b6e9e"
  ],
- "luot": "2026-12-04 15:15",
+ "luot": "2026-12-04 15:20",
  "bai": [
-  "11:30 Năng lượng 4914: Theo Viện Kinh tế và Công nghệ CNPC, nhu cầu dầu mỏ toàn cầu sẽ đạt đỉnh khoảng 4,8 tỷ tấn vào năm 2035 trong kịch bản cơ sở",
-  "11:30 Năng lượng 4915: Nhu cầu dầu của Trung Quốc dự kiến đạt đỉnh trong giai đoạn 2026-30 ở mức khoảng 700 triệu tấn vào năm 2030 do dân số đạt đỉnh và chuyển dịch kinh tế hạn chế…",
   "11:30 Năng lượng 4916: Theo Viện nghiên cứu của CNPC, tiêu thụ dầu mỏ của Trung Quốc sẽ giảm xuống 290 triệu tấn vào năm 2060 khi chuyển dịch năng lượng tiến triển",
   "11:30 Năng lượng 4917: Theo Viện nghiên cứu của CNPC, nhu cầu dầu mỏ của Trung Quốc sẽ chuyển từ nhiên liệu vận tải sang nguyên liệu hóa dầu khi quá trình điện hóa phương tiện diễn…",
   "11:30 Năng lượng 4918: Theo Viện nghiên cứu của CNPC, nhu cầu dầu mỏ làm nguyên liệu hóa dầu của Trung Quốc sẽ đạt đỉnh đi ngang sau năm 2045 ở mức khoảng 290 triệu tấn, tăng 58% so…",
@@ -1039,6 +1039,8 @@
   "14:58 Năng lượng 5150: Giá khí tự nhiên giao kỳ hạn tháng gần nhất trên thị trường bán buôn Hà Lan giảm 5% xuống 77,335 euro/megawatt-giờ",
   "15:02 Nông sản 5151: Giá lúa mì Ukraine, 04/12/2026 0,14 EUR/kg FCA",
   "15:09 Vĩ mô 5154: Lợi suất trái phiếu Anh giảm lợi suất kỳ hạn 10 năm giảm 5 điểm cơ bản xuống 5,21%, trong khi giá trái phiếu tăng",
-  "15:09 Năng lượng 5155: Cơ quan giám sát năng lượng của Vương quốc Anh phê duyệt các dự án lưu trữ năng lượng tái tạo lâu dài"
+  "15:09 Năng lượng 5155: Cơ quan giám sát năng lượng của Vương quốc Anh phê duyệt các dự án lưu trữ năng lượng tái tạo lâu dài",
+  "15:16 Năng lượng 5156: Giá khí tự nhiên bán buôn kỳ hạn tháng gần nhất tại Anh giảm 5,38% xuống 191,30 pence/therm",
+  "15:20 Nông sản 5157: Giá gạo FOB Ấn Độ, 04/12/2026 0,39 EUR/kg FOB"
  ]
 }
