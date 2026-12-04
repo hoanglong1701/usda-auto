@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12391,
+  "SFI Thông tin FA": 12393,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1673
  },
@@ -829,11 +829,11 @@
   "ec6bd6684af3",
   "fa88e70b1be8",
   "2e078d1a4cb5",
-  "9531fbdb09ed"
+  "9531fbdb09ed",
+  "aec69934e2f8"
  ],
- "luot": "2026-12-04 14:30",
+ "luot": "2026-12-04 14:35",
  "bai": [
-  "09:38 Kim loại 4881: BHP kỳ vọng mỏ Josemaria và Filo sản xuất khoảng 47 triệu tấn đồng trong hơn 70 năm",
   "10:08 Nông sản 4896: Giá lúa mì tăng khi băng giá mùa đông đe dọa xuất khẩu của Nga",
   "10:12 Vĩ mô 4909: Lợi suất trái phiếu chính phủ Trung Quốc kỳ hạn 30 năm giảm xuống dưới 2%, thấp nhất kể từ tháng 8/2025",
   "10:30 Kim loại 4910: Tại phiên nghỉ trưa, hầu hết các hợp đồng tương lai hoạt động mạnh nhất của Trung Quốc tăng",
@@ -1032,6 +1032,7 @@
   "14:18 Năng lượng 5143: Theo Interfax, Nga có kế hoạch cấm các công ty không sản xuất khí dầu mỏ hóa lỏng (LPG) được xuất khẩu mặt hàng này",
   "14:20 Vĩ mô 5144: Barclays dự báo tăng trưởng GDP thực tế của Mỹ sẽ chậm lại từ 2,7% so với cùng kỳ trong quý IV/2026 xuống còn 2,0% năm 2027 và 1,8% năm 2028",
   "14:20 Nông sản 5145: Thị trường phân bón chuyển biến khi giá nitơ giảm, còn chi phí phosphate vẫn gần mức cao kỷ lục",
-  "14:23 Vĩ mô 5146: Thomas (SoFi): Dữ liệu việc làm tuần này ổn định"
+  "14:23 Vĩ mô 5146: Thomas (SoFi): Dữ liệu việc làm tuần này ổn định",
+  "14:30 Kim loại 5147: Giá vàng giao dịch T+D tại Sở Giao dịch Vàng Thượng Hải giảm 0,36% xuống 781,6 nhân dân tệ/gram khi đóng cửa phiên thứ Sáu"
  ]
 }
