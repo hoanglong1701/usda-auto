@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12477,
+  "SFI Thông tin FA": 12479,
   "SFI - Báo cáo hàng hóa": 376,
-  "SFI Thông tin Nông sản": 1692
+  "SFI Thông tin Nông sản": 1693
  },
  "hash": [
   "42fcba482763",
@@ -890,11 +890,11 @@
   "6ec51df16cbe",
   "ac420fb4fb61",
   "b3adc6aee404",
-  "fc988c1b8f07"
+  "fc988c1b8f07",
+  "d993f6fd9844"
  ],
- "luot": "2026-12-04 19:50",
+ "luot": "2026-12-04 19:55",
  "bai": [
-  "17:07 Vĩ mô 4968: Trái phiếu Kho bạc Mỹ tiếp tục tăng giá, lợi suất kỳ hạn 2 năm giảm 5 điểm cơ bản trong ngày xuống 4,81%",
   "17:07 Vĩ mô 4969: Stournaras (ECB): Khả năng ECB tăng lãi suất 25 điểm cơ bản vào tháng 12 là rất cao, lộ trình lãi suất 2027 vẫn chưa rõ",
   "17:12 Kim loại 4970: Giá vàng và bạc cùng tăng, bạc giao ngay tăng hơn 4%",
   "17:16 Vĩ mô 4971: Tanguy, cố vấn kinh tế của Le Pen, cho biết thị trường sẽ trừng phạt nước Pháp nếu bà Le Pen không thực hiện kế hoạch tiết kiệm ngân sách",
@@ -1093,6 +1093,7 @@
   "19:31 Nguyên liệu công nghiệp 5213: Triển vọng vụ cà phê arabica của Brazil bị ảnh hưởng nặng nề do mưa lớn",
   "19:43 Nguyên liệu công nghiệp 5214: Theo USDA, doanh số xuất khẩu bông Upland của Mỹ giảm 29%, trong khi lượng giao hàng bông Pima tăng mạnh",
   "19:49 Năng lượng 5215: Bộ trưởng Năng lượng Hungary cho biết tất cả các phương án mở rộng nhà máy điện hạt nhân Paks II đã được đánh giá trên cơ sở tài chính, kỹ thuật và địa chính…",
-  "19:49 Năng lượng 5216: Bộ trưởng năng lượng cho biết Hungary đang đàm phán với Romania để mua khối lượng khí đốt “đáng kể” từ dự án Neptun Deep làm nguồn cung cấp trong tương lai"
+  "19:49 Năng lượng 5216: Bộ trưởng năng lượng cho biết Hungary đang đàm phán với Romania để mua khối lượng khí đốt “đáng kể” từ dự án Neptun Deep làm nguồn cung cấp trong tương lai",
+  "19:55 Nông sản 5217: Giá đậu tương Trung Quốc, Brazil, Mỹ ngày 4/12/2026 dòng chảy thương mại thay đổi"
  ]
 }
