@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12446,
+  "SFI Thông tin FA": 12448,
   "SFI - Báo cáo hàng hóa": 376,
   "SFI Thông tin Nông sản": 1683
  },
@@ -866,12 +866,12 @@
   "351235723b7c",
   "3b8b9196e225",
   "29bd314d3ae9",
-  "945998ed277d"
+  "945998ed277d",
+  "5a69a5f63f10",
+  "8cc66679c65e"
  ],
- "luot": "2026-12-04 17:35",
+ "luot": "2026-12-04 17:40",
  "bai": [
-  "15:55 Nguyên liệu công nghiệp 4944: Giá dầu cọ Indonesia, ngày 3 tháng 12 năm 2026 phép thử từ xuất khẩu",
-  "15:55 Vĩ mô 4945: Khu vực dịch vụ Pháp suy giảm lần thứ 10 trong 11 tháng, theo PMI",
   "15:55 Vĩ mô 4946: Chỉ số PMI tháng 11 ở Đức: Bản tóm tắt PMI dịch vụ (bản cuối): 55,1 | dự báo 54,0 | trước 54,0",
   "16:00 Nông sản 4947: Giá đậu tương CPT Odesa ngày 3/12/2026 ở mức 0,386 EUR/kg, ổn định khi CBOT lên mức cao nhất bảy tuần nhờ lực mua từ Trung Quốc",
   "16:00 Nông sản 4948: Giá lúa mì Biển Đen–EU, ngày 3/12/2026 0,152 EUR/kg CPT",
@@ -1069,6 +1069,8 @@
   "17:13 Vĩ mô 5182: El Niño mạnh kỷ lục có thể đẩy lạm phát toàn cầu qua ca cao, hành tây và phân bón",
   "17:15 Vĩ mô 5183: Khảo sát của BoE: Doanh nghiệp Anh kỳ vọng giá và tiền lương tăng chậm lại trong năm tới",
   "17:30 Vĩ mô 5185: Radev (ECB): Một đợt tăng lãi suất khác chắc chắn có thể xảy ra",
-  "17:32 Năng lượng 5186: Nhập khẩu dầu thô Venezuela của Tây Ban Nha đạt mức kỷ lục"
+  "17:32 Năng lượng 5186: Nhập khẩu dầu thô Venezuela của Tây Ban Nha đạt mức kỷ lục",
+  "17:38 Nguyên liệu công nghiệp 5187: Giá dầu cọ thô Malaysia giảm do nhu cầu xuất khẩu yếu",
+  "17:39 Năng lượng 5188: Nhập khẩu dầu thô Venezuela của Tây Ban Nha tiếp tục đà tăng kỷ lục"
  ]
 }
