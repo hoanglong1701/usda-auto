@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12441,
+  "SFI Thông tin FA": 12443,
   "SFI - Báo cáo hàng hóa": 376,
-  "SFI Thông tin Nông sản": 1682
+  "SFI Thông tin Nông sản": 1683
  },
  "hash": [
   "42fcba482763",
@@ -862,12 +862,12 @@
   "22cfa840c0e0",
   "53fa94aa15d2",
   "fbfdcf978e2e",
-  "d8cbb7dfed85"
+  "d8cbb7dfed85",
+  "351235723b7c",
+  "3b8b9196e225"
  ],
- "luot": "2026-12-04 17:10",
+ "luot": "2026-12-04 17:15",
  "bai": [
-  "15:41 Năng lượng 4940: Lực lượng Vệ binh Cách mạng Iran cho biết một tàu chở dầu đã trúng thủy lôi khi đi qua eo biển Hormuz",
-  "15:48 Nông sản 4941: Giá ngô Mỹ, ngày 03/12/2026 vụ thu hoạch gần kỷ lục tạo áp lực lên thị trường",
   "15:50 Vĩ mô 4942: PMI tổng hợp cuối cùng tháng 11 của Pháp đạt 47,1, thấp hơn dự báo và cao hơn kỳ trước 46,2 | Dự báo: -; Kỳ trước: 46,2",
   "15:50 Vĩ mô 4943: PMI dịch vụ tháng 11 của Pháp được điều chỉnh tăng lên 47,7 từ 46,6, cao hơn mức dự báo 46.6",
   "15:55 Nguyên liệu công nghiệp 4944: Giá dầu cọ Indonesia, ngày 3 tháng 12 năm 2026 phép thử từ xuất khẩu",
@@ -1065,6 +1065,8 @@
   "17:02 Vĩ mô 5178: OECD dự báo tăng trưởng GDP của Trung Quốc đạt 4,6% năm 2026 (so với 4,5% dự báo hồi tháng 9), 4,3% năm 2027 (so với 4,2%) và 4,1% năm 2028",
   "17:02 Vĩ mô 5179: OECD dự báo tăng trưởng GDP của Mỹ đạt 2,5% năm 2026 (so với 2,2% dự báo hồi tháng 9), 2,4% năm 2027 (so với 2,1%) và 2,2% năm 2028",
   "17:03 Vĩ mô 5180: OECD dự báo Ngân hàng Trung ương Châu Âu (ECB) và Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất thêm một lần nữa",
-  "17:05 Năng lượng 5181: Trung Quốc ban hành quy định xác định thu nhập bất hợp pháp trong xử phạt hành chính lĩnh vực năng lượng"
+  "17:05 Năng lượng 5181: Trung Quốc ban hành quy định xác định thu nhập bất hợp pháp trong xử phạt hành chính lĩnh vực năng lượng",
+  "17:13 Vĩ mô 5182: El Niño mạnh kỷ lục có thể đẩy lạm phát toàn cầu qua ca cao, hành tây và phân bón",
+  "17:15 Vĩ mô 5183: Khảo sát của BoE: Doanh nghiệp Anh kỳ vọng giá và tiền lương tăng chậm lại trong năm tới"
  ]
 }
