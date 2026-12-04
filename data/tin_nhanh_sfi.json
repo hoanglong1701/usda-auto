@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12459,
+  "SFI Thông tin FA": 12462,
   "SFI - Báo cáo hàng hóa": 376,
   "SFI Thông tin Nông sản": 1687
  },
@@ -876,13 +876,13 @@
   "384424e25a77",
   "edfaabeb1e0d",
   "259a63c4c3d8",
-  "7c78b9660ef7"
+  "7c78b9660ef7",
+  "ba119f67bf0e",
+  "50d60a9e8f9d",
+  "0b83a5db00a8"
  ],
- "luot": "2026-12-04 18:20",
+ "luot": "2026-12-04 18:25",
  "bai": [
-  "16:06 Nông sản 4954: Giá lúa mạch EU và Biển Đen, ngày 3/12/2026 0,12 EUR/kg CPT",
-  "16:06 Nông sản 4955: Giá ngô châu Âu, ngày 3/12/2026 0,285 EUR/kg EXW",
-  "16:06 Nguyên liệu công nghiệp 4956: Giá cà phê giảm tháng thứ 4 liên tiếp do lo ngại về nguồn cung và tăng trưởng",
   "16:18 Nguyên liệu công nghiệp 4957: Giá đường củ cải châu Âu ngày 03/12/2026 ở mức 0,58 EUR/kg FCA",
   "16:18 Nguyên liệu công nghiệp 4958: Giá đường tinh luyện Brazil ngày 03/12/2026 ở mức 0,514 EUR/kg FOB",
   "16:21 Vĩ mô 4959: Chỉ số USD tăng lên mức cao nhất 21 tháng ở 105,099, trong khi EUR/USD giảm xuống mức thấp nhất 20 tháng ở 1.0810",
@@ -1079,6 +1079,9 @@
   "18:14 Nông sản 5193: Giá dầu cọ futures Malaysia giảm trong tuần do dầu đậu tương yếu và nhu cầu chậm, dù đồng ringgit yếu hơn đã hạn chế đà giảm",
   "18:14 Nguyên liệu công nghiệp 5194: Các nhà sản xuất dầu cọ thách thức quy định chống phá rừng của EU khi CPOPC kêu gọi phản ứng thống nhất",
   "18:14 Vĩ mô 5195: Radev (ECB): Khả năng tăng lãi suất thêm là có thật",
-  "18:19 Năng lượng 5200: Đàm phán IMO thất bại, định giá carbon vận tải biển bị hoãn đến 2029"
+  "18:19 Năng lượng 5200: Đàm phán IMO thất bại, định giá carbon vận tải biển bị hoãn đến 2029",
+  "18:21 Năng lượng 5201: Hóa đơn năng lượng hộ gia đình Đức dự kiến tăng mạnh nhất kể từ năm 2022",
+  "18:22 Năng lượng 5202: Ngoại trưởng Ukraine cho biết các cuộc tấn công tầm xa buộc Nga cắt giảm 8% hoạt động khoan dầu",
+  "18:23 Năng lượng 5203: Ngoại trưởng Ukraine cho biết các công ty Nga buộc phải đóng cửa 20.000 giếng dầu trong năm nay"
  ]
 }
