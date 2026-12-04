@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12432,
+  "SFI Thông tin FA": 12435,
   "SFI - Báo cáo hàng hóa": 376,
   "SFI Thông tin Nông sản": 1682
  },
@@ -856,11 +856,11 @@
   "82f1a93eee0b",
   "0dc0b65dd146",
   "2f30f06b1e01",
-  "f9eaffe68be7"
+  "f9eaffe68be7",
+  "54ed7370bb77"
  ],
- "luot": "2026-12-04 16:58",
+ "luot": "2026-12-04 17:00",
  "bai": [
-  "14:33 Năng lượng 4934: Các tập đoàn năng lượng vùng Vịnh mở rộng đầu tư ra nước ngoài để phòng ngừa rủi ro chiến sự Iran",
   "14:46 Vĩ mô 4935: Rehn (ECB): ECB có thể kết luận rằng việc tăng lãi suất vào tháng 12 là cần thiết",
   "14:56 Năng lượng 4936: Viện nghiên cứu CNPC dự báo nhu cầu dầu mỏ toàn cầu đạt đỉnh vào năm 2035",
   "15:01 Năng lượng 4937: Theo Enterprise Singapore, tồn kho nhiên liệu chưng cất nhẹ tăng 1,566 triệu thùng lên 13,08 triệu thùng trong tuần kết thúc ngày 02/12, mức cao nhất trong bảy…",
@@ -1059,6 +1059,7 @@
   "16:38 Vĩ mô 5172: AUD/USD giảm hơn 1% trong ngày xuống 0,6554, thấp nhất kể từ tháng 12",
   "16:41 Năng lượng 5173: Kremlin: Mọi nỗ lực hạn chế nhập khẩu dầu thô Nga, như được NATO đề xuất, sẽ là hành động cướp bóc",
   "16:44 Nguyên liệu công nghiệp 5174: Bông ICE giữ gần mức cao nhất 3 tháng nhờ nhu cầu xuất khẩu và lo ngại về vụ mùa",
-  "16:55 Nguyên liệu công nghiệp 5175: Chỉ số giá lương thực toàn cầu của FAO giảm nhờ giá đường và ngũ cốc hạ nhiệt, theo LHQ"
+  "16:55 Nguyên liệu công nghiệp 5175: Chỉ số giá lương thực toàn cầu của FAO giảm nhờ giá đường và ngũ cốc hạ nhiệt, theo LHQ",
+  "17:00 Vĩ mô 5176: Tỷ giá USD/NOK tăng lên 9,9459, cao nhất trong năm tháng qua"
  ]
 }
