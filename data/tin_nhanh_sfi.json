@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12513,
+  "SFI Thông tin FA": 12515,
   "SFI - Báo cáo hàng hóa": 377,
   "SFI Thông tin Nông sản": 1696
  },
@@ -917,12 +917,12 @@
   "109d50d77f14",
   "8942e831528c",
   "5323cfc0c39f",
-  "c0a4107616b5"
+  "c0a4107616b5",
+  "c7877e31466e",
+  "750da934f6de"
  ],
- "luot": "2026-12-04 21:20",
+ "luot": "2026-12-04 21:25",
  "bai": [
-  "20:00 Vĩ mô 4995: Giá các hợp đồng tương lai trong nước Trung Quốc mở cửa phiên đêm đa phần giảm",
-  "20:00 Vĩ mô 4996: Ngân hàng Trung ương Ukraine đã bắt đầu triển khai kế hoạch chuyển đồng tiền tham chiếu chính từ USD sang euro",
   "20:02 Kim loại 4997: Vàng giao ngay tăng 100 USD trong ngày",
   "20:08 Kim loại 4998: Giá vàng futures New York tăng 3% trong phiên lên 3.789,90 USD/ounce",
   "20:08 Vĩ mô 4999: Ukraine sẽ chuyển đồng tiền tham chiếu hryvnia từ USD sang euro",
@@ -1120,6 +1120,8 @@
   "21:14 Vĩ mô 5243: Nagel (ECB): Lạm phát đang quá cao",
   "21:15 Năng lượng 5244: Dầu Nga vận chuyển qua eo biển Thổ Nhĩ Kỳ chịu độ trễ dài nhất kể từ tháng 1",
   "21:15 Vĩ mô 5245: Nagel (ECB): Chính sách có thể sẽ đi vào vùng hơi thắt chặt",
-  "21:17 Vĩ mô 5246: Carl Weinberg: Không lo ngại việc làm phi nông nghiệp giảm vì Mỹ gần toàn dụng lao động"
+  "21:17 Vĩ mô 5246: Carl Weinberg: Không lo ngại việc làm phi nông nghiệp giảm vì Mỹ gần toàn dụng lao động",
+  "21:22 Vĩ mô 5247: Blancato (Ladenburg Thalmann Asset Management)",
+  "21:25 Vĩ mô 5248: BMO: Dữ liệu việc làm yếu, nhưng Fed vẫn có thể tăng lãi suất tuần tới"
  ]
 }
