@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12465,
+  "SFI Thông tin FA": 12467,
   "SFI - Báo cáo hàng hóa": 376,
   "SFI Thông tin Nông sản": 1688
  },
@@ -882,11 +882,11 @@
   "0b83a5db00a8",
   "3e7a257180a2",
   "95a3118a26f5",
-  "e0ab91890e1f"
+  "e0ab91890e1f",
+  "e97feae6bb84"
  ],
- "luot": "2026-12-04 19:00",
+ "luot": "2026-12-04 19:05",
  "bai": [
-  "16:30 Vĩ mô 4960: Chỉ số PMI tháng 11 ở Anh: Chỉ số PMI dịch vụ (bản cuối): 53,3 | dự báo 52,0 | trước 52,0",
   "16:35 Vĩ mô 4961: Stournaras (ECB): Tôi thấy có các yếu tố cú sốc cầu trong lạm phát",
   "16:36 Vĩ mô 4962: Chỉ số USD lên đỉnh 21 tháng nhưng đà tăng có thể không kéo dài",
   "16:42 Vĩ mô 4963: Mitsubishi UFJ Financial Group: Yen có thể phục hồi sau quyết định của Fed khi thị trường định giá quá cao khả năng Mỹ tăng lãi suất",
@@ -1085,6 +1085,7 @@
   "18:23 Năng lượng 5203: Ngoại trưởng Ukraine cho biết các công ty Nga buộc phải đóng cửa 20.000 giếng dầu trong năm nay",
   "18:25 Nông sản 5204: Xuất khẩu đậu tương Mỹ sang Trung Quốc đạt 10,3 triệu tấn trong bối cảnh rủi ro thuế quan mới gia tăng",
   "18:40 Vĩ mô 5207: Theo ING, sản xuất công nghiệp Pháp phục hồi, xuất khẩu có thể giúp tránh suy giảm quý thứ tư liên tiếp",
-  "18:51 Năng lượng 5208: Tổng thư ký OPEC cảnh báo những người chỉ trích không nên tìm cách giải thể tổ chức"
+  "18:51 Năng lượng 5208: Tổng thư ký OPEC cảnh báo những người chỉ trích không nên tìm cách giải thể tổ chức",
+  "19:03 Kim loại 5209: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,36% xuống 781,6 nhân dân tệ/gram và bạc T+D giảm 4,74% xuống 10.234 nhân dân tệ/kg vào đầu phiên giao…"
  ]
 }
