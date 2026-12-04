@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12554,
+  "SFI Thông tin FA": 12555,
   "SFI - Báo cáo hàng hóa": 378,
   "SFI Thông tin Nông sản": 1700
  },
@@ -940,11 +940,11 @@
   "721b6afac44b",
   "1b684792c116",
   "17a4ceaca235",
-  "56f27378e10a"
+  "56f27378e10a",
+  "13aa635ff1fc"
  ],
- "luot": "2026-12-05 00:05",
+ "luot": "2026-12-05 00:10",
  "bai": [
-  "22:16 Nông sản 5018: Theo dự báo thời tiết nông nghiệp Mỹ, hai đợt bão có thể làm ảnh hưởng đến lợi nhuận thu hoạch và biên lợi nhuận của nông dân",
   "22:30 Năng lượng 5019: Theo EIA, tồn kho khí tự nhiên Mỹ trong tuần kết thúc 27/11 giảm 24 bcf (dự báo: giảm 23 bcf; kỳ trước: giảm 24 bcf)",
   "22:58 Vĩ mô 5020: Thủ tướng Italy Meloni đề xuất tài khoản tiết kiệm kiểu Trump cho trẻ sơ sinh",
   "23:05 Kim loại 5021: Giá bạc giao ngay tăng 5% lên 46,74 USD/ounce",
@@ -1143,6 +1143,7 @@
   "23:54 Năng lượng 5266: Cố vấn năng lượng của phe đối lập Venezuela cho biết phe đối lập sẽ tìm cách thông qua luật dầu mỏ mới nếu thắng cử kỳ tới",
   "23:54 Năng lượng 5267: Cố vấn năng lượng của phe đối lập Venezuela cho biết các hợp đồng dầu mỏ sẽ được xem xét lại, một quá trình có thể kéo dài nhiều tháng",
   "23:54 Năng lượng 5268: Cố vấn của phe đối lập Venezuela cho biết luật mới sẽ cho phép các công ty dầu mỏ lựa chọn có chuyển đổi hợp đồng hay không",
-  "23:54 Năng lượng 5269: Cố vấn của phe đối lập Venezuela cho biết các hợp đồng dầu mỏ đã bị thu hồi có thể được đưa ra đấu thầu công khai trở lại"
+  "23:54 Năng lượng 5269: Cố vấn của phe đối lập Venezuela cho biết các hợp đồng dầu mỏ đã bị thu hồi có thể được đưa ra đấu thầu công khai trở lại",
+  "00:08 Năng lượng 5270: Cố vấn năng lượng của phe đối lập Venezuela cho biết các hợp đồng dầu mỏ sẽ được xem xét lại, có thể bị thay đổi nếu phe đối lập thắng cử"
  ]
 }
