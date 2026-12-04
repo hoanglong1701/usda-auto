@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12379,
+  "SFI Thông tin FA": 12382,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1671
  },
@@ -816,12 +816,12 @@
   "151d34c2fb76",
   "cb088912c61f",
   "233f1176afc8",
-  "2ad6f6dc372d"
+  "2ad6f6dc372d",
+  "26ad938f7cc2",
+  "e2d163753e72"
  ],
- "luot": "2026-12-04 13:55",
+ "luot": "2026-12-04 14:00",
  "bai": [
-  "08:42 Kim loại 4866: Hợp đồng palladium tương lai được giao dịch nhiều nhất tại Trung Quốc tăng hơn 8% trong phiên, lên 227,20 nhân dân tệ/gram",
-  "08:42 Kim loại 4867: Hợp đồng bạc tương lai được giao dịch nhiều nhất tại Thượng Hải tăng 4% lên 10.636 nhân dân tệ/kg",
   "08:45 Vĩ mô 4868: Chỉ số PMI tháng 11 ở Trung Quốc: §SP§ Global/Xếp hạng PMI Dịch vụ Tổng hợp Trung Quốc: 51,4 | dự báo 50,6 | trước 50,8",
   "08:46 Vĩ mô 4869: Thống đốc PBOC Pan Gongsheng cho biết ngân hàng trung ương sẽ tiếp tục đánh giá tác động của AI đối với tăng trưởng kinh tế, chính sách tiền tệ và ổn định tài…",
   "08:58 Kim loại 4872: Hợp đồng lithium carbonate tương lai được giao dịch nhiều nhất tăng 4% trong phiên lên 89.780 nhân dân tệ/tấn",
@@ -1019,6 +1019,8 @@
   "13:21 Năng lượng 5130: Chủ tịch C.BANK ngành khai khoáng Iran cho biết thiếu thuốc nổ và nhiên liệu vẫn kéo dài, cần đảm bảo dự trữ",
   "13:32 Vĩ mô 5131: Xác suất lãi suất Fed: thị trường định giá khả năng điều chỉnh lãi suất trong các cuộc họp tới",
   "13:33 Vĩ mô 5132: Xác suất lãi suất của BoJ",
-  "13:38 Kim loại 5133: Phó Thống đốc Ngân hàng Dự trữ Ấn Độ (RBI) Swaminathan: Đấu giá tài sản thế chấp là vàng nên là phương án cuối cùng của các tổ chức cho vay"
+  "13:38 Kim loại 5133: Phó Thống đốc Ngân hàng Dự trữ Ấn Độ (RBI) Swaminathan: Đấu giá tài sản thế chấp là vàng nên là phương án cuối cùng của các tổ chức cho vay",
+  "13:59 Vĩ mô 5134: Theo Ngân hàng cenbank của Nga, ngân hàng sẽ không chấp nhận mức lãi suất 5%-6% trong thời gian dài",
+  "14:00 Vĩ mô 5135: Theo Ngân hàng Trung ương Nga, nếu lạm phát tăng, chính sách tiền tệ sẽ cần được điều chỉnh tương ứng"
  ]
 }
