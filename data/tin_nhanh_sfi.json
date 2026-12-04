@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12376,
+  "SFI Thông tin FA": 12378,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1671
  },
@@ -813,12 +813,12 @@
   "10337f23b1a8",
   "65c28c0e0ed8",
   "50863d7197f7",
-  "151d34c2fb76"
+  "151d34c2fb76",
+  "cb088912c61f",
+  "233f1176afc8"
  ],
- "luot": "2026-12-04 13:30",
+ "luot": "2026-12-04 13:35",
  "bai": [
-  "08:19 Vĩ mô 4863: PBOC đặt điểm trung bình của đồng nhân dân tệ ở mức mạnh nhất kể từ ngày 11 tháng 7 năm 2022",
-  "08:22 Vĩ mô 4864: PBOC rút 255 tỷ nhân dân tệ khỏi thị trường thông qua hoạt động thị trường mở",
   "08:28 Vĩ mô 4865: Hợp đồng ethylene glycol tương lai được giao dịch nhiều nhất tại Trung Quốc tăng 4% trong phiên lên 5.509 nhân dân tệ/tấn",
   "08:42 Kim loại 4866: Hợp đồng palladium tương lai được giao dịch nhiều nhất tại Trung Quốc tăng hơn 8% trong phiên, lên 227,20 nhân dân tệ/gram",
   "08:42 Kim loại 4867: Hợp đồng bạc tương lai được giao dịch nhiều nhất tại Thượng Hải tăng 4% lên 10.636 nhân dân tệ/kg",
@@ -1016,6 +1016,8 @@
   "12:49 Kim loại 5127: Giá bạc COMEX New York giảm 6% trong phiên xuống 43,60 USD/ounce",
   "12:56 Kim loại 5128: Hợp đồng thiếc giao dịch sôi động nhất của Trung Quốc trên Sở Giao dịch Thượng Hải giảm 6% trong phiên xuống 306.430 nhân dân tệ/tấn",
   "13:15 Vĩ mô 5129: Giá dầu cọ tiêu điểm Trung Quốc, 04/12/2026 nhu cầu chịu áp lực",
-  "13:21 Năng lượng 5130: Chủ tịch C.BANK ngành khai khoáng Iran cho biết thiếu thuốc nổ và nhiên liệu vẫn kéo dài, cần đảm bảo dự trữ"
+  "13:21 Năng lượng 5130: Chủ tịch C.BANK ngành khai khoáng Iran cho biết thiếu thuốc nổ và nhiên liệu vẫn kéo dài, cần đảm bảo dự trữ",
+  "13:32 Vĩ mô 5131: Xác suất lãi suất Fed: thị trường định giá khả năng điều chỉnh lãi suất trong các cuộc họp tới",
+  "13:33 Vĩ mô 5132: Xác suất lãi suất của BoJ"
  ]
 }
