@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12422,
+  "SFI Thông tin FA": 12425,
   "SFI - Báo cáo hàng hóa": 376,
   "SFI Thông tin Nông sản": 1680
  },
@@ -849,13 +849,13 @@
   "559af6c08874",
   "063b7a3186de",
   "c18d79700ac8",
-  "4c6d02538c45"
+  "4c6d02538c45",
+  "13f3073a509e",
+  "226f69b8c8e0",
+  "3eb0f6667cc9"
  ],
- "luot": "2026-12-04 16:30",
+ "luot": "2026-12-04 16:35",
  "bai": [
-  "13:08 Năng lượng 4927: Nhu cầu dầu mỏ làm nguyên liệu hóa dầu của Trung Quốc dự kiến đạt đỉnh đi ngang sau năm 2045 ở mức khoảng 290 triệu tấn, tăng 58% so với mức năm 2025",
-  "13:12 Nông sản 4928: Giá lúa mì châu Âu, ngày 3/12/2026 0,247 EUR/kg EXW",
-  "13:18 Nông sản 4929: Giá lúa mì Ấn Độ ngày 03/12/2026 ở mức 0,247 EUR/kg EXW, giảm nhẹ do việc bán ngũ cốc của nhà nước làm dịu giá bán buôn, trong khi giá bán lẻ bột mì vẫn duy…",
   "13:18 Nguyên liệu công nghiệp 4930: Giá đường tinh luyện tại châu Âu ngày 03/12/2026 ở mức 0,535 EUR/kg FCA, giảm nhẹ, trong khi giá bán buôn tại Ấn Độ tăng do nguồn cung ngắn hạn thắt chặt và…",
   "14:01 Vĩ mô 4931: Theo khảo sát của Reuters, Ngân hàng Trung ương Kazakhstan dự kiến giữ nguyên lãi suất chuẩn ở mức 15,75% vào thứ Sáu",
   "14:19 Năng lượng 4932: Các nhà sản xuất dầu khí Trung Đông đẩy nhanh đầu tư ra nước ngoài, chuẩn bị cho gián đoạn nguồn cung kéo dài",
@@ -1052,6 +1052,9 @@
   "15:59 Năng lượng 5165: IRGC: Ba tàu chở dầu trúng mìn ở eo biển Hormuz, bốc cháy; hai tàu khác quay đầu",
   "16:02 Kim loại 5166: Theo LME, tồn kho nhôm giảm 225 tấn, đồng giảm 3.700 tấn, kẽm giảm 175 tấn, thiếc giảm 30 tấn và niken giảm 30 tấn; tồn kho chì tăng 350 tấn",
   "16:02 Nguyên liệu công nghiệp 5167: Chỉ số giá lương thực FAO giảm 1,7 điểm trong tháng 11/2026",
-  "16:03 Năng lượng 5168: Theo CORES, nhập khẩu dầu thô của Tây Ban Nha trong tháng 10 giảm 6,4% so với cùng kỳ năm trước, xuống 5,3 triệu tấn"
+  "16:03 Năng lượng 5168: Theo CORES, nhập khẩu dầu thô của Tây Ban Nha trong tháng 10 giảm 6,4% so với cùng kỳ năm trước, xuống 5,3 triệu tấn",
+  "16:30 Vĩ mô 5169: Chỉ số PMI xây dựng tháng 11 ở Anh: 43,0 | Dự báo: 44,3 ; Kỳ trước: 43,6",
+  "16:32 Vĩ mô 5170: CPCA: Doanh số xe khách Trung Quốc tháng 10 giảm 24% so với cùng kỳ xuống 1,598 triệu chiếc",
+  "16:33 Vĩ mô 5171: Theo Ngân hàng Trung ương Anh (BoE), các doanh nghiệp Anh kỳ vọng giá cả tăng 3,8% và tiền lương tăng 3,4% trong năm tới"
  ]
 }
