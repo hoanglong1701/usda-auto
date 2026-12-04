@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12367,
+  "SFI Thông tin FA": 12368,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1670
  },
@@ -806,11 +806,11 @@
   "17795a6650d7",
   "f42b452c8343",
   "b316c6c378cd",
-  "29c529fd60cc"
+  "29c529fd60cc",
+  "e1d855de4dd2"
  ],
- "luot": "2026-12-04 12:15",
+ "luot": "2026-12-04 12:20",
  "bai": [
-  "06:41 Kim loại 4855: Theo Công ty vốn quốc tế Trung Quốc, sự phục hồi kim loại quý có thể chờ đợi bước ngoặt tỷ giá; Giá vàng trung bình năm 2027 đạt mức 4.300 USD/oz",
   "07:14 Vĩ mô 4856: Theo ước tính, Ngân hàng Nhân dân Trung Quốc (PBOC) có thể cố định tỷ giá tham chiếu nhân dân tệ ở mức 6,6606 CNY/USD",
   "07:30 Vĩ mô 4857: Chỉ số PMI sản xuất tháng 11 ở Hong Kong từ §SP§ Global 49,2 | Dự báo: -; Kỳ trước: 50,2",
   "07:30 Vĩ mô 4858: Chỉ số PMI tháng 11 ở Nhật Bản: PMI tổng hợp (bản cuối): 51,7 | trước 51,5",
@@ -1009,6 +1009,7 @@
   "11:47 Năng lượng 5114: Giá dầu thô toàn cầu hạ nhiệt, Ấn Độ – Mỹ hoàn tất thỏa thuận thương mại tích cực cho CAD",
   "11:56 Nông sản 5121: Hãng thông tấn Nga dẫn lời Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công một tàu chở hàng mang theo thiết bị quân sự ở Biển Đen",
   "12:01 Kim loại 5122: Giá vàng COMEX New York giảm 2% trong phiên xuống 3.695,30 USD/ounce",
-  "12:11 Năng lượng 5123: CEO Công ty Hóa dầu Quốc gia Iran cho biết: Hoàn thiện chuỗi giá trị và đảm bảo nguồn cung nguyên liệu ổn định là hai ưu tiên chiến lược của ngành hóa dầu"
+  "12:11 Năng lượng 5123: CEO Công ty Hóa dầu Quốc gia Iran cho biết: Hoàn thiện chuỗi giá trị và đảm bảo nguồn cung nguyên liệu ổn định là hai ưu tiên chiến lược của ngành hóa dầu",
+  "12:18 Kim loại 5124: Giá bạc giao ngay giảm 4% xuống 44,08 USD/ounce, giá vàng giao ngay giảm hơn 1,5%, giảm hơn 60 USD trong phiên"
  ]
 }
