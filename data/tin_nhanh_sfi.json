@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12410,
+  "SFI Thông tin FA": 12412,
   "SFI - Báo cáo hàng hóa": 376,
-  "SFI Thông tin Nông sản": 1678
+  "SFI Thông tin Nông sản": 1679
  },
  "hash": [
   "42fcba482763",
@@ -843,11 +843,11 @@
   "15f308831afd",
   "bda842268d7d",
   "71726557a790",
-  "bc74bb49f911"
+  "bc74bb49f911",
+  "def11907a51f"
  ],
- "luot": "2026-12-04 15:35",
+ "luot": "2026-12-04 15:40",
  "bai": [
-  "11:31 Năng lượng 4921: Theo Viện nghiên cứu CNPC, nhu cầu khí tự nhiên của Trung Quốc sẽ đạt 600-650 tỷ mét khối vào giai đoạn 2035-2040 trong kịch bản cơ sở",
   "11:53 Vĩ mô 4922: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 20 năm tăng 6,5 điểm cơ bản lên 3,705%",
   "12:10 Nông sản 4923: Interfax, dẫn lời Bộ Quốc phòng Nga, đưa tin Nga đã tấn công hai tàu gần Odesa, Ukraine",
   "12:10 Nông sản 4924: Theo Interfax, dẫn lời Bộ Quốc phòng Nga, Nga đã tấn công hai tàu gần Odesa, Ukraine. (Chưa được xác nhận độc lập.)",
@@ -1046,6 +1046,7 @@
   "15:26 Nguyên liệu công nghiệp 5159: Củ cải đường và đường tinh luyện EU, 4/12/2026: 0,58 EUR/kg FCA",
   "15:28 Kim loại 5160: Ngân hàng trung ương Ấn Độ nhận thấy không có rủi ro hệ thống trong các khoản vay vàng, kêu gọi hạn chế đấu giá",
   "15:30 Vĩ mô 5161: PMI xây dựng tháng 11 ở Đức: 42,6 | Dự báo: - ; Kỳ trước: 41,6",
-  "15:32 Nông sản 5162: Giá ngô Ukraine, 04/12/2026 0,15 EUR/kg FCA"
+  "15:32 Nông sản 5162: Giá ngô Ukraine, 04/12/2026 0,15 EUR/kg FCA",
+  "15:38 Nông sản 5163: Ấn Độ mở rộng năng lực sản xuất urê có thể hạ chi phí đạm toàn cầu"
  ]
 }
