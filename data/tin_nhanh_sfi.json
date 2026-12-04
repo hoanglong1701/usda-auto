@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12532,
+  "SFI Thông tin FA": 12533,
   "SFI - Báo cáo hàng hóa": 378,
   "SFI Thông tin Nông sản": 1697
  },
@@ -927,11 +927,11 @@
   "d649ba413f63",
   "457bb7c1ff4d",
   "4820fa24f18f",
-  "e2ce5af0ece3"
+  "e2ce5af0ece3",
+  "c00886957920"
  ],
- "luot": "2026-12-04 22:15",
+ "luot": "2026-12-04 22:20",
  "bai": [
-  "20:33 Nông sản 5005: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 26/11/2026",
   "20:35 Vĩ mô 5006: Lợi suất trái phiếu Kho bạc Mỹ tiếp tục giảm sau khi có số liệu",
   "20:38 Năng lượng 5007: Bộ trưởng Tài chính Séc và Ba Lan sẽ thảo luận về kế hoạch của Praha đánh thuế lợi nhuận đột biến đối với ngành lọc dầu, động thái có thể ảnh hưởng đến tập…",
   "20:44 Vĩ mô 5008: Revelio Labs (công ty dữ liệu thị trường lao động Mỹ) cho biết số việc làm phi nông nghiệp tăng 37.600 trong tháng 11 so với tháng trước",
@@ -1130,6 +1130,7 @@
   "22:01 Vĩ mô 5253: Phần lớn hợp đồng tương lai trong nước của Trung Quốc giảm tại thời điểm đóng cửa lúc 11 giờ tối",
   "22:08 Vĩ mô 5254: Hassett: Số lượng việc làm mở tuyển cao hơn dự kiến",
   "22:10 Vĩ mô 5255: Hassett: Tăng trưởng năng suất lao động có thể vượt 2,5%",
-  "22:13 Năng lượng 5256: Dầu WTI và Brent giảm gần 1 USD trong biến động ngắn hạn"
+  "22:13 Năng lượng 5256: Dầu WTI và Brent giảm gần 1 USD trong biến động ngắn hạn",
+  "22:16 Nông sản 5257: Chủ tịch Ủy ban châu Âu Ursula von der Leyen cho biết đã thảo luận các bước để bảo vệ hàng hải trên Biển Đen với Tổng thống Ukraine Volodymyr Zelensky"
  ]
 }
