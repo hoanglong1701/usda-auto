@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12431,
+  "SFI Thông tin FA": 12432,
   "SFI - Báo cáo hàng hóa": 376,
-  "SFI Thông tin Nông sản": 1681
+  "SFI Thông tin Nông sản": 1682
  },
  "hash": [
   "42fcba482763",
@@ -855,11 +855,11 @@
   "3eb0f6667cc9",
   "82f1a93eee0b",
   "0dc0b65dd146",
-  "2f30f06b1e01"
+  "2f30f06b1e01",
+  "f9eaffe68be7"
  ],
- "luot": "2026-12-04 16:55",
+ "luot": "2026-12-04 16:58",
  "bai": [
-  "14:31 Kim loại 4933: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,78% lên 785,21 nhân dân tệ/gram vào thứ Năm ngày 3/12. Bạc T+D tăng 7,42% lên 10.880 nhân dân tệ/kg",
   "14:33 Năng lượng 4934: Các tập đoàn năng lượng vùng Vịnh mở rộng đầu tư ra nước ngoài để phòng ngừa rủi ro chiến sự Iran",
   "14:46 Vĩ mô 4935: Rehn (ECB): ECB có thể kết luận rằng việc tăng lãi suất vào tháng 12 là cần thiết",
   "14:56 Năng lượng 4936: Viện nghiên cứu CNPC dự báo nhu cầu dầu mỏ toàn cầu đạt đỉnh vào năm 2035",
@@ -1058,6 +1058,7 @@
   "16:33 Vĩ mô 5171: Theo Ngân hàng Trung ương Anh (BoE), các doanh nghiệp Anh kỳ vọng giá cả tăng 3,8% và tiền lương tăng 3,4% trong năm tới",
   "16:38 Vĩ mô 5172: AUD/USD giảm hơn 1% trong ngày xuống 0,6554, thấp nhất kể từ tháng 12",
   "16:41 Năng lượng 5173: Kremlin: Mọi nỗ lực hạn chế nhập khẩu dầu thô Nga, như được NATO đề xuất, sẽ là hành động cướp bóc",
-  "16:44 Nguyên liệu công nghiệp 5174: Bông ICE giữ gần mức cao nhất 3 tháng nhờ nhu cầu xuất khẩu và lo ngại về vụ mùa"
+  "16:44 Nguyên liệu công nghiệp 5174: Bông ICE giữ gần mức cao nhất 3 tháng nhờ nhu cầu xuất khẩu và lo ngại về vụ mùa",
+  "16:55 Nguyên liệu công nghiệp 5175: Chỉ số giá lương thực toàn cầu của FAO giảm nhờ giá đường và ngũ cốc hạ nhiệt, theo LHQ"
  ]
 }
