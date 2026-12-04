@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12507,
+  "SFI Thông tin FA": 12510,
   "SFI - Báo cáo hàng hóa": 377,
   "SFI Thông tin Nông sản": 1696
  },
@@ -911,13 +911,13 @@
   "be0839ebbf4a",
   "b44371dfa0cb",
   "bd18131336ad",
-  "7e9cc01b5208"
+  "7e9cc01b5208",
+  "08335a72ae64",
+  "c8f9b67ecbee",
+  "109d50d77f14"
  ],
- "luot": "2026-12-04 21:10",
+ "luot": "2026-12-04 21:15",
  "bai": [
-  "19:12 Vĩ mô 4989: Trái phiếu Đức tiếp tục tăng giá nhờ nhu cầu trú ẩn an toàn, lợi suất kỳ hạn 10 năm giảm 5 điểm cơ bản trong ngày xuống 3,26%",
-  "19:16 Nguyên liệu công nghiệp 4990: Giá dầu cọ giảm do triển vọng tồn kho kỷ lục",
-  "19:22 Kim loại 4991: Giá vàng giao ngay tăng 2,45% trong ngày, vượt mốc 3.750 USD/ounce",
   "19:23 Năng lượng 4992: Theo ICE, giá khí tự nhiên bán buôn tháng gần nhất tại Anh giảm 5% xuống 206,50 pence/therm",
   "19:27 Nông sản 4993: Sản lượng đậu tương của Ukraine năm 2026 giảm 29%",
   "19:50 Nông sản 4994: Giá dầu đậu tương tăng làm biên lợi nhuận nghiền đậu tương tại Brazil được cải thiện",
@@ -1114,6 +1114,9 @@
   "20:45 Vĩ mô 5236: Trump: TSMC có thể xây nhà máy tại Texas",
   "20:53 Vĩ mô 5237: Hodge (Natixis): Chỉ một số liệu việc làm cực kỳ bất ngờ, cao hơn hoặc thấp hơn kỳ vọng rất nhiều, mới có thể làm lung lay kỳ vọng nền tảng về đợt tăng lãi…",
   "20:57 Nông sản 5238: Ngày 03/12/2026, USDA xác nhận hợp đồng xuất khẩu 259.000 tấn đậu tương của Mỹ đến Trung Quốc, giao trong niên vụ 2026/27",
-  "21:08 Nguyên liệu công nghiệp 5240: Một số nhà máy xay dầu cọ ở Malaysia buộc tạm dừng hoạt động khi kho chứa đã cạn"
+  "21:08 Nguyên liệu công nghiệp 5240: Một số nhà máy xay dầu cọ ở Malaysia buộc tạm dừng hoạt động khi kho chứa đã cạn",
+  "21:10 Năng lượng 5241: Xuất khẩu diesel của Nga đạt mức cao nhất trong 5 tháng",
+  "21:13 Vĩ mô 5242: Timiraos: Báo cáo việc làm gây nhiều tranh cãi, Fed vẫn có khả năng tăng lãi suất tuần tới",
+  "21:14 Vĩ mô 5243: Nagel (ECB): Lạm phát đang quá cao"
  ]
 }
