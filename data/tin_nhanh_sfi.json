@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12346,
+  "SFI Thông tin FA": 12347,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1669
  },
@@ -783,11 +783,11 @@
   "818cb5872247",
   "4aa7859613c9",
   "4f29b3618daa",
-  "d87c18323d1b"
+  "d87c18323d1b",
+  "0731390a92e9"
  ],
- "luot": "2026-12-04 10:00",
+ "luot": "2026-12-04 10:05",
  "bai": [
-  "00:43 Nguyên liệu công nghiệp 4821: Lo ngại về nguồn cung dịu bớt gây áp lực lên giá đường",
   "00:46 Vĩ mô 4822: Brunnermeier (ECB): Lạm phát là thách thức trước mắt nhất",
   "00:47 Vĩ mô 4823: Brunnermeier (ECB): ECB cần thận trọng hơn khi nhìn nhận các cú sốc cung",
   "01:05 Vĩ mô 4828: Boone (ECB): Thách thức trung tâm của ECB là ổn định lạm phát ở mức 2%",
@@ -986,6 +986,7 @@
   "09:35 Nguyên liệu công nghiệp 5069: Hóa chất Trung Quốc giảm diện rộng trong phiên",
   "09:37 Kim loại 5070: Giá bạc giao ngay giảm xuống dưới 45 USD/ounce, giảm 2,07% trong phiên",
   "09:51 Nông sản 5071: Giá đậu tương Canada ngày 4/12/2026 0,498 EUR/kg FCA",
-  "09:56 Năng lượng 5072: Hợp đồng tương lai dầu thô SC chính của Trung Quốc giảm 4% trong phiên xuống 597,90 nhân dân tệ/thùng"
+  "09:56 Năng lượng 5072: Hợp đồng tương lai dầu thô SC chính của Trung Quốc giảm 4% trong phiên xuống 597,90 nhân dân tệ/thùng",
+  "10:01 Kim loại 5073: Giá vàng giao ngay giảm xuống 3.700 USD/ounce, giảm hơn 1% trong phiên"
  ]
 }
