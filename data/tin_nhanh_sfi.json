@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12361,
+  "SFI Thông tin FA": 12363,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1670
  },
@@ -800,13 +800,13 @@
   "32be4eddf365",
   "187172b8024f",
   "9629380b8e5a",
-  "7ce3b5fc2e26"
+  "7ce3b5fc2e26",
+  "59e179d46eb0",
+  "8142d93fd239",
+  "17795a6650d7"
  ],
- "luot": "2026-12-04 11:45",
+ "luot": "2026-12-04 11:50",
  "bai": [
-  "04:41 Vĩ mô 4848: Trump: Đang xem xét điều chỉnh lợi nhuận vốn theo lạm phát",
-  "05:09 Nông sản 4849: Ấn Độ có thể tái áp dụng hạn chế xuất khẩu gạo tấm khi giá vượt 360 USD/tấn, theo IREF",
-  "05:27 Nguyên liệu công nghiệp 4850: Amran: Tăng cường chế biến sâu nông sản dựa trên lượng xuất khẩu dầu cọ thô (CPO) mạnh",
   "05:56 Nông sản 4851: Giá đậu tương kết phiên tăng nhưng thấp hơn đỉnh 7 tuần, nhờ nhu cầu từ Trung Quốc và giá dầu tăng",
   "06:25 Năng lượng 4853: Giá điện Australia có thể tăng 20% đến năm 2036 nếu quá trình chuyển đổi năng lượng tái tạo bị đình trệ",
   "06:36 Vĩ mô 4854: Greer: Hội nghị thượng đỉnh G20 mở ra cơ hội cho thỏa thuận thương mại giữa Mỹ, Canada và Mexico",
@@ -1003,6 +1003,9 @@
   "11:43 Vĩ mô 5090: Dự báo tăng trưởng GDP thực tế quý I và quý II lần lượt đạt 7,2% và 7,3%",
   "11:43 Vĩ mô 5091: Lạm phát tăng do giá lương thực, lạm phát lõi cũng tăng",
   "11:43 Vĩ mô 5092: Dự báo lạm phát CPI năm tài khóa 2027 ở mức 6,3%, tăng từ mức 6,0% trước đó",
-  "11:45 Nguyên liệu công nghiệp 5093: Giá dầu cọ Malaysia có thể giảm trong tuần do dầu thực vật cạnh tranh suy yếu"
+  "11:45 Nguyên liệu công nghiệp 5093: Giá dầu cọ Malaysia có thể giảm trong tuần do dầu thực vật cạnh tranh suy yếu",
+  "11:45 Vĩ mô 5111: Dự báo lạm phát CPI năm tài khóa được điều chỉnh lên 5,3% từ mức 5,2% trước đó",
+  "11:47 Năng lượng 5113: Giá dầu thô hạ nhiệt, Ấn Độ – Mỹ hoàn tất thỏa thuận thương mại, hỗ trợ cán cân vãng lai",
+  "11:47 Năng lượng 5114: Giá dầu thô toàn cầu hạ nhiệt, Ấn Độ – Mỹ hoàn tất thỏa thuận thương mại tích cực cho CAD"
  ]
 }
