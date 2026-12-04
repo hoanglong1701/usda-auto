@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12399,
+  "SFI Thông tin FA": 12401,
   "SFI - Báo cáo hàng hóa": 376,
-  "SFI Thông tin Nông sản": 1674
+  "SFI Thông tin Nông sản": 1675
  },
  "hash": [
   "42fcba482763",
@@ -833,11 +833,11 @@
   "aec69934e2f8",
   "58286a7d932a",
   "7105a4b21127",
-  "79e006df4e07"
+  "79e006df4e07",
+  "e67f9494056e"
  ],
- "luot": "2026-12-04 15:00",
+ "luot": "2026-12-04 15:05",
  "bai": [
-  "10:36 Năng lượng 4911: Theo Bộ Ngoại giao Iran, phải tôn trọng tự do hàng hải và an ninh xuất khẩu dầu của các nước trong khu vực",
   "10:43 Vĩ mô 4912: Đồng yen tiếp tục giảm sau khi vượt mốc 160 USD/JPY, chính quyền Nhật Bản đứng trước thế khó can thiệp",
   "11:17 Vĩ mô 4913: Cặp NZD/USD giảm xuống 0,54, mức thấp nhất kể từ năm 2009, giảm 0,50% trong phiên",
   "11:30 Năng lượng 4914: Theo Viện Kinh tế và Công nghệ CNPC, nhu cầu dầu mỏ toàn cầu sẽ đạt đỉnh khoảng 4,8 tỷ tấn vào năm 2035 trong kịch bản cơ sở",
@@ -1036,6 +1036,7 @@
   "14:30 Kim loại 5147: Giá vàng giao dịch T+D tại Sở Giao dịch Vàng Thượng Hải giảm 0,36% xuống 781,6 nhân dân tệ/gram khi đóng cửa phiên thứ Sáu",
   "14:47 Năng lượng 5148: Cố vấn quân sự Iran cho biết Trump không đủ can đảm thừa nhận thất bại, eo biển Hormuz sẽ đóng đến khi Iran đạt đủ bảy điều kiện",
   "14:57 Nguyên liệu công nghiệp 5149: Theo Sở Giao dịch Thượng Hải (SHFE), tồn kho đồng giảm 5.474 tấn, nhôm giảm 25.793 tấn, kẽm giảm 7.668 tấn, chì giảm 665 tấn và niken giảm 1.071 tấn trong tuần…",
-  "14:58 Năng lượng 5150: Giá khí tự nhiên giao kỳ hạn tháng gần nhất trên thị trường bán buôn Hà Lan giảm 5% xuống 77,335 euro/megawatt-giờ"
+  "14:58 Năng lượng 5150: Giá khí tự nhiên giao kỳ hạn tháng gần nhất trên thị trường bán buôn Hà Lan giảm 5% xuống 77,335 euro/megawatt-giờ",
+  "15:02 Nông sản 5151: Giá lúa mì Ukraine, 04/12/2026 0,14 EUR/kg FCA"
  ]
 }
