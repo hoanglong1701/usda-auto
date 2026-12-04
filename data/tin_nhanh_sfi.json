@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12386,
+  "SFI Thông tin FA": 12389,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1672
  },
@@ -823,13 +823,13 @@
   "07643fcdc28e",
   "bc70fff40df5",
   "57a6b52f8743",
-  "f0ba5ce1bff1"
+  "f0ba5ce1bff1",
+  "c40e3cd22982",
+  "c084425472f2",
+  "ec6bd6684af3"
  ],
- "luot": "2026-12-04 14:15",
+ "luot": "2026-12-04 14:20",
  "bai": [
-  "09:07 Nông sản 4875: Theo Tổng cục Thống kê Việt Nam, xuất khẩu gạo trong tháng 11 tăng 85% lên 689.000 tấn",
-  "09:15 Vĩ mô 4876: Cặp GBP/USD giảm xuống dưới 1,30 lần đầu tiên kể từ tháng 4/2025",
-  "09:20 Năng lượng 4877: Bessent (Bộ trưởng Tài chính Mỹ): Mỹ sẽ tiếp tục cô lập Iran và làm suy yếu khả năng hỗ trợ các nhóm ủy nhiệm",
   "09:22 Năng lượng 4878: Giá dầu tăng phiên thứ ba liên tiếp khi các cuộc tấn công vào tàu thuyền ở Vùng Vịnh làm gia tăng lo ngại về nguồn cung",
   "09:38 Kim loại 4879: BHP kỳ vọng mỏ Josemaria và Filo sản xuất khoảng 97 triệu oz vàng và 1,8 tỷ oz bạc",
   "09:38 Kim loại 4880: BHP: Dự án Vicuña đang được tiến hành dưới dạng phát triển tích hợp gồm ba giai đoạn. Tinh quặng đồng giai đoạn 1 sẽ được vận chuyển đến các cảng Chile",
@@ -1026,6 +1026,9 @@
   "14:01 Kim loại 5137: Phần lớn các hợp đồng giao dịch sôi động nhất trên thị trường tương lai nội địa Trung Quốc giảm vào giữa phiên",
   "14:03 Nguyên liệu công nghiệp 5138: Giá bông Ấn Độ, 4/12/2026 nhu cầu hạn chế đà tăng",
   "14:03 Nông sản 5139: Giá gạo Việt Nam FOB, 4/12/2026 0,34 EUR/kg FOB",
-  "14:03 Kim loại 5140: Alekseeva (MissionSquare Investments): 【Tổ chức: Tác động của AI lên lạm phát đặt ra thách thức cho Fed】Yulia Alekseeva, Phó Chủ tịch điều hành mảng thu nhập…"
+  "14:03 Kim loại 5140: Alekseeva (MissionSquare Investments): 【Tổ chức: Tác động của AI lên lạm phát đặt ra thách thức cho Fed】Yulia Alekseeva, Phó Chủ tịch điều hành mảng thu nhập…",
+  "14:15 Năng lượng 5141: Cơ quan quản lý năng lượng Ofgem của Anh có kế hoạch xây dựng 16 dự án lưu trữ điện",
+  "14:16 Kim loại 5142: Vàng giảm từ đỉnh hai tuần do USD mạnh hơn cản trở đà tăng",
+  "14:18 Năng lượng 5143: Theo Interfax, Nga có kế hoạch cấm các công ty không sản xuất khí dầu mỏ hóa lỏng (LPG) được xuất khẩu mặt hàng này"
  ]
 }
