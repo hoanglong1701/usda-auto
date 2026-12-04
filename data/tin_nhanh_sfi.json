@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12597,
+  "SFI Thông tin FA": 12598,
   "SFI - Báo cáo hàng hóa": 390,
   "SFI Thông tin Nông sản": 1704
  },
@@ -965,11 +965,11 @@
   "dfafc1e0ba24",
   "274fe9b77751",
   "a1dbc6316449",
-  "c0716c7159ce"
+  "c0716c7159ce",
+  "e72d000a5e81"
  ],
- "luot": "2026-12-05 03:40",
+ "luot": "2026-12-05 03:45",
  "bai": [
-  "04:42 Nông sản 5045: Người trồng ngô Brazil đối mặt với sự đánh đổi phân bón tồi tệ nhất trong gần 5 năm",
   "05:29 Nông sản 5052: Chất lượng ngô Mỹ vụ thu hoạch này vượt kỳ vọng",
   "05:58 Vĩ mô 5053: Chủ tịch Ngân hàng Trung ương Venezuela cho biết venezuela sẽ đáp ứng các nghĩa vụ theo Điều IV của IMF vào giữa năm 2027",
   "06:58 Nguyên liệu công nghiệp 5054: Đêm ấm hơn có thể làm giảm chất lượng cà phê đặc sản và khiến người trồng mất tiền",
@@ -1168,6 +1168,7 @@
   "03:32 Năng lượng 5295: Theo CFTC, trong tuần kết thúc ngày 01/12, nhà đầu cơ tăng vị thế bán ròng đối với hợp đồng tương lai khí tự nhiên tại bốn thị trường NYMEX và ICE lớn thêm…",
   "03:33 Kim loại 5296: Theo CFTC, trong tuần kết thúc ngày 01/12, nhà đầu cơ tăng vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ kỳ hạn 2 năm trên CBOT 49.222 hợp…",
   "03:33 Kim loại 5297: Theo CFTC, trong tuần kết thúc ngày 01/12, nhà đầu cơ giảm vị thế bán ròng đối với hợp đồng tương lai hợp đồng tương lai Ultra trái phiếu Kho bạc Mỹ trên CBOT…",
-  "03:35 Nông sản 5298: Giá lúa mì Argentina và Australia, ngày 4/12/2026 xu hướng giảm do vụ mùa lớn hơn"
+  "03:35 Nông sản 5298: Giá lúa mì Argentina và Australia, ngày 4/12/2026 xu hướng giảm do vụ mùa lớn hơn",
+  "03:41 Vĩ mô 5299: Hassett: Cho rằng Fed sẽ tăng lãi suất, nhưng không nên làm vậy"
  ]
 }
