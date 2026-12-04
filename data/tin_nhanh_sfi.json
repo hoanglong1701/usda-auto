@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12352,
+  "SFI Thông tin FA": 12353,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1669
  },
@@ -789,11 +789,11 @@
   "3c2bfb3dfc91",
   "70d6c57e12e1",
   "f702e708f224",
-  "c136dff64222"
+  "c136dff64222",
+  "3a89df69019f"
  ],
- "luot": "2026-12-04 11:00",
+ "luot": "2026-12-04 11:05",
  "bai": [
-  "01:30 Kim loại 4833: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,43% lên 782,5 nhân dân tệ/gram khi đóng cửa phiên tối thứ Tư ngày 2/12",
   "01:31 Nông sản 4834: Giá đậu tương đạt mức cao nhất trong bảy tuần nhờ nhu cầu từ Trung Quốc và đà tăng của giá dầu",
   "01:43 Nông sản 4835: Giá ngô tại Benin tăng tới 36,7% chỉ trong một tuần",
   "02:26 Năng lượng 4838: Exxon kiểm tra dự án dầu mỏ lớn của Venezuela mà Nga có cổ phần, các nguồn tin cho biết",
@@ -992,6 +992,7 @@
   "10:16 Năng lượng 5075: Hợp đồng dầu nhiên liệu có khối lượng giao dịch lớn nhất giảm 4% trong phiên xuống 3.873 nhân dân tệ/tấn",
   "10:21 Kim loại 5076: Giá vàng giao ngay giảm xuống dưới 3.690 USD/ounce, giảm 1,16% trong phiên",
   "10:21 Kim loại 5077: Hợp đồng thiếc giao dịch sôi động nhất trên Sở Giao dịch Thượng Hải giảm 4% trong phiên trong ngày xuống 313.010 nhân dân tệ/tấn",
-  "10:30 Kim loại 5078: Phiên sáng các hợp đồng tương lai hàng hóa Trung Quốc đa số giảm"
+  "10:30 Kim loại 5078: Phiên sáng các hợp đồng tương lai hàng hóa Trung Quốc đa số giảm",
+  "11:02 Kim loại 5082: Giá thiếc LME giảm 4% trong phiên xuống 40.600 USD/tấn"
  ]
 }
