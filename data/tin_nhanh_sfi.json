@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12458,
+  "SFI Thông tin FA": 12459,
   "SFI - Báo cáo hàng hóa": 376,
   "SFI Thông tin Nông sản": 1687
  },
@@ -875,11 +875,11 @@
   "6a88f084e1ce",
   "384424e25a77",
   "edfaabeb1e0d",
-  "259a63c4c3d8"
+  "259a63c4c3d8",
+  "7c78b9660ef7"
  ],
- "luot": "2026-12-04 18:15",
+ "luot": "2026-12-04 18:20",
  "bai": [
-  "16:06 Nông sản 4953: Giá gạo FOB Ấn Độ, ngày 3/12/2026 0,51 EUR/kg FOB",
   "16:06 Nông sản 4954: Giá lúa mạch EU và Biển Đen, ngày 3/12/2026 0,12 EUR/kg CPT",
   "16:06 Nông sản 4955: Giá ngô châu Âu, ngày 3/12/2026 0,285 EUR/kg EXW",
   "16:06 Nguyên liệu công nghiệp 4956: Giá cà phê giảm tháng thứ 4 liên tiếp do lo ngại về nguồn cung và tăng trưởng",
@@ -1078,6 +1078,7 @@
   "18:13 Nguyên liệu công nghiệp 5192: Sri Trang: doanh số cao su đạt chuẩn EUDR tăng gần gấp ba trong quý III",
   "18:14 Nông sản 5193: Giá dầu cọ futures Malaysia giảm trong tuần do dầu đậu tương yếu và nhu cầu chậm, dù đồng ringgit yếu hơn đã hạn chế đà giảm",
   "18:14 Nguyên liệu công nghiệp 5194: Các nhà sản xuất dầu cọ thách thức quy định chống phá rừng của EU khi CPOPC kêu gọi phản ứng thống nhất",
-  "18:14 Vĩ mô 5195: Radev (ECB): Khả năng tăng lãi suất thêm là có thật"
+  "18:14 Vĩ mô 5195: Radev (ECB): Khả năng tăng lãi suất thêm là có thật",
+  "18:19 Năng lượng 5200: Đàm phán IMO thất bại, định giá carbon vận tải biển bị hoãn đến 2029"
  ]
 }
