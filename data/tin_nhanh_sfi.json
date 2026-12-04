@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12499,
+  "SFI Thông tin FA": 12502,
   "SFI - Báo cáo hàng hóa": 376,
   "SFI Thông tin Nông sản": 1695
  },
@@ -905,12 +905,12 @@
   "7e03d091ae26",
   "f8babfc43eab",
   "83579935d26f",
-  "7dcabd592909"
+  "7dcabd592909",
+  "413c75ff7c6c",
+  "4db74fde86bb"
  ],
- "luot": "2026-12-04 20:40",
+ "luot": "2026-12-04 20:45",
  "bai": [
-  "18:29 Nông sản 4983: Theo các nguồn tin thị trường, hơn 20.000 ha cây trồng tại Ukraine đã bị mất trong năm nay",
-  "18:43 Năng lượng 4984: Theo KazTransOil, Kazakhstan vận chuyển 42 triệu tấn dầu thô trong tháng 1–11, tăng 3% so với cùng kỳ năm trước",
   "18:46 Nguyên liệu công nghiệp 4985: Giá dầu cọ giảm hơn 1% do lo ngại tồn kho, đồng ringgit yếu hơn giúp hạn chế đà giảm",
   "18:58 Vĩ mô 4986: Pesole (ING): Đồng USD có thể gần đỉnh ngắn hạn nhưng vẫn còn dư địa tăng khi thị trường định giá thêm các đợt tăng lãi suất của Fed",
   "19:01 Kim loại 4987: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 1,78% lên 785,21 nhân dân tệ/gram vào đầu phiên giao dịch buổi tối thứ Năm ngày 3/12",
@@ -1108,6 +1108,8 @@
   "20:32 Vĩ mô 5228: Số liệu kinh tế tháng 11 ở Mỹ: Thu nhập trung bình theo giờ (MoM): 0,2% | dự báo 0,3% | trước 0,4%",
   "20:34 Vĩ mô 5229: Sau báo cáo việc làm, thị trường vẫn duy trì kỳ vọng Fed tăng lãi suất vào tuần tới nhưng thu hẹp cược về các đợt tăng tiếp theo trong năm 2027",
   "20:36 Vĩ mô 5230: GBP/USD tăng trên 1,30, lên 0,25% trong ngày; EUR/USD tăng hơn 50 pips lên 1.0848",
-  "20:37 Vĩ mô 5231: Lợi suất trái phiếu chính phủ Đức kỳ hạn 10 năm giảm thêm sau số liệu việc làm Mỹ, xuống 3,25% với mức giảm 5,5 điểm cơ bản"
+  "20:37 Vĩ mô 5231: Lợi suất trái phiếu chính phủ Đức kỳ hạn 10 năm giảm thêm sau số liệu việc làm Mỹ, xuống 3,25% với mức giảm 5,5 điểm cơ bản",
+  "20:41 Vĩ mô 5234: Timiraos: Việc làm khu vực tư nhân Mỹ trung bình tăng 61.000 việc mỗi tháng trong sáu tháng đến tháng 11, thấp hơn các tháng gần đây nhưng cao hơn mức 26.000…",
+  "20:45 Năng lượng 5235: Mức chiết khấu dầu Urals của Nga mở rộng vẫn không ngăn được Ấn Độ mua dầu Ả Rập Xê Út"
  ]
 }
