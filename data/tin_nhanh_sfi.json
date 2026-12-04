@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12365,
+  "SFI Thông tin FA": 12366,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1670
  },
@@ -804,11 +804,11 @@
   "59e179d46eb0",
   "8142d93fd239",
   "17795a6650d7",
-  "f42b452c8343"
+  "f42b452c8343",
+  "b316c6c378cd"
  ],
- "luot": "2026-12-04 12:00",
+ "luot": "2026-12-04 12:05",
  "bai": [
-  "06:25 Năng lượng 4853: Giá điện Australia có thể tăng 20% đến năm 2036 nếu quá trình chuyển đổi năng lượng tái tạo bị đình trệ",
   "06:36 Vĩ mô 4854: Greer: Hội nghị thượng đỉnh G20 mở ra cơ hội cho thỏa thuận thương mại giữa Mỹ, Canada và Mexico",
   "06:41 Kim loại 4855: Theo Công ty vốn quốc tế Trung Quốc, sự phục hồi kim loại quý có thể chờ đợi bước ngoặt tỷ giá; Giá vàng trung bình năm 2027 đạt mức 4.300 USD/oz",
   "07:14 Vĩ mô 4856: Theo ước tính, Ngân hàng Nhân dân Trung Quốc (PBOC) có thể cố định tỷ giá tham chiếu nhân dân tệ ở mức 6,6606 CNY/USD",
@@ -1007,6 +1007,7 @@
   "11:45 Vĩ mô 5111: Dự báo lạm phát CPI năm tài khóa được điều chỉnh lên 5,3% từ mức 5,2% trước đó",
   "11:47 Năng lượng 5113: Giá dầu thô hạ nhiệt, Ấn Độ – Mỹ hoàn tất thỏa thuận thương mại, hỗ trợ cán cân vãng lai",
   "11:47 Năng lượng 5114: Giá dầu thô toàn cầu hạ nhiệt, Ấn Độ – Mỹ hoàn tất thỏa thuận thương mại tích cực cho CAD",
-  "11:56 Nông sản 5121: Hãng thông tấn Nga dẫn lời Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công một tàu chở hàng mang theo thiết bị quân sự ở Biển Đen"
+  "11:56 Nông sản 5121: Hãng thông tấn Nga dẫn lời Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công một tàu chở hàng mang theo thiết bị quân sự ở Biển Đen",
+  "12:01 Kim loại 5122: Giá vàng COMEX New York giảm 2% trong phiên xuống 3.695,30 USD/ounce"
  ]
 }
