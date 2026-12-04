@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12444,
+  "SFI Thông tin FA": 12446,
   "SFI - Báo cáo hàng hóa": 376,
   "SFI Thông tin Nông sản": 1683
  },
@@ -864,12 +864,12 @@
   "fbfdcf978e2e",
   "d8cbb7dfed85",
   "351235723b7c",
-  "3b8b9196e225"
+  "3b8b9196e225",
+  "29bd314d3ae9",
+  "945998ed277d"
  ],
- "luot": "2026-12-04 17:30",
+ "luot": "2026-12-04 17:35",
  "bai": [
-  "15:50 Vĩ mô 4942: PMI tổng hợp cuối cùng tháng 11 của Pháp đạt 47,1, thấp hơn dự báo và cao hơn kỳ trước 46,2 | Dự báo: -; Kỳ trước: 46,2",
-  "15:50 Vĩ mô 4943: PMI dịch vụ tháng 11 của Pháp được điều chỉnh tăng lên 47,7 từ 46,6, cao hơn mức dự báo 46.6",
   "15:55 Nguyên liệu công nghiệp 4944: Giá dầu cọ Indonesia, ngày 3 tháng 12 năm 2026 phép thử từ xuất khẩu",
   "15:55 Vĩ mô 4945: Khu vực dịch vụ Pháp suy giảm lần thứ 10 trong 11 tháng, theo PMI",
   "15:55 Vĩ mô 4946: Chỉ số PMI tháng 11 ở Đức: Bản tóm tắt PMI dịch vụ (bản cuối): 55,1 | dự báo 54,0 | trước 54,0",
@@ -1067,6 +1067,8 @@
   "17:03 Vĩ mô 5180: OECD dự báo Ngân hàng Trung ương Châu Âu (ECB) và Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất thêm một lần nữa",
   "17:05 Năng lượng 5181: Trung Quốc ban hành quy định xác định thu nhập bất hợp pháp trong xử phạt hành chính lĩnh vực năng lượng",
   "17:13 Vĩ mô 5182: El Niño mạnh kỷ lục có thể đẩy lạm phát toàn cầu qua ca cao, hành tây và phân bón",
-  "17:15 Vĩ mô 5183: Khảo sát của BoE: Doanh nghiệp Anh kỳ vọng giá và tiền lương tăng chậm lại trong năm tới"
+  "17:15 Vĩ mô 5183: Khảo sát của BoE: Doanh nghiệp Anh kỳ vọng giá và tiền lương tăng chậm lại trong năm tới",
+  "17:30 Vĩ mô 5185: Radev (ECB): Một đợt tăng lãi suất khác chắc chắn có thể xảy ra",
+  "17:32 Năng lượng 5186: Nhập khẩu dầu thô Venezuela của Tây Ban Nha đạt mức kỷ lục"
  ]
 }
