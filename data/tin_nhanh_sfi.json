@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12412,
+  "SFI Thông tin FA": 12413,
   "SFI - Báo cáo hàng hóa": 376,
   "SFI Thông tin Nông sản": 1679
  },
@@ -844,11 +844,11 @@
   "bda842268d7d",
   "71726557a790",
   "bc74bb49f911",
-  "def11907a51f"
+  "def11907a51f",
+  "919959e87418"
  ],
- "luot": "2026-12-04 15:45",
+ "luot": "2026-12-04 15:50",
  "bai": [
-  "11:53 Vĩ mô 4922: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 20 năm tăng 6,5 điểm cơ bản lên 3,705%",
   "12:10 Nông sản 4923: Interfax, dẫn lời Bộ Quốc phòng Nga, đưa tin Nga đã tấn công hai tàu gần Odesa, Ukraine",
   "12:10 Nông sản 4924: Theo Interfax, dẫn lời Bộ Quốc phòng Nga, Nga đã tấn công hai tàu gần Odesa, Ukraine. (Chưa được xác nhận độc lập.)",
   "12:37 Năng lượng 4925: Một nhà lập pháp cho biết đám cháy đã bùng phát tại một nhà máy hóa dầu ở tỉnh Chubut, Argentina",
@@ -1047,6 +1047,7 @@
   "15:28 Kim loại 5160: Ngân hàng trung ương Ấn Độ nhận thấy không có rủi ro hệ thống trong các khoản vay vàng, kêu gọi hạn chế đấu giá",
   "15:30 Vĩ mô 5161: PMI xây dựng tháng 11 ở Đức: 42,6 | Dự báo: - ; Kỳ trước: 41,6",
   "15:32 Nông sản 5162: Giá ngô Ukraine, 04/12/2026 0,15 EUR/kg FCA",
-  "15:38 Nông sản 5163: Ấn Độ mở rộng năng lực sản xuất urê có thể hạ chi phí đạm toàn cầu"
+  "15:38 Nông sản 5163: Ấn Độ mở rộng năng lực sản xuất urê có thể hạ chi phí đạm toàn cầu",
+  "15:45 Năng lượng 5164: Bộ trưởng Ngoại giao Pháp cho biết các đồng minh sẽ thảo luận về việc nhắm vào nguồn cung nhiên liệu cho Nga"
  ]
 }
