@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12382,
+  "SFI Thông tin FA": 12385,
   "SFI - Báo cáo hàng hóa": 375,
-  "SFI Thông tin Nông sản": 1671
+  "SFI Thông tin Nông sản": 1672
  },
  "hash": [
   "42fcba482763",
@@ -818,15 +818,15 @@
   "233f1176afc8",
   "2ad6f6dc372d",
   "26ad938f7cc2",
-  "e2d163753e72"
+  "e2d163753e72",
+  "8d8e694ed0af",
+  "07643fcdc28e",
+  "bc70fff40df5",
+  "57a6b52f8743",
+  "f0ba5ce1bff1"
  ],
- "luot": "2026-12-04 14:00",
+ "luot": "2026-12-04 14:06",
  "bai": [
-  "08:45 Vĩ mô 4868: Chỉ số PMI tháng 11 ở Trung Quốc: §SP§ Global/Xếp hạng PMI Dịch vụ Tổng hợp Trung Quốc: 51,4 | dự báo 50,6 | trước 50,8",
-  "08:46 Vĩ mô 4869: Thống đốc PBOC Pan Gongsheng cho biết ngân hàng trung ương sẽ tiếp tục đánh giá tác động của AI đối với tăng trưởng kinh tế, chính sách tiền tệ và ổn định tài…",
-  "08:58 Kim loại 4872: Hợp đồng lithium carbonate tương lai được giao dịch nhiều nhất tăng 4% trong phiên lên 89.780 nhân dân tệ/tấn",
-  "09:02 Kim loại 4873: Giá vàng giảm khiến người vay vốn bằng vàng ở Ấn Độ phải bổ sung tài sản thế chấp hoặc trả nợ sớm",
-  "09:04 Nguyên liệu công nghiệp 4874: Theo Tổng cục Thống kê Việt Nam, xuất khẩu cà phê của Việt Nam tăng 18% so với cùng kỳ, đạt 1,67 triệu tấn trong giai đoạn tháng 1 đến tháng 11",
   "09:07 Nông sản 4875: Theo Tổng cục Thống kê Việt Nam, xuất khẩu gạo trong tháng 11 tăng 85% lên 689.000 tấn",
   "09:15 Vĩ mô 4876: Cặp GBP/USD giảm xuống dưới 1,30 lần đầu tiên kể từ tháng 4/2025",
   "09:20 Năng lượng 4877: Bessent (Bộ trưởng Tài chính Mỹ): Mỹ sẽ tiếp tục cô lập Iran và làm suy yếu khả năng hỗ trợ các nhóm ủy nhiệm",
@@ -1021,6 +1021,11 @@
   "13:33 Vĩ mô 5132: Xác suất lãi suất của BoJ",
   "13:38 Kim loại 5133: Phó Thống đốc Ngân hàng Dự trữ Ấn Độ (RBI) Swaminathan: Đấu giá tài sản thế chấp là vàng nên là phương án cuối cùng của các tổ chức cho vay",
   "13:59 Vĩ mô 5134: Theo Ngân hàng cenbank của Nga, ngân hàng sẽ không chấp nhận mức lãi suất 5%-6% trong thời gian dài",
-  "14:00 Vĩ mô 5135: Theo Ngân hàng Trung ương Nga, nếu lạm phát tăng, chính sách tiền tệ sẽ cần được điều chỉnh tương ứng"
+  "14:00 Vĩ mô 5135: Theo Ngân hàng Trung ương Nga, nếu lạm phát tăng, chính sách tiền tệ sẽ cần được điều chỉnh tương ứng",
+  "14:00 Vĩ mô 5136: Ngân hàng trung ương Kazakhstan nâng dự báo lạm phát năm 2027 lên 7% -9% từ 6,5% -8,5%",
+  "14:01 Kim loại 5137: Phần lớn các hợp đồng giao dịch sôi động nhất trên thị trường tương lai nội địa Trung Quốc giảm vào giữa phiên",
+  "14:03 Nguyên liệu công nghiệp 5138: Giá bông Ấn Độ, 4/12/2026 nhu cầu hạn chế đà tăng",
+  "14:03 Nông sản 5139: Giá gạo Việt Nam FOB, 4/12/2026 0,34 EUR/kg FOB",
+  "14:03 Kim loại 5140: Alekseeva (MissionSquare Investments): 【Tổ chức: Tác động của AI lên lạm phát đặt ra thách thức cho Fed】Yulia Alekseeva, Phó Chủ tịch điều hành mảng thu nhập…"
  ]
 }
