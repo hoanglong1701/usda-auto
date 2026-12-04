@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12591,
+  "SFI Thông tin FA": 12595,
   "SFI - Báo cáo hàng hóa": 390,
   "SFI Thông tin Nông sản": 1703
  },
@@ -959,15 +959,15 @@
   "7bad3cb3e79e",
   "52a8837e3080",
   "f2bcd61b009e",
-  "64fe49abcc34"
+  "64fe49abcc34",
+  "2177456beee5",
+  "04aef5713004",
+  "dfafc1e0ba24",
+  "274fe9b77751",
+  "a1dbc6316449"
  ],
- "luot": "2026-12-05 03:30",
+ "luot": "2026-12-05 03:35",
  "bai": [
-  "03:22 Kim loại 5039: Chỉ số đô la Mỹ tăng vào ngày 3",
-  "03:27 Nông sản 5040: Sản lượng ngô Mỹ đứng thứ hai trong lịch sử, đạt 15,9 tỷ giạ",
-  "03:41 Vĩ mô 5041: Trump: Chủ tịch Fed Warsh ca ngợi kinh tế Mỹ, đùa có thể sẽ tăng lãi suất",
-  "03:56 Nguyên liệu công nghiệp 5042: Xuất khẩu cà phê robusta của Brazil tăng 72,5%",
-  "04:22 Vĩ mô 5043: Hộ gia đình Nhật Bản tăng mua trái phiếu chính phủ khi lợi suất tăng",
   "04:42 Nguyên liệu công nghiệp 5044: Cocatrel đặt mục tiêu khôi phục xuất khẩu cà phê trong năm 2027",
   "04:42 Nông sản 5045: Người trồng ngô Brazil đối mặt với sự đánh đổi phân bón tồi tệ nhất trong gần 5 năm",
   "05:29 Nông sản 5052: Chất lượng ngô Mỹ vụ thu hoạch này vượt kỳ vọng",
@@ -1162,6 +1162,11 @@
   "02:30 Nguyên liệu công nghiệp 5289: Bunge có kế hoạch rút khỏi hoạt động kinh doanh đường sau thời gian thị trường suy giảm kéo dài",
   "02:33 Nguyên liệu công nghiệp 5290: Nguồn cung dồi dào và đồng real Brazil suy yếu đẩy giá cà phê giảm",
   "03:06 Nông sản 5291: Các đề xuất thuế quan đang làm dấy lên lo ngại đối với nông dân trồng đậu tương Mỹ",
-  "03:30 Nông sản 5292: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 01/12/2026"
+  "03:30 Nông sản 5292: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 01/12/2026",
+  "03:32 Kim loại 5293: Theo CFTC, nhà đầu cơ giảm vị thế mua ròng đối với vàng COMEX 7.961 hợp đồng xuống 92.562 hợp đồng",
+  "03:32 Năng lượng 5294: Theo CFTC, trong tuần kết thúc ngày 01/12, nhà đầu cơ tăng vị thế mua ròng đối với dầu WTI 414 hợp đồng lên 65.505 hợp đồng",
+  "03:32 Năng lượng 5295: Theo CFTC, trong tuần kết thúc ngày 01/12, nhà đầu cơ tăng vị thế bán ròng đối với hợp đồng tương lai khí tự nhiên tại bốn thị trường NYMEX và ICE lớn thêm…",
+  "03:33 Kim loại 5296: Theo CFTC, trong tuần kết thúc ngày 01/12, nhà đầu cơ tăng vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ kỳ hạn 2 năm trên CBOT 49.222 hợp…",
+  "03:33 Kim loại 5297: Theo CFTC, trong tuần kết thúc ngày 01/12, nhà đầu cơ giảm vị thế bán ròng đối với hợp đồng tương lai hợp đồng tương lai Ultra trái phiếu Kho bạc Mỹ trên CBOT…"
  ]
 }
