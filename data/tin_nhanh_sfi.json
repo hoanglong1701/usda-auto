@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12575,
+  "SFI Thông tin FA": 12576,
   "SFI - Báo cáo hàng hóa": 383,
   "SFI Thông tin Nông sản": 1700
  },
@@ -952,11 +952,11 @@
   "863e2e55f6dc",
   "e779b7821ca2",
   "46474c5b9e36",
-  "30a887b1c012"
+  "30a887b1c012",
+  "69a37f16014d"
  ],
- "luot": "2026-12-05 01:35",
+ "luot": "2026-12-05 01:40",
  "bai": [
-  "01:52 Năng lượng 5031: ENI đã bắt đầu khoan tại lô dầu Junin 5 của Venezuela theo một hợp đồng mới",
   "01:58 Nông sản 5032: Quân đội Nga cho biết đã tấn công trung tâm dữ liệu, xưởng sản xuất UAV và một tàu tại Ukraine",
   "02:06 Vĩ mô 5034: Kho bạc Mỹ nhận 25,653 tỷ USD chào mua trong đợt mua lại trái phiếu, chấp nhận 12,5 tỷ USD",
   "02:33 Năng lượng 5035: Giá hợp đồng tương lai dầu diesel NYMEX tháng 1 đóng cửa ở mức 3,5901 USD/gallon",
@@ -1155,6 +1155,7 @@
   "01:27 Nông sản 5282: XUẤT KHẨU BRAZIL – TUẦN 5 THÁNG 11/2026",
   "01:28 Vĩ mô 5283: Trump: TSMC sẽ đầu tư 265 tỷ USD vào Mỹ",
   "01:32 Kim loại 5284: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 1,53% lên 806 nhân dân tệ/gram khi đóng cửa phiên tối thứ Sáu. Bạc T+D tăng 2,52% lên 10.893 nhân dân tệ/kg",
-  "01:34 Năng lượng 5285: Theo ICE, vị thế mua ròng đầu cơ đối với dầu diesel trong tuần kết thúc ngày 01/12 tăng thêm 3.281 hợp đồng lên 51.457 hợp đồng"
+  "01:34 Năng lượng 5285: Theo ICE, vị thế mua ròng đầu cơ đối với dầu diesel trong tuần kết thúc ngày 01/12 tăng thêm 3.281 hợp đồng lên 51.457 hợp đồng",
+  "01:35 Năng lượng 5286: Theo ICE, trong tuần kết thúc ngày 01/12, nhà đầu cơ tăng vị thế mua ròng đối với dầu Brent 45.351 hợp đồng lên 175.264 hợp đồng"
  ]
 }
