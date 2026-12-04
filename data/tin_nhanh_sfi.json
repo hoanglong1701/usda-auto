@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12503,
+  "SFI Thông tin FA": 12504,
   "SFI - Báo cáo hàng hóa": 376,
   "SFI Thông tin Nông sản": 1695
  },
@@ -908,11 +908,11 @@
   "7dcabd592909",
   "413c75ff7c6c",
   "4db74fde86bb",
-  "be0839ebbf4a"
+  "be0839ebbf4a",
+  "b44371dfa0cb"
  ],
- "luot": "2026-12-04 20:50",
+ "luot": "2026-12-04 20:55",
  "bai": [
-  "18:58 Vĩ mô 4986: Pesole (ING): Đồng USD có thể gần đỉnh ngắn hạn nhưng vẫn còn dư địa tăng khi thị trường định giá thêm các đợt tăng lãi suất của Fed",
   "19:01 Kim loại 4987: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 1,78% lên 785,21 nhân dân tệ/gram vào đầu phiên giao dịch buổi tối thứ Năm ngày 3/12",
   "19:06 Năng lượng 4988: Trung Quốc thử nghiệm đồng đốt amoniac xanh trong nhà máy nhiệt điện than 300 MW",
   "19:12 Vĩ mô 4989: Trái phiếu Đức tiếp tục tăng giá nhờ nhu cầu trú ẩn an toàn, lợi suất kỳ hạn 10 năm giảm 5 điểm cơ bản trong ngày xuống 3,26%",
@@ -1111,6 +1111,7 @@
   "20:37 Vĩ mô 5231: Lợi suất trái phiếu chính phủ Đức kỳ hạn 10 năm giảm thêm sau số liệu việc làm Mỹ, xuống 3,25% với mức giảm 5,5 điểm cơ bản",
   "20:41 Vĩ mô 5234: Timiraos: Việc làm khu vực tư nhân Mỹ trung bình tăng 61.000 việc mỗi tháng trong sáu tháng đến tháng 11, thấp hơn các tháng gần đây nhưng cao hơn mức 26.000…",
   "20:45 Năng lượng 5235: Mức chiết khấu dầu Urals của Nga mở rộng vẫn không ngăn được Ấn Độ mua dầu Ả Rập Xê Út",
-  "20:45 Vĩ mô 5236: Trump: TSMC có thể xây nhà máy tại Texas"
+  "20:45 Vĩ mô 5236: Trump: TSMC có thể xây nhà máy tại Texas",
+  "20:53 Vĩ mô 5237: Hodge (Natixis): Chỉ một số liệu việc làm cực kỳ bất ngờ, cao hơn hoặc thấp hơn kỳ vọng rất nhiều, mới có thể làm lung lay kỳ vọng nền tảng về đợt tăng lãi…"
  ]
 }
