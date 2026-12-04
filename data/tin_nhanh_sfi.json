@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12536,
+  "SFI Thông tin FA": 12537,
   "SFI - Báo cáo hàng hóa": 378,
-  "SFI Thông tin Nông sản": 1697
+  "SFI Thông tin Nông sản": 1698
  },
  "hash": [
   "42fcba482763",
@@ -931,11 +931,11 @@
   "c00886957920",
   "1b7051692359",
   "d048d440ec2b",
-  "2eb1a1e90744"
+  "2eb1a1e90744",
+  "fe30c1e99298"
  ],
- "luot": "2026-12-04 22:30",
+ "luot": "2026-12-04 22:35",
  "bai": [
-  "21:07 Vĩ mô 5009: Credit Agricole: Việc làm phi nông nghiệp tháng 11 của Mỹ được dự báo hạ nhiệt nhưng vẫn ở mức vững chắc",
   "21:13 Vĩ mô 5010: Doanh số bán lẻ ô tô con Trung Quốc giảm 24% so với cùng kỳ trong 1–30/11",
   "21:26 Vĩ mô 5011: Greene (BoE): Lạm phát có nhiều khả năng làm thay đổi tiền lương và giá cả hơn",
   "21:27 Nguyên liệu công nghiệp 5012: Giá đường thô futures vẫn dao động trong biên độ hẹp khi củng cố kéo dài gần vùng hỗ trợ quan trọng",
@@ -1134,6 +1134,7 @@
   "22:16 Nông sản 5257: Chủ tịch Ủy ban châu Âu Ursula von der Leyen cho biết đã thảo luận các bước để bảo vệ hàng hải trên Biển Đen với Tổng thống Ukraine Volodymyr Zelensky",
   "22:24 Vĩ mô 5258: Theo dữ liệu Tradeweb, lợi suất trái phiếu USD kỳ hạn 2031 của Oracle tăng lên mức cao kỷ lục 8,47%",
   "22:25 Vĩ mô 5259: Ngân hàng Trung ương Các quốc gia Tây Phi (BCEAO) giữ nguyên lãi suất chính sách ở mức 3%",
-  "22:28 Nông sản 5260: Von der Leyen: EU tiếp tục hỗ trợ các tuyến đường thay thế cho xuất khẩu ngũ cốc của Ukraine"
+  "22:28 Nông sản 5260: Von der Leyen: EU tiếp tục hỗ trợ các tuyến đường thay thế cho xuất khẩu ngũ cốc của Ukraine",
+  "22:30 Nông sản 5261: Độ ẩm đất ở miền trung Brazil thấp hơn bình thường nhưng chưa đáng lo ngại đối với giai đoạn đậu tương hình thành quả"
  ]
 }
