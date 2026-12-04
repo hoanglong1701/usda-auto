@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12396,
-  "SFI - Báo cáo hàng hóa": 375,
-  "SFI Thông tin Nông sản": 1673
+  "SFI Thông tin FA": 12399,
+  "SFI - Báo cáo hàng hóa": 376,
+  "SFI Thông tin Nông sản": 1674
  },
  "hash": [
   "42fcba482763",
@@ -831,12 +831,12 @@
   "2e078d1a4cb5",
   "9531fbdb09ed",
   "aec69934e2f8",
-  "58286a7d932a"
+  "58286a7d932a",
+  "7105a4b21127",
+  "79e006df4e07"
  ],
- "luot": "2026-12-04 14:55",
+ "luot": "2026-12-04 15:00",
  "bai": [
-  "10:12 Vĩ mô 4909: Lợi suất trái phiếu chính phủ Trung Quốc kỳ hạn 30 năm giảm xuống dưới 2%, thấp nhất kể từ tháng 8/2025",
-  "10:30 Kim loại 4910: Tại phiên nghỉ trưa, hầu hết các hợp đồng tương lai hoạt động mạnh nhất của Trung Quốc tăng",
   "10:36 Năng lượng 4911: Theo Bộ Ngoại giao Iran, phải tôn trọng tự do hàng hải và an ninh xuất khẩu dầu của các nước trong khu vực",
   "10:43 Vĩ mô 4912: Đồng yen tiếp tục giảm sau khi vượt mốc 160 USD/JPY, chính quyền Nhật Bản đứng trước thế khó can thiệp",
   "11:17 Vĩ mô 4913: Cặp NZD/USD giảm xuống 0,54, mức thấp nhất kể từ năm 2009, giảm 0,50% trong phiên",
@@ -1034,6 +1034,8 @@
   "14:20 Nông sản 5145: Thị trường phân bón chuyển biến khi giá nitơ giảm, còn chi phí phosphate vẫn gần mức cao kỷ lục",
   "14:23 Vĩ mô 5146: Thomas (SoFi): Dữ liệu việc làm tuần này ổn định",
   "14:30 Kim loại 5147: Giá vàng giao dịch T+D tại Sở Giao dịch Vàng Thượng Hải giảm 0,36% xuống 781,6 nhân dân tệ/gram khi đóng cửa phiên thứ Sáu",
-  "14:47 Năng lượng 5148: Cố vấn quân sự Iran cho biết Trump không đủ can đảm thừa nhận thất bại, eo biển Hormuz sẽ đóng đến khi Iran đạt đủ bảy điều kiện"
+  "14:47 Năng lượng 5148: Cố vấn quân sự Iran cho biết Trump không đủ can đảm thừa nhận thất bại, eo biển Hormuz sẽ đóng đến khi Iran đạt đủ bảy điều kiện",
+  "14:57 Nguyên liệu công nghiệp 5149: Theo Sở Giao dịch Thượng Hải (SHFE), tồn kho đồng giảm 5.474 tấn, nhôm giảm 25.793 tấn, kẽm giảm 7.668 tấn, chì giảm 665 tấn và niken giảm 1.071 tấn trong tuần…",
+  "14:58 Năng lượng 5150: Giá khí tự nhiên giao kỳ hạn tháng gần nhất trên thị trường bán buôn Hà Lan giảm 5% xuống 77,335 euro/megawatt-giờ"
  ]
 }
