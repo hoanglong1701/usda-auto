@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12579,
+  "SFI Thông tin FA": 12581,
   "SFI - Báo cáo hàng hóa": 383,
-  "SFI Thông tin Nông sản": 1700
+  "SFI Thông tin Nông sản": 1702
  },
  "hash": [
   "42fcba482763",
@@ -955,12 +955,12 @@
   "30a887b1c012",
   "69a37f16014d",
   "dc2de8fcfda2",
-  "ad1829ec47d4"
+  "ad1829ec47d4",
+  "7bad3cb3e79e",
+  "52a8837e3080"
  ],
- "luot": "2026-12-05 02:30",
+ "luot": "2026-12-05 02:36",
  "bai": [
-  "02:33 Năng lượng 5035: Giá hợp đồng tương lai dầu diesel NYMEX tháng 1 đóng cửa ở mức 3,5901 USD/gallon",
-  "02:57 Vĩ mô 5036: Trump: Warsh đã gọi điện sáng nay",
   "03:08 Vĩ mô 5037: Trump: Tổng thống Trump đã ký ban hành Đạo luật Khả năng chi trả và việc làm của Mỹ mang tính lưỡng đảng",
   "03:09 Năng lượng 5038: Trump ký dự luật cấp phép để đẩy nhanh việc phê duyệt dự án năng lượng",
   "03:22 Kim loại 5039: Chỉ số đô la Mỹ tăng vào ngày 3",
@@ -1158,6 +1158,8 @@
   "01:34 Năng lượng 5285: Theo ICE, vị thế mua ròng đầu cơ đối với dầu diesel trong tuần kết thúc ngày 01/12 tăng thêm 3.281 hợp đồng lên 51.457 hợp đồng",
   "01:35 Năng lượng 5286: Theo ICE, trong tuần kết thúc ngày 01/12, nhà đầu cơ tăng vị thế mua ròng đối với dầu Brent 45.351 hợp đồng lên 175.264 hợp đồng",
   "02:08 Kim loại 5287: Giá vàng kỳ hạn New York vượt mốc 3.800 USD/oz, tăng 0,77% trong ngày",
-  "02:24 Năng lượng 5288: IRGC: Tàu chở dầu liên quan đến chuyển dầu bất hợp pháp phát nổ ở phía đông eo biển Hormuz"
+  "02:24 Năng lượng 5288: IRGC: Tàu chở dầu liên quan đến chuyển dầu bất hợp pháp phát nổ ở phía đông eo biển Hormuz",
+  "02:30 Nguyên liệu công nghiệp 5289: Bunge có kế hoạch rút khỏi hoạt động kinh doanh đường sau thời gian thị trường suy giảm kéo dài",
+  "02:33 Nguyên liệu công nghiệp 5290: Nguồn cung dồi dào và đồng real Brazil suy yếu đẩy giá cà phê giảm"
  ]
 }
