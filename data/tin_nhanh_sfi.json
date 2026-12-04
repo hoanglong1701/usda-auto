@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12351,
+  "SFI Thông tin FA": 12352,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1669
  },
@@ -788,11 +788,11 @@
   "f9319f0bfbca",
   "3c2bfb3dfc91",
   "70d6c57e12e1",
-  "f702e708f224"
+  "f702e708f224",
+  "c136dff64222"
  ],
- "luot": "2026-12-04 10:30",
+ "luot": "2026-12-04 10:35",
  "bai": [
-  "01:23 Năng lượng 4830: Iran cho biết có thể thực hiện mọi biện pháp cần thiết đáp trả phong tỏa hải quân và trừng phạt của Mỹ",
   "01:30 Kim loại 4833: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,43% lên 782,5 nhân dân tệ/gram khi đóng cửa phiên tối thứ Tư ngày 2/12",
   "01:31 Nông sản 4834: Giá đậu tương đạt mức cao nhất trong bảy tuần nhờ nhu cầu từ Trung Quốc và đà tăng của giá dầu",
   "01:43 Nông sản 4835: Giá ngô tại Benin tăng tới 36,7% chỉ trong một tuần",
@@ -991,6 +991,7 @@
   "10:07 Vĩ mô 5074: Himino (Phó Thống đốc BoJ): Việc nới lỏng tiền tệ trước đây, kết hợp với các biện pháp của chính phủ, đã kích thích nền kinh tế và góp phần nâng đỡ tiền lương…",
   "10:16 Năng lượng 5075: Hợp đồng dầu nhiên liệu có khối lượng giao dịch lớn nhất giảm 4% trong phiên xuống 3.873 nhân dân tệ/tấn",
   "10:21 Kim loại 5076: Giá vàng giao ngay giảm xuống dưới 3.690 USD/ounce, giảm 1,16% trong phiên",
-  "10:21 Kim loại 5077: Hợp đồng thiếc giao dịch sôi động nhất trên Sở Giao dịch Thượng Hải giảm 4% trong phiên trong ngày xuống 313.010 nhân dân tệ/tấn"
+  "10:21 Kim loại 5077: Hợp đồng thiếc giao dịch sôi động nhất trên Sở Giao dịch Thượng Hải giảm 4% trong phiên trong ngày xuống 313.010 nhân dân tệ/tấn",
+  "10:30 Kim loại 5078: Phiên sáng các hợp đồng tương lai hàng hóa Trung Quốc đa số giảm"
  ]
 }
