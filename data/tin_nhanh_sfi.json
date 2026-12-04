@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12470,
+  "SFI Thông tin FA": 12474,
   "SFI - Báo cáo hàng hóa": 376,
-  "SFI Thông tin Nông sản": 1690
+  "SFI Thông tin Nông sản": 1692
  },
  "hash": [
   "42fcba482763",
@@ -885,13 +885,13 @@
   "e0ab91890e1f",
   "e97feae6bb84",
   "57f5e4694742",
-  "22f239fc80c9"
+  "22f239fc80c9",
+  "23ab63bfe730",
+  "6ec51df16cbe",
+  "ac420fb4fb61"
  ],
- "luot": "2026-12-04 19:10",
+ "luot": "2026-12-04 19:46",
  "bai": [
-  "16:42 Vĩ mô 4963: Mitsubishi UFJ Financial Group: Yen có thể phục hồi sau quyết định của Fed khi thị trường định giá quá cao khả năng Mỹ tăng lãi suất",
-  "16:44 Kim loại 4964: Citigroup hạ mục tiêu giá vàng 0–3 tháng xuống 3.700 USD/oz từ 4.500 USD/oz",
-  "16:54 Nông sản 4965: Xuất khẩu ngũ cốc của Nga chậm lại có thể mở ra cơ hội cho lúa mì Mỹ",
   "16:59 Kim loại 4966: Giá vàng giao ngay tăng hơn 1% trong ngày, lên 3.697,29 USD/ounce",
   "17:04 Vĩ mô 4967: Lagarde (ECB): Hiện đang xử lý hồ sơ từ khoảng 30 tổ chức tìm kiếm hạn mức repo từ ngân hàng trung ương",
   "17:07 Vĩ mô 4968: Trái phiếu Kho bạc Mỹ tiếp tục tăng giá, lợi suất kỳ hạn 2 năm giảm 5 điểm cơ bản trong ngày xuống 4,81%",
@@ -1088,6 +1088,9 @@
   "18:51 Năng lượng 5208: Tổng thư ký OPEC cảnh báo những người chỉ trích không nên tìm cách giải thể tổ chức",
   "19:03 Kim loại 5209: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,36% xuống 781,6 nhân dân tệ/gram và bạc T+D giảm 4,74% xuống 10.234 nhân dân tệ/kg vào đầu phiên giao…",
   "19:07 Nguyên liệu công nghiệp 5210: Chỉ số giá lương thực toàn cầu của FAO giảm 1,3% trong tháng 11, với giá đường ghi nhận mức giảm mạnh nhất trong tháng",
-  "19:07 Nguyên liệu công nghiệp 5211: MPOB: Các nhà tinh luyện dầu cọ hiện đang hạn chế mua dầu cọ thô do giới hạn về kho chứa"
+  "19:07 Nguyên liệu công nghiệp 5211: MPOB: Các nhà tinh luyện dầu cọ hiện đang hạn chế mua dầu cọ thô do giới hạn về kho chứa",
+  "19:18 Năng lượng 5212: Theo Bộ Thương mại Trung Quốc, hạn ngạch nhập khẩu dầu nhiên liệu không qua thương mại nhà nước năm 2027 đặt ở mức 20 triệu tấn",
+  "19:31 Nguyên liệu công nghiệp 5213: Triển vọng vụ cà phê arabica của Brazil bị ảnh hưởng nặng nề do mưa lớn",
+  "19:43 Nguyên liệu công nghiệp 5214: Theo USDA, doanh số xuất khẩu bông Upland của Mỹ giảm 29%, trong khi lượng giao hàng bông Pima tăng mạnh"
  ]
 }
