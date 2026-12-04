@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12474,
+  "SFI Thông tin FA": 12477,
   "SFI - Báo cáo hàng hóa": 376,
   "SFI Thông tin Nông sản": 1692
  },
@@ -888,12 +888,12 @@
   "22f239fc80c9",
   "23ab63bfe730",
   "6ec51df16cbe",
-  "ac420fb4fb61"
+  "ac420fb4fb61",
+  "b3adc6aee404",
+  "fc988c1b8f07"
  ],
- "luot": "2026-12-04 19:46",
+ "luot": "2026-12-04 19:50",
  "bai": [
-  "16:59 Kim loại 4966: Giá vàng giao ngay tăng hơn 1% trong ngày, lên 3.697,29 USD/ounce",
-  "17:04 Vĩ mô 4967: Lagarde (ECB): Hiện đang xử lý hồ sơ từ khoảng 30 tổ chức tìm kiếm hạn mức repo từ ngân hàng trung ương",
   "17:07 Vĩ mô 4968: Trái phiếu Kho bạc Mỹ tiếp tục tăng giá, lợi suất kỳ hạn 2 năm giảm 5 điểm cơ bản trong ngày xuống 4,81%",
   "17:07 Vĩ mô 4969: Stournaras (ECB): Khả năng ECB tăng lãi suất 25 điểm cơ bản vào tháng 12 là rất cao, lộ trình lãi suất 2027 vẫn chưa rõ",
   "17:12 Kim loại 4970: Giá vàng và bạc cùng tăng, bạc giao ngay tăng hơn 4%",
@@ -1091,6 +1091,8 @@
   "19:07 Nguyên liệu công nghiệp 5211: MPOB: Các nhà tinh luyện dầu cọ hiện đang hạn chế mua dầu cọ thô do giới hạn về kho chứa",
   "19:18 Năng lượng 5212: Theo Bộ Thương mại Trung Quốc, hạn ngạch nhập khẩu dầu nhiên liệu không qua thương mại nhà nước năm 2027 đặt ở mức 20 triệu tấn",
   "19:31 Nguyên liệu công nghiệp 5213: Triển vọng vụ cà phê arabica của Brazil bị ảnh hưởng nặng nề do mưa lớn",
-  "19:43 Nguyên liệu công nghiệp 5214: Theo USDA, doanh số xuất khẩu bông Upland của Mỹ giảm 29%, trong khi lượng giao hàng bông Pima tăng mạnh"
+  "19:43 Nguyên liệu công nghiệp 5214: Theo USDA, doanh số xuất khẩu bông Upland của Mỹ giảm 29%, trong khi lượng giao hàng bông Pima tăng mạnh",
+  "19:49 Năng lượng 5215: Bộ trưởng Năng lượng Hungary cho biết tất cả các phương án mở rộng nhà máy điện hạt nhân Paks II đã được đánh giá trên cơ sở tài chính, kỹ thuật và địa chính…",
+  "19:49 Năng lượng 5216: Bộ trưởng năng lượng cho biết Hungary đang đàm phán với Romania để mua khối lượng khí đốt “đáng kể” từ dự án Neptun Deep làm nguồn cung cấp trong tương lai"
  ]
 }
