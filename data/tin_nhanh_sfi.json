@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12581,
+  "SFI Thông tin FA": 12582,
   "SFI - Báo cáo hàng hóa": 383,
-  "SFI Thông tin Nông sản": 1702
+  "SFI Thông tin Nông sản": 1703
  },
  "hash": [
   "42fcba482763",
@@ -957,11 +957,11 @@
   "dc2de8fcfda2",
   "ad1829ec47d4",
   "7bad3cb3e79e",
-  "52a8837e3080"
+  "52a8837e3080",
+  "f2bcd61b009e"
  ],
- "luot": "2026-12-05 03:05",
+ "luot": "2026-12-05 03:10",
  "bai": [
-  "03:08 Vĩ mô 5037: Trump: Tổng thống Trump đã ký ban hành Đạo luật Khả năng chi trả và việc làm của Mỹ mang tính lưỡng đảng",
   "03:09 Năng lượng 5038: Trump ký dự luật cấp phép để đẩy nhanh việc phê duyệt dự án năng lượng",
   "03:22 Kim loại 5039: Chỉ số đô la Mỹ tăng vào ngày 3",
   "03:27 Nông sản 5040: Sản lượng ngô Mỹ đứng thứ hai trong lịch sử, đạt 15,9 tỷ giạ",
@@ -1160,6 +1160,7 @@
   "02:08 Kim loại 5287: Giá vàng kỳ hạn New York vượt mốc 3.800 USD/oz, tăng 0,77% trong ngày",
   "02:24 Năng lượng 5288: IRGC: Tàu chở dầu liên quan đến chuyển dầu bất hợp pháp phát nổ ở phía đông eo biển Hormuz",
   "02:30 Nguyên liệu công nghiệp 5289: Bunge có kế hoạch rút khỏi hoạt động kinh doanh đường sau thời gian thị trường suy giảm kéo dài",
-  "02:33 Nguyên liệu công nghiệp 5290: Nguồn cung dồi dào và đồng real Brazil suy yếu đẩy giá cà phê giảm"
+  "02:33 Nguyên liệu công nghiệp 5290: Nguồn cung dồi dào và đồng real Brazil suy yếu đẩy giá cà phê giảm",
+  "03:06 Nông sản 5291: Các đề xuất thuế quan đang làm dấy lên lo ngại đối với nông dân trồng đậu tương Mỹ"
  ]
 }
