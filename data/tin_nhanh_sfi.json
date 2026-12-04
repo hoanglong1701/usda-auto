@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12462,
+  "SFI Thông tin FA": 12463,
   "SFI - Báo cáo hàng hóa": 376,
-  "SFI Thông tin Nông sản": 1687
+  "SFI Thông tin Nông sản": 1688
  },
  "hash": [
   "42fcba482763",
@@ -879,11 +879,11 @@
   "7c78b9660ef7",
   "ba119f67bf0e",
   "50d60a9e8f9d",
-  "0b83a5db00a8"
+  "0b83a5db00a8",
+  "3e7a257180a2"
  ],
- "luot": "2026-12-04 18:25",
+ "luot": "2026-12-04 18:30",
  "bai": [
-  "16:18 Nguyên liệu công nghiệp 4957: Giá đường củ cải châu Âu ngày 03/12/2026 ở mức 0,58 EUR/kg FCA",
   "16:18 Nguyên liệu công nghiệp 4958: Giá đường tinh luyện Brazil ngày 03/12/2026 ở mức 0,514 EUR/kg FOB",
   "16:21 Vĩ mô 4959: Chỉ số USD tăng lên mức cao nhất 21 tháng ở 105,099, trong khi EUR/USD giảm xuống mức thấp nhất 20 tháng ở 1.0810",
   "16:30 Vĩ mô 4960: Chỉ số PMI tháng 11 ở Anh: Chỉ số PMI dịch vụ (bản cuối): 53,3 | dự báo 52,0 | trước 52,0",
@@ -1082,6 +1082,7 @@
   "18:19 Năng lượng 5200: Đàm phán IMO thất bại, định giá carbon vận tải biển bị hoãn đến 2029",
   "18:21 Năng lượng 5201: Hóa đơn năng lượng hộ gia đình Đức dự kiến tăng mạnh nhất kể từ năm 2022",
   "18:22 Năng lượng 5202: Ngoại trưởng Ukraine cho biết các cuộc tấn công tầm xa buộc Nga cắt giảm 8% hoạt động khoan dầu",
-  "18:23 Năng lượng 5203: Ngoại trưởng Ukraine cho biết các công ty Nga buộc phải đóng cửa 20.000 giếng dầu trong năm nay"
+  "18:23 Năng lượng 5203: Ngoại trưởng Ukraine cho biết các công ty Nga buộc phải đóng cửa 20.000 giếng dầu trong năm nay",
+  "18:25 Nông sản 5204: Xuất khẩu đậu tương Mỹ sang Trung Quốc đạt 10,3 triệu tấn trong bối cảnh rủi ro thuế quan mới gia tăng"
  ]
 }
