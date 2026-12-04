@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12355,
+  "SFI Thông tin FA": 12357,
   "SFI - Báo cáo hàng hóa": 375,
   "SFI Thông tin Nông sản": 1669
  },
@@ -791,13 +791,13 @@
   "f702e708f224",
   "c136dff64222",
   "3a89df69019f",
-  "6f4623bb22a7"
+  "6f4623bb22a7",
+  "7a5aaf77dd30",
+  "7b21a32da1be",
+  "fb5352d5284a"
  ],
- "luot": "2026-12-04 11:35",
+ "luot": "2026-12-04 11:40",
  "bai": [
-  "01:43 Nông sản 4835: Giá ngô tại Benin tăng tới 36,7% chỉ trong một tuần",
-  "02:26 Năng lượng 4838: Exxon kiểm tra dự án dầu mỏ lớn của Venezuela mà Nga có cổ phần, các nguồn tin cho biết",
-  "02:26 Vĩ mô 4839: Ngân hàng United Bank Limited cho biết sẽ làm việc với Ngân hàng Nhà nước Pakistan, Ngân hàng Trung ương UAE và chính quyền Mỹ sau khi Bộ Tài chính Mỹ có hành…",
   "02:32 Nguyên liệu công nghiệp 4840: Cập nhật thị trường: Giá cà phê đóng cửa cao hơn do nhà đầu cơ mua bù vị thế bán ở mức nhẹ",
   "02:41 Nông sản 4841: Giá xuất khẩu ngô Ukraine điều chỉnh giảm sau đợt tăng ngắn – APK-Inform",
   "03:52 Năng lượng 4842: Giao tranh Mỹ–Iran ở eo biển Hormuz leo thang, cường độ cao nhất kể từ mùa hè",
@@ -994,6 +994,9 @@
   "10:21 Kim loại 5077: Hợp đồng thiếc giao dịch sôi động nhất trên Sở Giao dịch Thượng Hải giảm 4% trong phiên trong ngày xuống 313.010 nhân dân tệ/tấn",
   "10:30 Kim loại 5078: Phiên sáng các hợp đồng tương lai hàng hóa Trung Quốc đa số giảm",
   "11:02 Kim loại 5082: Giá thiếc LME giảm 4% trong phiên xuống 40.600 USD/tấn",
-  "11:06 Kim loại 5083: Citigroup trung lập với kim loại cơ bản đến hết năm; giá đồng, nhôm giảm sau đợt bán tháo cổ phiếu công nghệ"
+  "11:06 Kim loại 5083: Citigroup trung lập với kim loại cơ bản đến hết năm; giá đồng, nhôm giảm sau đợt bán tháo cổ phiếu công nghệ",
+  "11:36 Kim loại 5084: Giá vàng giao ngay giảm 50 USD trong phiên xuống 3.683,35 USD/ounce, giảm 1,34%",
+  "11:36 Vĩ mô 5085: Ipc: Tăng trưởng trong nước và động lực lạm phát đã thay đổi phần nào kể từ chính sách trước",
+  "11:36 Vĩ mô 5086: Lạm phát tiêu đề dự kiến sẽ duy trì trên hoặc gần mức 6% trong ba quý tới"
  ]
 }
