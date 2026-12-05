@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12636,
+  "SFI Thông tin FA": 12637,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1711
  },
@@ -983,11 +983,11 @@
   "9622318252b3",
   "42dcc358216b",
   "67a06c9967c8",
-  "4cfc0e8f2865"
+  "4cfc0e8f2865",
+  "9be7b3dc7e2e"
  ],
- "luot": "2026-12-05 14:00",
+ "luot": "2026-12-05 14:05",
  "bai": [
-  "10:01 Kim loại 5073: Giá vàng giao ngay giảm xuống 3.700 USD/ounce, giảm hơn 1% trong phiên",
   "10:07 Vĩ mô 5074: Himino (Phó Thống đốc BoJ): Việc nới lỏng tiền tệ trước đây, kết hợp với các biện pháp của chính phủ, đã kích thích nền kinh tế và góp phần nâng đỡ tiền lương…",
   "10:16 Năng lượng 5075: Hợp đồng dầu nhiên liệu có khối lượng giao dịch lớn nhất giảm 4% trong phiên xuống 3.873 nhân dân tệ/tấn",
   "10:21 Kim loại 5076: Giá vàng giao ngay giảm xuống dưới 3.690 USD/ounce, giảm 1,16% trong phiên",
@@ -1186,6 +1186,7 @@
   "12:30 Nguyên liệu công nghiệp 5322: Malaysia sẽ thúc đẩy mở rộng khả năng tiếp cận thị trường dầu cọ khi đảm nhiệm chủ tịch hội đồng các nhà sản xuất toàn cầu vào năm 2027",
   "12:47 Năng lượng 5323: Thượng nghị sĩ Duckworth kêu gọi cắt ngân sách chiến dịch chống Iran sau vụ F-16 rơi gần eo biển Hormuz",
   "13:46 Nguyên liệu công nghiệp 5324: Giá lương thực toàn cầu giảm tháng thứ hai liên tiếp khi giá đường giảm gần 10%",
-  "13:59 Nông sản 5325: Nga cho biết đã tấn công một tàu chở vật tư quân sự cho Ukraine ở Biển Đen"
+  "13:59 Nông sản 5325: Nga cho biết đã tấn công một tàu chở vật tư quân sự cho Ukraine ở Biển Đen",
+  "14:02 Năng lượng 5326: Theo Iran, F-16 Mỹ rơi gần Hormuz do bị tên lửa từ máy bay Mỹ khác bắn trúng"
  ]
 }
