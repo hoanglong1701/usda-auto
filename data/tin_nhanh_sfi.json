@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12673,
+  "SFI Thông tin FA": 12675,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1714
+  "SFI Thông tin Nông sản": 1715
  },
  "hash": [
   "42fcba482763",
@@ -995,11 +995,11 @@
   "037cdb3396b0",
   "be0f81646833",
   "525bb57bad9e",
-  "dd75b814d6bd"
+  "dd75b814d6bd",
+  "990587b192a1"
  ],
- "luot": "2026-12-05 20:45",
+ "luot": "2026-12-05 20:50",
  "bai": [
-  "11:43 Vĩ mô 5089: Lạm phát lương thực tăng trên diện rộng",
   "11:43 Vĩ mô 5090: Dự báo tăng trưởng GDP thực tế quý I và quý II lần lượt đạt 7,2% và 7,3%",
   "11:43 Vĩ mô 5091: Lạm phát tăng do giá lương thực, lạm phát lõi cũng tăng",
   "11:43 Vĩ mô 5092: Dự báo lạm phát CPI năm tài khóa 2027 ở mức 6,3%, tăng từ mức 6,0% trước đó",
@@ -1198,6 +1198,7 @@
   "15:57 Năng lượng 5334: Kaabi (Bộ trưởng Năng lượng Qatar): Việc đóng cửa eo biển Hormuz đã khiến Qatar thiệt hại hàng tỷ USD và ảnh hưởng nghiêm trọng đến doanh thu",
   "16:40 Năng lượng 5336: Hãng tin bán chính thức của Iran rút lại thông tin cho rằng Iran bắn hạ F-16 của Mỹ",
   "16:54 Năng lượng 5338: Theo UKMTO, một tàu chở dầu đang neo đậu đã bị một vật thể không xác định trúng phải, theo các quan chức quân sự",
-  "18:03 Nguyên liệu công nghiệp 5339: Malaysia sẽ mở rộng thị trường dầu cọ toàn cầu và bảo vệ nông hộ nhỏ trong năm tới"
+  "18:03 Nguyên liệu công nghiệp 5339: Malaysia sẽ mở rộng thị trường dầu cọ toàn cầu và bảo vệ nông hộ nhỏ trong năm tới",
+  "20:49 Nông sản 5343: Giá gạo châu Á ngày 05/12/2026 duy trì ở mức cao do nguồn cung thắt chặt"
  ]
 }
