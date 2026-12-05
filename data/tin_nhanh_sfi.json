@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12681,
+  "SFI Thông tin FA": 12683,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1715
  },
@@ -997,11 +997,11 @@
   "525bb57bad9e",
   "dd75b814d6bd",
   "990587b192a1",
-  "f1e0be220c4e"
+  "f1e0be220c4e",
+  "a7517c7eb169"
  ],
- "luot": "2026-12-05 21:05",
+ "luot": "2026-12-05 21:10",
  "bai": [
-  "11:43 Vĩ mô 5091: Lạm phát tăng do giá lương thực, lạm phát lõi cũng tăng",
   "11:43 Vĩ mô 5092: Dự báo lạm phát CPI năm tài khóa 2027 ở mức 6,3%, tăng từ mức 6,0% trước đó",
   "11:45 Nguyên liệu công nghiệp 5093: Giá dầu cọ Malaysia có thể giảm trong tuần do dầu thực vật cạnh tranh suy yếu",
   "11:45 Vĩ mô 5111: Dự báo lạm phát CPI năm tài khóa được điều chỉnh lên 5,3% từ mức 5,2% trước đó",
@@ -1200,6 +1200,7 @@
   "16:54 Năng lượng 5338: Theo UKMTO, một tàu chở dầu đang neo đậu đã bị một vật thể không xác định trúng phải, theo các quan chức quân sự",
   "18:03 Nguyên liệu công nghiệp 5339: Malaysia sẽ mở rộng thị trường dầu cọ toàn cầu và bảo vệ nông hộ nhỏ trong năm tới",
   "20:49 Nông sản 5343: Giá gạo châu Á ngày 05/12/2026 duy trì ở mức cao do nguồn cung thắt chặt",
-  "20:58 Năng lượng 5344: Iran cho rằng bất ổn ở eo biển Hormuz là hệ quả trực tiếp của xâm lược quân sự Mỹ–Israel"
+  "20:58 Năng lượng 5344: Iran cho rằng bất ổn ở eo biển Hormuz là hệ quả trực tiếp của xâm lược quân sự Mỹ–Israel",
+  "21:10 Năng lượng 5345: Liên minh do Saudi dẫn đầu kêu gọi dân thường sơ tán khỏi trạm trung tâm Al-Sabaha của công ty dầu khí Yemen tại Sanaa vì an toàn"
  ]
 }
