@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12632,
+  "SFI Thông tin FA": 12633,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1710
  },
@@ -980,11 +980,11 @@
   "a2f5d34674f6",
   "5ebe8a0ab2c3",
   "1d40a6db7ef5",
-  "9622318252b3"
+  "9622318252b3",
+  "42dcc358216b"
  ],
- "luot": "2026-12-05 12:45",
+ "luot": "2026-12-05 12:50",
  "bai": [
-  "09:37 Kim loại 5070: Giá bạc giao ngay giảm xuống dưới 45 USD/ounce, giảm 2,07% trong phiên",
   "09:51 Nông sản 5071: Giá đậu tương Canada ngày 4/12/2026 0,498 EUR/kg FCA",
   "09:56 Năng lượng 5072: Hợp đồng tương lai dầu thô SC chính của Trung Quốc giảm 4% trong phiên xuống 597,90 nhân dân tệ/thùng",
   "10:01 Kim loại 5073: Giá vàng giao ngay giảm xuống 3.700 USD/ounce, giảm hơn 1% trong phiên",
@@ -1183,6 +1183,7 @@
   "10:21 Nông sản 5313: Nhật Bản xác nhận ổ dịch cúm gia cầm đầu tiên của mùa tại Kyushu",
   "10:40 Năng lượng 5314: Quỹ đầu cơ tăng mạnh vị thế mua dầu nhanh nhất kể từ tháng 8",
   "10:54 Nguyên liệu công nghiệp 5319: Giá bông futures tăng nhờ nhu cầu xuất khẩu mạnh và nguồn cung toàn cầu thắt chặt hơn",
-  "12:30 Nguyên liệu công nghiệp 5322: Malaysia sẽ thúc đẩy mở rộng khả năng tiếp cận thị trường dầu cọ khi đảm nhiệm chủ tịch hội đồng các nhà sản xuất toàn cầu vào năm 2027"
+  "12:30 Nguyên liệu công nghiệp 5322: Malaysia sẽ thúc đẩy mở rộng khả năng tiếp cận thị trường dầu cọ khi đảm nhiệm chủ tịch hội đồng các nhà sản xuất toàn cầu vào năm 2027",
+  "12:47 Năng lượng 5323: Thượng nghị sĩ Duckworth kêu gọi cắt ngân sách chiến dịch chống Iran sau vụ F-16 rơi gần eo biển Hormuz"
  ]
 }
