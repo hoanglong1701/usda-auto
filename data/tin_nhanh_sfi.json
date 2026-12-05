@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12658,
+  "SFI Thông tin FA": 12659,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1713
+  "SFI Thông tin Nông sản": 1714
  },
  "hash": [
   "42fcba482763",
@@ -994,11 +994,11 @@
   "29724ca83521",
   "037cdb3396b0",
   "be0f81646833",
-  "525bb57bad9e"
+  "525bb57bad9e",
+  "dd75b814d6bd"
  ],
- "luot": "2026-12-05 18:00",
+ "luot": "2026-12-05 18:05",
  "bai": [
-  "11:41 Vĩ mô 5088: Dự báo tăng trưởng GDP thực tế năm tài khóa 2027 ở mức 7,5% (trước đó là 6,9%)",
   "11:43 Vĩ mô 5089: Lạm phát lương thực tăng trên diện rộng",
   "11:43 Vĩ mô 5090: Dự báo tăng trưởng GDP thực tế quý I và quý II lần lượt đạt 7,2% và 7,3%",
   "11:43 Vĩ mô 5091: Lạm phát tăng do giá lương thực, lạm phát lõi cũng tăng",
@@ -1197,6 +1197,7 @@
   "15:52 Năng lượng 5333: Kaabi (Bộ trưởng Năng lượng Qatar): Nhà máy khí-lỏng Pearl GTL của Qatar sẽ hoạt động trở lại trong vài tuần tới sau khi hoàn tất sửa chữa hư hại do tấn công…",
   "15:57 Năng lượng 5334: Kaabi (Bộ trưởng Năng lượng Qatar): Việc đóng cửa eo biển Hormuz đã khiến Qatar thiệt hại hàng tỷ USD và ảnh hưởng nghiêm trọng đến doanh thu",
   "16:40 Năng lượng 5336: Hãng tin bán chính thức của Iran rút lại thông tin cho rằng Iran bắn hạ F-16 của Mỹ",
-  "16:54 Năng lượng 5338: Theo UKMTO, một tàu chở dầu đang neo đậu đã bị một vật thể không xác định trúng phải, theo các quan chức quân sự"
+  "16:54 Năng lượng 5338: Theo UKMTO, một tàu chở dầu đang neo đậu đã bị một vật thể không xác định trúng phải, theo các quan chức quân sự",
+  "18:03 Nguyên liệu công nghiệp 5339: Malaysia sẽ mở rộng thị trường dầu cọ toàn cầu và bảo vệ nông hộ nhỏ trong năm tới"
  ]
 }
