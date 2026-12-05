@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12699,
+  "SFI Thông tin FA": 12700,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1715
  },
@@ -999,11 +999,11 @@
   "990587b192a1",
   "f1e0be220c4e",
   "a7517c7eb169",
-  "82c4d7561c49"
+  "82c4d7561c49",
+  "be5ce5de19a7"
  ],
- "luot": "2026-12-06 01:40",
+ "luot": "2026-12-06 01:43",
  "bai": [
-  "11:45 Nguyên liệu công nghiệp 5093: Giá dầu cọ Malaysia có thể giảm trong tuần do dầu thực vật cạnh tranh suy yếu",
   "11:45 Vĩ mô 5111: Dự báo lạm phát CPI năm tài khóa được điều chỉnh lên 5,3% từ mức 5,2% trước đó",
   "11:47 Năng lượng 5113: Giá dầu thô hạ nhiệt, Ấn Độ – Mỹ hoàn tất thỏa thuận thương mại, hỗ trợ cán cân vãng lai",
   "11:47 Năng lượng 5114: Giá dầu thô toàn cầu hạ nhiệt, Ấn Độ – Mỹ hoàn tất thỏa thuận thương mại tích cực cho CAD",
@@ -1202,6 +1202,7 @@
   "20:49 Nông sản 5343: Giá gạo châu Á ngày 05/12/2026 duy trì ở mức cao do nguồn cung thắt chặt",
   "20:58 Năng lượng 5344: Iran cho rằng bất ổn ở eo biển Hormuz là hệ quả trực tiếp của xâm lược quân sự Mỹ–Israel",
   "21:10 Năng lượng 5345: Liên minh do Saudi dẫn đầu kêu gọi dân thường sơ tán khỏi trạm trung tâm Al-Sabaha của công ty dầu khí Yemen tại Sanaa vì an toàn",
-  "22:19 Năng lượng 5346: Truyền thông Houthi cáo buộc Saudi Arabia tấn công công ty dầu khí tại Sanaa"
+  "22:19 Năng lượng 5346: Truyền thông Houthi cáo buộc Saudi Arabia tấn công công ty dầu khí tại Sanaa",
+  "01:42 Năng lượng 5347: Lực lượng Vệ binh Cách mạng Iran cho biết năm tàu chở dầu không được phép đã phát nổ"
  ]
 }
