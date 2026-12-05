@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12709,
+  "SFI Thông tin FA": 12710,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1716
+  "SFI Thông tin Nông sản": 1717
  },
  "hash": [
   "42fcba482763",
@@ -1005,11 +1005,11 @@
   "9a0d67f4cd4b",
   "176279cfb1e8",
   "02965843608e",
-  "a26744eec185"
+  "a26744eec185",
+  "66641b5b8d40"
  ],
- "luot": "2026-12-06 06:35",
+ "luot": "2026-12-06 06:40",
  "bai": [
-  "12:11 Năng lượng 5123: CEO Công ty Hóa dầu Quốc gia Iran cho biết: Hoàn thiện chuỗi giá trị và đảm bảo nguồn cung nguyên liệu ổn định là hai ưu tiên chiến lược của ngành hóa dầu",
   "12:18 Kim loại 5124: Giá bạc giao ngay giảm 4% xuống 44,08 USD/ounce, giá vàng giao ngay giảm hơn 1,5%, giảm hơn 60 USD trong phiên",
   "12:31 Kim loại 5125: Hợp đồng lithium carbonate giao dịch sôi động nhất của Trung Quốc giảm 4% trong phiên xuống 85.320 nhân dân tệ/tấn",
   "12:32 Kim loại 5126: Giá vàng giao ngay giảm 2% trong phiên, xuống dưới 3.660 USD/ounce, hiện ở mức 3.658,26 USD/ounce",
@@ -1208,6 +1208,7 @@
   "02:16 Năng lượng 5349: Guterres (Tổng Thư ký LHQ): Xung đột Iran-Mỹ có thể được giải quyết nếu Iran mở cửa lại eo biển Hormuz và Mỹ chấp nhận quyền làm giàu uranium của Iran",
   "02:30 Năng lượng 5350: Bộ trưởng Dầu mỏ Iran (quyền) cho biết iran đã cắt giảm tiêu thụ xăng 9%-10%, và mất cân đối cung cầu xăng sẽ được giải quyết trong thời gian tới",
   "03:14 Năng lượng 5351: Tồn trữ khí đốt Đức giảm xuống dưới 50%, thấp hơn đáng kể so với cùng kỳ năm trước",
-  "04:04 Vĩ mô 5352: Hegseth (Bộ trưởng Quốc phòng Mỹ): Thúc giục Quốc hội thông qua ngân sách quốc phòng 1,5 nghìn tỷ USD mà Tổng thống Trump đề xuất, đồng thời cho rằng sức mạnh…"
+  "04:04 Vĩ mô 5352: Hegseth (Bộ trưởng Quốc phòng Mỹ): Thúc giục Quốc hội thông qua ngân sách quốc phòng 1,5 nghìn tỷ USD mà Tổng thống Trump đề xuất, đồng thời cho rằng sức mạnh…",
+  "06:38 Nguyên liệu công nghiệp 5354: Giá dầu cọ giảm trong tuần do nhu cầu yếu"
  ]
 }
