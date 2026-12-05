@@ -86,8 +86,8 @@
  },
  "gia_vn": {
   "ok": true,
-  "at": "2026-12-04T17:49:06Z",
-  "msg": "da ghi trang 178: vang SJC (theo Phú Quý) 130000000/135500000, bac 1528000/1575000, ty gia 26075; CANH BAO: SJC loi, dung gia SJC theo Phu Quy; CANH BAO nguon loi: SJC, SJC lich su"
+  "at": "2026-12-05T11:39:44Z",
+  "msg": "da ghi trang 178: vang SJC (theo Phú Quý) 132500000/138000000, bac 1579000/1628000, ty gia 26075; CANH BAO: SJC loi, dung gia SJC theo Phu Quy; CANH BAO nguon loi: SJC, SJC lich su"
  },
  "sua_trang_gia": {
   "ok": true,
@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-05T11:11:17Z",
-  "msg": "44 trang, lan 1 tb 1101 ms, lan 2 tb 1034 ms, 44/44 trang co cache"
+  "at": "2026-12-05T11:40:23Z",
+  "msg": "44 trang, lan 1 tb 1453 ms, lan 2 tb 1304 ms, 44/44 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -206,8 +206,8 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-05T11:11:07Z",
-  "msg": "khong thay doi"
+  "at": "2026-12-05T11:40:01Z",
+  "msg": "ghi tom tat trang 178"
  },
  "ico_ton_kho_thu": {
   "ok": true,
