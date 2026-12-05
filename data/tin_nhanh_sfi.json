@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12627,
+  "SFI Thông tin FA": 12628,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1707
+  "SFI Thông tin Nông sản": 1708
  },
  "hash": [
   "42fcba482763",
@@ -976,11 +976,11 @@
   "95b23bcf61e3",
   "1c2741b665af",
   "07df32321f92",
-  "b855c5238fb1"
+  "b855c5238fb1",
+  "a2f5d34674f6"
  ],
- "luot": "2026-12-05 10:20",
+ "luot": "2026-12-05 10:25",
  "bai": [
-  "08:22 Vĩ mô 5064: PBOC hút ròng 228 tỷ nhân dân tệ thông qua hoạt động thị trường mở; thoát ròng hàng tuần 1,071 tỷ nhân dân tệ",
   "08:37 Vĩ mô 5066: USD/JPY tăng trên 161, tăng 0,09% trong phiên",
   "09:33 Nông sản 5067: Lúa mì thắt chặt nguồn cung trước khi mùa đông khắc nghiệt ập đến",
   "09:35 Nguyên liệu công nghiệp 5069: Hóa chất Trung Quốc giảm diện rộng trong phiên",
@@ -1179,6 +1179,7 @@
   "06:20 Nông sản 5308: Triển vọng đậu tương Brazil vẫn ổn định dù độ ẩm đất giảm",
   "07:01 Kim loại 5309: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 04/12/2026",
   "07:38 Nông sản 5310: Giá đậu tương Mỹ ngày 5/12/2026 nhu cầu mạnh nhưng rủi ro thuế quan",
-  "07:54 Năng lượng 5311: Trump: Mỹ sở hữu 65 tỷ thùng dầu của Venezuela sau khi kiểm soát nước này"
+  "07:54 Năng lượng 5311: Trump: Mỹ sở hữu 65 tỷ thùng dầu của Venezuela sau khi kiểm soát nước này",
+  "10:21 Nông sản 5313: Nhật Bản xác nhận ổ dịch cúm gia cầm đầu tiên của mùa tại Kyushu"
  ]
 }
