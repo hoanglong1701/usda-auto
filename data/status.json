@@ -66,8 +66,8 @@
  },
  "dinh_luong": {
   "ok": true,
-  "at": "2026-12-02T22:44:03Z",
-  "msg": "khong doi: them khong tuan moi; sua 0 diem; "
+  "at": "2026-12-05T09:03:38Z",
+  "msg": "da ghi trang 478 den tuan 2026-12-04: them 2026-12-04; sua 6 diem; "
  },
  "kl_nlcn": {
   "ok": true,
@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-05T08:57:20Z",
-  "msg": "44 trang, lan 1 tb 1264 ms, lan 2 tb 1125 ms, 44/44 trang co cache"
+  "at": "2026-12-05T09:04:19Z",
+  "msg": "44 trang, lan 1 tb 1478 ms, lan 2 tb 1187 ms, 44/44 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -206,7 +206,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-05T08:57:00Z",
+  "at": "2026-12-05T09:03:59Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
