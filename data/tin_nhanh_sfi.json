@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12701,
+  "SFI Thông tin FA": 12702,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1715
  },
@@ -1001,11 +1001,11 @@
   "a7517c7eb169",
   "82c4d7561c49",
   "be5ce5de19a7",
-  "92fce6d40be1"
+  "92fce6d40be1",
+  "9a0d67f4cd4b"
  ],
- "luot": "2026-12-06 02:15",
+ "luot": "2026-12-06 02:20",
  "bai": [
-  "11:47 Năng lượng 5113: Giá dầu thô hạ nhiệt, Ấn Độ – Mỹ hoàn tất thỏa thuận thương mại, hỗ trợ cán cân vãng lai",
   "11:47 Năng lượng 5114: Giá dầu thô toàn cầu hạ nhiệt, Ấn Độ – Mỹ hoàn tất thỏa thuận thương mại tích cực cho CAD",
   "11:56 Nông sản 5121: Hãng thông tấn Nga dẫn lời Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công một tàu chở hàng mang theo thiết bị quân sự ở Biển Đen",
   "12:01 Kim loại 5122: Giá vàng COMEX New York giảm 2% trong phiên xuống 3.695,30 USD/ounce",
@@ -1204,6 +1204,7 @@
   "21:10 Năng lượng 5345: Liên minh do Saudi dẫn đầu kêu gọi dân thường sơ tán khỏi trạm trung tâm Al-Sabaha của công ty dầu khí Yemen tại Sanaa vì an toàn",
   "22:19 Năng lượng 5346: Truyền thông Houthi cáo buộc Saudi Arabia tấn công công ty dầu khí tại Sanaa",
   "01:42 Năng lượng 5347: Lực lượng Vệ binh Cách mạng Iran cho biết năm tàu chở dầu không được phép đã phát nổ",
-  "01:50 Năng lượng 5348: Lực lượng Vệ binh Cách mạng Iran cho biết năm tàu chở dầu phát nổ trong khi thực hiện chuyển tải dầu trái phép qua các tuyến không được phép gần eo biển Hormuz"
+  "01:50 Năng lượng 5348: Lực lượng Vệ binh Cách mạng Iran cho biết năm tàu chở dầu phát nổ trong khi thực hiện chuyển tải dầu trái phép qua các tuyến không được phép gần eo biển Hormuz",
+  "02:16 Năng lượng 5349: Guterres (Tổng Thư ký LHQ): Xung đột Iran-Mỹ có thể được giải quyết nếu Iran mở cửa lại eo biển Hormuz và Mỹ chấp nhận quyền làm giàu uranium của Iran"
  ]
 }
