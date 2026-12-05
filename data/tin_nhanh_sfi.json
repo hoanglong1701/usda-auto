@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12648,
+  "SFI Thông tin FA": 12650,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1713
  },
@@ -990,11 +990,11 @@
   "903aba711489",
   "a84ff142ea73",
   "d4be7c135cb2",
-  "039e408b9b48"
+  "039e408b9b48",
+  "29724ca83521"
  ],
- "luot": "2026-12-05 15:50",
+ "luot": "2026-12-05 15:55",
  "bai": [
-  "11:06 Kim loại 5083: Citigroup trung lập với kim loại cơ bản đến hết năm; giá đồng, nhôm giảm sau đợt bán tháo cổ phiếu công nghệ",
   "11:36 Kim loại 5084: Giá vàng giao ngay giảm 50 USD trong phiên xuống 3.683,35 USD/ounce, giảm 1,34%",
   "11:36 Vĩ mô 5085: Ipc: Tăng trưởng trong nước và động lực lạm phát đã thay đổi phần nào kể từ chính sách trước",
   "11:36 Vĩ mô 5086: Lạm phát tiêu đề dự kiến sẽ duy trì trên hoặc gần mức 6% trong ba quý tới",
@@ -1193,6 +1193,7 @@
   "14:34 Nguyên liệu công nghiệp 5329: Giá đường giảm 9,7% khi chỉ số giá lương thực toàn cầu giảm tháng thứ hai liên tiếp",
   "15:08 Năng lượng 5330: Saudi Aramco hạ giá dầu Arab Light tháng 1 sang châu Á xuống mức thấp nhất nhiều thập kỷ",
   "15:37 Vĩ mô 5331: Phó Thống đốc Ngân hàng Trung ương Trung Quốc cho biết: Trung Quốc sẽ tiếp tục thúc đẩy nhu cầu nội địa hiệu quả trong Kế hoạch 5 năm lần thứ 15",
-  "15:45 Năng lượng 5332: Lệnh ngừng bắn cục bộ lần thứ chín quanh Nhà máy điện hạt nhân Zaporizhzhia có hiệu lực"
+  "15:45 Năng lượng 5332: Lệnh ngừng bắn cục bộ lần thứ chín quanh Nhà máy điện hạt nhân Zaporizhzhia có hiệu lực",
+  "15:52 Năng lượng 5333: Kaabi (Bộ trưởng Năng lượng Qatar): Nhà máy khí-lỏng Pearl GTL của Qatar sẽ hoạt động trở lại trong vài tuần tới sau khi hoàn tất sửa chữa hư hại do tấn công…"
  ]
 }
