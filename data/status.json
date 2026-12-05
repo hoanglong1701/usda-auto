@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-05T03:52:04Z",
-  "msg": "44 trang, lan 1 tb 1594 ms, lan 2 tb 1480 ms, 44/44 trang co cache"
+  "at": "2026-12-05T04:39:12Z",
+  "msg": "44 trang, lan 1 tb 1090 ms, lan 2 tb 1066 ms, 44/44 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -156,8 +156,8 @@
  },
  "gia_fob": {
   "ok": true,
-  "at": "2026-12-04T11:38:15Z",
-  "msg": "FOB lua mi 2026-11 (6 nuoc), ngo 2026-11-05 (4 nuoc), GrainsPrices 0 dong, CommodityScope 11/11; ky han: ngo contango, dau phẳng, kho backwardation, dd contango, mi contango, mic contango; GrainsPrices: 404 Client Error: Not Found for url: https://grainsprices.com/markets/fob"
+  "at": "2026-12-05T04:38:35Z",
+  "msg": "FOB lua mi 2026-11 (6 nuoc), ngo 2026-11-05 (4 nuoc), GrainsPrices 22 dong, CommodityScope 11/11; ky han: ngo contango, dau phẳng, kho backwardation, dd contango, mi contango, mic contango"
  },
  "imf_no_cong_thu": {
   "ok": true,
@@ -206,8 +206,8 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-05T03:51:32Z",
-  "msg": "ghi tom tat trang 1519, 1526"
+  "at": "2026-12-05T04:38:55Z",
+  "msg": "ghi tom tat trang 1791"
  },
  "ico_ton_kho_thu": {
   "ok": true,
