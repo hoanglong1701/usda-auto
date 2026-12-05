@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12654,
+  "SFI Thông tin FA": 12655,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1713
  },
@@ -992,11 +992,11 @@
   "d4be7c135cb2",
   "039e408b9b48",
   "29724ca83521",
-  "037cdb3396b0"
+  "037cdb3396b0",
+  "be0f81646833"
  ],
- "luot": "2026-12-05 16:35",
+ "luot": "2026-12-05 16:40",
  "bai": [
-  "11:36 Vĩ mô 5085: Ipc: Tăng trưởng trong nước và động lực lạm phát đã thay đổi phần nào kể từ chính sách trước",
   "11:36 Vĩ mô 5086: Lạm phát tiêu đề dự kiến sẽ duy trì trên hoặc gần mức 6% trong ba quý tới",
   "11:41 Vĩ mô 5088: Dự báo tăng trưởng GDP thực tế năm tài khóa 2027 ở mức 7,5% (trước đó là 6,9%)",
   "11:43 Vĩ mô 5089: Lạm phát lương thực tăng trên diện rộng",
@@ -1195,6 +1195,7 @@
   "15:37 Vĩ mô 5331: Phó Thống đốc Ngân hàng Trung ương Trung Quốc cho biết: Trung Quốc sẽ tiếp tục thúc đẩy nhu cầu nội địa hiệu quả trong Kế hoạch 5 năm lần thứ 15",
   "15:45 Năng lượng 5332: Lệnh ngừng bắn cục bộ lần thứ chín quanh Nhà máy điện hạt nhân Zaporizhzhia có hiệu lực",
   "15:52 Năng lượng 5333: Kaabi (Bộ trưởng Năng lượng Qatar): Nhà máy khí-lỏng Pearl GTL của Qatar sẽ hoạt động trở lại trong vài tuần tới sau khi hoàn tất sửa chữa hư hại do tấn công…",
-  "15:57 Năng lượng 5334: Kaabi (Bộ trưởng Năng lượng Qatar): Việc đóng cửa eo biển Hormuz đã khiến Qatar thiệt hại hàng tỷ USD và ảnh hưởng nghiêm trọng đến doanh thu"
+  "15:57 Năng lượng 5334: Kaabi (Bộ trưởng Năng lượng Qatar): Việc đóng cửa eo biển Hormuz đã khiến Qatar thiệt hại hàng tỷ USD và ảnh hưởng nghiêm trọng đến doanh thu",
+  "16:40 Năng lượng 5336: Hãng tin bán chính thức của Iran rút lại thông tin cho rằng Iran bắn hạ F-16 của Mỹ"
  ]
 }
