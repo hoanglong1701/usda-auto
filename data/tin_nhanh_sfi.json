@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12640,
+  "SFI Thông tin FA": 12642,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1711
+  "SFI Thông tin Nông sản": 1713
  },
  "hash": [
   "42fcba482763",
@@ -985,12 +985,12 @@
   "67a06c9967c8",
   "4cfc0e8f2865",
   "9be7b3dc7e2e",
-  "a26c912f0739"
+  "a26c912f0739",
+  "1ef66426cbcb",
+  "903aba711489"
  ],
- "luot": "2026-12-05 14:30",
+ "luot": "2026-12-05 14:35",
  "bai": [
-  "10:16 Năng lượng 5075: Hợp đồng dầu nhiên liệu có khối lượng giao dịch lớn nhất giảm 4% trong phiên xuống 3.873 nhân dân tệ/tấn",
-  "10:21 Kim loại 5076: Giá vàng giao ngay giảm xuống dưới 3.690 USD/ounce, giảm 1,16% trong phiên",
   "10:21 Kim loại 5077: Hợp đồng thiếc giao dịch sôi động nhất trên Sở Giao dịch Thượng Hải giảm 4% trong phiên trong ngày xuống 313.010 nhân dân tệ/tấn",
   "10:30 Kim loại 5078: Phiên sáng các hợp đồng tương lai hàng hóa Trung Quốc đa số giảm",
   "11:02 Kim loại 5082: Giá thiếc LME giảm 4% trong phiên xuống 40.600 USD/tấn",
@@ -1188,6 +1188,8 @@
   "13:46 Nguyên liệu công nghiệp 5324: Giá lương thực toàn cầu giảm tháng thứ hai liên tiếp khi giá đường giảm gần 10%",
   "13:59 Nông sản 5325: Nga cho biết đã tấn công một tàu chở vật tư quân sự cho Ukraine ở Biển Đen",
   "14:02 Năng lượng 5326: Theo Iran, F-16 Mỹ rơi gần Hormuz do bị tên lửa từ máy bay Mỹ khác bắn trúng",
-  "14:25 Năng lượng 5327: Theo nguồn tin, Saudi Arabia đặt giá bán chính thức (OSP) dầu Arab Light tháng 1 sang châu Á thấp hơn 8 USD/thùng so với mức trung bình Oman/Dubai"
+  "14:25 Năng lượng 5327: Theo nguồn tin, Saudi Arabia đặt giá bán chính thức (OSP) dầu Arab Light tháng 1 sang châu Á thấp hơn 8 USD/thùng so với mức trung bình Oman/Dubai",
+  "14:34 Nông sản 5328: Giá đậu tương chịu áp lực từ giá khô đậu tương yếu, dù nhu cầu Trung Quốc mạnh",
+  "14:34 Nguyên liệu công nghiệp 5329: Giá đường giảm 9,7% khi chỉ số giá lương thực toàn cầu giảm tháng thứ hai liên tiếp"
  ]
 }
