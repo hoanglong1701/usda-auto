@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12619,
+  "SFI Thông tin FA": 12620,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1707
  },
@@ -975,11 +975,11 @@
   "82e623cc0f10",
   "95b23bcf61e3",
   "1c2741b665af",
-  "07df32321f92"
+  "07df32321f92",
+  "b855c5238fb1"
  ],
- "luot": "2026-12-05 07:50",
+ "luot": "2026-12-05 07:55",
  "bai": [
-  "08:19 Vĩ mô 5063: PBOC cho biết tỷ giá trung điểm đồng nhân dân tệ được đặt ở mức mạnh nhất kể từ tháng 7/2022",
   "08:22 Vĩ mô 5064: PBOC hút ròng 228 tỷ nhân dân tệ thông qua hoạt động thị trường mở; thoát ròng hàng tuần 1,071 tỷ nhân dân tệ",
   "08:37 Vĩ mô 5066: USD/JPY tăng trên 161, tăng 0,09% trong phiên",
   "09:33 Nông sản 5067: Lúa mì thắt chặt nguồn cung trước khi mùa đông khắc nghiệt ập đến",
@@ -1178,6 +1178,7 @@
   "06:03 Nông sản 5307: Thời tiết nông nghiệp: Mưa lớn làm chậm tiến độ thu hoạch khi tình trạng hạn hán ở miền Tây giảm bớt",
   "06:20 Nông sản 5308: Triển vọng đậu tương Brazil vẫn ổn định dù độ ẩm đất giảm",
   "07:01 Kim loại 5309: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 04/12/2026",
-  "07:38 Nông sản 5310: Giá đậu tương Mỹ ngày 5/12/2026 nhu cầu mạnh nhưng rủi ro thuế quan"
+  "07:38 Nông sản 5310: Giá đậu tương Mỹ ngày 5/12/2026 nhu cầu mạnh nhưng rủi ro thuế quan",
+  "07:54 Năng lượng 5311: Trump: Mỹ sở hữu 65 tỷ thùng dầu của Venezuela sau khi kiểm soát nước này"
  ]
 }
