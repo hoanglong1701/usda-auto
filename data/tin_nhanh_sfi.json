@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12642,
+  "SFI Thông tin FA": 12643,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1713
  },
@@ -987,11 +987,11 @@
   "9be7b3dc7e2e",
   "a26c912f0739",
   "1ef66426cbcb",
-  "903aba711489"
+  "903aba711489",
+  "a84ff142ea73"
  ],
- "luot": "2026-12-05 15:05",
+ "luot": "2026-12-05 15:10",
  "bai": [
-  "10:21 Kim loại 5077: Hợp đồng thiếc giao dịch sôi động nhất trên Sở Giao dịch Thượng Hải giảm 4% trong phiên trong ngày xuống 313.010 nhân dân tệ/tấn",
   "10:30 Kim loại 5078: Phiên sáng các hợp đồng tương lai hàng hóa Trung Quốc đa số giảm",
   "11:02 Kim loại 5082: Giá thiếc LME giảm 4% trong phiên xuống 40.600 USD/tấn",
   "11:06 Kim loại 5083: Citigroup trung lập với kim loại cơ bản đến hết năm; giá đồng, nhôm giảm sau đợt bán tháo cổ phiếu công nghệ",
@@ -1190,6 +1190,7 @@
   "14:02 Năng lượng 5326: Theo Iran, F-16 Mỹ rơi gần Hormuz do bị tên lửa từ máy bay Mỹ khác bắn trúng",
   "14:25 Năng lượng 5327: Theo nguồn tin, Saudi Arabia đặt giá bán chính thức (OSP) dầu Arab Light tháng 1 sang châu Á thấp hơn 8 USD/thùng so với mức trung bình Oman/Dubai",
   "14:34 Nông sản 5328: Giá đậu tương chịu áp lực từ giá khô đậu tương yếu, dù nhu cầu Trung Quốc mạnh",
-  "14:34 Nguyên liệu công nghiệp 5329: Giá đường giảm 9,7% khi chỉ số giá lương thực toàn cầu giảm tháng thứ hai liên tiếp"
+  "14:34 Nguyên liệu công nghiệp 5329: Giá đường giảm 9,7% khi chỉ số giá lương thực toàn cầu giảm tháng thứ hai liên tiếp",
+  "15:08 Năng lượng 5330: Saudi Aramco hạ giá dầu Arab Light tháng 1 sang châu Á xuống mức thấp nhất nhiều thập kỷ"
  ]
 }
