@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12700,
+  "SFI Thông tin FA": 12701,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1715
  },
@@ -1000,11 +1000,11 @@
   "f1e0be220c4e",
   "a7517c7eb169",
   "82c4d7561c49",
-  "be5ce5de19a7"
+  "be5ce5de19a7",
+  "92fce6d40be1"
  ],
- "luot": "2026-12-06 01:50",
+ "luot": "2026-12-06 01:55",
  "bai": [
-  "11:45 Vĩ mô 5111: Dự báo lạm phát CPI năm tài khóa được điều chỉnh lên 5,3% từ mức 5,2% trước đó",
   "11:47 Năng lượng 5113: Giá dầu thô hạ nhiệt, Ấn Độ – Mỹ hoàn tất thỏa thuận thương mại, hỗ trợ cán cân vãng lai",
   "11:47 Năng lượng 5114: Giá dầu thô toàn cầu hạ nhiệt, Ấn Độ – Mỹ hoàn tất thỏa thuận thương mại tích cực cho CAD",
   "11:56 Nông sản 5121: Hãng thông tấn Nga dẫn lời Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công một tàu chở hàng mang theo thiết bị quân sự ở Biển Đen",
@@ -1203,6 +1203,7 @@
   "20:58 Năng lượng 5344: Iran cho rằng bất ổn ở eo biển Hormuz là hệ quả trực tiếp của xâm lược quân sự Mỹ–Israel",
   "21:10 Năng lượng 5345: Liên minh do Saudi dẫn đầu kêu gọi dân thường sơ tán khỏi trạm trung tâm Al-Sabaha của công ty dầu khí Yemen tại Sanaa vì an toàn",
   "22:19 Năng lượng 5346: Truyền thông Houthi cáo buộc Saudi Arabia tấn công công ty dầu khí tại Sanaa",
-  "01:42 Năng lượng 5347: Lực lượng Vệ binh Cách mạng Iran cho biết năm tàu chở dầu không được phép đã phát nổ"
+  "01:42 Năng lượng 5347: Lực lượng Vệ binh Cách mạng Iran cho biết năm tàu chở dầu không được phép đã phát nổ",
+  "01:50 Năng lượng 5348: Lực lượng Vệ binh Cách mạng Iran cho biết năm tàu chở dầu phát nổ trong khi thực hiện chuyển tải dầu trái phép qua các tuyến không được phép gần eo biển Hormuz"
  ]
 }
