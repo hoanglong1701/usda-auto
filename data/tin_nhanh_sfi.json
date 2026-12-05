@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12643,
+  "SFI Thông tin FA": 12645,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1713
  },
@@ -988,11 +988,11 @@
   "a26c912f0739",
   "1ef66426cbcb",
   "903aba711489",
-  "a84ff142ea73"
+  "a84ff142ea73",
+  "d4be7c135cb2"
  ],
- "luot": "2026-12-05 15:35",
+ "luot": "2026-12-05 15:40",
  "bai": [
-  "10:30 Kim loại 5078: Phiên sáng các hợp đồng tương lai hàng hóa Trung Quốc đa số giảm",
   "11:02 Kim loại 5082: Giá thiếc LME giảm 4% trong phiên xuống 40.600 USD/tấn",
   "11:06 Kim loại 5083: Citigroup trung lập với kim loại cơ bản đến hết năm; giá đồng, nhôm giảm sau đợt bán tháo cổ phiếu công nghệ",
   "11:36 Kim loại 5084: Giá vàng giao ngay giảm 50 USD trong phiên xuống 3.683,35 USD/ounce, giảm 1,34%",
@@ -1191,6 +1191,7 @@
   "14:25 Năng lượng 5327: Theo nguồn tin, Saudi Arabia đặt giá bán chính thức (OSP) dầu Arab Light tháng 1 sang châu Á thấp hơn 8 USD/thùng so với mức trung bình Oman/Dubai",
   "14:34 Nông sản 5328: Giá đậu tương chịu áp lực từ giá khô đậu tương yếu, dù nhu cầu Trung Quốc mạnh",
   "14:34 Nguyên liệu công nghiệp 5329: Giá đường giảm 9,7% khi chỉ số giá lương thực toàn cầu giảm tháng thứ hai liên tiếp",
-  "15:08 Năng lượng 5330: Saudi Aramco hạ giá dầu Arab Light tháng 1 sang châu Á xuống mức thấp nhất nhiều thập kỷ"
+  "15:08 Năng lượng 5330: Saudi Aramco hạ giá dầu Arab Light tháng 1 sang châu Á xuống mức thấp nhất nhiều thập kỷ",
+  "15:37 Vĩ mô 5331: Phó Thống đốc Ngân hàng Trung ương Trung Quốc cho biết: Trung Quốc sẽ tiếp tục thúc đẩy nhu cầu nội địa hiệu quả trong Kế hoạch 5 năm lần thứ 15"
  ]
 }
