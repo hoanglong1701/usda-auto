@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12758,
+  "SFI Thông tin FA": 12760,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1726
  },
@@ -1027,11 +1027,11 @@
   "307780658c4a",
   "5d61b4cc9e88",
   "caeb6b303b4c",
-  "91244493ddda"
+  "91244493ddda",
+  "a15c111c8790"
  ],
- "luot": "2026-12-06 20:50",
+ "luot": "2026-12-06 20:55",
  "bai": [
-  "14:20 Nông sản 5145: Thị trường phân bón chuyển biến khi giá nitơ giảm, còn chi phí phosphate vẫn gần mức cao kỷ lục",
   "14:23 Vĩ mô 5146: Thomas (SoFi): Dữ liệu việc làm tuần này ổn định",
   "14:30 Kim loại 5147: Giá vàng giao dịch T+D tại Sở Giao dịch Vàng Thượng Hải giảm 0,36% xuống 781,6 nhân dân tệ/gram khi đóng cửa phiên thứ Sáu",
   "14:47 Năng lượng 5148: Cố vấn quân sự Iran cho biết Trump không đủ can đảm thừa nhận thất bại, eo biển Hormuz sẽ đóng đến khi Iran đạt đủ bảy điều kiện",
@@ -1230,6 +1230,7 @@
   "16:56 Năng lượng 5372: Quân đội Iran cho biết một tàu chở dầu bốc cháy sau khi trúng mìn ở phía đông eo biển Hormuz",
   "18:00 Nguyên liệu công nghiệp 5374: Cơ quan Quản lý Đường (SRA) gia hạn chính sách gắn phân bổ hạn ngạch nhập khẩu đường với lượng mua trong nước",
   "18:26 Kim loại 5375: Một quả bom xe khủng được sử dụng trong vụ tấn công mỏ vàng ở Pakistan, bộ trưởng khu vực cho biết",
-  "18:34 Vĩ mô 5376: Margin mua tài chính mới đạt khoảng 190 tỷ nhân dân tệ kể từ 30/11"
+  "18:34 Vĩ mô 5376: Margin mua tài chính mới đạt khoảng 190 tỷ nhân dân tệ kể từ 30/11",
+  "20:51 Năng lượng 5378: Fox News: Không quân Mỹ đang điều tra vụ F-16 bị bắn rơi có thể do hỏa lực đồng minh"
  ]
 }
