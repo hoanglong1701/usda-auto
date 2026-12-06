@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12788,
+  "SFI Thông tin FA": 12790,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1727
  },
@@ -1037,11 +1037,11 @@
   "6ad142e6a736",
   "a3f30267219d",
   "5065cd237cba",
-  "cd0c746f28b0"
+  "cd0c746f28b0",
+  "6448fff03997"
  ],
- "luot": "2026-12-07 02:50",
+ "luot": "2026-12-07 02:55",
  "bai": [
-  "15:20 Nông sản 5157: Giá gạo FOB Ấn Độ, 04/12/2026 0,39 EUR/kg FOB",
   "15:26 Nông sản 5158: Giá ngô châu Âu, 4/12/2026 0,15 EUR/kg FCA",
   "15:26 Nguyên liệu công nghiệp 5159: Củ cải đường và đường tinh luyện EU, 4/12/2026: 0,58 EUR/kg FCA",
   "15:28 Kim loại 5160: Ngân hàng trung ương Ấn Độ nhận thấy không có rủi ro hệ thống trong các khoản vay vàng, kêu gọi hạn chế đấu giá",
@@ -1240,6 +1240,7 @@
   "00:44 Năng lượng 5384: PDVSA, công ty dầu khí nhà nước Venezuela, đã khởi động lại đơn vị chưng cất tại nhà máy lọc dầu Amuay sau khi tạm dừng ngắn do hỏa hoạn, theo nguồn tin và tài…",
   "01:48 Năng lượng 5385: Quân đội Iran cho biết một tàu chở dầu vi phạm quy định bốc cháy sau khi trúng mìn biển",
   "02:05 Năng lượng 5386: Ngoại trưởng Iran Araqchi, thông qua phiên dịch, trả lời phỏng vấn đài Al Araby của Qatar: Washington là bên phải hành động để mở lại eo biển Hormuz",
-  "02:27 Năng lượng 5387: Araghchi: Iran đã đưa ra đề xuất hợp lý, đang chờ phản hồi từ Mỹ"
+  "02:27 Năng lượng 5387: Araghchi: Iran đã đưa ra đề xuất hợp lý, đang chờ phản hồi từ Mỹ",
+  "02:54 Năng lượng 5388: Quân đội Mỹ vô hiệu hóa một tàu chở dầu thương mại ở vịnh Oman"
  ]
 }
