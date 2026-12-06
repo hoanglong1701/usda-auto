@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12802,
+  "SFI Thông tin FA": 12803,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1728
  },
@@ -1042,11 +1042,11 @@
   "76b0aa91fe06",
   "ecded1ec0050",
   "5ab5e468289b",
-  "19492091df24"
+  "19492091df24",
+  "417c69f78943"
  ],
- "luot": "2026-12-07 05:00",
+ "luot": "2026-12-07 05:05",
  "bai": [
-  "15:32 Nông sản 5162: Giá ngô Ukraine, 04/12/2026 0,15 EUR/kg FCA",
   "15:38 Nông sản 5163: Ấn Độ mở rộng năng lực sản xuất urê có thể hạ chi phí đạm toàn cầu",
   "15:45 Năng lượng 5164: Bộ trưởng Ngoại giao Pháp cho biết các đồng minh sẽ thảo luận về việc nhắm vào nguồn cung nhiên liệu cho Nga",
   "15:59 Năng lượng 5165: IRGC: Ba tàu chở dầu trúng mìn ở eo biển Hormuz, bốc cháy; hai tàu khác quay đầu",
@@ -1245,6 +1245,7 @@
   "02:55 Năng lượng 5389: Quân đội Mỹ vô hiệu hóa tàu chở dầu Angola Fogas bằng vũ khí chính xác",
   "03:05 Nông sản 5390: Thủ tướng chỉ đạo chính quyền liên bang và các tỉnh đảm bảo ổn định giá lúa mì và bột mì",
   "03:35 Năng lượng 5391: Mỹ xác nhận phi công F-16 phải nhảy dù sau sự cố bắn nhầm do đồng đội",
-  "04:42 Năng lượng 5392: Lực lượng Mỹ cứu phi công F-16 ngoài khơi Oman sau sự cố bắn nhầm gần eo biển Hormuz"
+  "04:42 Năng lượng 5392: Lực lượng Mỹ cứu phi công F-16 ngoài khơi Oman sau sự cố bắn nhầm gần eo biển Hormuz",
+  "05:02 Vĩ mô 5393: CME FedWatch cho thấy xác suất Fed tăng lãi suất 25 điểm cơ bản trong tháng 12 là 96,6%, so với 3,4% cho khả năng tăng 50 điểm cơ bản"
  ]
 }
