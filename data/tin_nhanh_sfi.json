@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12768,
+  "SFI Thông tin FA": 12769,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1726
+  "SFI Thông tin Nông sản": 1727
  },
  "hash": [
   "42fcba482763",
@@ -1031,11 +1031,11 @@
   "a15c111c8790",
   "0dc572210aa9",
   "92137af3dc81",
-  "f9b1fdb2630e"
+  "f9b1fdb2630e",
+  "97da8a6aae64"
  ],
- "luot": "2026-12-06 23:15",
+ "luot": "2026-12-06 23:20",
  "bai": [
-  "14:57 Nguyên liệu công nghiệp 5149: Theo Sở Giao dịch Thượng Hải (SHFE), tồn kho đồng giảm 5.474 tấn, nhôm giảm 25.793 tấn, kẽm giảm 7.668 tấn, chì giảm 665 tấn và niken giảm 1.071 tấn trong tuần…",
   "14:58 Năng lượng 5150: Giá khí tự nhiên giao kỳ hạn tháng gần nhất trên thị trường bán buôn Hà Lan giảm 5% xuống 77,335 euro/megawatt-giờ",
   "15:02 Nông sản 5151: Giá lúa mì Ukraine, 04/12/2026 0,14 EUR/kg FCA",
   "15:09 Vĩ mô 5154: Lợi suất trái phiếu Anh giảm lợi suất kỳ hạn 10 năm giảm 5 điểm cơ bản xuống 5,21%, trong khi giá trái phiếu tăng",
@@ -1234,6 +1234,7 @@
   "20:51 Năng lượng 5378: Fox News: Không quân Mỹ đang điều tra vụ F-16 bị bắn rơi có thể do hỏa lực đồng minh",
   "21:15 Vĩ mô 5379: Theo IMF, Ukraine sẽ nhận khoảng 1,6 tỷ USD sau khi được phê duyệt, nâng tổng giải ngân lên 3,9 tỷ USD",
   "21:51 Năng lượng 5380: Mỹ cảnh báo lãnh đạo đối lập Venezuela María Corina Machado không được thay đổi thỏa thuận dầu mỏ Mỹ–Venezuela",
-  "22:18 Vĩ mô 5381: Trump: Lãi suất Mỹ quá cao do Fed, kêu gọi cắt giảm sâu"
+  "22:18 Vĩ mô 5381: Trump: Lãi suất Mỹ quá cao do Fed, kêu gọi cắt giảm sâu",
+  "23:18 Nông sản 5382: Dar: Các tỉnh cần chuyển mức giá bán lúa mì thấp hơn xuống người tiêu dùng"
  ]
 }
