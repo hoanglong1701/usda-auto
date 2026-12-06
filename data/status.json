@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-06T10:53:25Z",
-  "msg": "44 trang, lan 1 tb 1074 ms, lan 2 tb 1149 ms, 44/44 trang co cache"
+  "at": "2026-12-06T12:32:44Z",
+  "msg": "44 trang, lan 1 tb 1416 ms, lan 2 tb 1221 ms, 44/44 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -186,7 +186,7 @@
  },
  "gia_nhap_khau": {
   "ok": true,
-  "at": "2026-11-29T12:26:08Z",
+  "at": "2026-12-06T12:27:15Z",
   "msg": "da ghi gia nhap khau theo xuat xu: Đậu tương 2025 (Trung Quốc); Lúa mì 2025 (Ai Cập, Indonesia); Khô đậu tương 2025 (Trung Quốc); Dầu đậu tương 2025 (Ấn Độ, Trung Quốc); Gạo 2025 (Trung Quốc, Philippines)"
  },
  "cuoc_bien_thu": {
@@ -206,7 +206,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-06T10:53:13Z",
+  "at": "2026-12-06T12:32:32Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
