@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12791,
+  "SFI Thông tin FA": 12792,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1727
+  "SFI Thông tin Nông sản": 1728
  },
  "hash": [
   "42fcba482763",
@@ -1039,11 +1039,11 @@
   "5065cd237cba",
   "cd0c746f28b0",
   "6448fff03997",
-  "76b0aa91fe06"
+  "76b0aa91fe06",
+  "ecded1ec0050"
  ],
- "luot": "2026-12-07 03:00",
+ "luot": "2026-12-07 03:05",
  "bai": [
-  "15:26 Nguyên liệu công nghiệp 5159: Củ cải đường và đường tinh luyện EU, 4/12/2026: 0,58 EUR/kg FCA",
   "15:28 Kim loại 5160: Ngân hàng trung ương Ấn Độ nhận thấy không có rủi ro hệ thống trong các khoản vay vàng, kêu gọi hạn chế đấu giá",
   "15:30 Vĩ mô 5161: PMI xây dựng tháng 11 ở Đức: 42,6 | Dự báo: - ; Kỳ trước: 41,6",
   "15:32 Nông sản 5162: Giá ngô Ukraine, 04/12/2026 0,15 EUR/kg FCA",
@@ -1242,6 +1242,7 @@
   "02:05 Năng lượng 5386: Ngoại trưởng Iran Araqchi, thông qua phiên dịch, trả lời phỏng vấn đài Al Araby của Qatar: Washington là bên phải hành động để mở lại eo biển Hormuz",
   "02:27 Năng lượng 5387: Araghchi: Iran đã đưa ra đề xuất hợp lý, đang chờ phản hồi từ Mỹ",
   "02:54 Năng lượng 5388: Quân đội Mỹ vô hiệu hóa một tàu chở dầu thương mại ở vịnh Oman",
-  "02:55 Năng lượng 5389: Quân đội Mỹ vô hiệu hóa tàu chở dầu Angola Fogas bằng vũ khí chính xác"
+  "02:55 Năng lượng 5389: Quân đội Mỹ vô hiệu hóa tàu chở dầu Angola Fogas bằng vũ khí chính xác",
+  "03:05 Nông sản 5390: Thủ tướng chỉ đạo chính quyền liên bang và các tỉnh đảm bảo ổn định giá lúa mì và bột mì"
  ]
 }
