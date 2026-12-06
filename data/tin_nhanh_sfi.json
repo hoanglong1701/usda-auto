@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12764,
+  "SFI Thông tin FA": 12765,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1726
  },
@@ -1030,11 +1030,11 @@
   "91244493ddda",
   "a15c111c8790",
   "0dc572210aa9",
-  "92137af3dc81"
+  "92137af3dc81",
+  "f9b1fdb2630e"
  ],
- "luot": "2026-12-06 22:15",
+ "luot": "2026-12-06 22:20",
  "bai": [
-  "14:47 Năng lượng 5148: Cố vấn quân sự Iran cho biết Trump không đủ can đảm thừa nhận thất bại, eo biển Hormuz sẽ đóng đến khi Iran đạt đủ bảy điều kiện",
   "14:57 Nguyên liệu công nghiệp 5149: Theo Sở Giao dịch Thượng Hải (SHFE), tồn kho đồng giảm 5.474 tấn, nhôm giảm 25.793 tấn, kẽm giảm 7.668 tấn, chì giảm 665 tấn và niken giảm 1.071 tấn trong tuần…",
   "14:58 Năng lượng 5150: Giá khí tự nhiên giao kỳ hạn tháng gần nhất trên thị trường bán buôn Hà Lan giảm 5% xuống 77,335 euro/megawatt-giờ",
   "15:02 Nông sản 5151: Giá lúa mì Ukraine, 04/12/2026 0,14 EUR/kg FCA",
@@ -1233,6 +1233,7 @@
   "18:34 Vĩ mô 5376: Margin mua tài chính mới đạt khoảng 190 tỷ nhân dân tệ kể từ 30/11",
   "20:51 Năng lượng 5378: Fox News: Không quân Mỹ đang điều tra vụ F-16 bị bắn rơi có thể do hỏa lực đồng minh",
   "21:15 Vĩ mô 5379: Theo IMF, Ukraine sẽ nhận khoảng 1,6 tỷ USD sau khi được phê duyệt, nâng tổng giải ngân lên 3,9 tỷ USD",
-  "21:51 Năng lượng 5380: Mỹ cảnh báo lãnh đạo đối lập Venezuela María Corina Machado không được thay đổi thỏa thuận dầu mỏ Mỹ–Venezuela"
+  "21:51 Năng lượng 5380: Mỹ cảnh báo lãnh đạo đối lập Venezuela María Corina Machado không được thay đổi thỏa thuận dầu mỏ Mỹ–Venezuela",
+  "22:18 Vĩ mô 5381: Trump: Lãi suất Mỹ quá cao do Fed, kêu gọi cắt giảm sâu"
  ]
 }
