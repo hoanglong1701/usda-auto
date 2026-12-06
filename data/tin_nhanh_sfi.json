@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12718,
+  "SFI Thông tin FA": 12720,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1718
+  "SFI Thông tin Nông sản": 1719
  },
  "hash": [
   "42fcba482763",
@@ -1011,11 +1011,11 @@
   "4f770d5486f2",
   "fc646a9b3c7f",
   "e5306a8b00c7",
-  "27365ebfa55a"
+  "27365ebfa55a",
+  "f84bd428c598"
  ],
- "luot": "2026-12-06 10:50",
+ "luot": "2026-12-06 10:55",
  "bai": [
-  "13:15 Vĩ mô 5129: Giá dầu cọ tiêu điểm Trung Quốc, 04/12/2026 nhu cầu chịu áp lực",
   "13:21 Năng lượng 5130: Chủ tịch C.BANK ngành khai khoáng Iran cho biết thiếu thuốc nổ và nhiên liệu vẫn kéo dài, cần đảm bảo dự trữ",
   "13:32 Vĩ mô 5131: Xác suất lãi suất Fed: thị trường định giá khả năng điều chỉnh lãi suất trong các cuộc họp tới",
   "13:33 Vĩ mô 5132: Xác suất lãi suất của BoJ",
@@ -1214,6 +1214,7 @@
   "07:32 Nguyên liệu công nghiệp 5356: Giá cà phê hôm nay 06/12/2026 giá giảm trên cả hai sàn, thị trường theo dõi nguồn cung vụ mới",
   "08:40 Vĩ mô 5357: Huatai Securities dự báo Fed tăng lãi suất 25 điểm cơ bản tại cuộc họp FOMC tháng 12",
   "08:48 Kim loại 5358: Các vị thế mua đồng ròng giảm 80% khi quỹ thoát ra",
-  "10:26 Năng lượng 5359: ABC: Các dấu hiệu ban đầu cho thấy lực lượng Mỹ có thể đã bắn nhầm chiến đấu cơ F-16 của chính mình"
+  "10:26 Năng lượng 5359: ABC: Các dấu hiệu ban đầu cho thấy lực lượng Mỹ có thể đã bắn nhầm chiến đấu cơ F-16 của chính mình",
+  "10:54 Nông sản 5360: Giá đậu tương đạt 12,405 Rp/kg, các nhà sản xuất đậu phụ và Tempeh chuẩn bị đình công"
  ]
 }
