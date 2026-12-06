@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12726,
+  "SFI Thông tin FA": 12728,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1722
+  "SFI Thông tin Nông sản": 1723
  },
  "hash": [
   "42fcba482763",
@@ -1016,12 +1016,12 @@
   "ba03409a0735",
   "7bc36acc4d22",
   "5381316b4841",
-  "e9f1704f5504"
+  "e9f1704f5504",
+  "9c408b50e2f3",
+  "7e80c30f06e8"
  ],
- "luot": "2026-12-06 13:00",
+ "luot": "2026-12-06 13:05",
  "bai": [
-  "13:59 Vĩ mô 5134: Theo Ngân hàng cenbank của Nga, ngân hàng sẽ không chấp nhận mức lãi suất 5%-6% trong thời gian dài",
-  "14:00 Vĩ mô 5135: Theo Ngân hàng Trung ương Nga, nếu lạm phát tăng, chính sách tiền tệ sẽ cần được điều chỉnh tương ứng",
   "14:00 Vĩ mô 5136: Ngân hàng trung ương Kazakhstan nâng dự báo lạm phát năm 2027 lên 7% -9% từ 6,5% -8,5%",
   "14:01 Kim loại 5137: Phần lớn các hợp đồng giao dịch sôi động nhất trên thị trường tương lai nội địa Trung Quốc giảm vào giữa phiên",
   "14:03 Nguyên liệu công nghiệp 5138: Giá bông Ấn Độ, 4/12/2026 nhu cầu hạn chế đà tăng",
@@ -1219,6 +1219,8 @@
   "11:00 Năng lượng 5361: Singapore tìm kiếm thỏa thuận đảm bảo an ninh năng lượng",
   "11:12 Nông sản 5362: Chính phủ cảnh báo các nhà nhập khẩu đậu tương không được tích trữ khi giá vượt mức chuẩn",
   "12:36 Nông sản 5363: Các nhà sản xuất đậu phụ và tempeh đe dọa đình công, Chủ tịch Hạ viện kêu gọi chính phủ giải quyết tình trạng giá đậu tương tăng vọt",
-  "12:53 Nông sản 5364: Xuất khẩu ngũ cốc của Nga có thể đạt 40 triệu tấn chỉ trong kịch bản thuận lợi"
+  "12:53 Nông sản 5364: Xuất khẩu ngũ cốc của Nga có thể đạt 40 triệu tấn chỉ trong kịch bản thuận lợi",
+  "13:01 Nguyên liệu công nghiệp 5365: Ấn Độ cấm xuất khẩu đường có hiệu lực ngay lập tức đến tháng 9/2026",
+  "13:04 Vĩ mô 5366: Viện Nghiên cứu Kinh tế Đức dự báo thâm hụt ngân sách Đức năm 2027 vượt 200 tỷ euro"
  ]
 }
