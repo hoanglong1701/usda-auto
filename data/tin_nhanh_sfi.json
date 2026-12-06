@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12739,
+  "SFI Thông tin FA": 12740,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1723
  },
@@ -1020,11 +1020,11 @@
   "9c408b50e2f3",
   "7e80c30f06e8",
   "e1406e1699d6",
-  "27a78db9a1d8"
+  "27a78db9a1d8",
+  "df1497f1480e"
  ],
- "luot": "2026-12-06 15:15",
+ "luot": "2026-12-06 15:20",
  "bai": [
-  "14:03 Nguyên liệu công nghiệp 5138: Giá bông Ấn Độ, 4/12/2026 nhu cầu hạn chế đà tăng",
   "14:03 Nông sản 5139: Giá gạo Việt Nam FOB, 4/12/2026 0,34 EUR/kg FOB",
   "14:03 Kim loại 5140: Alekseeva (MissionSquare Investments): 【Tổ chức: Tác động của AI lên lạm phát đặt ra thách thức cho Fed】Yulia Alekseeva, Phó Chủ tịch điều hành mảng thu nhập…",
   "14:15 Năng lượng 5141: Cơ quan quản lý năng lượng Ofgem của Anh có kế hoạch xây dựng 16 dự án lưu trữ điện",
@@ -1223,6 +1223,7 @@
   "13:01 Nguyên liệu công nghiệp 5365: Ấn Độ cấm xuất khẩu đường có hiệu lực ngay lập tức đến tháng 9/2026",
   "13:04 Vĩ mô 5366: Viện Nghiên cứu Kinh tế Đức dự báo thâm hụt ngân sách Đức năm 2027 vượt 200 tỷ euro",
   "13:20 Vĩ mô 5367: BOJ được cho là sẽ nâng lãi suất chính sách lên 1,5% tại cuộc họp 17-18/12",
-  "14:24 Năng lượng 5368: Cao (Quyền Bộ trưởng Hải quân Mỹ): Hơn 4.000 tàu thương mại đã đi qua eo biển và 1,9 tỷ thùng dầu đã được vận chuyển, nhờ các hành động của Mỹ trong Chiến dịch…"
+  "14:24 Năng lượng 5368: Cao (Quyền Bộ trưởng Hải quân Mỹ): Hơn 4.000 tàu thương mại đã đi qua eo biển và 1,9 tỷ thùng dầu đã được vận chuyển, nhờ các hành động của Mỹ trong Chiến dịch…",
+  "15:18 Nông sản 5369: Giá gạo xuất khẩu của Việt Nam đã giảm gần 5%"
  ]
 }
