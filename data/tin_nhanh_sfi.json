@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12744,
+  "SFI Thông tin FA": 12745,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1725
  },
@@ -1023,11 +1023,11 @@
   "27a78db9a1d8",
   "df1497f1480e",
   "5c15d7e7ef7b",
-  "410f9690fb2a"
+  "410f9690fb2a",
+  "307780658c4a"
  ],
- "luot": "2026-12-06 16:55",
+ "luot": "2026-12-06 17:00",
  "bai": [
-  "14:15 Năng lượng 5141: Cơ quan quản lý năng lượng Ofgem của Anh có kế hoạch xây dựng 16 dự án lưu trữ điện",
   "14:16 Kim loại 5142: Vàng giảm từ đỉnh hai tuần do USD mạnh hơn cản trở đà tăng",
   "14:18 Năng lượng 5143: Theo Interfax, Nga có kế hoạch cấm các công ty không sản xuất khí dầu mỏ hóa lỏng (LPG) được xuất khẩu mặt hàng này",
   "14:20 Vĩ mô 5144: Barclays dự báo tăng trưởng GDP thực tế của Mỹ sẽ chậm lại từ 2,7% so với cùng kỳ trong quý IV/2026 xuống còn 2,0% năm 2027 và 1,8% năm 2028",
@@ -1226,6 +1226,7 @@
   "14:24 Năng lượng 5368: Cao (Quyền Bộ trưởng Hải quân Mỹ): Hơn 4.000 tàu thương mại đã đi qua eo biển và 1,9 tỷ thùng dầu đã được vận chuyển, nhờ các hành động của Mỹ trong Chiến dịch…",
   "15:18 Nông sản 5369: Giá gạo xuất khẩu của Việt Nam đã giảm gần 5%",
   "16:00 Nông sản 5370: Bapanas: Các nhà nhập khẩu không nên tích trữ đậu tương trong bối cảnh giá tăng",
-  "16:24 Nông sản 5371: Giá đậu tương Trung Quốc ngày 6/12/2026 0,82 EUR/kg FOB"
+  "16:24 Nông sản 5371: Giá đậu tương Trung Quốc ngày 6/12/2026 0,82 EUR/kg FOB",
+  "16:56 Năng lượng 5372: Quân đội Iran cho biết một tàu chở dầu bốc cháy sau khi trúng mìn ở phía đông eo biển Hormuz"
  ]
 }
