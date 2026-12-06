@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12721,
+  "SFI Thông tin FA": 12722,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1719
+  "SFI Thông tin Nông sản": 1720
  },
  "hash": [
   "42fcba482763",
@@ -1013,11 +1013,11 @@
   "e5306a8b00c7",
   "27365ebfa55a",
   "f84bd428c598",
-  "ba03409a0735"
+  "ba03409a0735",
+  "7bc36acc4d22"
  ],
- "luot": "2026-12-06 11:10",
+ "luot": "2026-12-06 11:15",
  "bai": [
-  "13:32 Vĩ mô 5131: Xác suất lãi suất Fed: thị trường định giá khả năng điều chỉnh lãi suất trong các cuộc họp tới",
   "13:33 Vĩ mô 5132: Xác suất lãi suất của BoJ",
   "13:38 Kim loại 5133: Phó Thống đốc Ngân hàng Dự trữ Ấn Độ (RBI) Swaminathan: Đấu giá tài sản thế chấp là vàng nên là phương án cuối cùng của các tổ chức cho vay",
   "13:59 Vĩ mô 5134: Theo Ngân hàng cenbank của Nga, ngân hàng sẽ không chấp nhận mức lãi suất 5%-6% trong thời gian dài",
@@ -1216,6 +1216,7 @@
   "08:48 Kim loại 5358: Các vị thế mua đồng ròng giảm 80% khi quỹ thoát ra",
   "10:26 Năng lượng 5359: ABC: Các dấu hiệu ban đầu cho thấy lực lượng Mỹ có thể đã bắn nhầm chiến đấu cơ F-16 của chính mình",
   "10:54 Nông sản 5360: Giá đậu tương đạt 12,405 Rp/kg, các nhà sản xuất đậu phụ và Tempeh chuẩn bị đình công",
-  "11:00 Năng lượng 5361: Singapore tìm kiếm thỏa thuận đảm bảo an ninh năng lượng"
+  "11:00 Năng lượng 5361: Singapore tìm kiếm thỏa thuận đảm bảo an ninh năng lượng",
+  "11:12 Nông sản 5362: Chính phủ cảnh báo các nhà nhập khẩu đậu tương không được tích trữ khi giá vượt mức chuẩn"
  ]
 }
