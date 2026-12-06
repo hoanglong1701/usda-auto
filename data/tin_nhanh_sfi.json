@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12713,
+  "SFI Thông tin FA": 12714,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1718
  },
@@ -1008,11 +1008,11 @@
   "a26744eec185",
   "66641b5b8d40",
   "f4b020c67967",
-  "4f770d5486f2"
+  "4f770d5486f2",
+  "fc646a9b3c7f"
  ],
- "luot": "2026-12-06 08:40",
+ "luot": "2026-12-06 08:45",
  "bai": [
-  "12:32 Kim loại 5126: Giá vàng giao ngay giảm 2% trong phiên, xuống dưới 3.660 USD/ounce, hiện ở mức 3.658,26 USD/ounce",
   "12:49 Kim loại 5127: Giá bạc COMEX New York giảm 6% trong phiên xuống 43,60 USD/ounce",
   "12:56 Kim loại 5128: Hợp đồng thiếc giao dịch sôi động nhất của Trung Quốc trên Sở Giao dịch Thượng Hải giảm 6% trong phiên xuống 306.430 nhân dân tệ/tấn",
   "13:15 Vĩ mô 5129: Giá dầu cọ tiêu điểm Trung Quốc, 04/12/2026 nhu cầu chịu áp lực",
@@ -1211,6 +1211,7 @@
   "04:04 Vĩ mô 5352: Hegseth (Bộ trưởng Quốc phòng Mỹ): Thúc giục Quốc hội thông qua ngân sách quốc phòng 1,5 nghìn tỷ USD mà Tổng thống Trump đề xuất, đồng thời cho rằng sức mạnh…",
   "06:38 Nguyên liệu công nghiệp 5354: Giá dầu cọ giảm trong tuần do nhu cầu yếu",
   "07:32 Nông sản 5355: Vụ ngô Mỹ đứng thứ hai về sản lượng kỷ lục",
-  "07:32 Nguyên liệu công nghiệp 5356: Giá cà phê hôm nay 06/12/2026 giá giảm trên cả hai sàn, thị trường theo dõi nguồn cung vụ mới"
+  "07:32 Nguyên liệu công nghiệp 5356: Giá cà phê hôm nay 06/12/2026 giá giảm trên cả hai sàn, thị trường theo dõi nguồn cung vụ mới",
+  "08:40 Vĩ mô 5357: Huatai Securities dự báo Fed tăng lãi suất 25 điểm cơ bản tại cuộc họp FOMC tháng 12"
  ]
 }
