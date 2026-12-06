@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12801,
+  "SFI Thông tin FA": 12802,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1728
  },
@@ -1041,11 +1041,11 @@
   "6448fff03997",
   "76b0aa91fe06",
   "ecded1ec0050",
-  "5ab5e468289b"
+  "5ab5e468289b",
+  "19492091df24"
  ],
- "luot": "2026-12-07 04:40",
+ "luot": "2026-12-07 04:45",
  "bai": [
-  "15:30 Vĩ mô 5161: PMI xây dựng tháng 11 ở Đức: 42,6 | Dự báo: - ; Kỳ trước: 41,6",
   "15:32 Nông sản 5162: Giá ngô Ukraine, 04/12/2026 0,15 EUR/kg FCA",
   "15:38 Nông sản 5163: Ấn Độ mở rộng năng lực sản xuất urê có thể hạ chi phí đạm toàn cầu",
   "15:45 Năng lượng 5164: Bộ trưởng Ngoại giao Pháp cho biết các đồng minh sẽ thảo luận về việc nhắm vào nguồn cung nhiên liệu cho Nga",
@@ -1244,6 +1244,7 @@
   "02:54 Năng lượng 5388: Quân đội Mỹ vô hiệu hóa một tàu chở dầu thương mại ở vịnh Oman",
   "02:55 Năng lượng 5389: Quân đội Mỹ vô hiệu hóa tàu chở dầu Angola Fogas bằng vũ khí chính xác",
   "03:05 Nông sản 5390: Thủ tướng chỉ đạo chính quyền liên bang và các tỉnh đảm bảo ổn định giá lúa mì và bột mì",
-  "03:35 Năng lượng 5391: Mỹ xác nhận phi công F-16 phải nhảy dù sau sự cố bắn nhầm do đồng đội"
+  "03:35 Năng lượng 5391: Mỹ xác nhận phi công F-16 phải nhảy dù sau sự cố bắn nhầm do đồng đội",
+  "04:42 Năng lượng 5392: Lực lượng Mỹ cứu phi công F-16 ngoài khơi Oman sau sự cố bắn nhầm gần eo biển Hormuz"
  ]
 }
