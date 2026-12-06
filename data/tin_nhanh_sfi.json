@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12779,
+  "SFI Thông tin FA": 12780,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1727
  },
@@ -1034,11 +1034,11 @@
   "f9b1fdb2630e",
   "97da8a6aae64",
   "991667136ec5",
-  "6ad142e6a736"
+  "6ad142e6a736",
+  "a3f30267219d"
  ],
- "luot": "2026-12-07 01:45",
+ "luot": "2026-12-07 01:50",
  "bai": [
-  "15:09 Vĩ mô 5154: Lợi suất trái phiếu Anh giảm lợi suất kỳ hạn 10 năm giảm 5 điểm cơ bản xuống 5,21%, trong khi giá trái phiếu tăng",
   "15:09 Năng lượng 5155: Cơ quan giám sát năng lượng của Vương quốc Anh phê duyệt các dự án lưu trữ năng lượng tái tạo lâu dài",
   "15:16 Năng lượng 5156: Giá khí tự nhiên bán buôn kỳ hạn tháng gần nhất tại Anh giảm 5,38% xuống 191,30 pence/therm",
   "15:20 Nông sản 5157: Giá gạo FOB Ấn Độ, 04/12/2026 0,39 EUR/kg FOB",
@@ -1237,6 +1237,7 @@
   "22:18 Vĩ mô 5381: Trump: Lãi suất Mỹ quá cao do Fed, kêu gọi cắt giảm sâu",
   "23:18 Nông sản 5382: Dar: Các tỉnh cần chuyển mức giá bán lúa mì thấp hơn xuống người tiêu dùng",
   "00:01 Năng lượng 5383: Iran tuyên bố bắt giữ UAV trinh sát MQM-170 của Mỹ gần đảo Qeshm",
-  "00:44 Năng lượng 5384: PDVSA, công ty dầu khí nhà nước Venezuela, đã khởi động lại đơn vị chưng cất tại nhà máy lọc dầu Amuay sau khi tạm dừng ngắn do hỏa hoạn, theo nguồn tin và tài…"
+  "00:44 Năng lượng 5384: PDVSA, công ty dầu khí nhà nước Venezuela, đã khởi động lại đơn vị chưng cất tại nhà máy lọc dầu Amuay sau khi tạm dừng ngắn do hỏa hoạn, theo nguồn tin và tài…",
+  "01:48 Năng lượng 5385: Quân đội Iran cho biết một tàu chở dầu vi phạm quy định bốc cháy sau khi trúng mìn biển"
  ]
 }
