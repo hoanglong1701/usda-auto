@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12743,
+  "SFI Thông tin FA": 12744,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1724
+  "SFI Thông tin Nông sản": 1725
  },
  "hash": [
   "42fcba482763",
@@ -1022,11 +1022,11 @@
   "e1406e1699d6",
   "27a78db9a1d8",
   "df1497f1480e",
-  "5c15d7e7ef7b"
+  "5c15d7e7ef7b",
+  "410f9690fb2a"
  ],
- "luot": "2026-12-06 16:20",
+ "luot": "2026-12-06 16:25",
  "bai": [
-  "14:03 Kim loại 5140: Alekseeva (MissionSquare Investments): 【Tổ chức: Tác động của AI lên lạm phát đặt ra thách thức cho Fed】Yulia Alekseeva, Phó Chủ tịch điều hành mảng thu nhập…",
   "14:15 Năng lượng 5141: Cơ quan quản lý năng lượng Ofgem của Anh có kế hoạch xây dựng 16 dự án lưu trữ điện",
   "14:16 Kim loại 5142: Vàng giảm từ đỉnh hai tuần do USD mạnh hơn cản trở đà tăng",
   "14:18 Năng lượng 5143: Theo Interfax, Nga có kế hoạch cấm các công ty không sản xuất khí dầu mỏ hóa lỏng (LPG) được xuất khẩu mặt hàng này",
@@ -1225,6 +1225,7 @@
   "13:20 Vĩ mô 5367: BOJ được cho là sẽ nâng lãi suất chính sách lên 1,5% tại cuộc họp 17-18/12",
   "14:24 Năng lượng 5368: Cao (Quyền Bộ trưởng Hải quân Mỹ): Hơn 4.000 tàu thương mại đã đi qua eo biển và 1,9 tỷ thùng dầu đã được vận chuyển, nhờ các hành động của Mỹ trong Chiến dịch…",
   "15:18 Nông sản 5369: Giá gạo xuất khẩu của Việt Nam đã giảm gần 5%",
-  "16:00 Nông sản 5370: Bapanas: Các nhà nhập khẩu không nên tích trữ đậu tương trong bối cảnh giá tăng"
+  "16:00 Nông sản 5370: Bapanas: Các nhà nhập khẩu không nên tích trữ đậu tương trong bối cảnh giá tăng",
+  "16:24 Nông sản 5371: Giá đậu tương Trung Quốc ngày 6/12/2026 0,82 EUR/kg FOB"
  ]
 }
