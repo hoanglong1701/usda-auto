@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12729,
+  "SFI Thông tin FA": 12730,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1723
  },
@@ -1018,11 +1018,11 @@
   "5381316b4841",
   "e9f1704f5504",
   "9c408b50e2f3",
-  "7e80c30f06e8"
+  "7e80c30f06e8",
+  "e1406e1699d6"
  ],
- "luot": "2026-12-06 13:20",
+ "luot": "2026-12-06 13:25",
  "bai": [
-  "14:00 Vĩ mô 5136: Ngân hàng trung ương Kazakhstan nâng dự báo lạm phát năm 2027 lên 7% -9% từ 6,5% -8,5%",
   "14:01 Kim loại 5137: Phần lớn các hợp đồng giao dịch sôi động nhất trên thị trường tương lai nội địa Trung Quốc giảm vào giữa phiên",
   "14:03 Nguyên liệu công nghiệp 5138: Giá bông Ấn Độ, 4/12/2026 nhu cầu hạn chế đà tăng",
   "14:03 Nông sản 5139: Giá gạo Việt Nam FOB, 4/12/2026 0,34 EUR/kg FOB",
@@ -1221,6 +1221,7 @@
   "12:36 Nông sản 5363: Các nhà sản xuất đậu phụ và tempeh đe dọa đình công, Chủ tịch Hạ viện kêu gọi chính phủ giải quyết tình trạng giá đậu tương tăng vọt",
   "12:53 Nông sản 5364: Xuất khẩu ngũ cốc của Nga có thể đạt 40 triệu tấn chỉ trong kịch bản thuận lợi",
   "13:01 Nguyên liệu công nghiệp 5365: Ấn Độ cấm xuất khẩu đường có hiệu lực ngay lập tức đến tháng 9/2026",
-  "13:04 Vĩ mô 5366: Viện Nghiên cứu Kinh tế Đức dự báo thâm hụt ngân sách Đức năm 2027 vượt 200 tỷ euro"
+  "13:04 Vĩ mô 5366: Viện Nghiên cứu Kinh tế Đức dự báo thâm hụt ngân sách Đức năm 2027 vượt 200 tỷ euro",
+  "13:20 Vĩ mô 5367: BOJ được cho là sẽ nâng lãi suất chính sách lên 1,5% tại cuộc họp 17-18/12"
  ]
 }
