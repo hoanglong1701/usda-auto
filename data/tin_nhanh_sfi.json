@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12762,
+  "SFI Thông tin FA": 12763,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1726
  },
@@ -1029,11 +1029,11 @@
   "caeb6b303b4c",
   "91244493ddda",
   "a15c111c8790",
-  "0dc572210aa9"
+  "0dc572210aa9",
+  "92137af3dc81"
  ],
- "luot": "2026-12-06 21:50",
+ "luot": "2026-12-06 21:55",
  "bai": [
-  "14:30 Kim loại 5147: Giá vàng giao dịch T+D tại Sở Giao dịch Vàng Thượng Hải giảm 0,36% xuống 781,6 nhân dân tệ/gram khi đóng cửa phiên thứ Sáu",
   "14:47 Năng lượng 5148: Cố vấn quân sự Iran cho biết Trump không đủ can đảm thừa nhận thất bại, eo biển Hormuz sẽ đóng đến khi Iran đạt đủ bảy điều kiện",
   "14:57 Nguyên liệu công nghiệp 5149: Theo Sở Giao dịch Thượng Hải (SHFE), tồn kho đồng giảm 5.474 tấn, nhôm giảm 25.793 tấn, kẽm giảm 7.668 tấn, chì giảm 665 tấn và niken giảm 1.071 tấn trong tuần…",
   "14:58 Năng lượng 5150: Giá khí tự nhiên giao kỳ hạn tháng gần nhất trên thị trường bán buôn Hà Lan giảm 5% xuống 77,335 euro/megawatt-giờ",
@@ -1232,6 +1232,7 @@
   "18:26 Kim loại 5375: Một quả bom xe khủng được sử dụng trong vụ tấn công mỏ vàng ở Pakistan, bộ trưởng khu vực cho biết",
   "18:34 Vĩ mô 5376: Margin mua tài chính mới đạt khoảng 190 tỷ nhân dân tệ kể từ 30/11",
   "20:51 Năng lượng 5378: Fox News: Không quân Mỹ đang điều tra vụ F-16 bị bắn rơi có thể do hỏa lực đồng minh",
-  "21:15 Vĩ mô 5379: Theo IMF, Ukraine sẽ nhận khoảng 1,6 tỷ USD sau khi được phê duyệt, nâng tổng giải ngân lên 3,9 tỷ USD"
+  "21:15 Vĩ mô 5379: Theo IMF, Ukraine sẽ nhận khoảng 1,6 tỷ USD sau khi được phê duyệt, nâng tổng giải ngân lên 3,9 tỷ USD",
+  "21:51 Năng lượng 5380: Mỹ cảnh báo lãnh đạo đối lập Venezuela María Corina Machado không được thay đổi thỏa thuận dầu mỏ Mỹ–Venezuela"
  ]
 }
