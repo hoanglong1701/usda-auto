@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12818,
+  "SFI Thông tin FA": 12819,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1729
  },
@@ -1058,11 +1058,11 @@
   "e6798dee5cb3",
   "b4f8206da229",
   "b8ff53e5e001",
-  "b1a2bdc41cf3"
+  "b1a2bdc41cf3",
+  "4730a6e71d52"
  ],
- "luot": "2026-12-07 10:15",
+ "luot": "2026-12-07 10:20",
  "bai": [
-  "17:02 Vĩ mô 5178: OECD dự báo tăng trưởng GDP của Trung Quốc đạt 4,6% năm 2026 (so với 4,5% dự báo hồi tháng 9), 4,3% năm 2027 (so với 4,2%) và 4,1% năm 2028",
   "17:02 Vĩ mô 5179: OECD dự báo tăng trưởng GDP của Mỹ đạt 2,5% năm 2026 (so với 2,2% dự báo hồi tháng 9), 2,4% năm 2027 (so với 2,1%) và 2,2% năm 2028",
   "17:03 Vĩ mô 5180: OECD dự báo Ngân hàng Trung ương Châu Âu (ECB) và Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất thêm một lần nữa",
   "17:05 Năng lượng 5181: Trung Quốc ban hành quy định xác định thu nhập bất hợp pháp trong xử phạt hành chính lĩnh vực năng lượng",
@@ -1261,6 +1261,7 @@
   "08:48 Kim loại 5406: Vàng giảm khi nhà đầu tư đánh giá triển vọng chính sách tiền tệ Mỹ",
   "09:29 Kim loại 5407: Vàng giảm từ mức cao hơn hai tuần khi thị trường chờ quyết định lãi suất của Fed",
   "09:35 Năng lượng 5408: Lãnh đạo Ủy ban Nông nghiệp Hạ viện và Thượng viện Mỹ công bố dự luật nông nghiệp đã đàm phán xong, kêu gọi Quốc hội hành động",
-  "10:01 Năng lượng 5439: Philippines tăng cường năng lượng tái tạo để bù đắp ảnh hưởng của El Nifio đối với thủy điện"
+  "10:01 Năng lượng 5439: Philippines tăng cường năng lượng tái tạo để bù đắp ảnh hưởng của El Nifio đối với thủy điện",
+  "10:16 Kim loại 5440: Hợp đồng cacbonat liti kỳ hạn giao dịch sôi động nhất trên thị trường Trung Quốc giảm 2% trong phiên xuống 84.460 nhân dân tệ/tấn"
  ]
 }
