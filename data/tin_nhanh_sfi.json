@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12893,
+  "SFI Thông tin FA": 12894,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1746
  },
@@ -1121,11 +1121,11 @@
   "b866e6d148ce",
   "baf09a6cb6e4",
   "202044c743da",
-  "a8135f7c6db3"
+  "a8135f7c6db3",
+  "cdeec032402e"
  ],
- "luot": "2026-12-07 17:00",
+ "luot": "2026-12-07 17:05",
  "bai": [
-  "21:55 Vĩ mô 5251: Lợi suất trái phiếu Kho bạc Mỹ tiếp tục giảm, giảm 6-9 điểm cơ bản trong phiên",
   "22:00 Vĩ mô 5252: Kỳ vọng lạm phát 1 năm sơ bộ tháng 12 của Mỹ: 3,5% | Dự báo: 3,5%; Kỳ trước: 3,7%",
   "22:01 Vĩ mô 5253: Phần lớn hợp đồng tương lai trong nước của Trung Quốc giảm tại thời điểm đóng cửa lúc 11 giờ tối",
   "22:08 Vĩ mô 5254: Hassett: Số lượng việc làm mở tuyển cao hơn dự kiến",
@@ -1324,6 +1324,7 @@
   "16:39 Vĩ mô 5499: Bộ Tài chính Trung Quốc và một cơ quan chính phủ khác yêu cầu ít nhất 40% đầu tư quỹ bảo hiểm xã hội phải được phân bổ vào tiền gửi ngân hàng, chứng chỉ tiền…",
   "16:40 Vĩ mô 5500: Bộ Tài chính Trung Quốc và một cơ quan khác yêu cầu Hội đồng Bảo hiểm xã hội quốc gia tăng cường năng lực phân bổ tài sản, đa dạng hóa rủi ro đầu tư và quản lý…",
   "16:46 Kim loại 5501: Citigroup mở rộng cho vay có vàng thế chấp khi khách hàng giàu tìm kiếm vàng vật chất",
-  "17:00 Vĩ mô 5502: Số lượng việc làm đã điều chỉnh theo mùa của Khu vực đồng euro quý 3 không đổi so với quý trước, khớp với kỳ trước"
+  "17:00 Vĩ mô 5502: Số lượng việc làm đã điều chỉnh theo mùa của Khu vực đồng euro quý 3 không đổi so với quý trước, khớp với kỳ trước",
+  "17:01 Vĩ mô 5503: Tăng trưởng GDP quý 3 ở Eurozone: GDP thực (YoY) (sửa đổi): 1,3% | dự báo 1,3% | trước 1,3%"
  ]
 }
