@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12931,
+  "SFI Thông tin FA": 12934,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1752
  },
@@ -1145,13 +1145,13 @@
   "5c1a2eb138e9",
   "b165938b8ddd",
   "34ef0ad5c15d",
-  "de0fa9c8dfc8"
+  "de0fa9c8dfc8",
+  "6fdf65a12764",
+  "4aecdfe943d8",
+  "9e0e2d34e866"
  ],
- "luot": "2026-12-07 19:00",
+ "luot": "2026-12-07 19:05",
  "bai": [
-  "01:03 Năng lượng 5279: Centcom cho biết đã tấn công một tàu UAV hải quân Iran khác đang cố gắng rải mìn biển tại eo biển Hormuz vào ngày 3/12",
-  "01:03 Năng lượng 5280: Theo Baker Hughes, số giàn khoan dầu của các công ty năng lượng Mỹ giữ nguyên trong tuần thứ hai liên tiếp",
-  "01:06 Nông sản 5281: XUẤT KHẨU BRAZIL – THÁNG 11/2026",
   "01:27 Nông sản 5282: XUẤT KHẨU BRAZIL – TUẦN 5 THÁNG 11/2026",
   "01:28 Vĩ mô 5283: Trump: TSMC sẽ đầu tư 265 tỷ USD vào Mỹ",
   "01:32 Kim loại 5284: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 1,53% lên 806 nhân dân tệ/gram khi đóng cửa phiên tối thứ Sáu. Bạc T+D tăng 2,52% lên 10.893 nhân dân tệ/kg",
@@ -1348,6 +1348,9 @@
   "18:40 Vĩ mô 5523: Stournaras (ECB): Tăng trưởng kinh tế Hy Lạp sẽ duy trì quanh mức 2% đến hết năm 2027",
   "18:43 Nông sản 5524: Giá bột mì tại Punjab lập đỉnh mới, năm tháng trước khi vụ mùa mới về, theo INP",
   "18:43 Nông sản 5525: Xuất khẩu ngũ cốc của Nga sang Iran tăng 12,8% trong năm 2026, khi xuất khẩu ngô thúc đẩy tăng trưởng bất chấp xuất khẩu chung chậm lại",
-  "18:56 Nông sản 5526: Đậu tương giảm khi Trung Quốc gần đạt mục tiêu mua và triển vọng 2027 bị ảnh hưởng bởi thời tiết Brazil"
+  "18:56 Nông sản 5526: Đậu tương giảm khi Trung Quốc gần đạt mục tiêu mua và triển vọng 2027 bị ảnh hưởng bởi thời tiết Brazil",
+  "19:01 Kim loại 5527: Giá vàng T+D tại Sàn Vàng Thượng Hải tăng 1,68% lên 807,2 nhân dân tệ/gram vào đầu phiên giao dịch buổi tối thứ Hai ngày 7/12",
+  "19:04 Vĩ mô 5528: Lợi suất trái phiếu Chính phủ Anh kỳ hạn 30 năm giảm hơn 3 điểm cơ bản xuống 5,587%, mức thấp nhất kể từ ngày 10/11",
+  "19:04 Năng lượng 5529: Theo lịch xếp hàng, nguồn cung 5 loại dầu thô Biển Bắc làm nền cho giá Brent giao ngay dự kiến trung bình 452.000 thùng/ngày trong tháng 1, giảm từ 475.000…"
  ]
 }
