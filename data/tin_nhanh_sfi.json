@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12888,
+  "SFI Thông tin FA": 12890,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1746
  },
@@ -1117,12 +1117,12 @@
   "f7ec2dd5c46e",
   "168dfdbfbdee",
   "d3e467c85591",
-  "663ed7caf7f6"
+  "663ed7caf7f6",
+  "b866e6d148ce",
+  "baf09a6cb6e4"
  ],
- "luot": "2026-12-07 16:35",
+ "luot": "2026-12-07 16:40",
  "bai": [
-  "21:22 Vĩ mô 5247: Blancato (Ladenburg Thalmann Asset Management)",
-  "21:25 Vĩ mô 5248: BMO: Dữ liệu việc làm yếu, nhưng Fed vẫn có thể tăng lãi suất tuần tới",
   "21:29 Vĩ mô 5249: Nagel (ECB): Nhiệm vụ của ECB là chống lạm phát, và ECB đang làm những gì cần thiết",
   "21:30 Nông sản 5250: Ngày 04/12/2026, USDA xác nhận hợp đồng xuất khẩu 267.000 tấn đậu tương của Mỹ đến Trung Quốc, giao trong niên vụ 2026/27",
   "21:55 Vĩ mô 5251: Lợi suất trái phiếu Kho bạc Mỹ tiếp tục giảm, giảm 6-9 điểm cơ bản trong phiên",
@@ -1320,6 +1320,8 @@
   "16:16 Năng lượng 5495: Hiệp hội dầu khí Na Uy bày tỏ thất vọng vì Đảng Lao động và Đảng Trung tâm lại ủng hộ hạn chế hoạt động dầu khí",
   "16:22 Năng lượng 5496: Tatneft của Nga là công ty mới nhất hạn chế bán nhiên liệu sau các đợt tấn công nhà máy lọc dầu Ukraine",
   "16:25 Vĩ mô 5497: Bailey (Thống đốc BoE): Kỳ vọng trái phiếu kỹ thuật số sẽ được phát hành trong quý I năm 2027",
-  "16:31 Vĩ mô 5498: Lợi suất trái phiếu chính phủ Pháp 10 năm giảm 5 điểm cơ bản xuống 4,48%, trong khi chênh lệch với trái phiếu Đức 10 năm ở mức 125 điểm cơ bản"
+  "16:31 Vĩ mô 5498: Lợi suất trái phiếu chính phủ Pháp 10 năm giảm 5 điểm cơ bản xuống 4,48%, trong khi chênh lệch với trái phiếu Đức 10 năm ở mức 125 điểm cơ bản",
+  "16:39 Vĩ mô 5499: Bộ Tài chính Trung Quốc và một cơ quan chính phủ khác yêu cầu ít nhất 40% đầu tư quỹ bảo hiểm xã hội phải được phân bổ vào tiền gửi ngân hàng, chứng chỉ tiền…",
+  "16:40 Vĩ mô 5500: Bộ Tài chính Trung Quốc và một cơ quan khác yêu cầu Hội đồng Bảo hiểm xã hội quốc gia tăng cường năng lực phân bổ tài sản, đa dạng hóa rủi ro đầu tư và quản lý…"
  ]
 }
