@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12862,
+  "SFI Thông tin FA": 12863,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1741
+  "SFI Thông tin Nông sản": 1742
  },
  "hash": [
   "42fcba482763",
@@ -1096,13 +1096,13 @@
   "9dbc61886033",
   "454670c1ecc6",
   "65b70a5f6498",
-  "119ae8babc50"
+  "119ae8babc50",
+  "91f26c589f1e",
+  "eaef07758388",
+  "293c90ecb1d5"
  ],
- "luot": "2026-12-07 15:05",
+ "luot": "2026-12-07 15:10",
  "bai": [
-  "20:30 Vĩ mô 5223: Việc làm phi nông nghiệp Mỹ tháng 11 giảm 6.000 việc, trái với kỳ vọng tăng 90.000",
-  "20:31 Vĩ mô 5224: Chỉ số đô la Mỹ (DXY) giảm nhanh hơn 40 điểm sau báo cáo việc làm phi nông nghiệp Mỹ, xuống dưới mức 105 và giảm 0,04% trong ngày",
-  "20:31 Kim loại 5225: Hợp đồng bạc Thượng Hải gần nhất thu hẹp mức giảm xuống dưới 2%, và vàng Thượng Hải thu hẹp mức giảm xuống dưới 1% khi giá kim loại quý phục hồi",
   "20:32 Vĩ mô 5226: Bộ Lao động Mỹ điều chỉnh giảm tổng cộng 78.000 việc làm phi nông nghiệp của tháng 9 và tháng 10",
   "20:32 Kim loại 5227: Sau khi Bộ Lao động Mỹ công bố số liệu việc làm phi nông nghiệp, giá vàng giao ngay tăng gần 70 USD lên 3.074 USD/ounce. Giá bạc giao ngay ở mức 44,78 USD/ounce",
   "20:32 Vĩ mô 5228: Số liệu kinh tế tháng 11 ở Mỹ: Thu nhập trung bình theo giờ (MoM): 0,2% | dự báo 0,3% | trước 0,4%",
@@ -1299,6 +1299,9 @@
   "14:51 Vĩ mô 5474: Theo các nguồn tin, BoJ có thể thận trọng với việc tăng lãi suất liên tiếp, mức tăng lãi suất 50 điểm cơ bản lớn hơn bình thường",
   "14:51 Vĩ mô 5475: Theo nguồn tin, Ngân hàng Trung ương Nhật Bản (BoJ) dự kiến sẽ nâng lãi suất chính sách từ 1,25% lên 1,5% vào tháng 12, với sự hỗ trợ từ chính phủ",
   "14:51 Vĩ mô 5476: Theo các nguồn tin, Ngân hàng Trung ương Nhật Bản (BoJ) có thể thận trọng với việc tăng lãi suất liên tiếp và một đợt tăng 50 điểm cơ bản lớn hơn bình thường",
-  "15:04 Vĩ mô 5477: Theo PBOC, dự trữ ngoại hối của Trung Quốc ở mức 3,384 nghìn tỷ USD vào cuối tháng 11, giảm 21,05 tỷ USD so với cuối tháng 10"
+  "15:04 Vĩ mô 5477: Theo PBOC, dự trữ ngoại hối của Trung Quốc ở mức 3,384 nghìn tỷ USD vào cuối tháng 11, giảm 21,05 tỷ USD so với cuối tháng 10",
+  "15:08 Nông sản 5478: Giá lúa mì FOB Ukraine ngày 07/12/2026 ở mức 0,149 EUR/kg, nhích tăng nhờ nhu cầu xuất khẩu, trong khi vụ mùa lớn hơn của Argentina và giới hạn đấu thầu của…",
+  "15:08 Nông sản 5479: Giá gạo FOB New Delhi ngày 07/12/2026 ở mức 0,87 EUR/kg, ổn định so với tuần trước khi giá kỳ hạn CBOT nhích tăng",
+  "15:08 Nguyên liệu công nghiệp 5480: Theo Chính phủ siết chặt quy định bán đường, các nhà máy phải bán 100% hạn ngạch tháng 12"
  ]
 }
