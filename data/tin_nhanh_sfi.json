@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12882,
+  "SFI Thông tin FA": 12883,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1746
  },
@@ -1113,11 +1113,11 @@
   "24e9cf1b414e",
   "f5d6b475b5b2",
   "cdb3aad5f735",
-  "d77bad4f6cc6"
+  "d77bad4f6cc6",
+  "f7ec2dd5c46e"
  ],
- "luot": "2026-12-07 16:15",
+ "luot": "2026-12-07 16:20",
  "bai": [
-  "21:14 Vĩ mô 5243: Nagel (ECB): Lạm phát đang quá cao",
   "21:15 Năng lượng 5244: Dầu Nga vận chuyển qua eo biển Thổ Nhĩ Kỳ chịu độ trễ dài nhất kể từ tháng 1",
   "21:15 Vĩ mô 5245: Nagel (ECB): Chính sách có thể sẽ đi vào vùng hơi thắt chặt",
   "21:17 Vĩ mô 5246: Carl Weinberg: Không lo ngại việc làm phi nông nghiệp giảm vì Mỹ gần toàn dụng lao động",
@@ -1316,6 +1316,7 @@
   "15:59 Năng lượng 5491: Đảng Lao động Na Uy cho biết thỏa hiệp ngân sách sẽ hạn chế khoan dầu ở các khu vực nhạy cảm thuộc biển Barents",
   "16:01 Kim loại 5492: Theo LME, tồn kho nhôm giảm 250 tấn, đồng giảm 3.175 tấn, thiếc giảm 50 tấn và chì giảm 1.275 tấn; kẽm tăng 425 tấn và niken không đổi",
   "16:04 Năng lượng 5493: Đảng Trung tâm Na Uy cho biết thỏa thuận ngân sách sẽ không ảnh hưởng đến các khu vực đã được mở cho hoạt động thăm dò dầu khí",
-  "16:11 Năng lượng 5494: Naftogaz cho biết các cuộc tấn công của Nga vào cơ sở khí đốt của công ty đã khiến một người thiệt mạng và ba người bị thương"
+  "16:11 Năng lượng 5494: Naftogaz cho biết các cuộc tấn công của Nga vào cơ sở khí đốt của công ty đã khiến một người thiệt mạng và ba người bị thương",
+  "16:16 Năng lượng 5495: Hiệp hội dầu khí Na Uy bày tỏ thất vọng vì Đảng Lao động và Đảng Trung tâm lại ủng hộ hạn chế hoạt động dầu khí"
  ]
 }
