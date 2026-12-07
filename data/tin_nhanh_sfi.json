@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13028,
+  "SFI Thông tin FA": 13029,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1760
  },
@@ -1216,11 +1216,11 @@
   "1cbae9598257",
   "313736837c4c",
   "5828ce0caeb1",
-  "2297cc60f0b4"
+  "2297cc60f0b4",
+  "721b023b6c68"
  ],
- "luot": "2026-12-08 03:20",
+ "luot": "2026-12-08 03:25",
  "bai": [
-  "13:01 Nguyên liệu công nghiệp 5365: Ấn Độ cấm xuất khẩu đường có hiệu lực ngay lập tức đến tháng 9/2026",
   "13:04 Vĩ mô 5366: Viện Nghiên cứu Kinh tế Đức dự báo thâm hụt ngân sách Đức năm 2027 vượt 200 tỷ euro",
   "13:20 Vĩ mô 5367: BOJ được cho là sẽ nâng lãi suất chính sách lên 1,5% tại cuộc họp 17-18/12",
   "14:24 Năng lượng 5368: Cao (Quyền Bộ trưởng Hải quân Mỹ): Hơn 4.000 tàu thương mại đã đi qua eo biển và 1,9 tỷ thùng dầu đã được vận chuyển, nhờ các hành động của Mỹ trong Chiến dịch…",
@@ -1419,6 +1419,7 @@
   "02:28 Năng lượng 5597: Giá dầu Brent giảm xuống dưới 90 USD/thùng, giảm 1,67% trong phiên",
   "03:01 Năng lượng 5598: Vance: Mỹ hiện không có kế hoạch hành động quân sự quy mô lớn, nhưng Trump có thể thay đổi hướng đi",
   "03:08 Năng lượng 5599: Tàu chở LNG bị đạn không xác định trúng khi rời eo biển Hormuz",
-  "03:08 Năng lượng 5600: Theo UKMTO, đám cháy trên một tàu chở LNG hiện vẫn chưa được kiểm soát hoàn toàn"
+  "03:08 Năng lượng 5600: Theo UKMTO, đám cháy trên một tàu chở LNG hiện vẫn chưa được kiểm soát hoàn toàn",
+  "03:25 Năng lượng 5601: Ngoại trưởng Iran cho biết thỏa thuận hạt nhân vẫn có thể đạt được qua con đường ngoại giao"
  ]
 }
