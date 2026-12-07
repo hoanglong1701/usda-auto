@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13004,
+  "SFI Thông tin FA": 13007,
   "SFI - Báo cáo hàng hóa": 396,
-  "SFI Thông tin Nông sản": 1758
+  "SFI Thông tin Nông sản": 1759
  },
  "hash": [
   "42fcba482763",
@@ -1202,11 +1202,11 @@
   "ad24bfb50630",
   "079b2d557731",
   "31959811b13a",
-  "2972e49f3782"
+  "2972e49f3782",
+  "43e4c07c4a2c"
  ],
- "luot": "2026-12-08 00:30",
+ "luot": "2026-12-08 00:35",
  "bai": [
-  "02:30 Năng lượng 5350: Bộ trưởng Dầu mỏ Iran (quyền) cho biết iran đã cắt giảm tiêu thụ xăng 9%-10%, và mất cân đối cung cầu xăng sẽ được giải quyết trong thời gian tới",
   "03:14 Năng lượng 5351: Tồn trữ khí đốt Đức giảm xuống dưới 50%, thấp hơn đáng kể so với cùng kỳ năm trước",
   "04:04 Vĩ mô 5352: Hegseth (Bộ trưởng Quốc phòng Mỹ): Thúc giục Quốc hội thông qua ngân sách quốc phòng 1,5 nghìn tỷ USD mà Tổng thống Trump đề xuất, đồng thời cho rằng sức mạnh…",
   "06:38 Nguyên liệu công nghiệp 5354: Giá dầu cọ giảm trong tuần do nhu cầu yếu",
@@ -1405,6 +1405,7 @@
   "00:25 Vĩ mô 5583: Brunnermeier (ECB): Không có mô hình nào là quả cầu pha lê, ECB phải thực dụng",
   "00:26 Vĩ mô 5584: Brunnermeier (ECB): Không mô hình nào có thể dự đoán tương lai",
   "00:28 Vĩ mô 5585: Ứng cử viên kinh tế trưởng của Ngân hàng Trung ương Châu Âu Brunnermeier: Xây dựng bộ đệm tài chính là rất quan trọng",
-  "00:30 Kim loại 5586: Giá vàng giao ngay giảm xuống dưới 3.750 USD/oz, giảm 1,19% trong phiên"
+  "00:30 Kim loại 5586: Giá vàng giao ngay giảm xuống dưới 3.750 USD/oz, giảm 1,19% trong phiên",
+  "00:32 Vĩ mô 5587: Brunnermeier (ECB): Mô hình kinh tế không thể dự báo tương lai, không nên chỉ dựa vào một mô hình duy nhất"
  ]
 }
