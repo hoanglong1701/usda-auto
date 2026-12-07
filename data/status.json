@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-06T22:52:30Z",
-  "msg": "44 trang, lan 1 tb 1106 ms, lan 2 tb 973 ms, 44/44 trang co cache"
+  "at": "2026-12-07T02:58:01Z",
+  "msg": "44 trang, lan 1 tb 1876 ms, lan 2 tb 1301 ms, 44/44 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -121,8 +121,8 @@
  },
  "lich_kt": {
   "ok": true,
-  "at": "2026-12-05T08:03:22Z",
-  "msg": "khong thay doi"
+  "at": "2026-12-07T02:57:38Z",
+  "msg": "dung khung Tuần 07/12 – 11/12/2026 (17 dong)"
  },
  "sua_menu_trang": {
   "ok": true,
@@ -206,8 +206,8 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-06T22:52:20Z",
-  "msg": "khong thay doi"
+  "at": "2026-12-07T02:57:43Z",
+  "msg": "ghi tom tat trang 176"
  },
  "ico_ton_kho_thu": {
   "ok": true,
