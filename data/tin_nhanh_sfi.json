@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12843,
+  "SFI Thông tin FA": 12845,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1734
+  "SFI Thông tin Nông sản": 1735
  },
  "hash": [
   "42fcba482763",
@@ -1078,12 +1078,12 @@
   "ce85732ae2af",
   "3648f56cafd2",
   "0d7748dc3443",
-  "fc0d8bb4a87e"
+  "fc0d8bb4a87e",
+  "a348a8e8164c",
+  "c0cd5caeb9c7"
  ],
- "luot": "2026-12-07 13:40",
+ "luot": "2026-12-07 13:45",
  "bai": [
-  "18:23 Năng lượng 5203: Ngoại trưởng Ukraine cho biết các công ty Nga buộc phải đóng cửa 20.000 giếng dầu trong năm nay",
-  "18:25 Nông sản 5204: Xuất khẩu đậu tương Mỹ sang Trung Quốc đạt 10,3 triệu tấn trong bối cảnh rủi ro thuế quan mới gia tăng",
   "18:40 Vĩ mô 5207: Theo ING, sản xuất công nghiệp Pháp phục hồi, xuất khẩu có thể giúp tránh suy giảm quý thứ tư liên tiếp",
   "18:51 Năng lượng 5208: Tổng thư ký OPEC cảnh báo những người chỉ trích không nên tìm cách giải thể tổ chức",
   "19:03 Kim loại 5209: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,36% xuống 781,6 nhân dân tệ/gram và bạc T+D giảm 4,74% xuống 10.234 nhân dân tệ/kg vào đầu phiên giao…",
@@ -1281,6 +1281,8 @@
   "13:36 Kim loại 5456: Công ty Nhôm Quốc gia Ấn Độ (National Aluminium Company) đang tìm kiếm các hợp đồng xuất khẩu alumina dài hạn tại Trung Đông và Nga, theo chủ tịch công ty",
   "13:36 Vĩ mô 5457: Ban Chấp hành Trung ương Đảng Cộng sản Trung Quốc tổ chức hội nghị chuyên đề lấy ý kiến các nhân sĩ ngoài Đảng Cộng sản về công tác kinh tế",
   "13:38 Vĩ mô 5458: Xi: Trung Quốc sẽ theo đuổi chính sách vĩ mô chủ động và hiệu quả năm tới",
-  "13:38 Vĩ mô 5459: Theo Xinhua, Chủ tịch Trung Quốc Tập Cận Bình: Nền kinh tế Trung Quốc sẽ đạt các mục tiêu chính của năm 2026"
+  "13:38 Vĩ mô 5459: Theo Xinhua, Chủ tịch Trung Quốc Tập Cận Bình: Nền kinh tế Trung Quốc sẽ đạt các mục tiêu chính của năm 2026",
+  "13:41 Vĩ mô 5460: Tsafos: Dự báo kinh tế mới nhất của Fed quan trọng hơn việc tăng lãi suất 25 điểm cơ bản",
+  "13:44 Nông sản 5461: Theo số liệu xuất khẩu, Australia đã xuất khẩu 1,78 triệu tấn lúa mì trong tháng 10"
  ]
 }
