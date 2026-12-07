@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12917,
+  "SFI Thông tin FA": 12925,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1748
+  "SFI Thông tin Nông sản": 1749
  },
  "hash": [
   "42fcba482763",
@@ -1136,14 +1136,14 @@
   "de950d170b8d",
   "ed767951f315",
   "0c0b91c3fcf6",
-  "580e9c9c8364"
+  "580e9c9c8364",
+  "b9f0bf4ea01f",
+  "d4cdc4c879d9",
+  "71c46318eb39",
+  "528334e53003"
  ],
- "luot": "2026-12-07 18:00",
+ "luot": "2026-12-07 18:18",
  "bai": [
-  "23:54 Năng lượng 5266: Cố vấn năng lượng của phe đối lập Venezuela cho biết phe đối lập sẽ tìm cách thông qua luật dầu mỏ mới nếu thắng cử kỳ tới",
-  "23:54 Năng lượng 5267: Cố vấn năng lượng của phe đối lập Venezuela cho biết các hợp đồng dầu mỏ sẽ được xem xét lại, một quá trình có thể kéo dài nhiều tháng",
-  "23:54 Năng lượng 5268: Cố vấn của phe đối lập Venezuela cho biết luật mới sẽ cho phép các công ty dầu mỏ lựa chọn có chuyển đổi hợp đồng hay không",
-  "23:54 Năng lượng 5269: Cố vấn của phe đối lập Venezuela cho biết các hợp đồng dầu mỏ đã bị thu hồi có thể được đưa ra đấu thầu công khai trở lại",
   "00:08 Năng lượng 5270: Cố vấn năng lượng của phe đối lập Venezuela cho biết các hợp đồng dầu mỏ sẽ được xem xét lại, có thể bị thay đổi nếu phe đối lập thắng cử",
   "00:22 Kim loại 5273: Giá vào spot tăng trên 3.770 USD/oz, tăng 1% trong ngày",
   "00:47 Kim loại 5276: Vàng tăng hơn 100 USD sau số liệu việc làm yếu, đặt đà tăng tuần",
@@ -1339,6 +1339,10 @@
   "17:35 Năng lượng 5514: Glencore: Sản lượng than luyện cốc (coking coal) duy trì ổn định quanh mức hiện tại và dự kiến tăng trong năm 2029",
   "17:38 Nguyên liệu công nghiệp 5515: Giá cà phê tăng mạnh hôm nay 7/12, mở đầu tuần mới; thị trường biến động nhưng giá giữ ổn định. EU đang thảo luận cơ chế dỡ bỏ trừng phạt đối với Nga",
   "17:51 Vĩ mô 5516: Nagel: Sẽ không ngạc nhiên nếu ECB tăng lãi suất vào thứ Năm tới",
-  "17:53 Vĩ mô 5517: Nagel: Kỳ vọng GDP Đức quý 4 sẽ phục hồi"
+  "17:53 Vĩ mô 5517: Nagel: Kỳ vọng GDP Đức quý 4 sẽ phục hồi",
+  "18:03 Năng lượng 5518: Theo Nga, OPEC+ sẽ tiếp tục duy trì hạn ngạch sản lượng dầu hiện tại sang năm 2027",
+  "18:03 Vĩ mô 5519: Chênh lệch lợi suất trái phiếu chính phủ Pháp và Đức kỳ hạn 10 năm thu hẹp 6 điểm cơ bản xuống còn 125 điểm cơ bản",
+  "18:05 Kim loại 5520: Hiệp hội Thép Trung Quốc gặp doanh nghiệp nước ngoài khi ngành đối mặt biên lợi nhuận bị bóp nghẹt kéo dài",
+  "18:07 Nông sản 5521: Theo Liên đoàn Ngũ cốc Nga, xuất khẩu ngũ cốc của Nga sang Iran tăng 12% trong năm 2026"
  ]
 }
