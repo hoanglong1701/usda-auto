@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12904,
+  "SFI Thông tin FA": 12906,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1747
  },
@@ -1129,13 +1129,13 @@
   "3847133fe582",
   "ef58a99289c3",
   "7a5db060533a",
-  "3633f1fc6e28"
+  "3633f1fc6e28",
+  "106a76af77a7",
+  "4412dbee4165",
+  "1a36932aeda4"
  ],
- "luot": "2026-12-07 17:30",
+ "luot": "2026-12-07 17:35",
  "bai": [
-  "22:25 Vĩ mô 5259: Ngân hàng Trung ương Các quốc gia Tây Phi (BCEAO) giữ nguyên lãi suất chính sách ở mức 3%",
-  "22:28 Nông sản 5260: Von der Leyen: EU tiếp tục hỗ trợ các tuyến đường thay thế cho xuất khẩu ngũ cốc của Ukraine",
-  "22:30 Nông sản 5261: Độ ẩm đất ở miền trung Brazil thấp hơn bình thường nhưng chưa đáng lo ngại đối với giai đoạn đậu tương hình thành quả",
   "22:44 Vĩ mô 5262: Hassett: Báo cáo việc làm tháng 11 của Mỹ không phải là con số gây nhầm lẫn",
   "22:55 Nông sản 5263: Dự báo giá ngô: Giao dịch trong vùng giá, người mua giữ trên ngưỡng hỗ trợ 460,69",
   "23:00 Nông sản 5264: Nga tuyên bố tấn công một tàu chở hàng ở Biển Đen",
@@ -1332,6 +1332,9 @@
   "17:14 Nông sản 5507: Giá đậu tương tăng khiến các nhà sản xuất đậu phụ và tempeh tại Jakarta lo ngại",
   "17:20 Vĩ mô 5508: Ireland có kế hoạch phát hành trái phiếu chính phủ trị giá từ 13 tỷ đến 17 tỷ euro trong năm 2027, Cơ quan Quản lý Quỹ Kho bạc Quốc gia (NTMA) cho biết",
   "17:21 Vĩ mô 5509: Cơ quan Quản lý Quỹ Kho bạc Quốc gia Ireland (NTMA) không có kế hoạch phát hành trái phiếu ngắn hạn trong năm 2027 và sẽ thực hiện ít nhất một đợt bán trái…",
-  "17:24 Năng lượng 5510: Theo IRNA, Tổng thống Iran Pezeshkian đã đề cử một bộ trưởng dầu mỏ mới"
+  "17:24 Năng lượng 5510: Theo IRNA, Tổng thống Iran Pezeshkian đã đề cử một bộ trưởng dầu mỏ mới",
+  "17:31 Kim loại 5511: Glencore dự kiến sản lượng đồng đạt khoảng 1 triệu tấn vào năm 2028",
+  "17:31 Kim loại 5512: Glencore dự kiến sản lượng kẽm đạt 945.000 tấn/năm vào năm 2030",
+  "17:31 Kim loại 5513: Glencore dự kiến các dự án đồng của hãng sẽ bổ sung 265.000 tấn/năm công suất vào năm 2030"
  ]
 }
