@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12935,
+  "SFI Thông tin FA": 12936,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1752
  },
@@ -1148,11 +1148,11 @@
   "de0fa9c8dfc8",
   "6fdf65a12764",
   "4aecdfe943d8",
-  "9e0e2d34e866"
+  "9e0e2d34e866",
+  "ec709a4817f5"
  ],
- "luot": "2026-12-07 19:40",
+ "luot": "2026-12-07 19:45",
  "bai": [
-  "01:27 Nông sản 5282: XUẤT KHẨU BRAZIL – TUẦN 5 THÁNG 11/2026",
   "01:28 Vĩ mô 5283: Trump: TSMC sẽ đầu tư 265 tỷ USD vào Mỹ",
   "01:32 Kim loại 5284: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 1,53% lên 806 nhân dân tệ/gram khi đóng cửa phiên tối thứ Sáu. Bạc T+D tăng 2,52% lên 10.893 nhân dân tệ/kg",
   "01:34 Năng lượng 5285: Theo ICE, vị thế mua ròng đầu cơ đối với dầu diesel trong tuần kết thúc ngày 01/12 tăng thêm 3.281 hợp đồng lên 51.457 hợp đồng",
@@ -1351,6 +1351,7 @@
   "18:56 Nông sản 5526: Đậu tương giảm khi Trung Quốc gần đạt mục tiêu mua và triển vọng 2027 bị ảnh hưởng bởi thời tiết Brazil",
   "19:01 Kim loại 5527: Giá vàng T+D tại Sàn Vàng Thượng Hải tăng 1,68% lên 807,2 nhân dân tệ/gram vào đầu phiên giao dịch buổi tối thứ Hai ngày 7/12",
   "19:04 Vĩ mô 5528: Lợi suất trái phiếu Chính phủ Anh kỳ hạn 30 năm giảm hơn 3 điểm cơ bản xuống 5,587%, mức thấp nhất kể từ ngày 10/11",
-  "19:04 Năng lượng 5529: Theo lịch xếp hàng, nguồn cung 5 loại dầu thô Biển Bắc làm nền cho giá Brent giao ngay dự kiến trung bình 452.000 thùng/ngày trong tháng 1, giảm từ 475.000…"
+  "19:04 Năng lượng 5529: Theo lịch xếp hàng, nguồn cung 5 loại dầu thô Biển Bắc làm nền cho giá Brent giao ngay dự kiến trung bình 452.000 thùng/ngày trong tháng 1, giảm từ 475.000…",
+  "19:44 Nông sản 5531: Chi phí một suất thali nấu tại nhà tăng 11% trong tháng 11 khi lạm phát thực phẩm lan sang gạo, các loại đậu và dầu ăn"
  ]
 }
