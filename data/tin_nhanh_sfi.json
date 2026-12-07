@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12820,
+  "SFI Thông tin FA": 12821,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1730
  },
@@ -1060,11 +1060,11 @@
   "b8ff53e5e001",
   "b1a2bdc41cf3",
   "4730a6e71d52",
-  "bd4d581eb56c"
+  "bd4d581eb56c",
+  "3d22ab9e416a"
  ],
- "luot": "2026-12-07 11:15",
+ "luot": "2026-12-07 11:20",
  "bai": [
-  "17:03 Vĩ mô 5180: OECD dự báo Ngân hàng Trung ương Châu Âu (ECB) và Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất thêm một lần nữa",
   "17:05 Năng lượng 5181: Trung Quốc ban hành quy định xác định thu nhập bất hợp pháp trong xử phạt hành chính lĩnh vực năng lượng",
   "17:13 Vĩ mô 5182: El Niño mạnh kỷ lục có thể đẩy lạm phát toàn cầu qua ca cao, hành tây và phân bón",
   "17:15 Vĩ mô 5183: Khảo sát của BoE: Doanh nghiệp Anh kỳ vọng giá và tiền lương tăng chậm lại trong năm tới",
@@ -1263,6 +1263,7 @@
   "09:35 Năng lượng 5408: Lãnh đạo Ủy ban Nông nghiệp Hạ viện và Thượng viện Mỹ công bố dự luật nông nghiệp đã đàm phán xong, kêu gọi Quốc hội hành động",
   "10:01 Năng lượng 5439: Philippines tăng cường năng lượng tái tạo để bù đắp ảnh hưởng của El Nifio đối với thủy điện",
   "10:16 Kim loại 5440: Hợp đồng cacbonat liti kỳ hạn giao dịch sôi động nhất trên thị trường Trung Quốc giảm 2% trong phiên xuống 84.460 nhân dân tệ/tấn",
-  "10:31 Nguyên liệu công nghiệp 5441: Các hợp đồng tương lai nội địa giao dịch sôi động nhất chủ yếu giảm vào giờ nghỉ trưa"
+  "10:31 Nguyên liệu công nghiệp 5441: Các hợp đồng tương lai nội địa giao dịch sôi động nhất chủ yếu giảm vào giờ nghỉ trưa",
+  "11:16 Vĩ mô 5442: Chỉ số PMI tổng hợp tháng 11 của UAE từ §SP§ Global 56,0 | Dự báo: -; Kỳ trước: 54,8"
  ]
 }
