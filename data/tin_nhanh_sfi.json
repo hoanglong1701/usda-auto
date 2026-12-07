@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12878,
+  "SFI Thông tin FA": 12880,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1746
  },
@@ -1110,12 +1110,12 @@
   "6f6d15a6bbab",
   "e13e8b632369",
   "787bb737ce0f",
-  "24e9cf1b414e"
+  "24e9cf1b414e",
+  "f5d6b475b5b2",
+  "cdb3aad5f735"
  ],
- "luot": "2026-12-07 16:00",
+ "luot": "2026-12-07 16:05",
  "bai": [
-  "21:08 Nguyên liệu công nghiệp 5240: Một số nhà máy xay dầu cọ ở Malaysia buộc tạm dừng hoạt động khi kho chứa đã cạn",
-  "21:10 Năng lượng 5241: Xuất khẩu diesel của Nga đạt mức cao nhất trong 5 tháng",
   "21:13 Vĩ mô 5242: Timiraos: Báo cáo việc làm gây nhiều tranh cãi, Fed vẫn có khả năng tăng lãi suất tuần tới",
   "21:14 Vĩ mô 5243: Nagel (ECB): Lạm phát đang quá cao",
   "21:15 Năng lượng 5244: Dầu Nga vận chuyển qua eo biển Thổ Nhĩ Kỳ chịu độ trễ dài nhất kể từ tháng 1",
@@ -1313,6 +1313,8 @@
   "15:33 Kim loại 5488: Sở Giao dịch Chứng khoán Hồng Kông (HKEX) và Sở Giao dịch Vàng Thượng Hải (SGE) dự kiến hợp tác ra mắt hợp đồng tương lai vàng định giá bằng nhân dân tệ, có…",
   "15:56 Năng lượng 5489: Giá dầu diesel bán lẻ Mỹ xuống dưới 5,50 USD/gallon lần đầu từ tháng 8",
   "15:59 Vĩ mô 5490: Ủy ban châu Âu sẽ công bố gói DiversifyEU nhằm giảm phụ thuộc chuỗi cung ứng hàng hóa thiết yếu",
-  "15:59 Năng lượng 5491: Đảng Lao động Na Uy cho biết thỏa hiệp ngân sách sẽ hạn chế khoan dầu ở các khu vực nhạy cảm thuộc biển Barents"
+  "15:59 Năng lượng 5491: Đảng Lao động Na Uy cho biết thỏa hiệp ngân sách sẽ hạn chế khoan dầu ở các khu vực nhạy cảm thuộc biển Barents",
+  "16:01 Kim loại 5492: Theo LME, tồn kho nhôm giảm 250 tấn, đồng giảm 3.175 tấn, thiếc giảm 50 tấn và chì giảm 1.275 tấn; kẽm tăng 425 tấn và niken không đổi",
+  "16:04 Năng lượng 5493: Đảng Trung tâm Na Uy cho biết thỏa thuận ngân sách sẽ không ảnh hưởng đến các khu vực đã được mở cho hoạt động thăm dò dầu khí"
  ]
 }
