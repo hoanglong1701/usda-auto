@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12943,
+  "SFI Thông tin FA": 12945,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1753
  },
@@ -1152,12 +1152,12 @@
   "ec709a4817f5",
   "00895b334a29",
   "0c85a551369e",
-  "60e1d7885c53"
+  "60e1d7885c53",
+  "f0032a17d259",
+  "b0826f6fcb6c"
  ],
- "luot": "2026-12-07 20:40",
+ "luot": "2026-12-07 20:45",
  "bai": [
-  "01:35 Năng lượng 5286: Theo ICE, trong tuần kết thúc ngày 01/12, nhà đầu cơ tăng vị thế mua ròng đối với dầu Brent 45.351 hợp đồng lên 175.264 hợp đồng",
-  "02:08 Kim loại 5287: Giá vàng kỳ hạn New York vượt mốc 3.800 USD/oz, tăng 0,77% trong ngày",
   "02:24 Năng lượng 5288: IRGC: Tàu chở dầu liên quan đến chuyển dầu bất hợp pháp phát nổ ở phía đông eo biển Hormuz",
   "02:30 Nguyên liệu công nghiệp 5289: Bunge có kế hoạch rút khỏi hoạt động kinh doanh đường sau thời gian thị trường suy giảm kéo dài",
   "02:33 Nguyên liệu công nghiệp 5290: Nguồn cung dồi dào và đồng real Brazil suy yếu đẩy giá cà phê giảm",
@@ -1355,6 +1355,8 @@
   "19:44 Nông sản 5531: Chi phí một suất thali nấu tại nhà tăng 11% trong tháng 11 khi lạm phát thực phẩm lan sang gạo, các loại đậu và dầu ăn",
   "19:52 Vĩ mô 5534: Lợi suất trái phiếu Chính phủ Anh kỳ hạn 30 năm giảm xuống 5,580%, mức thấp nhất trong bốn tuần; lợi suất kỳ hạn 2 năm giảm xuống 4,853%, mức thấp nhất trong…",
   "20:00 Vĩ mô 5535: Nhiều hợp đồng tương lai hàng hóa nội địa Trung Quốc giảm nhẹ khi mở cửa phiên đêm",
-  "20:31 Năng lượng 5536: Nga đẩy mạnh tấn công hạ tầng năng lượng Ukraine, nhu cầu tài trợ sửa chữa lập kỷ lục"
+  "20:31 Năng lượng 5536: Nga đẩy mạnh tấn công hạ tầng năng lượng Ukraine, nhu cầu tài trợ sửa chữa lập kỷ lục",
+  "20:44 Vĩ mô 5537: Hernández de Cos: Một số yếu tố, bao gồm thương mại và năng lượng, có thể gây lạm phát",
+  "20:45 Vĩ mô 5538: Hernández de Cos: Bất định đang gia tăng"
  ]
 }
