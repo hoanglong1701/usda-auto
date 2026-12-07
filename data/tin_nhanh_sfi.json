@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12971,
+  "SFI Thông tin FA": 12972,
   "SFI - Báo cáo hàng hóa": 392,
   "SFI Thông tin Nông sản": 1756
  },
@@ -1172,11 +1172,11 @@
   "3564d55150f5",
   "cfcaacd091a0",
   "2cfdcbdb3e19",
-  "e2e2abaeb470"
+  "e2e2abaeb470",
+  "514a8a3959eb"
  ],
- "luot": "2026-12-07 22:10",
+ "luot": "2026-12-07 22:15",
  "bai": [
-  "06:20 Nông sản 5308: Triển vọng đậu tương Brazil vẫn ổn định dù độ ẩm đất giảm",
   "07:01 Kim loại 5309: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 04/12/2026",
   "07:38 Nông sản 5310: Giá đậu tương Mỹ ngày 5/12/2026 nhu cầu mạnh nhưng rủi ro thuế quan",
   "07:54 Năng lượng 5311: Trump: Mỹ sở hữu 65 tỷ thùng dầu của Venezuela sau khi kiểm soát nước này",
@@ -1375,6 +1375,7 @@
   "21:49 Vĩ mô 5553: Ứng viên Chủ tịch ECB De Cos: Các cơ quan giám sát phải đặt an ninh mạng làm ưu tiên ổn định",
   "21:56 Vĩ mô 5554: Hernández de Cos: Mọi quyết định của ECB phải được biện minh bằng nhiệm vụ của ngân hàng",
   "22:01 Vĩ mô 5555: Phần lớn hợp đồng tương lai hàng hóa Trung Quốc đóng cửa lẫn lộn lúc 23:00",
-  "22:04 Năng lượng 5556: Theo Iran, tàu chở dầu bốc cháy sau khi trúng thủy lôi ở phía đông eo biển Hormuz"
+  "22:04 Năng lượng 5556: Theo Iran, tàu chở dầu bốc cháy sau khi trúng thủy lôi ở phía đông eo biển Hormuz",
+  "22:13 Vĩ mô 5557: Lộ trình tái cơ cấu danh mục của ETF chủ động"
  ]
 }
