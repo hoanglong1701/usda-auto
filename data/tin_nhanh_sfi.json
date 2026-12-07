@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12973,
+  "SFI Thông tin FA": 12974,
   "SFI - Báo cáo hàng hóa": 392,
   "SFI Thông tin Nông sản": 1756
  },
@@ -1174,12 +1174,12 @@
   "2cfdcbdb3e19",
   "e2e2abaeb470",
   "514a8a3959eb",
-  "9225461708b9"
+  "9225461708b9",
+  "fa2b7f710e54",
+  "72e1a24fa65a"
  ],
- "luot": "2026-12-07 22:25",
+ "luot": "2026-12-07 22:30",
  "bai": [
-  "07:38 Nông sản 5310: Giá đậu tương Mỹ ngày 5/12/2026 nhu cầu mạnh nhưng rủi ro thuế quan",
-  "07:54 Năng lượng 5311: Trump: Mỹ sở hữu 65 tỷ thùng dầu của Venezuela sau khi kiểm soát nước này",
   "10:21 Nông sản 5313: Nhật Bản xác nhận ổ dịch cúm gia cầm đầu tiên của mùa tại Kyushu",
   "10:40 Năng lượng 5314: Quỹ đầu cơ tăng mạnh vị thế mua dầu nhanh nhất kể từ tháng 8",
   "10:54 Nguyên liệu công nghiệp 5319: Giá bông futures tăng nhờ nhu cầu xuất khẩu mạnh và nguồn cung toàn cầu thắt chặt hơn",
@@ -1377,6 +1377,8 @@
   "22:01 Vĩ mô 5555: Phần lớn hợp đồng tương lai hàng hóa Trung Quốc đóng cửa lẫn lộn lúc 23:00",
   "22:04 Năng lượng 5556: Theo Iran, tàu chở dầu bốc cháy sau khi trúng thủy lôi ở phía đông eo biển Hormuz",
   "22:13 Vĩ mô 5557: Lộ trình tái cơ cấu danh mục của ETF chủ động",
-  "22:22 Năng lượng 5558: Hải quân Iran cho biết một tàu chở dầu trúng thủy lôi và bốc cháy ở phía đông eo biển Hormuz"
+  "22:22 Năng lượng 5558: Hải quân Iran cho biết một tàu chở dầu trúng thủy lôi và bốc cháy ở phía đông eo biển Hormuz",
+  "22:27 Năng lượng 5559: Báo cáo UKMTO về sự cố tại eo biển Hormuz",
+  "22:27 Năng lượng 5560: Tàu chở dầu bị đạn không xác định trúng tàu tại eo biển Hormuz"
  ]
 }
