@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13032,
+  "SFI Thông tin FA": 13033,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1760
+  "SFI Thông tin Nông sản": 1761
  },
  "hash": [
   "42fcba482763",
@@ -1217,11 +1217,11 @@
   "313736837c4c",
   "5828ce0caeb1",
   "2297cc60f0b4",
-  "721b023b6c68"
+  "721b023b6c68",
+  "b70daccb6389"
  ],
- "luot": "2026-12-08 03:55",
+ "luot": "2026-12-08 04:00",
  "bai": [
-  "13:04 Vĩ mô 5366: Viện Nghiên cứu Kinh tế Đức dự báo thâm hụt ngân sách Đức năm 2027 vượt 200 tỷ euro",
   "13:20 Vĩ mô 5367: BOJ được cho là sẽ nâng lãi suất chính sách lên 1,5% tại cuộc họp 17-18/12",
   "14:24 Năng lượng 5368: Cao (Quyền Bộ trưởng Hải quân Mỹ): Hơn 4.000 tàu thương mại đã đi qua eo biển và 1,9 tỷ thùng dầu đã được vận chuyển, nhờ các hành động của Mỹ trong Chiến dịch…",
   "15:18 Nông sản 5369: Giá gạo xuất khẩu của Việt Nam đã giảm gần 5%",
@@ -1420,6 +1420,7 @@
   "03:01 Năng lượng 5598: Vance: Mỹ hiện không có kế hoạch hành động quân sự quy mô lớn, nhưng Trump có thể thay đổi hướng đi",
   "03:08 Năng lượng 5599: Tàu chở LNG bị đạn không xác định trúng khi rời eo biển Hormuz",
   "03:08 Năng lượng 5600: Theo UKMTO, đám cháy trên một tàu chở LNG hiện vẫn chưa được kiểm soát hoàn toàn",
-  "03:25 Năng lượng 5601: Ngoại trưởng Iran cho biết thỏa thuận hạt nhân vẫn có thể đạt được qua con đường ngoại giao"
+  "03:25 Năng lượng 5601: Ngoại trưởng Iran cho biết thỏa thuận hạt nhân vẫn có thể đạt được qua con đường ngoại giao",
+  "03:58 Nông sản 5602: Từ xuất khẩu đậu tương đến giao dịch bò thịt: Các yếu tố thị trường cần theo dõi trong tuần này - RFD-TV"
  ]
 }
