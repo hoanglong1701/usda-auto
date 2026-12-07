@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12959,
+  "SFI Thông tin FA": 12960,
   "SFI - Báo cáo hàng hóa": 392,
-  "SFI Thông tin Nông sản": 1753
+  "SFI Thông tin Nông sản": 1754
  },
  "hash": [
   "42fcba482763",
@@ -1162,12 +1162,12 @@
   "a9734664e64b",
   "283990369e9d",
   "a1da34fd80f9",
-  "da21037c45a0"
+  "da21037c45a0",
+  "746a8e430ba7",
+  "d64523ac06c1"
  ],
- "luot": "2026-12-07 21:20",
+ "luot": "2026-12-07 21:25",
  "bai": [
-  "03:33 Kim loại 5296: Theo CFTC, trong tuần kết thúc ngày 01/12, nhà đầu cơ tăng vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ kỳ hạn 2 năm trên CBOT 49.222 hợp…",
-  "03:33 Kim loại 5297: Theo CFTC, trong tuần kết thúc ngày 01/12, nhà đầu cơ giảm vị thế bán ròng đối với hợp đồng tương lai hợp đồng tương lai Ultra trái phiếu Kho bạc Mỹ trên CBOT…",
   "03:35 Nông sản 5298: Giá lúa mì Argentina và Australia, ngày 4/12/2026 xu hướng giảm do vụ mùa lớn hơn",
   "03:41 Vĩ mô 5299: Hassett: Cho rằng Fed sẽ tăng lãi suất, nhưng không nên làm vậy",
   "04:07 Năng lượng 5300: Các nguồn tin cho biết Exxon đã kiểm tra dự án dầu mỏ quan trọng của Venezuela mà Trung Quốc có cổ phần",
@@ -1365,6 +1365,8 @@
   "20:57 Vĩ mô 5543: Ứng cử viên chủ tịch ECB Hernández de Cos cho biết các tiêu chí đủ điều kiện của Công cụ Bảo vệ Truyền dẫn (TPI) nên làm giảm bớt lo ngại về rủi ro đạo đức",
   "21:05 Vĩ mô 5544: Ứng cử viên chủ tịch ECB Hernández de Cos: Trong ngắn hạn, AI đang thúc đẩy nhu cầu nhiều hơn nguồn cung, thông qua xuất khẩu, đầu tư và thậm chí cả tiêu dùng",
   "21:14 Vĩ mô 5545: Lạm phát gần gấp đôi mục tiêu, Chủ tịch ECB được chỉ định tín hiệu sẵn sàng hành động quyết liệt",
-  "21:20 Nông sản 5546: Ngày 07/12/2026, USDA xác nhận hợp đồng xuất khẩu 141.000 tấn đậu tương của Mỹ đến điểm đến chưa xác định, giao trong niên vụ 2026/27"
+  "21:20 Nông sản 5546: Ngày 07/12/2026, USDA xác nhận hợp đồng xuất khẩu 141.000 tấn đậu tương của Mỹ đến điểm đến chưa xác định, giao trong niên vụ 2026/27",
+  "21:25 Nguyên liệu công nghiệp 5547: Giá cà phê tiến gần vùng hỗ trợ 262,06 khi áp lực bán chi phối thị trường và điều kiện quá bán xuất hiện",
+  "21:25 Nguyên liệu công nghiệp 5548: Dự báo giá đường thô: nhiều khả năng đi ngang trong ngắn hạn khi lực bán chi phối đà giá"
  ]
 }
