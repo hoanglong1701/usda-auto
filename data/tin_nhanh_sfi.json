@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12965,
+  "SFI Thông tin FA": 12967,
   "SFI - Báo cáo hàng hóa": 392,
-  "SFI Thông tin Nông sản": 1754
+  "SFI Thông tin Nông sản": 1755
  },
  "hash": [
   "42fcba482763",
@@ -1167,12 +1167,12 @@
   "d64523ac06c1",
   "1b64ec81d558",
   "eba62d63a9f2",
-  "425c1b27d277"
+  "425c1b27d277",
+  "b225cb02b91c",
+  "3564d55150f5"
  ],
- "luot": "2026-12-07 21:45",
+ "luot": "2026-12-07 21:50",
  "bai": [
-  "04:10 Năng lượng 5303: Theo CFTC, vị thế đầu cơ đối với dầu WTI trong tuần kết thúc ngày 01/12 được ghi nhận, xem bảng vị thế chi tiết",
-  "05:57 Nông sản 5304: Giá gạo Việt Nam có khả năng chịu áp lực giảm khi Philippines tạm ngừng mua",
   "05:59 Năng lượng 5305: Theo WSJ, một máy bay chiến đấu F-16 đã rơi gần eo biển Hormuz vào thứ Sáu; phi công được cứu bởi một tàu không người lái của Mỹ",
   "06:01 Năng lượng 5306: Theo WSJ, một máy bay chiến đấu F-16 của Mỹ đã rơi gần eo biển Hormuz vào thứ Sáu; Mỹ vẫn đang xác định nguyên nhân vụ rơi máy bay ở gần Iran",
   "06:03 Nông sản 5307: Thời tiết nông nghiệp: Mưa lớn làm chậm tiến độ thu hoạch khi tình trạng hạn hán ở miền Tây giảm bớt",
@@ -1370,6 +1370,8 @@
   "21:25 Nguyên liệu công nghiệp 5548: Dự báo giá đường thô: nhiều khả năng đi ngang trong ngắn hạn khi lực bán chi phối đà giá",
   "21:27 Vĩ mô 5549: Ứng viên chủ tịch ECB Hernández de Cos cho biết sẽ chờ ý kiến của các nhân viên về việc trả lãi cho dự trữ",
   "21:27 Vĩ mô 5550: Hernández de Cos: Mục tiêu của việc trả lãi cho dự trữ là truyền dẫn chính sách tiền tệ",
-  "21:41 Vĩ mô 5551: Ứng viên chủ tịch ECB Hernández de Cos: Rủi ro AI gây sức ép lên việc làm là có thật"
+  "21:41 Vĩ mô 5551: Ứng viên chủ tịch ECB Hernández de Cos: Rủi ro AI gây sức ép lên việc làm là có thật",
+  "21:47 Nông sản 5552: Nam Úc nâng dự báo sản lượng lúa mì, lúa mạch và đậu lăng",
+  "21:49 Vĩ mô 5553: Ứng viên Chủ tịch ECB De Cos: Các cơ quan giám sát phải đặt an ninh mạng làm ưu tiên ổn định"
  ]
 }
