@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12861,
+  "SFI Thông tin FA": 12862,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1741
  },
@@ -1095,11 +1095,11 @@
   "dfecf16d4def",
   "9dbc61886033",
   "454670c1ecc6",
-  "65b70a5f6498"
+  "65b70a5f6498",
+  "119ae8babc50"
  ],
- "luot": "2026-12-07 15:00",
+ "luot": "2026-12-07 15:05",
  "bai": [
-  "20:30 Vĩ mô 5222: Báo cáo việc làm tháng 11 ở Mỹ: Thu nhập trung bình theo giờ (YoY): 3,0% | dự báo 3,0% | trước 3,1%",
   "20:30 Vĩ mô 5223: Việc làm phi nông nghiệp Mỹ tháng 11 giảm 6.000 việc, trái với kỳ vọng tăng 90.000",
   "20:31 Vĩ mô 5224: Chỉ số đô la Mỹ (DXY) giảm nhanh hơn 40 điểm sau báo cáo việc làm phi nông nghiệp Mỹ, xuống dưới mức 105 và giảm 0,04% trong ngày",
   "20:31 Kim loại 5225: Hợp đồng bạc Thượng Hải gần nhất thu hẹp mức giảm xuống dưới 2%, và vàng Thượng Hải thu hẹp mức giảm xuống dưới 1% khi giá kim loại quý phục hồi",
@@ -1298,6 +1298,7 @@
   "14:50 Nông sản 5473: Giá ngô Ấn Độ, ngày 7/12/2026 1,319 EUR/kg FOB",
   "14:51 Vĩ mô 5474: Theo các nguồn tin, BoJ có thể thận trọng với việc tăng lãi suất liên tiếp, mức tăng lãi suất 50 điểm cơ bản lớn hơn bình thường",
   "14:51 Vĩ mô 5475: Theo nguồn tin, Ngân hàng Trung ương Nhật Bản (BoJ) dự kiến sẽ nâng lãi suất chính sách từ 1,25% lên 1,5% vào tháng 12, với sự hỗ trợ từ chính phủ",
-  "14:51 Vĩ mô 5476: Theo các nguồn tin, Ngân hàng Trung ương Nhật Bản (BoJ) có thể thận trọng với việc tăng lãi suất liên tiếp và một đợt tăng 50 điểm cơ bản lớn hơn bình thường"
+  "14:51 Vĩ mô 5476: Theo các nguồn tin, Ngân hàng Trung ương Nhật Bản (BoJ) có thể thận trọng với việc tăng lãi suất liên tiếp và một đợt tăng 50 điểm cơ bản lớn hơn bình thường",
+  "15:04 Vĩ mô 5477: Theo PBOC, dự trữ ngoại hối của Trung Quốc ở mức 3,384 nghìn tỷ USD vào cuối tháng 11, giảm 21,05 tỷ USD so với cuối tháng 10"
  ]
 }
