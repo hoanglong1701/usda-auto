@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12868,
+  "SFI Thông tin FA": 12871,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1743
+  "SFI Thông tin Nông sản": 1744
  },
  "hash": [
   "42fcba482763",
@@ -1102,12 +1102,12 @@
   "293c90ecb1d5",
   "8395f27da8bb",
   "65dc406daa15",
-  "c2c22f0da45e"
+  "c2c22f0da45e",
+  "a680c246b9f2",
+  "878127102b4b"
  ],
- "luot": "2026-12-07 15:20",
+ "luot": "2026-12-07 15:25",
  "bai": [
-  "20:34 Vĩ mô 5229: Sau báo cáo việc làm, thị trường vẫn duy trì kỳ vọng Fed tăng lãi suất vào tuần tới nhưng thu hẹp cược về các đợt tăng tiếp theo trong năm 2027",
-  "20:36 Vĩ mô 5230: GBP/USD tăng trên 1,30, lên 0,25% trong ngày; EUR/USD tăng hơn 50 pips lên 1.0848",
   "20:37 Vĩ mô 5231: Lợi suất trái phiếu chính phủ Đức kỳ hạn 10 năm giảm thêm sau số liệu việc làm Mỹ, xuống 3,25% với mức giảm 5,5 điểm cơ bản",
   "20:41 Vĩ mô 5234: Timiraos: Việc làm khu vực tư nhân Mỹ trung bình tăng 61.000 việc mỗi tháng trong sáu tháng đến tháng 11, thấp hơn các tháng gần đây nhưng cao hơn mức 26.000…",
   "20:45 Năng lượng 5235: Mức chiết khấu dầu Urals của Nga mở rộng vẫn không ngăn được Ấn Độ mua dầu Ả Rập Xê Út",
@@ -1305,6 +1305,8 @@
   "15:08 Nguyên liệu công nghiệp 5480: Theo Chính phủ siết chặt quy định bán đường, các nhà máy phải bán 100% hạn ngạch tháng 12",
   "15:11 Vĩ mô 5481: Dự trữ ngoại hối Trung Quốc giảm 21 tỷ USD xuống 3,3841 nghìn tỷ USD trong tháng 11",
   "15:14 Nông sản 5482: Giá lúa mạch Ukraine, ngày 7/12/2026 0,128 EUR/kg FOB",
-  "15:14 Nông sản 5483: Giá ngô toàn cầu, ngày 7/12/2026 0,118 EUR/kg FOB"
+  "15:14 Nông sản 5483: Giá ngô toàn cầu, ngày 7/12/2026 0,118 EUR/kg FOB",
+  "15:20 Nguyên liệu công nghiệp 5484: Nông sản hôm nay 7,12: Giá cà phê và hồ tiêu tăng mạnh trong ngày đầu tuần mới",
+  "15:23 Năng lượng 5485: Giá dầu diesel bán lẻ tại Mỹ giảm xuống dưới 5,50 USD/gallon lần đầu tiên kể từ tháng 8"
  ]
 }
