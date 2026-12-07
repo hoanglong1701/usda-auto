@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12977,
+  "SFI Thông tin FA": 12982,
   "SFI - Báo cáo hàng hóa": 392,
   "SFI Thông tin Nông sản": 1757
  },
@@ -1178,15 +1178,15 @@
   "fa2b7f710e54",
   "72e1a24fa65a",
   "8c489d18e949",
-  "25f82bc9da90"
+  "25f82bc9da90",
+  "e0a8863d9dce",
+  "80167bf74647",
+  "4bd260de4050",
+  "9846a75936d1",
+  "b05522bed3ea"
  ],
- "luot": "2026-12-07 23:00",
+ "luot": "2026-12-07 23:05",
  "bai": [
-  "10:54 Nguyên liệu công nghiệp 5319: Giá bông futures tăng nhờ nhu cầu xuất khẩu mạnh và nguồn cung toàn cầu thắt chặt hơn",
-  "12:30 Nguyên liệu công nghiệp 5322: Malaysia sẽ thúc đẩy mở rộng khả năng tiếp cận thị trường dầu cọ khi đảm nhiệm chủ tịch hội đồng các nhà sản xuất toàn cầu vào năm 2027",
-  "12:47 Năng lượng 5323: Thượng nghị sĩ Duckworth kêu gọi cắt ngân sách chiến dịch chống Iran sau vụ F-16 rơi gần eo biển Hormuz",
-  "13:46 Nguyên liệu công nghiệp 5324: Giá lương thực toàn cầu giảm tháng thứ hai liên tiếp khi giá đường giảm gần 10%",
-  "13:59 Nông sản 5325: Nga cho biết đã tấn công một tàu chở vật tư quân sự cho Ukraine ở Biển Đen",
   "14:02 Năng lượng 5326: Theo Iran, F-16 Mỹ rơi gần Hormuz do bị tên lửa từ máy bay Mỹ khác bắn trúng",
   "14:25 Năng lượng 5327: Theo nguồn tin, Saudi Arabia đặt giá bán chính thức (OSP) dầu Arab Light tháng 1 sang châu Á thấp hơn 8 USD/thùng so với mức trung bình Oman/Dubai",
   "14:34 Nông sản 5328: Giá đậu tương chịu áp lực từ giá khô đậu tương yếu, dù nhu cầu Trung Quốc mạnh",
@@ -1381,6 +1381,11 @@
   "22:27 Năng lượng 5559: Báo cáo UKMTO về sự cố tại eo biển Hormuz",
   "22:27 Năng lượng 5560: Tàu chở dầu bị đạn không xác định trúng tàu tại eo biển Hormuz",
   "22:32 Năng lượng 5561: Ngoại trưởng Iran Araghchi: Iran sẵn sàng hủy bỏ hạn chế vận tải tại Hormuz nếu Mỹ tuân thủ thỏa thuận Islamabad",
-  "22:36 Nguyên liệu công nghiệp 5562: Giá cà phê Robusta giảm phiên thứ ba liên tiếp do triển vọng nguồn cung từ Việt Nam và Brazil"
+  "22:36 Nguyên liệu công nghiệp 5562: Giá cà phê Robusta giảm phiên thứ ba liên tiếp do triển vọng nguồn cung từ Việt Nam và Brazil",
+  "23:00 Vĩ mô 5563: Kỳ vọng lạm phát một năm của người tiêu dùng Mỹ theo khảo sát của Fed New York giảm xuống 3,5% trong tháng 11, từ mức 3,91% trước đó",
+  "23:02 Vĩ mô 5564: Theo Fed New York, kỳ vọng lạm phát 3 năm của Mỹ trong tháng 11 ở mức 3,2%, giảm từ 3,3%",
+  "23:03 Vĩ mô 5565: Theo Fed New York, khảo sát tháng 11 cho thấy quan điểm trái chiều về tình hình tài chính hiện tại và tương lai",
+  "23:03 Vĩ mô 5566: Theo Fed New York, kỳ vọng về việc mất việc làm trong tương lai của tháng 11 ở mức cao nhất kể từ tháng 3/2025",
+  "23:04 Vĩ mô 5567: Theo Fed New York, kỳ vọng lạm phát 3 năm của người tiêu dùng Mỹ trong tháng 11 giảm xuống 3,19%, từ mức 3,29% trước đó"
  ]
 }
