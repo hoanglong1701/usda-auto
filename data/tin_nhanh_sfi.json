@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12863,
+  "SFI Thông tin FA": 12867,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1742
+  "SFI Thông tin Nông sản": 1743
  },
  "hash": [
   "42fcba482763",
@@ -1099,13 +1099,13 @@
   "119ae8babc50",
   "91f26c589f1e",
   "eaef07758388",
-  "293c90ecb1d5"
+  "293c90ecb1d5",
+  "8395f27da8bb",
+  "65dc406daa15",
+  "c2c22f0da45e"
  ],
- "luot": "2026-12-07 15:10",
+ "luot": "2026-12-07 15:15",
  "bai": [
-  "20:32 Vĩ mô 5226: Bộ Lao động Mỹ điều chỉnh giảm tổng cộng 78.000 việc làm phi nông nghiệp của tháng 9 và tháng 10",
-  "20:32 Kim loại 5227: Sau khi Bộ Lao động Mỹ công bố số liệu việc làm phi nông nghiệp, giá vàng giao ngay tăng gần 70 USD lên 3.074 USD/ounce. Giá bạc giao ngay ở mức 44,78 USD/ounce",
-  "20:32 Vĩ mô 5228: Số liệu kinh tế tháng 11 ở Mỹ: Thu nhập trung bình theo giờ (MoM): 0,2% | dự báo 0,3% | trước 0,4%",
   "20:34 Vĩ mô 5229: Sau báo cáo việc làm, thị trường vẫn duy trì kỳ vọng Fed tăng lãi suất vào tuần tới nhưng thu hẹp cược về các đợt tăng tiếp theo trong năm 2027",
   "20:36 Vĩ mô 5230: GBP/USD tăng trên 1,30, lên 0,25% trong ngày; EUR/USD tăng hơn 50 pips lên 1.0848",
   "20:37 Vĩ mô 5231: Lợi suất trái phiếu chính phủ Đức kỳ hạn 10 năm giảm thêm sau số liệu việc làm Mỹ, xuống 3,25% với mức giảm 5,5 điểm cơ bản",
@@ -1302,6 +1302,9 @@
   "15:04 Vĩ mô 5477: Theo PBOC, dự trữ ngoại hối của Trung Quốc ở mức 3,384 nghìn tỷ USD vào cuối tháng 11, giảm 21,05 tỷ USD so với cuối tháng 10",
   "15:08 Nông sản 5478: Giá lúa mì FOB Ukraine ngày 07/12/2026 ở mức 0,149 EUR/kg, nhích tăng nhờ nhu cầu xuất khẩu, trong khi vụ mùa lớn hơn của Argentina và giới hạn đấu thầu của…",
   "15:08 Nông sản 5479: Giá gạo FOB New Delhi ngày 07/12/2026 ở mức 0,87 EUR/kg, ổn định so với tuần trước khi giá kỳ hạn CBOT nhích tăng",
-  "15:08 Nguyên liệu công nghiệp 5480: Theo Chính phủ siết chặt quy định bán đường, các nhà máy phải bán 100% hạn ngạch tháng 12"
+  "15:08 Nguyên liệu công nghiệp 5480: Theo Chính phủ siết chặt quy định bán đường, các nhà máy phải bán 100% hạn ngạch tháng 12",
+  "15:11 Vĩ mô 5481: Dự trữ ngoại hối Trung Quốc giảm 21 tỷ USD xuống 3,3841 nghìn tỷ USD trong tháng 11",
+  "15:14 Nông sản 5482: Giá lúa mạch Ukraine, ngày 7/12/2026 0,128 EUR/kg FOB",
+  "15:14 Nông sản 5483: Giá ngô toàn cầu, ngày 7/12/2026 0,118 EUR/kg FOB"
  ]
 }
