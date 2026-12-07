@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12876,
+  "SFI Thông tin FA": 12878,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1746
  },
@@ -1107,13 +1107,13 @@
   "878127102b4b",
   "e7fbc890b84b",
   "46cef981a357",
-  "6f6d15a6bbab"
+  "6f6d15a6bbab",
+  "e13e8b632369",
+  "787bb737ce0f",
+  "24e9cf1b414e"
  ],
- "luot": "2026-12-07 15:55",
+ "luot": "2026-12-07 16:00",
  "bai": [
-  "20:45 Vĩ mô 5236: Trump: TSMC có thể xây nhà máy tại Texas",
-  "20:53 Vĩ mô 5237: Hodge (Natixis): Chỉ một số liệu việc làm cực kỳ bất ngờ, cao hơn hoặc thấp hơn kỳ vọng rất nhiều, mới có thể làm lung lay kỳ vọng nền tảng về đợt tăng lãi…",
-  "20:57 Nông sản 5238: Ngày 03/12/2026, USDA xác nhận hợp đồng xuất khẩu 259.000 tấn đậu tương của Mỹ đến Trung Quốc, giao trong niên vụ 2026/27",
   "21:08 Nguyên liệu công nghiệp 5240: Một số nhà máy xay dầu cọ ở Malaysia buộc tạm dừng hoạt động khi kho chứa đã cạn",
   "21:10 Năng lượng 5241: Xuất khẩu diesel của Nga đạt mức cao nhất trong 5 tháng",
   "21:13 Vĩ mô 5242: Timiraos: Báo cáo việc làm gây nhiều tranh cãi, Fed vẫn có khả năng tăng lãi suất tuần tới",
@@ -1310,6 +1310,9 @@
   "15:23 Năng lượng 5485: Giá dầu diesel bán lẻ tại Mỹ giảm xuống dưới 5,50 USD/gallon lần đầu tiên kể từ tháng 8",
   "15:26 Nguyên liệu công nghiệp 5486: Giá đường Granulated PL ngày 07/12/2026 ở mức 0,58 EUR/kg FCA",
   "15:32 Nguyên liệu công nghiệp 5487: Giá đường thô Brazil FOB ngày 07/12/2026 ở mức 0,511 EUR/kg",
-  "15:33 Kim loại 5488: Sở Giao dịch Chứng khoán Hồng Kông (HKEX) và Sở Giao dịch Vàng Thượng Hải (SGE) dự kiến hợp tác ra mắt hợp đồng tương lai vàng định giá bằng nhân dân tệ, có…"
+  "15:33 Kim loại 5488: Sở Giao dịch Chứng khoán Hồng Kông (HKEX) và Sở Giao dịch Vàng Thượng Hải (SGE) dự kiến hợp tác ra mắt hợp đồng tương lai vàng định giá bằng nhân dân tệ, có…",
+  "15:56 Năng lượng 5489: Giá dầu diesel bán lẻ Mỹ xuống dưới 5,50 USD/gallon lần đầu từ tháng 8",
+  "15:59 Vĩ mô 5490: Ủy ban châu Âu sẽ công bố gói DiversifyEU nhằm giảm phụ thuộc chuỗi cung ứng hàng hóa thiết yếu",
+  "15:59 Năng lượng 5491: Đảng Lao động Na Uy cho biết thỏa hiệp ngân sách sẽ hạn chế khoan dầu ở các khu vực nhạy cảm thuộc biển Barents"
  ]
 }
