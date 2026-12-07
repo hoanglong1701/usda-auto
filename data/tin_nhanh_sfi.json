@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13036,
+  "SFI Thông tin FA": 13038,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1761
  },
@@ -1218,11 +1218,11 @@
   "5828ce0caeb1",
   "2297cc60f0b4",
   "721b023b6c68",
-  "b70daccb6389"
+  "b70daccb6389",
+  "7a48b3f98291"
  ],
- "luot": "2026-12-08 06:30",
+ "luot": "2026-12-08 06:35",
  "bai": [
-  "13:20 Vĩ mô 5367: BOJ được cho là sẽ nâng lãi suất chính sách lên 1,5% tại cuộc họp 17-18/12",
   "14:24 Năng lượng 5368: Cao (Quyền Bộ trưởng Hải quân Mỹ): Hơn 4.000 tàu thương mại đã đi qua eo biển và 1,9 tỷ thùng dầu đã được vận chuyển, nhờ các hành động của Mỹ trong Chiến dịch…",
   "15:18 Nông sản 5369: Giá gạo xuất khẩu của Việt Nam đã giảm gần 5%",
   "16:00 Nông sản 5370: Bapanas: Các nhà nhập khẩu không nên tích trữ đậu tương trong bối cảnh giá tăng",
@@ -1421,6 +1421,7 @@
   "03:08 Năng lượng 5599: Tàu chở LNG bị đạn không xác định trúng khi rời eo biển Hormuz",
   "03:08 Năng lượng 5600: Theo UKMTO, đám cháy trên một tàu chở LNG hiện vẫn chưa được kiểm soát hoàn toàn",
   "03:25 Năng lượng 5601: Ngoại trưởng Iran cho biết thỏa thuận hạt nhân vẫn có thể đạt được qua con đường ngoại giao",
-  "03:58 Nông sản 5602: Từ xuất khẩu đậu tương đến giao dịch bò thịt: Các yếu tố thị trường cần theo dõi trong tuần này - RFD-TV"
+  "03:58 Nông sản 5602: Từ xuất khẩu đậu tương đến giao dịch bò thịt: Các yếu tố thị trường cần theo dõi trong tuần này - RFD-TV",
+  "06:32 Nguyên liệu công nghiệp 5603: Du khách nước ngoài trải nghiệm hái cà phê tại trang trại ở Lâm Đồng"
  ]
 }
