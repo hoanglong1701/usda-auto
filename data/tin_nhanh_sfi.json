@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12853,
+  "SFI Thông tin FA": 12854,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1738
  },
@@ -1084,11 +1084,11 @@
   "d2842e672d9b",
   "a838a818d46e",
   "fd96a5e38a98",
-  "ffea05ae6193"
+  "ffea05ae6193",
+  "37516d6e9270"
  ],
- "luot": "2026-12-07 14:30",
+ "luot": "2026-12-07 14:35",
  "bai": [
-  "19:07 Nguyên liệu công nghiệp 5211: MPOB: Các nhà tinh luyện dầu cọ hiện đang hạn chế mua dầu cọ thô do giới hạn về kho chứa",
   "19:18 Năng lượng 5212: Theo Bộ Thương mại Trung Quốc, hạn ngạch nhập khẩu dầu nhiên liệu không qua thương mại nhà nước năm 2027 đặt ở mức 20 triệu tấn",
   "19:31 Nguyên liệu công nghiệp 5213: Triển vọng vụ cà phê arabica của Brazil bị ảnh hưởng nặng nề do mưa lớn",
   "19:43 Nguyên liệu công nghiệp 5214: Theo USDA, doanh số xuất khẩu bông Upland của Mỹ giảm 29%, trong khi lượng giao hàng bông Pima tăng mạnh",
@@ -1287,6 +1287,7 @@
   "13:57 Vĩ mô 5462: Gizi (Nomura): Lộ trình lãi suất Fed quan trọng hơn đợt tăng 25 điểm cơ bản sắp tới",
   "14:01 Vĩ mô 5463: Các hợp đồng tương lai hàng hóa Trung Quốc giao dịch hỗn hợp giữa phiên",
   "14:03 Nguyên liệu công nghiệp 5464: Nestle và Bunge đưa First Resources vào danh sách không mua do nghi ngờ vi phạm",
-  "14:26 Nông sản 5465: Giá đậu tương FOB Trung Quốc ngày 07/12/2026 0,82 EUR/kg FOB"
+  "14:26 Nông sản 5465: Giá đậu tương FOB Trung Quốc ngày 07/12/2026 0,82 EUR/kg FOB",
+  "14:31 Kim loại 5466: Theo Sở Giao dịch Vàng Thượng Hải, hợp đồng vàng T+D tăng 1,68% lên 807,2 nhân dân tệ/gram khi đóng cửa phiên thứ Hai"
  ]
 }
