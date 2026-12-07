@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12989,
+  "SFI Thông tin FA": 12994,
   "SFI - Báo cáo hàng hóa": 396,
-  "SFI Thông tin Nông sản": 1757
+  "SFI Thông tin Nông sản": 1758
  },
  "hash": [
   "42fcba482763",
@@ -1188,17 +1188,17 @@
   "ad8dda56994f",
   "2777c49e054d",
   "89d1dc19aab4",
-  "f00dc4edfb70"
+  "f00dc4edfb70",
+  "5194f8915610",
+  "110e6a1b0d51",
+  "7409064b1b31",
+  "918e9e0186c7",
+  "b922221512fe",
+  "d4b71b141dce",
+  "816f3a06f643"
  ],
- "luot": "2026-12-07 23:15",
+ "luot": "2026-12-07 23:33",
  "bai": [
-  "15:37 Vĩ mô 5331: Phó Thống đốc Ngân hàng Trung ương Trung Quốc cho biết: Trung Quốc sẽ tiếp tục thúc đẩy nhu cầu nội địa hiệu quả trong Kế hoạch 5 năm lần thứ 15",
-  "15:45 Năng lượng 5332: Lệnh ngừng bắn cục bộ lần thứ chín quanh Nhà máy điện hạt nhân Zaporizhzhia có hiệu lực",
-  "15:52 Năng lượng 5333: Kaabi (Bộ trưởng Năng lượng Qatar): Nhà máy khí-lỏng Pearl GTL của Qatar sẽ hoạt động trở lại trong vài tuần tới sau khi hoàn tất sửa chữa hư hại do tấn công…",
-  "15:57 Năng lượng 5334: Kaabi (Bộ trưởng Năng lượng Qatar): Việc đóng cửa eo biển Hormuz đã khiến Qatar thiệt hại hàng tỷ USD và ảnh hưởng nghiêm trọng đến doanh thu",
-  "16:40 Năng lượng 5336: Hãng tin bán chính thức của Iran rút lại thông tin cho rằng Iran bắn hạ F-16 của Mỹ",
-  "16:54 Năng lượng 5338: Theo UKMTO, một tàu chở dầu đang neo đậu đã bị một vật thể không xác định trúng phải, theo các quan chức quân sự",
-  "18:03 Nguyên liệu công nghiệp 5339: Malaysia sẽ mở rộng thị trường dầu cọ toàn cầu và bảo vệ nông hộ nhỏ trong năm tới",
   "20:49 Nông sản 5343: Giá gạo châu Á ngày 05/12/2026 duy trì ở mức cao do nguồn cung thắt chặt",
   "20:58 Năng lượng 5344: Iran cho rằng bất ổn ở eo biển Hormuz là hệ quả trực tiếp của xâm lược quân sự Mỹ–Israel",
   "21:10 Năng lượng 5345: Liên minh do Saudi dẫn đầu kêu gọi dân thường sơ tán khỏi trạm trung tâm Al-Sabaha của công ty dầu khí Yemen tại Sanaa vì an toàn",
@@ -1391,6 +1391,13 @@
   "23:08 Vĩ mô 5569: Theo Fed New York, kỳ vọng của hộ gia đình về việc thất nghiệp tăng trong năm tới giảm trong tháng 11 so với tháng 10",
   "23:08 Vĩ mô 5570: Theo Fed New York, kỳ vọng lạm phát 5 năm của Mỹ giữ ổn định ở mức 3% trong tháng 11",
   "23:14 Nông sản 5571: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 03/12/2026",
-  "23:14 Nông sản 5572: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 03/12/2026"
+  "23:14 Nông sản 5572: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 03/12/2026",
+  "23:17 Vĩ mô 5573: Boone (ECB): Ngân hàng trung ương phải hành động nhanh chóng khi kỳ vọng lệch khỏi mục tiêu",
+  "23:20 Vĩ mô 5574: Boone (ECB): ECB phải sẵn sàng điều chỉnh mọi công cụ của mình bất cứ lúc nào",
+  "23:30 Nông sản 5575: Đồng real Brazil biến động có thể gây khó khăn cho nông dân Mỹ đang nhắm tới xuất khẩu đậu tương",
+  "23:32 Năng lượng 5576: Theo Tân Hoa Xã, Trung Quốc có khả năng đáp ứng nhu cầu năng lượng mùa đông này",
+  "23:32 Kim loại 5577: Theo kết quả đấu thầu, tỷ lệ bid-cover của đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng đến ngày 7/12 đạt 2,61, giảm từ 2,7 trước đó",
+  "23:32 Vĩ mô 5578: Đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng ngày 7/12: lãi suất cao nhất 4,255%, tăng từ 4,22% trước đó",
+  "23:32 Vĩ mô 5579: Boone (ECB): Ổn định giá cả sẽ là ưu tiên hàng đầu của tôi"
  ]
 }
