@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12891,
+  "SFI Thông tin FA": 12892,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1746
  },
@@ -1119,11 +1119,11 @@
   "d3e467c85591",
   "663ed7caf7f6",
   "b866e6d148ce",
-  "baf09a6cb6e4"
+  "baf09a6cb6e4",
+  "202044c743da"
  ],
- "luot": "2026-12-07 16:45",
+ "luot": "2026-12-07 16:50",
  "bai": [
-  "21:29 Vĩ mô 5249: Nagel (ECB): Nhiệm vụ của ECB là chống lạm phát, và ECB đang làm những gì cần thiết",
   "21:30 Nông sản 5250: Ngày 04/12/2026, USDA xác nhận hợp đồng xuất khẩu 267.000 tấn đậu tương của Mỹ đến Trung Quốc, giao trong niên vụ 2026/27",
   "21:55 Vĩ mô 5251: Lợi suất trái phiếu Kho bạc Mỹ tiếp tục giảm, giảm 6-9 điểm cơ bản trong phiên",
   "22:00 Vĩ mô 5252: Kỳ vọng lạm phát 1 năm sơ bộ tháng 12 của Mỹ: 3,5% | Dự báo: 3,5%; Kỳ trước: 3,7%",
@@ -1322,6 +1322,7 @@
   "16:25 Vĩ mô 5497: Bailey (Thống đốc BoE): Kỳ vọng trái phiếu kỹ thuật số sẽ được phát hành trong quý I năm 2027",
   "16:31 Vĩ mô 5498: Lợi suất trái phiếu chính phủ Pháp 10 năm giảm 5 điểm cơ bản xuống 4,48%, trong khi chênh lệch với trái phiếu Đức 10 năm ở mức 125 điểm cơ bản",
   "16:39 Vĩ mô 5499: Bộ Tài chính Trung Quốc và một cơ quan chính phủ khác yêu cầu ít nhất 40% đầu tư quỹ bảo hiểm xã hội phải được phân bổ vào tiền gửi ngân hàng, chứng chỉ tiền…",
-  "16:40 Vĩ mô 5500: Bộ Tài chính Trung Quốc và một cơ quan khác yêu cầu Hội đồng Bảo hiểm xã hội quốc gia tăng cường năng lực phân bổ tài sản, đa dạng hóa rủi ro đầu tư và quản lý…"
+  "16:40 Vĩ mô 5500: Bộ Tài chính Trung Quốc và một cơ quan khác yêu cầu Hội đồng Bảo hiểm xã hội quốc gia tăng cường năng lực phân bổ tài sản, đa dạng hóa rủi ro đầu tư và quản lý…",
+  "16:46 Kim loại 5501: Citigroup mở rộng cho vay có vàng thế chấp khi khách hàng giàu tìm kiếm vàng vật chất"
  ]
 }
