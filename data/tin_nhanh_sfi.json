@@ -5,8 +5,8 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12957,
-  "SFI - Báo cáo hàng hóa": 391,
+  "SFI Thông tin FA": 12959,
+  "SFI - Báo cáo hàng hóa": 392,
   "SFI Thông tin Nông sản": 1753
  },
  "hash": [
@@ -1161,11 +1161,11 @@
   "d4bb1c12c5d6",
   "a9734664e64b",
   "283990369e9d",
-  "a1da34fd80f9"
+  "a1da34fd80f9",
+  "da21037c45a0"
  ],
- "luot": "2026-12-07 21:15",
+ "luot": "2026-12-07 21:20",
  "bai": [
-  "03:32 Năng lượng 5295: Theo CFTC, trong tuần kết thúc ngày 01/12, nhà đầu cơ tăng vị thế bán ròng đối với hợp đồng tương lai khí tự nhiên tại bốn thị trường NYMEX và ICE lớn thêm…",
   "03:33 Kim loại 5296: Theo CFTC, trong tuần kết thúc ngày 01/12, nhà đầu cơ tăng vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ kỳ hạn 2 năm trên CBOT 49.222 hợp…",
   "03:33 Kim loại 5297: Theo CFTC, trong tuần kết thúc ngày 01/12, nhà đầu cơ giảm vị thế bán ròng đối với hợp đồng tương lai hợp đồng tương lai Ultra trái phiếu Kho bạc Mỹ trên CBOT…",
   "03:35 Nông sản 5298: Giá lúa mì Argentina và Australia, ngày 4/12/2026 xu hướng giảm do vụ mùa lớn hơn",
@@ -1364,6 +1364,7 @@
   "20:57 Vĩ mô 5542: Bộ Chính trị Trung Quốc họp bàn kinh tế 2027, ưu tiên việc làm và nhu cầu nội địa",
   "20:57 Vĩ mô 5543: Ứng cử viên chủ tịch ECB Hernández de Cos cho biết các tiêu chí đủ điều kiện của Công cụ Bảo vệ Truyền dẫn (TPI) nên làm giảm bớt lo ngại về rủi ro đạo đức",
   "21:05 Vĩ mô 5544: Ứng cử viên chủ tịch ECB Hernández de Cos: Trong ngắn hạn, AI đang thúc đẩy nhu cầu nhiều hơn nguồn cung, thông qua xuất khẩu, đầu tư và thậm chí cả tiêu dùng",
-  "21:14 Vĩ mô 5545: Lạm phát gần gấp đôi mục tiêu, Chủ tịch ECB được chỉ định tín hiệu sẵn sàng hành động quyết liệt"
+  "21:14 Vĩ mô 5545: Lạm phát gần gấp đôi mục tiêu, Chủ tịch ECB được chỉ định tín hiệu sẵn sàng hành động quyết liệt",
+  "21:20 Nông sản 5546: Ngày 07/12/2026, USDA xác nhận hợp đồng xuất khẩu 141.000 tấn đậu tương của Mỹ đến điểm đến chưa xác định, giao trong niên vụ 2026/27"
  ]
 }
