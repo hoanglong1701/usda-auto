@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12886,
+  "SFI Thông tin FA": 12888,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1746
  },
@@ -1116,11 +1116,11 @@
   "d77bad4f6cc6",
   "f7ec2dd5c46e",
   "168dfdbfbdee",
-  "d3e467c85591"
+  "d3e467c85591",
+  "663ed7caf7f6"
  ],
- "luot": "2026-12-07 16:30",
+ "luot": "2026-12-07 16:35",
  "bai": [
-  "21:17 Vĩ mô 5246: Carl Weinberg: Không lo ngại việc làm phi nông nghiệp giảm vì Mỹ gần toàn dụng lao động",
   "21:22 Vĩ mô 5247: Blancato (Ladenburg Thalmann Asset Management)",
   "21:25 Vĩ mô 5248: BMO: Dữ liệu việc làm yếu, nhưng Fed vẫn có thể tăng lãi suất tuần tới",
   "21:29 Vĩ mô 5249: Nagel (ECB): Nhiệm vụ của ECB là chống lạm phát, và ECB đang làm những gì cần thiết",
@@ -1319,6 +1319,7 @@
   "16:11 Năng lượng 5494: Naftogaz cho biết các cuộc tấn công của Nga vào cơ sở khí đốt của công ty đã khiến một người thiệt mạng và ba người bị thương",
   "16:16 Năng lượng 5495: Hiệp hội dầu khí Na Uy bày tỏ thất vọng vì Đảng Lao động và Đảng Trung tâm lại ủng hộ hạn chế hoạt động dầu khí",
   "16:22 Năng lượng 5496: Tatneft của Nga là công ty mới nhất hạn chế bán nhiên liệu sau các đợt tấn công nhà máy lọc dầu Ukraine",
-  "16:25 Vĩ mô 5497: Bailey (Thống đốc BoE): Kỳ vọng trái phiếu kỹ thuật số sẽ được phát hành trong quý I năm 2027"
+  "16:25 Vĩ mô 5497: Bailey (Thống đốc BoE): Kỳ vọng trái phiếu kỹ thuật số sẽ được phát hành trong quý I năm 2027",
+  "16:31 Vĩ mô 5498: Lợi suất trái phiếu chính phủ Pháp 10 năm giảm 5 điểm cơ bản xuống 4,48%, trong khi chênh lệch với trái phiếu Đức 10 năm ở mức 125 điểm cơ bản"
  ]
 }
