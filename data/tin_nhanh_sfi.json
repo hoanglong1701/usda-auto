@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12946,
+  "SFI Thông tin FA": 12949,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1753
  },
@@ -1154,13 +1154,13 @@
   "0c85a551369e",
   "60e1d7885c53",
   "f0032a17d259",
-  "b0826f6fcb6c"
+  "b0826f6fcb6c",
+  "60a1c391a8bf",
+  "a031794a63ad",
+  "6f8fa3224d2d"
  ],
- "luot": "2026-12-07 20:50",
+ "luot": "2026-12-07 20:55",
  "bai": [
-  "02:24 Năng lượng 5288: IRGC: Tàu chở dầu liên quan đến chuyển dầu bất hợp pháp phát nổ ở phía đông eo biển Hormuz",
-  "02:30 Nguyên liệu công nghiệp 5289: Bunge có kế hoạch rút khỏi hoạt động kinh doanh đường sau thời gian thị trường suy giảm kéo dài",
-  "02:33 Nguyên liệu công nghiệp 5290: Nguồn cung dồi dào và đồng real Brazil suy yếu đẩy giá cà phê giảm",
   "03:06 Nông sản 5291: Các đề xuất thuế quan đang làm dấy lên lo ngại đối với nông dân trồng đậu tương Mỹ",
   "03:30 Nông sản 5292: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 01/12/2026",
   "03:32 Kim loại 5293: Theo CFTC, nhà đầu cơ giảm vị thế mua ròng đối với vàng COMEX 7.961 hợp đồng xuống 92.562 hợp đồng",
@@ -1357,6 +1357,9 @@
   "20:00 Vĩ mô 5535: Nhiều hợp đồng tương lai hàng hóa nội địa Trung Quốc giảm nhẹ khi mở cửa phiên đêm",
   "20:31 Năng lượng 5536: Nga đẩy mạnh tấn công hạ tầng năng lượng Ukraine, nhu cầu tài trợ sửa chữa lập kỷ lục",
   "20:44 Vĩ mô 5537: Hernández de Cos: Một số yếu tố, bao gồm thương mại và năng lượng, có thể gây lạm phát",
-  "20:45 Vĩ mô 5538: Hernández de Cos: Bất định đang gia tăng"
+  "20:45 Vĩ mô 5538: Hernández de Cos: Bất định đang gia tăng",
+  "20:51 Vĩ mô 5539: Hernández de Cos: Chính sách tiền tệ cũng liên quan đến việc ai kiểm soát hạ tầng thanh toán",
+  "20:52 Vĩ mô 5540: Hernández de Cos: Sẽ tiếp tục nỗ lực để ECB đa dạng hơn",
+  "20:55 Vĩ mô 5541: Ứng cử viên chủ tịch ECB Hernández de Cos cho biết các chính sách tài khóa thiếu lành mạnh có thể gây ra tác động lan tỏa tiêu cực"
  ]
 }
