@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13009,
+  "SFI Thông tin FA": 13010,
   "SFI - Báo cáo hàng hóa": 396,
   "SFI Thông tin Nông sản": 1760
  },
@@ -1205,11 +1205,11 @@
   "2972e49f3782",
   "43e4c07c4a2c",
   "11be4ab6da0e",
-  "0ff4ad00b175"
+  "0ff4ad00b175",
+  "aba8f5dee1b1"
  ],
- "luot": "2026-12-08 00:50",
+ "luot": "2026-12-08 00:55",
  "bai": [
-  "06:38 Nguyên liệu công nghiệp 5354: Giá dầu cọ giảm trong tuần do nhu cầu yếu",
   "07:32 Nông sản 5355: Vụ ngô Mỹ đứng thứ hai về sản lượng kỷ lục",
   "07:32 Nguyên liệu công nghiệp 5356: Giá cà phê hôm nay 06/12/2026 giá giảm trên cả hai sàn, thị trường theo dõi nguồn cung vụ mới",
   "08:40 Vĩ mô 5357: Huatai Securities dự báo Fed tăng lãi suất 25 điểm cơ bản tại cuộc họp FOMC tháng 12",
@@ -1408,6 +1408,7 @@
   "00:30 Kim loại 5586: Giá vàng giao ngay giảm xuống dưới 3.750 USD/oz, giảm 1,19% trong phiên",
   "00:32 Vĩ mô 5587: Brunnermeier (ECB): Mô hình kinh tế không thể dự báo tương lai, không nên chỉ dựa vào một mô hình duy nhất",
   "00:36 Nông sản 5588: Giá lúa mì giảm gần mức thấp nhất trong hai tuần do triển vọng nguồn cung dồi dào hơn",
-  "00:43 Vĩ mô 5589: Brunnermeier (ECB): Thận trọng khi định vị đồng euro như một lựa chọn thay thế cho đô la"
+  "00:43 Vĩ mô 5589: Brunnermeier (ECB): Thận trọng khi định vị đồng euro như một lựa chọn thay thế cho đô la",
+  "00:50 Năng lượng 5590: Lực lượng IRGC cho biết ba tàu chở dầu trúng thủy lôi và bốc cháy gần eo biển Hormuz"
  ]
 }
