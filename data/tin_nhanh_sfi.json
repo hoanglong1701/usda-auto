@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12996,
+  "SFI Thông tin FA": 12997,
   "SFI - Báo cáo hàng hóa": 396,
   "SFI Thông tin Nông sản": 1758
  },
@@ -1195,11 +1195,11 @@
   "918e9e0186c7",
   "b922221512fe",
   "d4b71b141dce",
-  "816f3a06f643"
+  "816f3a06f643",
+  "6b450372f143"
  ],
- "luot": "2026-12-08 00:05",
+ "luot": "2026-12-08 00:10",
  "bai": [
-  "20:49 Nông sản 5343: Giá gạo châu Á ngày 05/12/2026 duy trì ở mức cao do nguồn cung thắt chặt",
   "20:58 Năng lượng 5344: Iran cho rằng bất ổn ở eo biển Hormuz là hệ quả trực tiếp của xâm lược quân sự Mỹ–Israel",
   "21:10 Năng lượng 5345: Liên minh do Saudi dẫn đầu kêu gọi dân thường sơ tán khỏi trạm trung tâm Al-Sabaha của công ty dầu khí Yemen tại Sanaa vì an toàn",
   "22:19 Năng lượng 5346: Truyền thông Houthi cáo buộc Saudi Arabia tấn công công ty dầu khí tại Sanaa",
@@ -1398,6 +1398,7 @@
   "23:32 Năng lượng 5576: Theo Tân Hoa Xã, Trung Quốc có khả năng đáp ứng nhu cầu năng lượng mùa đông này",
   "23:32 Kim loại 5577: Theo kết quả đấu thầu, tỷ lệ bid-cover của đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng đến ngày 7/12 đạt 2,61, giảm từ 2,7 trước đó",
   "23:32 Vĩ mô 5578: Đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng ngày 7/12: lãi suất cao nhất 4,255%, tăng từ 4,22% trước đó",
-  "23:32 Vĩ mô 5579: Boone (ECB): Ổn định giá cả sẽ là ưu tiên hàng đầu của tôi"
+  "23:32 Vĩ mô 5579: Boone (ECB): Ổn định giá cả sẽ là ưu tiên hàng đầu của tôi",
+  "00:07 Năng lượng 5580: Khảo sát cho thấy sản lượng dầu thô của OPEC trong tháng 11 giảm do sự cố tại Saudi Arabia"
  ]
 }
