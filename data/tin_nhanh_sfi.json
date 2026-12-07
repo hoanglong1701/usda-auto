@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13008,
+  "SFI Thông tin FA": 13009,
   "SFI - Báo cáo hàng hóa": 396,
   "SFI Thông tin Nông sản": 1760
  },
@@ -1204,11 +1204,11 @@
   "31959811b13a",
   "2972e49f3782",
   "43e4c07c4a2c",
-  "11be4ab6da0e"
+  "11be4ab6da0e",
+  "0ff4ad00b175"
  ],
- "luot": "2026-12-08 00:40",
+ "luot": "2026-12-08 00:45",
  "bai": [
-  "04:04 Vĩ mô 5352: Hegseth (Bộ trưởng Quốc phòng Mỹ): Thúc giục Quốc hội thông qua ngân sách quốc phòng 1,5 nghìn tỷ USD mà Tổng thống Trump đề xuất, đồng thời cho rằng sức mạnh…",
   "06:38 Nguyên liệu công nghiệp 5354: Giá dầu cọ giảm trong tuần do nhu cầu yếu",
   "07:32 Nông sản 5355: Vụ ngô Mỹ đứng thứ hai về sản lượng kỷ lục",
   "07:32 Nguyên liệu công nghiệp 5356: Giá cà phê hôm nay 06/12/2026 giá giảm trên cả hai sàn, thị trường theo dõi nguồn cung vụ mới",
@@ -1407,6 +1407,7 @@
   "00:28 Vĩ mô 5585: Ứng cử viên kinh tế trưởng của Ngân hàng Trung ương Châu Âu Brunnermeier: Xây dựng bộ đệm tài chính là rất quan trọng",
   "00:30 Kim loại 5586: Giá vàng giao ngay giảm xuống dưới 3.750 USD/oz, giảm 1,19% trong phiên",
   "00:32 Vĩ mô 5587: Brunnermeier (ECB): Mô hình kinh tế không thể dự báo tương lai, không nên chỉ dựa vào một mô hình duy nhất",
-  "00:36 Nông sản 5588: Giá lúa mì giảm gần mức thấp nhất trong hai tuần do triển vọng nguồn cung dồi dào hơn"
+  "00:36 Nông sản 5588: Giá lúa mì giảm gần mức thấp nhất trong hai tuần do triển vọng nguồn cung dồi dào hơn",
+  "00:43 Vĩ mô 5589: Brunnermeier (ECB): Thận trọng khi định vị đồng euro như một lựa chọn thay thế cho đô la"
  ]
 }
