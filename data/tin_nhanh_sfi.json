@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12998,
+  "SFI Thông tin FA": 13000,
   "SFI - Báo cáo hàng hóa": 396,
   "SFI Thông tin Nông sản": 1758
  },
@@ -1196,12 +1196,12 @@
   "b922221512fe",
   "d4b71b141dce",
   "816f3a06f643",
-  "6b450372f143"
+  "6b450372f143",
+  "60047f44dfd1",
+  "e12cf3bc7081"
  ],
- "luot": "2026-12-08 00:20",
+ "luot": "2026-12-08 00:25",
  "bai": [
-  "20:58 Năng lượng 5344: Iran cho rằng bất ổn ở eo biển Hormuz là hệ quả trực tiếp của xâm lược quân sự Mỹ–Israel",
-  "21:10 Năng lượng 5345: Liên minh do Saudi dẫn đầu kêu gọi dân thường sơ tán khỏi trạm trung tâm Al-Sabaha của công ty dầu khí Yemen tại Sanaa vì an toàn",
   "22:19 Năng lượng 5346: Truyền thông Houthi cáo buộc Saudi Arabia tấn công công ty dầu khí tại Sanaa",
   "01:42 Năng lượng 5347: Lực lượng Vệ binh Cách mạng Iran cho biết năm tàu chở dầu không được phép đã phát nổ",
   "01:50 Năng lượng 5348: Lực lượng Vệ binh Cách mạng Iran cho biết năm tàu chở dầu phát nổ trong khi thực hiện chuyển tải dầu trái phép qua các tuyến không được phép gần eo biển Hormuz",
@@ -1399,6 +1399,8 @@
   "23:32 Kim loại 5577: Theo kết quả đấu thầu, tỷ lệ bid-cover của đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng đến ngày 7/12 đạt 2,61, giảm từ 2,7 trước đó",
   "23:32 Vĩ mô 5578: Đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng ngày 7/12: lãi suất cao nhất 4,255%, tăng từ 4,22% trước đó",
   "23:32 Vĩ mô 5579: Boone (ECB): Ổn định giá cả sẽ là ưu tiên hàng đầu của tôi",
-  "00:07 Năng lượng 5580: Khảo sát cho thấy sản lượng dầu thô của OPEC trong tháng 11 giảm do sự cố tại Saudi Arabia"
+  "00:07 Năng lượng 5580: Khảo sát cho thấy sản lượng dầu thô của OPEC trong tháng 11 giảm do sự cố tại Saudi Arabia",
+  "00:23 Vĩ mô 5581: Brunnermeier (ECB): Người dân và doanh nghiệp châu Âu cần giá cả ổn định",
+  "00:23 Vĩ mô 5582: Brunnermeier (ECB): ECB phải kiểm soát lạm phát ở mức không còn gây lo ngại và duy trì tính linh hoạt"
  ]
 }
