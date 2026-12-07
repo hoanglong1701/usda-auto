@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12847,
+  "SFI Thông tin FA": 12850,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1735
+  "SFI Thông tin Nông sản": 1737
  },
  "hash": [
   "42fcba482763",
@@ -1081,12 +1081,12 @@
   "fc0d8bb4a87e",
   "a348a8e8164c",
   "c0cd5caeb9c7",
-  "d2842e672d9b"
+  "d2842e672d9b",
+  "a838a818d46e",
+  "fd96a5e38a98"
  ],
- "luot": "2026-12-07 14:00",
+ "luot": "2026-12-07 14:05",
  "bai": [
-  "18:51 Năng lượng 5208: Tổng thư ký OPEC cảnh báo những người chỉ trích không nên tìm cách giải thể tổ chức",
-  "19:03 Kim loại 5209: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,36% xuống 781,6 nhân dân tệ/gram và bạc T+D giảm 4,74% xuống 10.234 nhân dân tệ/kg vào đầu phiên giao…",
   "19:07 Nguyên liệu công nghiệp 5210: Chỉ số giá lương thực toàn cầu của FAO giảm 1,3% trong tháng 11, với giá đường ghi nhận mức giảm mạnh nhất trong tháng",
   "19:07 Nguyên liệu công nghiệp 5211: MPOB: Các nhà tinh luyện dầu cọ hiện đang hạn chế mua dầu cọ thô do giới hạn về kho chứa",
   "19:18 Năng lượng 5212: Theo Bộ Thương mại Trung Quốc, hạn ngạch nhập khẩu dầu nhiên liệu không qua thương mại nhà nước năm 2027 đặt ở mức 20 triệu tấn",
@@ -1284,6 +1284,8 @@
   "13:38 Vĩ mô 5459: Theo Xinhua, Chủ tịch Trung Quốc Tập Cận Bình: Nền kinh tế Trung Quốc sẽ đạt các mục tiêu chính của năm 2026",
   "13:41 Vĩ mô 5460: Tsafos: Dự báo kinh tế mới nhất của Fed quan trọng hơn việc tăng lãi suất 25 điểm cơ bản",
   "13:44 Nông sản 5461: Theo số liệu xuất khẩu, Australia đã xuất khẩu 1,78 triệu tấn lúa mì trong tháng 10",
-  "13:57 Vĩ mô 5462: Gizi (Nomura): Lộ trình lãi suất Fed quan trọng hơn đợt tăng 25 điểm cơ bản sắp tới"
+  "13:57 Vĩ mô 5462: Gizi (Nomura): Lộ trình lãi suất Fed quan trọng hơn đợt tăng 25 điểm cơ bản sắp tới",
+  "14:01 Vĩ mô 5463: Các hợp đồng tương lai hàng hóa Trung Quốc giao dịch hỗn hợp giữa phiên",
+  "14:03 Nguyên liệu công nghiệp 5464: Nestle và Bunge đưa First Resources vào danh sách không mua do nghi ngờ vi phạm"
  ]
 }
