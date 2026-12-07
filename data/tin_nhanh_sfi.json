@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12808,
+  "SFI Thông tin FA": 12810,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1728
+  "SFI Thông tin Nông sản": 1729
  },
  "hash": [
   "42fcba482763",
@@ -1047,14 +1047,14 @@
   "ca0a4ec19059",
   "ad88d8bbb7dd",
   "e687a1eaece1",
-  "4e7fb91bd276"
+  "4e7fb91bd276",
+  "9171232116c9",
+  "48f9ed4234ee",
+  "b541bce138c3",
+  "f39d56188619"
  ],
- "luot": "2026-12-07 08:00",
+ "luot": "2026-12-07 08:05",
  "bai": [
-  "16:02 Nguyên liệu công nghiệp 5167: Chỉ số giá lương thực FAO giảm 1,7 điểm trong tháng 11/2026",
-  "16:03 Năng lượng 5168: Theo CORES, nhập khẩu dầu thô của Tây Ban Nha trong tháng 10 giảm 6,4% so với cùng kỳ năm trước, xuống 5,3 triệu tấn",
-  "16:30 Vĩ mô 5169: Chỉ số PMI xây dựng tháng 11 ở Anh: 43,0 | Dự báo: 44,3 ; Kỳ trước: 43,6",
-  "16:32 Vĩ mô 5170: CPCA: Doanh số xe khách Trung Quốc tháng 10 giảm 24% so với cùng kỳ xuống 1,598 triệu chiếc",
   "16:33 Vĩ mô 5171: Theo Ngân hàng Trung ương Anh (BoE), các doanh nghiệp Anh kỳ vọng giá cả tăng 3,8% và tiền lương tăng 3,4% trong năm tới",
   "16:38 Vĩ mô 5172: AUD/USD giảm hơn 1% trong ngày xuống 0,6554, thấp nhất kể từ tháng 12",
   "16:41 Năng lượng 5173: Kremlin: Mọi nỗ lực hạn chế nhập khẩu dầu thô Nga, như được NATO đề xuất, sẽ là hành động cướp bóc",
@@ -1250,6 +1250,10 @@
   "06:00 Vĩ mô 5395: Phó Bộ trưởng Tài chính Venezuela ước tính lạm phát sẽ đạt khoảng 80% vào cuối năm 2027",
   "06:11 Kim loại 5396: Giá vàng giao ngay tăng vượt 3.800 USD/oz trong phiên giao dịch đầu tiên, lần đầu tiên kể từ ngày 18/11, tăng 0,14% trong ngày",
   "06:45 Nông sản 5397: Xuất khẩu gạo của Việt Nam đạt 3,68 tỷ USD",
-  "07:38 Vĩ mô 5398: Theo Công ty China International Capital Co, tránh đọc quá mức số lượng bảng lương tháng 11 bị thu hẹp bất ngờ"
+  "07:38 Vĩ mô 5398: Theo Công ty China International Capital Co, tránh đọc quá mức số lượng bảng lương tháng 11 bị thu hẹp bất ngờ",
+  "08:00 Nguyên liệu công nghiệp 5399: Theo giao dịch đầu phiên trên thị trường hợp đồng tương lai nội địa Trung Quốc, PX, PTA, than cốc luyện kim và polypropylene giảm hơn 2%, trong khi xơ sợi…",
+  "08:00 Kim loại 5400: Vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 2,36% lên 812,64 nhân dân tệ/gram trong giao dịch đầu phiên thứ Hai ngày 07/12",
+  "08:04 Năng lượng 5401: Giá dầu giảm phiên thứ ba liên tiếp do lo ngại nguồn cung gia tăng và kinh tế Mỹ",
+  "08:04 Năng lượng 5402: Quân đội Mỹ cho biết một máy bay của nước này đã bị bắn rơi gần eo biển Hormuz; quân đội chưa xác nhận thêm chi tiết về một chiếc F-16 khác bị bắn hạ"
  ]
 }
