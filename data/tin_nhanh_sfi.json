@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12901,
+  "SFI Thông tin FA": 12904,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1747
  },
@@ -1126,13 +1126,13 @@
   "938de34589dc",
   "73da8c2c7992",
   "456096fed2f8",
-  "3847133fe582"
+  "3847133fe582",
+  "ef58a99289c3",
+  "7a5db060533a",
+  "3633f1fc6e28"
  ],
- "luot": "2026-12-07 17:20",
+ "luot": "2026-12-07 17:25",
  "bai": [
-  "22:13 Năng lượng 5256: Dầu WTI và Brent giảm gần 1 USD trong biến động ngắn hạn",
-  "22:16 Nông sản 5257: Chủ tịch Ủy ban châu Âu Ursula von der Leyen cho biết đã thảo luận các bước để bảo vệ hàng hải trên Biển Đen với Tổng thống Ukraine Volodymyr Zelensky",
-  "22:24 Vĩ mô 5258: Theo dữ liệu Tradeweb, lợi suất trái phiếu USD kỳ hạn 2031 của Oracle tăng lên mức cao kỷ lục 8,47%",
   "22:25 Vĩ mô 5259: Ngân hàng Trung ương Các quốc gia Tây Phi (BCEAO) giữ nguyên lãi suất chính sách ở mức 3%",
   "22:28 Nông sản 5260: Von der Leyen: EU tiếp tục hỗ trợ các tuyến đường thay thế cho xuất khẩu ngũ cốc của Ukraine",
   "22:30 Nông sản 5261: Độ ẩm đất ở miền trung Brazil thấp hơn bình thường nhưng chưa đáng lo ngại đối với giai đoạn đậu tương hình thành quả",
@@ -1329,6 +1329,9 @@
   "17:05 Năng lượng 5504: Vệ tinh hồng ngoại SatVu theo dõi hoạt động Ras Laffan của Qatar, cung cấp công cụ mới cho nhà giao dịch năng lượng",
   "17:06 Vĩ mô 5505: Tăng trưởng GDP ở Eurozone: GDP QoQ được sửa đổi: 0,4% | dự báo 0,4% | trước 0,4%",
   "17:13 Năng lượng 5506: Sàn giao dịch Năng lượng châu Âu (European Energy Exchange – EEX) sẽ kéo dài thời gian giao dịch các hợp đồng phái sinh khí tự nhiên lên 19 giờ mỗi ngày kể từ…",
-  "17:14 Nông sản 5507: Giá đậu tương tăng khiến các nhà sản xuất đậu phụ và tempeh tại Jakarta lo ngại"
+  "17:14 Nông sản 5507: Giá đậu tương tăng khiến các nhà sản xuất đậu phụ và tempeh tại Jakarta lo ngại",
+  "17:20 Vĩ mô 5508: Ireland có kế hoạch phát hành trái phiếu chính phủ trị giá từ 13 tỷ đến 17 tỷ euro trong năm 2027, Cơ quan Quản lý Quỹ Kho bạc Quốc gia (NTMA) cho biết",
+  "17:21 Vĩ mô 5509: Cơ quan Quản lý Quỹ Kho bạc Quốc gia Ireland (NTMA) không có kế hoạch phát hành trái phiếu ngắn hạn trong năm 2027 và sẽ thực hiện ít nhất một đợt bán trái…",
+  "17:24 Năng lượng 5510: Theo IRNA, Tổng thống Iran Pezeshkian đã đề cử một bộ trưởng dầu mỏ mới"
  ]
 }
