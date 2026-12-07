@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12832,
+  "SFI Thông tin FA": 12833,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1733
  },
@@ -1066,11 +1066,11 @@
   "856ba48b4f54",
   "9823c2740140",
   "d3e607926fa9",
-  "5d2239add8f9"
+  "5d2239add8f9",
+  "28fc20d84933"
  ],
- "luot": "2026-12-07 12:55",
+ "luot": "2026-12-07 13:00",
  "bai": [
-  "17:38 Nguyên liệu công nghiệp 5187: Giá dầu cọ thô Malaysia giảm do nhu cầu xuất khẩu yếu",
   "17:39 Năng lượng 5188: Nhập khẩu dầu thô Venezuela của Tây Ban Nha tiếp tục đà tăng kỷ lục",
   "17:41 Nông sản 5189: Theo Bộ Nông nghiệp Argentina, dự báo sản lượng lúa mì nước này được nâng lên 25 triệu tấn",
   "17:50 Vĩ mô 5190: PBOC và IMF tổ chức cuộc họp cấp cao về AI, chính sách tiền tệ và ổn định tài chính",
@@ -1269,6 +1269,7 @@
   "12:32 Nguyên liệu công nghiệp 5444: Sản lượng bông Ấn Độ giảm do El Niño, nhập khẩu dự kiến đạt kỷ lục",
   "12:40 Năng lượng 5445: Trùng Khánh trợ cấp cơ sở hạ tầng sạc và các cơ sở năng lượng mới khác",
   "12:50 Năng lượng 5446: FOB St. Petersburg đang trở thành mức giá cơ sở xuất khẩu mới đối với dầu hướng dương của Nga",
-  "12:50 Nông sản 5447: Thương mại đậu tương Mỹ – Trung Quốc phục hồi trong bối cảnh rủi ro áp đặt hạn chế thuế quan mới"
+  "12:50 Nông sản 5447: Thương mại đậu tương Mỹ – Trung Quốc phục hồi trong bối cảnh rủi ro áp đặt hạn chế thuế quan mới",
+  "12:55 Năng lượng 5448: Nhà máy alumina Al Taweelah của EGA đã trở lại hoạt động toàn công suất"
  ]
 }
