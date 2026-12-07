@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12951,
+  "SFI Thông tin FA": 12953,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1753
  },
@@ -1159,11 +1159,11 @@
   "a031794a63ad",
   "6f8fa3224d2d",
   "d4bb1c12c5d6",
-  "a9734664e64b"
+  "a9734664e64b",
+  "283990369e9d"
  ],
- "luot": "2026-12-07 21:00",
+ "luot": "2026-12-07 21:05",
  "bai": [
-  "03:32 Kim loại 5293: Theo CFTC, nhà đầu cơ giảm vị thế mua ròng đối với vàng COMEX 7.961 hợp đồng xuống 92.562 hợp đồng",
   "03:32 Năng lượng 5294: Theo CFTC, trong tuần kết thúc ngày 01/12, nhà đầu cơ tăng vị thế mua ròng đối với dầu WTI 414 hợp đồng lên 65.505 hợp đồng",
   "03:32 Năng lượng 5295: Theo CFTC, trong tuần kết thúc ngày 01/12, nhà đầu cơ tăng vị thế bán ròng đối với hợp đồng tương lai khí tự nhiên tại bốn thị trường NYMEX và ICE lớn thêm…",
   "03:33 Kim loại 5296: Theo CFTC, trong tuần kết thúc ngày 01/12, nhà đầu cơ tăng vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ kỳ hạn 2 năm trên CBOT 49.222 hợp…",
@@ -1362,6 +1362,7 @@
   "20:52 Vĩ mô 5540: Hernández de Cos: Sẽ tiếp tục nỗ lực để ECB đa dạng hơn",
   "20:55 Vĩ mô 5541: Ứng cử viên chủ tịch ECB Hernández de Cos cho biết các chính sách tài khóa thiếu lành mạnh có thể gây ra tác động lan tỏa tiêu cực",
   "20:57 Vĩ mô 5542: Bộ Chính trị Trung Quốc họp bàn kinh tế 2027, ưu tiên việc làm và nhu cầu nội địa",
-  "20:57 Vĩ mô 5543: Ứng cử viên chủ tịch ECB Hernández de Cos cho biết các tiêu chí đủ điều kiện của Công cụ Bảo vệ Truyền dẫn (TPI) nên làm giảm bớt lo ngại về rủi ro đạo đức"
+  "20:57 Vĩ mô 5543: Ứng cử viên chủ tịch ECB Hernández de Cos cho biết các tiêu chí đủ điều kiện của Công cụ Bảo vệ Truyền dẫn (TPI) nên làm giảm bớt lo ngại về rủi ro đạo đức",
+  "21:05 Vĩ mô 5544: Ứng cử viên chủ tịch ECB Hernández de Cos: Trong ngắn hạn, AI đang thúc đẩy nhu cầu nhiều hơn nguồn cung, thông qua xuất khẩu, đầu tư và thậm chí cả tiêu dùng"
  ]
 }
