@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12974,
+  "SFI Thông tin FA": 12976,
   "SFI - Báo cáo hàng hóa": 392,
   "SFI Thông tin Nông sản": 1756
  },
@@ -1176,11 +1176,11 @@
   "514a8a3959eb",
   "9225461708b9",
   "fa2b7f710e54",
-  "72e1a24fa65a"
+  "72e1a24fa65a",
+  "8c489d18e949"
  ],
- "luot": "2026-12-07 22:30",
+ "luot": "2026-12-07 22:35",
  "bai": [
-  "10:21 Nông sản 5313: Nhật Bản xác nhận ổ dịch cúm gia cầm đầu tiên của mùa tại Kyushu",
   "10:40 Năng lượng 5314: Quỹ đầu cơ tăng mạnh vị thế mua dầu nhanh nhất kể từ tháng 8",
   "10:54 Nguyên liệu công nghiệp 5319: Giá bông futures tăng nhờ nhu cầu xuất khẩu mạnh và nguồn cung toàn cầu thắt chặt hơn",
   "12:30 Nguyên liệu công nghiệp 5322: Malaysia sẽ thúc đẩy mở rộng khả năng tiếp cận thị trường dầu cọ khi đảm nhiệm chủ tịch hội đồng các nhà sản xuất toàn cầu vào năm 2027",
@@ -1379,6 +1379,7 @@
   "22:13 Vĩ mô 5557: Lộ trình tái cơ cấu danh mục của ETF chủ động",
   "22:22 Năng lượng 5558: Hải quân Iran cho biết một tàu chở dầu trúng thủy lôi và bốc cháy ở phía đông eo biển Hormuz",
   "22:27 Năng lượng 5559: Báo cáo UKMTO về sự cố tại eo biển Hormuz",
-  "22:27 Năng lượng 5560: Tàu chở dầu bị đạn không xác định trúng tàu tại eo biển Hormuz"
+  "22:27 Năng lượng 5560: Tàu chở dầu bị đạn không xác định trúng tàu tại eo biển Hormuz",
+  "22:32 Năng lượng 5561: Ngoại trưởng Iran Araghchi: Iran sẵn sàng hủy bỏ hạn chế vận tải tại Hormuz nếu Mỹ tuân thủ thỏa thuận Islamabad"
  ]
 }
