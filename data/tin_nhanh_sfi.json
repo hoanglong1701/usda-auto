@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13026,
+  "SFI Thông tin FA": 13027,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1760
  },
@@ -1213,11 +1213,11 @@
   "72b70cea7980",
   "d8049c368028",
   "2fce0decb93c",
-  "1cbae9598257"
+  "1cbae9598257",
+  "313736837c4c"
  ],
- "luot": "2026-12-08 03:00",
+ "luot": "2026-12-08 03:05",
  "bai": [
-  "11:12 Nông sản 5362: Chính phủ cảnh báo các nhà nhập khẩu đậu tương không được tích trữ khi giá vượt mức chuẩn",
   "12:36 Nông sản 5363: Các nhà sản xuất đậu phụ và tempeh đe dọa đình công, Chủ tịch Hạ viện kêu gọi chính phủ giải quyết tình trạng giá đậu tương tăng vọt",
   "12:53 Nông sản 5364: Xuất khẩu ngũ cốc của Nga có thể đạt 40 triệu tấn chỉ trong kịch bản thuận lợi",
   "13:01 Nguyên liệu công nghiệp 5365: Ấn Độ cấm xuất khẩu đường có hiệu lực ngay lập tức đến tháng 9/2026",
@@ -1416,6 +1416,7 @@
   "01:03 Vĩ mô 5594: Đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 3 năm ngày 7/12: tỷ lệ phân bổ lợi suất cao (high-yield allotment) đạt 79,26%, tăng từ 73,41% trước đó",
   "01:31 Vĩ mô 5595: Ủy ban Kinh tế và Tiền tệ (ECON) của Nghị viện châu Âu ủng hộ việc bổ nhiệm Boon và Brunnermeier vào vị trí thành viên Ban Điều hành ECB",
   "01:31 Kim loại 5596: Theo Sở Giao dịch Vàng Thượng Hải, giá hợp đồng vàng T+D tăng 0,03% lên 805 nhân dân tệ/gram trong phiên giao dịch tối thứ Hai ngày 7/12, trong khi hợp đồng…",
-  "02:28 Năng lượng 5597: Giá dầu Brent giảm xuống dưới 90 USD/thùng, giảm 1,67% trong phiên"
+  "02:28 Năng lượng 5597: Giá dầu Brent giảm xuống dưới 90 USD/thùng, giảm 1,67% trong phiên",
+  "03:01 Năng lượng 5598: Vance: Mỹ hiện không có kế hoạch hành động quân sự quy mô lớn, nhưng Trump có thể thay đổi hướng đi"
  ]
 }
