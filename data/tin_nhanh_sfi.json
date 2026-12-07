@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12836,
+  "SFI Thông tin FA": 12839,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1733
+  "SFI Thông tin Nông sản": 1734
  },
  "hash": [
   "42fcba482763",
@@ -1070,13 +1070,13 @@
   "28fc20d84933",
   "e625f3b74d8c",
   "51622752f07e",
-  "cd903faea306"
+  "cd903faea306",
+  "a6c37037c03b",
+  "bbb0b074dc6e",
+  "f79b87bc2866"
  ],
- "luot": "2026-12-07 13:25",
+ "luot": "2026-12-07 13:30",
  "bai": [
-  "18:07 Nguyên liệu công nghiệp 5191: Giá đường cao hơn giúp các nhà máy đường duy trì lợi nhuận, bất chấp rủi ro El Niño làm giảm năng suất mía",
-  "18:13 Nguyên liệu công nghiệp 5192: Sri Trang: doanh số cao su đạt chuẩn EUDR tăng gần gấp ba trong quý III",
-  "18:14 Nông sản 5193: Giá dầu cọ futures Malaysia giảm trong tuần do dầu đậu tương yếu và nhu cầu chậm, dù đồng ringgit yếu hơn đã hạn chế đà giảm",
   "18:14 Nguyên liệu công nghiệp 5194: Các nhà sản xuất dầu cọ thách thức quy định chống phá rừng của EU khi CPOPC kêu gọi phản ứng thống nhất",
   "18:14 Vĩ mô 5195: Radev (ECB): Khả năng tăng lãi suất thêm là có thật",
   "18:19 Năng lượng 5200: Đàm phán IMO thất bại, định giá carbon vận tải biển bị hoãn đến 2029",
@@ -1273,6 +1273,9 @@
   "12:55 Năng lượng 5448: Nhà máy alumina Al Taweelah của EGA đã trở lại hoạt động toàn công suất",
   "13:06 Vĩ mô 5449: Bộ Chính trị Trung Quốc họp thảo luận về chương trình kinh tế năm 2027 và công tác chống tham nhũng, do Chủ tịch Xi Jinping chủ trì",
   "13:09 Kim loại 5450: Hợp đồng bạch kim kỳ hạn giao dịch sôi động nhất trên thị trường Trung Quốc tăng hơn 5% trong phiên lên 239,65 nhân dân tệ/gram",
-  "13:14 Vĩ mô 5451: Takaichi (Thủ tướng Nhật): Nhật Bản và Mỹ sẽ phối hợp về các vấn đề ngoại hối ở cấp Bộ Tài chính và tiếp tục theo dõi hết sức cảnh giác"
+  "13:14 Vĩ mô 5451: Takaichi (Thủ tướng Nhật): Nhật Bản và Mỹ sẽ phối hợp về các vấn đề ngoại hối ở cấp Bộ Tài chính và tiếp tục theo dõi hết sức cảnh giác",
+  "13:25 Vĩ mô 5452: Barclays dự báo Fed tăng lãi suất 25 điểm cơ bản trong tuần này",
+  "13:26 Nông sản 5453: Thủ tướng Shehbaz yêu cầu siết chặt kiểm soát khi giá lúa mì vượt mức 6.000 rupee",
+  "13:28 Năng lượng 5454: Theo dữ liệu, doanh số bán nhiên liệu của Ấn Độ trong tháng 11 giảm 5,0% so với cùng kỳ năm trước, đạt 19,75 triệu tấn"
  ]
 }
