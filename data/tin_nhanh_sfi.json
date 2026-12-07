@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12906,
+  "SFI Thông tin FA": 12908,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1747
+  "SFI Thông tin Nông sản": 1748
  },
  "hash": [
   "42fcba482763",
@@ -1132,12 +1132,12 @@
   "3633f1fc6e28",
   "106a76af77a7",
   "4412dbee4165",
-  "1a36932aeda4"
+  "1a36932aeda4",
+  "de950d170b8d",
+  "ed767951f315"
  ],
- "luot": "2026-12-07 17:35",
+ "luot": "2026-12-07 17:40",
  "bai": [
-  "22:44 Vĩ mô 5262: Hassett: Báo cáo việc làm tháng 11 của Mỹ không phải là con số gây nhầm lẫn",
-  "22:55 Nông sản 5263: Dự báo giá ngô: Giao dịch trong vùng giá, người mua giữ trên ngưỡng hỗ trợ 460,69",
   "23:00 Nông sản 5264: Nga tuyên bố tấn công một tàu chở hàng ở Biển Đen",
   "23:07 Nông sản 5265: Giá lương thực thế giới (FAO) giảm nhẹ trong tháng 11/2026 dù giá gạo tăng mạnh",
   "23:54 Năng lượng 5266: Cố vấn năng lượng của phe đối lập Venezuela cho biết phe đối lập sẽ tìm cách thông qua luật dầu mỏ mới nếu thắng cử kỳ tới",
@@ -1335,6 +1335,8 @@
   "17:24 Năng lượng 5510: Theo IRNA, Tổng thống Iran Pezeshkian đã đề cử một bộ trưởng dầu mỏ mới",
   "17:31 Kim loại 5511: Glencore dự kiến sản lượng đồng đạt khoảng 1 triệu tấn vào năm 2028",
   "17:31 Kim loại 5512: Glencore dự kiến sản lượng kẽm đạt 945.000 tấn/năm vào năm 2030",
-  "17:31 Kim loại 5513: Glencore dự kiến các dự án đồng của hãng sẽ bổ sung 265.000 tấn/năm công suất vào năm 2030"
+  "17:31 Kim loại 5513: Glencore dự kiến các dự án đồng của hãng sẽ bổ sung 265.000 tấn/năm công suất vào năm 2030",
+  "17:35 Năng lượng 5514: Glencore: Sản lượng than luyện cốc (coking coal) duy trì ổn định quanh mức hiện tại và dự kiến tăng trong năm 2029",
+  "17:38 Nguyên liệu công nghiệp 5515: Giá cà phê tăng mạnh hôm nay 7/12, mở đầu tuần mới; thị trường biến động nhưng giá giữ ổn định. EU đang thảo luận cơ chế dỡ bỏ trừng phạt đối với Nga"
  ]
 }
