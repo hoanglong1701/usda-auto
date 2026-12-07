@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-07T11:19:13Z",
-  "msg": "44 trang, lan 1 tb 1260 ms, lan 2 tb 997 ms, 44/44 trang co cache"
+  "at": "2026-12-07T11:39:12Z",
+  "msg": "44 trang, lan 1 tb 1098 ms, lan 2 tb 997 ms, 44/44 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -196,8 +196,8 @@
  },
  "cuoc_bien": {
   "ok": true,
-  "at": "2026-12-04T13:43:01Z",
-  "msg": "da ghi cuoc bien GTR 2026-12-03: 10 tuyen; bo qua vung xuat: Quebec N. China"
+  "at": "2026-12-07T11:38:54Z",
+  "msg": "Cuoc bien khong doi (GTR 2026-12-03)"
  },
  "tom_tat_thu": {
   "ok": true,
@@ -206,7 +206,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-07T11:19:02Z",
+  "at": "2026-12-07T11:39:00Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
