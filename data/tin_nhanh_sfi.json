@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13000,
+  "SFI Thông tin FA": 13004,
   "SFI - Báo cáo hàng hóa": 396,
   "SFI Thông tin Nông sản": 1758
  },
@@ -1198,14 +1198,14 @@
   "816f3a06f643",
   "6b450372f143",
   "60047f44dfd1",
-  "e12cf3bc7081"
+  "e12cf3bc7081",
+  "ad24bfb50630",
+  "079b2d557731",
+  "31959811b13a",
+  "2972e49f3782"
  ],
- "luot": "2026-12-08 00:25",
+ "luot": "2026-12-08 00:30",
  "bai": [
-  "22:19 Năng lượng 5346: Truyền thông Houthi cáo buộc Saudi Arabia tấn công công ty dầu khí tại Sanaa",
-  "01:42 Năng lượng 5347: Lực lượng Vệ binh Cách mạng Iran cho biết năm tàu chở dầu không được phép đã phát nổ",
-  "01:50 Năng lượng 5348: Lực lượng Vệ binh Cách mạng Iran cho biết năm tàu chở dầu phát nổ trong khi thực hiện chuyển tải dầu trái phép qua các tuyến không được phép gần eo biển Hormuz",
-  "02:16 Năng lượng 5349: Guterres (Tổng Thư ký LHQ): Xung đột Iran-Mỹ có thể được giải quyết nếu Iran mở cửa lại eo biển Hormuz và Mỹ chấp nhận quyền làm giàu uranium của Iran",
   "02:30 Năng lượng 5350: Bộ trưởng Dầu mỏ Iran (quyền) cho biết iran đã cắt giảm tiêu thụ xăng 9%-10%, và mất cân đối cung cầu xăng sẽ được giải quyết trong thời gian tới",
   "03:14 Năng lượng 5351: Tồn trữ khí đốt Đức giảm xuống dưới 50%, thấp hơn đáng kể so với cùng kỳ năm trước",
   "04:04 Vĩ mô 5352: Hegseth (Bộ trưởng Quốc phòng Mỹ): Thúc giục Quốc hội thông qua ngân sách quốc phòng 1,5 nghìn tỷ USD mà Tổng thống Trump đề xuất, đồng thời cho rằng sức mạnh…",
@@ -1401,6 +1401,10 @@
   "23:32 Vĩ mô 5579: Boone (ECB): Ổn định giá cả sẽ là ưu tiên hàng đầu của tôi",
   "00:07 Năng lượng 5580: Khảo sát cho thấy sản lượng dầu thô của OPEC trong tháng 11 giảm do sự cố tại Saudi Arabia",
   "00:23 Vĩ mô 5581: Brunnermeier (ECB): Người dân và doanh nghiệp châu Âu cần giá cả ổn định",
-  "00:23 Vĩ mô 5582: Brunnermeier (ECB): ECB phải kiểm soát lạm phát ở mức không còn gây lo ngại và duy trì tính linh hoạt"
+  "00:23 Vĩ mô 5582: Brunnermeier (ECB): ECB phải kiểm soát lạm phát ở mức không còn gây lo ngại và duy trì tính linh hoạt",
+  "00:25 Vĩ mô 5583: Brunnermeier (ECB): Không có mô hình nào là quả cầu pha lê, ECB phải thực dụng",
+  "00:26 Vĩ mô 5584: Brunnermeier (ECB): Không mô hình nào có thể dự đoán tương lai",
+  "00:28 Vĩ mô 5585: Ứng cử viên kinh tế trưởng của Ngân hàng Trung ương Châu Âu Brunnermeier: Xây dựng bộ đệm tài chính là rất quan trọng",
+  "00:30 Kim loại 5586: Giá vàng giao ngay giảm xuống dưới 3.750 USD/oz, giảm 1,19% trong phiên"
  ]
 }
