@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12823,
+  "SFI Thông tin FA": 12825,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1731
+  "SFI Thông tin Nông sản": 1732
  },
  "hash": [
   "42fcba482763",
@@ -1062,11 +1062,11 @@
   "4730a6e71d52",
   "bd4d581eb56c",
   "3d22ab9e416a",
-  "d3d9cb6b7d1a"
+  "d3d9cb6b7d1a",
+  "856ba48b4f54"
  ],
- "luot": "2026-12-07 12:30",
+ "luot": "2026-12-07 12:35",
  "bai": [
-  "17:13 Vĩ mô 5182: El Niño mạnh kỷ lục có thể đẩy lạm phát toàn cầu qua ca cao, hành tây và phân bón",
   "17:15 Vĩ mô 5183: Khảo sát của BoE: Doanh nghiệp Anh kỳ vọng giá và tiền lương tăng chậm lại trong năm tới",
   "17:30 Vĩ mô 5185: Radev (ECB): Một đợt tăng lãi suất khác chắc chắn có thể xảy ra",
   "17:32 Năng lượng 5186: Nhập khẩu dầu thô Venezuela của Tây Ban Nha đạt mức kỷ lục",
@@ -1265,6 +1265,7 @@
   "10:16 Kim loại 5440: Hợp đồng cacbonat liti kỳ hạn giao dịch sôi động nhất trên thị trường Trung Quốc giảm 2% trong phiên xuống 84.460 nhân dân tệ/tấn",
   "10:31 Nguyên liệu công nghiệp 5441: Các hợp đồng tương lai nội địa giao dịch sôi động nhất chủ yếu giảm vào giờ nghỉ trưa",
   "11:16 Vĩ mô 5442: Chỉ số PMI tổng hợp tháng 11 của UAE từ §SP§ Global 56,0 | Dự báo: -; Kỳ trước: 54,8",
-  "11:51 Nguyên liệu công nghiệp 5443: Giá cà phê hôm nay 7/12 sản lượng cà phê Việt Nam được dự báo đạt mức kỷ lục mới"
+  "11:51 Nguyên liệu công nghiệp 5443: Giá cà phê hôm nay 7/12 sản lượng cà phê Việt Nam được dự báo đạt mức kỷ lục mới",
+  "12:32 Nguyên liệu công nghiệp 5444: Sản lượng bông Ấn Độ giảm do El Niño, nhập khẩu dự kiến đạt kỷ lục"
  ]
 }
