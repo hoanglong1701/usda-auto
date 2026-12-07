@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12871,
+  "SFI Thông tin FA": 12873,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1744
+  "SFI Thông tin Nông sản": 1745
  },
  "hash": [
   "42fcba482763",
@@ -1104,11 +1104,11 @@
   "65dc406daa15",
   "c2c22f0da45e",
   "a680c246b9f2",
-  "878127102b4b"
+  "878127102b4b",
+  "e7fbc890b84b"
  ],
- "luot": "2026-12-07 15:25",
+ "luot": "2026-12-07 15:30",
  "bai": [
-  "20:37 Vĩ mô 5231: Lợi suất trái phiếu chính phủ Đức kỳ hạn 10 năm giảm thêm sau số liệu việc làm Mỹ, xuống 3,25% với mức giảm 5,5 điểm cơ bản",
   "20:41 Vĩ mô 5234: Timiraos: Việc làm khu vực tư nhân Mỹ trung bình tăng 61.000 việc mỗi tháng trong sáu tháng đến tháng 11, thấp hơn các tháng gần đây nhưng cao hơn mức 26.000…",
   "20:45 Năng lượng 5235: Mức chiết khấu dầu Urals của Nga mở rộng vẫn không ngăn được Ấn Độ mua dầu Ả Rập Xê Út",
   "20:45 Vĩ mô 5236: Trump: TSMC có thể xây nhà máy tại Texas",
@@ -1307,6 +1307,7 @@
   "15:14 Nông sản 5482: Giá lúa mạch Ukraine, ngày 7/12/2026 0,128 EUR/kg FOB",
   "15:14 Nông sản 5483: Giá ngô toàn cầu, ngày 7/12/2026 0,118 EUR/kg FOB",
   "15:20 Nguyên liệu công nghiệp 5484: Nông sản hôm nay 7,12: Giá cà phê và hồ tiêu tăng mạnh trong ngày đầu tuần mới",
-  "15:23 Năng lượng 5485: Giá dầu diesel bán lẻ tại Mỹ giảm xuống dưới 5,50 USD/gallon lần đầu tiên kể từ tháng 8"
+  "15:23 Năng lượng 5485: Giá dầu diesel bán lẻ tại Mỹ giảm xuống dưới 5,50 USD/gallon lần đầu tiên kể từ tháng 8",
+  "15:26 Nguyên liệu công nghiệp 5486: Giá đường Granulated PL ngày 07/12/2026 ở mức 0,58 EUR/kg FCA"
  ]
 }
