@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12815,
+  "SFI Thông tin FA": 12816,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1729
  },
@@ -1056,11 +1056,11 @@
   "6790d37cbab2",
   "6b2ef406647e",
   "e6798dee5cb3",
-  "b4f8206da229"
+  "b4f8206da229",
+  "b8ff53e5e001"
  ],
- "luot": "2026-12-07 09:35",
+ "luot": "2026-12-07 09:40",
  "bai": [
-  "17:00 Vĩ mô 5176: Tỷ giá USD/NOK tăng lên 9,9459, cao nhất trong năm tháng qua",
   "17:00 Vĩ mô 5177: OECD dự báo Fed sẽ tăng lãi suất thêm hai lần nữa, sau đó cắt giảm vào năm 2028",
   "17:02 Vĩ mô 5178: OECD dự báo tăng trưởng GDP của Trung Quốc đạt 4,6% năm 2026 (so với 4,5% dự báo hồi tháng 9), 4,3% năm 2027 (so với 4,2%) và 4,1% năm 2028",
   "17:02 Vĩ mô 5179: OECD dự báo tăng trưởng GDP của Mỹ đạt 2,5% năm 2026 (so với 2,2% dự báo hồi tháng 9), 2,4% năm 2027 (so với 2,1%) và 2,2% năm 2028",
@@ -1259,6 +1259,7 @@
   "08:27 Kim loại 5404: Hợp đồng bạch kim kỳ hạn giao dịch sôi động nhất trên thị trường Trung Quốc tăng 4% trong phiên lên 338,95 nhân dân tệ/gram",
   "08:42 Kim loại 5405: Hợp đồng liti hydroxit kỳ hạn giao dịch sôi động nhất giảm hơn 2% xuống 73.560 nhân dân tệ/tấn",
   "08:48 Kim loại 5406: Vàng giảm khi nhà đầu tư đánh giá triển vọng chính sách tiền tệ Mỹ",
-  "09:29 Kim loại 5407: Vàng giảm từ mức cao hơn hai tuần khi thị trường chờ quyết định lãi suất của Fed"
+  "09:29 Kim loại 5407: Vàng giảm từ mức cao hơn hai tuần khi thị trường chờ quyết định lãi suất của Fed",
+  "09:35 Năng lượng 5408: Lãnh đạo Ủy ban Nông nghiệp Hạ viện và Thượng viện Mỹ công bố dự luật nông nghiệp đã đàm phán xong, kêu gọi Quốc hội hành động"
  ]
 }
