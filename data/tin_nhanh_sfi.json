@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12927,
+  "SFI Thông tin FA": 12930,
   "SFI - Báo cáo hàng hóa": 391,
-  "SFI Thông tin Nông sản": 1749
+  "SFI Thông tin Nông sản": 1751
  },
  "hash": [
   "42fcba482763",
@@ -1141,13 +1141,13 @@
   "d4cdc4c879d9",
   "71c46318eb39",
   "528334e53003",
-  "af754a4d94f1"
+  "af754a4d94f1",
+  "5c1a2eb138e9",
+  "b165938b8ddd",
+  "34ef0ad5c15d"
  ],
- "luot": "2026-12-07 18:40",
+ "luot": "2026-12-07 18:45",
  "bai": [
-  "00:22 Kim loại 5273: Giá vào spot tăng trên 3.770 USD/oz, tăng 1% trong ngày",
-  "00:47 Kim loại 5276: Vàng tăng hơn 100 USD sau số liệu việc làm yếu, đặt đà tăng tuần",
-  "01:03 Năng lượng 5277: Số giàn khoan dầu đang hoạt động của Mỹ trong tuần kết thúc 04/12 đạt 470 giàn, không đổi so với tuần trước",
   "01:03 Năng lượng 5278: Theo Baker Hughes, số giàn khoan khí tự nhiên đang hoạt động của Mỹ trong tuần kết thúc 04/12 đạt 127 giàn, không đổi so với tuần trước",
   "01:03 Năng lượng 5279: Centcom cho biết đã tấn công một tàu UAV hải quân Iran khác đang cố gắng rải mìn biển tại eo biển Hormuz vào ngày 3/12",
   "01:03 Năng lượng 5280: Theo Baker Hughes, số giàn khoan dầu của các công ty năng lượng Mỹ giữ nguyên trong tuần thứ hai liên tiếp",
@@ -1344,6 +1344,9 @@
   "18:03 Vĩ mô 5519: Chênh lệch lợi suất trái phiếu chính phủ Pháp và Đức kỳ hạn 10 năm thu hẹp 6 điểm cơ bản xuống còn 125 điểm cơ bản",
   "18:05 Kim loại 5520: Hiệp hội Thép Trung Quốc gặp doanh nghiệp nước ngoài khi ngành đối mặt biên lợi nhuận bị bóp nghẹt kéo dài",
   "18:07 Nông sản 5521: Theo Liên đoàn Ngũ cốc Nga, xuất khẩu ngũ cốc của Nga sang Iran tăng 12% trong năm 2026",
-  "18:33 Kim loại 5522: Theo Ngân hàng Trung ương Chile, doanh thu xuất khẩu đồng của nước này trong tháng 11 đạt 5,377 tỷ USD"
+  "18:33 Kim loại 5522: Theo Ngân hàng Trung ương Chile, doanh thu xuất khẩu đồng của nước này trong tháng 11 đạt 5,377 tỷ USD",
+  "18:40 Vĩ mô 5523: Stournaras (ECB): Tăng trưởng kinh tế Hy Lạp sẽ duy trì quanh mức 2% đến hết năm 2027",
+  "18:43 Nông sản 5524: Giá bột mì tại Punjab lập đỉnh mới, năm tháng trước khi vụ mùa mới về, theo INP",
+  "18:43 Nông sản 5525: Xuất khẩu ngũ cốc của Nga sang Iran tăng 12,8% trong năm 2026, khi xuất khẩu ngô thúc đẩy tăng trưởng bất chấp xuất khẩu chung chậm lại"
  ]
 }
