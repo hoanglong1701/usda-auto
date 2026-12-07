@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12912,
+  "SFI Thông tin FA": 12916,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1748
  },
@@ -1134,12 +1134,12 @@
   "4412dbee4165",
   "1a36932aeda4",
   "de950d170b8d",
-  "ed767951f315"
+  "ed767951f315",
+  "0c0b91c3fcf6",
+  "580e9c9c8364"
  ],
- "luot": "2026-12-07 17:50",
+ "luot": "2026-12-07 17:55",
  "bai": [
-  "23:00 Nông sản 5264: Nga tuyên bố tấn công một tàu chở hàng ở Biển Đen",
-  "23:07 Nông sản 5265: Giá lương thực thế giới (FAO) giảm nhẹ trong tháng 11/2026 dù giá gạo tăng mạnh",
   "23:54 Năng lượng 5266: Cố vấn năng lượng của phe đối lập Venezuela cho biết phe đối lập sẽ tìm cách thông qua luật dầu mỏ mới nếu thắng cử kỳ tới",
   "23:54 Năng lượng 5267: Cố vấn năng lượng của phe đối lập Venezuela cho biết các hợp đồng dầu mỏ sẽ được xem xét lại, một quá trình có thể kéo dài nhiều tháng",
   "23:54 Năng lượng 5268: Cố vấn của phe đối lập Venezuela cho biết luật mới sẽ cho phép các công ty dầu mỏ lựa chọn có chuyển đổi hợp đồng hay không",
@@ -1337,6 +1337,8 @@
   "17:31 Kim loại 5512: Glencore dự kiến sản lượng kẽm đạt 945.000 tấn/năm vào năm 2030",
   "17:31 Kim loại 5513: Glencore dự kiến các dự án đồng của hãng sẽ bổ sung 265.000 tấn/năm công suất vào năm 2030",
   "17:35 Năng lượng 5514: Glencore: Sản lượng than luyện cốc (coking coal) duy trì ổn định quanh mức hiện tại và dự kiến tăng trong năm 2029",
-  "17:38 Nguyên liệu công nghiệp 5515: Giá cà phê tăng mạnh hôm nay 7/12, mở đầu tuần mới; thị trường biến động nhưng giá giữ ổn định. EU đang thảo luận cơ chế dỡ bỏ trừng phạt đối với Nga"
+  "17:38 Nguyên liệu công nghiệp 5515: Giá cà phê tăng mạnh hôm nay 7/12, mở đầu tuần mới; thị trường biến động nhưng giá giữ ổn định. EU đang thảo luận cơ chế dỡ bỏ trừng phạt đối với Nga",
+  "17:51 Vĩ mô 5516: Nagel: Sẽ không ngạc nhiên nếu ECB tăng lãi suất vào thứ Năm tới",
+  "17:53 Vĩ mô 5517: Nagel: Kỳ vọng GDP Đức quý 4 sẽ phục hồi"
  ]
 }
