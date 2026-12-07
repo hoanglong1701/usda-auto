@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 12926,
+  "SFI Thông tin FA": 12927,
   "SFI - Báo cáo hàng hóa": 391,
   "SFI Thông tin Nông sản": 1749
  },
@@ -1140,11 +1140,11 @@
   "b9f0bf4ea01f",
   "d4cdc4c879d9",
   "71c46318eb39",
-  "528334e53003"
+  "528334e53003",
+  "af754a4d94f1"
  ],
- "luot": "2026-12-07 18:30",
+ "luot": "2026-12-07 18:35",
  "bai": [
-  "00:08 Năng lượng 5270: Cố vấn năng lượng của phe đối lập Venezuela cho biết các hợp đồng dầu mỏ sẽ được xem xét lại, có thể bị thay đổi nếu phe đối lập thắng cử",
   "00:22 Kim loại 5273: Giá vào spot tăng trên 3.770 USD/oz, tăng 1% trong ngày",
   "00:47 Kim loại 5276: Vàng tăng hơn 100 USD sau số liệu việc làm yếu, đặt đà tăng tuần",
   "01:03 Năng lượng 5277: Số giàn khoan dầu đang hoạt động của Mỹ trong tuần kết thúc 04/12 đạt 470 giàn, không đổi so với tuần trước",
@@ -1343,6 +1343,7 @@
   "18:03 Năng lượng 5518: Theo Nga, OPEC+ sẽ tiếp tục duy trì hạn ngạch sản lượng dầu hiện tại sang năm 2027",
   "18:03 Vĩ mô 5519: Chênh lệch lợi suất trái phiếu chính phủ Pháp và Đức kỳ hạn 10 năm thu hẹp 6 điểm cơ bản xuống còn 125 điểm cơ bản",
   "18:05 Kim loại 5520: Hiệp hội Thép Trung Quốc gặp doanh nghiệp nước ngoài khi ngành đối mặt biên lợi nhuận bị bóp nghẹt kéo dài",
-  "18:07 Nông sản 5521: Theo Liên đoàn Ngũ cốc Nga, xuất khẩu ngũ cốc của Nga sang Iran tăng 12% trong năm 2026"
+  "18:07 Nông sản 5521: Theo Liên đoàn Ngũ cốc Nga, xuất khẩu ngũ cốc của Nga sang Iran tăng 12% trong năm 2026",
+  "18:33 Kim loại 5522: Theo Ngân hàng Trung ương Chile, doanh thu xuất khẩu đồng của nước này trong tháng 11 đạt 5,377 tỷ USD"
  ]
 }
