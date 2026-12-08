@@ -56,7 +56,7 @@
  },
  "yeu_to": {
   "ok": true,
-  "at": "2026-12-05T08:25:38Z",
+  "at": "2026-12-08T11:16:24Z",
   "msg": "trang 111 khong con doan so lieu, chi ghi data/yeu_to.json"
  },
  "dinh_luong_thu": {
@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-08T11:02:08Z",
-  "msg": "44 trang, lan 1 tb 1072 ms, lan 2 tb 1009 ms, 44/44 trang co cache"
+  "at": "2026-12-08T11:16:41Z",
+  "msg": "44 trang, lan 1 tb 1400 ms, lan 2 tb 1468 ms, 44/44 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -206,7 +206,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-08T11:01:54Z",
+  "at": "2026-12-08T11:16:28Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
