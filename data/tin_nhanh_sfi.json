@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13093,
+  "SFI Thông tin FA": 13094,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1768
+  "SFI Thông tin Nông sản": 1769
  },
  "hash": [
   "42fcba482763",
@@ -1276,11 +1276,11 @@
   "db5bbc32e30f",
   "c629059f3568",
   "4c6881feed3e",
-  "6a9ef55cfe8e"
+  "6a9ef55cfe8e",
+  "3539f8fa1b02"
  ],
- "luot": "2026-12-08 12:20",
+ "luot": "2026-12-08 12:25",
  "bai": [
-  "13:38 Vĩ mô 5458: Xi: Trung Quốc sẽ theo đuổi chính sách vĩ mô chủ động và hiệu quả năm tới",
   "13:38 Vĩ mô 5459: Theo Xinhua, Chủ tịch Trung Quốc Tập Cận Bình: Nền kinh tế Trung Quốc sẽ đạt các mục tiêu chính của năm 2026",
   "13:41 Vĩ mô 5460: Tsafos: Dự báo kinh tế mới nhất của Fed quan trọng hơn việc tăng lãi suất 25 điểm cơ bản",
   "13:44 Nông sản 5461: Theo số liệu xuất khẩu, Australia đã xuất khẩu 1,78 triệu tấn lúa mì trong tháng 10",
@@ -1479,6 +1479,7 @@
   "11:24 Nông sản 5658: Bộ Công Thương Trung Quốc cho biết sẽ hỗ trợ các doanh nghiệp sữa dẫn đầu thực hiện sáp nhập, liên minh và tích hợp thương hiệu nhằm hình thành các “nhà vô…",
   "11:45 Vĩ mô 5659: Theo BNP Paribas, BOJ gần như chắc chắn tăng lãi suất tuần tới bất chấp GDP được điều chỉnh giảm",
   "11:53 Năng lượng 5660: Bullock (Thống đốc RBA): Các sự kiện ngoài nước ảnh hưởng đến giá dầu là mối quan ngại",
-  "12:02 Vĩ mô 5661: Lạm phát hiện nay không chịu tác động chủ yếu từ biên lợi nhuận hay tiền lương"
+  "12:02 Vĩ mô 5661: Lạm phát hiện nay không chịu tác động chủ yếu từ biên lợi nhuận hay tiền lương",
+  "12:22 Nông sản 5663: Giá đậu tương Trung Quốc, 8/12/2026 lực cầu chịu tác động từ nhập khẩu yếu"
  ]
 }
