@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13083,
+  "SFI Thông tin FA": 13084,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1765
  },
@@ -1268,11 +1268,11 @@
   "f4da4eb71311",
   "82165dc30e12",
   "89cd98217d2a",
-  "44143a0bc1d4"
+  "44143a0bc1d4",
+  "e9d446a5a529"
  ],
- "luot": "2026-12-08 10:55",
+ "luot": "2026-12-08 11:00",
  "bai": [
-  "13:09 Kim loại 5450: Hợp đồng bạch kim kỳ hạn giao dịch sôi động nhất trên thị trường Trung Quốc tăng hơn 5% trong phiên lên 239,65 nhân dân tệ/gram",
   "13:14 Vĩ mô 5451: Takaichi (Thủ tướng Nhật): Nhật Bản và Mỹ sẽ phối hợp về các vấn đề ngoại hối ở cấp Bộ Tài chính và tiếp tục theo dõi hết sức cảnh giác",
   "13:25 Vĩ mô 5452: Barclays dự báo Fed tăng lãi suất 25 điểm cơ bản trong tuần này",
   "13:26 Nông sản 5453: Thủ tướng Shehbaz yêu cầu siết chặt kiểm soát khi giá lúa mì vượt mức 6.000 rupee",
@@ -1471,6 +1471,7 @@
   "09:40 Kim loại 5650: Giá thiếc trên LME tăng hơn 4% trong phiên, lên 42.295 USD/tấn",
   "09:53 Năng lượng 5651: Tàu chở LNG của Qatar bị tấn công và bốc cháy tại eo biển Hormuz, làm dấy lên lo ngại về vận chuyển năng lượng",
   "10:20 Vĩ mô 5652: Nhật Bản có kế hoạch dùng toàn bộ thặng dư dự trữ ngoại hối để tài trợ chi tiêu chính phủ",
-  "10:33 Vĩ mô 5653: Bộ trưởng Ngân khố Australia cho biết các dự báo ngân sách mới trong tuần này sẽ phản ánh đầy đủ tác động của đợt tăng lãi suất RBA, kéo dài trong một đến hai…"
+  "10:33 Vĩ mô 5653: Bộ trưởng Ngân khố Australia cho biết các dự báo ngân sách mới trong tuần này sẽ phản ánh đầy đủ tác động của đợt tăng lãi suất RBA, kéo dài trong một đến hai…",
+  "10:59 Vĩ mô 5654: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 30 năm giảm 6,0 điểm cơ bản xuống 3,920% sau đợt đấu thầu"
  ]
 }
