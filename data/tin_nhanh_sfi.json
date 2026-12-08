@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13097,
+  "SFI Thông tin FA": 13098,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1771
+  "SFI Thông tin Nông sản": 1772
  },
  "hash": [
   "42fcba482763",
@@ -1280,11 +1280,11 @@
   "3539f8fa1b02",
   "25843339fd8f",
   "e182706ff98f",
-  "e18dd379483e"
+  "e18dd379483e",
+  "a90d481f0945"
  ],
- "luot": "2026-12-08 14:05",
+ "luot": "2026-12-08 14:10",
  "bai": [
-  "13:57 Vĩ mô 5462: Gizi (Nomura): Lộ trình lãi suất Fed quan trọng hơn đợt tăng 25 điểm cơ bản sắp tới",
   "14:01 Vĩ mô 5463: Các hợp đồng tương lai hàng hóa Trung Quốc giao dịch hỗn hợp giữa phiên",
   "14:03 Nguyên liệu công nghiệp 5464: Nestle và Bunge đưa First Resources vào danh sách không mua do nghi ngờ vi phạm",
   "14:26 Nông sản 5465: Giá đậu tương FOB Trung Quốc ngày 07/12/2026 0,82 EUR/kg FOB",
@@ -1483,6 +1483,7 @@
   "12:22 Nông sản 5663: Giá đậu tương Trung Quốc, 8/12/2026 lực cầu chịu tác động từ nhập khẩu yếu",
   "12:46 Nguyên liệu công nghiệp 5666: Giá đường toàn cầu giảm xuống mức thấp nhất 1,5 tuần do sản lượng Ấn Độ tăng",
   "13:22 Nông sản 5667: RI đe dọa thu hồi giấy phép nhập khẩu đậu tương do thao túng giá",
-  "14:00 Nông sản 5668: Sản xuất công nghiệp tháng 10 ở Đức: Sản xuất công nghiệp (Điều chỉnh theo mùa vụ) (MoM): -2,8% | dự báo -0,1% | trước 0,7%"
+  "14:00 Nông sản 5668: Sản xuất công nghiệp tháng 10 ở Đức: Sản xuất công nghiệp (Điều chỉnh theo mùa vụ) (MoM): -2,8% | dự báo -0,1% | trước 0,7%",
+  "14:10 Nông sản 5669: Giá lúa mì xuất khẩu của Nga tăng khi nhu cầu cải thiện, rủi ro thời tiết gia tăng"
  ]
 }
