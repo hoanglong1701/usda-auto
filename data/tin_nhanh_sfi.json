@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13056,
+  "SFI Thông tin FA": 13058,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1763
  },
@@ -1232,11 +1232,11 @@
   "7700352b57cf",
   "51b5eb626c08",
   "0ec08932dd06",
-  "67674237e40e"
+  "67674237e40e",
+  "60124bb36cb8"
  ],
- "luot": "2026-12-08 08:50",
+ "luot": "2026-12-08 08:55",
  "bai": [
-  "00:01 Năng lượng 5383: Iran tuyên bố bắt giữ UAV trinh sát MQM-170 của Mỹ gần đảo Qeshm",
   "00:44 Năng lượng 5384: PDVSA, công ty dầu khí nhà nước Venezuela, đã khởi động lại đơn vị chưng cất tại nhà máy lọc dầu Amuay sau khi tạm dừng ngắn do hỏa hoạn, theo nguồn tin và tài…",
   "01:48 Năng lượng 5385: Quân đội Iran cho biết một tàu chở dầu vi phạm quy định bốc cháy sau khi trúng mìn biển",
   "02:05 Năng lượng 5386: Ngoại trưởng Iran Araqchi, thông qua phiên dịch, trả lời phỏng vấn đài Al Araby của Qatar: Washington là bên phải hành động để mở lại eo biển Hormuz",
@@ -1435,6 +1435,7 @@
   "08:14 Năng lượng 5614: Hợp đồng than cốc giao dịch sôi nhất tăng hơn 2% trong phiên, lên 2.174,50 nhân dân tệ/tấn",
   "08:17 Kim loại 5615: Hợp đồng tương lai hydroxit liti kỳ hạn giao dịch sôi động nhất tăng hơn 2% lên 76.060 nhân dân tệ/tấn",
   "08:18 Kim loại 5616: Hợp đồng tương lai thiếc giao dịch sôi động nhất trên Sở Giao dịch Thượng Hải tăng 2% trong phiên, lên 320.110 nhân dân tệ/tấn",
-  "08:21 Vĩ mô 5617: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 185,5 tỷ nhân dân tệ ở mức 1,25%, không thay đổi so với tỷ giá trước đó"
+  "08:21 Vĩ mô 5617: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 185,5 tỷ nhân dân tệ ở mức 1,25%, không thay đổi so với tỷ giá trước đó",
+  "08:51 Vĩ mô 5618: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm giảm 6,5 điểm cơ bản xuống 4,105%"
  ]
 }
