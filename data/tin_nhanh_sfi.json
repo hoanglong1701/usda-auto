@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13110,
+  "SFI Thông tin FA": 13112,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1778
  },
@@ -1296,12 +1296,12 @@
   "3dca82533141",
   "52f9336c24b2",
   "eaf502d8ce27",
-  "406e890c1d04"
+  "406e890c1d04",
+  "a85e86e8d8de",
+  "8f6a0d625efc"
  ],
- "luot": "2026-12-08 20:15",
+ "luot": "2026-12-08 20:20",
  "bai": [
-  "15:08 Nông sản 5478: Giá lúa mì FOB Ukraine ngày 07/12/2026 ở mức 0,149 EUR/kg, nhích tăng nhờ nhu cầu xuất khẩu, trong khi vụ mùa lớn hơn của Argentina và giới hạn đấu thầu của…",
-  "15:08 Nông sản 5479: Giá gạo FOB New Delhi ngày 07/12/2026 ở mức 0,87 EUR/kg, ổn định so với tuần trước khi giá kỳ hạn CBOT nhích tăng",
   "15:08 Nguyên liệu công nghiệp 5480: Theo Chính phủ siết chặt quy định bán đường, các nhà máy phải bán 100% hạn ngạch tháng 12",
   "15:11 Vĩ mô 5481: Dự trữ ngoại hối Trung Quốc giảm 21 tỷ USD xuống 3,3841 nghìn tỷ USD trong tháng 11",
   "15:14 Nông sản 5482: Giá lúa mạch Ukraine, ngày 7/12/2026 0,128 EUR/kg FOB",
@@ -1499,6 +1499,8 @@
   "16:29 Năng lượng 5687: Theo các nguồn tin, xuất khẩu xăng của Trung Quốc trong tháng 12 có khả năng phục hồi, trong khi xuất khẩu diesel giữ ổn định",
   "18:11 Năng lượng 5688: Xuất khẩu dầu biển của Nga dự kiến tăng khi các cuộc tấn công bằng UAV làm giảm hoạt động lọc dầu trong nước",
   "19:55 Nông sản 5690: Vụ hướng dương lớn hơn và hàm lượng dầu cao hơn giúp tăng tiềm năng cho ngành dầu thực vật của Bulgaria",
-  "20:03 Nguyên liệu công nghiệp 5691: MPOB không thấy bằng chứng dán nhãn sai dầu cọ trong lô hàng xuất khẩu gây tranh cãi"
+  "20:03 Nguyên liệu công nghiệp 5691: MPOB không thấy bằng chứng dán nhãn sai dầu cọ trong lô hàng xuất khẩu gây tranh cãi",
+  "20:15 Vĩ mô 5692: ADP thay đổi việc làm hàng tuần tháng 11 ở Mỹ: 9K | Dự báo: - ; Kỳ trước: 21K",
+  "20:17 Vĩ mô 5693: Thay đổi việc làm hàng tuần của ADP ở Mỹ: 9K | Dự báo: - ; Kỳ trước: 21K"
  ]
 }
