@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13124,
+  "SFI Thông tin FA": 13126,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1779
  },
@@ -1302,12 +1302,12 @@
   "baf52e9fd85f",
   "6ac7d1b648d8",
   "f3a79050f223",
-  "4dd3930326fd"
+  "4dd3930326fd",
+  "96111bd5d1cc",
+  "f4b0efc14d0e"
  ],
- "luot": "2026-12-08 21:55",
+ "luot": "2026-12-08 22:00",
  "bai": [
-  "15:20 Nguyên liệu công nghiệp 5484: Nông sản hôm nay 7,12: Giá cà phê và hồ tiêu tăng mạnh trong ngày đầu tuần mới",
-  "15:23 Năng lượng 5485: Giá dầu diesel bán lẻ tại Mỹ giảm xuống dưới 5,50 USD/gallon lần đầu tiên kể từ tháng 8",
   "15:26 Nguyên liệu công nghiệp 5486: Giá đường Granulated PL ngày 07/12/2026 ở mức 0,58 EUR/kg FCA",
   "15:32 Nguyên liệu công nghiệp 5487: Giá đường thô Brazil FOB ngày 07/12/2026 ở mức 0,511 EUR/kg",
   "15:33 Kim loại 5488: Sở Giao dịch Chứng khoán Hồng Kông (HKEX) và Sở Giao dịch Vàng Thượng Hải (SGE) dự kiến hợp tác ra mắt hợp đồng tương lai vàng định giá bằng nhân dân tệ, có…",
@@ -1505,6 +1505,8 @@
   "21:22 Năng lượng 5697: Ấn Độ cho phép các nhà lọc dầu sử dụng tàu Trung Quốc để nhập dầu thô và khí đốt từ vùng Vịnh",
   "21:30 Vĩ mô 5698: Goldman Sachs dự báo CPI lõi tháng 11 tăng 0,16%",
   "21:51 Nguyên liệu công nghiệp 5699: Xuất khẩu cà phê của Indonesia cung cấp việc làm cho 1,84 triệu lao động: Bộ",
-  "21:54 Năng lượng 5700: Bessent: Dầu vẫn đang được lưu thông, ngoại trừ nguồn cung từ Iran"
+  "21:54 Năng lượng 5700: Bessent: Dầu vẫn đang được lưu thông, ngoại trừ nguồn cung từ Iran",
+  "21:58 Năng lượng 5701: Mỹ trừng phạt mạng lưới vận tải được cho là chuyên chở dầu cho Iran",
+  "21:58 Năng lượng 5702: Bessent: Hiện không còn dầu Iran trên biển để Trung Quốc mua"
  ]
 }
