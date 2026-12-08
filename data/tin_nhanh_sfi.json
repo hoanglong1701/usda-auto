@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13137,
+  "SFI Thông tin FA": 13138,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1784
  },
@@ -1313,11 +1313,11 @@
   "b93bf3c222b2",
   "1c0165049754",
   "eb9b946cb23f",
-  "59e6a6ad8b66"
+  "59e6a6ad8b66",
+  "048db60f1842"
  ],
- "luot": "2026-12-09 01:55",
+ "luot": "2026-12-09 02:00",
  "bai": [
-  "16:16 Năng lượng 5495: Hiệp hội dầu khí Na Uy bày tỏ thất vọng vì Đảng Lao động và Đảng Trung tâm lại ủng hộ hạn chế hoạt động dầu khí",
   "16:22 Năng lượng 5496: Tatneft của Nga là công ty mới nhất hạn chế bán nhiên liệu sau các đợt tấn công nhà máy lọc dầu Ukraine",
   "16:25 Vĩ mô 5497: Bailey (Thống đốc BoE): Kỳ vọng trái phiếu kỹ thuật số sẽ được phát hành trong quý I năm 2027",
   "16:31 Vĩ mô 5498: Lợi suất trái phiếu chính phủ Pháp 10 năm giảm 5 điểm cơ bản xuống 4,48%, trong khi chênh lệch với trái phiếu Đức 10 năm ở mức 125 điểm cơ bản",
@@ -1516,6 +1516,7 @@
   "23:07 Năng lượng 5708: Tàu chở dầu bốc cháy sau khi trúng mìn khi đi trên tuyến đường không được phép ở phía đông eo biển Hormuz",
   "00:00 Nguyên liệu công nghiệp 5709: Đồng real Brazil yếu và nguồn cung dồi dào gây áp lực lên giá cà phê",
   "00:28 Nông sản 5710: Ngô kỳ hạn giữ vững vùng hỗ trợ 453,81 trong bối cảnh quá bán sâu và biến động thấp",
-  "01:01 Vĩ mô 5711: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm phát hành mới (WI) ở mức 4,986% trước phiên đấu thầu 39 tỷ USD"
+  "01:01 Vĩ mô 5711: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm phát hành mới (WI) ở mức 4,986% trước phiên đấu thầu 39 tỷ USD",
+  "01:57 Nguyên liệu công nghiệp 5712: Khu vực Tây Nguyên Việt Nam tăng cường tuần tra nhằm hạn chế trộm cắp cà phê trong mùa thu hoạch"
  ]
 }
