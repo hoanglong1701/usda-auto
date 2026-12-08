@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13127,
+  "SFI Thông tin FA": 13130,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1779
+  "SFI Thông tin Nông sản": 1780
  },
  "hash": [
   "42fcba482763",
@@ -1304,11 +1304,11 @@
   "f3a79050f223",
   "4dd3930326fd",
   "96111bd5d1cc",
-  "f4b0efc14d0e"
+  "f4b0efc14d0e",
+  "a666f9f82266"
  ],
- "luot": "2026-12-08 22:05",
+ "luot": "2026-12-08 22:10",
  "bai": [
-  "15:26 Nguyên liệu công nghiệp 5486: Giá đường Granulated PL ngày 07/12/2026 ở mức 0,58 EUR/kg FCA",
   "15:32 Nguyên liệu công nghiệp 5487: Giá đường thô Brazil FOB ngày 07/12/2026 ở mức 0,511 EUR/kg",
   "15:33 Kim loại 5488: Sở Giao dịch Chứng khoán Hồng Kông (HKEX) và Sở Giao dịch Vàng Thượng Hải (SGE) dự kiến hợp tác ra mắt hợp đồng tương lai vàng định giá bằng nhân dân tệ, có…",
   "15:56 Năng lượng 5489: Giá dầu diesel bán lẻ Mỹ xuống dưới 5,50 USD/gallon lần đầu từ tháng 8",
@@ -1507,6 +1507,7 @@
   "21:51 Nguyên liệu công nghiệp 5699: Xuất khẩu cà phê của Indonesia cung cấp việc làm cho 1,84 triệu lao động: Bộ",
   "21:54 Năng lượng 5700: Bessent: Dầu vẫn đang được lưu thông, ngoại trừ nguồn cung từ Iran",
   "21:58 Năng lượng 5701: Mỹ trừng phạt mạng lưới vận tải được cho là chuyên chở dầu cho Iran",
-  "21:58 Năng lượng 5702: Bessent: Hiện không còn dầu Iran trên biển để Trung Quốc mua"
+  "21:58 Năng lượng 5702: Bessent: Hiện không còn dầu Iran trên biển để Trung Quốc mua",
+  "22:09 Nông sản 5703: Giá lúa mì châu Âu ngày 08/12/2026 0,238 EUR/kg EXW tại Đức"
  ]
 }
