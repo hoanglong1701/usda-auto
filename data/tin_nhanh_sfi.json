@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13138,
+  "SFI Thông tin FA": 13139,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1784
  },
@@ -1314,11 +1314,11 @@
   "1c0165049754",
   "eb9b946cb23f",
   "59e6a6ad8b66",
-  "048db60f1842"
+  "048db60f1842",
+  "557ae71aa0b0"
  ],
- "luot": "2026-12-09 02:00",
+ "luot": "2026-12-09 02:05",
  "bai": [
-  "16:22 Năng lượng 5496: Tatneft của Nga là công ty mới nhất hạn chế bán nhiên liệu sau các đợt tấn công nhà máy lọc dầu Ukraine",
   "16:25 Vĩ mô 5497: Bailey (Thống đốc BoE): Kỳ vọng trái phiếu kỹ thuật số sẽ được phát hành trong quý I năm 2027",
   "16:31 Vĩ mô 5498: Lợi suất trái phiếu chính phủ Pháp 10 năm giảm 5 điểm cơ bản xuống 4,48%, trong khi chênh lệch với trái phiếu Đức 10 năm ở mức 125 điểm cơ bản",
   "16:39 Vĩ mô 5499: Bộ Tài chính Trung Quốc và một cơ quan chính phủ khác yêu cầu ít nhất 40% đầu tư quỹ bảo hiểm xã hội phải được phân bổ vào tiền gửi ngân hàng, chứng chỉ tiền…",
@@ -1517,6 +1517,7 @@
   "00:00 Nguyên liệu công nghiệp 5709: Đồng real Brazil yếu và nguồn cung dồi dào gây áp lực lên giá cà phê",
   "00:28 Nông sản 5710: Ngô kỳ hạn giữ vững vùng hỗ trợ 453,81 trong bối cảnh quá bán sâu và biến động thấp",
   "01:01 Vĩ mô 5711: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm phát hành mới (WI) ở mức 4,986% trước phiên đấu thầu 39 tỷ USD",
-  "01:57 Nguyên liệu công nghiệp 5712: Khu vực Tây Nguyên Việt Nam tăng cường tuần tra nhằm hạn chế trộm cắp cà phê trong mùa thu hoạch"
+  "01:57 Nguyên liệu công nghiệp 5712: Khu vực Tây Nguyên Việt Nam tăng cường tuần tra nhằm hạn chế trộm cắp cà phê trong mùa thu hoạch",
+  "02:03 Vĩ mô 5713: Bộ Tài chính New Zealand sẽ phát hành trái phiếu trị giá 700 triệu NZ$ vào tháng 1"
  ]
 }
