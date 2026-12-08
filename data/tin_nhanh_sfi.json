@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13051,
+  "SFI Thông tin FA": 13053,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1763
  },
@@ -1229,12 +1229,12 @@
   "81346b7c9614",
   "7959a5287a52",
   "671c24b74b1d",
-  "7700352b57cf"
+  "7700352b57cf",
+  "51b5eb626c08",
+  "0ec08932dd06"
  ],
- "luot": "2026-12-08 08:15",
+ "luot": "2026-12-08 08:20",
  "bai": [
-  "21:51 Năng lượng 5380: Mỹ cảnh báo lãnh đạo đối lập Venezuela María Corina Machado không được thay đổi thỏa thuận dầu mỏ Mỹ–Venezuela",
-  "22:18 Vĩ mô 5381: Trump: Lãi suất Mỹ quá cao do Fed, kêu gọi cắt giảm sâu",
   "23:18 Nông sản 5382: Dar: Các tỉnh cần chuyển mức giá bán lúa mì thấp hơn xuống người tiêu dùng",
   "00:01 Năng lượng 5383: Iran tuyên bố bắt giữ UAV trinh sát MQM-170 của Mỹ gần đảo Qeshm",
   "00:44 Năng lượng 5384: PDVSA, công ty dầu khí nhà nước Venezuela, đã khởi động lại đơn vị chưng cất tại nhà máy lọc dầu Amuay sau khi tạm dừng ngắn do hỏa hoạn, theo nguồn tin và tài…",
@@ -1432,6 +1432,8 @@
   "08:00 Vĩ mô 5611: Giá hàng hóa futures Trung Quốc mở cửa phiên có xu hướng giảm",
   "08:00 Kim loại 5612: Giá vàng giao dịch trên Sở Giao dịch Vàng Thượng Hải (T+D) tăng 0,03% lên 805 nhân dân tệ/gram ở đầu phiên sáng thứ Ba, trong khi giá bạc T+D giảm 0,61% xuống…",
   "08:00 Vĩ mô 5613: Hợp đồng tương lai polysilicon gần giao nhất giảm 2% trong phiên xuống 32.160 nhân dân tệ/tấn",
-  "08:14 Năng lượng 5614: Hợp đồng than cốc giao dịch sôi nhất tăng hơn 2% trong phiên, lên 2.174,50 nhân dân tệ/tấn"
+  "08:14 Năng lượng 5614: Hợp đồng than cốc giao dịch sôi nhất tăng hơn 2% trong phiên, lên 2.174,50 nhân dân tệ/tấn",
+  "08:17 Kim loại 5615: Hợp đồng tương lai hydroxit liti kỳ hạn giao dịch sôi động nhất tăng hơn 2% lên 76.060 nhân dân tệ/tấn",
+  "08:18 Kim loại 5616: Hợp đồng tương lai thiếc giao dịch sôi động nhất trên Sở Giao dịch Thượng Hải tăng 2% trong phiên, lên 320.110 nhân dân tệ/tấn"
  ]
 }
