@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13108,
+  "SFI Thông tin FA": 13109,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1776
+  "SFI Thông tin Nông sản": 1777
  },
  "hash": [
   "42fcba482763",
@@ -1294,11 +1294,11 @@
   "87e97e999e81",
   "c74c63b5cabb",
   "3dca82533141",
-  "52f9336c24b2"
+  "52f9336c24b2",
+  "eaf502d8ce27"
  ],
- "luot": "2026-12-08 19:55",
+ "luot": "2026-12-08 20:00",
  "bai": [
-  "14:51 Vĩ mô 5476: Theo các nguồn tin, Ngân hàng Trung ương Nhật Bản (BoJ) có thể thận trọng với việc tăng lãi suất liên tiếp và một đợt tăng 50 điểm cơ bản lớn hơn bình thường",
   "15:04 Vĩ mô 5477: Theo PBOC, dự trữ ngoại hối của Trung Quốc ở mức 3,384 nghìn tỷ USD vào cuối tháng 11, giảm 21,05 tỷ USD so với cuối tháng 10",
   "15:08 Nông sản 5478: Giá lúa mì FOB Ukraine ngày 07/12/2026 ở mức 0,149 EUR/kg, nhích tăng nhờ nhu cầu xuất khẩu, trong khi vụ mùa lớn hơn của Argentina và giới hạn đấu thầu của…",
   "15:08 Nông sản 5479: Giá gạo FOB New Delhi ngày 07/12/2026 ở mức 0,87 EUR/kg, ổn định so với tuần trước khi giá kỳ hạn CBOT nhích tăng",
@@ -1497,6 +1497,7 @@
   "15:27 Nông sản 5685: Giá gạo Ấn Độ, ngày 8/12/2026 0,87 EUR/kg FOB",
   "16:03 Nguyên liệu công nghiệp 5686: Giá bông ICE lên mức cao nhất 3 tháng do lo ngại về vụ mùa Ấn Độ và lực mua từ quỹ đầu cơ",
   "16:29 Năng lượng 5687: Theo các nguồn tin, xuất khẩu xăng của Trung Quốc trong tháng 12 có khả năng phục hồi, trong khi xuất khẩu diesel giữ ổn định",
-  "18:11 Năng lượng 5688: Xuất khẩu dầu biển của Nga dự kiến tăng khi các cuộc tấn công bằng UAV làm giảm hoạt động lọc dầu trong nước"
+  "18:11 Năng lượng 5688: Xuất khẩu dầu biển của Nga dự kiến tăng khi các cuộc tấn công bằng UAV làm giảm hoạt động lọc dầu trong nước",
+  "19:55 Nông sản 5690: Vụ hướng dương lớn hơn và hàm lượng dầu cao hơn giúp tăng tiềm năng cho ngành dầu thực vật của Bulgaria"
  ]
 }
