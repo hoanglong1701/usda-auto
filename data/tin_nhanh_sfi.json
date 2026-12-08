@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13059,
+  "SFI Thông tin FA": 13060,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1763
  },
@@ -1235,11 +1235,11 @@
   "67674237e40e",
   "60124bb36cb8",
   "6276b5c48746",
-  "f204850aa174"
+  "f204850aa174",
+  "8a14718051d5"
  ],
- "luot": "2026-12-08 09:25",
+ "luot": "2026-12-08 09:30",
  "bai": [
-  "02:05 Năng lượng 5386: Ngoại trưởng Iran Araqchi, thông qua phiên dịch, trả lời phỏng vấn đài Al Araby của Qatar: Washington là bên phải hành động để mở lại eo biển Hormuz",
   "02:27 Năng lượng 5387: Araghchi: Iran đã đưa ra đề xuất hợp lý, đang chờ phản hồi từ Mỹ",
   "02:54 Năng lượng 5388: Quân đội Mỹ vô hiệu hóa một tàu chở dầu thương mại ở vịnh Oman",
   "02:55 Năng lượng 5389: Quân đội Mỹ vô hiệu hóa tàu chở dầu Angola Fogas bằng vũ khí chính xác",
@@ -1438,6 +1438,7 @@
   "08:21 Vĩ mô 5617: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 185,5 tỷ nhân dân tệ ở mức 1,25%, không thay đổi so với tỷ giá trước đó",
   "08:51 Vĩ mô 5618: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm giảm 6,5 điểm cơ bản xuống 4,105%",
   "09:02 Năng lượng 5619: Giá dầu tiếp tục giảm khi lo ngại về tình trạng dư cung vượt qua rủi ro vận chuyển qua eo biển Hormuz",
-  "09:02 Vĩ mô 5620: Bộ trưởng Thương mại Trung Quốc gặp Bộ trưởng Ngoại giao Đức bàn về quan hệ kinh tế song phương và Trung Quốc–EU"
+  "09:02 Vĩ mô 5620: Bộ trưởng Thương mại Trung Quốc gặp Bộ trưởng Ngoại giao Đức bàn về quan hệ kinh tế song phương và Trung Quốc–EU",
+  "09:26 Kim loại 5621: Giá đồng phục hồi sau đợt giảm hai phiên trước cuộc họp Fed"
  ]
 }
