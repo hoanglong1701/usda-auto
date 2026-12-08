@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13118,
+  "SFI Thông tin FA": 13119,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1778
  },
@@ -1299,11 +1299,11 @@
   "406e890c1d04",
   "a85e86e8d8de",
   "8f6a0d625efc",
-  "baf52e9fd85f"
+  "baf52e9fd85f",
+  "6ac7d1b648d8"
  ],
- "luot": "2026-12-08 21:30",
+ "luot": "2026-12-08 21:35",
  "bai": [
-  "15:11 Vĩ mô 5481: Dự trữ ngoại hối Trung Quốc giảm 21 tỷ USD xuống 3,3841 nghìn tỷ USD trong tháng 11",
   "15:14 Nông sản 5482: Giá lúa mạch Ukraine, ngày 7/12/2026 0,128 EUR/kg FOB",
   "15:14 Nông sản 5483: Giá ngô toàn cầu, ngày 7/12/2026 0,118 EUR/kg FOB",
   "15:20 Nguyên liệu công nghiệp 5484: Nông sản hôm nay 7,12: Giá cà phê và hồ tiêu tăng mạnh trong ngày đầu tuần mới",
@@ -1502,6 +1502,7 @@
   "20:03 Nguyên liệu công nghiệp 5691: MPOB không thấy bằng chứng dán nhãn sai dầu cọ trong lô hàng xuất khẩu gây tranh cãi",
   "20:15 Vĩ mô 5692: ADP thay đổi việc làm hàng tuần tháng 11 ở Mỹ: 9K | Dự báo: - ; Kỳ trước: 21K",
   "20:17 Vĩ mô 5693: Thay đổi việc làm hàng tuần của ADP ở Mỹ: 9K | Dự báo: - ; Kỳ trước: 21K",
-  "21:22 Năng lượng 5697: Ấn Độ cho phép các nhà lọc dầu sử dụng tàu Trung Quốc để nhập dầu thô và khí đốt từ vùng Vịnh"
+  "21:22 Năng lượng 5697: Ấn Độ cho phép các nhà lọc dầu sử dụng tàu Trung Quốc để nhập dầu thô và khí đốt từ vùng Vịnh",
+  "21:30 Vĩ mô 5698: Goldman Sachs dự báo CPI lõi tháng 11 tăng 0,16%"
  ]
 }
