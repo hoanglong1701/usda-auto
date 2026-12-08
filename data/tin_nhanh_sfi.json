@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13066,
+  "SFI Thông tin FA": 13079,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1763
+  "SFI Thông tin Nông sản": 1765
  },
  "hash": [
   "42fcba482763",
@@ -1251,23 +1251,23 @@
   "0abc900b309f",
   "9758e1b18bcd",
   "b0d5648bfd76",
-  "6979bdd252b9"
+  "6979bdd252b9",
+  "c1de787ccfd9",
+  "5360efc0363d",
+  "d944c1701a71",
+  "9d2addf6bf21",
+  "07562a8a2bde",
+  "4b8be3b4dc1b",
+  "7db2a7cbfabf",
+  "dec518ce87a5",
+  "9579f941f59c",
+  "c06a34bc7e50",
+  "ec49b9264695",
+  "e01b65514b02",
+  "44fb29e9c2cc"
  ],
- "luot": "2026-12-08 09:36",
+ "luot": "2026-12-08 09:41",
  "bai": [
-  "08:20 Vĩ mô 5403: PBOC đã tiến hành các hợp đồng mua lại đảo ngược qua đêm trị giá 340,5 tỷ nhân dân tệ vào ngày hôm nay, với giá thầu và giải thưởng tổng cộng là 340,5 tỷ nhân…",
-  "08:27 Kim loại 5404: Hợp đồng bạch kim kỳ hạn giao dịch sôi động nhất trên thị trường Trung Quốc tăng 4% trong phiên lên 338,95 nhân dân tệ/gram",
-  "08:42 Kim loại 5405: Hợp đồng liti hydroxit kỳ hạn giao dịch sôi động nhất giảm hơn 2% xuống 73.560 nhân dân tệ/tấn",
-  "08:48 Kim loại 5406: Vàng giảm khi nhà đầu tư đánh giá triển vọng chính sách tiền tệ Mỹ",
-  "09:29 Kim loại 5407: Vàng giảm từ mức cao hơn hai tuần khi thị trường chờ quyết định lãi suất của Fed",
-  "09:35 Năng lượng 5408: Lãnh đạo Ủy ban Nông nghiệp Hạ viện và Thượng viện Mỹ công bố dự luật nông nghiệp đã đàm phán xong, kêu gọi Quốc hội hành động",
-  "10:01 Năng lượng 5439: Philippines tăng cường năng lượng tái tạo để bù đắp ảnh hưởng của El Nifio đối với thủy điện",
-  "10:16 Kim loại 5440: Hợp đồng cacbonat liti kỳ hạn giao dịch sôi động nhất trên thị trường Trung Quốc giảm 2% trong phiên xuống 84.460 nhân dân tệ/tấn",
-  "10:31 Nguyên liệu công nghiệp 5441: Các hợp đồng tương lai nội địa giao dịch sôi động nhất chủ yếu giảm vào giờ nghỉ trưa",
-  "11:16 Vĩ mô 5442: Chỉ số PMI tổng hợp tháng 11 của UAE từ §SP§ Global 56,0 | Dự báo: -; Kỳ trước: 54,8",
-  "11:51 Nguyên liệu công nghiệp 5443: Giá cà phê hôm nay 7/12 sản lượng cà phê Việt Nam được dự báo đạt mức kỷ lục mới",
-  "12:32 Nguyên liệu công nghiệp 5444: Sản lượng bông Ấn Độ giảm do El Niño, nhập khẩu dự kiến đạt kỷ lục",
-  "12:40 Năng lượng 5445: Trùng Khánh trợ cấp cơ sở hạ tầng sạc và các cơ sở năng lượng mới khác",
   "12:50 Năng lượng 5446: FOB St. Petersburg đang trở thành mức giá cơ sở xuất khẩu mới đối với dầu hướng dương của Nga",
   "12:50 Nông sản 5447: Thương mại đậu tương Mỹ – Trung Quốc phục hồi trong bối cảnh rủi ro áp đặt hạn chế thuế quan mới",
   "12:55 Năng lượng 5448: Nhà máy alumina Al Taweelah của EGA đã trở lại hoạt động toàn công suất",
@@ -1454,6 +1454,19 @@
   "09:33 Năng lượng 5633: Theo hải quan Trung Quốc, nhập khẩu khí tự nhiên tích lũy 11 tháng đầu năm đạt 109,91 triệu tấn, so với 113,25 triệu tấn cùng kỳ năm trước",
   "09:33 Kim loại 5634: Theo hải quan Trung Quốc, nhập khẩu tinh quặng đồng tích lũy 11 tháng đầu năm đạt tổng cộng 26,39 triệu tấn, giảm từ 27,62 triệu tấn cùng kỳ năm trước",
   "09:33 Năng lượng 5635: Theo hải quan Trung Quốc, nhập khẩu khí tự nhiên tháng 11 đạt 10,98 triệu tấn, so với 10,01 triệu tấn của tháng 10",
-  "09:34 Vĩ mô 5636: Thặng dư thương mại tháng 11 của Trung Quốc đạt 117,54 tỷ USD, thấp hơn mức dự kiến 121,9 tỷ USD, so với 105,28 tỷ USD của tháng trước"
+  "09:34 Vĩ mô 5636: Thặng dư thương mại tháng 11 của Trung Quốc đạt 117,54 tỷ USD, thấp hơn mức dự kiến 121,9 tỷ USD, so với 105,28 tỷ USD của tháng trước",
+  "09:35 Kim loại 5637: Theo hải quan Trung Quốc, xuất khẩu thép tích lũy 11 tháng đầu năm đạt 106,217 triệu tấn",
+  "09:35 Kim loại 5638: Theo hải quan Trung Quốc, xuất khẩu thép tháng 11 tăng lên 10,722 triệu tấn, so với 9,854 triệu tấn của tháng 10",
+  "09:37 Vĩ mô 5639: Nhà đầu tư Nhật Bản mua ròng trái phiếu Đức cao nhất 20 tháng",
+  "09:38 Nông sản 5640: Theo Hải quan Trung Quốc, nhập khẩu đậu tương trong 11 tháng đầu năm đạt 99,627 triệu tấn",
+  "09:38 Nông sản 5641: Theo Hải quan Trung Quốc, nhập khẩu đậu tương tháng 11 đạt 6,101 triệu tấn, giảm so với 7,345 triệu tấn của tháng 10",
+  "09:38 Kim loại 5642: Theo hải quan Trung Quốc, nhập khẩu quặng sắt và tinh quặng trong 11 tháng đầu năm đạt 1,17023 tỷ tấn",
+  "09:38 Kim loại 5643: Theo hải quan Trung Quốc, nhập khẩu quặng sắt và tinh quặng tháng 11 đạt 109,8 triệu tấn, tăng so với 105,658 triệu tấn của tháng 10",
+  "09:39 Năng lượng 5644: Theo số liệu ghi nhận từ nguồn tin, nhập khẩu dầu thô tháng 11 của Trung Quốc đạt mức cao nhất theo ngày kể từ tháng 2",
+  "09:39 Năng lượng 5645: Theo Hải quan Trung Quốc, nhập khẩu than và than non trong 11 tháng đầu năm đạt 433,217 triệu tấn",
+  "09:39 Năng lượng 5646: Theo Hải quan Trung Quốc, nhập khẩu than và than non tháng 11 đạt 40,724 triệu tấn, tăng so với 39,431 triệu tấn của tháng 10",
+  "09:39 Năng lượng 5647: Theo hải quan Trung Quốc, nhập khẩu dầu thô tích lũy 11 tháng đầu năm đạt 450,12 triệu tấn",
+  "09:39 Năng lượng 5648: Theo Hải quan Trung Quốc, nhập khẩu sản phẩm dầu tinh luyện tích lũy 11 tháng đầu năm đạt 30,337 triệu tấn",
+  "09:39 Năng lượng 5649: Theo Hải quan Trung Quốc, nhập khẩu sản phẩm dầu tinh luyện tháng 11 đạt 3,185 triệu tấn, tăng so với 3,151 triệu tấn của tháng 10"
  ]
 }
