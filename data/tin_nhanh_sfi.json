@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13089,
+  "SFI Thông tin FA": 13091,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1767
  },
@@ -1274,11 +1274,11 @@
   "efb2ebb05c6a",
   "04c946a3ebab",
   "db5bbc32e30f",
-  "c629059f3568"
+  "c629059f3568",
+  "4c6881feed3e"
  ],
- "luot": "2026-12-08 11:50",
+ "luot": "2026-12-08 11:55",
  "bai": [
-  "13:36 Kim loại 5456: Công ty Nhôm Quốc gia Ấn Độ (National Aluminium Company) đang tìm kiếm các hợp đồng xuất khẩu alumina dài hạn tại Trung Đông và Nga, theo chủ tịch công ty",
   "13:36 Vĩ mô 5457: Ban Chấp hành Trung ương Đảng Cộng sản Trung Quốc tổ chức hội nghị chuyên đề lấy ý kiến các nhân sĩ ngoài Đảng Cộng sản về công tác kinh tế",
   "13:38 Vĩ mô 5458: Xi: Trung Quốc sẽ theo đuổi chính sách vĩ mô chủ động và hiệu quả năm tới",
   "13:38 Vĩ mô 5459: Theo Xinhua, Chủ tịch Trung Quốc Tập Cận Bình: Nền kinh tế Trung Quốc sẽ đạt các mục tiêu chính của năm 2026",
@@ -1477,6 +1477,7 @@
   "11:20 Nông sản 5656: Theo Bộ Công Thương Trung Quốc, để hạn chế tăng trưởng thiếu kiểm soát của năng lực chế biến sữa, các doanh nghiệp sẽ được hướng dẫn đầu tư thận trọng",
   "11:22 Vĩ mô 5657: Bùng nổ trung tâm dữ liệu AI làm sâu sắc thêm tình trạng thiếu chip, đẩy chi phí của các hãng ô tô tăng",
   "11:24 Nông sản 5658: Bộ Công Thương Trung Quốc cho biết sẽ hỗ trợ các doanh nghiệp sữa dẫn đầu thực hiện sáp nhập, liên minh và tích hợp thương hiệu nhằm hình thành các “nhà vô…",
-  "11:45 Vĩ mô 5659: Theo BNP Paribas, BOJ gần như chắc chắn tăng lãi suất tuần tới bất chấp GDP được điều chỉnh giảm"
+  "11:45 Vĩ mô 5659: Theo BNP Paribas, BOJ gần như chắc chắn tăng lãi suất tuần tới bất chấp GDP được điều chỉnh giảm",
+  "11:53 Năng lượng 5660: Bullock (Thống đốc RBA): Các sự kiện ngoài nước ảnh hưởng đến giá dầu là mối quan ngại"
  ]
 }
