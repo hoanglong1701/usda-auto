@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13058,
+  "SFI Thông tin FA": 13059,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1763
  },
@@ -1233,12 +1233,12 @@
   "51b5eb626c08",
   "0ec08932dd06",
   "67674237e40e",
-  "60124bb36cb8"
+  "60124bb36cb8",
+  "6276b5c48746",
+  "f204850aa174"
  ],
- "luot": "2026-12-08 09:00",
+ "luot": "2026-12-08 09:05",
  "bai": [
-  "00:44 Năng lượng 5384: PDVSA, công ty dầu khí nhà nước Venezuela, đã khởi động lại đơn vị chưng cất tại nhà máy lọc dầu Amuay sau khi tạm dừng ngắn do hỏa hoạn, theo nguồn tin và tài…",
-  "01:48 Năng lượng 5385: Quân đội Iran cho biết một tàu chở dầu vi phạm quy định bốc cháy sau khi trúng mìn biển",
   "02:05 Năng lượng 5386: Ngoại trưởng Iran Araqchi, thông qua phiên dịch, trả lời phỏng vấn đài Al Araby của Qatar: Washington là bên phải hành động để mở lại eo biển Hormuz",
   "02:27 Năng lượng 5387: Araghchi: Iran đã đưa ra đề xuất hợp lý, đang chờ phản hồi từ Mỹ",
   "02:54 Năng lượng 5388: Quân đội Mỹ vô hiệu hóa một tàu chở dầu thương mại ở vịnh Oman",
@@ -1436,6 +1436,8 @@
   "08:17 Kim loại 5615: Hợp đồng tương lai hydroxit liti kỳ hạn giao dịch sôi động nhất tăng hơn 2% lên 76.060 nhân dân tệ/tấn",
   "08:18 Kim loại 5616: Hợp đồng tương lai thiếc giao dịch sôi động nhất trên Sở Giao dịch Thượng Hải tăng 2% trong phiên, lên 320.110 nhân dân tệ/tấn",
   "08:21 Vĩ mô 5617: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 185,5 tỷ nhân dân tệ ở mức 1,25%, không thay đổi so với tỷ giá trước đó",
-  "08:51 Vĩ mô 5618: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm giảm 6,5 điểm cơ bản xuống 4,105%"
+  "08:51 Vĩ mô 5618: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm giảm 6,5 điểm cơ bản xuống 4,105%",
+  "09:02 Năng lượng 5619: Giá dầu tiếp tục giảm khi lo ngại về tình trạng dư cung vượt qua rủi ro vận chuyển qua eo biển Hormuz",
+  "09:02 Vĩ mô 5620: Bộ trưởng Thương mại Trung Quốc gặp Bộ trưởng Ngoại giao Đức bàn về quan hệ kinh tế song phương và Trung Quốc–EU"
  ]
 }
