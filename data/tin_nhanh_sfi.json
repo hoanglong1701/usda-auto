@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13050,
+  "SFI Thông tin FA": 13051,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1763
  },
@@ -1228,11 +1228,11 @@
   "2a542545401b",
   "81346b7c9614",
   "7959a5287a52",
-  "671c24b74b1d"
+  "671c24b74b1d",
+  "7700352b57cf"
  ],
- "luot": "2026-12-08 08:10",
+ "luot": "2026-12-08 08:15",
  "bai": [
-  "21:15 Vĩ mô 5379: Theo IMF, Ukraine sẽ nhận khoảng 1,6 tỷ USD sau khi được phê duyệt, nâng tổng giải ngân lên 3,9 tỷ USD",
   "21:51 Năng lượng 5380: Mỹ cảnh báo lãnh đạo đối lập Venezuela María Corina Machado không được thay đổi thỏa thuận dầu mỏ Mỹ–Venezuela",
   "22:18 Vĩ mô 5381: Trump: Lãi suất Mỹ quá cao do Fed, kêu gọi cắt giảm sâu",
   "23:18 Nông sản 5382: Dar: Các tỉnh cần chuyển mức giá bán lúa mì thấp hơn xuống người tiêu dùng",
@@ -1431,6 +1431,7 @@
   "07:48 Vĩ mô 5610: Trump: Nếu Fed tăng lãi suất, tôi sẽ phản ứng không hài lòng",
   "08:00 Vĩ mô 5611: Giá hàng hóa futures Trung Quốc mở cửa phiên có xu hướng giảm",
   "08:00 Kim loại 5612: Giá vàng giao dịch trên Sở Giao dịch Vàng Thượng Hải (T+D) tăng 0,03% lên 805 nhân dân tệ/gram ở đầu phiên sáng thứ Ba, trong khi giá bạc T+D giảm 0,61% xuống…",
-  "08:00 Vĩ mô 5613: Hợp đồng tương lai polysilicon gần giao nhất giảm 2% trong phiên xuống 32.160 nhân dân tệ/tấn"
+  "08:00 Vĩ mô 5613: Hợp đồng tương lai polysilicon gần giao nhất giảm 2% trong phiên xuống 32.160 nhân dân tệ/tấn",
+  "08:14 Năng lượng 5614: Hợp đồng than cốc giao dịch sôi nhất tăng hơn 2% trong phiên, lên 2.174,50 nhân dân tệ/tấn"
  ]
 }
