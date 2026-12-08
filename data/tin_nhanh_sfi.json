@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13130,
+  "SFI Thông tin FA": 13131,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1780
+  "SFI Thông tin Nông sản": 1781
  },
  "hash": [
   "42fcba482763",
@@ -1305,13 +1305,13 @@
   "4dd3930326fd",
   "96111bd5d1cc",
   "f4b0efc14d0e",
-  "a666f9f82266"
+  "a666f9f82266",
+  "4045347f782e",
+  "269431a335d5",
+  "d21c6e51dcd7"
  ],
- "luot": "2026-12-08 22:10",
+ "luot": "2026-12-08 22:15",
  "bai": [
-  "15:32 Nguyên liệu công nghiệp 5487: Giá đường thô Brazil FOB ngày 07/12/2026 ở mức 0,511 EUR/kg",
-  "15:33 Kim loại 5488: Sở Giao dịch Chứng khoán Hồng Kông (HKEX) và Sở Giao dịch Vàng Thượng Hải (SGE) dự kiến hợp tác ra mắt hợp đồng tương lai vàng định giá bằng nhân dân tệ, có…",
-  "15:56 Năng lượng 5489: Giá dầu diesel bán lẻ Mỹ xuống dưới 5,50 USD/gallon lần đầu từ tháng 8",
   "15:59 Vĩ mô 5490: Ủy ban châu Âu sẽ công bố gói DiversifyEU nhằm giảm phụ thuộc chuỗi cung ứng hàng hóa thiết yếu",
   "15:59 Năng lượng 5491: Đảng Lao động Na Uy cho biết thỏa hiệp ngân sách sẽ hạn chế khoan dầu ở các khu vực nhạy cảm thuộc biển Barents",
   "16:01 Kim loại 5492: Theo LME, tồn kho nhôm giảm 250 tấn, đồng giảm 3.175 tấn, thiếc giảm 50 tấn và chì giảm 1.275 tấn; kẽm tăng 425 tấn và niken không đổi",
@@ -1508,6 +1508,9 @@
   "21:54 Năng lượng 5700: Bessent: Dầu vẫn đang được lưu thông, ngoại trừ nguồn cung từ Iran",
   "21:58 Năng lượng 5701: Mỹ trừng phạt mạng lưới vận tải được cho là chuyên chở dầu cho Iran",
   "21:58 Năng lượng 5702: Bessent: Hiện không còn dầu Iran trên biển để Trung Quốc mua",
-  "22:09 Nông sản 5703: Giá lúa mì châu Âu ngày 08/12/2026 0,238 EUR/kg EXW tại Đức"
+  "22:09 Nông sản 5703: Giá lúa mì châu Âu ngày 08/12/2026 0,238 EUR/kg EXW tại Đức",
+  "22:15 Năng lượng 5704: Theo SPA, cơ sở khí đốt ở Khamis Mushait, Ả Rập Xê Út bị tấn công, đám cháy đã được kiểm soát",
+  "22:15 Năng lượng 5705: Một số hoạt động tại cơ sở khí đốt tạm thời bị dừng sau vụ tấn công, theo Hãng thông tấn Nhà nước Ả Rập Xê Út",
+  "22:15 Nông sản 5706: Theo EU, xuất khẩu lúa mì mềm vụ 2026/27 của khối đạt 12,34 triệu tấn tính đến ngày 6/12"
  ]
 }
