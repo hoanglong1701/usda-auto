@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13106,
+  "SFI Thông tin FA": 13107,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1776
  },
@@ -1292,11 +1292,11 @@
   "2f825e93bdbc",
   "ddb876b5654d",
   "87e97e999e81",
-  "c74c63b5cabb"
+  "c74c63b5cabb",
+  "3dca82533141"
  ],
- "luot": "2026-12-08 16:25",
+ "luot": "2026-12-08 16:30",
  "bai": [
-  "14:51 Vĩ mô 5474: Theo các nguồn tin, BoJ có thể thận trọng với việc tăng lãi suất liên tiếp, mức tăng lãi suất 50 điểm cơ bản lớn hơn bình thường",
   "14:51 Vĩ mô 5475: Theo nguồn tin, Ngân hàng Trung ương Nhật Bản (BoJ) dự kiến sẽ nâng lãi suất chính sách từ 1,25% lên 1,5% vào tháng 12, với sự hỗ trợ từ chính phủ",
   "14:51 Vĩ mô 5476: Theo các nguồn tin, Ngân hàng Trung ương Nhật Bản (BoJ) có thể thận trọng với việc tăng lãi suất liên tiếp và một đợt tăng 50 điểm cơ bản lớn hơn bình thường",
   "15:04 Vĩ mô 5477: Theo PBOC, dự trữ ngoại hối của Trung Quốc ở mức 3,384 nghìn tỷ USD vào cuối tháng 11, giảm 21,05 tỷ USD so với cuối tháng 10",
@@ -1495,6 +1495,7 @@
   "15:27 Nông sản 5683: Giá đậu tương toàn cầu, ngày 8/12/2026 0,85 EUR/kg FOB",
   "15:27 Nông sản 5684: Giá lúa mì EU FOB, ngày 8/12/2026 0,26 EUR/kg",
   "15:27 Nông sản 5685: Giá gạo Ấn Độ, ngày 8/12/2026 0,87 EUR/kg FOB",
-  "16:03 Nguyên liệu công nghiệp 5686: Giá bông ICE lên mức cao nhất 3 tháng do lo ngại về vụ mùa Ấn Độ và lực mua từ quỹ đầu cơ"
+  "16:03 Nguyên liệu công nghiệp 5686: Giá bông ICE lên mức cao nhất 3 tháng do lo ngại về vụ mùa Ấn Độ và lực mua từ quỹ đầu cơ",
+  "16:29 Năng lượng 5687: Theo các nguồn tin, xuất khẩu xăng của Trung Quốc trong tháng 12 có khả năng phục hồi, trong khi xuất khẩu diesel giữ ổn định"
  ]
 }
