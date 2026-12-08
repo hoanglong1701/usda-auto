@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13085,
+  "SFI Thông tin FA": 13087,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1766
+  "SFI Thông tin Nông sản": 1767
  },
  "hash": [
   "42fcba482763",
@@ -1271,12 +1271,12 @@
   "44143a0bc1d4",
   "e9d446a5a529",
   "171743c5c406",
-  "efb2ebb05c6a"
+  "efb2ebb05c6a",
+  "04c946a3ebab",
+  "db5bbc32e30f"
  ],
- "luot": "2026-12-08 11:20",
+ "luot": "2026-12-08 11:38",
  "bai": [
-  "13:26 Nông sản 5453: Thủ tướng Shehbaz yêu cầu siết chặt kiểm soát khi giá lúa mì vượt mức 6.000 rupee",
-  "13:28 Năng lượng 5454: Theo dữ liệu, doanh số bán nhiên liệu của Ấn Độ trong tháng 11 giảm 5,0% so với cùng kỳ năm trước, đạt 19,75 triệu tấn",
   "13:35 Vĩ mô 5455: Xác suất lãi suất Ngân hàng Trung ương Anh (BoE)",
   "13:36 Kim loại 5456: Công ty Nhôm Quốc gia Ấn Độ (National Aluminium Company) đang tìm kiếm các hợp đồng xuất khẩu alumina dài hạn tại Trung Đông và Nga, theo chủ tịch công ty",
   "13:36 Vĩ mô 5457: Ban Chấp hành Trung ương Đảng Cộng sản Trung Quốc tổ chức hội nghị chuyên đề lấy ý kiến các nhân sĩ ngoài Đảng Cộng sản về công tác kinh tế",
@@ -1474,6 +1474,8 @@
   "10:33 Vĩ mô 5653: Bộ trưởng Ngân khố Australia cho biết các dự báo ngân sách mới trong tuần này sẽ phản ánh đầy đủ tác động của đợt tăng lãi suất RBA, kéo dài trong một đến hai…",
   "10:59 Vĩ mô 5654: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 30 năm giảm 6,0 điểm cơ bản xuống 3,920% sau đợt đấu thầu",
   "11:20 Nông sản 5655: Theo Bộ Công Thương Trung Quốc, nước này đặt mục tiêu tự cung tự cấp sản phẩm sữa đạt trên 70% vào năm 2030",
-  "11:20 Nông sản 5656: Theo Bộ Công Thương Trung Quốc, để hạn chế tăng trưởng thiếu kiểm soát của năng lực chế biến sữa, các doanh nghiệp sẽ được hướng dẫn đầu tư thận trọng"
+  "11:20 Nông sản 5656: Theo Bộ Công Thương Trung Quốc, để hạn chế tăng trưởng thiếu kiểm soát của năng lực chế biến sữa, các doanh nghiệp sẽ được hướng dẫn đầu tư thận trọng",
+  "11:22 Vĩ mô 5657: Bùng nổ trung tâm dữ liệu AI làm sâu sắc thêm tình trạng thiếu chip, đẩy chi phí của các hãng ô tô tăng",
+  "11:24 Nông sản 5658: Bộ Công Thương Trung Quốc cho biết sẽ hỗ trợ các doanh nghiệp sữa dẫn đầu thực hiện sáp nhập, liên minh và tích hợp thương hiệu nhằm hình thành các “nhà vô…"
  ]
 }
