@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13096,
+  "SFI Thông tin FA": 13097,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1771
  },
@@ -1279,11 +1279,11 @@
   "6a9ef55cfe8e",
   "3539f8fa1b02",
   "25843339fd8f",
-  "e182706ff98f"
+  "e182706ff98f",
+  "e18dd379483e"
  ],
- "luot": "2026-12-08 14:00",
+ "luot": "2026-12-08 14:05",
  "bai": [
-  "13:44 Nông sản 5461: Theo số liệu xuất khẩu, Australia đã xuất khẩu 1,78 triệu tấn lúa mì trong tháng 10",
   "13:57 Vĩ mô 5462: Gizi (Nomura): Lộ trình lãi suất Fed quan trọng hơn đợt tăng 25 điểm cơ bản sắp tới",
   "14:01 Vĩ mô 5463: Các hợp đồng tương lai hàng hóa Trung Quốc giao dịch hỗn hợp giữa phiên",
   "14:03 Nguyên liệu công nghiệp 5464: Nestle và Bunge đưa First Resources vào danh sách không mua do nghi ngờ vi phạm",
@@ -1482,6 +1482,7 @@
   "12:02 Vĩ mô 5661: Lạm phát hiện nay không chịu tác động chủ yếu từ biên lợi nhuận hay tiền lương",
   "12:22 Nông sản 5663: Giá đậu tương Trung Quốc, 8/12/2026 lực cầu chịu tác động từ nhập khẩu yếu",
   "12:46 Nguyên liệu công nghiệp 5666: Giá đường toàn cầu giảm xuống mức thấp nhất 1,5 tuần do sản lượng Ấn Độ tăng",
-  "13:22 Nông sản 5667: RI đe dọa thu hồi giấy phép nhập khẩu đậu tương do thao túng giá"
+  "13:22 Nông sản 5667: RI đe dọa thu hồi giấy phép nhập khẩu đậu tương do thao túng giá",
+  "14:00 Nông sản 5668: Sản xuất công nghiệp tháng 10 ở Đức: Sản xuất công nghiệp (Điều chỉnh theo mùa vụ) (MoM): -2,8% | dự báo -0,1% | trước 0,7%"
  ]
 }
