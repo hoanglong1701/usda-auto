@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13142,
+  "SFI Thông tin FA": 13143,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1785
+  "SFI Thông tin Nông sản": 1786
  },
  "hash": [
   "42fcba482763",
@@ -1317,11 +1317,11 @@
   "048db60f1842",
   "557ae71aa0b0",
   "97be84d78cdb",
-  "11f30c944eaa"
+  "11f30c944eaa",
+  "b981925da5a4"
  ],
- "luot": "2026-12-09 04:30",
+ "luot": "2026-12-09 04:35",
  "bai": [
-  "16:39 Vĩ mô 5499: Bộ Tài chính Trung Quốc và một cơ quan chính phủ khác yêu cầu ít nhất 40% đầu tư quỹ bảo hiểm xã hội phải được phân bổ vào tiền gửi ngân hàng, chứng chỉ tiền…",
   "16:40 Vĩ mô 5500: Bộ Tài chính Trung Quốc và một cơ quan khác yêu cầu Hội đồng Bảo hiểm xã hội quốc gia tăng cường năng lực phân bổ tài sản, đa dạng hóa rủi ro đầu tư và quản lý…",
   "16:46 Kim loại 5501: Citigroup mở rộng cho vay có vàng thế chấp khi khách hàng giàu tìm kiếm vàng vật chất",
   "17:00 Vĩ mô 5502: Số lượng việc làm đã điều chỉnh theo mùa của Khu vực đồng euro quý 3 không đổi so với quý trước, khớp với kỳ trước",
@@ -1520,6 +1520,7 @@
   "01:57 Nguyên liệu công nghiệp 5712: Khu vực Tây Nguyên Việt Nam tăng cường tuần tra nhằm hạn chế trộm cắp cà phê trong mùa thu hoạch",
   "02:03 Vĩ mô 5713: Bộ Tài chính New Zealand sẽ phát hành trái phiếu trị giá 700 triệu NZ$ vào tháng 1",
   "02:29 Nguyên liệu công nghiệp 5714: Cập nhật thị trường: Giá cà phê Robusta giảm do nguồn cung toàn cầu dồi dào",
-  "03:03 Năng lượng 5715: Mỹ mời các nhà giao dịch dầu thảo luận về việc thúc đẩy dòng năng lượng từ Trung Đông"
+  "03:03 Năng lượng 5715: Mỹ mời các nhà giao dịch dầu thảo luận về việc thúc đẩy dòng năng lượng từ Trung Đông",
+  "04:30 Nông sản 5716: Xuất khẩu ngũ cốc của Nga đạt khoảng 60 triệu tấn trong 11 tháng"
  ]
 }
