@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13080,
+  "SFI Thông tin FA": 13081,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1765
  },
@@ -1265,11 +1265,11 @@
   "ec49b9264695",
   "e01b65514b02",
   "44fb29e9c2cc",
-  "f4da4eb71311"
+  "f4da4eb71311",
+  "82165dc30e12"
  ],
- "luot": "2026-12-08 09:50",
+ "luot": "2026-12-08 09:55",
  "bai": [
-  "12:50 Nông sản 5447: Thương mại đậu tương Mỹ – Trung Quốc phục hồi trong bối cảnh rủi ro áp đặt hạn chế thuế quan mới",
   "12:55 Năng lượng 5448: Nhà máy alumina Al Taweelah của EGA đã trở lại hoạt động toàn công suất",
   "13:06 Vĩ mô 5449: Bộ Chính trị Trung Quốc họp thảo luận về chương trình kinh tế năm 2027 và công tác chống tham nhũng, do Chủ tịch Xi Jinping chủ trì",
   "13:09 Kim loại 5450: Hợp đồng bạch kim kỳ hạn giao dịch sôi động nhất trên thị trường Trung Quốc tăng hơn 5% trong phiên lên 239,65 nhân dân tệ/gram",
@@ -1468,6 +1468,7 @@
   "09:39 Năng lượng 5647: Theo hải quan Trung Quốc, nhập khẩu dầu thô tích lũy 11 tháng đầu năm đạt 450,12 triệu tấn",
   "09:39 Năng lượng 5648: Theo Hải quan Trung Quốc, nhập khẩu sản phẩm dầu tinh luyện tích lũy 11 tháng đầu năm đạt 30,337 triệu tấn",
   "09:39 Năng lượng 5649: Theo Hải quan Trung Quốc, nhập khẩu sản phẩm dầu tinh luyện tháng 11 đạt 3,185 triệu tấn, tăng so với 3,151 triệu tấn của tháng 10",
-  "09:40 Kim loại 5650: Giá thiếc trên LME tăng hơn 4% trong phiên, lên 42.295 USD/tấn"
+  "09:40 Kim loại 5650: Giá thiếc trên LME tăng hơn 4% trong phiên, lên 42.295 USD/tấn",
+  "09:53 Năng lượng 5651: Tàu chở LNG của Qatar bị tấn công và bốc cháy tại eo biển Hormuz, làm dấy lên lo ngại về vận chuyển năng lượng"
  ]
 }
