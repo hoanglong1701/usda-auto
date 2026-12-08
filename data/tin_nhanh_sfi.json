@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13046,
+  "SFI Thông tin FA": 13047,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1762
  },
@@ -1224,11 +1224,11 @@
   "99582c23ffab",
   "ac98137b5165",
   "6c0a4c63f7f3",
-  "d05665889de2"
+  "d05665889de2",
+  "2a542545401b"
  ],
- "luot": "2026-12-08 07:45",
+ "luot": "2026-12-08 07:50",
  "bai": [
-  "18:00 Nguyên liệu công nghiệp 5374: Cơ quan Quản lý Đường (SRA) gia hạn chính sách gắn phân bổ hạn ngạch nhập khẩu đường với lượng mua trong nước",
   "18:26 Kim loại 5375: Một quả bom xe khủng được sử dụng trong vụ tấn công mỏ vàng ở Pakistan, bộ trưởng khu vực cho biết",
   "18:34 Vĩ mô 5376: Margin mua tài chính mới đạt khoảng 190 tỷ nhân dân tệ kể từ 30/11",
   "20:51 Năng lượng 5378: Fox News: Không quân Mỹ đang điều tra vụ F-16 bị bắn rơi có thể do hỏa lực đồng minh",
@@ -1427,6 +1427,7 @@
   "06:51 Vĩ mô 5605: Tăng trưởng GDP quý 3 ở Nhật Bản: GDP thực (YoY) (sửa đổi): 2,5% | dự báo 2,4% | trước 2,4%",
   "06:51 Vĩ mô 5606: Dư nợ cho vay ngân hàng tại Nhật Bản tháng 11 tăng 5,1% so với cùng kỳ năm trước, theo BOJ",
   "07:19 Nông sản 5608: Lúa mạch đạt kỷ lục được hỗ trợ bởi việc hạ hạng lúa mì",
-  "07:26 Vĩ mô 5609: Theo ước tính, PBOC dự kiến định giá tỷ giá trung tâm đồng nhân dân tệ ở mức 6,6635 CNY/USD"
+  "07:26 Vĩ mô 5609: Theo ước tính, PBOC dự kiến định giá tỷ giá trung tâm đồng nhân dân tệ ở mức 6,6635 CNY/USD",
+  "07:48 Vĩ mô 5610: Trump: Nếu Fed tăng lãi suất, tôi sẽ phản ứng không hài lòng"
  ]
 }
