@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13134,
+  "SFI Thông tin FA": 13135,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1783
+  "SFI Thông tin Nông sản": 1784
  },
  "hash": [
   "42fcba482763",
@@ -1311,11 +1311,11 @@
   "d21c6e51dcd7",
   "510559b99bec",
   "b93bf3c222b2",
-  "1c0165049754"
+  "1c0165049754",
+  "eb9b946cb23f"
  ],
- "luot": "2026-12-09 00:25",
+ "luot": "2026-12-09 00:30",
  "bai": [
-  "16:04 Năng lượng 5493: Đảng Trung tâm Na Uy cho biết thỏa thuận ngân sách sẽ không ảnh hưởng đến các khu vực đã được mở cho hoạt động thăm dò dầu khí",
   "16:11 Năng lượng 5494: Naftogaz cho biết các cuộc tấn công của Nga vào cơ sở khí đốt của công ty đã khiến một người thiệt mạng và ba người bị thương",
   "16:16 Năng lượng 5495: Hiệp hội dầu khí Na Uy bày tỏ thất vọng vì Đảng Lao động và Đảng Trung tâm lại ủng hộ hạn chế hoạt động dầu khí",
   "16:22 Năng lượng 5496: Tatneft của Nga là công ty mới nhất hạn chế bán nhiên liệu sau các đợt tấn công nhà máy lọc dầu Ukraine",
@@ -1514,6 +1514,7 @@
   "22:15 Nông sản 5706: Theo EU, xuất khẩu lúa mì mềm vụ 2026/27 của khối đạt 12,34 triệu tấn tính đến ngày 6/12",
   "22:45 Nông sản 5707: Xuất khẩu lúa mì mềm của EU niên vụ 2026 đến 2027 tăng 6% tính đến ngày 6/12 -",
   "23:07 Năng lượng 5708: Tàu chở dầu bốc cháy sau khi trúng mìn khi đi trên tuyến đường không được phép ở phía đông eo biển Hormuz",
-  "00:00 Nguyên liệu công nghiệp 5709: Đồng real Brazil yếu và nguồn cung dồi dào gây áp lực lên giá cà phê"
+  "00:00 Nguyên liệu công nghiệp 5709: Đồng real Brazil yếu và nguồn cung dồi dào gây áp lực lên giá cà phê",
+  "00:28 Nông sản 5710: Ngô kỳ hạn giữ vững vùng hỗ trợ 453,81 trong bối cảnh quá bán sâu và biến động thấp"
  ]
 }
