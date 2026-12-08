@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13079,
+  "SFI Thông tin FA": 13080,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1765
  },
@@ -1264,11 +1264,11 @@
   "c06a34bc7e50",
   "ec49b9264695",
   "e01b65514b02",
-  "44fb29e9c2cc"
+  "44fb29e9c2cc",
+  "f4da4eb71311"
  ],
- "luot": "2026-12-08 09:41",
+ "luot": "2026-12-08 09:45",
  "bai": [
-  "12:50 Năng lượng 5446: FOB St. Petersburg đang trở thành mức giá cơ sở xuất khẩu mới đối với dầu hướng dương của Nga",
   "12:50 Nông sản 5447: Thương mại đậu tương Mỹ – Trung Quốc phục hồi trong bối cảnh rủi ro áp đặt hạn chế thuế quan mới",
   "12:55 Năng lượng 5448: Nhà máy alumina Al Taweelah của EGA đã trở lại hoạt động toàn công suất",
   "13:06 Vĩ mô 5449: Bộ Chính trị Trung Quốc họp thảo luận về chương trình kinh tế năm 2027 và công tác chống tham nhũng, do Chủ tịch Xi Jinping chủ trì",
@@ -1467,6 +1467,7 @@
   "09:39 Năng lượng 5646: Theo Hải quan Trung Quốc, nhập khẩu than và than non tháng 11 đạt 40,724 triệu tấn, tăng so với 39,431 triệu tấn của tháng 10",
   "09:39 Năng lượng 5647: Theo hải quan Trung Quốc, nhập khẩu dầu thô tích lũy 11 tháng đầu năm đạt 450,12 triệu tấn",
   "09:39 Năng lượng 5648: Theo Hải quan Trung Quốc, nhập khẩu sản phẩm dầu tinh luyện tích lũy 11 tháng đầu năm đạt 30,337 triệu tấn",
-  "09:39 Năng lượng 5649: Theo Hải quan Trung Quốc, nhập khẩu sản phẩm dầu tinh luyện tháng 11 đạt 3,185 triệu tấn, tăng so với 3,151 triệu tấn của tháng 10"
+  "09:39 Năng lượng 5649: Theo Hải quan Trung Quốc, nhập khẩu sản phẩm dầu tinh luyện tháng 11 đạt 3,185 triệu tấn, tăng so với 3,151 triệu tấn của tháng 10",
+  "09:40 Kim loại 5650: Giá thiếc trên LME tăng hơn 4% trong phiên, lên 42.295 USD/tấn"
  ]
 }
