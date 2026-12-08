@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13048,
+  "SFI Thông tin FA": 13049,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1763
  },
@@ -1226,12 +1226,12 @@
   "6c0a4c63f7f3",
   "d05665889de2",
   "2a542545401b",
-  "81346b7c9614"
+  "81346b7c9614",
+  "7959a5287a52",
+  "671c24b74b1d"
  ],
- "luot": "2026-12-08 08:00",
+ "luot": "2026-12-08 08:05",
  "bai": [
-  "18:34 Vĩ mô 5376: Margin mua tài chính mới đạt khoảng 190 tỷ nhân dân tệ kể từ 30/11",
-  "20:51 Năng lượng 5378: Fox News: Không quân Mỹ đang điều tra vụ F-16 bị bắn rơi có thể do hỏa lực đồng minh",
   "21:15 Vĩ mô 5379: Theo IMF, Ukraine sẽ nhận khoảng 1,6 tỷ USD sau khi được phê duyệt, nâng tổng giải ngân lên 3,9 tỷ USD",
   "21:51 Năng lượng 5380: Mỹ cảnh báo lãnh đạo đối lập Venezuela María Corina Machado không được thay đổi thỏa thuận dầu mỏ Mỹ–Venezuela",
   "22:18 Vĩ mô 5381: Trump: Lãi suất Mỹ quá cao do Fed, kêu gọi cắt giảm sâu",
@@ -1429,6 +1429,8 @@
   "07:19 Nông sản 5608: Lúa mạch đạt kỷ lục được hỗ trợ bởi việc hạ hạng lúa mì",
   "07:26 Vĩ mô 5609: Theo ước tính, PBOC dự kiến định giá tỷ giá trung tâm đồng nhân dân tệ ở mức 6,6635 CNY/USD",
   "07:48 Vĩ mô 5610: Trump: Nếu Fed tăng lãi suất, tôi sẽ phản ứng không hài lòng",
-  "08:00 Vĩ mô 5611: Giá hàng hóa futures Trung Quốc mở cửa phiên có xu hướng giảm"
+  "08:00 Vĩ mô 5611: Giá hàng hóa futures Trung Quốc mở cửa phiên có xu hướng giảm",
+  "08:00 Kim loại 5612: Giá vàng giao dịch trên Sở Giao dịch Vàng Thượng Hải (T+D) tăng 0,03% lên 805 nhân dân tệ/gram ở đầu phiên sáng thứ Ba, trong khi giá bạc T+D giảm 0,61% xuống…",
+  "08:00 Vĩ mô 5613: Hợp đồng tương lai polysilicon gần giao nhất giảm 2% trong phiên xuống 32.160 nhân dân tệ/tấn"
  ]
 }
