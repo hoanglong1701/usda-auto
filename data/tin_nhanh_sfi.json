@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13255,
+  "SFI Thông tin FA": 13256,
   "SFI - Báo cáo hàng hóa": 403,
   "SFI Thông tin Nông sản": 1805
  },
@@ -1410,11 +1410,11 @@
   "efe31cc8d2f9",
   "1290232e8ccc",
   "fee3ac4fe974",
-  "db4342af0960"
+  "db4342af0960",
+  "fc040c9ee607"
  ],
- "luot": "2026-12-10 05:10",
+ "luot": "2026-12-10 05:15",
  "bai": [
-  "01:31 Vĩ mô 5595: Ủy ban Kinh tế và Tiền tệ (ECON) của Nghị viện châu Âu ủng hộ việc bổ nhiệm Boon và Brunnermeier vào vị trí thành viên Ban Điều hành ECB",
   "01:31 Kim loại 5596: Theo Sở Giao dịch Vàng Thượng Hải, giá hợp đồng vàng T+D tăng 0,03% lên 805 nhân dân tệ/gram trong phiên giao dịch tối thứ Hai ngày 7/12, trong khi hợp đồng…",
   "02:28 Năng lượng 5597: Giá dầu Brent giảm xuống dưới 90 USD/thùng, giảm 1,67% trong phiên",
   "03:01 Năng lượng 5598: Vance: Mỹ hiện không có kế hoạch hành động quân sự quy mô lớn, nhưng Trump có thể thay đổi hướng đi",
@@ -1613,6 +1613,7 @@
   "04:30 Nông sản 5875: Hợp đồng tương lai lúa mì Mỹ chạm mức thấp nhất của hợp đồng khi nguồn cung toàn cầu gây áp lực",
   "05:01 Vĩ mô 5876: Thăm dò ý kiến: 55% cho rằng việc tăng lãi suất của BoJ bị cản trở nếu một hoặc cả hai thành viên hội đồng quản trị mới có quan điểm ôn hòa",
   "05:01 Vĩ mô 5877: Thăm dò ý kiến: Những người kế nhiệm các thành viên hội đồng diều hâu của BoJ Takata, Tamura có thể sẽ ôn hòa, 58% các nhà kinh tế cho biết",
-  "05:01 Vĩ mô 5878: Theo khảo sát, toàn bộ 70 nhà kinh tế được hỏi đều cho rằng BoJ sẽ nâng lãi suất chuẩn lên 1,5% trong tháng này"
+  "05:01 Vĩ mô 5878: Theo khảo sát, toàn bộ 70 nhà kinh tế được hỏi đều cho rằng BoJ sẽ nâng lãi suất chuẩn lên 1,5% trong tháng này",
+  "05:13 Năng lượng 5879: Centalion: Thị trường dầu thô có khả năng dư cung khi bước vào năm 2027"
  ]
 }
