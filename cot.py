@@ -192,7 +192,7 @@ def run(dry=False):
             cu_rc = ((old.get("d") or {}).get("robusta") or {}).get("d") or [""]
             moi_rc = ((obj.get("d") or {}).get("robusta") or {}).get("d") or [""]
             if (old.get("asof") == obj["asof"] and len(old.get("sp", [])) == len(obj["sp"])
-                    and cu_rc[-1] == moi_rc[-1] and "mm" in old["d"].get("robusta", {"mm": 1})):
+                    and cu_rc[-1] == moi_rc[-1] and old["d"].get("robusta") == obj["d"].get("robusta")):
                 notes.append("khong doi")
                 chen_khoi(notes)
                 return "; ".join(notes)
