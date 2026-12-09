@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13240,
+  "SFI Thông tin FA": 13242,
   "SFI - Báo cáo hàng hóa": 401,
   "SFI Thông tin Nông sản": 1804
  },
@@ -1395,12 +1395,12 @@
   "3ff21876530a",
   "db1d6f711be2",
   "9ace046681e0",
-  "3e33f96bda66"
+  "3e33f96bda66",
+  "7ecf4e1fbf38",
+  "d6421d84e11a"
  ],
- "luot": "2026-12-10 02:45",
+ "luot": "2026-12-10 02:50",
  "bai": [
-  "00:07 Năng lượng 5580: Khảo sát cho thấy sản lượng dầu thô của OPEC trong tháng 11 giảm do sự cố tại Saudi Arabia",
-  "00:23 Vĩ mô 5581: Brunnermeier (ECB): Người dân và doanh nghiệp châu Âu cần giá cả ổn định",
   "00:23 Vĩ mô 5582: Brunnermeier (ECB): ECB phải kiểm soát lạm phát ở mức không còn gây lo ngại và duy trì tính linh hoạt",
   "00:25 Vĩ mô 5583: Brunnermeier (ECB): Không có mô hình nào là quả cầu pha lê, ECB phải thực dụng",
   "00:26 Vĩ mô 5584: Brunnermeier (ECB): Không mô hình nào có thể dự đoán tương lai",
@@ -1598,6 +1598,8 @@
   "02:42 Vĩ mô 5860: Warsh (Chủ tịch Fed): Rất khó để mô tả điều kiện tài chính tổng thể là thắt chặt",
   "02:43 Nguyên liệu công nghiệp 5861: Theo hiệp hội ngành hàng, xuất khẩu cà phê của Brazil trong tháng 11 tăng 24% so với cùng kỳ năm trước",
   "02:45 Vĩ mô 5862: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm lần đầu tiên kể từ tháng 7/2025 vượt lợi suất kỳ hạn 5 năm",
-  "02:45 Vĩ mô 5863: Warsh (Chủ tịch Fed): Nền kinh tế đang mạnh, thị trường lao động về cơ bản đã cân bằng"
+  "02:45 Vĩ mô 5863: Warsh (Chủ tịch Fed): Nền kinh tế đang mạnh, thị trường lao động về cơ bản đã cân bằng",
+  "02:49 Vĩ mô 5864: Warsh (Chủ tịch Fed): Không muốn nói rằng thị trường chứng khoán không liên quan",
+  "02:50 Năng lượng 5865: Venezuela cảnh báo Guyana không được tiếp tục thăm dò tại lô dầu ngoài khơi"
  ]
 }
