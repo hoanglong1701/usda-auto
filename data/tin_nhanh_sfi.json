@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13172,
+  "SFI Thông tin FA": 13173,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1788
  },
@@ -1334,11 +1334,11 @@
   "f0d06dd2f82b",
   "14709b651eeb",
   "03aa75c2b59c",
-  "3fb07465ae88"
+  "3fb07465ae88",
+  "5ee84001a65d"
  ],
- "luot": "2026-12-09 13:25",
+ "luot": "2026-12-09 13:30",
  "bai": [
-  "17:51 Vĩ mô 5516: Nagel: Sẽ không ngạc nhiên nếu ECB tăng lãi suất vào thứ Năm tới",
   "17:53 Vĩ mô 5517: Nagel: Kỳ vọng GDP Đức quý 4 sẽ phục hồi",
   "18:03 Năng lượng 5518: Theo Nga, OPEC+ sẽ tiếp tục duy trì hạn ngạch sản lượng dầu hiện tại sang năm 2027",
   "18:03 Vĩ mô 5519: Chênh lệch lợi suất trái phiếu chính phủ Pháp và Đức kỳ hạn 10 năm thu hẹp 6 điểm cơ bản xuống còn 125 điểm cơ bản",
@@ -1537,6 +1537,7 @@
   "11:39 Nông sản 5785: Giá gạo châu Á tăng, ngày 9/12/2026 rủi ro thời tiết",
   "13:14 Nông sản 5788: Giá lúa mì ổn định tại Ukraine và EU, ngày 9 tháng 12 năm 2026 0,152 EUR/kg CPT",
   "13:20 Vĩ mô 5789: Thống đốc BoJ Ueda: Tôi không thể nói trước khoản thanh toán kho bạc sẽ là bao nhiêu",
-  "13:21 Vĩ mô 5790: Ueda (BoJ): Việc tăng lãi suất 25 bps sẽ làm tăng lãi suất mà BoJ phải trả cho khoản dự trữ của ngân hàng trung ương thêm 1 nghìn tỷ Yên mỗi năm"
+  "13:21 Vĩ mô 5790: Ueda (BoJ): Việc tăng lãi suất 25 bps sẽ làm tăng lãi suất mà BoJ phải trả cho khoản dự trữ của ngân hàng trung ương thêm 1 nghìn tỷ Yên mỗi năm",
+  "13:26 Vĩ mô 5791: Xác suất lãi suất của ECB"
  ]
 }
