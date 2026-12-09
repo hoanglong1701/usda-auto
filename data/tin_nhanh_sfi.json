@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13217,
+  "SFI Thông tin FA": 13218,
   "SFI - Báo cáo hàng hóa": 399,
   "SFI Thông tin Nông sản": 1803
  },
@@ -1375,11 +1375,11 @@
   "113078281807",
   "7ff85b1a377d",
   "171efd7db9b8",
-  "96dc0b0a337c"
+  "96dc0b0a337c",
+  "c923a2d5c2c5"
  ],
- "luot": "2026-12-10 00:30",
+ "luot": "2026-12-10 00:35",
  "bai": [
-  "22:27 Năng lượng 5560: Tàu chở dầu bị đạn không xác định trúng tàu tại eo biển Hormuz",
   "22:32 Năng lượng 5561: Ngoại trưởng Iran Araghchi: Iran sẵn sàng hủy bỏ hạn chế vận tải tại Hormuz nếu Mỹ tuân thủ thỏa thuận Islamabad",
   "22:36 Nguyên liệu công nghiệp 5562: Giá cà phê Robusta giảm phiên thứ ba liên tiếp do triển vọng nguồn cung từ Việt Nam và Brazil",
   "23:00 Vĩ mô 5563: Kỳ vọng lạm phát một năm của người tiêu dùng Mỹ theo khảo sát của Fed New York giảm xuống 3,5% trong tháng 11, từ mức 3,91% trước đó",
@@ -1578,6 +1578,7 @@
   "22:45 Năng lượng 5838: Nhập khẩu dầu thô của EIA tuần kết thúc 04/12 ở Mỹ: 0,920M | Dự báo: - ; Kỳ trước: -0,999M",
   "23:03 Năng lượng 5839: Nhập khẩu sản phẩm dầu mỏ của EIA tuần kết thúc 04/12 ở Mỹ: 0,111M | Dự báo: - ; Kỳ trước: -0,091M",
   "23:37 Nông sản 5842: Giá đậu tương đi ngang quanh vùng kháng cự 1.279 khi lực mua hỗ trợ bù đắp các tín hiệu quá mua",
-  "00:18 Nông sản 5843: Sản lượng ngô của EU giảm xuống mức thấp nhất trong gần 20 năm do hạn hán"
+  "00:18 Nông sản 5843: Sản lượng ngô của EU giảm xuống mức thấp nhất trong gần 20 năm do hạn hán",
+  "00:32 Năng lượng 5844: Shell đang đàm phán với các bên mua nhằm tái khởi động nhà máy lọc dầu Louisiana đang ngừng hoạt động, theo nguồn tin"
  ]
 }
