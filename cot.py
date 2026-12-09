@@ -33,6 +33,9 @@ SP = [
     ("ICE_RC", "robusta", "Cà phê robusta (ICE London)", "cp"),
 ]
 ICE_URL = "https://www.ice.com/publicdocs/futures/COTHist%d.csv"
+# Tu 11/2026 ICE dua tep nam hien tai sang thu muc cot_report/automated (tep cu ngung o 03/11/2026).
+# Doc ca 2 duong dan, duong dan moi doc sau nen ghi de khi trung tuan.
+ICE_URLS = [ICE_URL, "https://www.ice.com/publicdocs/cot_report/automated/COTHist%d.csv"]
 COT_ICE = {"oi": "Open_Interest_All", "pml": "Prod_Merc_Positions_Long_All", "pms": "Prod_Merc_Positions_Short_All",
            "swl": "Swap_Positions_Long_All", "sws": "Swap_Positions_Short_All", "mml": "M_Money_Positions_Long_All",
            "mms": "M_Money_Positions_Short_All", "orl": "Other_Rept_Positions_Long_All", "ors": "Other_Rept_Positions_Short_All",
@@ -97,11 +100,13 @@ def ice_robusta():
     """{ngay: {truong: so}} cua robusta London, Futures and Options (Combined), cung chuan voi so I&M Smith."""
     out = {}
     nam = datetime.date.today().year
-    for y in (nam - 2, nam - 1, nam):
-        r = requests.get(ICE_URL % y, headers=UA, timeout=120)
+    for url in [u % y for y in (nam - 2, nam - 1, nam) for u in ICE_URLS]:
+        r = requests.get(url, headers=UA, timeout=120)
         if r.status_code != 200:
             continue
         dong = list(csv.reader(io.StringIO(r.text)))
+        if not dong or "FutOnly_or_Combined" not in [x.strip() for x in dong[0]]:
+            continue
         cot = {x.strip(): i for i, x in enumerate(dong[0])}
         for x in dong[1:]:
             if len(x) < len(cot) or "Robusta Coffee" not in x[0] or x[cot["FutOnly_or_Combined"]].strip() != "Combined":
