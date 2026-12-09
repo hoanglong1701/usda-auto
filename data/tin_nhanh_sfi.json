@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13235,
+  "SFI Thông tin FA": 13240,
   "SFI - Báo cáo hàng hóa": 401,
-  "SFI Thông tin Nông sản": 1803
+  "SFI Thông tin Nông sản": 1804
  },
  "hash": [
   "42fcba482763",
@@ -1390,15 +1390,15 @@
   "bc5556788eed",
   "3e6c9cfb7900",
   "145fae1ee4fc",
-  "4099375af1ba"
+  "4099375af1ba",
+  "4ff2d0c0b042",
+  "3ff21876530a",
+  "db1d6f711be2",
+  "9ace046681e0",
+  "3e33f96bda66"
  ],
- "luot": "2026-12-10 02:40",
+ "luot": "2026-12-10 02:45",
  "bai": [
-  "23:30 Nông sản 5575: Đồng real Brazil biến động có thể gây khó khăn cho nông dân Mỹ đang nhắm tới xuất khẩu đậu tương",
-  "23:32 Năng lượng 5576: Theo Tân Hoa Xã, Trung Quốc có khả năng đáp ứng nhu cầu năng lượng mùa đông này",
-  "23:32 Kim loại 5577: Theo kết quả đấu thầu, tỷ lệ bid-cover của đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng đến ngày 7/12 đạt 2,61, giảm từ 2,7 trước đó",
-  "23:32 Vĩ mô 5578: Đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng ngày 7/12: lãi suất cao nhất 4,255%, tăng từ 4,22% trước đó",
-  "23:32 Vĩ mô 5579: Boone (ECB): Ổn định giá cả sẽ là ưu tiên hàng đầu của tôi",
   "00:07 Năng lượng 5580: Khảo sát cho thấy sản lượng dầu thô của OPEC trong tháng 11 giảm do sự cố tại Saudi Arabia",
   "00:23 Vĩ mô 5581: Brunnermeier (ECB): Người dân và doanh nghiệp châu Âu cần giá cả ổn định",
   "00:23 Vĩ mô 5582: Brunnermeier (ECB): ECB phải kiểm soát lạm phát ở mức không còn gây lo ngại và duy trì tính linh hoạt",
@@ -1593,6 +1593,11 @@
   "02:07 Vĩ mô 5855: Theo Fed, hoạt động kinh tế đang mở rộng với tốc độ 'mạnh'; tăng trưởng năng suất mạnh nhờ đầu tư vốn 'vững chắc'",
   "02:08 Năng lượng 5856: Một nghị sĩ Anh kêu gọi hành động chống lại một thương nhân dầu Iran",
   "02:12 Vĩ mô 5857: Michele (JPMorgan): Kỳ vọng lạm phát 2,7% năm tới là khá tệ",
-  "02:33 Vĩ mô 5858: Warsh (Chủ tịch Fed): Fed đã bỏ phiếu tăng lãi suất nhằm hỗ trợ mục tiêu kép"
+  "02:33 Vĩ mô 5858: Warsh (Chủ tịch Fed): Fed đã bỏ phiếu tăng lãi suất nhằm hỗ trợ mục tiêu kép",
+  "02:41 Vĩ mô 5859: Warsh (Chủ tịch Fed): Đồng USD tăng giá kể từ đợt tăng lãi suất tháng 9 đã tạo áp lực giảm lên lạm phát",
+  "02:42 Vĩ mô 5860: Warsh (Chủ tịch Fed): Rất khó để mô tả điều kiện tài chính tổng thể là thắt chặt",
+  "02:43 Nguyên liệu công nghiệp 5861: Theo hiệp hội ngành hàng, xuất khẩu cà phê của Brazil trong tháng 11 tăng 24% so với cùng kỳ năm trước",
+  "02:45 Vĩ mô 5862: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm lần đầu tiên kể từ tháng 7/2025 vượt lợi suất kỳ hạn 5 năm",
+  "02:45 Vĩ mô 5863: Warsh (Chủ tịch Fed): Nền kinh tế đang mạnh, thị trường lao động về cơ bản đã cân bằng"
  ]
 }
