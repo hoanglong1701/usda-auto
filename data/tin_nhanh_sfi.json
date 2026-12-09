@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13158,
+  "SFI Thông tin FA": 13159,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1786
  },
@@ -1326,11 +1326,11 @@
   "df766c534147",
   "6b9073e3e7f7",
   "871df85e9fbd",
-  "e3bf2d9faf9f"
+  "e3bf2d9faf9f",
+  "1adb39d9d795"
  ],
- "luot": "2026-12-09 09:55",
+ "luot": "2026-12-09 10:00",
  "bai": [
-  "17:20 Vĩ mô 5508: Ireland có kế hoạch phát hành trái phiếu chính phủ trị giá từ 13 tỷ đến 17 tỷ euro trong năm 2027, Cơ quan Quản lý Quỹ Kho bạc Quốc gia (NTMA) cho biết",
   "17:21 Vĩ mô 5509: Cơ quan Quản lý Quỹ Kho bạc Quốc gia Ireland (NTMA) không có kế hoạch phát hành trái phiếu ngắn hạn trong năm 2027 và sẽ thực hiện ít nhất một đợt bán trái…",
   "17:24 Năng lượng 5510: Theo IRNA, Tổng thống Iran Pezeshkian đã đề cử một bộ trưởng dầu mỏ mới",
   "17:31 Kim loại 5511: Glencore dự kiến sản lượng đồng đạt khoảng 1 triệu tấn vào năm 2028",
@@ -1529,6 +1529,7 @@
   "08:33 Vĩ mô 5721: Chỉ số giá tiêu dùng (CPI) (MoM) tháng 11 ở Trung Quốc: -0,2% | Dự báo: - ; Kỳ trước: 0,0%",
   "08:36 Vĩ mô 5722: Kihara (Chánh văn phòng Nội các Nhật Bản): Chính sách tiền tệ của BoJ không nhằm mục đích tác động đến thị trường ngoại hối",
   "08:40 Năng lượng 5723: Giá dầu giảm nhẹ khi tồn kho dầu thô và nhiên liệu của Mỹ tăng",
-  "08:59 Kim loại 5724: Vàng suy yếu khi thị trường chờ quyết định lãi suất của Fed"
+  "08:59 Kim loại 5724: Vàng suy yếu khi thị trường chờ quyết định lãi suất của Fed",
+  "09:59 Vĩ mô 5730: Trợ lý của Tổng thống Trump là Natalie Harp đã gửi email cho các thành viên hội đồng Fed yêu cầu cắt giảm lãi suất, theo CNBC"
  ]
 }
