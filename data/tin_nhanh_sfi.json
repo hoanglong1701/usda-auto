@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13192,
+  "SFI Thông tin FA": 13193,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1796
  },
@@ -1355,11 +1355,11 @@
   "1f6bc0afc7fd",
   "c8547cfc7e27",
   "7824baa8c602",
-  "352ae60e0fd7"
+  "352ae60e0fd7",
+  "99847d31feaf"
  ],
- "luot": "2026-12-09 18:20",
+ "luot": "2026-12-09 18:25",
  "bai": [
-  "20:52 Vĩ mô 5540: Hernández de Cos: Sẽ tiếp tục nỗ lực để ECB đa dạng hơn",
   "20:55 Vĩ mô 5541: Ứng cử viên chủ tịch ECB Hernández de Cos cho biết các chính sách tài khóa thiếu lành mạnh có thể gây ra tác động lan tỏa tiêu cực",
   "20:57 Vĩ mô 5542: Bộ Chính trị Trung Quốc họp bàn kinh tế 2027, ưu tiên việc làm và nhu cầu nội địa",
   "20:57 Vĩ mô 5543: Ứng cử viên chủ tịch ECB Hernández de Cos cho biết các tiêu chí đủ điều kiện của Công cụ Bảo vệ Truyền dẫn (TPI) nên làm giảm bớt lo ngại về rủi ro đạo đức",
@@ -1558,6 +1558,7 @@
   "15:49 Nguyên liệu công nghiệp 5813: Giá cao su thị trường châu Á ngày 9/12",
   "15:55 Nguyên liệu công nghiệp 5814: Giá đường ICE No.11 giảm nhẹ trên toàn bộ các kỳ hạn",
   "16:01 Vĩ mô 5815: Viện kinh tế DIW của Đức dự báo tăng trưởng GDP Đức đạt 1,3% năm 2026, 0,9% năm 2027 và 0,4% năm 2028",
-  "18:17 Vĩ mô 5819: Nagel (ECB): ECB có thể cần thêm một đợt tăng lãi suất"
+  "18:17 Vĩ mô 5819: Nagel (ECB): ECB có thể cần thêm một đợt tăng lãi suất",
+  "18:21 Năng lượng 5820: Vấn đề chất lượng làm giảm nhu cầu của Mỹ đối với dầu Venezuela trong bối cảnh cạnh tranh và biên lợi nhuận thu hẹp"
  ]
 }
