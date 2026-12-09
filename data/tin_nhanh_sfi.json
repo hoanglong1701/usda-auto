@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13258,
+  "SFI Thông tin FA": 13259,
   "SFI - Báo cáo hàng hóa": 403,
   "SFI Thông tin Nông sản": 1806
  },
@@ -1414,12 +1414,12 @@
   "fc040c9ee607",
   "192f62d4f706",
   "dba56e88287b",
-  "9edf0a18895e"
+  "9edf0a18895e",
+  "978907b9b37f",
+  "58f4e0887c2d"
  ],
- "luot": "2026-12-10 06:50",
+ "luot": "2026-12-10 06:55",
  "bai": [
-  "03:08 Năng lượng 5599: Tàu chở LNG bị đạn không xác định trúng khi rời eo biển Hormuz",
-  "03:08 Năng lượng 5600: Theo UKMTO, đám cháy trên một tàu chở LNG hiện vẫn chưa được kiểm soát hoàn toàn",
   "03:25 Năng lượng 5601: Ngoại trưởng Iran cho biết thỏa thuận hạt nhân vẫn có thể đạt được qua con đường ngoại giao",
   "03:58 Nông sản 5602: Từ xuất khẩu đậu tương đến giao dịch bò thịt: Các yếu tố thị trường cần theo dõi trong tuần này - RFD-TV",
   "06:32 Nguyên liệu công nghiệp 5603: Du khách nước ngoài trải nghiệm hái cà phê tại trang trại ở Lâm Đồng",
@@ -1617,6 +1617,8 @@
   "05:13 Năng lượng 5879: Centalion: Thị trường dầu thô có khả năng dư cung khi bước vào năm 2027",
   "06:13 Năng lượng 5880: Theo tin, Mỹ cho rằng cơ quan ven biển California thiên vị SpaceX và ngành dầu khí, đồng thời tạm dừng cấp vốn cho cơ quan này",
   "06:19 Nông sản 5881: Giá ngô giữ được mức tăng của phiên thứ Tư, khi sản lượng ethanol gần chạm mức kỷ lục",
-  "06:19 Nguyên liệu công nghiệp 5882: Giá bông tăng lên mức cao nhất trong 3 tháng vào thứ Tư"
+  "06:19 Nguyên liệu công nghiệp 5882: Giá bông tăng lên mức cao nhất trong 3 tháng vào thứ Tư",
+  "06:51 Vĩ mô 5883: Chỉ số giá hàng hóa doanh nghiệp nội địa Nhật Bản tháng 11 tăng 7,7% so với cùng kỳ năm trước theo BoJ (Dự báo: 7,2%)",
+  "06:51 Vĩ mô 5884: Chỉ số giá hàng hóa doanh nghiệp nội địa Nhật Bản tháng 11 tăng 0,6% so với tháng trước theo BoJ (Dự báo: +0,4%)"
  ]
 }
