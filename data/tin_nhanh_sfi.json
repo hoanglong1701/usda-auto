@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13184,
+  "SFI Thông tin FA": 13185,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1792
+  "SFI Thông tin Nông sản": 1793
  },
  "hash": [
   "42fcba482763",
@@ -1345,11 +1345,11 @@
   "5054ec3b47e7",
   "a64e704fb514",
   "2489c12af8db",
-  "1963f68efa29"
+  "1963f68efa29",
+  "8e90aef8c9eb"
  ],
- "luot": "2026-12-09 15:10",
+ "luot": "2026-12-09 15:15",
  "bai": [
-  "19:01 Kim loại 5527: Giá vàng T+D tại Sàn Vàng Thượng Hải tăng 1,68% lên 807,2 nhân dân tệ/gram vào đầu phiên giao dịch buổi tối thứ Hai ngày 7/12",
   "19:04 Vĩ mô 5528: Lợi suất trái phiếu Chính phủ Anh kỳ hạn 30 năm giảm hơn 3 điểm cơ bản xuống 5,587%, mức thấp nhất kể từ ngày 10/11",
   "19:04 Năng lượng 5529: Theo lịch xếp hàng, nguồn cung 5 loại dầu thô Biển Bắc làm nền cho giá Brent giao ngay dự kiến trung bình 452.000 thùng/ngày trong tháng 1, giảm từ 475.000…",
   "19:44 Nông sản 5531: Chi phí một suất thali nấu tại nhà tăng 11% trong tháng 11 khi lạm phát thực phẩm lan sang gạo, các loại đậu và dầu ăn",
@@ -1548,6 +1548,7 @@
   "14:45 Năng lượng 5801: Theo EIA, sản lượng dầu thô Mỹ dự kiến đạt mức cao kỷ lục lần thứ tư liên tiếp vào năm 2026",
   "14:51 Kim loại 5804: Nhập khẩu đồng của Mỹ tăng lên mức kỷ lục trong tháng 10, đạt mức cao nhất trong 10 tháng của năm",
   "15:07 Nông sản 5805: Giá đậu tương tại Ukraine ngày 9/12/2026 ổn định ở mức 0,391 EUR/kg CPT",
-  "15:07 Nông sản 5806: Giá ngô giảm nhẹ tại các thị trường nhập khẩu EU, ngày 09/12/2026"
+  "15:07 Nông sản 5806: Giá ngô giảm nhẹ tại các thị trường nhập khẩu EU, ngày 09/12/2026",
+  "15:14 Nguyên liệu công nghiệp 5807: Theo Sabah, bang này đã thu được 5,27 tỷ ringgit (RM) tiền thuế bán dầu cọ kể từ năm 2023"
  ]
 }
