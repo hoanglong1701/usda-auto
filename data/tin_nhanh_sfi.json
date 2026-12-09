@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13170,
+  "SFI Thông tin FA": 13172,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1788
  },
@@ -1332,12 +1332,12 @@
   "ea0ab5e86873",
   "7f14133ebd8d",
   "f0d06dd2f82b",
-  "14709b651eeb"
+  "14709b651eeb",
+  "03aa75c2b59c",
+  "3fb07465ae88"
  ],
- "luot": "2026-12-09 13:20",
+ "luot": "2026-12-09 13:25",
  "bai": [
-  "17:35 Năng lượng 5514: Glencore: Sản lượng than luyện cốc (coking coal) duy trì ổn định quanh mức hiện tại và dự kiến tăng trong năm 2029",
-  "17:38 Nguyên liệu công nghiệp 5515: Giá cà phê tăng mạnh hôm nay 7/12, mở đầu tuần mới; thị trường biến động nhưng giá giữ ổn định. EU đang thảo luận cơ chế dỡ bỏ trừng phạt đối với Nga",
   "17:51 Vĩ mô 5516: Nagel: Sẽ không ngạc nhiên nếu ECB tăng lãi suất vào thứ Năm tới",
   "17:53 Vĩ mô 5517: Nagel: Kỳ vọng GDP Đức quý 4 sẽ phục hồi",
   "18:03 Năng lượng 5518: Theo Nga, OPEC+ sẽ tiếp tục duy trì hạn ngạch sản lượng dầu hiện tại sang năm 2027",
@@ -1535,6 +1535,8 @@
   "10:38 Vĩ mô 5735: Bộ Tài chính Trung Quốc chào bán trái phiếu kỳ hạn 7 năm với lợi suất 1,3281%, theo các nhà giao dịch",
   "10:39 Vĩ mô 5736: Bộ Tài chính Trung Quốc chào bán trái phiếu kỳ hạn 3 tháng với lợi suất 1,0980%, theo các nhà giao dịch",
   "11:39 Nông sản 5785: Giá gạo châu Á tăng, ngày 9/12/2026 rủi ro thời tiết",
-  "13:14 Nông sản 5788: Giá lúa mì ổn định tại Ukraine và EU, ngày 9 tháng 12 năm 2026 0,152 EUR/kg CPT"
+  "13:14 Nông sản 5788: Giá lúa mì ổn định tại Ukraine và EU, ngày 9 tháng 12 năm 2026 0,152 EUR/kg CPT",
+  "13:20 Vĩ mô 5789: Thống đốc BoJ Ueda: Tôi không thể nói trước khoản thanh toán kho bạc sẽ là bao nhiêu",
+  "13:21 Vĩ mô 5790: Ueda (BoJ): Việc tăng lãi suất 25 bps sẽ làm tăng lãi suất mà BoJ phải trả cho khoản dự trữ của ngân hàng trung ương thêm 1 nghìn tỷ Yên mỗi năm"
  ]
 }
