@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13244,
+  "SFI Thông tin FA": 13247,
   "SFI - Báo cáo hàng hóa": 403,
   "SFI Thông tin Nông sản": 1804
  },
@@ -1398,13 +1398,13 @@
   "3e33f96bda66",
   "7ecf4e1fbf38",
   "d6421d84e11a",
-  "f8d89040fe99"
+  "f8d89040fe99",
+  "6e59fbfd9109",
+  "4196efe58fe5",
+  "4ba4f2497807"
  ],
- "luot": "2026-12-10 02:55",
+ "luot": "2026-12-10 03:00",
  "bai": [
-  "00:25 Vĩ mô 5583: Brunnermeier (ECB): Không có mô hình nào là quả cầu pha lê, ECB phải thực dụng",
-  "00:26 Vĩ mô 5584: Brunnermeier (ECB): Không mô hình nào có thể dự đoán tương lai",
-  "00:28 Vĩ mô 5585: Ứng cử viên kinh tế trưởng của Ngân hàng Trung ương Châu Âu Brunnermeier: Xây dựng bộ đệm tài chính là rất quan trọng",
   "00:30 Kim loại 5586: Giá vàng giao ngay giảm xuống dưới 3.750 USD/oz, giảm 1,19% trong phiên",
   "00:32 Vĩ mô 5587: Brunnermeier (ECB): Mô hình kinh tế không thể dự báo tương lai, không nên chỉ dựa vào một mô hình duy nhất",
   "00:36 Nông sản 5588: Giá lúa mì giảm gần mức thấp nhất trong hai tuần do triển vọng nguồn cung dồi dào hơn",
@@ -1601,6 +1601,9 @@
   "02:45 Vĩ mô 5863: Warsh (Chủ tịch Fed): Nền kinh tế đang mạnh, thị trường lao động về cơ bản đã cân bằng",
   "02:49 Vĩ mô 5864: Warsh (Chủ tịch Fed): Không muốn nói rằng thị trường chứng khoán không liên quan",
   "02:50 Năng lượng 5865: Venezuela cảnh báo Guyana không được tiếp tục thăm dò tại lô dầu ngoài khơi",
-  "02:50 Nguyên liệu công nghiệp 5866: CECAFÉ – XUẤT KHẨU CÀ PHÊ BRAZIL – THÁNG 11/2026"
+  "02:50 Nguyên liệu công nghiệp 5866: CECAFÉ – XUẤT KHẨU CÀ PHÊ BRAZIL – THÁNG 11/2026",
+  "02:57 Vĩ mô 5867: Warsh (Chủ tịch Fed): Không cho rằng lạm phát đã trở nên tồi tệ hơn kể từ khi tôi nhậm chức",
+  "02:58 Vĩ mô 5868: Warsh (Chủ tịch Fed): Lạm phát đến từ sự kết hợp của nhiều cú sốc và các quyết định chính sách trong quá khứ",
+  "02:59 Vĩ mô 5869: Warsh (Chủ tịch Fed): Cú sốc cung tích cực đang tác động đến nền kinh tế Mỹ"
  ]
 }
