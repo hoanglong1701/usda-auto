@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13196,
+  "SFI Thông tin FA": 13197,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1798
  },
@@ -1359,12 +1359,12 @@
   "99847d31feaf",
   "27ac6e6b4e4b",
   "b7f1e41b41c2",
-  "a810ea1171cc"
+  "a810ea1171cc",
+  "b50b6c5665bb",
+  "8c3eb4696307"
  ],
- "luot": "2026-12-09 19:15",
+ "luot": "2026-12-09 19:20",
  "bai": [
-  "21:05 Vĩ mô 5544: Ứng cử viên chủ tịch ECB Hernández de Cos: Trong ngắn hạn, AI đang thúc đẩy nhu cầu nhiều hơn nguồn cung, thông qua xuất khẩu, đầu tư và thậm chí cả tiêu dùng",
-  "21:14 Vĩ mô 5545: Lạm phát gần gấp đôi mục tiêu, Chủ tịch ECB được chỉ định tín hiệu sẵn sàng hành động quyết liệt",
   "21:20 Nông sản 5546: Ngày 07/12/2026, USDA xác nhận hợp đồng xuất khẩu 141.000 tấn đậu tương của Mỹ đến điểm đến chưa xác định, giao trong niên vụ 2026/27",
   "21:25 Nguyên liệu công nghiệp 5547: Giá cà phê tiến gần vùng hỗ trợ 262,06 khi áp lực bán chi phối thị trường và điều kiện quá bán xuất hiện",
   "21:25 Nguyên liệu công nghiệp 5548: Dự báo giá đường thô: nhiều khả năng đi ngang trong ngắn hạn khi lực bán chi phối đà giá",
@@ -1562,6 +1562,8 @@
   "18:21 Năng lượng 5820: Vấn đề chất lượng làm giảm nhu cầu của Mỹ đối với dầu Venezuela trong bối cảnh cạnh tranh và biên lợi nhuận thu hẹp",
   "18:51 Nông sản 5821: Khoảng giá lúa mì của Ukraine vẫn ổn định theo APK-Inform",
   "18:53 Vĩ mô 5822: Nagel (ECB): Kỳ vọng lạm phát dài hạn được neo chặt",
-  "19:09 Nông sản 5823: Lúa mì mùa đông được gieo trồng muộn do hạn hán"
+  "19:09 Nông sản 5823: Lúa mì mùa đông được gieo trồng muộn do hạn hán",
+  "19:18 Vĩ mô 5824: Khảo sát: 39/73 nhà kinh tế dự báo lãi suất tiền gửi ECB sẽ đạt đỉnh 3%, so với 25/71 trong khảo sát tháng 11",
+  "19:18 Vĩ mô 5825: Khảo sát: cả 73 nhà kinh tế dự báo ECB sẽ tăng lãi suất tiền gửi lên 2,75% vào tháng 12"
  ]
 }
