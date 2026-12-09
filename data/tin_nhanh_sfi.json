@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13208,
+  "SFI Thông tin FA": 13209,
   "SFI - Báo cáo hàng hóa": 399,
-  "SFI Thông tin Nông sản": 1800
+  "SFI Thông tin Nông sản": 1801
  },
  "hash": [
   "42fcba482763",
@@ -1369,11 +1369,11 @@
   "0ce6c34ebc99",
   "4b95834c4886",
   "f1989ff0c542",
-  "03c7f57b829f"
+  "03c7f57b829f",
+  "bd856bdbde52"
  ],
- "luot": "2026-12-09 21:35",
+ "luot": "2026-12-09 21:40",
  "bai": [
-  "21:56 Vĩ mô 5554: Hernández de Cos: Mọi quyết định của ECB phải được biện minh bằng nhiệm vụ của ngân hàng",
   "22:01 Vĩ mô 5555: Phần lớn hợp đồng tương lai hàng hóa Trung Quốc đóng cửa lẫn lộn lúc 23:00",
   "22:04 Năng lượng 5556: Theo Iran, tàu chở dầu bốc cháy sau khi trúng thủy lôi ở phía đông eo biển Hormuz",
   "22:13 Vĩ mô 5557: Lộ trình tái cơ cấu danh mục của ETF chủ động",
@@ -1572,6 +1572,7 @@
   "20:46 Vĩ mô 5831: Lãnh đạo EU dự kiến gặp Chủ tịch Trung Quốc Tập Cận Bình tại G20 khi căng thẳng thương mại gia tăng",
   "21:01 Nông sản 5832: Ngày 09/12/2026, USDA xác nhận hợp đồng xuất khẩu 132.000 tấn đậu tương của Mỹ đến Trung Quốc, giao trong niên vụ 2026/27",
   "21:09 Vĩ mô 5833: Theo Goldman Sachs, Goldman Sachs dự báo lạm phát sẽ giảm đáng kể trong năm 2027 khi tác động của thuế quan, cú sốc năng lượng và áp lực giá từ AI suy yếu…",
-  "21:16 Nguyên liệu công nghiệp 5834: Chính phủ nghiên cứu tính khả thi của việc nâng tỷ lệ pha trộn diesel sinh học"
+  "21:16 Nguyên liệu công nghiệp 5834: Chính phủ nghiên cứu tính khả thi của việc nâng tỷ lệ pha trộn diesel sinh học",
+  "21:39 Nông sản 5835: Thời tiết nông nghiệp: Mưa miền Nam mang lại sự nhẹ nhõm khi đất ướt làm chậm thu hoạch ngô"
  ]
 }
