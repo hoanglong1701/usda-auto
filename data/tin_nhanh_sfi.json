@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13157,
+  "SFI Thông tin FA": 13158,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1786
  },
@@ -1325,11 +1325,11 @@
   "0e0c3a4de015",
   "df766c534147",
   "6b9073e3e7f7",
-  "871df85e9fbd"
+  "871df85e9fbd",
+  "e3bf2d9faf9f"
  ],
- "luot": "2026-12-09 08:55",
+ "luot": "2026-12-09 09:00",
  "bai": [
-  "17:14 Nông sản 5507: Giá đậu tương tăng khiến các nhà sản xuất đậu phụ và tempeh tại Jakarta lo ngại",
   "17:20 Vĩ mô 5508: Ireland có kế hoạch phát hành trái phiếu chính phủ trị giá từ 13 tỷ đến 17 tỷ euro trong năm 2027, Cơ quan Quản lý Quỹ Kho bạc Quốc gia (NTMA) cho biết",
   "17:21 Vĩ mô 5509: Cơ quan Quản lý Quỹ Kho bạc Quốc gia Ireland (NTMA) không có kế hoạch phát hành trái phiếu ngắn hạn trong năm 2027 và sẽ thực hiện ít nhất một đợt bán trái…",
   "17:24 Năng lượng 5510: Theo IRNA, Tổng thống Iran Pezeshkian đã đề cử một bộ trưởng dầu mỏ mới",
@@ -1528,6 +1528,7 @@
   "08:31 Vĩ mô 5720: Chỉ số giá sản xuất (PPI) (MoM) tháng 11 ở Trung Quốc: -0,3% | Dự báo: - ; Kỳ trước: 0,7%",
   "08:33 Vĩ mô 5721: Chỉ số giá tiêu dùng (CPI) (MoM) tháng 11 ở Trung Quốc: -0,2% | Dự báo: - ; Kỳ trước: 0,0%",
   "08:36 Vĩ mô 5722: Kihara (Chánh văn phòng Nội các Nhật Bản): Chính sách tiền tệ của BoJ không nhằm mục đích tác động đến thị trường ngoại hối",
-  "08:40 Năng lượng 5723: Giá dầu giảm nhẹ khi tồn kho dầu thô và nhiên liệu của Mỹ tăng"
+  "08:40 Năng lượng 5723: Giá dầu giảm nhẹ khi tồn kho dầu thô và nhiên liệu của Mỹ tăng",
+  "08:59 Kim loại 5724: Vàng suy yếu khi thị trường chờ quyết định lãi suất của Fed"
  ]
 }
