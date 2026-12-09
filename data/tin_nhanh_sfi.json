@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13254,
+  "SFI Thông tin FA": 13255,
   "SFI - Báo cáo hàng hóa": 403,
   "SFI Thông tin Nông sản": 1805
  },
@@ -1407,13 +1407,13 @@
   "049c7840ec0f",
   "d955e82f9f8e",
   "56450bce5b69",
-  "efe31cc8d2f9"
+  "efe31cc8d2f9",
+  "1290232e8ccc",
+  "fee3ac4fe974",
+  "db4342af0960"
  ],
- "luot": "2026-12-10 05:00",
+ "luot": "2026-12-10 05:05",
  "bai": [
-  "01:03 Vĩ mô 5592: Đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 3 năm ngày 7/12: lợi suất 4,819%, tăng từ mức 4,63% trước đó",
-  "01:03 Vĩ mô 5593: Đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 3 năm ngày 7/12: tỷ lệ bid-cover đạt 2,74, tăng từ mức 2,53 trước đó",
-  "01:03 Vĩ mô 5594: Đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 3 năm ngày 7/12: tỷ lệ phân bổ lợi suất cao (high-yield allotment) đạt 79,26%, tăng từ 73,41% trước đó",
   "01:31 Vĩ mô 5595: Ủy ban Kinh tế và Tiền tệ (ECON) của Nghị viện châu Âu ủng hộ việc bổ nhiệm Boon và Brunnermeier vào vị trí thành viên Ban Điều hành ECB",
   "01:31 Kim loại 5596: Theo Sở Giao dịch Vàng Thượng Hải, giá hợp đồng vàng T+D tăng 0,03% lên 805 nhân dân tệ/gram trong phiên giao dịch tối thứ Hai ngày 7/12, trong khi hợp đồng…",
   "02:28 Năng lượng 5597: Giá dầu Brent giảm xuống dưới 90 USD/thùng, giảm 1,67% trong phiên",
@@ -1610,6 +1610,9 @@
   "03:08 Vĩ mô 5872: Warsh (Chủ tịch Fed): Chính sách tiền tệ đang góp phần kéo lạm phát xuống",
   "03:10 Vĩ mô 5873: Warsh (Chủ tịch Fed): Một trong các nhóm đặc trách sẽ báo cáo kết quả tại cuộc họp FOMC tháng Giêng",
   "04:25 Vĩ mô 5874: Trump: Hãy để nước Mỹ phát triển như chưa từng có!",
-  "04:30 Nông sản 5875: Hợp đồng tương lai lúa mì Mỹ chạm mức thấp nhất của hợp đồng khi nguồn cung toàn cầu gây áp lực"
+  "04:30 Nông sản 5875: Hợp đồng tương lai lúa mì Mỹ chạm mức thấp nhất của hợp đồng khi nguồn cung toàn cầu gây áp lực",
+  "05:01 Vĩ mô 5876: Thăm dò ý kiến: 55% cho rằng việc tăng lãi suất của BoJ bị cản trở nếu một hoặc cả hai thành viên hội đồng quản trị mới có quan điểm ôn hòa",
+  "05:01 Vĩ mô 5877: Thăm dò ý kiến: Những người kế nhiệm các thành viên hội đồng diều hâu của BoJ Takata, Tamura có thể sẽ ôn hòa, 58% các nhà kinh tế cho biết",
+  "05:01 Vĩ mô 5878: Theo khảo sát, toàn bộ 70 nhà kinh tế được hỏi đều cho rằng BoJ sẽ nâng lãi suất chuẩn lên 1,5% trong tháng này"
  ]
 }
