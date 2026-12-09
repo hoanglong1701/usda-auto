@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-09T07:11:32Z",
-  "msg": "44 trang, lan 1 tb 1625 ms, lan 2 tb 1344 ms, 44/44 trang co cache"
+  "at": "2026-12-09T07:50:54Z",
+  "msg": "44 trang, lan 1 tb 1100 ms, lan 2 tb 991 ms, 44/44 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -156,7 +156,7 @@
  },
  "gia_fob": {
   "ok": true,
-  "at": "2026-12-08T08:28:55Z",
+  "at": "2026-12-09T07:50:22Z",
   "msg": "FOB lua mi 2026-11 (6 nuoc), ngo 2026-11-05 (4 nuoc), GrainsPrices 22 dong, CommodityScope 11/11; ky han: ngo contango, dau backwardation, kho backwardation, dd contango, mi contango, mic contango"
  },
  "imf_no_cong_thu": {
@@ -206,8 +206,8 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-09T07:11:11Z",
-  "msg": "ghi tom tat trang 1526"
+  "at": "2026-12-09T07:50:39Z",
+  "msg": "ghi tom tat trang 1791"
  },
  "ico_ton_kho_thu": {
   "ok": true,
