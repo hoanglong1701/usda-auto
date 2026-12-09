@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13155,
+  "SFI Thông tin FA": 13157,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1786
  },
@@ -1323,12 +1323,12 @@
   "e6366b3f9668",
   "d5979254d497",
   "0e0c3a4de015",
-  "df766c534147"
+  "df766c534147",
+  "6b9073e3e7f7",
+  "871df85e9fbd"
  ],
- "luot": "2026-12-09 08:35",
+ "luot": "2026-12-09 08:40",
  "bai": [
-  "17:06 Vĩ mô 5505: Tăng trưởng GDP ở Eurozone: GDP QoQ được sửa đổi: 0,4% | dự báo 0,4% | trước 0,4%",
-  "17:13 Năng lượng 5506: Sàn giao dịch Năng lượng châu Âu (European Energy Exchange – EEX) sẽ kéo dài thời gian giao dịch các hợp đồng phái sinh khí tự nhiên lên 19 giờ mỗi ngày kể từ…",
   "17:14 Nông sản 5507: Giá đậu tương tăng khiến các nhà sản xuất đậu phụ và tempeh tại Jakarta lo ngại",
   "17:20 Vĩ mô 5508: Ireland có kế hoạch phát hành trái phiếu chính phủ trị giá từ 13 tỷ đến 17 tỷ euro trong năm 2027, Cơ quan Quản lý Quỹ Kho bạc Quốc gia (NTMA) cho biết",
   "17:21 Vĩ mô 5509: Cơ quan Quản lý Quỹ Kho bạc Quốc gia Ireland (NTMA) không có kế hoạch phát hành trái phiếu ngắn hạn trong năm 2027 và sẽ thực hiện ít nhất một đợt bán trái…",
@@ -1526,6 +1526,8 @@
   "08:30 Vĩ mô 5718: Số liệu kinh tế tháng 11 ở Trung Quốc: Chỉ số giá sản xuất (PPI) (YoY): 5,3% | dự báo 5,2% | trước 5,7%",
   "08:31 Vĩ mô 5719: Theo số liệu Trung Quốc, chỉ số giá tiêu dùng (CPI) lương thực tháng 11 giảm 3,7% so với cùng kỳ năm trước; CPI phi lương thực tăng 1,6%",
   "08:31 Vĩ mô 5720: Chỉ số giá sản xuất (PPI) (MoM) tháng 11 ở Trung Quốc: -0,3% | Dự báo: - ; Kỳ trước: 0,7%",
-  "08:33 Vĩ mô 5721: Chỉ số giá tiêu dùng (CPI) (MoM) tháng 11 ở Trung Quốc: -0,2% | Dự báo: - ; Kỳ trước: 0,0%"
+  "08:33 Vĩ mô 5721: Chỉ số giá tiêu dùng (CPI) (MoM) tháng 11 ở Trung Quốc: -0,2% | Dự báo: - ; Kỳ trước: 0,0%",
+  "08:36 Vĩ mô 5722: Kihara (Chánh văn phòng Nội các Nhật Bản): Chính sách tiền tệ của BoJ không nhằm mục đích tác động đến thị trường ngoại hối",
+  "08:40 Năng lượng 5723: Giá dầu giảm nhẹ khi tồn kho dầu thô và nhiên liệu của Mỹ tăng"
  ]
 }
