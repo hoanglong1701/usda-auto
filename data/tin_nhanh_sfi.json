@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13200,
+  "SFI Thông tin FA": 13201,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1799
  },
@@ -1363,11 +1363,11 @@
   "b50b6c5665bb",
   "8c3eb4696307",
   "b70c9fb2236f",
-  "1328c8874853"
+  "1328c8874853",
+  "8af429b805c5"
  ],
- "luot": "2026-12-09 20:10",
+ "luot": "2026-12-09 20:15",
  "bai": [
-  "21:25 Nguyên liệu công nghiệp 5548: Dự báo giá đường thô: nhiều khả năng đi ngang trong ngắn hạn khi lực bán chi phối đà giá",
   "21:27 Vĩ mô 5549: Ứng viên chủ tịch ECB Hernández de Cos cho biết sẽ chờ ý kiến của các nhân viên về việc trả lãi cho dự trữ",
   "21:27 Vĩ mô 5550: Hernández de Cos: Mục tiêu của việc trả lãi cho dự trữ là truyền dẫn chính sách tiền tệ",
   "21:41 Vĩ mô 5551: Ứng viên chủ tịch ECB Hernández de Cos: Rủi ro AI gây sức ép lên việc làm là có thật",
@@ -1566,6 +1566,7 @@
   "19:18 Vĩ mô 5824: Khảo sát: 39/73 nhà kinh tế dự báo lãi suất tiền gửi ECB sẽ đạt đỉnh 3%, so với 25/71 trong khảo sát tháng 11",
   "19:18 Vĩ mô 5825: Khảo sát: cả 73 nhà kinh tế dự báo ECB sẽ tăng lãi suất tiền gửi lên 2,75% vào tháng 12",
   "19:47 Năng lượng 5826: Ukraine cho biết đã tấn công một kho dầu của Nga, gây cháy lớn",
-  "20:02 Nông sản 5827: Giá ngô giảm làm hạn chế tiêu thụ lúa mì làm thức ăn chăn nuôi tại Trung Quốc"
+  "20:02 Nông sản 5827: Giá ngô giảm làm hạn chế tiêu thụ lúa mì làm thức ăn chăn nuôi tại Trung Quốc",
+  "20:10 Vĩ mô 5828: Lane (ECB): Người tiêu dùng tin rằng lạm phát sẽ đạt 2% trong trung hạn"
  ]
 }
