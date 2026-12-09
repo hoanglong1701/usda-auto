@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13164,
+  "SFI Thông tin FA": 13165,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1786
+  "SFI Thông tin Nông sản": 1787
  },
  "hash": [
   "42fcba482763",
@@ -1330,11 +1330,11 @@
   "1adb39d9d795",
   "2df2a234d07a",
   "ea0ab5e86873",
-  "7f14133ebd8d"
+  "7f14133ebd8d",
+  "f0d06dd2f82b"
  ],
- "luot": "2026-12-09 11:35",
+ "luot": "2026-12-09 11:40",
  "bai": [
-  "17:31 Kim loại 5512: Glencore dự kiến sản lượng kẽm đạt 945.000 tấn/năm vào năm 2030",
   "17:31 Kim loại 5513: Glencore dự kiến các dự án đồng của hãng sẽ bổ sung 265.000 tấn/năm công suất vào năm 2030",
   "17:35 Năng lượng 5514: Glencore: Sản lượng than luyện cốc (coking coal) duy trì ổn định quanh mức hiện tại và dự kiến tăng trong năm 2029",
   "17:38 Nguyên liệu công nghiệp 5515: Giá cà phê tăng mạnh hôm nay 7/12, mở đầu tuần mới; thị trường biến động nhưng giá giữ ổn định. EU đang thảo luận cơ chế dỡ bỏ trừng phạt đối với Nga",
@@ -1533,6 +1533,7 @@
   "09:59 Vĩ mô 5730: Trợ lý của Tổng thống Trump là Natalie Harp đã gửi email cho các thành viên hội đồng Fed yêu cầu cắt giảm lãi suất, theo CNBC",
   "10:22 Vĩ mô 5732: Chỉ số giá sản xuất (PPI) của Trung Quốc tháng 11 giảm nhẹ khi giá dầu giảm và nhu cầu yếu",
   "10:38 Vĩ mô 5735: Bộ Tài chính Trung Quốc chào bán trái phiếu kỳ hạn 7 năm với lợi suất 1,3281%, theo các nhà giao dịch",
-  "10:39 Vĩ mô 5736: Bộ Tài chính Trung Quốc chào bán trái phiếu kỳ hạn 3 tháng với lợi suất 1,0980%, theo các nhà giao dịch"
+  "10:39 Vĩ mô 5736: Bộ Tài chính Trung Quốc chào bán trái phiếu kỳ hạn 3 tháng với lợi suất 1,0980%, theo các nhà giao dịch",
+  "11:39 Nông sản 5785: Giá gạo châu Á tăng, ngày 9/12/2026 rủi ro thời tiết"
  ]
 }
