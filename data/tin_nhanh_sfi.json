@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13223,
+  "SFI Thông tin FA": 13224,
   "SFI - Báo cáo hàng hóa": 399,
   "SFI Thông tin Nông sản": 1803
  },
@@ -1378,11 +1378,11 @@
   "96dc0b0a337c",
   "c923a2d5c2c5",
   "90c6084ac6ac",
-  "007dbdb724a9"
+  "007dbdb724a9",
+  "77804a226cf9"
  ],
- "luot": "2026-12-10 01:50",
+ "luot": "2026-12-10 01:55",
  "bai": [
-  "23:00 Vĩ mô 5563: Kỳ vọng lạm phát một năm của người tiêu dùng Mỹ theo khảo sát của Fed New York giảm xuống 3,5% trong tháng 11, từ mức 3,91% trước đó",
   "23:02 Vĩ mô 5564: Theo Fed New York, kỳ vọng lạm phát 3 năm của Mỹ trong tháng 11 ở mức 3,2%, giảm từ 3,3%",
   "23:03 Vĩ mô 5565: Theo Fed New York, khảo sát tháng 11 cho thấy quan điểm trái chiều về tình hình tài chính hiện tại và tương lai",
   "23:03 Vĩ mô 5566: Theo Fed New York, kỳ vọng về việc mất việc làm trong tương lai của tháng 11 ở mức cao nhất kể từ tháng 3/2025",
@@ -1581,6 +1581,7 @@
   "00:18 Nông sản 5843: Sản lượng ngô của EU giảm xuống mức thấp nhất trong gần 20 năm do hạn hán",
   "00:32 Năng lượng 5844: Shell đang đàm phán với các bên mua nhằm tái khởi động nhà máy lọc dầu Louisiana đang ngừng hoạt động, theo nguồn tin",
   "01:26 Vĩ mô 5845: Greer (Đại diện Thương mại Mỹ): Sự thay đổi trong Quốc hội không làm thay đổi quá trình đàm phán với Canada",
-  "01:40 Vĩ mô 5846: Michele (JPMorgan): Khó có khả năng Fed cắt giảm lãi suất hoặc giữ nguyên; Fed nên tăng lãi suất theo kỳ vọng của thị trường"
+  "01:40 Vĩ mô 5846: Michele (JPMorgan): Khó có khả năng Fed cắt giảm lãi suất hoặc giữ nguyên; Fed nên tăng lãi suất theo kỳ vọng của thị trường",
+  "01:54 Vĩ mô 5847: Rajappa (Societe Generale): Mối lo ngại rộng hơn nằm ở lạm phát, vốn đang ở mức cao và dai dẳng"
  ]
 }
