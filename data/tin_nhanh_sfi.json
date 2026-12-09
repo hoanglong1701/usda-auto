@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13188,
+  "SFI Thông tin FA": 13189,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1795
+  "SFI Thông tin Nông sản": 1796
  },
  "hash": [
   "42fcba482763",
@@ -1352,11 +1352,11 @@
   "ef14c76646d5",
   "6b92df5add8c",
   "2b98b03afa5b",
-  "1f6bc0afc7fd"
+  "1f6bc0afc7fd",
+  "c8547cfc7e27"
  ],
- "luot": "2026-12-09 15:55",
+ "luot": "2026-12-09 16:00",
  "bai": [
-  "20:44 Vĩ mô 5537: Hernández de Cos: Một số yếu tố, bao gồm thương mại và năng lượng, có thể gây lạm phát",
   "20:45 Vĩ mô 5538: Hernández de Cos: Bất định đang gia tăng",
   "20:51 Vĩ mô 5539: Hernández de Cos: Chính sách tiền tệ cũng liên quan đến việc ai kiểm soát hạ tầng thanh toán",
   "20:52 Vĩ mô 5540: Hernández de Cos: Sẽ tiếp tục nỗ lực để ECB đa dạng hơn",
@@ -1555,6 +1555,7 @@
   "15:49 Nông sản 5810: Giá ngô tại thị trường nhập khẩu EU giảm nhẹ ngày 9/12/2026 0,129 EUR/kg CPT",
   "15:49 Nông sản 5811: Giá lúa mì giảm tại Biển Đen và EU, ngày 9/12/2026 0,152 EUR/kg CPT",
   "15:49 Nông sản 5812: Giá gạo ổn định tại Ấn Độ và Việt Nam, ngày 9/12/2026 0,87 EUR/kg FOB",
-  "15:49 Nguyên liệu công nghiệp 5813: Giá cao su thị trường châu Á ngày 9/12"
+  "15:49 Nguyên liệu công nghiệp 5813: Giá cao su thị trường châu Á ngày 9/12",
+  "15:55 Nguyên liệu công nghiệp 5814: Giá đường ICE No.11 giảm nhẹ trên toàn bộ các kỳ hạn"
  ]
 }
