@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13256,
+  "SFI Thông tin FA": 13258,
   "SFI - Báo cáo hàng hóa": 403,
-  "SFI Thông tin Nông sản": 1805
+  "SFI Thông tin Nông sản": 1806
  },
  "hash": [
   "42fcba482763",
@@ -1411,13 +1411,13 @@
   "1290232e8ccc",
   "fee3ac4fe974",
   "db4342af0960",
-  "fc040c9ee607"
+  "fc040c9ee607",
+  "192f62d4f706",
+  "dba56e88287b",
+  "9edf0a18895e"
  ],
- "luot": "2026-12-10 06:10",
+ "luot": "2026-12-10 06:28",
  "bai": [
-  "01:31 Kim loại 5596: Theo Sở Giao dịch Vàng Thượng Hải, giá hợp đồng vàng T+D tăng 0,03% lên 805 nhân dân tệ/gram trong phiên giao dịch tối thứ Hai ngày 7/12, trong khi hợp đồng…",
-  "02:28 Năng lượng 5597: Giá dầu Brent giảm xuống dưới 90 USD/thùng, giảm 1,67% trong phiên",
-  "03:01 Năng lượng 5598: Vance: Mỹ hiện không có kế hoạch hành động quân sự quy mô lớn, nhưng Trump có thể thay đổi hướng đi",
   "03:08 Năng lượng 5599: Tàu chở LNG bị đạn không xác định trúng khi rời eo biển Hormuz",
   "03:08 Năng lượng 5600: Theo UKMTO, đám cháy trên một tàu chở LNG hiện vẫn chưa được kiểm soát hoàn toàn",
   "03:25 Năng lượng 5601: Ngoại trưởng Iran cho biết thỏa thuận hạt nhân vẫn có thể đạt được qua con đường ngoại giao",
@@ -1614,6 +1614,9 @@
   "05:01 Vĩ mô 5876: Thăm dò ý kiến: 55% cho rằng việc tăng lãi suất của BoJ bị cản trở nếu một hoặc cả hai thành viên hội đồng quản trị mới có quan điểm ôn hòa",
   "05:01 Vĩ mô 5877: Thăm dò ý kiến: Những người kế nhiệm các thành viên hội đồng diều hâu của BoJ Takata, Tamura có thể sẽ ôn hòa, 58% các nhà kinh tế cho biết",
   "05:01 Vĩ mô 5878: Theo khảo sát, toàn bộ 70 nhà kinh tế được hỏi đều cho rằng BoJ sẽ nâng lãi suất chuẩn lên 1,5% trong tháng này",
-  "05:13 Năng lượng 5879: Centalion: Thị trường dầu thô có khả năng dư cung khi bước vào năm 2027"
+  "05:13 Năng lượng 5879: Centalion: Thị trường dầu thô có khả năng dư cung khi bước vào năm 2027",
+  "06:13 Năng lượng 5880: Theo tin, Mỹ cho rằng cơ quan ven biển California thiên vị SpaceX và ngành dầu khí, đồng thời tạm dừng cấp vốn cho cơ quan này",
+  "06:19 Nông sản 5881: Giá ngô giữ được mức tăng của phiên thứ Tư, khi sản lượng ethanol gần chạm mức kỷ lục",
+  "06:19 Nguyên liệu công nghiệp 5882: Giá bông tăng lên mức cao nhất trong 3 tháng vào thứ Tư"
  ]
 }
