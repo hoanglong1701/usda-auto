@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13195,
+  "SFI Thông tin FA": 13196,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1797
+  "SFI Thông tin Nông sản": 1798
  },
  "hash": [
   "42fcba482763",
@@ -1358,11 +1358,11 @@
   "352ae60e0fd7",
   "99847d31feaf",
   "27ac6e6b4e4b",
-  "b7f1e41b41c2"
+  "b7f1e41b41c2",
+  "a810ea1171cc"
  ],
- "luot": "2026-12-09 19:05",
+ "luot": "2026-12-09 19:10",
  "bai": [
-  "20:57 Vĩ mô 5543: Ứng cử viên chủ tịch ECB Hernández de Cos cho biết các tiêu chí đủ điều kiện của Công cụ Bảo vệ Truyền dẫn (TPI) nên làm giảm bớt lo ngại về rủi ro đạo đức",
   "21:05 Vĩ mô 5544: Ứng cử viên chủ tịch ECB Hernández de Cos: Trong ngắn hạn, AI đang thúc đẩy nhu cầu nhiều hơn nguồn cung, thông qua xuất khẩu, đầu tư và thậm chí cả tiêu dùng",
   "21:14 Vĩ mô 5545: Lạm phát gần gấp đôi mục tiêu, Chủ tịch ECB được chỉ định tín hiệu sẵn sàng hành động quyết liệt",
   "21:20 Nông sản 5546: Ngày 07/12/2026, USDA xác nhận hợp đồng xuất khẩu 141.000 tấn đậu tương của Mỹ đến điểm đến chưa xác định, giao trong niên vụ 2026/27",
@@ -1561,6 +1561,7 @@
   "18:17 Vĩ mô 5819: Nagel (ECB): ECB có thể cần thêm một đợt tăng lãi suất",
   "18:21 Năng lượng 5820: Vấn đề chất lượng làm giảm nhu cầu của Mỹ đối với dầu Venezuela trong bối cảnh cạnh tranh và biên lợi nhuận thu hẹp",
   "18:51 Nông sản 5821: Khoảng giá lúa mì của Ukraine vẫn ổn định theo APK-Inform",
-  "18:53 Vĩ mô 5822: Nagel (ECB): Kỳ vọng lạm phát dài hạn được neo chặt"
+  "18:53 Vĩ mô 5822: Nagel (ECB): Kỳ vọng lạm phát dài hạn được neo chặt",
+  "19:09 Nông sản 5823: Lúa mì mùa đông được gieo trồng muộn do hạn hán"
  ]
 }
