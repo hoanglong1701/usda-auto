@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13204,
+  "SFI Thông tin FA": 13205,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1799
  },
@@ -1365,11 +1365,11 @@
   "b70c9fb2236f",
   "1328c8874853",
   "8af429b805c5",
-  "1a01915299c5"
+  "1a01915299c5",
+  "0ce6c34ebc99"
  ],
- "luot": "2026-12-09 20:45",
+ "luot": "2026-12-09 20:50",
  "bai": [
-  "21:27 Vĩ mô 5550: Hernández de Cos: Mục tiêu của việc trả lãi cho dự trữ là truyền dẫn chính sách tiền tệ",
   "21:41 Vĩ mô 5551: Ứng viên chủ tịch ECB Hernández de Cos: Rủi ro AI gây sức ép lên việc làm là có thật",
   "21:47 Nông sản 5552: Nam Úc nâng dự báo sản lượng lúa mì, lúa mạch và đậu lăng",
   "21:49 Vĩ mô 5553: Ứng viên Chủ tịch ECB De Cos: Các cơ quan giám sát phải đặt an ninh mạng làm ưu tiên ổn định",
@@ -1568,6 +1568,7 @@
   "19:47 Năng lượng 5826: Ukraine cho biết đã tấn công một kho dầu của Nga, gây cháy lớn",
   "20:02 Nông sản 5827: Giá ngô giảm làm hạn chế tiêu thụ lúa mì làm thức ăn chăn nuôi tại Trung Quốc",
   "20:10 Vĩ mô 5828: Lane (ECB): Người tiêu dùng tin rằng lạm phát sẽ đạt 2% trong trung hạn",
-  "20:31 Năng lượng 5829: Theo Mehr, Iran cho biết một tàu chở dầu đã trúng mìn ở phía đông eo biển Hormuz hôm thứ Tư"
+  "20:31 Năng lượng 5829: Theo Mehr, Iran cho biết một tàu chở dầu đã trúng mìn ở phía đông eo biển Hormuz hôm thứ Tư",
+  "20:46 Vĩ mô 5831: Lãnh đạo EU dự kiến gặp Chủ tịch Trung Quốc Tập Cận Bình tại G20 khi căng thẳng thương mại gia tăng"
  ]
 }
