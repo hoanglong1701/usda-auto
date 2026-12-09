@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13150,
+  "SFI Thông tin FA": 13155,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1786
  },
@@ -1319,14 +1319,14 @@
   "97be84d78cdb",
   "11f30c944eaa",
   "b981925da5a4",
-  "a1c30b40850e"
+  "a1c30b40850e",
+  "e6366b3f9668",
+  "d5979254d497",
+  "0e0c3a4de015",
+  "df766c534147"
  ],
- "luot": "2026-12-09 08:30",
+ "luot": "2026-12-09 08:35",
  "bai": [
-  "16:46 Kim loại 5501: Citigroup mở rộng cho vay có vàng thế chấp khi khách hàng giàu tìm kiếm vàng vật chất",
-  "17:00 Vĩ mô 5502: Số lượng việc làm đã điều chỉnh theo mùa của Khu vực đồng euro quý 3 không đổi so với quý trước, khớp với kỳ trước",
-  "17:01 Vĩ mô 5503: Tăng trưởng GDP quý 3 ở Eurozone: GDP thực (YoY) (sửa đổi): 1,3% | dự báo 1,3% | trước 1,3%",
-  "17:05 Năng lượng 5504: Vệ tinh hồng ngoại SatVu theo dõi hoạt động Ras Laffan của Qatar, cung cấp công cụ mới cho nhà giao dịch năng lượng",
   "17:06 Vĩ mô 5505: Tăng trưởng GDP ở Eurozone: GDP QoQ được sửa đổi: 0,4% | dự báo 0,4% | trước 0,4%",
   "17:13 Năng lượng 5506: Sàn giao dịch Năng lượng châu Âu (European Energy Exchange – EEX) sẽ kéo dài thời gian giao dịch các hợp đồng phái sinh khí tự nhiên lên 19 giờ mỗi ngày kể từ…",
   "17:14 Nông sản 5507: Giá đậu tương tăng khiến các nhà sản xuất đậu phụ và tempeh tại Jakarta lo ngại",
@@ -1522,6 +1522,10 @@
   "02:29 Nguyên liệu công nghiệp 5714: Cập nhật thị trường: Giá cà phê Robusta giảm do nguồn cung toàn cầu dồi dào",
   "03:03 Năng lượng 5715: Mỹ mời các nhà giao dịch dầu thảo luận về việc thúc đẩy dòng năng lượng từ Trung Đông",
   "04:30 Nông sản 5716: Xuất khẩu ngũ cốc của Nga đạt khoảng 60 triệu tấn trong 11 tháng",
-  "04:39 Năng lượng 5717: Số liệu API tuần kết thúc 04/12 ở Mỹ: API nhập khẩu dầu thô: 1,199M | trước -0,842M"
+  "04:39 Năng lượng 5717: Số liệu API tuần kết thúc 04/12 ở Mỹ: API nhập khẩu dầu thô: 1,199M | trước -0,842M",
+  "08:30 Vĩ mô 5718: Số liệu kinh tế tháng 11 ở Trung Quốc: Chỉ số giá sản xuất (PPI) (YoY): 5,3% | dự báo 5,2% | trước 5,7%",
+  "08:31 Vĩ mô 5719: Theo số liệu Trung Quốc, chỉ số giá tiêu dùng (CPI) lương thực tháng 11 giảm 3,7% so với cùng kỳ năm trước; CPI phi lương thực tăng 1,6%",
+  "08:31 Vĩ mô 5720: Chỉ số giá sản xuất (PPI) (MoM) tháng 11 ở Trung Quốc: -0,3% | Dự báo: - ; Kỳ trước: 0,7%",
+  "08:33 Vĩ mô 5721: Chỉ số giá tiêu dùng (CPI) (MoM) tháng 11 ở Trung Quốc: -0,2% | Dự báo: - ; Kỳ trước: 0,0%"
  ]
 }
