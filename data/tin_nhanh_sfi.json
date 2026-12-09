@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13183,
+  "SFI Thông tin FA": 13184,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1791
+  "SFI Thông tin Nông sản": 1792
  },
  "hash": [
   "42fcba482763",
@@ -1343,12 +1343,12 @@
   "87ace8420998",
   "44856c39692d",
   "5054ec3b47e7",
-  "a64e704fb514"
+  "a64e704fb514",
+  "2489c12af8db",
+  "1963f68efa29"
  ],
- "luot": "2026-12-09 15:05",
+ "luot": "2026-12-09 15:10",
  "bai": [
-  "18:43 Nông sản 5525: Xuất khẩu ngũ cốc của Nga sang Iran tăng 12,8% trong năm 2026, khi xuất khẩu ngô thúc đẩy tăng trưởng bất chấp xuất khẩu chung chậm lại",
-  "18:56 Nông sản 5526: Đậu tương giảm khi Trung Quốc gần đạt mục tiêu mua và triển vọng 2027 bị ảnh hưởng bởi thời tiết Brazil",
   "19:01 Kim loại 5527: Giá vàng T+D tại Sàn Vàng Thượng Hải tăng 1,68% lên 807,2 nhân dân tệ/gram vào đầu phiên giao dịch buổi tối thứ Hai ngày 7/12",
   "19:04 Vĩ mô 5528: Lợi suất trái phiếu Chính phủ Anh kỳ hạn 30 năm giảm hơn 3 điểm cơ bản xuống 5,587%, mức thấp nhất kể từ ngày 10/11",
   "19:04 Năng lượng 5529: Theo lịch xếp hàng, nguồn cung 5 loại dầu thô Biển Bắc làm nền cho giá Brent giao ngay dự kiến trung bình 452.000 thùng/ngày trong tháng 1, giảm từ 475.000…",
@@ -1546,6 +1546,8 @@
   "14:15 Năng lượng 5799: IOC của Ấn Độ mua dầu thô Basra Heavy giao hàng tháng 12–tháng 1, theo nguồn tin",
   "14:32 Nguyên liệu công nghiệp 5800: Giấy tờ lô hàng dầu cọ không khớp: Giấy chứng nhận xuất xứ ghi là dầu đã tinh chế, nhưng vận đơn ghi là dầu thô",
   "14:45 Năng lượng 5801: Theo EIA, sản lượng dầu thô Mỹ dự kiến đạt mức cao kỷ lục lần thứ tư liên tiếp vào năm 2026",
-  "14:51 Kim loại 5804: Nhập khẩu đồng của Mỹ tăng lên mức kỷ lục trong tháng 10, đạt mức cao nhất trong 10 tháng của năm"
+  "14:51 Kim loại 5804: Nhập khẩu đồng của Mỹ tăng lên mức kỷ lục trong tháng 10, đạt mức cao nhất trong 10 tháng của năm",
+  "15:07 Nông sản 5805: Giá đậu tương tại Ukraine ngày 9/12/2026 ổn định ở mức 0,391 EUR/kg CPT",
+  "15:07 Nông sản 5806: Giá ngô giảm nhẹ tại các thị trường nhập khẩu EU, ngày 09/12/2026"
  ]
 }
