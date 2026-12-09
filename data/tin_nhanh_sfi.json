@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13212,
+  "SFI Thông tin FA": 13213,
   "SFI - Báo cáo hàng hóa": 399,
   "SFI Thông tin Nông sản": 1801
  },
@@ -1372,11 +1372,11 @@
   "03c7f57b829f",
   "bd856bdbde52",
   "3b4b5cb1fb00",
-  "113078281807"
+  "113078281807",
+  "7ff85b1a377d"
  ],
- "luot": "2026-12-09 23:00",
+ "luot": "2026-12-09 23:05",
  "bai": [
-  "22:13 Vĩ mô 5557: Lộ trình tái cơ cấu danh mục của ETF chủ động",
   "22:22 Năng lượng 5558: Hải quân Iran cho biết một tàu chở dầu trúng thủy lôi và bốc cháy ở phía đông eo biển Hormuz",
   "22:27 Năng lượng 5559: Báo cáo UKMTO về sự cố tại eo biển Hormuz",
   "22:27 Năng lượng 5560: Tàu chở dầu bị đạn không xác định trúng tàu tại eo biển Hormuz",
@@ -1575,6 +1575,7 @@
   "21:16 Nguyên liệu công nghiệp 5834: Chính phủ nghiên cứu tính khả thi của việc nâng tỷ lệ pha trộn diesel sinh học",
   "21:39 Nông sản 5835: Thời tiết nông nghiệp: Mưa miền Nam mang lại sự nhẹ nhõm khi đất ướt làm chậm thu hoạch ngô",
   "21:48 Vĩ mô 5836: BoC: Tăng trưởng quý IV nhiều khả năng chậm lại do xuất khẩu bị kéo giảm bởi thuế quan mới của Mỹ. Tăng trưởng vẫn được kỳ vọng sẽ phục hồi vào đầu năm 2027",
-  "22:45 Năng lượng 5838: Nhập khẩu dầu thô của EIA tuần kết thúc 04/12 ở Mỹ: 0,920M | Dự báo: - ; Kỳ trước: -0,999M"
+  "22:45 Năng lượng 5838: Nhập khẩu dầu thô của EIA tuần kết thúc 04/12 ở Mỹ: 0,920M | Dự báo: - ; Kỳ trước: -0,999M",
+  "23:03 Năng lượng 5839: Nhập khẩu sản phẩm dầu mỏ của EIA tuần kết thúc 04/12 ở Mỹ: 0,111M | Dự báo: - ; Kỳ trước: -0,091M"
  ]
 }
