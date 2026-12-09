@@ -5,8 +5,8 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13224,
-  "SFI - Báo cáo hàng hóa": 399,
+  "SFI Thông tin FA": 13230,
+  "SFI - Báo cáo hàng hóa": 401,
   "SFI Thông tin Nông sản": 1803
  },
  "hash": [
@@ -1379,16 +1379,16 @@
   "c923a2d5c2c5",
   "90c6084ac6ac",
   "007dbdb724a9",
-  "77804a226cf9"
+  "77804a226cf9",
+  "e4e9489686d0",
+  "2ac50f2d1f19",
+  "38c9b4c6794b",
+  "03f3f8b47756",
+  "af8390f5fe0f",
+  "b6267d60aab2"
  ],
- "luot": "2026-12-10 02:00",
+ "luot": "2026-12-10 02:05",
  "bai": [
-  "23:02 Vĩ mô 5564: Theo Fed New York, kỳ vọng lạm phát 3 năm của Mỹ trong tháng 11 ở mức 3,2%, giảm từ 3,3%",
-  "23:03 Vĩ mô 5565: Theo Fed New York, khảo sát tháng 11 cho thấy quan điểm trái chiều về tình hình tài chính hiện tại và tương lai",
-  "23:03 Vĩ mô 5566: Theo Fed New York, kỳ vọng về việc mất việc làm trong tương lai của tháng 11 ở mức cao nhất kể từ tháng 3/2025",
-  "23:04 Vĩ mô 5567: Theo Fed New York, kỳ vọng lạm phát 3 năm của người tiêu dùng Mỹ trong tháng 11 giảm xuống 3,19%, từ mức 3,29% trước đó",
-  "23:07 Vĩ mô 5568: Theo Fed New York, khảo sát tháng 11 cho thấy người tiêu dùng Mỹ bi quan hơn về khả năng tiếp cận tín dụng hiện tại và trong tương lai",
-  "23:08 Vĩ mô 5569: Theo Fed New York, kỳ vọng của hộ gia đình về việc thất nghiệp tăng trong năm tới giảm trong tháng 11 so với tháng 10",
   "23:08 Vĩ mô 5570: Theo Fed New York, kỳ vọng lạm phát 5 năm của Mỹ giữ ổn định ở mức 3% trong tháng 11",
   "23:14 Nông sản 5571: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 03/12/2026",
   "23:14 Nông sản 5572: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 03/12/2026",
@@ -1582,6 +1582,12 @@
   "00:32 Năng lượng 5844: Shell đang đàm phán với các bên mua nhằm tái khởi động nhà máy lọc dầu Louisiana đang ngừng hoạt động, theo nguồn tin",
   "01:26 Vĩ mô 5845: Greer (Đại diện Thương mại Mỹ): Sự thay đổi trong Quốc hội không làm thay đổi quá trình đàm phán với Canada",
   "01:40 Vĩ mô 5846: Michele (JPMorgan): Khó có khả năng Fed cắt giảm lãi suất hoặc giữ nguyên; Fed nên tăng lãi suất theo kỳ vọng của thị trường",
-  "01:54 Vĩ mô 5847: Rajappa (Societe Generale): Mối lo ngại rộng hơn nằm ở lạm phát, vốn đang ở mức cao và dai dẳng"
+  "01:54 Vĩ mô 5847: Rajappa (Societe Generale): Mối lo ngại rộng hơn nằm ở lạm phát, vốn đang ở mức cao và dai dẳng",
+  "02:01 Vĩ mô 5848: Quyết định lãi suất ở Mỹ: 4,25% | Dự báo: 4,25% ; Kỳ trước: 4,00%",
+  "02:01 Vĩ mô 5849: Fed nâng lãi suất 25 điểm cơ bản lên 4,00–4,25%, toàn bộ 12 thành viên đồng thuận với lần tăng thứ 2 của chu kỳ",
+  "02:03 Vĩ mô 5850: Fed cho rằng bất định gắn liền với các diễn biến địa chính trị, nhưng chi tiêu trong nước vẫn bền bỉ",
+  "02:04 Vĩ mô 5851: Các nhà hoạch định chính sách Fed dự báo tăng trưởng GDP năm 2027 đạt 2,5%, so với 2,4% trong tháng 9; tăng trưởng dài hạn ước tính 2,2%, so với 2,0% trong…",
+  "02:05 Vĩ mô 5852: Dự báo trung vị của Fed cho thấy lạm phát PCE lõi năm 2027 ở mức 2,7%, năm 2028 ở mức 2,3%",
+  "02:05 Vĩ mô 5853: Dự báo trung vị của Fed cho thấy lãi suất ở mức 4,1% vào năm '28 và 3,6% vào năm '29"
  ]
 }
