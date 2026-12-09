@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13179,
+  "SFI Thông tin FA": 13180,
   "SFI - Báo cáo hàng hóa": 398,
   "SFI Thông tin Nông sản": 1790
  },
@@ -1339,11 +1339,11 @@
   "6f5a16f320b7",
   "528e920f1c62",
   "c99c85a3570b",
-  "d637f7826d71"
+  "d637f7826d71",
+  "87ace8420998"
  ],
- "luot": "2026-12-09 14:10",
+ "luot": "2026-12-09 14:15",
  "bai": [
-  "18:07 Nông sản 5521: Theo Liên đoàn Ngũ cốc Nga, xuất khẩu ngũ cốc của Nga sang Iran tăng 12% trong năm 2026",
   "18:33 Kim loại 5522: Theo Ngân hàng Trung ương Chile, doanh thu xuất khẩu đồng của nước này trong tháng 11 đạt 5,377 tỷ USD",
   "18:40 Vĩ mô 5523: Stournaras (ECB): Tăng trưởng kinh tế Hy Lạp sẽ duy trì quanh mức 2% đến hết năm 2027",
   "18:43 Nông sản 5524: Giá bột mì tại Punjab lập đỉnh mới, năm tháng trước khi vụ mùa mới về, theo INP",
@@ -1542,6 +1542,7 @@
   "13:55 Nguyên liệu công nghiệp 5792: Mức thuế đề xuất nhằm bảo vệ các nhà sản xuất củ cải đường và mía đường của Mỹ",
   "13:58 Vĩ mô 5793: Lescure (Bộ trưởng Tài chính Pháp): Tăng trưởng GDP năm 2026 sẽ gần mức 0,2%",
   "14:00 Nông sản 5795: Thương mại tháng 10 ở Đức: Xuất khẩu (đã điều chỉnh mùa vụ, MoM): -2,1% | dự báo -0,1% | trước 2,0%",
-  "14:06 Nông sản 5796: Brazil giảm xuất khẩu đậu tương nhưng tăng lượng hàng chế biến xuất khẩu"
+  "14:06 Nông sản 5796: Brazil giảm xuất khẩu đậu tương nhưng tăng lượng hàng chế biến xuất khẩu",
+  "14:15 Năng lượng 5799: IOC của Ấn Độ mua dầu thô Basra Heavy giao hàng tháng 12–tháng 1, theo nguồn tin"
  ]
 }
