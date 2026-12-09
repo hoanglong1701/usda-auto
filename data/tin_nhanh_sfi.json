@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13230,
+  "SFI Thông tin FA": 13233,
   "SFI - Báo cáo hàng hóa": 401,
   "SFI Thông tin Nông sản": 1803
  },
@@ -1385,13 +1385,13 @@
   "38c9b4c6794b",
   "03f3f8b47756",
   "af8390f5fe0f",
-  "b6267d60aab2"
+  "b6267d60aab2",
+  "98d94888c1ad",
+  "bc5556788eed",
+  "3e6c9cfb7900"
  ],
- "luot": "2026-12-10 02:05",
+ "luot": "2026-12-10 02:10",
  "bai": [
-  "23:08 Vĩ mô 5570: Theo Fed New York, kỳ vọng lạm phát 5 năm của Mỹ giữ ổn định ở mức 3% trong tháng 11",
-  "23:14 Nông sản 5571: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 03/12/2026",
-  "23:14 Nông sản 5572: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 03/12/2026",
   "23:17 Vĩ mô 5573: Boone (ECB): Ngân hàng trung ương phải hành động nhanh chóng khi kỳ vọng lệch khỏi mục tiêu",
   "23:20 Vĩ mô 5574: Boone (ECB): ECB phải sẵn sàng điều chỉnh mọi công cụ của mình bất cứ lúc nào",
   "23:30 Nông sản 5575: Đồng real Brazil biến động có thể gây khó khăn cho nông dân Mỹ đang nhắm tới xuất khẩu đậu tương",
@@ -1588,6 +1588,9 @@
   "02:03 Vĩ mô 5850: Fed cho rằng bất định gắn liền với các diễn biến địa chính trị, nhưng chi tiêu trong nước vẫn bền bỉ",
   "02:04 Vĩ mô 5851: Các nhà hoạch định chính sách Fed dự báo tăng trưởng GDP năm 2027 đạt 2,5%, so với 2,4% trong tháng 9; tăng trưởng dài hạn ước tính 2,2%, so với 2,0% trong…",
   "02:05 Vĩ mô 5852: Dự báo trung vị của Fed cho thấy lạm phát PCE lõi năm 2027 ở mức 2,7%, năm 2028 ở mức 2,3%",
-  "02:05 Vĩ mô 5853: Dự báo trung vị của Fed cho thấy lãi suất ở mức 4,1% vào năm '28 và 3,6% vào năm '29"
+  "02:05 Vĩ mô 5853: Dự báo trung vị của Fed cho thấy lãi suất ở mức 4,1% vào năm '28 và 3,6% vào năm '29",
+  "02:06 Vĩ mô 5854: Theo Fed, lạm phát ở mức 'cao' trong bối cảnh bất định về triển vọng kinh tế",
+  "02:07 Vĩ mô 5855: Theo Fed, hoạt động kinh tế đang mở rộng với tốc độ 'mạnh'; tăng trưởng năng suất mạnh nhờ đầu tư vốn 'vững chắc'",
+  "02:08 Năng lượng 5856: Một nghị sĩ Anh kêu gọi hành động chống lại một thương nhân dầu Iran"
  ]
 }
