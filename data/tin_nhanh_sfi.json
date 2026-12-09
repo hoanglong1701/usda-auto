@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13173,
+  "SFI Thông tin FA": 13176,
   "SFI - Báo cáo hàng hóa": 398,
-  "SFI Thông tin Nông sản": 1788
+  "SFI Thông tin Nông sản": 1789
  },
  "hash": [
   "42fcba482763",
@@ -1335,12 +1335,12 @@
   "14709b651eeb",
   "03aa75c2b59c",
   "3fb07465ae88",
-  "5ee84001a65d"
+  "5ee84001a65d",
+  "6f5a16f320b7",
+  "528e920f1c62"
  ],
- "luot": "2026-12-09 13:55",
+ "luot": "2026-12-09 14:00",
  "bai": [
-  "17:53 Vĩ mô 5517: Nagel: Kỳ vọng GDP Đức quý 4 sẽ phục hồi",
-  "18:03 Năng lượng 5518: Theo Nga, OPEC+ sẽ tiếp tục duy trì hạn ngạch sản lượng dầu hiện tại sang năm 2027",
   "18:03 Vĩ mô 5519: Chênh lệch lợi suất trái phiếu chính phủ Pháp và Đức kỳ hạn 10 năm thu hẹp 6 điểm cơ bản xuống còn 125 điểm cơ bản",
   "18:05 Kim loại 5520: Hiệp hội Thép Trung Quốc gặp doanh nghiệp nước ngoài khi ngành đối mặt biên lợi nhuận bị bóp nghẹt kéo dài",
   "18:07 Nông sản 5521: Theo Liên đoàn Ngũ cốc Nga, xuất khẩu ngũ cốc của Nga sang Iran tăng 12% trong năm 2026",
@@ -1538,6 +1538,8 @@
   "13:14 Nông sản 5788: Giá lúa mì ổn định tại Ukraine và EU, ngày 9 tháng 12 năm 2026 0,152 EUR/kg CPT",
   "13:20 Vĩ mô 5789: Thống đốc BoJ Ueda: Tôi không thể nói trước khoản thanh toán kho bạc sẽ là bao nhiêu",
   "13:21 Vĩ mô 5790: Ueda (BoJ): Việc tăng lãi suất 25 bps sẽ làm tăng lãi suất mà BoJ phải trả cho khoản dự trữ của ngân hàng trung ương thêm 1 nghìn tỷ Yên mỗi năm",
-  "13:26 Vĩ mô 5791: Xác suất lãi suất của ECB"
+  "13:26 Vĩ mô 5791: Xác suất lãi suất của ECB",
+  "13:55 Nguyên liệu công nghiệp 5792: Mức thuế đề xuất nhằm bảo vệ các nhà sản xuất củ cải đường và mía đường của Mỹ",
+  "13:58 Vĩ mô 5793: Lescure (Bộ trưởng Tài chính Pháp): Tăng trưởng GDP năm 2026 sẽ gần mức 0,2%"
  ]
 }
