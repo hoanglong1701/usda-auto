@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13234,
+  "SFI Thông tin FA": 13235,
   "SFI - Báo cáo hàng hóa": 401,
   "SFI Thông tin Nông sản": 1803
  },
@@ -1389,11 +1389,11 @@
   "98d94888c1ad",
   "bc5556788eed",
   "3e6c9cfb7900",
-  "145fae1ee4fc"
+  "145fae1ee4fc",
+  "4099375af1ba"
  ],
- "luot": "2026-12-10 02:30",
+ "luot": "2026-12-10 02:35",
  "bai": [
-  "23:20 Vĩ mô 5574: Boone (ECB): ECB phải sẵn sàng điều chỉnh mọi công cụ của mình bất cứ lúc nào",
   "23:30 Nông sản 5575: Đồng real Brazil biến động có thể gây khó khăn cho nông dân Mỹ đang nhắm tới xuất khẩu đậu tương",
   "23:32 Năng lượng 5576: Theo Tân Hoa Xã, Trung Quốc có khả năng đáp ứng nhu cầu năng lượng mùa đông này",
   "23:32 Kim loại 5577: Theo kết quả đấu thầu, tỷ lệ bid-cover của đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng đến ngày 7/12 đạt 2,61, giảm từ 2,7 trước đó",
@@ -1592,6 +1592,7 @@
   "02:06 Vĩ mô 5854: Theo Fed, lạm phát ở mức 'cao' trong bối cảnh bất định về triển vọng kinh tế",
   "02:07 Vĩ mô 5855: Theo Fed, hoạt động kinh tế đang mở rộng với tốc độ 'mạnh'; tăng trưởng năng suất mạnh nhờ đầu tư vốn 'vững chắc'",
   "02:08 Năng lượng 5856: Một nghị sĩ Anh kêu gọi hành động chống lại một thương nhân dầu Iran",
-  "02:12 Vĩ mô 5857: Michele (JPMorgan): Kỳ vọng lạm phát 2,7% năm tới là khá tệ"
+  "02:12 Vĩ mô 5857: Michele (JPMorgan): Kỳ vọng lạm phát 2,7% năm tới là khá tệ",
+  "02:33 Vĩ mô 5858: Warsh (Chủ tịch Fed): Fed đã bỏ phiếu tăng lãi suất nhằm hỗ trợ mục tiêu kép"
  ]
 }
