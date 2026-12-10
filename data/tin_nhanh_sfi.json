@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13271,
+  "SFI Thông tin FA": 13272,
   "SFI - Báo cáo hàng hóa": 403,
-  "SFI Thông tin Nông sản": 1813
+  "SFI Thông tin Nông sản": 1814
  },
  "hash": [
   "42fcba482763",
@@ -1430,12 +1430,12 @@
   "da21cf47fa0c",
   "098dbec89946",
   "27cbf3e23133",
-  "e6b95c09017a"
+  "e6b95c09017a",
+  "0f7dc421591e",
+  "836f763ca03b"
  ],
- "luot": "2026-12-10 14:10",
+ "luot": "2026-12-10 14:15",
  "bai": [
-  "08:18 Kim loại 5616: Hợp đồng tương lai thiếc giao dịch sôi động nhất trên Sở Giao dịch Thượng Hải tăng 2% trong phiên, lên 320.110 nhân dân tệ/tấn",
-  "08:21 Vĩ mô 5617: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 185,5 tỷ nhân dân tệ ở mức 1,25%, không thay đổi so với tỷ giá trước đó",
   "08:51 Vĩ mô 5618: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm giảm 6,5 điểm cơ bản xuống 4,105%",
   "09:02 Năng lượng 5619: Giá dầu tiếp tục giảm khi lo ngại về tình trạng dư cung vượt qua rủi ro vận chuyển qua eo biển Hormuz",
   "09:02 Vĩ mô 5620: Bộ trưởng Thương mại Trung Quốc gặp Bộ trưởng Ngoại giao Đức bàn về quan hệ kinh tế song phương và Trung Quốc–EU",
@@ -1633,6 +1633,8 @@
   "13:31 Nông sản 5952: Giá lúa mì tăng mạnh nhất trong một tuần nhờ lực mua bắt đáy trước báo cáo của USDA",
   "13:31 Nông sản 5953: Giá đậu tương tại Ấn Độ giảm, 10/12/2026 0,85 EUR/kg FOB",
   "13:31 Nguyên liệu công nghiệp 5954: Giá đường toàn cầu giảm nhẹ khi kỳ vọng nguồn cung cải thiện từ Brazil và một số nước châu Á",
-  "14:00 Vĩ mô 5955: Lạm phát CPI tháng 11 ở Đức: Cùng của CPI hài hòa (MoM) (bản cuối): -0,6% | dự báo -0,6% | trước -0,6%"
+  "14:00 Vĩ mô 5955: Lạm phát CPI tháng 11 ở Đức: Cùng của CPI hài hòa (MoM) (bản cuối): -0,6% | dự báo -0,6% | trước -0,6%",
+  "14:14 Nông sản 5956: Giá ngô tại châu Âu và Ukraine giảm nhẹ, 10 Dec 2026",
+  "14:14 Nông sản 5957: Giá gạo châu Á ổn định, ngày 10/12/2026 0,87 EUR/kg FOB"
  ]
 }
