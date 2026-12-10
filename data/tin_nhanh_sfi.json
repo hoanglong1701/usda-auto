@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13264,
+  "SFI Thông tin FA": 13265,
   "SFI - Báo cáo hàng hóa": 403,
-  "SFI Thông tin Nông sản": 1808
+  "SFI Thông tin Nông sản": 1809
  },
  "hash": [
   "42fcba482763",
@@ -1421,11 +1421,11 @@
   "93c898ac9463",
   "2d7b75864155",
   "027a565e2435",
-  "8c9d28869cd5"
+  "8c9d28869cd5",
+  "2c165ac5ab86"
  ],
- "luot": "2026-12-10 12:55",
+ "luot": "2026-12-10 12:57",
  "bai": [
-  "06:51 Vĩ mô 5606: Dư nợ cho vay ngân hàng tại Nhật Bản tháng 11 tăng 5,1% so với cùng kỳ năm trước, theo BOJ",
   "07:19 Nông sản 5608: Lúa mạch đạt kỷ lục được hỗ trợ bởi việc hạ hạng lúa mì",
   "07:26 Vĩ mô 5609: Theo ước tính, PBOC dự kiến định giá tỷ giá trung tâm đồng nhân dân tệ ở mức 6,6635 CNY/USD",
   "07:48 Vĩ mô 5610: Trump: Nếu Fed tăng lãi suất, tôi sẽ phản ứng không hài lòng",
@@ -1624,6 +1624,7 @@
   "09:09 Nông sản 5886: Giá lúa mì tăng sau đợt bán tháo khiến giá chạm mức thấp nhất trong 9 tháng",
   "09:39 Nông sản 5887: Đậu tương, ngô ghi nhận lực mua quỹ đầu cơ nhờ nhu cầu; bò hơi giảm, lợn hơi tăng",
   "09:41 Kim loại 5888: Vàng giảm từ mức cao nhất 3 tuần khi thị trường đánh giá quyết định của Fed",
-  "10:34 Năng lượng 5919: Giá dầu giảm nhẹ do triển vọng nguồn cung và USD mạnh hơn"
+  "10:34 Năng lượng 5919: Giá dầu giảm nhẹ do triển vọng nguồn cung và USD mạnh hơn",
+  "12:56 Nông sản 5946: Các nhà sản xuất đậu phụ ở Indonesia hủy bỏ đình công sau cam kết về giá đậu tương"
  ]
 }
