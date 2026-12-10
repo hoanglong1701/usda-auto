@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13300,
+  "SFI Thông tin FA": 13301,
   "SFI - Báo cáo hàng hóa": 409,
   "SFI Thông tin Nông sản": 1822
  },
@@ -1456,11 +1456,11 @@
   "f8bf57e0972e",
   "9efa7a45ae63",
   "2fe56f746eeb",
-  "e2fd884917d8"
+  "e2fd884917d8",
+  "b97943db2bfb"
  ],
- "luot": "2026-12-10 20:55",
+ "luot": "2026-12-10 21:00",
  "bai": [
-  "09:38 Kim loại 5642: Theo hải quan Trung Quốc, nhập khẩu quặng sắt và tinh quặng trong 11 tháng đầu năm đạt 1,17023 tỷ tấn",
   "09:38 Kim loại 5643: Theo hải quan Trung Quốc, nhập khẩu quặng sắt và tinh quặng tháng 11 đạt 109,8 triệu tấn, tăng so với 105,658 triệu tấn của tháng 10",
   "09:39 Năng lượng 5644: Theo số liệu ghi nhận từ nguồn tin, nhập khẩu dầu thô tháng 11 của Trung Quốc đạt mức cao nhất theo ngày kể từ tháng 2",
   "09:39 Năng lượng 5645: Theo Hải quan Trung Quốc, nhập khẩu than và than non trong 11 tháng đầu năm đạt 433,217 triệu tấn",
@@ -1659,6 +1659,7 @@
   "20:30 Nông sản 5992: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 03/12/2026",
   "20:32 Vĩ mô 5993: Các hợp đồng tương lai lãi suất ngắn hạn của Mỹ giảm sau khi có số liệu lạm phát",
   "20:37 Vĩ mô 5994: Lạm phát CPI tháng 11 ở Mỹ: CPI siêu lõi (Supercore) (YoY): 3,79%",
-  "20:52 Năng lượng 5996: Theo Tass, Phó Thủ tướng Nga Novak: Nga nhìn thấy mình trong OPEC+ trong tương lai"
+  "20:52 Năng lượng 5996: Theo Tass, Phó Thủ tướng Nga Novak: Nga nhìn thấy mình trong OPEC+ trong tương lai",
+  "20:57 Năng lượng 5997: Các lô hàng dầu Vostok của Nga chuyển từ tuyến Bắc Cực sang hành trình qua kênh Suez đến châu Á"
  ]
 }
