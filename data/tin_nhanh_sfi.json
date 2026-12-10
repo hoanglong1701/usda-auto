@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13373,
+  "SFI Thông tin FA": 13374,
   "SFI - Báo cáo hàng hóa": 419,
   "SFI Thông tin Nông sản": 1836
  },
@@ -1513,11 +1513,11 @@
   "f8de8a9782cd",
   "a4f87b904e6c",
   "aae13398e641",
-  "c17e8df4a75a"
+  "c17e8df4a75a",
+  "d7f406011e21"
  ],
- "luot": "2026-12-11 04:50",
+ "luot": "2026-12-11 04:55",
  "bai": [
-  "01:57 Nguyên liệu công nghiệp 5712: Khu vực Tây Nguyên Việt Nam tăng cường tuần tra nhằm hạn chế trộm cắp cà phê trong mùa thu hoạch",
   "02:03 Vĩ mô 5713: Bộ Tài chính New Zealand sẽ phát hành trái phiếu trị giá 700 triệu NZ$ vào tháng 1",
   "02:29 Nguyên liệu công nghiệp 5714: Cập nhật thị trường: Giá cà phê Robusta giảm do nguồn cung toàn cầu dồi dào",
   "03:03 Năng lượng 5715: Mỹ mời các nhà giao dịch dầu thảo luận về việc thúc đẩy dòng năng lượng từ Trung Đông",
@@ -1716,6 +1716,7 @@
   "03:58 Năng lượng 6055: Theo Iran, các tàu cập cảng Israel sẽ đối mặt lệnh cấm qua eo biển Hormuz trong 2 năm",
   "04:06 Nguyên liệu công nghiệp 6056: Theo Hiệp hội Xuất khẩu Cà phê Brazil, xuất khẩu cà phê của Brazil trong tháng 11 tăng 22,3% nhờ nhu cầu mua hàng của Mỹ phục hồi",
   "04:07 Năng lượng 6057: Iran sẽ cấm tàu cập cảng Israel qua eo biển Hormuz trong 24 tháng từ 01/01/2027",
-  "04:44 Vĩ mô 6058: Mỹ tăng mạnh yêu cầu mức lương tối thiểu đối với lao động nước ngoài"
+  "04:44 Vĩ mô 6058: Mỹ tăng mạnh yêu cầu mức lương tối thiểu đối với lao động nước ngoài",
+  "04:53 Vĩ mô 6059: Khảo sát: Kỳ vọng lãi suất cuối chu kỳ của Nhật Bản tăng lên 2%"
  ]
 }
