@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13307,
+  "SFI Thông tin FA": 13308,
   "SFI - Báo cáo hàng hóa": 409,
   "SFI Thông tin Nông sản": 1825
  },
@@ -1465,11 +1465,11 @@
   "796def8f3912",
   "c81a26ae6659",
   "49c05588ce17",
-  "33f7846690dd"
+  "33f7846690dd",
+  "a16f6fe4e5e8"
  ],
- "luot": "2026-12-10 21:45",
+ "luot": "2026-12-10 21:50",
  "bai": [
-  "09:53 Năng lượng 5651: Tàu chở LNG của Qatar bị tấn công và bốc cháy tại eo biển Hormuz, làm dấy lên lo ngại về vận chuyển năng lượng",
   "10:20 Vĩ mô 5652: Nhật Bản có kế hoạch dùng toàn bộ thặng dư dự trữ ngoại hối để tài trợ chi tiêu chính phủ",
   "10:33 Vĩ mô 5653: Bộ trưởng Ngân khố Australia cho biết các dự báo ngân sách mới trong tuần này sẽ phản ánh đầy đủ tác động của đợt tăng lãi suất RBA, kéo dài trong một đến hai…",
   "10:59 Vĩ mô 5654: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 30 năm giảm 6,0 điểm cơ bản xuống 3,920% sau đợt đấu thầu",
@@ -1668,6 +1668,7 @@
   "21:21 Năng lượng 6002: Chính phủ Nga cho biết đang xem xét mở rộng hạ tầng cảng để tiếp nhận thêm lượng nhiên liệu nhập khẩu",
   "21:25 Vĩ mô 6003: Tâm lý thị trường Mỹ: FOMC diều hâu hơn dự kiến, nhưng Warsh làm giảm bớt tính diều hâu",
   "21:44 Vĩ mô 6006: Theo khảo sát, một số nhà tạo lập thị trường trái phiếu chính phủ Anh (8/15 người) kỳ vọng BoE sẽ tăng lãi suất thêm 25 điểm cơ bản lên 4,25% vào ngày 17/12",
-  "21:44 Nguyên liệu công nghiệp 6007: I-EU CEPA được thông qua bằng sắc lệnh tổng thống, mặt hàng từ dầu cọ đến cà phê sẽ được miễn thuế nhập khẩu vào châu Âu"
+  "21:44 Nguyên liệu công nghiệp 6007: I-EU CEPA được thông qua bằng sắc lệnh tổng thống, mặt hàng từ dầu cọ đến cà phê sẽ được miễn thuế nhập khẩu vào châu Âu",
+  "21:45 Vĩ mô 6008: Dự báo tăng trưởng GDP Anh năm 2026 đạt 1,6% và năm 2027 đạt 1,3%, so với mức 1,5% và 1,2% trong khảo sát tháng 11"
  ]
 }
