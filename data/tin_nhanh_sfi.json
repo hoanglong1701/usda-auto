@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13330,
+  "SFI Thông tin FA": 13332,
   "SFI - Báo cáo hàng hóa": 419,
-  "SFI Thông tin Nông sản": 1828
+  "SFI Thông tin Nông sản": 1829
  },
  "hash": [
   "42fcba482763",
@@ -1476,15 +1476,15 @@
   "62b0ac17f8bd",
   "852bdb95c966",
   "b993c1ea3b2f",
-  "2c4d1441643c"
+  "2c4d1441643c",
+  "6703e9b5d407",
+  "ad67e531fd44",
+  "8c0e5bba3c11",
+  "0a1b0dd701f6",
+  "5e256dc3a6b3"
  ],
- "luot": "2026-12-11 01:00",
+ "luot": "2026-12-11 01:05",
  "bai": [
-  "12:22 Nông sản 5663: Giá đậu tương Trung Quốc, 8/12/2026 lực cầu chịu tác động từ nhập khẩu yếu",
-  "12:46 Nguyên liệu công nghiệp 5666: Giá đường toàn cầu giảm xuống mức thấp nhất 1,5 tuần do sản lượng Ấn Độ tăng",
-  "13:22 Nông sản 5667: RI đe dọa thu hồi giấy phép nhập khẩu đậu tương do thao túng giá",
-  "14:00 Nông sản 5668: Sản xuất công nghiệp tháng 10 ở Đức: Sản xuất công nghiệp (Điều chỉnh theo mùa vụ) (MoM): -2,8% | dự báo -0,1% | trước 0,7%",
-  "14:10 Nông sản 5669: Giá lúa mì xuất khẩu của Nga tăng khi nhu cầu cải thiện, rủi ro thời tiết gia tăng",
   "14:21 Nông sản 5670: Việt Nam tiếp tục giữ vị trí nhà cung cấp gạo hàng đầu cho Philippines khi nhập khẩu gạo của nước này đạt mức kỷ lục",
   "14:33 Vĩ mô 5671: Lane (ECB): Lạm phát có khả năng lan sang các nhóm hàng hóa khác",
   "14:33 Nông sản 5672: Giá lúa mì Nga, ngày 8/12/2026 thị trường xuất khẩu vững giá trước rủi ro",
@@ -1679,6 +1679,11 @@
   "23:02 Vĩ mô 6015: Theo IMF, Fed đang đúng hướng trong chu kỳ thắt chặt tiền tệ. IMF hoàn toàn ủng hộ việc Fed tập trung vào ổn định giá cả và sẵn sàng hành động để đưa lạm phát…",
   "23:52 Nguyên liệu công nghiệp 6016: Giá cà phê giảm do đồng USD mạnh lên và xuất khẩu của Brazil vẫn ở mức cao",
   "00:00 Nông sản 6017: BÁO CÁO WASDE – THÁNG 12/2026",
-  "00:00 Nguyên liệu công nghiệp 6018: THAY ĐỔI CUNG – CẦU MỸ – WASDE THÁNG 12/2026"
+  "00:00 Nguyên liệu công nghiệp 6018: THAY ĐỔI CUNG – CẦU MỸ – WASDE THÁNG 12/2026",
+  "01:01 Vĩ mô 6022: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 30 năm đấu thầu phát hành trị giá 22 tỷ USD (dự kiến) đạt 5,289%",
+  "01:01 Nông sản 6023: Theo USDA, dự báo tháng 12 hạ thấp xuất khẩu ngô của Mỹ và nâng giá bông (theo RFD-TV)",
+  "01:02 Vĩ mô 6024: Phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 30 năm ngày 10/12: lợi suất cao nhất 5,3%, giảm so với 5,441% trước đó",
+  "01:02 Kim loại 6025: Tỷ lệ phân bổ ở mức lợi suất cao trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 30 năm đạt 56,65%, so với 21,29% trước đó",
+  "01:02 Vĩ mô 6026: Tỷ lệ bid-cover trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 30 năm ngày 10/12 đạt 2,57, so với 2,36 trước đó"
  ]
 }
