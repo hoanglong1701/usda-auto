@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13369,
+  "SFI Thông tin FA": 13371,
   "SFI - Báo cáo hàng hóa": 419,
-  "SFI Thông tin Nông sản": 1835
+  "SFI Thông tin Nông sản": 1836
  },
  "hash": [
   "42fcba482763",
@@ -1510,12 +1510,12 @@
   "6335a3c0db6f",
   "79a713bb7a8a",
   "283dcc38d4c2",
-  "f8de8a9782cd"
+  "f8de8a9782cd",
+  "a4f87b904e6c",
+  "aae13398e641"
  ],
- "luot": "2026-12-11 04:05",
+ "luot": "2026-12-11 04:10",
  "bai": [
-  "00:00 Nguyên liệu công nghiệp 5709: Đồng real Brazil yếu và nguồn cung dồi dào gây áp lực lên giá cà phê",
-  "00:28 Nông sản 5710: Ngô kỳ hạn giữ vững vùng hỗ trợ 453,81 trong bối cảnh quá bán sâu và biến động thấp",
   "01:01 Vĩ mô 5711: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm phát hành mới (WI) ở mức 4,986% trước phiên đấu thầu 39 tỷ USD",
   "01:57 Nguyên liệu công nghiệp 5712: Khu vực Tây Nguyên Việt Nam tăng cường tuần tra nhằm hạn chế trộm cắp cà phê trong mùa thu hoạch",
   "02:03 Vĩ mô 5713: Bộ Tài chính New Zealand sẽ phát hành trái phiếu trị giá 700 triệu NZ$ vào tháng 1",
@@ -1713,6 +1713,8 @@
   "02:57 Năng lượng 6052: Cố vấn kinh tế hàng đầu của Venezuela dự kiến sản lượng dầu trung bình đạt 1,4 triệu thùng/ngày vào năm 2027",
   "03:41 Vĩ mô 6053: Chỉ số đô la Mỹ tăng mạnh",
   "03:54 Kim loại 6054: Giá bạc giao ngay giảm 7% trong phiên, xuống 43,68 USD/ounce",
-  "03:58 Năng lượng 6055: Theo Iran, các tàu cập cảng Israel sẽ đối mặt lệnh cấm qua eo biển Hormuz trong 2 năm"
+  "03:58 Năng lượng 6055: Theo Iran, các tàu cập cảng Israel sẽ đối mặt lệnh cấm qua eo biển Hormuz trong 2 năm",
+  "04:06 Nguyên liệu công nghiệp 6056: Theo Hiệp hội Xuất khẩu Cà phê Brazil, xuất khẩu cà phê của Brazil trong tháng 11 tăng 22,3% nhờ nhu cầu mua hàng của Mỹ phục hồi",
+  "04:07 Năng lượng 6057: Iran sẽ cấm tàu cập cảng Israel qua eo biển Hormuz trong 24 tháng từ 01/01/2027"
  ]
 }
