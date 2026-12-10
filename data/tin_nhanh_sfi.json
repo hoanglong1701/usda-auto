@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13333,
+  "SFI Thông tin FA": 13338,
   "SFI - Báo cáo hàng hóa": 419,
-  "SFI Thông tin Nông sản": 1829
+  "SFI Thông tin Nông sản": 1830
  },
  "hash": [
   "42fcba482763",
@@ -1482,14 +1482,14 @@
   "8c0e5bba3c11",
   "0a1b0dd701f6",
   "5e256dc3a6b3",
-  "67df58ebb3eb"
+  "67df58ebb3eb",
+  "5a85b3319282",
+  "99db5bce2198",
+  "ea9badc43a19",
+  "6b95947710b6"
  ],
- "luot": "2026-12-11 01:10",
+ "luot": "2026-12-11 01:15",
  "bai": [
-  "14:33 Vĩ mô 5671: Lane (ECB): Lạm phát có khả năng lan sang các nhóm hàng hóa khác",
-  "14:33 Nông sản 5672: Giá lúa mì Nga, ngày 8/12/2026 thị trường xuất khẩu vững giá trước rủi ro",
-  "14:34 Vĩ mô 5673: Lane (ECB): Lạm phát hiện nay được kiểm soát tốt, mức chênh lệch lạm phát vẫn nằm trong tầm kiểm soát",
-  "14:43 Năng lượng 5678: Tàu chở dầu trúng thủy lôi và cháy gần eo biển Hormuz",
   "14:43 Năng lượng 5679: Qatar lên án Iran tấn công tàu chở LNG Umm Slal",
   "15:26 Nông sản 5682: Tiềm năng xuất khẩu lúa mì của Bulgaria trong phần còn lại của vụ đạt hơn 3,7 triệu tấn",
   "15:27 Nông sản 5683: Giá đậu tương toàn cầu, ngày 8/12/2026 0,85 EUR/kg FOB",
@@ -1685,6 +1685,10 @@
   "01:02 Vĩ mô 6024: Phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 30 năm ngày 10/12: lợi suất cao nhất 5,3%, giảm so với 5,441% trước đó",
   "01:02 Kim loại 6025: Tỷ lệ phân bổ ở mức lợi suất cao trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 30 năm đạt 56,65%, so với 21,29% trước đó",
   "01:02 Vĩ mô 6026: Tỷ lệ bid-cover trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 30 năm ngày 10/12 đạt 2,57, so với 2,36 trước đó",
-  "01:09 Năng lượng 6027: Theo Fitch, nhu cầu dầu khí toàn cầu dự kiến phục hồi về mức trước chiến tranh vào tháng 10 và tiếp tục tăng trong năm 2027, bao gồm cả nhờ hoạt động tái tích…"
+  "01:09 Năng lượng 6027: Theo Fitch, nhu cầu dầu khí toàn cầu dự kiến phục hồi về mức trước chiến tranh vào tháng 10 và tiếp tục tăng trong năm 2027, bao gồm cả nhờ hoạt động tái tích…",
+  "01:11 Năng lượng 6028: Fitch dự báo giá dầu Brent trung bình đạt 90 USD/thùng trong năm 2026, tăng từ mức 87 USD trước đó, và 80 USD/thùng trong năm 2027, tăng từ mức 70 USD",
+  "01:11 Năng lượng 6029: Fitch nâng dự báo giá dầu Brent năm 2027 lên 90 USD/thùng từ mức 85 USD/thùng trước đó",
+  "01:12 Năng lượng 6030: Fitch nâng dự báo giá khí tự nhiên châu Âu cho giai đoạn 2026-27",
+  "01:13 Nông sản 6031: Giá ngô giảm xuống mức thấp nhất trong 2 tuần sau khi USDA cắt giảm dự báo xuất khẩu"
  ]
 }
