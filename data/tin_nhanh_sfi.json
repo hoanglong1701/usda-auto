@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13310,
+  "SFI Thông tin FA": 13311,
   "SFI - Báo cáo hàng hóa": 409,
   "SFI Thông tin Nông sản": 1826
  },
@@ -1468,11 +1468,11 @@
   "33f7846690dd",
   "a16f6fe4e5e8",
   "1a957a490e74",
-  "abd92bd29d48"
+  "abd92bd29d48",
+  "291eda63ffc8"
  ],
- "luot": "2026-12-10 22:10",
+ "luot": "2026-12-10 22:15",
  "bai": [
-  "10:59 Vĩ mô 5654: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 30 năm giảm 6,0 điểm cơ bản xuống 3,920% sau đợt đấu thầu",
   "11:20 Nông sản 5655: Theo Bộ Công Thương Trung Quốc, nước này đặt mục tiêu tự cung tự cấp sản phẩm sữa đạt trên 70% vào năm 2030",
   "11:20 Nông sản 5656: Theo Bộ Công Thương Trung Quốc, để hạn chế tăng trưởng thiếu kiểm soát của năng lực chế biến sữa, các doanh nghiệp sẽ được hướng dẫn đầu tư thận trọng",
   "11:22 Vĩ mô 5657: Bùng nổ trung tâm dữ liệu AI làm sâu sắc thêm tình trạng thiếu chip, đẩy chi phí của các hãng ô tô tăng",
@@ -1671,6 +1671,7 @@
   "21:44 Nguyên liệu công nghiệp 6007: I-EU CEPA được thông qua bằng sắc lệnh tổng thống, mặt hàng từ dầu cọ đến cà phê sẽ được miễn thuế nhập khẩu vào châu Âu",
   "21:45 Vĩ mô 6008: Dự báo tăng trưởng GDP Anh năm 2026 đạt 1,6% và năm 2027 đạt 1,3%, so với mức 1,5% và 1,2% trong khảo sát tháng 11",
   "22:02 Nông sản 6009: Tốc độ xuất khẩu ngô của Mỹ tụt xa so với mục tiêu USDA (nguồn: RFD-TV)",
-  "22:09 Vĩ mô 6010: Wang Yi (Bộ trưởng Ngoại giao Trung Quốc): Trung Quốc sẵn sàng tăng nhập khẩu từ Pháp"
+  "22:09 Vĩ mô 6010: Wang Yi (Bộ trưởng Ngoại giao Trung Quốc): Trung Quốc sẵn sàng tăng nhập khẩu từ Pháp",
+  "22:12 Vĩ mô 6011: HSBC dự báo Fed sẽ tăng lãi suất 25 điểm cơ bản vào tháng 3/2027, trái với dự báo trước đó là giữ nguyên"
  ]
 }
