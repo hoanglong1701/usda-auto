@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13284,
+  "SFI Thông tin FA": 13286,
   "SFI - Báo cáo hàng hóa": 403,
-  "SFI Thông tin Nông sản": 1820
+  "SFI Thông tin Nông sản": 1821
  },
  "hash": [
   "42fcba482763",
@@ -1445,13 +1445,13 @@
   "c3e5d394aa98",
   "4dacb9612528",
   "2488f9faa353",
-  "3b3b314046b6"
+  "3b3b314046b6",
+  "2a5e9a534f3c",
+  "84854ec036fd",
+  "37aec23ba285"
  ],
- "luot": "2026-12-10 18:55",
+ "luot": "2026-12-10 19:00",
  "bai": [
-  "09:33 Năng lượng 5631: Theo hải quan Trung Quốc, lượng giao hàng sản phẩm dầu tháng 11 đạt 5,76 triệu tấn, so với 5,18 triệu tấn của tháng 10",
-  "09:33 Kim loại 5632: Theo hải quan Trung Quốc, nhập khẩu đồng thô và sản phẩm đồng tích lũy 11 tháng đầu năm đạt 4.714.000 tấn, so với 4.883.000 tấn cùng kỳ năm trước",
-  "09:33 Năng lượng 5633: Theo hải quan Trung Quốc, nhập khẩu khí tự nhiên tích lũy 11 tháng đầu năm đạt 109,91 triệu tấn, so với 113,25 triệu tấn cùng kỳ năm trước",
   "09:33 Kim loại 5634: Theo hải quan Trung Quốc, nhập khẩu tinh quặng đồng tích lũy 11 tháng đầu năm đạt tổng cộng 26,39 triệu tấn, giảm từ 27,62 triệu tấn cùng kỳ năm trước",
   "09:33 Năng lượng 5635: Theo hải quan Trung Quốc, nhập khẩu khí tự nhiên tháng 11 đạt 10,98 triệu tấn, so với 10,01 triệu tấn của tháng 10",
   "09:34 Vĩ mô 5636: Thặng dư thương mại tháng 11 của Trung Quốc đạt 117,54 tỷ USD, thấp hơn mức dự kiến 121,9 tỷ USD, so với 105,28 tỷ USD của tháng trước",
@@ -1648,6 +1648,9 @@
   "16:33 Năng lượng 5970: Nhật Bản đẩy mạnh quan hệ dầu mỏ với Trung Đông bất chấp rủi ro chiến sự với Iran",
   "17:43 Năng lượng 5971: Putin: Tình trạng thiếu nhiên liệu sẽ không trở nên nghiêm trọng",
   "18:23 Năng lượng 5978: Putin: Nga có thể đưa một nhà máy LNG đến Alaska",
-  "18:50 Nguyên liệu công nghiệp 5982: Giá CPO sẽ dao động trong khoảng từ 4,350 RM đến 4,750 RM/tấn vào năm 2027, MARC Ratings cho biết"
+  "18:50 Nguyên liệu công nghiệp 5982: Giá CPO sẽ dao động trong khoảng từ 4,350 RM đến 4,750 RM/tấn vào năm 2027, MARC Ratings cho biết",
+  "18:55 Nông sản 5985: Putin tìm cách khôi phục xuất khẩu ngũ cốc bị hạn chế bởi các cuộc tấn công ở Biển Đen",
+  "19:00 Năng lượng 5986: Theo khảo sát, sản lượng dầu của OPEC trong tháng 11 giảm 70.000 thùng/ngày xuống còn 23,05 triệu thùng/ngày so với tháng 10",
+  "19:00 Năng lượng 5987: Theo khảo sát, sản lượng dầu của OPEC hiện tương đương khoảng 90% mức của tháng 2, trước khi cuộc chiến với Iran làm gián đoạn xuất khẩu tại Trung Đông"
  ]
 }
