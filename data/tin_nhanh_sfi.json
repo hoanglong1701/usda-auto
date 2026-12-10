@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13345,
+  "SFI Thông tin FA": 13346,
   "SFI - Báo cáo hàng hóa": 419,
   "SFI Thông tin Nông sản": 1832
  },
@@ -1494,11 +1494,11 @@
   "d8dc25c87847",
   "9dc1fbf2781b",
   "fbc698e53839",
-  "32fcb36f9be5"
+  "32fcb36f9be5",
+  "2abe814e6880"
  ],
- "luot": "2026-12-11 01:40",
+ "luot": "2026-12-11 01:45",
  "bai": [
-  "19:55 Nông sản 5690: Vụ hướng dương lớn hơn và hàm lượng dầu cao hơn giúp tăng tiềm năng cho ngành dầu thực vật của Bulgaria",
   "20:03 Nguyên liệu công nghiệp 5691: MPOB không thấy bằng chứng dán nhãn sai dầu cọ trong lô hàng xuất khẩu gây tranh cãi",
   "20:15 Vĩ mô 5692: ADP thay đổi việc làm hàng tuần tháng 11 ở Mỹ: 9K | Dự báo: - ; Kỳ trước: 21K",
   "20:17 Vĩ mô 5693: Thay đổi việc làm hàng tuần của ADP ở Mỹ: 9K | Dự báo: - ; Kỳ trước: 21K",
@@ -1697,6 +1697,7 @@
   "01:34 Kim loại 6036: Tại Sở Giao dịch Vàng Thượng Hải (Trung Quốc), hợp đồng vàng T+D giảm 1,29% xuống 800,21 nhân dân tệ/gram trong phiên tối thứ Năm, trong khi hợp đồng bạc T+D…",
   "01:34 Kim loại 6037: Phiên đêm: các hợp đồng tương lai giao dịch sôi động nhất khi đóng cửa",
   "01:37 Nông sản 6038: Theo WASDE, xuất khẩu ngô của Mỹ ảm đạm, trong khi đậu tương tăng trưởng mạnh",
-  "01:38 Kim loại 6039: Citigroup dự báo giá nhôm sẽ đạt 2.800 USD/tấn trong 0–3 tháng tới và 2.500 USD/tấn trong 6–12 tháng tới"
+  "01:38 Kim loại 6039: Citigroup dự báo giá nhôm sẽ đạt 2.800 USD/tấn trong 0–3 tháng tới và 2.500 USD/tấn trong 6–12 tháng tới",
+  "01:42 Kim loại 6040: Citigroup vẫn duy trì quan điểm bi quan về nhôm, do chưa có dấu hiệu nhu cầu cải thiện bền vững"
  ]
 }
