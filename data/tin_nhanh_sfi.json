@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13260,
+  "SFI Thông tin FA": 13261,
   "SFI - Báo cáo hàng hóa": 403,
-  "SFI Thông tin Nông sản": 1806
+  "SFI Thông tin Nông sản": 1807
  },
  "hash": [
   "42fcba482763",
@@ -1417,11 +1417,11 @@
   "9edf0a18895e",
   "978907b9b37f",
   "58f4e0887c2d",
-  "8760b1fd82dd"
+  "8760b1fd82dd",
+  "93c898ac9463"
  ],
- "luot": "2026-12-10 09:05",
+ "luot": "2026-12-10 09:10",
  "bai": [
-  "03:58 Nông sản 5602: Từ xuất khẩu đậu tương đến giao dịch bò thịt: Các yếu tố thị trường cần theo dõi trong tuần này - RFD-TV",
   "06:32 Nguyên liệu công nghiệp 5603: Du khách nước ngoài trải nghiệm hái cà phê tại trang trại ở Lâm Đồng",
   "06:50 Vĩ mô 5604: Số liệu kinh tế quý 3 ở Nhật Bản: GDP thực (YoY) (bản cuối): -0,8% | dự báo 0,0% | trước -0,1%",
   "06:51 Vĩ mô 5605: Tăng trưởng GDP quý 3 ở Nhật Bản: GDP thực (YoY) (sửa đổi): 2,5% | dự báo 2,4% | trước 2,4%",
@@ -1620,6 +1620,7 @@
   "06:19 Nguyên liệu công nghiệp 5882: Giá bông tăng lên mức cao nhất trong 3 tháng vào thứ Tư",
   "06:51 Vĩ mô 5883: Chỉ số giá hàng hóa doanh nghiệp nội địa Nhật Bản tháng 11 tăng 7,7% so với cùng kỳ năm trước theo BoJ (Dự báo: 7,2%)",
   "06:51 Vĩ mô 5884: Chỉ số giá hàng hóa doanh nghiệp nội địa Nhật Bản tháng 11 tăng 0,6% so với tháng trước theo BoJ (Dự báo: +0,4%)",
-  "07:27 Vĩ mô 5885: PBOC dự báo sẽ cố định tỷ giá trung tâm nhân dân tệ ở mức 6,6665 CNY/USD: ước tính"
+  "07:27 Vĩ mô 5885: PBOC dự báo sẽ cố định tỷ giá trung tâm nhân dân tệ ở mức 6,6665 CNY/USD: ước tính",
+  "09:09 Nông sản 5886: Giá lúa mì tăng sau đợt bán tháo khiến giá chạm mức thấp nhất trong 9 tháng"
  ]
 }
