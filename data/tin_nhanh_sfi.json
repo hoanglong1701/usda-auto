@@ -5,8 +5,8 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13320,
-  "SFI - Báo cáo hàng hóa": 409,
+  "SFI Thông tin FA": 13330,
+  "SFI - Báo cáo hàng hóa": 419,
   "SFI Thông tin Nông sản": 1828
  },
  "hash": [
@@ -1474,12 +1474,12 @@
   "69a40a68c9be",
   "53ec2bd89029",
   "62b0ac17f8bd",
-  "852bdb95c966"
+  "852bdb95c966",
+  "b993c1ea3b2f",
+  "2c4d1441643c"
  ],
- "luot": "2026-12-10 23:55",
+ "luot": "2026-12-11 00:00",
  "bai": [
-  "11:53 Năng lượng 5660: Bullock (Thống đốc RBA): Các sự kiện ngoài nước ảnh hưởng đến giá dầu là mối quan ngại",
-  "12:02 Vĩ mô 5661: Lạm phát hiện nay không chịu tác động chủ yếu từ biên lợi nhuận hay tiền lương",
   "12:22 Nông sản 5663: Giá đậu tương Trung Quốc, 8/12/2026 lực cầu chịu tác động từ nhập khẩu yếu",
   "12:46 Nguyên liệu công nghiệp 5666: Giá đường toàn cầu giảm xuống mức thấp nhất 1,5 tuần do sản lượng Ấn Độ tăng",
   "13:22 Nông sản 5667: RI đe dọa thu hồi giấy phép nhập khẩu đậu tương do thao túng giá",
@@ -1677,6 +1677,8 @@
   "22:33 Năng lượng 6013: Hassett (Cố vấn cấp cao Nhà Trắng): Chi phí năng lượng đã qua đỉnh và hiện đang giảm",
   "22:56 Nông sản 6014: Argus dự báo vụ lúa mì 2027 của Ukraine có thể là vụ nhỏ nhất kể từ khi Nga tiến hành cuộc xâm lược toàn diện",
   "23:02 Vĩ mô 6015: Theo IMF, Fed đang đúng hướng trong chu kỳ thắt chặt tiền tệ. IMF hoàn toàn ủng hộ việc Fed tập trung vào ổn định giá cả và sẵn sàng hành động để đưa lạm phát…",
-  "23:52 Nguyên liệu công nghiệp 6016: Giá cà phê giảm do đồng USD mạnh lên và xuất khẩu của Brazil vẫn ở mức cao"
+  "23:52 Nguyên liệu công nghiệp 6016: Giá cà phê giảm do đồng USD mạnh lên và xuất khẩu của Brazil vẫn ở mức cao",
+  "00:00 Nông sản 6017: BÁO CÁO WASDE – THÁNG 12/2026",
+  "00:00 Nguyên liệu công nghiệp 6018: THAY ĐỔI CUNG – CẦU MỸ – WASDE THÁNG 12/2026"
  ]
 }
