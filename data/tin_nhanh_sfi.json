@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13363,
+  "SFI Thông tin FA": 13365,
   "SFI - Báo cáo hàng hóa": 419,
   "SFI Thông tin Nông sản": 1835
  },
@@ -1507,11 +1507,11 @@
   "79d68d836078",
   "2c084bfc55a5",
   "6df5961d676c",
-  "6335a3c0db6f"
+  "6335a3c0db6f",
+  "79a713bb7a8a"
  ],
- "luot": "2026-12-11 03:40",
+ "luot": "2026-12-11 03:45",
  "bai": [
-  "22:15 Nông sản 5706: Theo EU, xuất khẩu lúa mì mềm vụ 2026/27 của khối đạt 12,34 triệu tấn tính đến ngày 6/12",
   "22:45 Nông sản 5707: Xuất khẩu lúa mì mềm của EU niên vụ 2026 đến 2027 tăng 6% tính đến ngày 6/12 -",
   "23:07 Năng lượng 5708: Tàu chở dầu bốc cháy sau khi trúng mìn khi đi trên tuyến đường không được phép ở phía đông eo biển Hormuz",
   "00:00 Nguyên liệu công nghiệp 5709: Đồng real Brazil yếu và nguồn cung dồi dào gây áp lực lên giá cà phê",
@@ -1710,6 +1710,7 @@
   "02:33 Nguyên liệu công nghiệp 6049: Giá cà phê Arabica được hỗ trợ bởi kỳ vọng về lệnh mua cân bằng lại chỉ số",
   "02:36 Nguyên liệu công nghiệp 6050: Theo ICO, xuất khẩu cà phê xanh toàn cầu trong niên vụ 2025/26 đạt mức kỷ lục",
   "02:41 Kim loại 6051: Giá vàng giao ngay xuống dưới 3.700 USD/ounce",
-  "02:57 Năng lượng 6052: Cố vấn kinh tế hàng đầu của Venezuela dự kiến sản lượng dầu trung bình đạt 1,4 triệu thùng/ngày vào năm 2027"
+  "02:57 Năng lượng 6052: Cố vấn kinh tế hàng đầu của Venezuela dự kiến sản lượng dầu trung bình đạt 1,4 triệu thùng/ngày vào năm 2027",
+  "03:41 Vĩ mô 6053: Chỉ số đô la Mỹ tăng mạnh"
  ]
 }
