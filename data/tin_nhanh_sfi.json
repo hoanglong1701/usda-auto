@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13339,
+  "SFI Thông tin FA": 13341,
   "SFI - Báo cáo hàng hóa": 419,
   "SFI Thông tin Nông sản": 1830
  },
@@ -1486,13 +1486,13 @@
   "5a85b3319282",
   "99db5bce2198",
   "ea9badc43a19",
-  "6b95947710b6"
+  "6b95947710b6",
+  "69caf9d021b7",
+  "d99216d21abf",
+  "55187d89878f"
  ],
- "luot": "2026-12-11 01:25",
+ "luot": "2026-12-11 01:30",
  "bai": [
-  "14:43 Năng lượng 5679: Qatar lên án Iran tấn công tàu chở LNG Umm Slal",
-  "15:26 Nông sản 5682: Tiềm năng xuất khẩu lúa mì của Bulgaria trong phần còn lại của vụ đạt hơn 3,7 triệu tấn",
-  "15:27 Nông sản 5683: Giá đậu tương toàn cầu, ngày 8/12/2026 0,85 EUR/kg FOB",
   "15:27 Nông sản 5684: Giá lúa mì EU FOB, ngày 8/12/2026 0,26 EUR/kg",
   "15:27 Nông sản 5685: Giá gạo Ấn Độ, ngày 8/12/2026 0,87 EUR/kg FOB",
   "16:03 Nguyên liệu công nghiệp 5686: Giá bông ICE lên mức cao nhất 3 tháng do lo ngại về vụ mùa Ấn Độ và lực mua từ quỹ đầu cơ",
@@ -1689,6 +1689,9 @@
   "01:11 Năng lượng 6028: Fitch dự báo giá dầu Brent trung bình đạt 90 USD/thùng trong năm 2026, tăng từ mức 87 USD trước đó, và 80 USD/thùng trong năm 2027, tăng từ mức 70 USD",
   "01:11 Năng lượng 6029: Fitch nâng dự báo giá dầu Brent năm 2027 lên 90 USD/thùng từ mức 85 USD/thùng trước đó",
   "01:12 Năng lượng 6030: Fitch nâng dự báo giá khí tự nhiên châu Âu cho giai đoạn 2026-27",
-  "01:13 Nông sản 6031: Giá ngô giảm xuống mức thấp nhất trong 2 tuần sau khi USDA cắt giảm dự báo xuất khẩu"
+  "01:13 Nông sản 6031: Giá ngô giảm xuống mức thấp nhất trong 2 tuần sau khi USDA cắt giảm dự báo xuất khẩu",
+  "01:26 Kim loại 6032: Theo Ngân hàng Trung ương Chile, sản lượng đồng của Codelco trong tháng 10 giảm 5,1% so với cùng kỳ năm trước, xuống còn 105.300 tấn",
+  "01:26 Kim loại 6033: Theo Ủy ban Đồng Chile, sản lượng đồng của Escondida trong tháng 10 giảm 16,4% so với cùng kỳ năm trước, xuống còn 100.800 tấn",
+  "01:26 Kim loại 6034: Theo Ủy ban Đồng Chile, sản lượng đồng của mỏ Collahuasi trong tháng 10 tăng 3,4% so với cùng kỳ năm trước, đạt 36.200 tấn"
  ]
 }
