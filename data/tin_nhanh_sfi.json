@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13283,
+  "SFI Thông tin FA": 13284,
   "SFI - Báo cáo hàng hóa": 403,
-  "SFI Thông tin Nông sản": 1819
+  "SFI Thông tin Nông sản": 1820
  },
  "hash": [
   "42fcba482763",
@@ -1444,11 +1444,11 @@
   "86451036c869",
   "c3e5d394aa98",
   "4dacb9612528",
-  "2488f9faa353"
+  "2488f9faa353",
+  "3b3b314046b6"
  ],
- "luot": "2026-12-10 18:45",
+ "luot": "2026-12-10 18:50",
  "bai": [
-  "09:33 Kim loại 5630: Theo hải quan Trung Quốc, xuất khẩu nhôm thô và sản phẩm nhôm tháng 11 đạt 609.000 tấn, so với 594.000 tấn của tháng 10",
   "09:33 Năng lượng 5631: Theo hải quan Trung Quốc, lượng giao hàng sản phẩm dầu tháng 11 đạt 5,76 triệu tấn, so với 5,18 triệu tấn của tháng 10",
   "09:33 Kim loại 5632: Theo hải quan Trung Quốc, nhập khẩu đồng thô và sản phẩm đồng tích lũy 11 tháng đầu năm đạt 4.714.000 tấn, so với 4.883.000 tấn cùng kỳ năm trước",
   "09:33 Năng lượng 5633: Theo hải quan Trung Quốc, nhập khẩu khí tự nhiên tích lũy 11 tháng đầu năm đạt 109,91 triệu tấn, so với 113,25 triệu tấn cùng kỳ năm trước",
@@ -1647,6 +1647,7 @@
   "16:04 Vĩ mô 5966: UBS dự báo Fed sẽ tăng thêm 25 điểm cơ bản vào tháng 3/2027, thay vì một lần tăng vào tháng 1 như dự báo trước đó",
   "16:33 Năng lượng 5970: Nhật Bản đẩy mạnh quan hệ dầu mỏ với Trung Đông bất chấp rủi ro chiến sự với Iran",
   "17:43 Năng lượng 5971: Putin: Tình trạng thiếu nhiên liệu sẽ không trở nên nghiêm trọng",
-  "18:23 Năng lượng 5978: Putin: Nga có thể đưa một nhà máy LNG đến Alaska"
+  "18:23 Năng lượng 5978: Putin: Nga có thể đưa một nhà máy LNG đến Alaska",
+  "18:50 Nguyên liệu công nghiệp 5982: Giá CPO sẽ dao động trong khoảng từ 4,350 RM đến 4,750 RM/tấn vào năm 2027, MARC Ratings cho biết"
  ]
 }
