@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13319,
+  "SFI Thông tin FA": 13320,
   "SFI - Báo cáo hàng hóa": 409,
-  "SFI Thông tin Nông sản": 1827
+  "SFI Thông tin Nông sản": 1828
  },
  "hash": [
   "42fcba482763",
@@ -1473,11 +1473,11 @@
   "25cebc9f603d",
   "69a40a68c9be",
   "53ec2bd89029",
-  "62b0ac17f8bd"
+  "62b0ac17f8bd",
+  "852bdb95c966"
  ],
- "luot": "2026-12-10 23:50",
+ "luot": "2026-12-10 23:55",
  "bai": [
-  "11:45 Vĩ mô 5659: Theo BNP Paribas, BOJ gần như chắc chắn tăng lãi suất tuần tới bất chấp GDP được điều chỉnh giảm",
   "11:53 Năng lượng 5660: Bullock (Thống đốc RBA): Các sự kiện ngoài nước ảnh hưởng đến giá dầu là mối quan ngại",
   "12:02 Vĩ mô 5661: Lạm phát hiện nay không chịu tác động chủ yếu từ biên lợi nhuận hay tiền lương",
   "12:22 Nông sản 5663: Giá đậu tương Trung Quốc, 8/12/2026 lực cầu chịu tác động từ nhập khẩu yếu",
@@ -1676,6 +1676,7 @@
   "22:18 Vĩ mô 6012: Hassett (Cố vấn cấp cao Nhà Trắng): Đạo luật Jones và việc cho phép thịt bò Brazil nhập khẩu đã ảnh hưởng đến CPI",
   "22:33 Năng lượng 6013: Hassett (Cố vấn cấp cao Nhà Trắng): Chi phí năng lượng đã qua đỉnh và hiện đang giảm",
   "22:56 Nông sản 6014: Argus dự báo vụ lúa mì 2027 của Ukraine có thể là vụ nhỏ nhất kể từ khi Nga tiến hành cuộc xâm lược toàn diện",
-  "23:02 Vĩ mô 6015: Theo IMF, Fed đang đúng hướng trong chu kỳ thắt chặt tiền tệ. IMF hoàn toàn ủng hộ việc Fed tập trung vào ổn định giá cả và sẵn sàng hành động để đưa lạm phát…"
+  "23:02 Vĩ mô 6015: Theo IMF, Fed đang đúng hướng trong chu kỳ thắt chặt tiền tệ. IMF hoàn toàn ủng hộ việc Fed tập trung vào ổn định giá cả và sẵn sàng hành động để đưa lạm phát…",
+  "23:52 Nguyên liệu công nghiệp 6016: Giá cà phê giảm do đồng USD mạnh lên và xuất khẩu của Brazil vẫn ở mức cao"
  ]
 }
