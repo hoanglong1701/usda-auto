@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13275,
+  "SFI Thông tin FA": 13276,
   "SFI - Báo cáo hàng hóa": 403,
-  "SFI Thông tin Nông sản": 1817
+  "SFI Thông tin Nông sản": 1818
  },
  "hash": [
   "42fcba482763",
@@ -1437,11 +1437,11 @@
   "4c8a0f26e2fc",
   "19d2c751e468",
   "736b76407467",
-  "04c46ca76727"
+  "04c46ca76727",
+  "19581f6a47e7"
  ],
- "luot": "2026-12-10 15:50",
+ "luot": "2026-12-10 15:55",
  "bai": [
-  "09:32 Vĩ mô 5623: Thương mại tháng 11 ở Trung Quốc: Cán cân thương mại (CNY): 791,03B | trước 712,78B",
   "09:32 Vĩ mô 5624: Xuất khẩu IC và máy in 3D của Trung Quốc tăng gấp đôi trong 11 tháng đầu năm; pin lithium tăng 39,4%, robot công nghiệp tăng 17,5%",
   "09:32 Vĩ mô 5625: Theo Hải quan Trung Quốc, thương mại Trung–Mỹ đạt 4 nghìn tỷ nhân dân tệ trong 11 tháng đầu năm, tăng 8,6%",
   "09:33 Năng lượng 5626: Theo hải quan Trung Quốc, xuất khẩu sản phẩm dầu tích lũy 11 tháng đầu năm đạt 52,35 triệu tấn, so với 52,65 triệu tấn cùng kỳ năm trước",
@@ -1640,6 +1640,7 @@
   "14:26 Nguyên liệu công nghiệp 5959: Theo hiệp hội ngành, xuất khẩu cà phê của Brazil tăng 24% trong tháng 11 nhờ nhu cầu từ Mỹ",
   "14:44 Nông sản 5960: Giá đậu tương giảm tại Ấn Độ và Biển Đen, 10/12/2026",
   "15:14 Nông sản 5961: Giá lúa mì giảm tại Biển Đen, 10/12/2026 0,152 EUR/kg CPT",
-  "15:14 Nông sản 5962: Giá gạo nhích lên trên CBOT, FOB Ấn Độ đi ngang, 10/12/2026"
+  "15:14 Nông sản 5962: Giá gạo nhích lên trên CBOT, FOB Ấn Độ đi ngang, 10/12/2026",
+  "15:50 Nguyên liệu công nghiệp 5963: Giá dầu cọ Malaysia giảm, ngày 10/12/2026"
  ]
 }
