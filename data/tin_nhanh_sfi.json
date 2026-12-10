@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13381,
+  "SFI Thông tin FA": 13383,
   "SFI - Báo cáo hàng hóa": 420,
-  "SFI Thông tin Nông sản": 1836
+  "SFI Thông tin Nông sản": 1837
  },
  "hash": [
   "42fcba482763",
@@ -1516,11 +1516,11 @@
   "c17e8df4a75a",
   "d7f406011e21",
   "8d09c671a7b2",
-  "584bc7edd040"
+  "584bc7edd040",
+  "088022d3e8e0"
  ],
- "luot": "2026-12-11 06:20",
+ "luot": "2026-12-11 06:25",
  "bai": [
-  "03:03 Năng lượng 5715: Mỹ mời các nhà giao dịch dầu thảo luận về việc thúc đẩy dòng năng lượng từ Trung Đông",
   "04:30 Nông sản 5716: Xuất khẩu ngũ cốc của Nga đạt khoảng 60 triệu tấn trong 11 tháng",
   "04:39 Năng lượng 5717: Số liệu API tuần kết thúc 04/12 ở Mỹ: API nhập khẩu dầu thô: 1,199M | trước -0,842M",
   "08:30 Vĩ mô 5718: Số liệu kinh tế tháng 11 ở Trung Quốc: Chỉ số giá sản xuất (PPI) (YoY): 5,3% | dự báo 5,2% | trước 5,7%",
@@ -1719,6 +1719,7 @@
   "04:44 Vĩ mô 6058: Mỹ tăng mạnh yêu cầu mức lương tối thiểu đối với lao động nước ngoài",
   "04:53 Vĩ mô 6059: Khảo sát: Kỳ vọng lãi suất cuối chu kỳ của Nhật Bản tăng lên 2%",
   "05:10 Năng lượng 6060: Wright (Bộ trưởng Năng lượng Mỹ): Giá xăng đã giảm 68 xu/gallon kể từ tháng 11, giá khí tự nhiên giảm 1,7% và giá dầu nhiên liệu giảm 12%",
-  "05:20 Nông sản 6061: BCR – ƯỚC TÍNH SẢN LƯỢNG ARGENTINA – 10/12/2026"
+  "05:20 Nông sản 6061: BCR – ƯỚC TÍNH SẢN LƯỢNG ARGENTINA – 10/12/2026",
+  "06:24 Nguyên liệu công nghiệp 6062: Giá bông giảm trở lại sau báo cáo USDA mang tính tích cực"
  ]
 }
