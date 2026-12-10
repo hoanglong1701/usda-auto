@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13280,
+  "SFI Thông tin FA": 13281,
   "SFI - Báo cáo hàng hóa": 403,
   "SFI Thông tin Nông sản": 1819
  },
@@ -1442,11 +1442,11 @@
   "0f75ee1e815d",
   "df08d5d442bc",
   "86451036c869",
-  "c3e5d394aa98"
+  "c3e5d394aa98",
+  "4dacb9612528"
  ],
- "luot": "2026-12-10 17:40",
+ "luot": "2026-12-10 17:45",
  "bai": [
-  "09:33 Kim loại 5628: Theo hải quan Trung Quốc, nhập khẩu đồng thô và sản phẩm đồng tháng 11 đạt 503.000 tấn, tăng từ 453.000 tấn của tháng 10",
   "09:33 Kim loại 5629: Theo hải quan Trung Quốc, nhập khẩu tinh quặng đồng tháng 11 đạt 2,25 triệu tấn, so với 2,17 triệu tấn của tháng 10",
   "09:33 Kim loại 5630: Theo hải quan Trung Quốc, xuất khẩu nhôm thô và sản phẩm nhôm tháng 11 đạt 609.000 tấn, so với 594.000 tấn của tháng 10",
   "09:33 Năng lượng 5631: Theo hải quan Trung Quốc, lượng giao hàng sản phẩm dầu tháng 11 đạt 5,76 triệu tấn, so với 5,18 triệu tấn của tháng 10",
@@ -1645,6 +1645,7 @@
   "15:55 Nông sản 5964: Giá lúa mì giảm nhẹ tại Mỹ và EU, 10/12/2026",
   "15:55 Nông sản 5965: Giá lúa mì ổn định tại các thị trường xuất khẩu EU, 10/12/2026 0,14 EUR/kg FCA",
   "16:04 Vĩ mô 5966: UBS dự báo Fed sẽ tăng thêm 25 điểm cơ bản vào tháng 3/2027, thay vì một lần tăng vào tháng 1 như dự báo trước đó",
-  "16:33 Năng lượng 5970: Nhật Bản đẩy mạnh quan hệ dầu mỏ với Trung Đông bất chấp rủi ro chiến sự với Iran"
+  "16:33 Năng lượng 5970: Nhật Bản đẩy mạnh quan hệ dầu mỏ với Trung Đông bất chấp rủi ro chiến sự với Iran",
+  "17:43 Năng lượng 5971: Putin: Tình trạng thiếu nhiên liệu sẽ không trở nên nghiêm trọng"
  ]
 }
