@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13262,
+  "SFI Thông tin FA": 13263,
   "SFI - Báo cáo hàng hóa": 403,
   "SFI Thông tin Nông sản": 1808
  },
@@ -1419,11 +1419,11 @@
   "58f4e0887c2d",
   "8760b1fd82dd",
   "93c898ac9463",
-  "2d7b75864155"
+  "2d7b75864155",
+  "027a565e2435"
  ],
- "luot": "2026-12-10 09:40",
+ "luot": "2026-12-10 09:45",
  "bai": [
-  "06:50 Vĩ mô 5604: Số liệu kinh tế quý 3 ở Nhật Bản: GDP thực (YoY) (bản cuối): -0,8% | dự báo 0,0% | trước -0,1%",
   "06:51 Vĩ mô 5605: Tăng trưởng GDP quý 3 ở Nhật Bản: GDP thực (YoY) (sửa đổi): 2,5% | dự báo 2,4% | trước 2,4%",
   "06:51 Vĩ mô 5606: Dư nợ cho vay ngân hàng tại Nhật Bản tháng 11 tăng 5,1% so với cùng kỳ năm trước, theo BOJ",
   "07:19 Nông sản 5608: Lúa mạch đạt kỷ lục được hỗ trợ bởi việc hạ hạng lúa mì",
@@ -1622,6 +1622,7 @@
   "06:51 Vĩ mô 5884: Chỉ số giá hàng hóa doanh nghiệp nội địa Nhật Bản tháng 11 tăng 0,6% so với tháng trước theo BoJ (Dự báo: +0,4%)",
   "07:27 Vĩ mô 5885: PBOC dự báo sẽ cố định tỷ giá trung tâm nhân dân tệ ở mức 6,6665 CNY/USD: ước tính",
   "09:09 Nông sản 5886: Giá lúa mì tăng sau đợt bán tháo khiến giá chạm mức thấp nhất trong 9 tháng",
-  "09:39 Nông sản 5887: Đậu tương, ngô ghi nhận lực mua quỹ đầu cơ nhờ nhu cầu; bò hơi giảm, lợn hơi tăng"
+  "09:39 Nông sản 5887: Đậu tương, ngô ghi nhận lực mua quỹ đầu cơ nhờ nhu cầu; bò hơi giảm, lợn hơi tăng",
+  "09:41 Kim loại 5888: Vàng giảm từ mức cao nhất 3 tuần khi thị trường đánh giá quyết định của Fed"
  ]
 }
