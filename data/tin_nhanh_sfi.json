@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13341,
+  "SFI Thông tin FA": 13343,
   "SFI - Báo cáo hàng hóa": 419,
-  "SFI Thông tin Nông sản": 1830
+  "SFI Thông tin Nông sản": 1831
  },
  "hash": [
   "42fcba482763",
@@ -1489,13 +1489,13 @@
   "6b95947710b6",
   "69caf9d021b7",
   "d99216d21abf",
-  "55187d89878f"
+  "55187d89878f",
+  "7d1e5da2d54a",
+  "d8dc25c87847",
+  "9dc1fbf2781b"
  ],
- "luot": "2026-12-11 01:30",
+ "luot": "2026-12-11 01:35",
  "bai": [
-  "15:27 Nông sản 5684: Giá lúa mì EU FOB, ngày 8/12/2026 0,26 EUR/kg",
-  "15:27 Nông sản 5685: Giá gạo Ấn Độ, ngày 8/12/2026 0,87 EUR/kg FOB",
-  "16:03 Nguyên liệu công nghiệp 5686: Giá bông ICE lên mức cao nhất 3 tháng do lo ngại về vụ mùa Ấn Độ và lực mua từ quỹ đầu cơ",
   "16:29 Năng lượng 5687: Theo các nguồn tin, xuất khẩu xăng của Trung Quốc trong tháng 12 có khả năng phục hồi, trong khi xuất khẩu diesel giữ ổn định",
   "18:11 Năng lượng 5688: Xuất khẩu dầu biển của Nga dự kiến tăng khi các cuộc tấn công bằng UAV làm giảm hoạt động lọc dầu trong nước",
   "19:55 Nông sản 5690: Vụ hướng dương lớn hơn và hàm lượng dầu cao hơn giúp tăng tiềm năng cho ngành dầu thực vật của Bulgaria",
@@ -1692,6 +1692,9 @@
   "01:13 Nông sản 6031: Giá ngô giảm xuống mức thấp nhất trong 2 tuần sau khi USDA cắt giảm dự báo xuất khẩu",
   "01:26 Kim loại 6032: Theo Ngân hàng Trung ương Chile, sản lượng đồng của Codelco trong tháng 10 giảm 5,1% so với cùng kỳ năm trước, xuống còn 105.300 tấn",
   "01:26 Kim loại 6033: Theo Ủy ban Đồng Chile, sản lượng đồng của Escondida trong tháng 10 giảm 16,4% so với cùng kỳ năm trước, xuống còn 100.800 tấn",
-  "01:26 Kim loại 6034: Theo Ủy ban Đồng Chile, sản lượng đồng của mỏ Collahuasi trong tháng 10 tăng 3,4% so với cùng kỳ năm trước, đạt 36.200 tấn"
+  "01:26 Kim loại 6034: Theo Ủy ban Đồng Chile, sản lượng đồng của mỏ Collahuasi trong tháng 10 tăng 3,4% so với cùng kỳ năm trước, đạt 36.200 tấn",
+  "01:30 Vĩ mô 6035: Pierrakakis (Bộ trưởng Tài chính EU): Lạm phát đã tăng, do các yếu tố địa chính trị thúc đẩy",
+  "01:34 Kim loại 6036: Tại Sở Giao dịch Vàng Thượng Hải (Trung Quốc), hợp đồng vàng T+D giảm 1,29% xuống 800,21 nhân dân tệ/gram trong phiên tối thứ Năm, trong khi hợp đồng bạc T+D…",
+  "01:34 Kim loại 6037: Phiên đêm: các hợp đồng tương lai giao dịch sôi động nhất khi đóng cửa"
  ]
 }
