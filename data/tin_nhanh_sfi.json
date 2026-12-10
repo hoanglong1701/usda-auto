@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13270,
+  "SFI Thông tin FA": 13271,
   "SFI - Báo cáo hàng hóa": 403,
   "SFI Thông tin Nông sản": 1813
  },
@@ -1429,11 +1429,11 @@
   "2d7503dd791f",
   "da21cf47fa0c",
   "098dbec89946",
-  "27cbf3e23133"
+  "27cbf3e23133",
+  "e6b95c09017a"
  ],
- "luot": "2026-12-10 14:00",
+ "luot": "2026-12-10 14:05",
  "bai": [
-  "08:17 Kim loại 5615: Hợp đồng tương lai hydroxit liti kỳ hạn giao dịch sôi động nhất tăng hơn 2% lên 76.060 nhân dân tệ/tấn",
   "08:18 Kim loại 5616: Hợp đồng tương lai thiếc giao dịch sôi động nhất trên Sở Giao dịch Thượng Hải tăng 2% trong phiên, lên 320.110 nhân dân tệ/tấn",
   "08:21 Vĩ mô 5617: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 185,5 tỷ nhân dân tệ ở mức 1,25%, không thay đổi so với tỷ giá trước đó",
   "08:51 Vĩ mô 5618: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm giảm 6,5 điểm cơ bản xuống 4,105%",
@@ -1632,6 +1632,7 @@
   "13:31 Vĩ mô 5951: Xác suất lãi suất của Fed",
   "13:31 Nông sản 5952: Giá lúa mì tăng mạnh nhất trong một tuần nhờ lực mua bắt đáy trước báo cáo của USDA",
   "13:31 Nông sản 5953: Giá đậu tương tại Ấn Độ giảm, 10/12/2026 0,85 EUR/kg FOB",
-  "13:31 Nguyên liệu công nghiệp 5954: Giá đường toàn cầu giảm nhẹ khi kỳ vọng nguồn cung cải thiện từ Brazil và một số nước châu Á"
+  "13:31 Nguyên liệu công nghiệp 5954: Giá đường toàn cầu giảm nhẹ khi kỳ vọng nguồn cung cải thiện từ Brazil và một số nước châu Á",
+  "14:00 Vĩ mô 5955: Lạm phát CPI tháng 11 ở Đức: Cùng của CPI hài hòa (MoM) (bản cuối): -0,6% | dự báo -0,6% | trước -0,6%"
  ]
 }
