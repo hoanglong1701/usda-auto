@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13304,
+  "SFI Thông tin FA": 13306,
   "SFI - Báo cáo hàng hóa": 409,
   "SFI Thông tin Nông sản": 1824
  },
@@ -1461,12 +1461,12 @@
   "f49e46b490b4",
   "e209e405e6d6",
   "27d72c002103",
-  "9da2112b2b79"
+  "9da2112b2b79",
+  "796def8f3912",
+  "c81a26ae6659"
  ],
- "luot": "2026-12-10 21:20",
+ "luot": "2026-12-10 21:25",
  "bai": [
-  "09:39 Năng lượng 5647: Theo hải quan Trung Quốc, nhập khẩu dầu thô tích lũy 11 tháng đầu năm đạt 450,12 triệu tấn",
-  "09:39 Năng lượng 5648: Theo Hải quan Trung Quốc, nhập khẩu sản phẩm dầu tinh luyện tích lũy 11 tháng đầu năm đạt 30,337 triệu tấn",
   "09:39 Năng lượng 5649: Theo Hải quan Trung Quốc, nhập khẩu sản phẩm dầu tinh luyện tháng 11 đạt 3,185 triệu tấn, tăng so với 3,151 triệu tấn của tháng 10",
   "09:40 Kim loại 5650: Giá thiếc trên LME tăng hơn 4% trong phiên, lên 42.295 USD/tấn",
   "09:53 Năng lượng 5651: Tàu chở LNG của Qatar bị tấn công và bốc cháy tại eo biển Hormuz, làm dấy lên lo ngại về vận chuyển năng lượng",
@@ -1664,6 +1664,8 @@
   "21:02 Nông sản 5998: Xuất khẩu lúa mì của Nga giảm 20%, nhưng Moscow vẫn giữ vị trí nhà xuất khẩu hàng đầu thế giới",
   "21:02 Vĩ mô 5999: Viện Tài chính Quốc tế (IIF) dự kiến Fed sẽ tăng lãi suất thêm hai lần trong năm 2027, đưa lên mức cao nhất của khoảng 4,75%",
   "21:14 Nguyên liệu công nghiệp 6000: Indonesia lạc quan về mục tiêu sản xuất 16,7 triệu kilolít nhiên liệu diesel sinh học từ dầu cọ",
-  "21:19 Vĩ mô 6001: Trump: Tôi thất vọng về lãi suất"
+  "21:19 Vĩ mô 6001: Trump: Tôi thất vọng về lãi suất",
+  "21:21 Năng lượng 6002: Chính phủ Nga cho biết đang xem xét mở rộng hạ tầng cảng để tiếp nhận thêm lượng nhiên liệu nhập khẩu",
+  "21:25 Vĩ mô 6003: Tâm lý thị trường Mỹ: FOMC diều hâu hơn dự kiến, nhưng Warsh làm giảm bớt tính diều hâu"
  ]
 }
