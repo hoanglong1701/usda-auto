@@ -5,8 +5,8 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13375,
-  "SFI - Báo cáo hàng hóa": 419,
+  "SFI Thông tin FA": 13377,
+  "SFI - Báo cáo hàng hóa": 420,
   "SFI Thông tin Nông sản": 1836
  },
  "hash": [
@@ -1515,11 +1515,11 @@
   "aae13398e641",
   "c17e8df4a75a",
   "d7f406011e21",
-  "8d09c671a7b2"
+  "8d09c671a7b2",
+  "584bc7edd040"
  ],
- "luot": "2026-12-11 05:15",
+ "luot": "2026-12-11 05:20",
  "bai": [
-  "02:29 Nguyên liệu công nghiệp 5714: Cập nhật thị trường: Giá cà phê Robusta giảm do nguồn cung toàn cầu dồi dào",
   "03:03 Năng lượng 5715: Mỹ mời các nhà giao dịch dầu thảo luận về việc thúc đẩy dòng năng lượng từ Trung Đông",
   "04:30 Nông sản 5716: Xuất khẩu ngũ cốc của Nga đạt khoảng 60 triệu tấn trong 11 tháng",
   "04:39 Năng lượng 5717: Số liệu API tuần kết thúc 04/12 ở Mỹ: API nhập khẩu dầu thô: 1,199M | trước -0,842M",
@@ -1718,6 +1718,7 @@
   "04:07 Năng lượng 6057: Iran sẽ cấm tàu cập cảng Israel qua eo biển Hormuz trong 24 tháng từ 01/01/2027",
   "04:44 Vĩ mô 6058: Mỹ tăng mạnh yêu cầu mức lương tối thiểu đối với lao động nước ngoài",
   "04:53 Vĩ mô 6059: Khảo sát: Kỳ vọng lãi suất cuối chu kỳ của Nhật Bản tăng lên 2%",
-  "05:10 Năng lượng 6060: Wright (Bộ trưởng Năng lượng Mỹ): Giá xăng đã giảm 68 xu/gallon kể từ tháng 11, giá khí tự nhiên giảm 1,7% và giá dầu nhiên liệu giảm 12%"
+  "05:10 Năng lượng 6060: Wright (Bộ trưởng Năng lượng Mỹ): Giá xăng đã giảm 68 xu/gallon kể từ tháng 11, giá khí tự nhiên giảm 1,7% và giá dầu nhiên liệu giảm 12%",
+  "05:20 Nông sản 6061: BCR – ƯỚC TÍNH SẢN LƯỢNG ARGENTINA – 10/12/2026"
  ]
 }
