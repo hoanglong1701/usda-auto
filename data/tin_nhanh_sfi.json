@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13272,
+  "SFI Thông tin FA": 13273,
   "SFI - Báo cáo hàng hóa": 403,
-  "SFI Thông tin Nông sản": 1814
+  "SFI Thông tin Nông sản": 1815
  },
  "hash": [
   "42fcba482763",
@@ -1432,12 +1432,12 @@
   "27cbf3e23133",
   "e6b95c09017a",
   "0f7dc421591e",
-  "836f763ca03b"
+  "836f763ca03b",
+  "7a8eb8980774",
+  "4c8a0f26e2fc"
  ],
- "luot": "2026-12-10 14:25",
+ "luot": "2026-12-10 14:30",
  "bai": [
-  "08:51 Vĩ mô 5618: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm giảm 6,5 điểm cơ bản xuống 4,105%",
-  "09:02 Năng lượng 5619: Giá dầu tiếp tục giảm khi lo ngại về tình trạng dư cung vượt qua rủi ro vận chuyển qua eo biển Hormuz",
   "09:02 Vĩ mô 5620: Bộ trưởng Thương mại Trung Quốc gặp Bộ trưởng Ngoại giao Đức bàn về quan hệ kinh tế song phương và Trung Quốc–EU",
   "09:26 Kim loại 5621: Giá đồng phục hồi sau đợt giảm hai phiên trước cuộc họp Fed",
   "09:30 Vĩ mô 5622: Tổng kim ngạch thương mại hàng hóa của Trung Quốc trong 11 tháng đầu năm đạt 49,8 nghìn tỷ nhân dân tệ, tăng 20,8% so với cùng kỳ năm trước",
@@ -1635,6 +1635,8 @@
   "13:31 Nguyên liệu công nghiệp 5954: Giá đường toàn cầu giảm nhẹ khi kỳ vọng nguồn cung cải thiện từ Brazil và một số nước châu Á",
   "14:00 Vĩ mô 5955: Lạm phát CPI tháng 11 ở Đức: Cùng của CPI hài hòa (MoM) (bản cuối): -0,6% | dự báo -0,6% | trước -0,6%",
   "14:14 Nông sản 5956: Giá ngô tại châu Âu và Ukraine giảm nhẹ, 10 Dec 2026",
-  "14:14 Nông sản 5957: Giá gạo châu Á ổn định, ngày 10/12/2026 0,87 EUR/kg FOB"
+  "14:14 Nông sản 5957: Giá gạo châu Á ổn định, ngày 10/12/2026 0,87 EUR/kg FOB",
+  "14:26 Nguyên liệu công nghiệp 5958: Giá đường châu Âu ổn định, 10/12/2026",
+  "14:26 Nguyên liệu công nghiệp 5959: Theo hiệp hội ngành, xuất khẩu cà phê của Brazil tăng 24% trong tháng 11 nhờ nhu cầu từ Mỹ"
  ]
 }
