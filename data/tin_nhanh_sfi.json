@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13343,
+  "SFI Thông tin FA": 13345,
   "SFI - Báo cáo hàng hóa": 419,
-  "SFI Thông tin Nông sản": 1831
+  "SFI Thông tin Nông sản": 1832
  },
  "hash": [
   "42fcba482763",
@@ -1492,12 +1492,12 @@
   "55187d89878f",
   "7d1e5da2d54a",
   "d8dc25c87847",
-  "9dc1fbf2781b"
+  "9dc1fbf2781b",
+  "fbc698e53839",
+  "32fcb36f9be5"
  ],
- "luot": "2026-12-11 01:35",
+ "luot": "2026-12-11 01:40",
  "bai": [
-  "16:29 Năng lượng 5687: Theo các nguồn tin, xuất khẩu xăng của Trung Quốc trong tháng 12 có khả năng phục hồi, trong khi xuất khẩu diesel giữ ổn định",
-  "18:11 Năng lượng 5688: Xuất khẩu dầu biển của Nga dự kiến tăng khi các cuộc tấn công bằng UAV làm giảm hoạt động lọc dầu trong nước",
   "19:55 Nông sản 5690: Vụ hướng dương lớn hơn và hàm lượng dầu cao hơn giúp tăng tiềm năng cho ngành dầu thực vật của Bulgaria",
   "20:03 Nguyên liệu công nghiệp 5691: MPOB không thấy bằng chứng dán nhãn sai dầu cọ trong lô hàng xuất khẩu gây tranh cãi",
   "20:15 Vĩ mô 5692: ADP thay đổi việc làm hàng tuần tháng 11 ở Mỹ: 9K | Dự báo: - ; Kỳ trước: 21K",
@@ -1695,6 +1695,8 @@
   "01:26 Kim loại 6034: Theo Ủy ban Đồng Chile, sản lượng đồng của mỏ Collahuasi trong tháng 10 tăng 3,4% so với cùng kỳ năm trước, đạt 36.200 tấn",
   "01:30 Vĩ mô 6035: Pierrakakis (Bộ trưởng Tài chính EU): Lạm phát đã tăng, do các yếu tố địa chính trị thúc đẩy",
   "01:34 Kim loại 6036: Tại Sở Giao dịch Vàng Thượng Hải (Trung Quốc), hợp đồng vàng T+D giảm 1,29% xuống 800,21 nhân dân tệ/gram trong phiên tối thứ Năm, trong khi hợp đồng bạc T+D…",
-  "01:34 Kim loại 6037: Phiên đêm: các hợp đồng tương lai giao dịch sôi động nhất khi đóng cửa"
+  "01:34 Kim loại 6037: Phiên đêm: các hợp đồng tương lai giao dịch sôi động nhất khi đóng cửa",
+  "01:37 Nông sản 6038: Theo WASDE, xuất khẩu ngô của Mỹ ảm đạm, trong khi đậu tương tăng trưởng mạnh",
+  "01:38 Kim loại 6039: Citigroup dự báo giá nhôm sẽ đạt 2.800 USD/tấn trong 0–3 tháng tới và 2.500 USD/tấn trong 6–12 tháng tới"
  ]
 }
