@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13351,
+  "SFI Thông tin FA": 13352,
   "SFI - Báo cáo hàng hóa": 419,
-  "SFI Thông tin Nông sản": 1832
+  "SFI Thông tin Nông sản": 1833
  },
  "hash": [
   "42fcba482763",
@@ -1501,11 +1501,11 @@
   "91f546a7a1a9",
   "f2b2bd9ed86c",
   "05554be61920",
-  "7f348bc1860f"
+  "7f348bc1860f",
+  "a0751e3d8195"
  ],
- "luot": "2026-12-11 02:15",
+ "luot": "2026-12-11 02:20",
  "bai": [
-  "21:54 Năng lượng 5700: Bessent: Dầu vẫn đang được lưu thông, ngoại trừ nguồn cung từ Iran",
   "21:58 Năng lượng 5701: Mỹ trừng phạt mạng lưới vận tải được cho là chuyên chở dầu cho Iran",
   "21:58 Năng lượng 5702: Bessent: Hiện không còn dầu Iran trên biển để Trung Quốc mua",
   "22:09 Nông sản 5703: Giá lúa mì châu Âu ngày 08/12/2026 0,238 EUR/kg EXW tại Đức",
@@ -1704,6 +1704,7 @@
   "02:04 Vĩ mô 6043: Theo Bộ Tài chính Mỹ, thâm hụt ngân sách tính đến nay của năm tài khóa đạt 587 tỷ USD, tăng so với mức 458 tỷ USD cùng kỳ năm tài khóa 2026",
   "02:04 Vĩ mô 6044: Theo Bộ Tài chính Mỹ, thâm hụt ngân sách tháng 11 đạt 183 tỷ USD, thấp hơn mức ước tính 250 tỷ USD của thị trường nhưng cao hơn mức 173 tỷ USD của tháng 11/2025",
   "02:04 Vĩ mô 6045: Theo Bộ Tài chính Mỹ, thu thuế hải quan ròng của Mỹ trong tháng 11 đạt 19,9 tỷ USD, với tổng thu 25,58 tỷ USD và hoàn thuế 5,67 tỷ USD",
-  "02:14 Vĩ mô 6046: Trump: Chính sách lãi suất của Fed hoàn toàn vô lý"
+  "02:14 Vĩ mô 6046: Trump: Chính sách lãi suất của Fed hoàn toàn vô lý",
+  "02:19 Nông sản 6047: Theo ANEC, xuất khẩu đậu tương của Brazil trong tháng 12 dự báo đạt 3,04 triệu tấn, tăng so với 2,97 triệu tấn cùng kỳ năm trước"
  ]
 }
