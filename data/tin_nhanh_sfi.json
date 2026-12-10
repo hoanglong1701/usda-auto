@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13346,
+  "SFI Thông tin FA": 13349,
   "SFI - Báo cáo hàng hóa": 419,
   "SFI Thông tin Nông sản": 1832
  },
@@ -1495,15 +1495,15 @@
   "9dc1fbf2781b",
   "fbc698e53839",
   "32fcb36f9be5",
-  "2abe814e6880"
+  "2abe814e6880",
+  "46090ac89ba8",
+  "d48e7464ab12",
+  "91f546a7a1a9",
+  "f2b2bd9ed86c",
+  "05554be61920"
  ],
- "luot": "2026-12-11 02:00",
+ "luot": "2026-12-11 02:05",
  "bai": [
-  "20:03 Nguyên liệu công nghiệp 5691: MPOB không thấy bằng chứng dán nhãn sai dầu cọ trong lô hàng xuất khẩu gây tranh cãi",
-  "20:15 Vĩ mô 5692: ADP thay đổi việc làm hàng tuần tháng 11 ở Mỹ: 9K | Dự báo: - ; Kỳ trước: 21K",
-  "20:17 Vĩ mô 5693: Thay đổi việc làm hàng tuần của ADP ở Mỹ: 9K | Dự báo: - ; Kỳ trước: 21K",
-  "21:22 Năng lượng 5697: Ấn Độ cho phép các nhà lọc dầu sử dụng tàu Trung Quốc để nhập dầu thô và khí đốt từ vùng Vịnh",
-  "21:30 Vĩ mô 5698: Goldman Sachs dự báo CPI lõi tháng 11 tăng 0,16%",
   "21:51 Nguyên liệu công nghiệp 5699: Xuất khẩu cà phê của Indonesia cung cấp việc làm cho 1,84 triệu lao động: Bộ",
   "21:54 Năng lượng 5700: Bessent: Dầu vẫn đang được lưu thông, ngoại trừ nguồn cung từ Iran",
   "21:58 Năng lượng 5701: Mỹ trừng phạt mạng lưới vận tải được cho là chuyên chở dầu cho Iran",
@@ -1698,6 +1698,11 @@
   "01:34 Kim loại 6037: Phiên đêm: các hợp đồng tương lai giao dịch sôi động nhất khi đóng cửa",
   "01:37 Nông sản 6038: Theo WASDE, xuất khẩu ngô của Mỹ ảm đạm, trong khi đậu tương tăng trưởng mạnh",
   "01:38 Kim loại 6039: Citigroup dự báo giá nhôm sẽ đạt 2.800 USD/tấn trong 0–3 tháng tới và 2.500 USD/tấn trong 6–12 tháng tới",
-  "01:42 Kim loại 6040: Citigroup vẫn duy trì quan điểm bi quan về nhôm, do chưa có dấu hiệu nhu cầu cải thiện bền vững"
+  "01:42 Kim loại 6040: Citigroup vẫn duy trì quan điểm bi quan về nhôm, do chưa có dấu hiệu nhu cầu cải thiện bền vững",
+  "02:00 Kim loại 6041: Giá bạc giao ngay giảm xuống 44 USD/ounce, giảm 6,38% trong phiên",
+  "02:02 Kim loại 6042: Giá vàng giao ngay giảm xuống dưới 3.710 USD/ounce, giảm 3,22% trong phiên",
+  "02:04 Vĩ mô 6043: Theo Bộ Tài chính Mỹ, thâm hụt ngân sách tính đến nay của năm tài khóa đạt 587 tỷ USD, tăng so với mức 458 tỷ USD cùng kỳ năm tài khóa 2026",
+  "02:04 Vĩ mô 6044: Theo Bộ Tài chính Mỹ, thâm hụt ngân sách tháng 11 đạt 183 tỷ USD, thấp hơn mức ước tính 250 tỷ USD của thị trường nhưng cao hơn mức 173 tỷ USD của tháng 11/2025",
+  "02:04 Vĩ mô 6045: Theo Bộ Tài chính Mỹ, thu thuế hải quan ròng của Mỹ trong tháng 11 đạt 19,9 tỷ USD, với tổng thu 25,58 tỷ USD và hoàn thuế 5,67 tỷ USD"
  ]
 }
