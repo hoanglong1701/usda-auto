@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13265,
+  "SFI Thông tin FA": 13267,
   "SFI - Báo cáo hàng hóa": 403,
-  "SFI Thông tin Nông sản": 1809
+  "SFI Thông tin Nông sản": 1811
  },
  "hash": [
   "42fcba482763",
@@ -1422,12 +1422,12 @@
   "2d7b75864155",
   "027a565e2435",
   "8c9d28869cd5",
-  "2c165ac5ab86"
+  "2c165ac5ab86",
+  "e3db6d99e2c8",
+  "414c75a2a578"
  ],
- "luot": "2026-12-10 13:05",
+ "luot": "2026-12-10 13:23",
  "bai": [
-  "07:19 Nông sản 5608: Lúa mạch đạt kỷ lục được hỗ trợ bởi việc hạ hạng lúa mì",
-  "07:26 Vĩ mô 5609: Theo ước tính, PBOC dự kiến định giá tỷ giá trung tâm đồng nhân dân tệ ở mức 6,6635 CNY/USD",
   "07:48 Vĩ mô 5610: Trump: Nếu Fed tăng lãi suất, tôi sẽ phản ứng không hài lòng",
   "08:00 Vĩ mô 5611: Giá hàng hóa futures Trung Quốc mở cửa phiên có xu hướng giảm",
   "08:00 Kim loại 5612: Giá vàng giao dịch trên Sở Giao dịch Vàng Thượng Hải (T+D) tăng 0,03% lên 805 nhân dân tệ/gram ở đầu phiên sáng thứ Ba, trong khi giá bạc T+D giảm 0,61% xuống…",
@@ -1625,6 +1625,8 @@
   "09:39 Nông sản 5887: Đậu tương, ngô ghi nhận lực mua quỹ đầu cơ nhờ nhu cầu; bò hơi giảm, lợn hơi tăng",
   "09:41 Kim loại 5888: Vàng giảm từ mức cao nhất 3 tuần khi thị trường đánh giá quyết định của Fed",
   "10:34 Năng lượng 5919: Giá dầu giảm nhẹ do triển vọng nguồn cung và USD mạnh hơn",
-  "12:56 Nông sản 5946: Các nhà sản xuất đậu phụ ở Indonesia hủy bỏ đình công sau cam kết về giá đậu tương"
+  "12:56 Nông sản 5946: Các nhà sản xuất đậu phụ ở Indonesia hủy bỏ đình công sau cam kết về giá đậu tương",
+  "13:06 Nông sản 5948: Khoản đầu tư của COFCO vào hệ thống logistics đường sắt của Brazil có thể làm gia tăng cạnh tranh trên thị trường đậu tương toàn cầu",
+  "13:19 Nguyên liệu công nghiệp 5949: Giá đường tại Ấn Độ hạ nhiệt, 10/12/2026"
  ]
 }
