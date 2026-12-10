@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13356,
+  "SFI Thông tin FA": 13357,
   "SFI - Báo cáo hàng hóa": 419,
   "SFI Thông tin Nông sản": 1835
  },
@@ -1506,11 +1506,11 @@
   "f523f90fe697",
   "79d68d836078",
   "2c084bfc55a5",
-  "6df5961d676c"
+  "6df5961d676c",
+  "6335a3c0db6f"
  ],
- "luot": "2026-12-11 02:55",
+ "luot": "2026-12-11 03:00",
  "bai": [
-  "22:15 Năng lượng 5705: Một số hoạt động tại cơ sở khí đốt tạm thời bị dừng sau vụ tấn công, theo Hãng thông tấn Nhà nước Ả Rập Xê Út",
   "22:15 Nông sản 5706: Theo EU, xuất khẩu lúa mì mềm vụ 2026/27 của khối đạt 12,34 triệu tấn tính đến ngày 6/12",
   "22:45 Nông sản 5707: Xuất khẩu lúa mì mềm của EU niên vụ 2026 đến 2027 tăng 6% tính đến ngày 6/12 -",
   "23:07 Năng lượng 5708: Tàu chở dầu bốc cháy sau khi trúng mìn khi đi trên tuyến đường không được phép ở phía đông eo biển Hormuz",
@@ -1709,6 +1709,7 @@
   "02:23 Năng lượng 6048: Iran đóng cửa toàn bộ trường học và đại học do thiếu hụt khí đốt, theo các báo cáo",
   "02:33 Nguyên liệu công nghiệp 6049: Giá cà phê Arabica được hỗ trợ bởi kỳ vọng về lệnh mua cân bằng lại chỉ số",
   "02:36 Nguyên liệu công nghiệp 6050: Theo ICO, xuất khẩu cà phê xanh toàn cầu trong niên vụ 2025/26 đạt mức kỷ lục",
-  "02:41 Kim loại 6051: Giá vàng giao ngay xuống dưới 3.700 USD/ounce"
+  "02:41 Kim loại 6051: Giá vàng giao ngay xuống dưới 3.700 USD/ounce",
+  "02:57 Năng lượng 6052: Cố vấn kinh tế hàng đầu của Venezuela dự kiến sản lượng dầu trung bình đạt 1,4 triệu thùng/ngày vào năm 2027"
  ]
 }
