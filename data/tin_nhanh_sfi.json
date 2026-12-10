@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13289,
+  "SFI Thông tin FA": 13290,
   "SFI - Báo cáo hàng hóa": 403,
   "SFI Thông tin Nông sản": 1822
  },
@@ -1449,11 +1449,11 @@
   "2a5e9a534f3c",
   "84854ec036fd",
   "37aec23ba285",
-  "d7fca20cca48"
+  "d7fca20cca48",
+  "1698b98d277f"
  ],
- "luot": "2026-12-10 20:25",
+ "luot": "2026-12-10 20:30",
  "bai": [
-  "09:33 Năng lượng 5635: Theo hải quan Trung Quốc, nhập khẩu khí tự nhiên tháng 11 đạt 10,98 triệu tấn, so với 10,01 triệu tấn của tháng 10",
   "09:34 Vĩ mô 5636: Thặng dư thương mại tháng 11 của Trung Quốc đạt 117,54 tỷ USD, thấp hơn mức dự kiến 121,9 tỷ USD, so với 105,28 tỷ USD của tháng trước",
   "09:35 Kim loại 5637: Theo hải quan Trung Quốc, xuất khẩu thép tích lũy 11 tháng đầu năm đạt 106,217 triệu tấn",
   "09:35 Kim loại 5638: Theo hải quan Trung Quốc, xuất khẩu thép tháng 11 tăng lên 10,722 triệu tấn, so với 9,854 triệu tấn của tháng 10",
@@ -1652,6 +1652,7 @@
   "18:55 Nông sản 5985: Putin tìm cách khôi phục xuất khẩu ngũ cốc bị hạn chế bởi các cuộc tấn công ở Biển Đen",
   "19:00 Năng lượng 5986: Theo khảo sát, sản lượng dầu của OPEC trong tháng 11 giảm 70.000 thùng/ngày xuống còn 23,05 triệu thùng/ngày so với tháng 10",
   "19:00 Năng lượng 5987: Theo khảo sát, sản lượng dầu của OPEC hiện tương đương khoảng 90% mức của tháng 2, trước khi cuộc chiến với Iran làm gián đoạn xuất khẩu tại Trung Đông",
-  "20:19 Nguyên liệu công nghiệp 5988: Giá cà phê Robusta giảm, ca cao cũng giảm"
+  "20:19 Nguyên liệu công nghiệp 5988: Giá cà phê Robusta giảm, ca cao cũng giảm",
+  "20:30 Vĩ mô 5989: MUFG: Fed phát tín hiệu kế hoạch tăng lãi suất ít nhất hai lần nữa trong năm 2027"
  ]
 }
