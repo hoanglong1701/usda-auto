@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13302,
+  "SFI Thông tin FA": 13303,
   "SFI - Báo cáo hàng hóa": 409,
-  "SFI Thông tin Nông sản": 1823
+  "SFI Thông tin Nông sản": 1824
  },
  "hash": [
   "42fcba482763",
@@ -1459,11 +1459,11 @@
   "e2fd884917d8",
   "b97943db2bfb",
   "f49e46b490b4",
-  "e209e405e6d6"
+  "e209e405e6d6",
+  "27d72c002103"
  ],
- "luot": "2026-12-10 21:10",
+ "luot": "2026-12-10 21:15",
  "bai": [
-  "09:39 Năng lượng 5645: Theo Hải quan Trung Quốc, nhập khẩu than và than non trong 11 tháng đầu năm đạt 433,217 triệu tấn",
   "09:39 Năng lượng 5646: Theo Hải quan Trung Quốc, nhập khẩu than và than non tháng 11 đạt 40,724 triệu tấn, tăng so với 39,431 triệu tấn của tháng 10",
   "09:39 Năng lượng 5647: Theo hải quan Trung Quốc, nhập khẩu dầu thô tích lũy 11 tháng đầu năm đạt 450,12 triệu tấn",
   "09:39 Năng lượng 5648: Theo Hải quan Trung Quốc, nhập khẩu sản phẩm dầu tinh luyện tích lũy 11 tháng đầu năm đạt 30,337 triệu tấn",
@@ -1662,6 +1662,7 @@
   "20:52 Năng lượng 5996: Theo Tass, Phó Thủ tướng Nga Novak: Nga nhìn thấy mình trong OPEC+ trong tương lai",
   "20:57 Năng lượng 5997: Các lô hàng dầu Vostok của Nga chuyển từ tuyến Bắc Cực sang hành trình qua kênh Suez đến châu Á",
   "21:02 Nông sản 5998: Xuất khẩu lúa mì của Nga giảm 20%, nhưng Moscow vẫn giữ vị trí nhà xuất khẩu hàng đầu thế giới",
-  "21:02 Vĩ mô 5999: Viện Tài chính Quốc tế (IIF) dự kiến Fed sẽ tăng lãi suất thêm hai lần trong năm 2027, đưa lên mức cao nhất của khoảng 4,75%"
+  "21:02 Vĩ mô 5999: Viện Tài chính Quốc tế (IIF) dự kiến Fed sẽ tăng lãi suất thêm hai lần trong năm 2027, đưa lên mức cao nhất của khoảng 4,75%",
+  "21:14 Nguyên liệu công nghiệp 6000: Indonesia lạc quan về mục tiêu sản xuất 16,7 triệu kilolít nhiên liệu diesel sinh học từ dầu cọ"
  ]
 }
