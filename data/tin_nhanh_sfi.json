@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13531,
+  "SFI Thông tin FA": 13533,
   "SFI - Báo cáo hàng hóa": 421,
   "SFI Thông tin Nông sản": 1866
  },
@@ -1647,11 +1647,11 @@
   "fcba02720fb6",
   "6154792c27ed",
   "070bce8f92e6",
-  "6fff62e76c8b"
+  "6fff62e76c8b",
+  "c3fac89d0c80"
  ],
- "luot": "2026-12-11 19:15",
+ "luot": "2026-12-11 19:20",
  "bai": [
-  "19:00 Năng lượng 5987: Theo khảo sát, sản lượng dầu của OPEC hiện tương đương khoảng 90% mức của tháng 2, trước khi cuộc chiến với Iran làm gián đoạn xuất khẩu tại Trung Đông",
   "20:19 Nguyên liệu công nghiệp 5988: Giá cà phê Robusta giảm, ca cao cũng giảm",
   "20:30 Vĩ mô 5989: MUFG: Fed phát tín hiệu kế hoạch tăng lãi suất ít nhất hai lần nữa trong năm 2027",
   "20:30 Nông sản 5990: BÁO CÁO DOANH SỐ XUẤT KHẨU – TUẦN KẾT THÚC 03/12/2026",
@@ -1850,6 +1850,7 @@
   "18:57 Vĩ mô 6326: Thủ tướng Pháp Lecornu vượt qua hai đề nghị bất tín nhiệm nhưng rủi ro chính trị vẫn còn",
   "19:04 Kim loại 6327: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,13% lên 801,61 nhân dân tệ/gram, bạc T+D tăng 1,23% lên 10.485 nhân dân tệ/kg vào đầu phiên tối thứ Sáu",
   "19:08 Vĩ mô 6328: Theo Guardian, Mỹ đã chuyển 500 triệu USD tiền mặt cho ngân hàng trung ương Venezuela trong khoảng thời gian từ tháng 7 đến tháng 9",
-  "19:11 Năng lượng 6336: Mỹ đã chuyển bằng đường hàng không 550 triệu USD tiền mặt tới Venezuela trong năm chuyến; việc sử dụng cuối cùng của số tiền có thể khó theo dõi"
+  "19:11 Năng lượng 6336: Mỹ đã chuyển bằng đường hàng không 550 triệu USD tiền mặt tới Venezuela trong năm chuyến; việc sử dụng cuối cùng của số tiền có thể khó theo dõi",
+  "19:20 Vĩ mô 6337: Khảo sát của Reuters: 34/60 nhà kinh tế dự báo BoE sẽ tăng lãi suất cơ bản lên 4,25% vào ngày 17/12, thay đổi so với khảo sát cập nhật ngày 10/12 khi đa số dự…"
  ]
 }
