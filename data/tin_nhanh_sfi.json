@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13441,
+  "SFI Thông tin FA": 13443,
   "SFI - Báo cáo hàng hóa": 420,
-  "SFI Thông tin Nông sản": 1854
+  "SFI Thông tin Nông sản": 1855
  },
  "hash": [
   "42fcba482763",
@@ -1571,13 +1571,13 @@
   "9a485c02ef11",
   "ad0bda62fcc7",
   "869364ef7974",
-  "b05505c401a5"
+  "b05505c401a5",
+  "0cd79543753f",
+  "2ce4a323be04",
+  "475410fa8aa1"
  ],
- "luot": "2026-12-11 13:30",
+ "luot": "2026-12-11 13:35",
  "bai": [
-  "22:45 Năng lượng 5838: Nhập khẩu dầu thô của EIA tuần kết thúc 04/12 ở Mỹ: 0,920M | Dự báo: - ; Kỳ trước: -0,999M",
-  "23:03 Năng lượng 5839: Nhập khẩu sản phẩm dầu mỏ của EIA tuần kết thúc 04/12 ở Mỹ: 0,111M | Dự báo: - ; Kỳ trước: -0,091M",
-  "23:37 Nông sản 5842: Giá đậu tương đi ngang quanh vùng kháng cự 1.279 khi lực mua hỗ trợ bù đắp các tín hiệu quá mua",
   "00:18 Nông sản 5843: Sản lượng ngô của EU giảm xuống mức thấp nhất trong gần 20 năm do hạn hán",
   "00:32 Năng lượng 5844: Shell đang đàm phán với các bên mua nhằm tái khởi động nhà máy lọc dầu Louisiana đang ngừng hoạt động, theo nguồn tin",
   "01:26 Vĩ mô 5845: Greer (Đại diện Thương mại Mỹ): Sự thay đổi trong Quốc hội không làm thay đổi quá trình đàm phán với Canada",
@@ -1774,6 +1774,9 @@
   "13:13 Vĩ mô 6198: Lenk (DZ Bank): ECB có thể tăng lãi suất thêm 25 điểm cơ bản lên 2,75% vào tuần tới, rồi tăng tiếp lên 3% vào tháng 3",
   "13:22 Vĩ mô 6199: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 30 năm giảm 7 điểm cơ bản xuống 3,820%",
   "13:22 Vĩ mô 6200: Theo Deutsche Bank, ECB có thể kết thúc chu kỳ tăng lãi suất tuần tới, nhưng vẫn có khả năng tăng vào tháng 3",
-  "13:25 Nông sản 6201: Giá ngô tại Maharashtra và Biển Đen đi ngang trái chiều, ngày 11/12/2026 ngô tại Maharashtra đối mặt với sản lượng suy giảm, hỗ trợ giá nội địa"
+  "13:25 Nông sản 6201: Giá ngô tại Maharashtra và Biển Đen đi ngang trái chiều, ngày 11/12/2026 ngô tại Maharashtra đối mặt với sản lượng suy giảm, hỗ trợ giá nội địa",
+  "13:31 Nông sản 6202: Giá lúa mì ổn định trên thị trường xuất khẩu EU, 11/12/2026 0,14 EUR/kg FCA",
+  "13:34 Vĩ mô 6203: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm giảm xuống 4,8712%, mức thấp nhất trong hai tuần",
+  "13:34 Vĩ mô 6204: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 30 năm giảm xuống 5,2559%, mức thấp nhất trong hai tuần"
  ]
 }
