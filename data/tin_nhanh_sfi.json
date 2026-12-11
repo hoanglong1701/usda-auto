@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13682,
+  "SFI Thông tin FA": 13684,
   "SFI - Báo cáo hàng hóa": 430,
-  "SFI Thông tin Nông sản": 1877
+  "SFI Thông tin Nông sản": 1878
  },
  "hash": [
   "42fcba482763",
@@ -1736,12 +1736,12 @@
   "1eca94262b67",
   "ce3f6acd6555",
   "e3f8b040f318",
-  "c3c720ea7276"
+  "c3c720ea7276",
+  "386b9b08e9a1",
+  "8fbc8b6158f2"
  ],
- "luot": "2026-12-12 04:05",
+ "luot": "2026-12-12 04:10",
  "bai": [
-  "09:07 Kim loại 6082: Giá bạc giao sau tại New York giảm 4% trong phiên, xuống 42,55 USD/ounce",
-  "09:10 Kim loại 6083: Các hợp đồng kim loại quý tương lai Trung Quốc tiếp tục giảm",
   "09:14 Nguyên liệu công nghiệp 6084: Dầu cọ tăng do dầu cọ Đại Liên mạnh hơn",
   "09:21 Năng lượng 6085: Dầu giảm sau khi Hạ viện Mỹ bỏ phiếu hạn chế cuộc chiến Iran, Netanyahu bị lật đổ",
   "09:29 Kim loại 6086: Texas chi gần 500 triệu USD từ quỹ dự trữ để mua vàng thỏi",
@@ -1939,6 +1939,8 @@
   "03:31 Kim loại 6434: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ kỳ hạn 2 năm trên CBOT 88.385 hợp…",
   "03:31 Kim loại 6435: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ Ultra trên CBOT 1.350 hợp đồng…",
   "03:33 Nông sản 6436: Lúa mì giảm khi tin về lệnh ngừng bắn gây áp lực lên hợp đồng tương lai",
-  "03:44 Vĩ mô 6437: Fed sẽ tiếp tục mua tín phiếu kho bạc để quản lý dự trữ sau bốn tháng"
+  "03:44 Vĩ mô 6437: Fed sẽ tiếp tục mua tín phiếu kho bạc để quản lý dự trữ sau bốn tháng",
+  "04:06 Kim loại 6438: Giá vàng giao ngay chạm mức 3.720 USD/ounce, tăng 1,01% trong ngày",
+  "04:09 Nông sản 6439: Giá lúa mì giảm khi nguồn cung toàn cầu có vẻ ổn định"
  ]
 }
