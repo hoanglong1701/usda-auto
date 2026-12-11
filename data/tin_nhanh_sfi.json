@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13454,
+  "SFI Thông tin FA": 13457,
   "SFI - Báo cáo hàng hóa": 420,
   "SFI Thông tin Nông sản": 1860
  },
@@ -1584,12 +1584,12 @@
   "680eb2ccec4f",
   "9d32ce64f3c8",
   "d04356614fab",
-  "d66c7aa66cd2"
+  "d66c7aa66cd2",
+  "fb891c760fc6",
+  "94a3d06a167d"
  ],
- "luot": "2026-12-11 14:20",
+ "luot": "2026-12-11 14:25",
  "bai": [
-  "02:05 Vĩ mô 5853: Dự báo trung vị của Fed cho thấy lãi suất ở mức 4,1% vào năm '28 và 3,6% vào năm '29",
-  "02:06 Vĩ mô 5854: Theo Fed, lạm phát ở mức 'cao' trong bối cảnh bất định về triển vọng kinh tế",
   "02:07 Vĩ mô 5855: Theo Fed, hoạt động kinh tế đang mở rộng với tốc độ 'mạnh'; tăng trưởng năng suất mạnh nhờ đầu tư vốn 'vững chắc'",
   "02:08 Năng lượng 5856: Một nghị sĩ Anh kêu gọi hành động chống lại một thương nhân dầu Iran",
   "02:12 Vĩ mô 5857: Michele (JPMorgan): Kỳ vọng lạm phát 2,7% năm tới là khá tệ",
@@ -1787,6 +1787,8 @@
   "14:11 Nguyên liệu công nghiệp 6211: Sppoma: Sản lượng dầu cọ Malaysia giảm 8,2% trong 10 ngày đầu tháng 12 so với cùng kỳ tháng 11",
   "14:13 Nông sản 6212: Giá đậu tương tăng tại thị trường Mỹ và Trung Quốc, 11/12/2026 0,83 EUR/kg FOB",
   "14:19 Nông sản 6213: Giá đậu tương tăng tại thị trường Trung Quốc, 11/12/2026 0,94 EUR/kg FOB",
-  "14:19 Vĩ mô 6214: Trump nói sẽ gia hạn thỏa thuận đình chiến thương mại với Trung Quốc; Bắc Kinh kêu gọi thực hiện đồng thuận của lãnh đạo hai nước"
+  "14:19 Vĩ mô 6214: Trump nói sẽ gia hạn thỏa thuận đình chiến thương mại với Trung Quốc; Bắc Kinh kêu gọi thực hiện đồng thuận của lãnh đạo hai nước",
+  "14:21 Năng lượng 6215: Hợp đồng tương lai dầu WTI giảm 4% trong phiên xuống 78,63 USD/thùng",
+  "14:21 Vĩ mô 6216: Trung Quốc sẽ dự Hội nghị thượng đỉnh các nhà lãnh đạo G20 lần thứ 21, theo Bộ Ngoại giao"
  ]
 }
