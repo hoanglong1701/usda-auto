@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13431,
+  "SFI Thông tin FA": 13433,
   "SFI - Báo cáo hàng hóa": 420,
-  "SFI Thông tin Nông sản": 1850
+  "SFI Thông tin Nông sản": 1851
  },
  "hash": [
   "42fcba482763",
@@ -1560,12 +1560,12 @@
   "6b87ca8e5fbc",
   "6eac9eeaa5d9",
   "7dc90faac641",
-  "973ce2a08eee"
+  "973ce2a08eee",
+  "f63da795773f",
+  "9b630e506917"
  ],
- "luot": "2026-12-11 12:25",
+ "luot": "2026-12-11 12:30",
  "bai": [
-  "19:18 Vĩ mô 5825: Khảo sát: cả 73 nhà kinh tế dự báo ECB sẽ tăng lãi suất tiền gửi lên 2,75% vào tháng 12",
-  "19:47 Năng lượng 5826: Ukraine cho biết đã tấn công một kho dầu của Nga, gây cháy lớn",
   "20:02 Nông sản 5827: Giá ngô giảm làm hạn chế tiêu thụ lúa mì làm thức ăn chăn nuôi tại Trung Quốc",
   "20:10 Vĩ mô 5828: Lane (ECB): Người tiêu dùng tin rằng lạm phát sẽ đạt 2% trong trung hạn",
   "20:31 Năng lượng 5829: Theo Mehr, Iran cho biết một tàu chở dầu đã trúng mìn ở phía đông eo biển Hormuz hôm thứ Tư",
@@ -1763,6 +1763,8 @@
   "12:13 Kim loại 6164: Đại sứ Nam Phi đề xuất thỏa thuận khoáng sản nhằm được mời tham dự G20 của Trump",
   "12:13 Năng lượng 6165: Theo một quan chức Bộ Năng lượng Indonesia, lượng phân phối dầu diesel sinh học đã đạt 15,4 triệu kilolít tính đến ngày 9/12",
   "12:13 Nguyên liệu công nghiệp 6166: Quan chức Bộ Năng lượng Indonesia cho biết: Hạn ngạch ban đầu năm 2027 cho dầu diesel sinh học từ dầu cọ được đặt ở mức 16,8 triệu kilolít",
-  "12:24 Vĩ mô 6169: Lợi suất trái phiếu Chính phủ Trung Quốc kỳ hạn 30 năm giảm 6,5 điểm cơ bản xuống 3,825%"
+  "12:24 Vĩ mô 6169: Lợi suất trái phiếu Chính phủ Trung Quốc kỳ hạn 30 năm giảm 6,5 điểm cơ bản xuống 3,825%",
+  "12:28 Nông sản 6170: Thời tiết cực đoan làm giảm sản lượng lúa gạo toàn cầu, giá tăng cao nhất gần hai năm",
+  "12:29 Vĩ mô 6171: Các nhà kinh tế kéo dài dự báo ECB tăng lãi suất sang năm 2027 do rủi ro lạm phát gia tăng"
  ]
 }
