@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13421,
+  "SFI Thông tin FA": 13424,
   "SFI - Báo cáo hàng hóa": 420,
   "SFI Thông tin Nông sản": 1850
  },
@@ -1552,13 +1552,13 @@
   "e6bb2d558a06",
   "4dfcef8e9d50",
   "b7e51e6b05d4",
-  "e1e5c6aa5dbe"
+  "e1e5c6aa5dbe",
+  "4d3bffa2a072",
+  "2936a7a738c3",
+  "aa21f328df5d"
  ],
- "luot": "2026-12-11 11:00",
+ "luot": "2026-12-11 11:18",
  "bai": [
-  "15:55 Nguyên liệu công nghiệp 5814: Giá đường ICE No.11 giảm nhẹ trên toàn bộ các kỳ hạn",
-  "16:01 Vĩ mô 5815: Viện kinh tế DIW của Đức dự báo tăng trưởng GDP Đức đạt 1,3% năm 2026, 0,9% năm 2027 và 0,4% năm 2028",
-  "18:17 Vĩ mô 5819: Nagel (ECB): ECB có thể cần thêm một đợt tăng lãi suất",
   "18:21 Năng lượng 5820: Vấn đề chất lượng làm giảm nhu cầu của Mỹ đối với dầu Venezuela trong bối cảnh cạnh tranh và biên lợi nhuận thu hẹp",
   "18:51 Nông sản 5821: Khoảng giá lúa mì của Ukraine vẫn ổn định theo APK-Inform",
   "18:53 Vĩ mô 5822: Nagel (ECB): Kỳ vọng lạm phát dài hạn được neo chặt",
@@ -1755,6 +1755,9 @@
   "10:31 Nguyên liệu công nghiệp 6146: Tại thời điểm giữa phiên, phần lớn các hợp đồng tương lai hàng hóa tháng gần nhất của Trung Quốc giảm",
   "10:33 Vĩ mô 6147: Goldman Sachs dự báo BoJ tăng lãi suất 25 điểm cơ bản lên 1,5% tại cuộc họp 17-18/12",
   "10:47 Vĩ mô 6148: Khảo sát tiền lương của BoJ củng cố lập luận cho các đợt tăng lãi suất tiếp theo",
-  "10:54 Vĩ mô 6149: Credit Agricole: BOJ tăng lãi suất sớm có thể làm gián đoạn chu kỳ đầu tư của Nhật Bản"
+  "10:54 Vĩ mô 6149: Credit Agricole: BOJ tăng lãi suất sớm có thể làm gián đoạn chu kỳ đầu tư của Nhật Bản",
+  "11:01 Năng lượng 6150: Dầu WTI giảm xuống dưới 80 USD/thùng, giảm 1,67% trong phiên",
+  "11:09 Vĩ mô 6151: Đồng bảng Anh giảm xuống mức thấp nhất hơn một năm, chạm 1,2896 USD",
+  "11:13 Vĩ mô 6152: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 20 năm giảm 5,5 điểm cơ bản xuống 3,495%, trong khi lợi suất kỳ hạn 30 năm giảm 5,0 điểm cơ bản xuống 3,840%"
  ]
 }
