@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13506,
+  "SFI Thông tin FA": 13507,
   "SFI - Báo cáo hàng hóa": 421,
   "SFI Thông tin Nông sản": 1866
  },
@@ -1631,11 +1631,11 @@
   "c10ea4335e87",
   "4e4523fa8259",
   "bb90534a27de",
-  "021d3aea0b02"
+  "021d3aea0b02",
+  "2488cba28a78"
  ],
- "luot": "2026-12-11 17:15",
+ "luot": "2026-12-11 17:20",
  "bai": [
-  "14:14 Nông sản 5957: Giá gạo châu Á ổn định, ngày 10/12/2026 0,87 EUR/kg FOB",
   "14:26 Nguyên liệu công nghiệp 5958: Giá đường châu Âu ổn định, 10/12/2026",
   "14:26 Nguyên liệu công nghiệp 5959: Theo hiệp hội ngành, xuất khẩu cà phê của Brazil tăng 24% trong tháng 11 nhờ nhu cầu từ Mỹ",
   "14:44 Nông sản 5960: Giá đậu tương giảm tại Ấn Độ và Biển Đen, 10/12/2026",
@@ -1834,6 +1834,7 @@
   "16:49 Năng lượng 6293: Lực lượng Hải quân Vệ binh Cách mạng Iran cho biết hai tàu chở dầu đã va phải thủy lôi tại eo biển Hormuz, gây nổ và cháy",
   "16:55 Năng lượng 6294: UKMTO: Xuồng cao tốc nổ nhiều phát súng vào tàu chở dầu, đội bảo vệ vũ trang bắn trả và xuồng rời đi",
   "17:09 Vĩ mô 6299: Theo ING, mở rộng trung tâm dữ liệu và đầu tư AI đang thúc đẩy tăng trưởng kinh tế Anh",
-  "17:10 Vĩ mô 6300: Theo nguồn tin thị trường, BOJ thấy đủ điều kiện để tiếp tục tăng lãi suất sau động thái tiếp theo"
+  "17:10 Vĩ mô 6300: Theo nguồn tin thị trường, BOJ thấy đủ điều kiện để tiếp tục tăng lãi suất sau động thái tiếp theo",
+  "17:19 Vĩ mô 6301: BOJ có thể tiếp tục tăng lãi suất sau đợt tăng dự kiến tuần tới, một số quan chức hướng tới mức 2%"
  ]
 }
