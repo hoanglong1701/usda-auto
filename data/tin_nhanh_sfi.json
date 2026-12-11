@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13409,
+  "SFI Thông tin FA": 13410,
   "SFI - Báo cáo hàng hóa": 420,
-  "SFI Thông tin Nông sản": 1845
+  "SFI Thông tin Nông sản": 1846
  },
  "hash": [
   "42fcba482763",
@@ -1541,11 +1541,11 @@
   "45ab7f9e9d5e",
   "5b6353832c4f",
   "6438bcef7910",
-  "688931d10c48"
+  "688931d10c48",
+  "575394c10277"
  ],
- "luot": "2026-12-11 09:30",
+ "luot": "2026-12-11 09:35",
  "bai": [
-  "14:45 Năng lượng 5801: Theo EIA, sản lượng dầu thô Mỹ dự kiến đạt mức cao kỷ lục lần thứ tư liên tiếp vào năm 2026",
   "14:51 Kim loại 5804: Nhập khẩu đồng của Mỹ tăng lên mức kỷ lục trong tháng 10, đạt mức cao nhất trong 10 tháng của năm",
   "15:07 Nông sản 5805: Giá đậu tương tại Ukraine ngày 9/12/2026 ổn định ở mức 0,391 EUR/kg CPT",
   "15:07 Nông sản 5806: Giá ngô giảm nhẹ tại các thị trường nhập khẩu EU, ngày 09/12/2026",
@@ -1744,6 +1744,7 @@
   "09:10 Kim loại 6083: Các hợp đồng kim loại quý tương lai Trung Quốc tiếp tục giảm",
   "09:14 Nguyên liệu công nghiệp 6084: Dầu cọ tăng do dầu cọ Đại Liên mạnh hơn",
   "09:21 Năng lượng 6085: Dầu giảm sau khi Hạ viện Mỹ bỏ phiếu hạn chế cuộc chiến Iran, Netanyahu bị lật đổ",
-  "09:29 Kim loại 6086: Texas chi gần 500 triệu USD từ quỹ dự trữ để mua vàng thỏi"
+  "09:29 Kim loại 6086: Texas chi gần 500 triệu USD từ quỹ dự trữ để mua vàng thỏi",
+  "09:31 Nông sản 6087: Giá lúa mì Ukraine tăng nhẹ ngày 11/12/2026 lên 0,14 EUR/kg FCA do nông dân bán hạn chế, thời tiết trung tính và nhu cầu xuất khẩu ổn định, triển vọng ngắn hạn…"
  ]
 }
