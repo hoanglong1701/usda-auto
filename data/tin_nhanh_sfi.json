@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13480,
+  "SFI Thông tin FA": 13481,
   "SFI - Báo cáo hàng hóa": 421,
-  "SFI Thông tin Nông sản": 1865
+  "SFI Thông tin Nông sản": 1866
  },
  "hash": [
   "42fcba482763",
@@ -1604,12 +1604,12 @@
   "8953e80f0d5d",
   "fb94795c27fe",
   "6d167ebe231e",
-  "67981b1d0bfd"
+  "67981b1d0bfd",
+  "91bef875edbc",
+  "cb3947c7241b"
  ],
- "luot": "2026-12-11 15:30",
+ "luot": "2026-12-11 15:35",
  "bai": [
-  "03:10 Vĩ mô 5873: Warsh (Chủ tịch Fed): Một trong các nhóm đặc trách sẽ báo cáo kết quả tại cuộc họp FOMC tháng Giêng",
-  "04:25 Vĩ mô 5874: Trump: Hãy để nước Mỹ phát triển như chưa từng có!",
   "04:30 Nông sản 5875: Hợp đồng tương lai lúa mì Mỹ chạm mức thấp nhất của hợp đồng khi nguồn cung toàn cầu gây áp lực",
   "05:01 Vĩ mô 5876: Thăm dò ý kiến: 55% cho rằng việc tăng lãi suất của BoJ bị cản trở nếu một hoặc cả hai thành viên hội đồng quản trị mới có quan điểm ôn hòa",
   "05:01 Vĩ mô 5877: Thăm dò ý kiến: Những người kế nhiệm các thành viên hội đồng diều hâu của BoJ Takata, Tamura có thể sẽ ôn hòa, 58% các nhà kinh tế cho biết",
@@ -1807,6 +1807,8 @@
   "15:13 Năng lượng 6254: Giá dầu WTI giảm xuống dưới 78 USD/thùng, giảm 4,13% trong phiên",
   "15:14 Vĩ mô 6255: Ngân hàng Quốc gia Thụy Sĩ cho biết các công ty Thụy Sĩ đã đầu tư ròng 10 tỷ franc Thụy Sĩ (12 tỷ USD) vào các công ty con nước ngoài trong năm 2025, chủ yếu…",
   "15:20 Vĩ mô 6258: UBS dự báo Fed sẽ tăng lãi suất 25 điểm cơ bản vào tháng 1 và tháng 3 năm 2027, thay vì một lần tăng vào tháng 3 như dự báo trước đó",
-  "15:26 Năng lượng 6259: Giá dầu giảm hơn 4%, xuống mức thấp nhất bốn tháng"
+  "15:26 Năng lượng 6259: Giá dầu giảm hơn 4%, xuống mức thấp nhất bốn tháng",
+  "15:30 Nguyên liệu công nghiệp 6260: Giá đường giảm trên ICE, FOB Brazil đi ngang, 11/12/2026",
+  "15:30 Nông sản 6261: Giá ngô giảm xuống mức thấp nhất kể từ ngày 29/06 sau báo cáo WASDE tháng 12"
  ]
 }
