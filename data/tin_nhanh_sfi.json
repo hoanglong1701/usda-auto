@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13576,
+  "SFI Thông tin FA": 13579,
   "SFI - Báo cáo hàng hóa": 423,
-  "SFI Thông tin Nông sản": 1870
+  "SFI Thông tin Nông sản": 1871
  },
  "hash": [
   "42fcba482763",
@@ -1668,12 +1668,12 @@
   "7eeba6209b54",
   "6c27eb97582a",
   "f1dc4b2dc13c",
-  "2bdbcaad1fd8"
+  "2bdbcaad1fd8",
+  "e31a2ad71820",
+  "d1f1c3518ecd"
  ],
- "luot": "2026-12-11 22:00",
+ "luot": "2026-12-11 22:05",
  "bai": [
-  "22:12 Vĩ mô 6011: HSBC dự báo Fed sẽ tăng lãi suất 25 điểm cơ bản vào tháng 3/2027, trái với dự báo trước đó là giữ nguyên",
-  "22:18 Vĩ mô 6012: Hassett (Cố vấn cấp cao Nhà Trắng): Đạo luật Jones và việc cho phép thịt bò Brazil nhập khẩu đã ảnh hưởng đến CPI",
   "22:33 Năng lượng 6013: Hassett (Cố vấn cấp cao Nhà Trắng): Chi phí năng lượng đã qua đỉnh và hiện đang giảm",
   "22:56 Nông sản 6014: Argus dự báo vụ lúa mì 2027 của Ukraine có thể là vụ nhỏ nhất kể từ khi Nga tiến hành cuộc xâm lược toàn diện",
   "23:02 Vĩ mô 6015: Theo IMF, Fed đang đúng hướng trong chu kỳ thắt chặt tiền tệ. IMF hoàn toàn ủng hộ việc Fed tập trung vào ổn định giá cả và sẵn sàng hành động để đưa lạm phát…",
@@ -1871,6 +1871,8 @@
   "21:47 Vĩ mô 6356: Goolsbee (Fed): Tăng trưởng kinh tế vẫn duy trì ở mức vững chắc",
   "21:48 Vĩ mô 6357: Goolsbee (Fed): Lạm phát, ở mức tốt nhất, đã đình trệ, thậm chí có thể đang đi sai hướng",
   "21:49 Vĩ mô 6358: Goolsbee (Fed): Hoàn toàn có khả năng Fed đã chậm trễ trong việc hành động",
-  "21:51 Vĩ mô 6359: Goolsbee (Fed): Lạm phát dịch vụ cho thấy động lực đã chuyển từ các cú sốc cung sang cầu dư thừa"
+  "21:51 Vĩ mô 6359: Goolsbee (Fed): Lạm phát dịch vụ cho thấy động lực đã chuyển từ các cú sốc cung sang cầu dư thừa",
+  "22:01 Vĩ mô 6360: Goolsbee (Fed): Lạm phát dịch vụ được thúc đẩy bởi nhu cầu quá nóng, uy tín của Fed là yếu tố then chốt",
+  "22:02 Vĩ mô 6361: Goolsbee (Fed): Đầu tư nhanh vào AI là một chuyện"
  ]
 }
