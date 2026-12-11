@@ -43,7 +43,8 @@ D = datetime.date.fromisoformat
 FIX_KEEP = 6  # so tuan gan nhat tinh lai tuong quan
 FIX_CPI = 30  # so tuan gan nhat doi chieu CPI voi FRED
 CUA_SO = 60  # phien cua tuong quan truot
-FOMC = ["2026-10-28", "2026-12-09"]  # ngay cong bo; het lich thi msg nhac bo sung
+FOMC = ["2026-10-28", "2026-12-09", "2027-01-27", "2027-03-17", "2027-04-28", "2027-06-09", "2027-07-28",
+        "2027-09-15", "2027-11-17"]  # ngay cong bo (27/10/2027 chi ban chien luoc, khong quyet dinh); het lich thi msg nhac bo sung
 RX_TU = {"cpi10": "2026-09-11", "pce10": "2026-08-26"}  # bang tren trang 111 da co den cac ngay nay
 FRED_SERIES = "https://api.stlouisfed.org/fred/series"
 
