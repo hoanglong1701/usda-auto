@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13611,
+  "SFI Thông tin FA": 13612,
   "SFI - Báo cáo hàng hóa": 423,
   "SFI Thông tin Nông sản": 1873
  },
@@ -1696,11 +1696,11 @@
   "a04ba596aa9f",
   "8df44048ae35",
   "0bf343ce3225",
-  "a27e849a1e5d"
+  "a27e849a1e5d",
+  "01ad20445e1b"
  ],
- "luot": "2026-12-11 23:55",
+ "luot": "2026-12-12 00:00",
  "bai": [
-  "02:02 Kim loại 6042: Giá vàng giao ngay giảm xuống dưới 3.710 USD/ounce, giảm 3,22% trong phiên",
   "02:04 Vĩ mô 6043: Theo Bộ Tài chính Mỹ, thâm hụt ngân sách tính đến nay của năm tài khóa đạt 587 tỷ USD, tăng so với mức 458 tỷ USD cùng kỳ năm tài khóa 2026",
   "02:04 Vĩ mô 6044: Theo Bộ Tài chính Mỹ, thâm hụt ngân sách tháng 11 đạt 183 tỷ USD, thấp hơn mức ước tính 250 tỷ USD của thị trường nhưng cao hơn mức 173 tỷ USD của tháng 11/2025",
   "02:04 Vĩ mô 6045: Theo Bộ Tài chính Mỹ, thu thuế hải quan ròng của Mỹ trong tháng 11 đạt 19,9 tỷ USD, với tổng thu 25,58 tỷ USD và hoàn thuế 5,67 tỷ USD",
@@ -1899,6 +1899,7 @@
   "23:03 Năng lượng 6389: Dự luật nông nghiệp nhằm mở rộng tiếp cận xăng E15 đã được đệ trình tại Thượng viện",
   "23:05 Vĩ mô 6390: Barkin (Fed): Nền kinh tế nhìn chung chưa quá nóng, nhưng nhu cầu và tiêu dùng mạnh ở mọi lĩnh vực",
   "23:15 Vĩ mô 6391: Giới giao dịch phần lớn xóa bỏ các cược Fed sẽ tăng lãi suất trên hai lần trong năm 2027",
-  "23:48 Nguyên liệu công nghiệp 6392: Giá dầu cọ thô (CPO) được kỳ vọng phục hồi đà tăng khi tồn kho dầu cọ giảm bớt, theo PIVB"
+  "23:48 Nguyên liệu công nghiệp 6392: Giá dầu cọ thô (CPO) được kỳ vọng phục hồi đà tăng khi tồn kho dầu cọ giảm bớt, theo PIVB",
+  "23:55 Vĩ mô 6393: Luật sư của Thống đốc Fed Lisa Cook cảnh báo phiên điều trần tại Nhà Trắng có thể mở đường cho truy tố hình sự"
  ]
 }
