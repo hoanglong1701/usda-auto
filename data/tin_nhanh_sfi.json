@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13669,
+  "SFI Thông tin FA": 13675,
   "SFI - Báo cáo hàng hóa": 430,
-  "SFI Thông tin Nông sản": 1876
+  "SFI Thông tin Nông sản": 1877
  },
  "hash": [
   "42fcba482763",
@@ -1730,15 +1730,15 @@
   "870102a4a530",
   "99f23bb13242",
   "b7b4daa8a5ab",
-  "5e376befc7ae"
+  "5e376befc7ae",
+  "1a4590b23bed",
+  "3d543b61a266",
+  "1eca94262b67",
+  "ce3f6acd6555",
+  "e3f8b040f318"
  ],
- "luot": "2026-12-12 03:30",
+ "luot": "2026-12-12 03:35",
  "bai": [
-  "08:26 Vĩ mô 6076: PBOC bơm ròng 11,5 tỷ nhân dân tệ thông qua các hợp đồng mua lại đảo ngược; thoát ròng hàng tuần 457 tỷ nhân dân tệ",
-  "08:32 Nông sản 6077: Theo Tân Hoa Xã, sản lượng ngũ cốc Trung Quốc năm 2026 được dự báo đạt 722,35 triệu tấn, tăng 7,47 triệu tấn (1,0%) so với năm 2025",
-  "08:36 Vĩ mô 6078: State Street Investment Management: Nhật Bản có thể dùng công cụ của Fed để can thiệp vào đồng yên",
-  "08:42 Nông sản 6079: Sản lượng ngũ cốc Trung Quốc năm 2026 vượt 700 triệu tấn, năm thứ ba liên tiếp",
-  "08:44 Nguyên liệu công nghiệp 6080: Tồn kho dầu cọ Malaysia dự kiến lập kỷ lục",
   "09:07 Kim loại 6081: Giá vàng giao sau tại New York giảm 2% trong phiên xuống 3.670,60 USD/ounce",
   "09:07 Kim loại 6082: Giá bạc giao sau tại New York giảm 4% trong phiên, xuống 42,55 USD/ounce",
   "09:10 Kim loại 6083: Các hợp đồng kim loại quý tương lai Trung Quốc tiếp tục giảm",
@@ -1933,6 +1933,11 @@
   "03:00 Vĩ mô 6428: Cook (Fed): Fed đang nỗ lực tăng cường khả năng phòng vệ trước rủi ro không gian mạng",
   "03:03 Vĩ mô 6429: Theo NY Fed, trong giai đoạn từ 14/12 đến 14/01, Fed sẽ thực hiện 12,4 tỷ USD mua tái đầu tư và 10 tỷ USD mua quản lý dự trữ",
   "03:30 Nông sản 6430: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 08/12/2026",
-  "03:30 Năng lượng 6431: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế mua ròng đối với dầu WTI 20.366 hợp đồng xuống 45.139 hợp đồng"
+  "03:30 Năng lượng 6431: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế mua ròng đối với dầu WTI 20.366 hợp đồng xuống 45.139 hợp đồng",
+  "03:30 Kim loại 6432: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ tăng vị thế mua ròng đối với vàng COMEX 9.409 hợp đồng lên 101.971 hợp đồng",
+  "03:30 Năng lượng 6433: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ tăng vị thế bán ròng đối với các hợp đồng khí tự nhiên tại bốn thị trường NYMEX và ICE thêm 24.530 hợp…",
+  "03:31 Kim loại 6434: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ kỳ hạn 2 năm trên CBOT 88.385 hợp…",
+  "03:31 Kim loại 6435: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ Ultra trên CBOT 1.350 hợp đồng…",
+  "03:33 Nông sản 6436: Lúa mì giảm khi tin về lệnh ngừng bắn gây áp lực lên hợp đồng tương lai"
  ]
 }
