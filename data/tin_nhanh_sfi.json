@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13539,
+  "SFI Thông tin FA": 13541,
   "SFI - Báo cáo hàng hóa": 421,
-  "SFI Thông tin Nông sản": 1867
+  "SFI Thông tin Nông sản": 1868
  },
  "hash": [
   "42fcba482763",
@@ -1649,12 +1649,12 @@
   "070bce8f92e6",
   "6fff62e76c8b",
   "c3fac89d0c80",
-  "20665dffdd3d"
+  "20665dffdd3d",
+  "cdee7112cfd7",
+  "6e47cea26b2a"
  ],
- "luot": "2026-12-11 19:55",
+ "luot": "2026-12-11 20:00",
  "bai": [
-  "20:30 Vĩ mô 5989: MUFG: Fed phát tín hiệu kế hoạch tăng lãi suất ít nhất hai lần nữa trong năm 2027",
-  "20:30 Nông sản 5990: BÁO CÁO DOANH SỐ XUẤT KHẨU – TUẦN KẾT THÚC 03/12/2026",
   "20:30 Vĩ mô 5991: Số liệu kinh tế tháng 11 ở Mỹ: CPI toàn phần (YoY): 3,7% | dự báo 3,7%",
   "20:30 Nông sản 5992: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 03/12/2026",
   "20:32 Vĩ mô 5993: Các hợp đồng tương lai lãi suất ngắn hạn của Mỹ giảm sau khi có số liệu lạm phát",
@@ -1852,6 +1852,8 @@
   "19:08 Vĩ mô 6328: Theo Guardian, Mỹ đã chuyển 500 triệu USD tiền mặt cho ngân hàng trung ương Venezuela trong khoảng thời gian từ tháng 7 đến tháng 9",
   "19:11 Năng lượng 6336: Mỹ đã chuyển bằng đường hàng không 550 triệu USD tiền mặt tới Venezuela trong năm chuyến; việc sử dụng cuối cùng của số tiền có thể khó theo dõi",
   "19:20 Vĩ mô 6337: Khảo sát của Reuters: 34/60 nhà kinh tế dự báo BoE sẽ tăng lãi suất cơ bản lên 4,25% vào ngày 17/12, thay đổi so với khảo sát cập nhật ngày 10/12 khi đa số dự…",
-  "19:24 Nông sản 6338: Lukashenko: Belarus có thể cho phép quá cảnh ngũ cốc của Ukraine nếu không gây hại cho lợi ích của Nga"
+  "19:24 Nông sản 6338: Lukashenko: Belarus có thể cho phép quá cảnh ngũ cốc của Ukraine nếu không gây hại cho lợi ích của Nga",
+  "19:58 Vĩ mô 6341: Chủ tịch Ngân hàng Trung ương châu Âu (ECB) Christine Lagarde sẽ trở thành chủ tịch Diễn đàn Kinh tế Thế giới (WEF) vào nửa cuối tháng 3/2027",
+  "20:00 Vĩ mô 6342: Giá các hợp đồng tương lai trong nước Trung Quốc đa phần giảm khi bắt đầu phiên giao dịch đêm"
  ]
 }
