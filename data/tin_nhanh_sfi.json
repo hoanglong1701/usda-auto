@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13433,
+  "SFI Thông tin FA": 13435,
   "SFI - Báo cáo hàng hóa": 420,
   "SFI Thông tin Nông sản": 1851
  },
@@ -1562,12 +1562,12 @@
   "7dc90faac641",
   "973ce2a08eee",
   "f63da795773f",
-  "9b630e506917"
+  "9b630e506917",
+  "990afb957c57",
+  "a6178443f4aa"
  ],
- "luot": "2026-12-11 12:30",
+ "luot": "2026-12-11 12:48",
  "bai": [
-  "20:02 Nông sản 5827: Giá ngô giảm làm hạn chế tiêu thụ lúa mì làm thức ăn chăn nuôi tại Trung Quốc",
-  "20:10 Vĩ mô 5828: Lane (ECB): Người tiêu dùng tin rằng lạm phát sẽ đạt 2% trong trung hạn",
   "20:31 Năng lượng 5829: Theo Mehr, Iran cho biết một tàu chở dầu đã trúng mìn ở phía đông eo biển Hormuz hôm thứ Tư",
   "20:46 Vĩ mô 5831: Lãnh đạo EU dự kiến gặp Chủ tịch Trung Quốc Tập Cận Bình tại G20 khi căng thẳng thương mại gia tăng",
   "21:01 Nông sản 5832: Ngày 09/12/2026, USDA xác nhận hợp đồng xuất khẩu 132.000 tấn đậu tương của Mỹ đến Trung Quốc, giao trong niên vụ 2026/27",
@@ -1765,6 +1765,8 @@
   "12:13 Nguyên liệu công nghiệp 6166: Quan chức Bộ Năng lượng Indonesia cho biết: Hạn ngạch ban đầu năm 2027 cho dầu diesel sinh học từ dầu cọ được đặt ở mức 16,8 triệu kilolít",
   "12:24 Vĩ mô 6169: Lợi suất trái phiếu Chính phủ Trung Quốc kỳ hạn 30 năm giảm 6,5 điểm cơ bản xuống 3,825%",
   "12:28 Nông sản 6170: Thời tiết cực đoan làm giảm sản lượng lúa gạo toàn cầu, giá tăng cao nhất gần hai năm",
-  "12:29 Vĩ mô 6171: Các nhà kinh tế kéo dài dự báo ECB tăng lãi suất sang năm 2027 do rủi ro lạm phát gia tăng"
+  "12:29 Vĩ mô 6171: Các nhà kinh tế kéo dài dự báo ECB tăng lãi suất sang năm 2027 do rủi ro lạm phát gia tăng",
+  "12:32 Năng lượng 6172: Các hợp đồng tương lai liên quan đến dầu mở cửa thấp hơn giá tham chiếu vào giữa phiên",
+  "12:38 Vĩ mô 6173: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 10 năm giảm 10,5 điểm cơ bản xuống 2,530%"
  ]
 }
