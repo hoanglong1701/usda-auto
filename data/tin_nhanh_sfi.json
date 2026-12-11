@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13457,
-  "SFI - Báo cáo hàng hóa": 420,
-  "SFI Thông tin Nông sản": 1860
+  "SFI Thông tin FA": 13459,
+  "SFI - Báo cáo hàng hóa": 421,
+  "SFI Thông tin Nông sản": 1861
  },
  "hash": [
   "42fcba482763",
@@ -1586,12 +1586,12 @@
   "d04356614fab",
   "d66c7aa66cd2",
   "fb891c760fc6",
-  "94a3d06a167d"
+  "94a3d06a167d",
+  "34ee552f19a4",
+  "5c50e4e7d4eb"
  ],
- "luot": "2026-12-11 14:25",
+ "luot": "2026-12-11 14:30",
  "bai": [
-  "02:07 Vĩ mô 5855: Theo Fed, hoạt động kinh tế đang mở rộng với tốc độ 'mạnh'; tăng trưởng năng suất mạnh nhờ đầu tư vốn 'vững chắc'",
-  "02:08 Năng lượng 5856: Một nghị sĩ Anh kêu gọi hành động chống lại một thương nhân dầu Iran",
   "02:12 Vĩ mô 5857: Michele (JPMorgan): Kỳ vọng lạm phát 2,7% năm tới là khá tệ",
   "02:33 Vĩ mô 5858: Warsh (Chủ tịch Fed): Fed đã bỏ phiếu tăng lãi suất nhằm hỗ trợ mục tiêu kép",
   "02:41 Vĩ mô 5859: Warsh (Chủ tịch Fed): Đồng USD tăng giá kể từ đợt tăng lãi suất tháng 9 đã tạo áp lực giảm lên lạm phát",
@@ -1789,6 +1789,8 @@
   "14:19 Nông sản 6213: Giá đậu tương tăng tại thị trường Trung Quốc, 11/12/2026 0,94 EUR/kg FOB",
   "14:19 Vĩ mô 6214: Trump nói sẽ gia hạn thỏa thuận đình chiến thương mại với Trung Quốc; Bắc Kinh kêu gọi thực hiện đồng thuận của lãnh đạo hai nước",
   "14:21 Năng lượng 6215: Hợp đồng tương lai dầu WTI giảm 4% trong phiên xuống 78,63 USD/thùng",
-  "14:21 Vĩ mô 6216: Trung Quốc sẽ dự Hội nghị thượng đỉnh các nhà lãnh đạo G20 lần thứ 21, theo Bộ Ngoại giao"
+  "14:21 Vĩ mô 6216: Trung Quốc sẽ dự Hội nghị thượng đỉnh các nhà lãnh đạo G20 lần thứ 21, theo Bộ Ngoại giao",
+  "14:29 Nông sản 6217: Argentina nâng dự báo sản lượng lúa mì lên 25 triệu tấn",
+  "14:29 Vĩ mô 6218: Theo Morgan Stanley, kỳ vọng tăng lãi suất của BOJ có thể sẽ được duy trì nếu Tankan đáp ứng dự báo"
  ]
 }
