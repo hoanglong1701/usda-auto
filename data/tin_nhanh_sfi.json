@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13474,
+  "SFI Thông tin FA": 13478,
   "SFI - Báo cáo hàng hóa": 421,
   "SFI Thông tin Nông sản": 1865
  },
@@ -1598,14 +1598,14 @@
   "8f7d532ca1a8",
   "888937762bfe",
   "d2877a7c5cf6",
-  "30bf0a30acbe"
+  "30bf0a30acbe",
+  "a23a69c26630",
+  "86ccae3446df",
+  "8953e80f0d5d",
+  "fb94795c27fe"
  ],
- "luot": "2026-12-11 15:10",
+ "luot": "2026-12-11 15:15",
  "bai": [
-  "02:57 Vĩ mô 5867: Warsh (Chủ tịch Fed): Không cho rằng lạm phát đã trở nên tồi tệ hơn kể từ khi tôi nhậm chức",
-  "02:58 Vĩ mô 5868: Warsh (Chủ tịch Fed): Lạm phát đến từ sự kết hợp của nhiều cú sốc và các quyết định chính sách trong quá khứ",
-  "02:59 Vĩ mô 5869: Warsh (Chủ tịch Fed): Cú sốc cung tích cực đang tác động đến nền kinh tế Mỹ",
-  "03:06 Vĩ mô 5870: Warsh (Chủ tịch Fed): Số đơn xin trợ cấp thất nghiệp hàng tuần là chỉ báo tốt nhất về thị trường lao động",
   "03:07 Vĩ mô 5871: Warsh (Chủ tịch Fed): Số lượng tin tuyển dụng tăng cho thấy có thể sẽ xuất hiện một số biến động trên thị trường lao động",
   "03:08 Vĩ mô 5872: Warsh (Chủ tịch Fed): Chính sách tiền tệ đang góp phần kéo lạm phát xuống",
   "03:10 Vĩ mô 5873: Warsh (Chủ tịch Fed): Một trong các nhóm đặc trách sẽ báo cáo kết quả tại cuộc họp FOMC tháng Giêng",
@@ -1801,6 +1801,10 @@
   "15:02 Nông sản 6243: Trung Quốc ban hành 23 tiêu chuẩn an toàn thực phẩm mới",
   "15:05 Vĩ mô 6245: Lợi suất trái phiếu chính phủ Anh kỳ hạn 30 năm giảm xuống 5,529%, mức thấp nhất từ tháng 7, giảm khoảng 2 điểm cơ bản trong phiên",
   "15:07 Nông sản 6246: Theo USDA, xuất khẩu dầu cọ của Indonesia niên vụ 2026/27 dự báo giảm 20% xuống còn 20 triệu tấn",
-  "15:10 Vĩ mô 6247: Lợi suất trái phiếu Chính phủ Đức kỳ hạn 10 năm giảm xuống mức thấp nhất bốn tháng, ở mức 3,114%"
+  "15:10 Vĩ mô 6247: Lợi suất trái phiếu Chính phủ Đức kỳ hạn 10 năm giảm xuống mức thấp nhất bốn tháng, ở mức 3,114%",
+  "15:11 Vĩ mô 6252: Tỷ giá EUR/USD tăng hơn 0,50% trong phiên, lên 1.0816. Tác động eurusd tăng; DXY giảm",
+  "15:11 Vĩ mô 6253: Lợi suất trái phiếu chính phủ Anh kỳ hạn 10 năm giảm xuống 5,068%, mức thấp nhất trong ba tháng",
+  "15:13 Năng lượng 6254: Giá dầu WTI giảm xuống dưới 78 USD/thùng, giảm 4,13% trong phiên",
+  "15:14 Vĩ mô 6255: Ngân hàng Quốc gia Thụy Sĩ cho biết các công ty Thụy Sĩ đã đầu tư ròng 10 tỷ franc Thụy Sĩ (12 tỷ USD) vào các công ty con nước ngoài trong năm 2025, chủ yếu…"
  ]
 }
