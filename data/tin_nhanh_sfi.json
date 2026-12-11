@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13520,
+  "SFI Thông tin FA": 13521,
   "SFI - Báo cáo hàng hóa": 421,
   "SFI Thông tin Nông sản": 1866
  },
@@ -1639,11 +1639,11 @@
   "c72e31efb2b6",
   "7aa8e32c8685",
   "8d97b5ff471e",
-  "77dda20de810"
+  "77dda20de810",
+  "a311f2ee9f81"
  ],
- "luot": "2026-12-11 18:20",
+ "luot": "2026-12-11 18:25",
  "bai": [
-  "15:55 Nông sản 5965: Giá lúa mì ổn định tại các thị trường xuất khẩu EU, 10/12/2026 0,14 EUR/kg FCA",
   "16:04 Vĩ mô 5966: UBS dự báo Fed sẽ tăng thêm 25 điểm cơ bản vào tháng 3/2027, thay vì một lần tăng vào tháng 1 như dự báo trước đó",
   "16:33 Năng lượng 5970: Nhật Bản đẩy mạnh quan hệ dầu mỏ với Trung Đông bất chấp rủi ro chiến sự với Iran",
   "17:43 Năng lượng 5971: Putin: Tình trạng thiếu nhiên liệu sẽ không trở nên nghiêm trọng",
@@ -1842,6 +1842,7 @@
   "17:46 Nông sản 6314: Australia tăng sản lượng và xuất khẩu lúa mạch, trong khi Ukraine cắt giảm lô hàng xuất khẩu",
   "17:49 Vĩ mô 6315: Hội đồng Nhà nước Trung Quốc do Thủ tướng Lý Cường chủ trì họp thảo luận các biện pháp thực hiện quyết định của Hội nghị Kinh tế Trung ương, xem xét tiến độ…",
   "17:51 Năng lượng 6316: Giá dầu Brent giảm xuống dưới 85 USD/thùng lần đầu tiên kể từ tháng 8",
-  "18:13 Vĩ mô 6317: Giảm lạm phát ở Venezuela phụ thuộc vào doanh số bán dầu và các giới hạn đối với tín dụng doanh nghiệp"
+  "18:13 Vĩ mô 6317: Giảm lạm phát ở Venezuela phụ thuộc vào doanh số bán dầu và các giới hạn đối với tín dụng doanh nghiệp",
+  "18:24 Năng lượng 6318: Gabon sẽ tăng giá nhiên liệu hơn 30% từ tháng 1 do chi phí trợ cấp tăng mạnh"
  ]
 }
