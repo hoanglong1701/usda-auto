@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13516,
+  "SFI Thông tin FA": 13519,
   "SFI - Báo cáo hàng hóa": 421,
   "SFI Thông tin Nông sản": 1866
  },
@@ -1637,11 +1637,11 @@
   "b7438e1d64a4",
   "799c9be5c6ad",
   "c72e31efb2b6",
-  "7aa8e32c8685"
+  "7aa8e32c8685",
+  "8d97b5ff471e"
  ],
- "luot": "2026-12-11 17:50",
+ "luot": "2026-12-11 17:55",
  "bai": [
-  "15:50 Nguyên liệu công nghiệp 5963: Giá dầu cọ Malaysia giảm, ngày 10/12/2026",
   "15:55 Nông sản 5964: Giá lúa mì giảm nhẹ tại Mỹ và EU, 10/12/2026",
   "15:55 Nông sản 5965: Giá lúa mì ổn định tại các thị trường xuất khẩu EU, 10/12/2026 0,14 EUR/kg FCA",
   "16:04 Vĩ mô 5966: UBS dự báo Fed sẽ tăng thêm 25 điểm cơ bản vào tháng 3/2027, thay vì một lần tăng vào tháng 1 như dự báo trước đó",
@@ -1840,6 +1840,7 @@
   "17:37 Năng lượng 6312: Theo giám đốc, tuyến đường ống CPC của Kazakhstan sẽ tăng lượng dầu vận chuyển lên 71,5 triệu tấn trong năm 2027",
   "17:45 Năng lượng 6313: Giá dầu WTI hiện ở 77,28 USD/thùng, Brent gần 85 USD/thùng; cả hai hợp đồng tương lai đều giảm hơn 5% trong phiên",
   "17:46 Nông sản 6314: Australia tăng sản lượng và xuất khẩu lúa mạch, trong khi Ukraine cắt giảm lô hàng xuất khẩu",
-  "17:49 Vĩ mô 6315: Hội đồng Nhà nước Trung Quốc do Thủ tướng Lý Cường chủ trì họp thảo luận các biện pháp thực hiện quyết định của Hội nghị Kinh tế Trung ương, xem xét tiến độ…"
+  "17:49 Vĩ mô 6315: Hội đồng Nhà nước Trung Quốc do Thủ tướng Lý Cường chủ trì họp thảo luận các biện pháp thực hiện quyết định của Hội nghị Kinh tế Trung ương, xem xét tiến độ…",
+  "17:51 Năng lượng 6316: Giá dầu Brent giảm xuống dưới 85 USD/thùng lần đầu tiên kể từ tháng 8"
  ]
 }
