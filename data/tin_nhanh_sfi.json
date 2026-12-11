@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13677,
+  "SFI Thông tin FA": 13679,
   "SFI - Báo cáo hàng hóa": 430,
   "SFI Thông tin Nông sản": 1877
  },
@@ -1735,11 +1735,11 @@
   "3d543b61a266",
   "1eca94262b67",
   "ce3f6acd6555",
-  "e3f8b040f318"
+  "e3f8b040f318",
+  "c3c720ea7276"
  ],
- "luot": "2026-12-12 03:40",
+ "luot": "2026-12-12 03:45",
  "bai": [
-  "09:07 Kim loại 6081: Giá vàng giao sau tại New York giảm 2% trong phiên xuống 3.670,60 USD/ounce",
   "09:07 Kim loại 6082: Giá bạc giao sau tại New York giảm 4% trong phiên, xuống 42,55 USD/ounce",
   "09:10 Kim loại 6083: Các hợp đồng kim loại quý tương lai Trung Quốc tiếp tục giảm",
   "09:14 Nguyên liệu công nghiệp 6084: Dầu cọ tăng do dầu cọ Đại Liên mạnh hơn",
@@ -1938,6 +1938,7 @@
   "03:30 Năng lượng 6433: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ tăng vị thế bán ròng đối với các hợp đồng khí tự nhiên tại bốn thị trường NYMEX và ICE thêm 24.530 hợp…",
   "03:31 Kim loại 6434: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ kỳ hạn 2 năm trên CBOT 88.385 hợp…",
   "03:31 Kim loại 6435: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ Ultra trên CBOT 1.350 hợp đồng…",
-  "03:33 Nông sản 6436: Lúa mì giảm khi tin về lệnh ngừng bắn gây áp lực lên hợp đồng tương lai"
+  "03:33 Nông sản 6436: Lúa mì giảm khi tin về lệnh ngừng bắn gây áp lực lên hợp đồng tương lai",
+  "03:44 Vĩ mô 6437: Fed sẽ tiếp tục mua tín phiếu kho bạc để quản lý dự trữ sau bốn tháng"
  ]
 }
