@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13512,
+  "SFI Thông tin FA": 13516,
   "SFI - Báo cáo hàng hóa": 421,
   "SFI Thông tin Nông sản": 1866
  },
@@ -1634,13 +1634,13 @@
   "021d3aea0b02",
   "2488cba28a78",
   "4f47ffefd6db",
-  "b7438e1d64a4"
+  "b7438e1d64a4",
+  "799c9be5c6ad",
+  "c72e31efb2b6",
+  "7aa8e32c8685"
  ],
- "luot": "2026-12-11 17:45",
+ "luot": "2026-12-11 17:50",
  "bai": [
-  "14:44 Nông sản 5960: Giá đậu tương giảm tại Ấn Độ và Biển Đen, 10/12/2026",
-  "15:14 Nông sản 5961: Giá lúa mì giảm tại Biển Đen, 10/12/2026 0,152 EUR/kg CPT",
-  "15:14 Nông sản 5962: Giá gạo nhích lên trên CBOT, FOB Ấn Độ đi ngang, 10/12/2026",
   "15:50 Nguyên liệu công nghiệp 5963: Giá dầu cọ Malaysia giảm, ngày 10/12/2026",
   "15:55 Nông sản 5964: Giá lúa mì giảm nhẹ tại Mỹ và EU, 10/12/2026",
   "15:55 Nông sản 5965: Giá lúa mì ổn định tại các thị trường xuất khẩu EU, 10/12/2026 0,14 EUR/kg FCA",
@@ -1837,6 +1837,9 @@
   "17:10 Vĩ mô 6300: Theo nguồn tin thị trường, BOJ thấy đủ điều kiện để tiếp tục tăng lãi suất sau động thái tiếp theo",
   "17:19 Vĩ mô 6301: BOJ có thể tiếp tục tăng lãi suất sau đợt tăng dự kiến tuần tới, một số quan chức hướng tới mức 2%",
   "17:36 Vĩ mô 6311: Theo Ngân hàng Trung ương Anh (BoE), quy định mới về tái bảo hiểm có tài trợ sẽ có hiệu lực từ ngày 01/07/2027, giữ nguyên cấu trúc cơ bản của các đề xuất đưa…",
-  "17:37 Năng lượng 6312: Theo giám đốc, tuyến đường ống CPC của Kazakhstan sẽ tăng lượng dầu vận chuyển lên 71,5 triệu tấn trong năm 2027"
+  "17:37 Năng lượng 6312: Theo giám đốc, tuyến đường ống CPC của Kazakhstan sẽ tăng lượng dầu vận chuyển lên 71,5 triệu tấn trong năm 2027",
+  "17:45 Năng lượng 6313: Giá dầu WTI hiện ở 77,28 USD/thùng, Brent gần 85 USD/thùng; cả hai hợp đồng tương lai đều giảm hơn 5% trong phiên",
+  "17:46 Nông sản 6314: Australia tăng sản lượng và xuất khẩu lúa mạch, trong khi Ukraine cắt giảm lô hàng xuất khẩu",
+  "17:49 Vĩ mô 6315: Hội đồng Nhà nước Trung Quốc do Thủ tướng Lý Cường chủ trì họp thảo luận các biện pháp thực hiện quyết định của Hội nghị Kinh tế Trung ương, xem xét tiến độ…"
  ]
 }
