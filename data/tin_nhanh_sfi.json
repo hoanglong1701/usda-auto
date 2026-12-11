@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13437,
+  "SFI Thông tin FA": 13438,
   "SFI - Báo cáo hàng hóa": 420,
-  "SFI Thông tin Nông sản": 1852
+  "SFI Thông tin Nông sản": 1853
  },
  "hash": [
   "42fcba482763",
@@ -1566,12 +1566,12 @@
   "990afb957c57",
   "a6178443f4aa",
   "d04ba68ad28b",
-  "5073dae187df"
+  "5073dae187df",
+  "8b0facd699bd",
+  "9a485c02ef11"
  ],
- "luot": "2026-12-11 13:10",
+ "luot": "2026-12-11 13:15",
  "bai": [
-  "21:01 Nông sản 5832: Ngày 09/12/2026, USDA xác nhận hợp đồng xuất khẩu 132.000 tấn đậu tương của Mỹ đến Trung Quốc, giao trong niên vụ 2026/27",
-  "21:09 Vĩ mô 5833: Theo Goldman Sachs, Goldman Sachs dự báo lạm phát sẽ giảm đáng kể trong năm 2027 khi tác động của thuế quan, cú sốc năng lượng và áp lực giá từ AI suy yếu…",
   "21:16 Nguyên liệu công nghiệp 5834: Chính phủ nghiên cứu tính khả thi của việc nâng tỷ lệ pha trộn diesel sinh học",
   "21:39 Nông sản 5835: Thời tiết nông nghiệp: Mưa miền Nam mang lại sự nhẹ nhõm khi đất ướt làm chậm thu hoạch ngô",
   "21:48 Vĩ mô 5836: BoC: Tăng trưởng quý IV nhiều khả năng chậm lại do xuất khẩu bị kéo giảm bởi thuế quan mới của Mỹ. Tăng trưởng vẫn được kỳ vọng sẽ phục hồi vào đầu năm 2027",
@@ -1769,6 +1769,8 @@
   "12:32 Năng lượng 6172: Các hợp đồng tương lai liên quan đến dầu mở cửa thấp hơn giá tham chiếu vào giữa phiên",
   "12:38 Vĩ mô 6173: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 10 năm giảm 10,5 điểm cơ bản xuống 2,530%",
   "13:00 Năng lượng 6174: Hợp đồng tương lai dầu thô SC của Trung Quốc giảm 4% trong phiên xuống 567 nhân dân tệ/thùng",
-  "13:07 Nguyên liệu công nghiệp 6183: Giá đường thô giảm 10% trong tháng 11 do đồng real Brazil yếu; ước tính sản lượng Ấn Độ hỗ trợ giá: ISO"
+  "13:07 Nguyên liệu công nghiệp 6183: Giá đường thô giảm 10% trong tháng 11 do đồng real Brazil yếu; ước tính sản lượng Ấn Độ hỗ trợ giá: ISO",
+  "13:13 Nông sản 6197: Giá gạo tăng tại thị trường basmati Ấn Độ, 11 Dec 2026",
+  "13:13 Vĩ mô 6198: Lenk (DZ Bank): ECB có thể tăng lãi suất thêm 25 điểm cơ bản lên 2,75% vào tuần tới, rồi tăng tiếp lên 3% vào tháng 3"
  ]
 }
