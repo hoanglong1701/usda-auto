@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13554,
+  "SFI Thông tin FA": 13557,
   "SFI - Báo cáo hàng hóa": 421,
   "SFI Thông tin Nông sản": 1868
  },
@@ -1654,11 +1654,11 @@
   "6e47cea26b2a",
   "6f5bb113efca",
   "ee93bc943dce",
-  "693504e4a617"
+  "693504e4a617",
+  "3b06b1d1904d"
  ],
- "luot": "2026-12-11 20:45",
+ "luot": "2026-12-11 20:50",
  "bai": [
-  "20:37 Vĩ mô 5994: Lạm phát CPI tháng 11 ở Mỹ: CPI siêu lõi (Supercore) (YoY): 3,79%",
   "20:52 Năng lượng 5996: Theo Tass, Phó Thủ tướng Nga Novak: Nga nhìn thấy mình trong OPEC+ trong tương lai",
   "20:57 Năng lượng 5997: Các lô hàng dầu Vostok của Nga chuyển từ tuyến Bắc Cực sang hành trình qua kênh Suez đến châu Á",
   "21:02 Nông sản 5998: Xuất khẩu lúa mì của Nga giảm 20%, nhưng Moscow vẫn giữ vị trí nhà xuất khẩu hàng đầu thế giới",
@@ -1857,6 +1857,7 @@
   "20:00 Vĩ mô 6342: Giá các hợp đồng tương lai trong nước Trung Quốc đa phần giảm khi bắt đầu phiên giao dịch đêm",
   "20:06 Năng lượng 6343: Hội nghị công tác phát triển và cải cách quốc gia: Trung Quốc kiềm chế sử dụng than và tiêu thụ dầu, mở rộng nguồn cung điện xanh và phối hợp giữa điện toán…",
   "20:10 Nguyên liệu công nghiệp 6344: Các hợp đồng năng lượng và hóa dầu Trung Quốc giảm mạnh trong phiên",
-  "20:43 Năng lượng 6345: Giá dầu giảm mạnh tác động đến các cổ phiếu ngành năng lượng và hàng không ở Mỹ"
+  "20:43 Năng lượng 6345: Giá dầu giảm mạnh tác động đến các cổ phiếu ngành năng lượng và hàng không ở Mỹ",
+  "20:49 Năng lượng 6346: Quân đội Ukraine cho biết đã tấn công một nhà máy lọc dầu của Nga tại vùng Leningrad. Thông tin chưa được xác nhận độc lập"
  ]
 }
