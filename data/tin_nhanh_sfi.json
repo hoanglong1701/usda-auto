@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13468,
+  "SFI Thông tin FA": 13470,
   "SFI - Báo cáo hàng hóa": 421,
-  "SFI Thông tin Nông sản": 1862
+  "SFI Thông tin Nông sản": 1864
  },
  "hash": [
   "42fcba482763",
@@ -1593,12 +1593,12 @@
   "7e4610d232e7",
   "47612c956c39",
   "c4e7e86e37e7",
-  "0ebe3dd4ab72"
+  "0ebe3dd4ab72",
+  "5ca951bd189d",
+  "8f7d532ca1a8"
  ],
- "luot": "2026-12-11 15:00",
+ "luot": "2026-12-11 15:05",
  "bai": [
-  "02:45 Vĩ mô 5862: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm lần đầu tiên kể từ tháng 7/2025 vượt lợi suất kỳ hạn 5 năm",
-  "02:45 Vĩ mô 5863: Warsh (Chủ tịch Fed): Nền kinh tế đang mạnh, thị trường lao động về cơ bản đã cân bằng",
   "02:49 Vĩ mô 5864: Warsh (Chủ tịch Fed): Không muốn nói rằng thị trường chứng khoán không liên quan",
   "02:50 Năng lượng 5865: Venezuela cảnh báo Guyana không được tiếp tục thăm dò tại lô dầu ngoài khơi",
   "02:50 Nguyên liệu công nghiệp 5866: CECAFÉ – XUẤT KHẨU CÀ PHÊ BRAZIL – THÁNG 11/2026",
@@ -1796,6 +1796,8 @@
   "14:46 Vĩ mô 6236: CPI cuối cùng tháng 11 của Pháp tăng 2,8% so với cùng kỳ, thấp hơn mức dự báo 2,9% và kỳ trước",
   "14:49 Nông sản 6237: Giá lúa mì tại châu Âu tăng, 11/12/2026 0,26 EUR/kg FOB",
   "14:49 Nông sản 6238: Giá gạo ổn định tại Ấn Độ và Việt Nam, 11/12/2026",
-  "14:59 Kim loại 6239: Giá vàng giao ngay tăng 0,46% trong phiên, lên trên 3.700 USD/ounce"
+  "14:59 Kim loại 6239: Giá vàng giao ngay tăng 0,46% trong phiên, lên trên 3.700 USD/ounce",
+  "15:01 Nông sản 6242: Giá đại mạch tăng tại Ukraine và Đức, 11/12/2026 0,14 EUR/kg FCA",
+  "15:02 Nông sản 6243: Trung Quốc ban hành 23 tiêu chuẩn an toàn thực phẩm mới"
  ]
 }
