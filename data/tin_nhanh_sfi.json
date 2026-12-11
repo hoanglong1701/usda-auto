@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13417,
+  "SFI Thông tin FA": 13419,
   "SFI - Báo cáo hàng hóa": 420,
-  "SFI Thông tin Nông sản": 1849
+  "SFI Thông tin Nông sản": 1850
  },
  "hash": [
   "42fcba482763",
@@ -1548,12 +1548,12 @@
   "d6a7f4b0bbb8",
   "17a6c718d7a9",
   "2d96bef19c43",
-  "487a37a715c0"
+  "487a37a715c0",
+  "e6bb2d558a06",
+  "4dfcef8e9d50"
  ],
- "luot": "2026-12-11 10:30",
+ "luot": "2026-12-11 10:35",
  "bai": [
-  "15:49 Nông sản 5810: Giá ngô tại thị trường nhập khẩu EU giảm nhẹ ngày 9/12/2026 0,129 EUR/kg CPT",
-  "15:49 Nông sản 5811: Giá lúa mì giảm tại Biển Đen và EU, ngày 9/12/2026 0,152 EUR/kg CPT",
   "15:49 Nông sản 5812: Giá gạo ổn định tại Ấn Độ và Việt Nam, ngày 9/12/2026 0,87 EUR/kg FOB",
   "15:49 Nguyên liệu công nghiệp 5813: Giá cao su thị trường châu Á ngày 9/12",
   "15:55 Nguyên liệu công nghiệp 5814: Giá đường ICE No.11 giảm nhẹ trên toàn bộ các kỳ hạn",
@@ -1751,6 +1751,8 @@
   "09:52 Kim loại 6093: Hợp đồng bạc tương lai Thượng Hải có khối lượng giao dịch lớn nhất giảm 8% trong phiên xuống 10.067 nhân dân tệ/kg",
   "09:56 Nguyên liệu công nghiệp 6094: Tồn kho dầu cọ Malaysia được dự báo gây lo ngại về tình trạng dư cung, nhưng kỳ vọng sẽ hạ nhiệt sau tháng 2",
   "10:14 Nguyên liệu công nghiệp 6095: Giai đoạn tồi tệ nhất có thể đã qua với dầu cọ khi tồn kho được dự báo giảm bớt trong quý 1/2027, theo các nhà phân tích",
-  "10:15 Kim loại 6108: Vàng hướng tới mức giảm hàng tuần do đồng USD mạnh và triển vọng Fed thắt chặt tiền tệ"
+  "10:15 Kim loại 6108: Vàng hướng tới mức giảm hàng tuần do đồng USD mạnh và triển vọng Fed thắt chặt tiền tệ",
+  "10:31 Nguyên liệu công nghiệp 6146: Tại thời điểm giữa phiên, phần lớn các hợp đồng tương lai hàng hóa tháng gần nhất của Trung Quốc giảm",
+  "10:33 Vĩ mô 6147: Goldman Sachs dự báo BoJ tăng lãi suất 25 điểm cơ bản lên 1,5% tại cuộc họp 17-18/12"
  ]
 }
