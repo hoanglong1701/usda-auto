@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13497,
+  "SFI Thông tin FA": 13499,
   "SFI - Báo cáo hàng hóa": 421,
   "SFI Thông tin Nông sản": 1866
  },
@@ -1626,11 +1626,11 @@
   "e06d862ce507",
   "12ac52dd6c2a",
   "ef6e3463521e",
-  "a6035ed0bbdf"
+  "a6035ed0bbdf",
+  "7966b69055da"
  ],
- "luot": "2026-12-11 16:30",
+ "luot": "2026-12-11 16:35",
  "bai": [
-  "13:31 Nông sản 5952: Giá lúa mì tăng mạnh nhất trong một tuần nhờ lực mua bắt đáy trước báo cáo của USDA",
   "13:31 Nông sản 5953: Giá đậu tương tại Ấn Độ giảm, 10/12/2026 0,85 EUR/kg FOB",
   "13:31 Nguyên liệu công nghiệp 5954: Giá đường toàn cầu giảm nhẹ khi kỳ vọng nguồn cung cải thiện từ Brazil và một số nước châu Á",
   "14:00 Vĩ mô 5955: Lạm phát CPI tháng 11 ở Đức: Cùng của CPI hài hòa (MoM) (bản cuối): -0,6% | dự báo -0,6% | trước -0,6%",
@@ -1829,6 +1829,7 @@
   "16:04 Kim loại 6278: Giá vàng giao ngay vượt 3.720 USD/ounce, tăng hơn 1% trong phiên",
   "16:05 Năng lượng 6279: IEA hạ dự báo thặng dư dầu 2027, cảnh báo nguồn cung có thể thắt chặt hơn dự kiến",
   "16:06 Năng lượng 6280: Theo báo cáo hàng tháng của IEA, nguồn cung dầu ngoài OPEC+ dự kiến tăng 740.000 thùng/ngày trong năm 2026 và 2,7 triệu thùng/ngày trong năm 2027",
-  "16:06 Năng lượng 6281: Theo báo cáo hàng tháng của IEA, sản lượng OPEC+ dự kiến giảm 5,8 triệu thùng/ngày trong năm 2026 và tăng 3 triệu thùng/ngày trong năm 2027"
+  "16:06 Năng lượng 6281: Theo báo cáo hàng tháng của IEA, sản lượng OPEC+ dự kiến giảm 5,8 triệu thùng/ngày trong năm 2026 và tăng 3 triệu thùng/ngày trong năm 2027",
+  "16:32 Vĩ mô 6290: Khảo sát của Ngân hàng Trung ương Anh cho thấy kỳ vọng lạm phát một năm tới ở mức 3,5%, tăng từ 3,2% của tháng 8"
  ]
 }
