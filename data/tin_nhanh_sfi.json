@@ -5,8 +5,8 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13661,
-  "SFI - Báo cáo hàng hóa": 423,
+  "SFI Thông tin FA": 13669,
+  "SFI - Báo cáo hàng hóa": 430,
   "SFI Thông tin Nông sản": 1876
  },
  "hash": [
@@ -1728,12 +1728,12 @@
   "c4aea6fb3fe5",
   "2d73cf4c5ce2",
   "870102a4a530",
-  "99f23bb13242"
+  "99f23bb13242",
+  "b7b4daa8a5ab",
+  "5e376befc7ae"
  ],
- "luot": "2026-12-12 03:25",
+ "luot": "2026-12-12 03:30",
  "bai": [
-  "08:13 Kim loại 6074: Hợp đồng bạch kim tương lai có khối lượng giao dịch lớn nhất giảm hơn 5%, xuống 315,25 nhân dân tệ/gram",
-  "08:21 Vĩ mô 6075: PBOC đã thực hiện 256 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm hôm nay ở mức 1,25%, không thay đổi so với hoạt động trước đó",
   "08:26 Vĩ mô 6076: PBOC bơm ròng 11,5 tỷ nhân dân tệ thông qua các hợp đồng mua lại đảo ngược; thoát ròng hàng tuần 457 tỷ nhân dân tệ",
   "08:32 Nông sản 6077: Theo Tân Hoa Xã, sản lượng ngũ cốc Trung Quốc năm 2026 được dự báo đạt 722,35 triệu tấn, tăng 7,47 triệu tấn (1,0%) so với năm 2025",
   "08:36 Vĩ mô 6078: State Street Investment Management: Nhật Bản có thể dùng công cụ của Fed để can thiệp vào đồng yên",
@@ -1931,6 +1931,8 @@
   "02:53 Năng lượng 6426: Giá dầu Brent giao kỳ hạn đóng cửa ở mức 84,77 USD/thùng, giảm 5,41 USD, tương đương 6%",
   "02:54 Nguyên liệu công nghiệp 6427: Giá cà phê chịu áp lực giảm sau báo cáo cho thấy hoạt động bán hàng của Brazil đang chậm lại",
   "03:00 Vĩ mô 6428: Cook (Fed): Fed đang nỗ lực tăng cường khả năng phòng vệ trước rủi ro không gian mạng",
-  "03:03 Vĩ mô 6429: Theo NY Fed, trong giai đoạn từ 14/12 đến 14/01, Fed sẽ thực hiện 12,4 tỷ USD mua tái đầu tư và 10 tỷ USD mua quản lý dự trữ"
+  "03:03 Vĩ mô 6429: Theo NY Fed, trong giai đoạn từ 14/12 đến 14/01, Fed sẽ thực hiện 12,4 tỷ USD mua tái đầu tư và 10 tỷ USD mua quản lý dự trữ",
+  "03:30 Nông sản 6430: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 08/12/2026",
+  "03:30 Năng lượng 6431: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế mua ròng đối với dầu WTI 20.366 hợp đồng xuống 45.139 hợp đồng"
  ]
 }
