@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13600,
+  "SFI Thông tin FA": 13602,
   "SFI - Báo cáo hàng hóa": 423,
-  "SFI Thông tin Nông sản": 1871
+  "SFI Thông tin Nông sản": 1872
  },
  "hash": [
   "42fcba482763",
@@ -1685,15 +1685,15 @@
   "d39f81655a41",
   "dc5452c821b7",
   "4ad460f80f64",
-  "ba88796ab063"
+  "ba88796ab063",
+  "1ef1b0eaea3a",
+  "2a87f36febb5",
+  "33c37e91010c",
+  "6dbb55f5ba2e",
+  "8dfbfedc2a80"
  ],
- "luot": "2026-12-11 22:50",
+ "luot": "2026-12-11 23:00",
  "bai": [
-  "01:13 Nông sản 6031: Giá ngô giảm xuống mức thấp nhất trong 2 tuần sau khi USDA cắt giảm dự báo xuất khẩu",
-  "01:26 Kim loại 6032: Theo Ngân hàng Trung ương Chile, sản lượng đồng của Codelco trong tháng 10 giảm 5,1% so với cùng kỳ năm trước, xuống còn 105.300 tấn",
-  "01:26 Kim loại 6033: Theo Ủy ban Đồng Chile, sản lượng đồng của Escondida trong tháng 10 giảm 16,4% so với cùng kỳ năm trước, xuống còn 100.800 tấn",
-  "01:26 Kim loại 6034: Theo Ủy ban Đồng Chile, sản lượng đồng của mỏ Collahuasi trong tháng 10 tăng 3,4% so với cùng kỳ năm trước, đạt 36.200 tấn",
-  "01:30 Vĩ mô 6035: Pierrakakis (Bộ trưởng Tài chính EU): Lạm phát đã tăng, do các yếu tố địa chính trị thúc đẩy",
   "01:34 Kim loại 6036: Tại Sở Giao dịch Vàng Thượng Hải (Trung Quốc), hợp đồng vàng T+D giảm 1,29% xuống 800,21 nhân dân tệ/gram trong phiên tối thứ Năm, trong khi hợp đồng bạc T+D…",
   "01:34 Kim loại 6037: Phiên đêm: các hợp đồng tương lai giao dịch sôi động nhất khi đóng cửa",
   "01:37 Nông sản 6038: Theo WASDE, xuất khẩu ngô của Mỹ ảm đạm, trong khi đậu tương tăng trưởng mạnh",
@@ -1888,6 +1888,11 @@
   "22:22 Vĩ mô 6373: Barkin (Fed): Các câu hỏi then chốt về tác động của AI đối với lực lượng lao động là việc chuyển đổi diễn ra nhanh đến mức nào và sự lệch pha giữa việc làm và…",
   "22:22 Vĩ mô 6374: Barkin (Fed): Vấn đề then chốt của quá trình chuyển đổi lực lượng lao động do AI là tốc độ chuyển đổi và mức độ lệch pha giữa việc làm và kỹ năng",
   "22:28 Vĩ mô 6375: Barkin (Fed): Khó thấy thị trường lao động suy yếu trong năm 2027",
-  "22:31 Năng lượng 6376: Novak (Phó Thủ tướng Nga): Nga sẽ mở rộng năng lực xuất khẩu khí tự nhiên sang Trung Á"
+  "22:31 Năng lượng 6376: Novak (Phó Thủ tướng Nga): Nga sẽ mở rộng năng lực xuất khẩu khí tự nhiên sang Trung Á",
+  "22:51 Năng lượng 6382: Theo truyền thông nhà nước Serbia, Mỹ đã phê duyệt miễn trừ trừng phạt đối với NIS, công ty dầu khí Serbia do Nga kiểm soát",
+  "22:53 Nông sản 6383: Xuất khẩu ngũ cốc đường sắt của Nga đạt kỷ lục mới trong giai đoạn tháng 7 đến tháng 11",
+  "22:53 Nông sản 6384: Giá gạo đạt mức cao nhất trong gần hai năm khi vụ mùa của Ấn Độ thu hẹp",
+  "22:53 Nông sản 6385: CoBank: Việc mở rộng nhiên liệu sinh học sẽ thúc đẩy thị trường ngô và hạt có dầu của Mỹ trong năm 2027",
+  "22:53 Nông sản 6386: Giá lúa mì KC kỳ hạn tăng khi bên bán kiểm soát xu hướng chung của thị trường"
  ]
 }
