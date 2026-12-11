@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13430,
+  "SFI Thông tin FA": 13431,
   "SFI - Báo cáo hàng hóa": 420,
   "SFI Thông tin Nông sản": 1850
  },
@@ -1559,11 +1559,11 @@
   "29433d6f91f2",
   "6b87ca8e5fbc",
   "6eac9eeaa5d9",
-  "7dc90faac641"
+  "7dc90faac641",
+  "973ce2a08eee"
  ],
- "luot": "2026-12-11 12:20",
+ "luot": "2026-12-11 12:25",
  "bai": [
-  "19:18 Vĩ mô 5824: Khảo sát: 39/73 nhà kinh tế dự báo lãi suất tiền gửi ECB sẽ đạt đỉnh 3%, so với 25/71 trong khảo sát tháng 11",
   "19:18 Vĩ mô 5825: Khảo sát: cả 73 nhà kinh tế dự báo ECB sẽ tăng lãi suất tiền gửi lên 2,75% vào tháng 12",
   "19:47 Năng lượng 5826: Ukraine cho biết đã tấn công một kho dầu của Nga, gây cháy lớn",
   "20:02 Nông sản 5827: Giá ngô giảm làm hạn chế tiêu thụ lúa mì làm thức ăn chăn nuôi tại Trung Quốc",
@@ -1762,6 +1762,7 @@
   "12:02 Nông sản 6153: Nga cho biết đã tấn công cầu tại miền nam Kyiv, trạm biến áp vùng Kyiv và một tàu chở hàng ở Biển Đen",
   "12:13 Kim loại 6164: Đại sứ Nam Phi đề xuất thỏa thuận khoáng sản nhằm được mời tham dự G20 của Trump",
   "12:13 Năng lượng 6165: Theo một quan chức Bộ Năng lượng Indonesia, lượng phân phối dầu diesel sinh học đã đạt 15,4 triệu kilolít tính đến ngày 9/12",
-  "12:13 Nguyên liệu công nghiệp 6166: Quan chức Bộ Năng lượng Indonesia cho biết: Hạn ngạch ban đầu năm 2027 cho dầu diesel sinh học từ dầu cọ được đặt ở mức 16,8 triệu kilolít"
+  "12:13 Nguyên liệu công nghiệp 6166: Quan chức Bộ Năng lượng Indonesia cho biết: Hạn ngạch ban đầu năm 2027 cho dầu diesel sinh học từ dầu cọ được đặt ở mức 16,8 triệu kilolít",
+  "12:24 Vĩ mô 6169: Lợi suất trái phiếu Chính phủ Trung Quốc kỳ hạn 30 năm giảm 6,5 điểm cơ bản xuống 3,825%"
  ]
 }
