@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13629,
+  "SFI Thông tin FA": 13633,
   "SFI - Báo cáo hàng hóa": 423,
-  "SFI Thông tin Nông sản": 1874
+  "SFI Thông tin Nông sản": 1875
  },
  "hash": [
   "42fcba482763",
@@ -1702,14 +1702,14 @@
   "a438682358e0",
   "a3ae46c96888",
   "fd07a22f8cf5",
-  "70ab4897463c"
+  "70ab4897463c",
+  "621138a21117",
+  "053a50f09b36",
+  "75daa65d0c85",
+  "7245c65e54c4"
  ],
- "luot": "2026-12-12 01:30",
+ "luot": "2026-12-12 01:35",
  "bai": [
-  "02:23 Năng lượng 6048: Iran đóng cửa toàn bộ trường học và đại học do thiếu hụt khí đốt, theo các báo cáo",
-  "02:33 Nguyên liệu công nghiệp 6049: Giá cà phê Arabica được hỗ trợ bởi kỳ vọng về lệnh mua cân bằng lại chỉ số",
-  "02:36 Nguyên liệu công nghiệp 6050: Theo ICO, xuất khẩu cà phê xanh toàn cầu trong niên vụ 2025/26 đạt mức kỷ lục",
-  "02:41 Kim loại 6051: Giá vàng giao ngay xuống dưới 3.700 USD/ounce",
   "02:57 Năng lượng 6052: Cố vấn kinh tế hàng đầu của Venezuela dự kiến sản lượng dầu trung bình đạt 1,4 triệu thùng/ngày vào năm 2027",
   "03:41 Vĩ mô 6053: Chỉ số đô la Mỹ tăng mạnh",
   "03:54 Kim loại 6054: Giá bạc giao ngay giảm 7% trong phiên, xuống 43,68 USD/ounce",
@@ -1905,6 +1905,10 @@
   "01:02 Năng lượng 6396: Theo Baker Hughes, số giàn khoan dầu đang hoạt động tại Mỹ trong tuần kết thúc ngày 11/12 tăng lên 472 giàn, từ mức 470 giàn của tuần trước",
   "01:02 Năng lượng 6397: Theo Baker Hughes, số giàn khoan khí tự nhiên tại Mỹ trong tuần kết thúc ngày 11/12 giảm xuống còn 126 giàn, từ mức 127 giàn của tuần trước",
   "01:24 Năng lượng 6399: Wright (Bộ trưởng Năng lượng Mỹ): Thủy lôi ở eo biển Hormuz không phải là vấn đề có thể bỏ qua",
-  "01:27 Năng lượng 6400: Wright (Bộ trưởng Năng lượng Mỹ): Mỹ muốn có thêm tàu chở dầu đi qua eo biển Hormuz"
+  "01:27 Năng lượng 6400: Wright (Bộ trưởng Năng lượng Mỹ): Mỹ muốn có thêm tàu chở dầu đi qua eo biển Hormuz",
+  "01:31 Kim loại 6401: Giá vàng kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,87% lên 799,6 nhân dân tệ/gram khi đóng cửa phiên tối thứ Sáu ngày 11/12, trong khi bạc T+D giảm…",
+  "01:31 Kim loại 6402: Chốt phiên đêm hợp đồng tương lai",
+  "01:34 Năng lượng 6403: Theo ICE, vị thế mua ròng đầu cơ đối với hợp đồng tương lai dầu diesel giảm 9.856 hợp đồng xuống còn 41.601 hợp đồng trong tuần kết thúc ngày 08/12",
+  "01:35 Năng lượng 6404: Theo ICE, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế mua ròng đối với dầu Brent 35.252 hợp đồng xuống 140.012 hợp đồng"
  ]
 }
