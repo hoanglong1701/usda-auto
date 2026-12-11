@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13390,
+  "SFI Thông tin FA": 13391,
   "SFI - Báo cáo hàng hóa": 420,
-  "SFI Thông tin Nông sản": 1840
+  "SFI Thông tin Nông sản": 1841
  },
  "hash": [
   "42fcba482763",
@@ -1523,11 +1523,11 @@
   "05d33260c222",
   "7eb40ff95560",
   "d596a712f994",
-  "7bc26b4d31e7"
+  "7bc26b4d31e7",
+  "697e0e36fba5"
  ],
- "luot": "2026-12-11 07:55",
+ "luot": "2026-12-11 08:00",
  "bai": [
-  "08:36 Vĩ mô 5722: Kihara (Chánh văn phòng Nội các Nhật Bản): Chính sách tiền tệ của BoJ không nhằm mục đích tác động đến thị trường ngoại hối",
   "08:40 Năng lượng 5723: Giá dầu giảm nhẹ khi tồn kho dầu thô và nhiên liệu của Mỹ tăng",
   "08:59 Kim loại 5724: Vàng suy yếu khi thị trường chờ quyết định lãi suất của Fed",
   "09:59 Vĩ mô 5730: Trợ lý của Tổng thống Trump là Natalie Harp đã gửi email cho các thành viên hội đồng Fed yêu cầu cắt giảm lãi suất, theo CNBC",
@@ -1726,6 +1726,7 @@
   "06:51 Nông sản 6065: Theo USDA, báo cáo WASDE tháng 12 giữ nguyên dự báo lượng dầu đậu tương sử dụng cho nhiên liệu sinh học trong niên vụ 2026-27",
   "07:03 Nông sản 6066: Giá ngô xuống đáy tin tức khi USDA tăng dự báo tồn kho cuối vụ; đậu tương và lúa mì giữ đà tăng",
   "07:31 Vĩ mô 6067: Trump: Fed đang bóp nghẹt thị trường",
-  "07:35 Vĩ mô 6068: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 5 năm giảm 7 điểm cơ bản xuống còn 2%"
+  "07:35 Vĩ mô 6068: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 5 năm giảm 7 điểm cơ bản xuống còn 2%",
+  "08:00 Vĩ mô 6069: Các hợp đồng tương lai hàng hóa chính của Trung Quốc biến động trái chiều khi mở cửa"
  ]
 }
