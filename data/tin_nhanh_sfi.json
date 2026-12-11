@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13566,
+  "SFI Thông tin FA": 13568,
   "SFI - Báo cáo hàng hóa": 423,
   "SFI Thông tin Nông sản": 1869
  },
@@ -1660,12 +1660,12 @@
   "0d9cb744b628",
   "e43fbce9c19d",
   "e2c36e1c317d",
-  "2d95ac76fb2e"
+  "2d95ac76fb2e",
+  "fec43cef3d07",
+  "651ec124017d"
  ],
- "luot": "2026-12-11 21:15",
+ "luot": "2026-12-11 21:20",
  "bai": [
-  "21:19 Vĩ mô 6001: Trump: Tôi thất vọng về lãi suất",
-  "21:21 Năng lượng 6002: Chính phủ Nga cho biết đang xem xét mở rộng hạ tầng cảng để tiếp nhận thêm lượng nhiên liệu nhập khẩu",
   "21:25 Vĩ mô 6003: Tâm lý thị trường Mỹ: FOMC diều hâu hơn dự kiến, nhưng Warsh làm giảm bớt tính diều hâu",
   "21:44 Vĩ mô 6006: Theo khảo sát, một số nhà tạo lập thị trường trái phiếu chính phủ Anh (8/15 người) kỳ vọng BoE sẽ tăng lãi suất thêm 25 điểm cơ bản lên 4,25% vào ngày 17/12",
   "21:44 Nguyên liệu công nghiệp 6007: I-EU CEPA được thông qua bằng sắc lệnh tổng thống, mặt hàng từ dầu cọ đến cà phê sẽ được miễn thuế nhập khẩu vào châu Âu",
@@ -1863,6 +1863,8 @@
   "21:01 Nông sản 6348: Ngày 11/12/2026, USDA xác nhận các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 351.000 tấn grain sorghums đến Trung Quốc",
   "21:02 Vĩ mô 6349: Tâm lý thị trường Mỹ: Fed diều hâu hơn, CPI phù hợp dự báo khiến nhà đầu tư chuyển sang tâm lý tránh rủi ro",
   "21:04 Nông sản 6350: Các nhà xuất khẩu Mỹ bán 106.000 tấn đậu tương cho Trung Quốc",
-  "21:06 Năng lượng 6351: Trung tâm xuất khẩu dầu thô quan trọng của Saudi nối lại bốc hàng sau gần hai tuần tạm dừng"
+  "21:06 Năng lượng 6351: Trung tâm xuất khẩu dầu thô quan trọng của Saudi nối lại bốc hàng sau gần hai tuần tạm dừng",
+  "21:15 Vĩ mô 6352: Lợi suất trái phiếu chính phủ Anh kỳ hạn 10 năm giảm xuống 5,035%, mức thấp nhất trong ba tháng",
+  "21:18 Vĩ mô 6353: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm giảm xuống 4,737%, mức thấp nhất trong một tháng"
  ]
 }
