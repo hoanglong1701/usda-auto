@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13403,
+  "SFI Thông tin FA": 13405,
   "SFI - Báo cáo hàng hóa": 420,
   "SFI Thông tin Nông sản": 1844
  },
@@ -1535,12 +1535,12 @@
   "243b36ce2697",
   "8a0d5dbbddc0",
   "517ee98c7692",
-  "d195b5f45ed4"
+  "d195b5f45ed4",
+  "5bb0d7ea5954",
+  "c926e9a6b474"
  ],
- "luot": "2026-12-11 09:05",
+ "luot": "2026-12-11 09:10",
  "bai": [
-  "13:55 Nguyên liệu công nghiệp 5792: Mức thuế đề xuất nhằm bảo vệ các nhà sản xuất củ cải đường và mía đường của Mỹ",
-  "13:58 Vĩ mô 5793: Lescure (Bộ trưởng Tài chính Pháp): Tăng trưởng GDP năm 2026 sẽ gần mức 0,2%",
   "14:00 Nông sản 5795: Thương mại tháng 10 ở Đức: Xuất khẩu (đã điều chỉnh mùa vụ, MoM): -2,1% | dự báo -0,1% | trước 2,0%",
   "14:06 Nông sản 5796: Brazil giảm xuất khẩu đậu tương nhưng tăng lượng hàng chế biến xuất khẩu",
   "14:15 Năng lượng 5799: IOC của Ấn Độ mua dầu thô Basra Heavy giao hàng tháng 12–tháng 1, theo nguồn tin",
@@ -1738,6 +1738,8 @@
   "08:32 Nông sản 6077: Theo Tân Hoa Xã, sản lượng ngũ cốc Trung Quốc năm 2026 được dự báo đạt 722,35 triệu tấn, tăng 7,47 triệu tấn (1,0%) so với năm 2025",
   "08:36 Vĩ mô 6078: State Street Investment Management: Nhật Bản có thể dùng công cụ của Fed để can thiệp vào đồng yên",
   "08:42 Nông sản 6079: Sản lượng ngũ cốc Trung Quốc năm 2026 vượt 700 triệu tấn, năm thứ ba liên tiếp",
-  "08:44 Nguyên liệu công nghiệp 6080: Tồn kho dầu cọ Malaysia dự kiến lập kỷ lục"
+  "08:44 Nguyên liệu công nghiệp 6080: Tồn kho dầu cọ Malaysia dự kiến lập kỷ lục",
+  "09:07 Kim loại 6081: Giá vàng giao sau tại New York giảm 2% trong phiên xuống 3.670,60 USD/ounce",
+  "09:07 Kim loại 6082: Giá bạc giao sau tại New York giảm 4% trong phiên, xuống 42,55 USD/ounce"
  ]
 }
