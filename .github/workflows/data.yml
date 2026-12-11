@@ -90,7 +90,7 @@ jobs:
               "25 10 6 * *") JOB=fred_monthly;;
               "40 0 * * 2-6") JOB=yeu_to;;
               "15 1 * * 2,3,6") JOB=dinh_luong;;
-              "50 22 * * 1-5") JOB="kl_nlcn ns_enso";;
+              "50 22 * * 1-5") JOB="kl_nlcn ns_enso lai_suat_fed";;
               "0 3,9 * * 1-6") JOB=gia_vn;;
               "0 22 * * 0"|"50 12,13,14,15 * * 1-5"|"20 0 * * 2-6") JOB=lich_kt;;
               "0 21 * * 1-5"|"0 2 * * 1") JOB=cot;;
