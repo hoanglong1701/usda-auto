@@ -16,7 +16,7 @@ TRANG = [
     "/khuyen-nghi-ket-qua-khuyen-nghi/", "/tong-quat-kinh-te-the-gioi/",
     "/category/kim-loai/", "/category/nong-san/", "/category/nang-luong/",
     "/category/tin-tuc-vi-mo/", "/category/khuyen-nghi/", "/phan-tich-nang-luong/",
-    "/gia-ca-phe/",
+    "/gia-ca-phe/", "/kim-loai-quy/phan-tich-dinh-luong/", "/gia-ca-phe/phan-tich-dinh-luong/", "/gia-ca-phe/eudr/",
 ]
 # trinh duyet that (plugin cache khong phan biet thiet bi, nhung gui UA nhu nguoi doc)
 HDR = {"User-Agent": wp.UA, "Accept": "text/html", "Accept-Encoding": "gzip"}

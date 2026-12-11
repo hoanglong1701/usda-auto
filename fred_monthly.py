@@ -15,7 +15,7 @@ import wp
 import probe
 
 FRED_API = "https://api.stlouisfed.org/fred/series/observations"
-PAGE_ID = 111
+PAGE_ID = 6303  # tu 11/12/2026 widget #gdq, #gdfh chuyen tu trang 111 sang /kim-loai-quy/phan-tich-dinh-luong/
 
 
 def _fred_get(series_id, start, end, key):
