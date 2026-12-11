@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13445,
+  "SFI Thông tin FA": 13450,
   "SFI - Báo cáo hàng hóa": 420,
-  "SFI Thông tin Nông sản": 1856
+  "SFI Thông tin Nông sản": 1857
  },
  "hash": [
   "42fcba482763",
@@ -1576,14 +1576,14 @@
   "2ce4a323be04",
   "475410fa8aa1",
   "2ec924da95fd",
-  "e8dfde4eedcd"
+  "e8dfde4eedcd",
+  "f3e7429003f4",
+  "fe8250c4669e",
+  "57e930a0c64d",
+  "bee0b5b9f18d"
  ],
- "luot": "2026-12-11 14:00",
+ "luot": "2026-12-11 14:05",
  "bai": [
-  "01:26 Vĩ mô 5845: Greer (Đại diện Thương mại Mỹ): Sự thay đổi trong Quốc hội không làm thay đổi quá trình đàm phán với Canada",
-  "01:40 Vĩ mô 5846: Michele (JPMorgan): Khó có khả năng Fed cắt giảm lãi suất hoặc giữ nguyên; Fed nên tăng lãi suất theo kỳ vọng của thị trường",
-  "01:54 Vĩ mô 5847: Rajappa (Societe Generale): Mối lo ngại rộng hơn nằm ở lạm phát, vốn đang ở mức cao và dai dẳng",
-  "02:01 Vĩ mô 5848: Quyết định lãi suất ở Mỹ: 4,25% | Dự báo: 4,25% ; Kỳ trước: 4,00%",
   "02:01 Vĩ mô 5849: Fed nâng lãi suất 25 điểm cơ bản lên 4,00–4,25%, toàn bộ 12 thành viên đồng thuận với lần tăng thứ 2 của chu kỳ",
   "02:03 Vĩ mô 5850: Fed cho rằng bất định gắn liền với các diễn biến địa chính trị, nhưng chi tiêu trong nước vẫn bền bỉ",
   "02:04 Vĩ mô 5851: Các nhà hoạch định chính sách Fed dự báo tăng trưởng GDP năm 2027 đạt 2,5%, so với 2,4% trong tháng 9; tăng trưởng dài hạn ước tính 2,2%, so với 2,0% trong…",
@@ -1779,6 +1779,10 @@
   "13:34 Vĩ mô 6203: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm giảm xuống 4,8712%, mức thấp nhất trong hai tuần",
   "13:34 Vĩ mô 6204: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 30 năm giảm xuống 5,2559%, mức thấp nhất trong hai tuần",
   "13:35 Nông sản 6205: Giá thịt lợn bán buôn trung bình của Trung Quốc giảm 1,1% so với ngày trước đó",
-  "13:44 Kim loại 6206: Dây chuyền cán nóng thép silicon cao cấp 1.880 mm của Sinomach Heavy Equipment được đưa vào vận hành"
+  "13:44 Kim loại 6206: Dây chuyền cán nóng thép silicon cao cấp 1.880 mm của Sinomach Heavy Equipment được đưa vào vận hành",
+  "14:00 Vĩ mô 6207: Số liệu kinh tế tháng 10 ở Anh: GDP thực (YoY): 2,2% | dự báo 2,4% | trước 2,1%",
+  "14:00 Vĩ mô 6208: GDP Anh tháng 10 không đổi so với tháng trước, trái với dự báo tăng 0,1% và mức tăng 0,2% của tháng 9",
+  "14:01 Vĩ mô 6209: Phiên giữa ngày các hợp đồng tương lai chính tại Trung Quốc đại lục giảm mạnh",
+  "14:02 Vĩ mô 6210: Số liệu kinh tế tháng 11 ở Anh: Sản xuất công nghiệp MoM: 0,3% | dự báo 0,0% | trước 0,3%"
  ]
 }
