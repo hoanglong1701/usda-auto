@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13563,
+  "SFI Thông tin FA": 13565,
   "SFI - Báo cáo hàng hóa": 423,
   "SFI Thông tin Nông sản": 1869
  },
@@ -1659,11 +1659,11 @@
   "0926f1e63081",
   "0d9cb744b628",
   "e43fbce9c19d",
-  "e2c36e1c317d"
+  "e2c36e1c317d",
+  "2d95ac76fb2e"
  ],
- "luot": "2026-12-11 21:05",
+ "luot": "2026-12-11 21:10",
  "bai": [
-  "21:14 Nguyên liệu công nghiệp 6000: Indonesia lạc quan về mục tiêu sản xuất 16,7 triệu kilolít nhiên liệu diesel sinh học từ dầu cọ",
   "21:19 Vĩ mô 6001: Trump: Tôi thất vọng về lãi suất",
   "21:21 Năng lượng 6002: Chính phủ Nga cho biết đang xem xét mở rộng hạ tầng cảng để tiếp nhận thêm lượng nhiên liệu nhập khẩu",
   "21:25 Vĩ mô 6003: Tâm lý thị trường Mỹ: FOMC diều hâu hơn dự kiến, nhưng Warsh làm giảm bớt tính diều hâu",
@@ -1862,6 +1862,7 @@
   "20:57 Nông sản 6347: Ngày 10/12/2026, USDA xác nhận các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 130.000 tấn ngô đến điểm đến chưa xác định",
   "21:01 Nông sản 6348: Ngày 11/12/2026, USDA xác nhận các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 351.000 tấn grain sorghums đến Trung Quốc",
   "21:02 Vĩ mô 6349: Tâm lý thị trường Mỹ: Fed diều hâu hơn, CPI phù hợp dự báo khiến nhà đầu tư chuyển sang tâm lý tránh rủi ro",
-  "21:04 Nông sản 6350: Các nhà xuất khẩu Mỹ bán 106.000 tấn đậu tương cho Trung Quốc"
+  "21:04 Nông sản 6350: Các nhà xuất khẩu Mỹ bán 106.000 tấn đậu tương cho Trung Quốc",
+  "21:06 Năng lượng 6351: Trung tâm xuất khẩu dầu thô quan trọng của Saudi nối lại bốc hàng sau gần hai tuần tạm dừng"
  ]
 }
