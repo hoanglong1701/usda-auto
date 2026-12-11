@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13542,
+  "SFI Thông tin FA": 13545,
   "SFI - Báo cáo hàng hóa": 421,
   "SFI Thông tin Nông sản": 1868
  },
@@ -1651,12 +1651,12 @@
   "c3fac89d0c80",
   "20665dffdd3d",
   "cdee7112cfd7",
-  "6e47cea26b2a"
+  "6e47cea26b2a",
+  "6f5bb113efca",
+  "ee93bc943dce"
  ],
- "luot": "2026-12-11 20:05",
+ "luot": "2026-12-11 20:10",
  "bai": [
-  "20:30 Vĩ mô 5991: Số liệu kinh tế tháng 11 ở Mỹ: CPI toàn phần (YoY): 3,7% | dự báo 3,7%",
-  "20:30 Nông sản 5992: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 03/12/2026",
   "20:32 Vĩ mô 5993: Các hợp đồng tương lai lãi suất ngắn hạn của Mỹ giảm sau khi có số liệu lạm phát",
   "20:37 Vĩ mô 5994: Lạm phát CPI tháng 11 ở Mỹ: CPI siêu lõi (Supercore) (YoY): 3,79%",
   "20:52 Năng lượng 5996: Theo Tass, Phó Thủ tướng Nga Novak: Nga nhìn thấy mình trong OPEC+ trong tương lai",
@@ -1854,6 +1854,8 @@
   "19:20 Vĩ mô 6337: Khảo sát của Reuters: 34/60 nhà kinh tế dự báo BoE sẽ tăng lãi suất cơ bản lên 4,25% vào ngày 17/12, thay đổi so với khảo sát cập nhật ngày 10/12 khi đa số dự…",
   "19:24 Nông sản 6338: Lukashenko: Belarus có thể cho phép quá cảnh ngũ cốc của Ukraine nếu không gây hại cho lợi ích của Nga",
   "19:58 Vĩ mô 6341: Chủ tịch Ngân hàng Trung ương châu Âu (ECB) Christine Lagarde sẽ trở thành chủ tịch Diễn đàn Kinh tế Thế giới (WEF) vào nửa cuối tháng 3/2027",
-  "20:00 Vĩ mô 6342: Giá các hợp đồng tương lai trong nước Trung Quốc đa phần giảm khi bắt đầu phiên giao dịch đêm"
+  "20:00 Vĩ mô 6342: Giá các hợp đồng tương lai trong nước Trung Quốc đa phần giảm khi bắt đầu phiên giao dịch đêm",
+  "20:06 Năng lượng 6343: Hội nghị công tác phát triển và cải cách quốc gia: Trung Quốc kiềm chế sử dụng than và tiêu thụ dầu, mở rộng nguồn cung điện xanh và phối hợp giữa điện toán…",
+  "20:10 Nguyên liệu công nghiệp 6344: Các hợp đồng năng lượng và hóa dầu Trung Quốc giảm mạnh trong phiên"
  ]
 }
