@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13588,
+  "SFI Thông tin FA": 13591,
   "SFI - Báo cáo hàng hóa": 423,
   "SFI Thông tin Nông sản": 1871
  },
@@ -1678,11 +1678,11 @@
   "027134ced9e6",
   "1d9b3b83be7a",
   "f1c961f13ccf",
-  "c289c7222dd3"
+  "c289c7222dd3",
+  "a30a5d03994d"
  ],
- "luot": "2026-12-11 22:15",
+ "luot": "2026-12-11 22:20",
  "bai": [
-  "01:02 Vĩ mô 6024: Phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 30 năm ngày 10/12: lợi suất cao nhất 5,3%, giảm so với 5,441% trước đó",
   "01:02 Kim loại 6025: Tỷ lệ phân bổ ở mức lợi suất cao trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 30 năm đạt 56,65%, so với 21,29% trước đó",
   "01:02 Vĩ mô 6026: Tỷ lệ bid-cover trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 30 năm ngày 10/12 đạt 2,57, so với 2,36 trước đó",
   "01:09 Năng lượng 6027: Theo Fitch, nhu cầu dầu khí toàn cầu dự kiến phục hồi về mức trước chiến tranh vào tháng 10 và tiếp tục tăng trong năm 2027, bao gồm cả nhờ hoạt động tái tích…",
@@ -1881,6 +1881,7 @@
   "22:09 Vĩ mô 6366: Goolsbee (Fed): Lạm phát không có dấu hiệu biến mất trong năm qua",
   "22:10 Vĩ mô 6367: Goolsbee (Fed): Nếu lạm phát xấu đi, lộ trình tăng lãi suất sẽ dốc hơn",
   "22:12 Vĩ mô 6368: Goolsbee (Fed): Hiện chưa có bằng chứng rõ ràng cho thấy nền kinh tế đang quá nóng",
-  "22:14 Vĩ mô 6369: Goolsbee (Fed): Đáng lo ngại khi lạm phát do cú sốc cung đang chuyển thành lạm phát do cú sốc cầu"
+  "22:14 Vĩ mô 6369: Goolsbee (Fed): Đáng lo ngại khi lạm phát do cú sốc cung đang chuyển thành lạm phát do cú sốc cầu",
+  "22:15 Vĩ mô 6370: Barkin (Fed): Chi tiêu tiêu dùng vẫn sôi động, người dân có việc làm và tiền lương đi ngang hoặc tăng nhẹ"
  ]
 }
