@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13493,
+  "SFI Thông tin FA": 13496,
   "SFI - Báo cáo hàng hóa": 421,
   "SFI Thông tin Nông sản": 1866
  },
@@ -1623,13 +1623,13 @@
   "01d8511605ea",
   "1f4be0de2388",
   "a308090cbdfe",
-  "e06d862ce507"
+  "e06d862ce507",
+  "12ac52dd6c2a",
+  "ef6e3463521e",
+  "a6035ed0bbdf"
  ],
- "luot": "2026-12-11 16:06",
+ "luot": "2026-12-11 16:10",
  "bai": [
-  "13:19 Nguyên liệu công nghiệp 5949: Giá đường tại Ấn Độ hạ nhiệt, 10/12/2026",
-  "13:25 Nông sản 5950: Lúa mì Chicago tăng khỏi mức thấp nhất trong chín tháng khi gián đoạn ở Biển Đen làm giảm áp lực bán",
-  "13:31 Vĩ mô 5951: Xác suất lãi suất của Fed",
   "13:31 Nông sản 5952: Giá lúa mì tăng mạnh nhất trong một tuần nhờ lực mua bắt đáy trước báo cáo của USDA",
   "13:31 Nông sản 5953: Giá đậu tương tại Ấn Độ giảm, 10/12/2026 0,85 EUR/kg FOB",
   "13:31 Nguyên liệu công nghiệp 5954: Giá đường toàn cầu giảm nhẹ khi kỳ vọng nguồn cung cải thiện từ Brazil và một số nước châu Á",
@@ -1826,6 +1826,9 @@
   "16:03 Năng lượng 6275: Theo báo cáo hàng tháng của IEA, trong kịch bản cơ sở, tồn kho dầu thô và condensate đã cạn kiệt trong năm 2026 có thể sẽ không được bổ sung đầy đủ cho đến năm…",
   "16:03 Năng lượng 6276: Theo IEA, nguồn cung dầu toàn cầu tháng 11 giảm 2,3 triệu thùng/ngày, xuống còn 103,1 triệu thùng/ngày",
   "16:04 Năng lượng 6277: Theo IEA, nguồn cung dầu toàn cầu năm 2026 dự kiến giảm 5 triệu thùng/ngày, sâu hơn mức giảm 4,8 triệu thùng/ngày được dự báo trước đó",
-  "16:04 Kim loại 6278: Giá vàng giao ngay vượt 3.720 USD/ounce, tăng hơn 1% trong phiên"
+  "16:04 Kim loại 6278: Giá vàng giao ngay vượt 3.720 USD/ounce, tăng hơn 1% trong phiên",
+  "16:05 Năng lượng 6279: IEA hạ dự báo thặng dư dầu 2027, cảnh báo nguồn cung có thể thắt chặt hơn dự kiến",
+  "16:06 Năng lượng 6280: Theo báo cáo hàng tháng của IEA, nguồn cung dầu ngoài OPEC+ dự kiến tăng 740.000 thùng/ngày trong năm 2026 và 2,7 triệu thùng/ngày trong năm 2027",
+  "16:06 Năng lượng 6281: Theo báo cáo hàng tháng của IEA, sản lượng OPEC+ dự kiến giảm 5,8 triệu thùng/ngày trong năm 2026 và tăng 3 triệu thùng/ngày trong năm 2027"
  ]
 }
