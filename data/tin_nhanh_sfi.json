@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13652,
+  "SFI Thông tin FA": 13654,
   "SFI - Báo cáo hàng hóa": 423,
   "SFI Thông tin Nông sản": 1875
  },
@@ -1721,12 +1721,12 @@
   "6abbf24722ed",
   "2c57b1a06901",
   "5208aef9ca76",
-  "20b7f409c4ac"
+  "20b7f409c4ac",
+  "de7ff4b51fc7",
+  "bbf578d9792b"
  ],
- "luot": "2026-12-12 02:40",
+ "luot": "2026-12-12 02:45",
  "bai": [
-  "07:31 Vĩ mô 6067: Trump: Fed đang bóp nghẹt thị trường",
-  "07:35 Vĩ mô 6068: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 5 năm giảm 7 điểm cơ bản xuống còn 2%",
   "08:00 Vĩ mô 6069: Các hợp đồng tương lai hàng hóa chính của Trung Quốc biến động trái chiều khi mở cửa",
   "08:00 Kim loại 6070: Vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 2,64% xuống 789,26 nhân dân tệ/gram và bạc T+D giảm 5,88% xuống 10.206 nhân dân tệ/kg khi mở cửa phiên thứ Sáu",
   "08:01 Kim loại 6071: Hợp đồng bạc tương lai Thượng Hải có khối lượng giao dịch lớn nhất giảm gần 7%, xuống 10.200 nhân dân tệ/kg",
@@ -1924,6 +1924,8 @@
   "02:32 Năng lượng 6419: Hợp đồng tương lai xăng tháng 1 NYMEX đóng cửa ở mức 2,3563 USD/gallon",
   "02:32 Năng lượng 6420: Hợp đồng tương lai dầu diesel tháng 1 NYMEX đóng cửa ở mức 3,2193 USD/gallon",
   "02:34 Năng lượng 6421: Theo Báo cáo, IRGC bác bỏ nỗ lực của Mỹ nhằm nối lại đàm phán với Iran bằng viện trợ nhân đạo",
-  "02:39 Vĩ mô 6422: Cook (Fed): Fed tổ chức hội nghị ổn định tài chính vào 21/05/2027"
+  "02:39 Vĩ mô 6422: Cook (Fed): Fed tổ chức hội nghị ổn định tài chính vào 21/05/2027",
+  "02:41 Vĩ mô 6423: Waller (Fed): Mức tăng việc làm phi nông nghiệp hàng tháng từ 0 đến 50.000 có thể là \"bình thường mới\"",
+  "02:42 Vĩ mô 6424: Cook (Fed): Fed phải kiểm soát lạm phát"
  ]
 }
