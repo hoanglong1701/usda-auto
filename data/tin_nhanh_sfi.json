@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13401,
+  "SFI Thông tin FA": 13403,
   "SFI - Báo cáo hàng hóa": 420,
-  "SFI Thông tin Nông sản": 1842
+  "SFI Thông tin Nông sản": 1844
  },
  "hash": [
   "42fcba482763",
@@ -1533,12 +1533,12 @@
   "fceb8092e24e",
   "5e873cabeb89",
   "243b36ce2697",
-  "8a0d5dbbddc0"
+  "8a0d5dbbddc0",
+  "517ee98c7692",
+  "d195b5f45ed4"
  ],
- "luot": "2026-12-11 08:40",
+ "luot": "2026-12-11 08:45",
  "bai": [
-  "13:21 Vĩ mô 5790: Ueda (BoJ): Việc tăng lãi suất 25 bps sẽ làm tăng lãi suất mà BoJ phải trả cho khoản dự trữ của ngân hàng trung ương thêm 1 nghìn tỷ Yên mỗi năm",
-  "13:26 Vĩ mô 5791: Xác suất lãi suất của ECB",
   "13:55 Nguyên liệu công nghiệp 5792: Mức thuế đề xuất nhằm bảo vệ các nhà sản xuất củ cải đường và mía đường của Mỹ",
   "13:58 Vĩ mô 5793: Lescure (Bộ trưởng Tài chính Pháp): Tăng trưởng GDP năm 2026 sẽ gần mức 0,2%",
   "14:00 Nông sản 5795: Thương mại tháng 10 ở Đức: Xuất khẩu (đã điều chỉnh mùa vụ, MoM): -2,1% | dự báo -0,1% | trước 2,0%",
@@ -1736,6 +1736,8 @@
   "08:21 Vĩ mô 6075: PBOC đã thực hiện 256 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm hôm nay ở mức 1,25%, không thay đổi so với hoạt động trước đó",
   "08:26 Vĩ mô 6076: PBOC bơm ròng 11,5 tỷ nhân dân tệ thông qua các hợp đồng mua lại đảo ngược; thoát ròng hàng tuần 457 tỷ nhân dân tệ",
   "08:32 Nông sản 6077: Theo Tân Hoa Xã, sản lượng ngũ cốc Trung Quốc năm 2026 được dự báo đạt 722,35 triệu tấn, tăng 7,47 triệu tấn (1,0%) so với năm 2025",
-  "08:36 Vĩ mô 6078: State Street Investment Management: Nhật Bản có thể dùng công cụ của Fed để can thiệp vào đồng yên"
+  "08:36 Vĩ mô 6078: State Street Investment Management: Nhật Bản có thể dùng công cụ của Fed để can thiệp vào đồng yên",
+  "08:42 Nông sản 6079: Sản lượng ngũ cốc Trung Quốc năm 2026 vượt 700 triệu tấn, năm thứ ba liên tiếp",
+  "08:44 Nguyên liệu công nghiệp 6080: Tồn kho dầu cọ Malaysia dự kiến lập kỷ lục"
  ]
 }
