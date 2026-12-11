@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13387,
+  "SFI Thông tin FA": 13389,
   "SFI - Báo cáo hàng hóa": 420,
   "SFI Thông tin Nông sản": 1840
  },
@@ -1521,12 +1521,12 @@
   "c6d1c7279259",
   "e10ae9a703d3",
   "05d33260c222",
-  "7eb40ff95560"
+  "7eb40ff95560",
+  "d596a712f994",
+  "7bc26b4d31e7"
  ],
- "luot": "2026-12-11 07:30",
+ "luot": "2026-12-11 07:35",
  "bai": [
-  "08:31 Vĩ mô 5720: Chỉ số giá sản xuất (PPI) (MoM) tháng 11 ở Trung Quốc: -0,3% | Dự báo: - ; Kỳ trước: 0,7%",
-  "08:33 Vĩ mô 5721: Chỉ số giá tiêu dùng (CPI) (MoM) tháng 11 ở Trung Quốc: -0,2% | Dự báo: - ; Kỳ trước: 0,0%",
   "08:36 Vĩ mô 5722: Kihara (Chánh văn phòng Nội các Nhật Bản): Chính sách tiền tệ của BoJ không nhằm mục đích tác động đến thị trường ngoại hối",
   "08:40 Năng lượng 5723: Giá dầu giảm nhẹ khi tồn kho dầu thô và nhiên liệu của Mỹ tăng",
   "08:59 Kim loại 5724: Vàng suy yếu khi thị trường chờ quyết định lãi suất của Fed",
@@ -1724,6 +1724,8 @@
   "06:45 Nông sản 6063: Giá đậu tương tăng nhờ gia hạn đình chiến thương mại Mỹ–Trung, ngày 10/12/2026",
   "06:51 Nông sản 6064: Theo USDA, báo cáo WASDE tháng 12 giữ nguyên dự báo lượng ngô sử dụng cho sản xuất ethanol",
   "06:51 Nông sản 6065: Theo USDA, báo cáo WASDE tháng 12 giữ nguyên dự báo lượng dầu đậu tương sử dụng cho nhiên liệu sinh học trong niên vụ 2026-27",
-  "07:03 Nông sản 6066: Giá ngô xuống đáy tin tức khi USDA tăng dự báo tồn kho cuối vụ; đậu tương và lúa mì giữ đà tăng"
+  "07:03 Nông sản 6066: Giá ngô xuống đáy tin tức khi USDA tăng dự báo tồn kho cuối vụ; đậu tương và lúa mì giữ đà tăng",
+  "07:31 Vĩ mô 6067: Trump: Fed đang bóp nghẹt thị trường",
+  "07:35 Vĩ mô 6068: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 5 năm giảm 7 điểm cơ bản xuống còn 2%"
  ]
 }
