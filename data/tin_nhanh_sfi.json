@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13419,
+  "SFI Thông tin FA": 13420,
   "SFI - Báo cáo hàng hóa": 420,
   "SFI Thông tin Nông sản": 1850
  },
@@ -1550,11 +1550,11 @@
   "2d96bef19c43",
   "487a37a715c0",
   "e6bb2d558a06",
-  "4dfcef8e9d50"
+  "4dfcef8e9d50",
+  "b7e51e6b05d4"
  ],
- "luot": "2026-12-11 10:45",
+ "luot": "2026-12-11 10:50",
  "bai": [
-  "15:49 Nông sản 5812: Giá gạo ổn định tại Ấn Độ và Việt Nam, ngày 9/12/2026 0,87 EUR/kg FOB",
   "15:49 Nguyên liệu công nghiệp 5813: Giá cao su thị trường châu Á ngày 9/12",
   "15:55 Nguyên liệu công nghiệp 5814: Giá đường ICE No.11 giảm nhẹ trên toàn bộ các kỳ hạn",
   "16:01 Vĩ mô 5815: Viện kinh tế DIW của Đức dự báo tăng trưởng GDP Đức đạt 1,3% năm 2026, 0,9% năm 2027 và 0,4% năm 2028",
@@ -1753,6 +1753,7 @@
   "10:14 Nguyên liệu công nghiệp 6095: Giai đoạn tồi tệ nhất có thể đã qua với dầu cọ khi tồn kho được dự báo giảm bớt trong quý 1/2027, theo các nhà phân tích",
   "10:15 Kim loại 6108: Vàng hướng tới mức giảm hàng tuần do đồng USD mạnh và triển vọng Fed thắt chặt tiền tệ",
   "10:31 Nguyên liệu công nghiệp 6146: Tại thời điểm giữa phiên, phần lớn các hợp đồng tương lai hàng hóa tháng gần nhất của Trung Quốc giảm",
-  "10:33 Vĩ mô 6147: Goldman Sachs dự báo BoJ tăng lãi suất 25 điểm cơ bản lên 1,5% tại cuộc họp 17-18/12"
+  "10:33 Vĩ mô 6147: Goldman Sachs dự báo BoJ tăng lãi suất 25 điểm cơ bản lên 1,5% tại cuộc họp 17-18/12",
+  "10:47 Vĩ mô 6148: Khảo sát tiền lương của BoJ củng cố lập luận cho các đợt tăng lãi suất tiếp theo"
  ]
 }
