@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13452,
+  "SFI Thông tin FA": 13454,
   "SFI - Báo cáo hàng hóa": 420,
-  "SFI Thông tin Nông sản": 1859
+  "SFI Thông tin Nông sản": 1860
  },
  "hash": [
   "42fcba482763",
@@ -1582,12 +1582,12 @@
   "57e930a0c64d",
   "bee0b5b9f18d",
   "680eb2ccec4f",
-  "9d32ce64f3c8"
+  "9d32ce64f3c8",
+  "d04356614fab",
+  "d66c7aa66cd2"
  ],
- "luot": "2026-12-11 14:15",
+ "luot": "2026-12-11 14:20",
  "bai": [
-  "02:04 Vĩ mô 5851: Các nhà hoạch định chính sách Fed dự báo tăng trưởng GDP năm 2027 đạt 2,5%, so với 2,4% trong tháng 9; tăng trưởng dài hạn ước tính 2,2%, so với 2,0% trong…",
-  "02:05 Vĩ mô 5852: Dự báo trung vị của Fed cho thấy lạm phát PCE lõi năm 2027 ở mức 2,7%, năm 2028 ở mức 2,3%",
   "02:05 Vĩ mô 5853: Dự báo trung vị của Fed cho thấy lãi suất ở mức 4,1% vào năm '28 và 3,6% vào năm '29",
   "02:06 Vĩ mô 5854: Theo Fed, lạm phát ở mức 'cao' trong bối cảnh bất định về triển vọng kinh tế",
   "02:07 Vĩ mô 5855: Theo Fed, hoạt động kinh tế đang mở rộng với tốc độ 'mạnh'; tăng trưởng năng suất mạnh nhờ đầu tư vốn 'vững chắc'",
@@ -1785,6 +1785,8 @@
   "14:01 Vĩ mô 6209: Phiên giữa ngày các hợp đồng tương lai chính tại Trung Quốc đại lục giảm mạnh",
   "14:02 Vĩ mô 6210: Số liệu kinh tế tháng 11 ở Anh: Sản xuất công nghiệp MoM: 0,3% | dự báo 0,0% | trước 0,3%",
   "14:11 Nguyên liệu công nghiệp 6211: Sppoma: Sản lượng dầu cọ Malaysia giảm 8,2% trong 10 ngày đầu tháng 12 so với cùng kỳ tháng 11",
-  "14:13 Nông sản 6212: Giá đậu tương tăng tại thị trường Mỹ và Trung Quốc, 11/12/2026 0,83 EUR/kg FOB"
+  "14:13 Nông sản 6212: Giá đậu tương tăng tại thị trường Mỹ và Trung Quốc, 11/12/2026 0,83 EUR/kg FOB",
+  "14:19 Nông sản 6213: Giá đậu tương tăng tại thị trường Trung Quốc, 11/12/2026 0,94 EUR/kg FOB",
+  "14:19 Vĩ mô 6214: Trump nói sẽ gia hạn thỏa thuận đình chiến thương mại với Trung Quốc; Bắc Kinh kêu gọi thực hiện đồng thuận của lãnh đạo hai nước"
  ]
 }
