@@ -130,6 +130,16 @@
    "ke_tiep": "UNICA công bố mỗi nửa tháng trong mùa ép (tháng 4 đến tháng 11)",
    "link": "https://unicadata.com.br/",
    "nguon": ["https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Sugar+Annual_Brasilia_Brazil_BR2026-0020.pdf"]
+  },
+  {
+   "sp": "bo", "nhom": "nl", "org": "USDA",
+   "ten": "WASDE và Cotton: World Markets and Trade (tháng 12/2026)",
+   "ngay": "2026-12", "xu_huong": "thieu",
+   "so": [["Sản lượng thế giới 2026/27", "115,9 triệu kiện (2025/26: 121,8 triệu kiện)"], ["Tiêu thụ 2026/27", "122,9 triệu kiện (2025/26: 121,5 triệu kiện)"], ["Tồn kho cuối vụ 2026/27", "67,7 triệu kiện (đầu vụ: 74,6 triệu kiện)"], ["Sản xuất lớn nhất", "Trung Quốc 34,0 / Ấn Độ 22,5 / Brazil 19,0 / Mỹ 12,6 triệu kiện"], ["Xuất khẩu / nhập khẩu lớn nhất", "Brazil 16,5, Mỹ 12,5 / Việt Nam 8,3, Bangladesh 7,2 triệu kiện"]],
+   "y": "USDA dự báo thế giới thiếu hụt bông niên vụ 2026/27: tiêu thụ vượt sản lượng khoảng 7 triệu kiện, tồn kho cuối vụ giảm gần 7 triệu kiện. Việt Nam là nước nhập khẩu bông lớn nhất thế giới. Đơn vị kiện 480 lb (khoảng 218 kg).",
+   "ke_tiep": "Hằng tháng cùng WASDE, khoảng ngày 9 đến 12 (bản tiếp theo tháng 1/2027)",
+   "link": "https://www.fas.usda.gov/data/cotton-world-markets-and-trade",
+   "nguon": ["https://apps.fas.usda.gov/psdonline/app/index.html#/app/downloads"]
   }
  ]
 }
