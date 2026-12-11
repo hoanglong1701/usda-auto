@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13443,
+  "SFI Thông tin FA": 13444,
   "SFI - Báo cáo hàng hóa": 420,
-  "SFI Thông tin Nông sản": 1855
+  "SFI Thông tin Nông sản": 1856
  },
  "hash": [
   "42fcba482763",
@@ -1574,11 +1574,11 @@
   "b05505c401a5",
   "0cd79543753f",
   "2ce4a323be04",
-  "475410fa8aa1"
+  "475410fa8aa1",
+  "2ec924da95fd"
  ],
- "luot": "2026-12-11 13:35",
+ "luot": "2026-12-11 13:40",
  "bai": [
-  "00:18 Nông sản 5843: Sản lượng ngô của EU giảm xuống mức thấp nhất trong gần 20 năm do hạn hán",
   "00:32 Năng lượng 5844: Shell đang đàm phán với các bên mua nhằm tái khởi động nhà máy lọc dầu Louisiana đang ngừng hoạt động, theo nguồn tin",
   "01:26 Vĩ mô 5845: Greer (Đại diện Thương mại Mỹ): Sự thay đổi trong Quốc hội không làm thay đổi quá trình đàm phán với Canada",
   "01:40 Vĩ mô 5846: Michele (JPMorgan): Khó có khả năng Fed cắt giảm lãi suất hoặc giữ nguyên; Fed nên tăng lãi suất theo kỳ vọng của thị trường",
@@ -1777,6 +1777,7 @@
   "13:25 Nông sản 6201: Giá ngô tại Maharashtra và Biển Đen đi ngang trái chiều, ngày 11/12/2026 ngô tại Maharashtra đối mặt với sản lượng suy giảm, hỗ trợ giá nội địa",
   "13:31 Nông sản 6202: Giá lúa mì ổn định trên thị trường xuất khẩu EU, 11/12/2026 0,14 EUR/kg FCA",
   "13:34 Vĩ mô 6203: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm giảm xuống 4,8712%, mức thấp nhất trong hai tuần",
-  "13:34 Vĩ mô 6204: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 30 năm giảm xuống 5,2559%, mức thấp nhất trong hai tuần"
+  "13:34 Vĩ mô 6204: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 30 năm giảm xuống 5,2559%, mức thấp nhất trong hai tuần",
+  "13:35 Nông sản 6205: Giá thịt lợn bán buôn trung bình của Trung Quốc giảm 1,1% so với ngày trước đó"
  ]
 }
