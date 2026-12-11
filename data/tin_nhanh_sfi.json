@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13596,
+  "SFI Thông tin FA": 13599,
   "SFI - Báo cáo hàng hóa": 423,
   "SFI Thông tin Nông sản": 1871
  },
@@ -1683,11 +1683,11 @@
   "50b949eec565",
   "f1dfc6736590",
   "d39f81655a41",
-  "dc5452c821b7"
+  "dc5452c821b7",
+  "4ad460f80f64"
  ],
- "luot": "2026-12-11 22:25",
+ "luot": "2026-12-11 22:30",
  "bai": [
-  "01:11 Năng lượng 6029: Fitch nâng dự báo giá dầu Brent năm 2027 lên 90 USD/thùng từ mức 85 USD/thùng trước đó",
   "01:12 Năng lượng 6030: Fitch nâng dự báo giá khí tự nhiên châu Âu cho giai đoạn 2026-27",
   "01:13 Nông sản 6031: Giá ngô giảm xuống mức thấp nhất trong 2 tuần sau khi USDA cắt giảm dự báo xuất khẩu",
   "01:26 Kim loại 6032: Theo Ngân hàng Trung ương Chile, sản lượng đồng của Codelco trong tháng 10 giảm 5,1% so với cùng kỳ năm trước, xuống còn 105.300 tấn",
@@ -1886,6 +1886,7 @@
   "22:20 Vĩ mô 6371: Barkin (Fed): Thị trường lao động đang ở trạng thái \"kỳ lạ\", khi lực lượng lao động không tăng trưởng",
   "22:21 Vĩ mô 6372: Goolsbee (Fed): Tôi vẫn cho rằng thị trường việc làm khá mạnh",
   "22:22 Vĩ mô 6373: Barkin (Fed): Các câu hỏi then chốt về tác động của AI đối với lực lượng lao động là việc chuyển đổi diễn ra nhanh đến mức nào và sự lệch pha giữa việc làm và…",
-  "22:22 Vĩ mô 6374: Barkin (Fed): Vấn đề then chốt của quá trình chuyển đổi lực lượng lao động do AI là tốc độ chuyển đổi và mức độ lệch pha giữa việc làm và kỹ năng"
+  "22:22 Vĩ mô 6374: Barkin (Fed): Vấn đề then chốt của quá trình chuyển đổi lực lượng lao động do AI là tốc độ chuyển đổi và mức độ lệch pha giữa việc làm và kỹ năng",
+  "22:28 Vĩ mô 6375: Barkin (Fed): Khó thấy thị trường lao động suy yếu trong năm 2027"
  ]
 }
