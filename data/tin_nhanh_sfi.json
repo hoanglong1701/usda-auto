@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13466,
+  "SFI Thông tin FA": 13468,
   "SFI - Báo cáo hàng hóa": 421,
   "SFI Thông tin Nông sản": 1862
  },
@@ -1592,11 +1592,11 @@
   "b63ec9dbea48",
   "7e4610d232e7",
   "47612c956c39",
-  "c4e7e86e37e7"
+  "c4e7e86e37e7",
+  "0ebe3dd4ab72"
  ],
- "luot": "2026-12-11 14:55",
+ "luot": "2026-12-11 15:00",
  "bai": [
-  "02:43 Nguyên liệu công nghiệp 5861: Theo hiệp hội ngành hàng, xuất khẩu cà phê của Brazil trong tháng 11 tăng 24% so với cùng kỳ năm trước",
   "02:45 Vĩ mô 5862: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm lần đầu tiên kể từ tháng 7/2025 vượt lợi suất kỳ hạn 5 năm",
   "02:45 Vĩ mô 5863: Warsh (Chủ tịch Fed): Nền kinh tế đang mạnh, thị trường lao động về cơ bản đã cân bằng",
   "02:49 Vĩ mô 5864: Warsh (Chủ tịch Fed): Không muốn nói rằng thị trường chứng khoán không liên quan",
@@ -1795,6 +1795,7 @@
   "14:34 Kim loại 6219: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 2,61% xuống 789,5 nhân dân tệ/gram khi đóng cửa phiên 11/12; bạc T+D giảm 5,81% xuống 10.214 nhân dân tệ/kg",
   "14:46 Vĩ mô 6236: CPI cuối cùng tháng 11 của Pháp tăng 2,8% so với cùng kỳ, thấp hơn mức dự báo 2,9% và kỳ trước",
   "14:49 Nông sản 6237: Giá lúa mì tại châu Âu tăng, 11/12/2026 0,26 EUR/kg FOB",
-  "14:49 Nông sản 6238: Giá gạo ổn định tại Ấn Độ và Việt Nam, 11/12/2026"
+  "14:49 Nông sản 6238: Giá gạo ổn định tại Ấn Độ và Việt Nam, 11/12/2026",
+  "14:59 Kim loại 6239: Giá vàng giao ngay tăng 0,46% trong phiên, lên trên 3.700 USD/ounce"
  ]
 }
