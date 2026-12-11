@@ -3,7 +3,7 @@
 Khoa:
   lme  : gia cash + ton kho LME 6 kim loai (nguon westmetall, 2 nam, diem cuoi moi tuan + phien moi nhat)
   mcs  : top nuoc san xuat theo USGS Mineral Commodity Summaries (cap nhat khi co ban nam moi)
-  psd  : can doi cung cau the gioi ca phe, duong cua USDA (PSD), 6 nien vu gan nhat
+  psd  : can doi cung cau the gioi ca phe, duong, bong cua USDA (PSD), 6 nien vu gan nhat
   bc   : tom tat bao cao cung cau (ICSG, ILZSG, INSG, IAI, ITA, ICO, ISO, CONAB, Cecafe, UNICA...)
          doc tu data/bao_cao.json trong repo (tac vu Claude dinh ky cap nhat file nay)
 """
@@ -28,8 +28,10 @@ NAMES = {"UNITED STATES": "Mỹ", "CONGO (KINSHASA)": "CHDC Congo", "KAZAKHSTAN"
          "NEW CALEDONIA": "New Caledonia", "RWANDA": "Rwanda", "TAJIKISTAN": "Tajikistan",
          "LAOS": "Lào", "BURMA": "Myanmar", "OTHER COUNTRIES": "Các nước khác",
          "KOREA, REPUBLIC OF": "Hàn Quốc", "UNITED ARAB EMIRATES": "UAE"}
-PSD = {"cf": "0711100", "su": "0612000"}
+PSD = {"cf": "0711100", "su": "0612000", "bo": "2631000"}
 PSD_ATTR = {"sx": 28, "tt": 125, "xk": 88, "nk": 57, "tk": 176, "dk": 20}
+# bong: tieu thu la Domestic Use (142), don vi nghin kien 480 lb
+PSD_ATTR_RIENG = {"bo": {"tt": 142}}
 
 
 def ten(s):
@@ -182,8 +184,9 @@ def psd():
             if not d:
                 continue
             v = {a: None for a in PSD_ATTR}
+            attr = dict(PSD_ATTR, **PSD_ATTR_RIENG.get(k, {}))
             for r in d:
-                for a, aid in PSD_ATTR.items():
+                for a, aid in attr.items():
                     if r.get("attributeId") == aid:
                         v[a] = r.get("value")
             # duong khong co dong Domestic Consumption: tinh tu can doi
@@ -195,6 +198,9 @@ def psd():
             if len(years) == 6:
                 break
         if len(years) < 3:
+            if k == "bo":      # bong them sau: loi thi bo qua, khong chan ca phe/duong
+                print("PSD bong qua it nien vu")
+                continue
             raise RuntimeError("PSD %s qua it nien vu" % k)
         res[k] = {"y": years, **{a: [r[a] for r in rows] for a in PSD_ATTR}}
     return res

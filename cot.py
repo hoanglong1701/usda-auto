@@ -26,12 +26,24 @@ SP = [
     ("039601", "gao", "Gạo thô (CBOT)", "ns"),
     ("083731", "arabica", "Cà phê arabica (ICE US)", "nlcn"), ("080732", "duong", "Đường 11 (ICE US)", "nlcn"),
     ("033661", "bong", "Bông (ICE US)", "nlcn"), ("073732", "ca_cao", "Ca cao (ICE US)", "nlcn"),
-    ("085692", "dong", "Đồng (COMEX)", "kl"), ("076651", "bach_kim", "Bạch kim (NYMEX)", "kl"),
-    ("075651", "paladi", "Palađi (NYMEX)", "kl"),
+    ("085692", "dong", "Đồng (COMEX)", "kl"),
+    ("LME_CA", "dong_lme", "Đồng (LME)", "kl"), ("LME_AH", "nhom_lme", "Nhôm (LME)", "kl"), ("LME_ZS", "kem_lme", "Kẽm (LME)", "kl"),
+    ("LME_NI", "niken_lme", "Niken (LME)", "kl"), ("LME_PB", "chi_lme", "Chì (LME)", "kl"), ("LME_SN", "thiec_lme", "Thiếc (LME)", "kl"),
+    ("076651", "bach_kim", "Bạch kim (NYMEX)", "kl"), ("075651", "paladi", "Palađi (NYMEX)", "kl"),
     ("088691", "vang", "Vàng (COMEX)", "vb"), ("084691", "bac", "Bạc (COMEX)", "vb"),
-    ("067651", "wti", "Dầu thô WTI (NYMEX)", "nl"), ("023651", "khi", "Khí tự nhiên Henry Hub (NYMEX)", "nl"),
+    ("067651", "wti", "Dầu thô WTI (NYMEX)", "nl"), ("ICE_B", "brent", "Dầu Brent (ICE Europe)", "nl"),
+    ("023651", "khi", "Khí tự nhiên Henry Hub (NYMEX)", "nl"),
     ("ICE_RC", "robusta", "Cà phê robusta (ICE London)", "cp"),
 ]
+# Nguon ngoai CFTC: ICE Futures Europe (robusta Combined, Brent chi tuong lai), LME (MiFID II COTR, tuong lai + quyen chon quy delta)
+SRC = {"ICE_RC": "icer", "ICE_B": "ice"}
+# LME Commitments of Traders: tep xlsx moi tuan, vi the chot thu Sau, cong bo thu Ba (le thi thu Tu).
+# Duong dan: /-/media/files/data/cotrs/<thu muc>/mifid-weekly-cotr-report--<ma>--<DDMMYYYY ngay cong bo>.xlsx
+# (trang danh sach lme.com bi Cloudflare chan script, nhung tep xlsx tai thang duoc). Mau tep tuan hien tai co tu 2026.
+LME_KIM = {"LME_CA": ("ca-copper", "ca"), "LME_AH": ("ah-aluminium", "ah"), "LME_ZS": ("zs-zinc", "zs"),
+           "LME_NI": ("ni-nickel", "ni"), "LME_PB": ("pb-lead", "pb"), "LME_SN": ("sn-tin", "sn")}
+LME_URL = "https://www.lme.com/-/media/files/data/cotrs/%s/mifid-weekly-cotr-report--%s--%s.xlsx"
+LME_TUAN = 30
 ICE_URL = "https://www.ice.com/publicdocs/futures/COTHist%d.csv"
 # Tu 11/2026 ICE dua tep nam hien tai sang thu muc cot_report/automated (tep cu ngung o 03/11/2026).
 # Doc ca 2 duong dan, duong dan moi doc sau nen ghi de khi trung tuan.
@@ -54,8 +66,8 @@ def _rows(text):
             yield r
 
 
-def tai():
-    """{ma: {ngay: {truong: so}}}"""
+def tai(old=None):
+    """{ma: {ngay: {truong: so}}}; old = doi tuong da ghi lan truoc (de noi tiep chuoi LME)."""
     ma = {c for c, *_ in SP}
     out = {}
     nam = datetime.date.today().year
@@ -82,23 +94,31 @@ def tai():
                 out.setdefault(c, {})[d] = {k: int(float(r[i].strip() or 0)) for k, i in COL.items()}
             except ValueError:
                 continue
-    rc = {}
+    rc, brent = {}, {}
     try:
-        rc = ice_robusta()
+        rc, brent = ice_tai()
     except Exception as e:  # noqa  ICE loi thi van ghi phan CFTC
-        print("ICE robusta loi:", str(e)[:150])
+        print("ICE loi:", str(e)[:150])
     try:
         them_iandm(rc)
     except Exception as e:  # noqa
         print("I&M robusta loi:", str(e)[:150])
     if rc:
         out["ICE_RC"] = rc
+    if brent:
+        out["ICE_B"] = brent
+    try:
+        out.update(lme_tai(old))
+    except Exception as e:  # noqa  LME loi thi van ghi phan con lai
+        print("LME loi:", str(e)[:150])
     return out
 
 
-def ice_robusta():
-    """{ngay: {truong: so}} cua robusta London, Futures and Options (Combined), cung chuan voi so I&M Smith."""
-    out = {}
+def ice_tai():
+    """(robusta, brent): {ngay: {truong: so}}.
+    Robusta London: Futures and Options (Combined), cung chuan voi so I&M Smith.
+    Brent: chi hop dong tuong lai (FutOnly), cung chuan voi WTI cua CFTC (Futures Only)."""
+    rc, br = {}, {}
     nam = datetime.date.today().year
     for url in [u % y for y in (nam - 2, nam - 1, nam) for u in ICE_URLS]:
         r = requests.get(url, headers=UA, timeout=120)
@@ -109,11 +129,89 @@ def ice_robusta():
             continue
         cot = {x.strip(): i for i, x in enumerate(dong[0])}
         for x in dong[1:]:
-            if len(x) < len(cot) or "Robusta Coffee" not in x[0] or x[cot["FutOnly_or_Combined"]].strip() != "Combined":
+            if len(x) < len(cot):
+                continue
+            loai = x[cot["FutOnly_or_Combined"]].strip()
+            if "Robusta Coffee" in x[0] and loai == "Combined":
+                dich = rc
+            elif x[0].strip().startswith("ICE Brent Crude Futures -") and loai == "FutOnly":
+                dich = br
+            else:
                 continue
             d = datetime.datetime.strptime(x[cot["As_of_Date_Form_MM/DD/YYYY"]].strip(), "%m/%d/%Y").date().isoformat()
-            out[d] = {k: int(float(x[cot[t]].strip() or 0)) for k, t in COT_ICE.items()}
-    return out
+            dich[d] = {k: int(float(x[cot[t]].strip() or 0)) for k, t in COT_ICE.items()}
+    return rc, br
+
+
+def lme_doc(data):
+    """Doc 1 tep COTR LME (xlsx) -> (ngay chot, {truong: so}).
+    Nhom MiFID: quy dau tu (Investment Funds) ~ quy dau co; doanh nghiep thuong mai (Commercial Undertakings)
+    ~ nha san xuat, thuong mai; cong ty dau tu, ngan hang (Investment Firms or credit institutions) dat o o swap;
+    to chuc tai chinh khac + doanh nghiep co nghia vu phat thai dat o o to chuc khac. Khong co nhom nho le."""
+    import openpyxl
+    # read_only=True chi doc duoc cot A (tep LME khai bao sai kich thuoc bang)
+    ws = openpyxl.load_workbook(io.BytesIO(data), data_only=True).worksheets[0]
+    hang = [list(r) for r in ws.iter_rows(values_only=True)]
+    ngay = None
+    for r in hang[:6]:
+        v = r[0] if r else None
+        if isinstance(v, datetime.datetime):
+            ngay = v.date().isoformat()
+        elif isinstance(v, str) and len(v) == 10 and v[4] == "-" and v[7] == "-":
+            ngay = v
+        if ngay:
+            break
+    tong = None
+    for r in hang:
+        if len(r) > 12 and r[2] == "Total" and isinstance(r[3], (int, float)):
+            tong = r
+            break
+    if not ngay or not tong:
+        raise RuntimeError("tep LME khong dung mau")
+    n = [float(x or 0) for x in tong[3:13]]
+    v = {"swl": n[0], "sws": n[1], "mml": n[2], "mms": n[3], "orl": n[4] + n[8], "ors": n[5] + n[9],
+         "pml": n[6], "pms": n[7]}
+    v = {k: int(round(x)) for k, x in v.items()}
+    v["oi"] = int(round(n[0] + n[2] + n[4] + n[6] + n[8]))
+    v["nrl"] = v["nrs"] = None
+    return ngay, v
+
+
+def lme_tai(old=None):
+    """{LME_xx: {ngay: {truong: so}}}: noi tiep chuoi da luu (old) va tai cac tuan con thieu, toi da LME_TUAN tuan."""
+    out = {c: {} for c in LME_KIM}
+    od = (old or {}).get("d") or {}
+    khoa = {c: k for c, k, *_ in SP}
+    truong = ("oi", "mml", "mms", "pml", "pms", "swl", "sws", "orl", "ors", "nrl", "nrs")
+    for c in LME_KIM:
+        x = od.get(khoa[c]) or {}
+        for i, d in enumerate(x.get("d") or []):
+            out[c][d] = {f: (x.get(f) or [None] * (i + 1))[i] for f in truong}
+    hom_nay = datetime.date.today()
+    thu6 = hom_nay - datetime.timedelta(days=(hom_nay.weekday() - 4) % 7)
+    cu = max((max(v) for v in out.values() if v), default="")
+    tuan = [thu6 - datetime.timedelta(weeks=w) for w in range(LME_TUAN)]
+    tuan = [f for f in tuan if f.isoformat() > cu and f + datetime.timedelta(days=4) <= hom_nay]
+    for f in sorted(tuan):
+        for lech in (4, 5, 3, 6, 7):          # thu Ba, thu Tu, thu Hai, thu Nam, thu Sau tuan sau
+            p = f + datetime.timedelta(days=lech)
+            if p > hom_nay:
+                break
+            ds = p.strftime("%d%m%Y")
+            r = requests.get(LME_URL % (LME_KIM["LME_CA"][0], "ca", ds), headers=UA, timeout=60)
+            if r.status_code != 200 or not r.content.startswith(b"PK"):
+                continue
+            for c, (tm, m) in LME_KIM.items():
+                rr = r if c == "LME_CA" else requests.get(LME_URL % (tm, m, ds), headers=UA, timeout=60)
+                if rr.status_code != 200 or not rr.content.startswith(b"PK"):
+                    continue
+                try:
+                    d, v = lme_doc(rr.content)
+                    out[c][d] = v
+                except Exception as e:  # noqa
+                    print("LME", c, ds, str(e)[:100])
+            break
+    return {c: v for c, v in out.items() if v}
 
 
 TRANG_TK = 1884  # du-lieu-ton-kho-ca-phe, khoa im.cot do job iandm_ca_phe ghi (I&M Smith cho phep 30/10/2026)
@@ -144,9 +242,14 @@ def dung(raw):
             # vi the rong quy dau co cho moi tuan (ICE hoac I&M) + danh sach tuan lay tu I&M Smith
             obj["d"][k]["mm"] = [s[d]["mm"] if "mm" in s[d] else s[d]["mml"] - s[d]["mms"] for d in ds]
             obj["d"][k]["im"] = [d for d in ds if s[d].get("nguon") == "im"]
-        obj["asof"] = max(obj["asof"], ds[-1])
-    if len(obj["sp"]) < len(SP) - 3:
-        raise RuntimeError("COT thieu nhieu hop dong (%d/%d)" % (len(obj["sp"]), len(SP)))
+        if c in SRC or c in LME_KIM:
+            obj["d"][k]["src"] = SRC.get(c, "lme")
+        if c[0].isdigit():   # ngay chot CFTC (thu Ba); LME chot thu Sau nen khong tinh vao asof
+            obj["asof"] = max(obj["asof"], ds[-1])
+    cftc = [c for c, *_ in SP if c[0].isdigit()]
+    co = [c for c, *_ in SP if c[0].isdigit() and raw.get(c)]
+    if len(co) < len(cftc) - 3:
+        raise RuntimeError("COT thieu nhieu hop dong CFTC (%d/%d)" % (len(co), len(cftc)))
     return obj
 
 
@@ -165,7 +268,8 @@ def tim_trang(s):
 
 def khoi(nhom):
     """Khoi HTML+JS hien thi COT cho mot nhom (khong dung ky tu va)."""
-    return KHOI.replace("__NHOM__", nhom).replace("__TEN__", TEN_NHOM[nhom])
+    nguon = {"kl": "CFTC, LME", "nl": "CFTC, ICE"}.get(nhom, "CFTC")
+    return KHOI.replace("Vị thế COT (CFTC)", "Vị thế COT (%s)" % nguon).replace("__NHOM__", nhom).replace("__TEN__", TEN_NHOM[nhom])
 
 
 def chen_khoi(notes):
@@ -181,23 +285,22 @@ def chen_khoi(notes):
 def run(dry=False):
     if not wp.enabled():
         raise RuntimeError("Thieu WP_URL/WP_USER/WP_APP_PASSWORD")
-    obj = dung(tai())
-    notes = ["COT tuan %s, %d hop dong" % (obj["asof"], len(obj["sp"]))]
-    if dry:
-        return "(thu) " + notes[0]
     pid, moi = tim_trang(wp._sess())
+    old = {}
     if not moi:
         try:
             old = wp.load(pid)
-            cu_rc = ((old.get("d") or {}).get("robusta") or {}).get("d") or [""]
-            moi_rc = ((obj.get("d") or {}).get("robusta") or {}).get("d") or [""]
-            if (old.get("asof") == obj["asof"] and len(old.get("sp", [])) == len(obj["sp"])
-                    and cu_rc[-1] == moi_rc[-1] and old["d"].get("robusta") == obj["d"].get("robusta")):
-                notes.append("khong doi")
-                chen_khoi(notes)
-                return "; ".join(notes)
         except RuntimeError:
-            pass
+            old = {}
+    obj = dung(tai(old))
+    lme_d = (obj["d"].get("dong_lme") or {}).get("d") or ["-"]
+    notes = ["COT tuan %s, %d hop dong, LME %s" % (obj["asof"], len(obj["sp"]), lme_d[-1])]
+    if dry:
+        return "(thu) " + notes[0]
+    if old == obj:
+        notes.append("khong doi")
+        chen_khoi(notes)
+        return "; ".join(notes)
     wp.save(pid, obj)
     notes.append("ghi trang %d%s" % (pid, " (moi tao)" if moi else ""))
     chen_khoi(notes)
@@ -262,18 +365,24 @@ if(!SP.length){Q("sum").textContent="Chưa có số liệu COT cho nhóm này.";
 var cur=SP[0][0],SUB=Q("sub").innerHTML,NOTE=Q("note").innerHTML;
 var SUBR="Cà phê robusta: báo cáo Commitments of Traders của ICE Futures Europe (gồm hợp đồng tương lai và quyền chọn), số liệu chốt thứ Ba, công bố tối thứ Sáu (sáng thứ Bảy giờ Việt Nam). Vị thế ròng = mua trừ bán, đơn vị lô 10 tấn.";
 var NOTER=NOTE+' Nguồn: <a href="https://www.ice.com/report/122" target="_blank" rel="noopener">ICE Futures Europe, Commitments of Traders</a>. Các tuần ICE chưa công bố: vị thế ròng quỹ đầu cơ theo báo cáo thị trường cà phê của <a href="https://www.iandmsmith.com/" target="_blank" rel="noopener">'+IMS+'</a>.';
+var SUBB="Dầu Brent: báo cáo Commitments of Traders của ICE Futures Europe (chỉ hợp đồng tương lai, cùng chuẩn với WTI của CFTC), số liệu chốt thứ Ba, công bố tối thứ Sáu (sáng thứ Bảy giờ Việt Nam). Vị thế ròng = mua trừ bán, đơn vị lô 1.000 thùng.";
+var NOTEB=NOTE+' Nguồn: <a href="https://www.ice.com/report/122" target="_blank" rel="noopener">ICE Futures Europe, Commitments of Traders</a>.';
+var SUBL="Kim loại LME: báo cáo Commitments of Traders của Sở Giao dịch Kim loại London (LME) theo quy định MiFID II, gồm hợp đồng tương lai và quyền chọn (quy đổi delta), số liệu chốt thứ Sáu, công bố thứ Ba tuần sau. Vị thế ròng = mua trừ bán, đơn vị lô (đồng, nhôm, kẽm, chì 25 tấn; niken 6 tấn; thiếc 5 tấn).";
+var NOTEL='Nhóm theo MiFID II, khác cách chia của CFTC: quỹ đầu tư (Investment Funds) gần với quỹ đầu cơ; doanh nghiệp thương mại (Commercial Undertakings) là nhà sản xuất, chế biến, kinh doanh kim loại; công ty đầu tư, ngân hàng (Investment Firms, Credit Institutions) gồm cả bên tạo lập thị trường. LME không có nhóm nhỏ lẻ. Vị thế ròng của quỹ ở mức cực trị thường đi kèm rủi ro đảo chiều. Nguồn: <a href="https://www.lme.com/market-data/reports-and-data/commitments-of-traders" target="_blank" rel="noopener">LME Commitments of Traders Report</a>.';
+var LG=Q("lg").innerHTML,LGL='<span><b style="background:#2f6db3"></b>Quỹ đầu tư ròng</span><span><b style="background:#8a8080"></b>Doanh nghiệp thương mại ròng</span><span><b style="background:#e0a100"></b>Công ty đầu tư, ngân hàng ròng</span>';
 function btn(){var b=Q("btn");b.innerHTML="";SP.forEach(function(s){var e=document.createElement("button");e.type="button";e.textContent=s[1];if(s[0]===cur){e.className="on"}e.onclick=function(){cur=s[0];btn();ve()};b.appendChild(e)})}
 function ve(){
-var tbr=cur==="robusta";Q("sub").innerHTML=tbr?SUBR:SUB;Q("note").innerHTML=tbr?NOTER:NOTE;
-var x=D.d[cur],n=x.d.length,i=n-1,t=SP.filter(function(s){return s[0]===cur})[0][1],IM=x.im||[];
+var x=D.d[cur],sr=x.src||(cur==="robusta"?"icer":""),lme=sr==="lme",dv=lme?"lô":"hợp đồng",qd=lme?"quỹ đầu tư":"quỹ đầu cơ";
+Q("sub").innerHTML=sr==="icer"?SUBR:(sr==="ice"?SUBB:(lme?SUBL:SUB));Q("note").innerHTML=sr==="icer"?NOTER:(sr==="ice"?NOTEB:(lme?NOTEL:NOTE));Q("lg").innerHTML=lme?LGL:LG;
+var n=x.d.length,i=n-1,t=SP.filter(function(s){return s[0]===cur})[0][1],IM=x.im||[];
 var mm=x.mm||df(x.mml,x.mms),pm=df(x.pml,x.pms),sw=df(x.swl,x.sws);
 var j=i;while(j>0){if(x.oi[j]!=null){break}j--}
 var j0=j-1;while(j0>0){if(x.oi[j0]!=null){break}j0--}
 var mmn=nn(mm),mx=Math.max.apply(null,mmn),mn=Math.min.apply(null,mmn),pct=mx===mn?50:Math.round((mm[i]-mn)/(mx-mn)*100);
-var s="Tuần chốt "+dm(x.d[i])+": quỹ đầu cơ "+(mm[i]>=0?"mua ròng ":"bán ròng ")+nf(Math.abs(mm[i]))+" hợp đồng "+t+" (tuần trước "+sg(mm[i]-mm[i-1])+")";
-s+=", nằm ở mức "+pct+"% trong biên độ 2 năm (0% là thấp nhất, 100% là cao nhất).";
+var s="Tuần chốt "+dm(x.d[i])+": "+qd+" "+(mm[i]>=0?"mua ròng ":"bán ròng ")+nf(Math.abs(mm[i]))+" "+dv+" "+t+(i>0?" (tuần trước "+sg(mm[i]-mm[i-1])+")":"");
+s+=", nằm ở mức "+pct+"% trong biên độ "+(n>=100?"2 năm":n+" tuần có số liệu")+" (0% là thấp nhất, 100% là cao nhất).";
 if(IM.indexOf(x.d[i])>=0){s+=" Số tuần này theo "+IMS+", chỉ có vị thế ròng của quỹ đầu cơ; bảng chi tiết các nhóm bên dưới là tuần ICE gần nhất "+dm(x.d[j])+"."}
-else{s+=" Nhà sản xuất, thương mại ròng "+sg(pm[i])+". Tổng hợp đồng mở "+nf(x.oi[i])+" ("+sg(x.oi[i]-x.oi[i-1])+")."}
+else{s+=(lme?" Doanh nghiệp thương mại ròng ":" Nhà sản xuất, thương mại ròng ")+sg(pm[i])+". Tổng "+(lme?"vị thế mở ":"hợp đồng mở ")+nf(x.oi[i])+(i>0?" ("+sg(x.oi[i]-x.oi[i-1])+")":"")+"."}
 Q("sum").textContent=s;
 var W=Q("ch").getBoundingClientRect().width||700;if(W>860){W=860}var H=W<600?220:280,L=W<600?50:62,Rr=8,T=10,B=26,pw=W-L-Rr,ph=H-T-B;
 var all=nn(mm.concat(pm,sw)),hi=Math.max.apply(null,all),lo=Math.min.apply(null,all);if(lo>0){lo=0}if(hi<0){hi=0}
@@ -286,7 +395,8 @@ function ln(a,c){var d="",up=true;a.forEach(function(v,k){if(v==null){up=true;re
 o+=ln(pm,"#8a8080")+ln(sw,"#e0a100");
 [0,Math.floor(n/2),n-1].forEach(function(k){o+='<text x="'+X(k).toFixed(1)+'" y="'+(H-8)+'" text-anchor="'+(k===0?"start":(k===n-1?"end":"middle"))+'">'+dm(x.d[k])+'</text>'});
 Q("ch").innerHTML=o+"</svg>";
-var rows=[["Quỹ đầu cơ (Managed Money)",x.mml,x.mms],["Nhà sản xuất, thương mại",x.pml,x.pms],["Swap dealer",x.swl,x.sws],["Tổ chức khác",x.orl,x.ors],["Nhỏ lẻ (không báo cáo)",x.nrl,x.nrs]];
+var rows=lme?[["Quỹ đầu tư (Investment Funds)",x.mml,x.mms],["Doanh nghiệp thương mại",x.pml,x.pms],["Công ty đầu tư, ngân hàng",x.swl,x.sws],["Tổ chức tài chính khác",x.orl,x.ors]]:[["Quỹ đầu cơ (Managed Money)",x.mml,x.mms],["Nhà sản xuất, thương mại",x.pml,x.pms],["Swap dealer",x.swl,x.sws],["Tổ chức khác",x.orl,x.ors],["Nhỏ lẻ (không báo cáo)",x.nrl,x.nrs]];
+rows=rows.filter(function(r){return r[1][j]!=null});
 var h=j<i?'<p class="c-note" style="margin:4px 0 6px">Chi tiết theo nhóm, tuần ICE gần nhất '+dm(x.d[j])+':</p>':'';
 h+='<table><tr><th>Nhóm</th><th>Mua</th><th>Bán</th><th>Ròng</th><th>Thay đổi ròng 1 tuần</th><th>% hợp đồng mở</th></tr>';
 rows.forEach(function(r){var nt=r[1][j]-r[2][j],nt0=r[1][j0]-r[2][j0];h+="<tr><td>"+r[0]+"</td><td>"+nf(r[1][j])+"</td><td>"+nf(r[2][j])+'</td><td class="'+cl(nt)+'">'+sg(nt)+'</td><td class="'+cl(nt-nt0)+'">'+sg(nt-nt0)+"</td><td>"+(x.oi[j]?Math.round((r[1][j]+r[2][j])/2/x.oi[j]*100):0)+"%</td></tr>"});
