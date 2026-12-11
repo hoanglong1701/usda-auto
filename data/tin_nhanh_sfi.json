@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13425,
+  "SFI Thông tin FA": 13426,
   "SFI - Báo cáo hàng hóa": 420,
   "SFI Thông tin Nông sản": 1850
  },
@@ -1555,11 +1555,11 @@
   "e1e5c6aa5dbe",
   "4d3bffa2a072",
   "2936a7a738c3",
-  "aa21f328df5d"
+  "aa21f328df5d",
+  "29433d6f91f2"
  ],
- "luot": "2026-12-11 12:00",
+ "luot": "2026-12-11 12:05",
  "bai": [
-  "18:21 Năng lượng 5820: Vấn đề chất lượng làm giảm nhu cầu của Mỹ đối với dầu Venezuela trong bối cảnh cạnh tranh và biên lợi nhuận thu hẹp",
   "18:51 Nông sản 5821: Khoảng giá lúa mì của Ukraine vẫn ổn định theo APK-Inform",
   "18:53 Vĩ mô 5822: Nagel (ECB): Kỳ vọng lạm phát dài hạn được neo chặt",
   "19:09 Nông sản 5823: Lúa mì mùa đông được gieo trồng muộn do hạn hán",
@@ -1758,6 +1758,7 @@
   "10:54 Vĩ mô 6149: Credit Agricole: BOJ tăng lãi suất sớm có thể làm gián đoạn chu kỳ đầu tư của Nhật Bản",
   "11:01 Năng lượng 6150: Dầu WTI giảm xuống dưới 80 USD/thùng, giảm 1,67% trong phiên",
   "11:09 Vĩ mô 6151: Đồng bảng Anh giảm xuống mức thấp nhất hơn một năm, chạm 1,2896 USD",
-  "11:13 Vĩ mô 6152: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 20 năm giảm 5,5 điểm cơ bản xuống 3,495%, trong khi lợi suất kỳ hạn 30 năm giảm 5,0 điểm cơ bản xuống 3,840%"
+  "11:13 Vĩ mô 6152: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 20 năm giảm 5,5 điểm cơ bản xuống 3,495%, trong khi lợi suất kỳ hạn 30 năm giảm 5,0 điểm cơ bản xuống 3,840%",
+  "12:02 Nông sản 6153: Nga cho biết đã tấn công cầu tại miền nam Kyiv, trạm biến áp vùng Kyiv và một tàu chở hàng ở Biển Đen"
  ]
 }
