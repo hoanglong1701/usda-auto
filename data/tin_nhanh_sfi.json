@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13637,
+  "SFI Thông tin FA": 13638,
   "SFI - Báo cáo hàng hóa": 423,
   "SFI Thông tin Nông sản": 1875
  },
@@ -1707,11 +1707,11 @@
   "053a50f09b36",
   "75daa65d0c85",
   "7245c65e54c4",
-  "f3680500a625"
+  "f3680500a625",
+  "9d6b1393cb0d"
  ],
- "luot": "2026-12-12 02:10",
+ "luot": "2026-12-12 02:15",
  "bai": [
-  "03:41 Vĩ mô 6053: Chỉ số đô la Mỹ tăng mạnh",
   "03:54 Kim loại 6054: Giá bạc giao ngay giảm 7% trong phiên, xuống 43,68 USD/ounce",
   "03:58 Năng lượng 6055: Theo Iran, các tàu cập cảng Israel sẽ đối mặt lệnh cấm qua eo biển Hormuz trong 2 năm",
   "04:06 Nguyên liệu công nghiệp 6056: Theo Hiệp hội Xuất khẩu Cà phê Brazil, xuất khẩu cà phê của Brazil trong tháng 11 tăng 22,3% nhờ nhu cầu mua hàng của Mỹ phục hồi",
@@ -1910,6 +1910,7 @@
   "01:31 Kim loại 6402: Chốt phiên đêm hợp đồng tương lai",
   "01:34 Năng lượng 6403: Theo ICE, vị thế mua ròng đầu cơ đối với hợp đồng tương lai dầu diesel giảm 9.856 hợp đồng xuống còn 41.601 hợp đồng trong tuần kết thúc ngày 08/12",
   "01:35 Năng lượng 6404: Theo ICE, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế mua ròng đối với dầu Brent 35.252 hợp đồng xuống 140.012 hợp đồng",
-  "01:39 Năng lượng 6405: Theo Fitch Ratings, giá dầu khí toàn cầu sẽ suy yếu nhưng vẫn hỗ trợ điều kiện tín dụng vững chắc"
+  "01:39 Năng lượng 6405: Theo Fitch Ratings, giá dầu khí toàn cầu sẽ suy yếu nhưng vẫn hỗ trợ điều kiện tín dụng vững chắc",
+  "02:13 Vĩ mô 6409: Waller (Fed): Tôi ủng hộ việc tăng lãi suất 25 điểm cơ bản mà không có phản đối, vì biểu đồ dot plot cho thấy tín hiệu diều hâu phù hợp"
  ]
 }
