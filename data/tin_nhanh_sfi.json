@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13412,
+  "SFI Thông tin FA": 13413,
   "SFI - Báo cáo hàng hóa": 420,
-  "SFI Thông tin Nông sản": 1847
+  "SFI Thông tin Nông sản": 1848
  },
  "hash": [
   "42fcba482763",
@@ -1545,11 +1545,11 @@
   "575394c10277",
   "7db0e8124c82",
   "685b0d3efb7a",
-  "d6a7f4b0bbb8"
+  "d6a7f4b0bbb8",
+  "17a6c718d7a9"
  ],
- "luot": "2026-12-11 09:56",
+ "luot": "2026-12-11 10:00",
  "bai": [
-  "15:14 Nguyên liệu công nghiệp 5807: Theo Sabah, bang này đã thu được 5,27 tỷ ringgit (RM) tiền thuế bán dầu cọ kể từ năm 2023",
   "15:25 Nông sản 5808: Giá đậu tương ổn định tại Biển Đen và Mỹ, ngày 9/12/2026",
   "15:38 Năng lượng 5809: Giá dầu thực vật tiếp tục giảm do nguồn cung tăng và giá dầu thô giảm",
   "15:49 Nông sản 5810: Giá ngô tại thị trường nhập khẩu EU giảm nhẹ ngày 9/12/2026 0,129 EUR/kg CPT",
@@ -1748,6 +1748,7 @@
   "09:31 Nông sản 6087: Giá lúa mì Ukraine tăng nhẹ ngày 11/12/2026 lên 0,14 EUR/kg FCA do nông dân bán hạn chế, thời tiết trung tính và nhu cầu xuất khẩu ổn định, triển vọng ngắn hạn…",
   "09:49 Nông sản 6091: Giá ngô xuất khẩu của Ukraine tại Odesa tăng nhẹ lên 0,16 EUR/kg FCA ngày 11/12/2026, được hỗ trợ bởi nhu cầu ổn định từ EU, nhưng bị hạn chế bởi rủi ro…",
   "09:49 Kim loại 6092: Giá vàng giao ngay giảm 1% trong phiên xuống 3.646,17 USD/ounce",
-  "09:52 Kim loại 6093: Hợp đồng bạc tương lai Thượng Hải có khối lượng giao dịch lớn nhất giảm 8% trong phiên xuống 10.067 nhân dân tệ/kg"
+  "09:52 Kim loại 6093: Hợp đồng bạc tương lai Thượng Hải có khối lượng giao dịch lớn nhất giảm 8% trong phiên xuống 10.067 nhân dân tệ/kg",
+  "09:56 Nguyên liệu công nghiệp 6094: Tồn kho dầu cọ Malaysia được dự báo gây lo ngại về tình trạng dư cung, nhưng kỳ vọng sẽ hạ nhiệt sau tháng 2"
  ]
 }
