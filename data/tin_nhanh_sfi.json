@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13385,
+  "SFI Thông tin FA": 13386,
   "SFI - Báo cáo hàng hóa": 420,
-  "SFI Thông tin Nông sản": 1839
+  "SFI Thông tin Nông sản": 1840
  },
  "hash": [
   "42fcba482763",
@@ -1520,11 +1520,11 @@
   "088022d3e8e0",
   "c6d1c7279259",
   "e10ae9a703d3",
-  "05d33260c222"
+  "05d33260c222",
+  "7eb40ff95560"
  ],
- "luot": "2026-12-11 07:00",
+ "luot": "2026-12-11 07:05",
  "bai": [
-  "08:31 Vĩ mô 5719: Theo số liệu Trung Quốc, chỉ số giá tiêu dùng (CPI) lương thực tháng 11 giảm 3,7% so với cùng kỳ năm trước; CPI phi lương thực tăng 1,6%",
   "08:31 Vĩ mô 5720: Chỉ số giá sản xuất (PPI) (MoM) tháng 11 ở Trung Quốc: -0,3% | Dự báo: - ; Kỳ trước: 0,7%",
   "08:33 Vĩ mô 5721: Chỉ số giá tiêu dùng (CPI) (MoM) tháng 11 ở Trung Quốc: -0,2% | Dự báo: - ; Kỳ trước: 0,0%",
   "08:36 Vĩ mô 5722: Kihara (Chánh văn phòng Nội các Nhật Bản): Chính sách tiền tệ của BoJ không nhằm mục đích tác động đến thị trường ngoại hối",
@@ -1723,6 +1723,7 @@
   "06:24 Nguyên liệu công nghiệp 6062: Giá bông giảm trở lại sau báo cáo USDA mang tính tích cực",
   "06:45 Nông sản 6063: Giá đậu tương tăng nhờ gia hạn đình chiến thương mại Mỹ–Trung, ngày 10/12/2026",
   "06:51 Nông sản 6064: Theo USDA, báo cáo WASDE tháng 12 giữ nguyên dự báo lượng ngô sử dụng cho sản xuất ethanol",
-  "06:51 Nông sản 6065: Theo USDA, báo cáo WASDE tháng 12 giữ nguyên dự báo lượng dầu đậu tương sử dụng cho nhiên liệu sinh học trong niên vụ 2026-27"
+  "06:51 Nông sản 6065: Theo USDA, báo cáo WASDE tháng 12 giữ nguyên dự báo lượng dầu đậu tương sử dụng cho nhiên liệu sinh học trong niên vụ 2026-27",
+  "07:03 Nông sản 6066: Giá ngô xuống đáy tin tức khi USDA tăng dự báo tồn kho cuối vụ; đậu tương và lúa mì giữ đà tăng"
  ]
 }
