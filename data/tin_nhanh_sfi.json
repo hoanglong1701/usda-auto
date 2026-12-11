@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13500,
+  "SFI Thông tin FA": 13502,
   "SFI - Báo cáo hàng hóa": 421,
   "SFI Thông tin Nông sản": 1866
  },
@@ -1628,11 +1628,11 @@
   "ef6e3463521e",
   "a6035ed0bbdf",
   "7966b69055da",
-  "c10ea4335e87"
+  "c10ea4335e87",
+  "4e4523fa8259"
  ],
- "luot": "2026-12-11 16:50",
+ "luot": "2026-12-11 16:55",
  "bai": [
-  "13:31 Nguyên liệu công nghiệp 5954: Giá đường toàn cầu giảm nhẹ khi kỳ vọng nguồn cung cải thiện từ Brazil và một số nước châu Á",
   "14:00 Vĩ mô 5955: Lạm phát CPI tháng 11 ở Đức: Cùng của CPI hài hòa (MoM) (bản cuối): -0,6% | dự báo -0,6% | trước -0,6%",
   "14:14 Nông sản 5956: Giá ngô tại châu Âu và Ukraine giảm nhẹ, 10 Dec 2026",
   "14:14 Nông sản 5957: Giá gạo châu Á ổn định, ngày 10/12/2026 0,87 EUR/kg FOB",
@@ -1831,6 +1831,7 @@
   "16:06 Năng lượng 6280: Theo báo cáo hàng tháng của IEA, nguồn cung dầu ngoài OPEC+ dự kiến tăng 740.000 thùng/ngày trong năm 2026 và 2,7 triệu thùng/ngày trong năm 2027",
   "16:06 Năng lượng 6281: Theo báo cáo hàng tháng của IEA, sản lượng OPEC+ dự kiến giảm 5,8 triệu thùng/ngày trong năm 2026 và tăng 3 triệu thùng/ngày trong năm 2027",
   "16:32 Vĩ mô 6290: Khảo sát của Ngân hàng Trung ương Anh cho thấy kỳ vọng lạm phát một năm tới ở mức 3,5%, tăng từ 3,2% của tháng 8",
-  "16:49 Năng lượng 6293: Lực lượng Hải quân Vệ binh Cách mạng Iran cho biết hai tàu chở dầu đã va phải thủy lôi tại eo biển Hormuz, gây nổ và cháy"
+  "16:49 Năng lượng 6293: Lực lượng Hải quân Vệ binh Cách mạng Iran cho biết hai tàu chở dầu đã va phải thủy lôi tại eo biển Hormuz, gây nổ và cháy",
+  "16:55 Năng lượng 6294: UKMTO: Xuồng cao tốc nổ nhiều phát súng vào tàu chở dầu, đội bảo vệ vũ trang bắn trả và xuồng rời đi"
  ]
 }
