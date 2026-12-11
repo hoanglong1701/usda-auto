@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13527,
+  "SFI Thông tin FA": 13528,
   "SFI - Báo cáo hàng hóa": 421,
   "SFI Thông tin Nông sản": 1866
  },
@@ -1645,11 +1645,11 @@
   "c0b6e1951545",
   "265f8890d666",
   "fcba02720fb6",
-  "6154792c27ed"
+  "6154792c27ed",
+  "070bce8f92e6"
  ],
- "luot": "2026-12-11 19:05",
+ "luot": "2026-12-11 19:10",
  "bai": [
-  "18:55 Nông sản 5985: Putin tìm cách khôi phục xuất khẩu ngũ cốc bị hạn chế bởi các cuộc tấn công ở Biển Đen",
   "19:00 Năng lượng 5986: Theo khảo sát, sản lượng dầu của OPEC trong tháng 11 giảm 70.000 thùng/ngày xuống còn 23,05 triệu thùng/ngày so với tháng 10",
   "19:00 Năng lượng 5987: Theo khảo sát, sản lượng dầu của OPEC hiện tương đương khoảng 90% mức của tháng 2, trước khi cuộc chiến với Iran làm gián đoạn xuất khẩu tại Trung Đông",
   "20:19 Nguyên liệu công nghiệp 5988: Giá cà phê Robusta giảm, ca cao cũng giảm",
@@ -1848,6 +1848,7 @@
   "18:31 Vĩ mô 6320: PBOC sẽ tiếp tục theo dõi và đánh giá thị trường tài chính, sử dụng hai công cụ chính sách tiền tệ để hỗ trợ thị trường vốn và hỗ trợ Central Huijin Investment…",
   "18:48 Vĩ mô 6325: Cơ quan Thuế Trung Quốc nhắm vào hoạt động hóa đơn và vấn đề thuế liên quan đến ưu đãi đầu tư không đúng quy định",
   "18:57 Vĩ mô 6326: Thủ tướng Pháp Lecornu vượt qua hai đề nghị bất tín nhiệm nhưng rủi ro chính trị vẫn còn",
-  "19:04 Kim loại 6327: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,13% lên 801,61 nhân dân tệ/gram, bạc T+D tăng 1,23% lên 10.485 nhân dân tệ/kg vào đầu phiên tối thứ Sáu"
+  "19:04 Kim loại 6327: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,13% lên 801,61 nhân dân tệ/gram, bạc T+D tăng 1,23% lên 10.485 nhân dân tệ/kg vào đầu phiên tối thứ Sáu",
+  "19:08 Vĩ mô 6328: Theo Guardian, Mỹ đã chuyển 500 triệu USD tiền mặt cho ngân hàng trung ương Venezuela trong khoảng thời gian từ tháng 7 đến tháng 9"
  ]
 }
