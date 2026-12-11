@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13485,
+  "SFI Thông tin FA": 13493,
   "SFI - Báo cáo hàng hóa": 421,
   "SFI Thông tin Nông sản": 1866
  },
@@ -1610,23 +1610,23 @@
   "b02fca5e8c27",
   "390637e8db68",
   "afba0625dd5e",
-  "ecf2cab0ca6f"
+  "ecf2cab0ca6f",
+  "e7c3e0bd4a00",
+  "b74f4c4208d1",
+  "4338d7d9cd35",
+  "7ec67dc4df6f",
+  "1d89ff87cb28",
+  "6ec48ea43cbb",
+  "22318270dc7f",
+  "02d90598f24d",
+  "d58e4e9d9086",
+  "01d8511605ea",
+  "1f4be0de2388",
+  "a308090cbdfe",
+  "e06d862ce507"
  ],
- "luot": "2026-12-11 16:00",
+ "luot": "2026-12-11 16:06",
  "bai": [
-  "05:13 Năng lượng 5879: Centalion: Thị trường dầu thô có khả năng dư cung khi bước vào năm 2027",
-  "06:13 Năng lượng 5880: Theo tin, Mỹ cho rằng cơ quan ven biển California thiên vị SpaceX và ngành dầu khí, đồng thời tạm dừng cấp vốn cho cơ quan này",
-  "06:19 Nông sản 5881: Giá ngô giữ được mức tăng của phiên thứ Tư, khi sản lượng ethanol gần chạm mức kỷ lục",
-  "06:19 Nguyên liệu công nghiệp 5882: Giá bông tăng lên mức cao nhất trong 3 tháng vào thứ Tư",
-  "06:51 Vĩ mô 5883: Chỉ số giá hàng hóa doanh nghiệp nội địa Nhật Bản tháng 11 tăng 7,7% so với cùng kỳ năm trước theo BoJ (Dự báo: 7,2%)",
-  "06:51 Vĩ mô 5884: Chỉ số giá hàng hóa doanh nghiệp nội địa Nhật Bản tháng 11 tăng 0,6% so với tháng trước theo BoJ (Dự báo: +0,4%)",
-  "07:27 Vĩ mô 5885: PBOC dự báo sẽ cố định tỷ giá trung tâm nhân dân tệ ở mức 6,6665 CNY/USD: ước tính",
-  "09:09 Nông sản 5886: Giá lúa mì tăng sau đợt bán tháo khiến giá chạm mức thấp nhất trong 9 tháng",
-  "09:39 Nông sản 5887: Đậu tương, ngô ghi nhận lực mua quỹ đầu cơ nhờ nhu cầu; bò hơi giảm, lợn hơi tăng",
-  "09:41 Kim loại 5888: Vàng giảm từ mức cao nhất 3 tuần khi thị trường đánh giá quyết định của Fed",
-  "10:34 Năng lượng 5919: Giá dầu giảm nhẹ do triển vọng nguồn cung và USD mạnh hơn",
-  "12:56 Nông sản 5946: Các nhà sản xuất đậu phụ ở Indonesia hủy bỏ đình công sau cam kết về giá đậu tương",
-  "13:06 Nông sản 5948: Khoản đầu tư của COFCO vào hệ thống logistics đường sắt của Brazil có thể làm gia tăng cạnh tranh trên thị trường đậu tương toàn cầu",
   "13:19 Nguyên liệu công nghiệp 5949: Giá đường tại Ấn Độ hạ nhiệt, 10/12/2026",
   "13:25 Nông sản 5950: Lúa mì Chicago tăng khỏi mức thấp nhất trong chín tháng khi gián đoạn ở Biển Đen làm giảm áp lực bán",
   "13:31 Vĩ mô 5951: Xác suất lãi suất của Fed",
@@ -1813,6 +1813,19 @@
   "15:35 Năng lượng 6262: Giá khí đốt châu Âu giảm tuần thứ tư liên tiếp do nhu cầu châu Á yếu",
   "15:44 Năng lượng 6263: Theo một tổ chức nghiên cứu, mức tiêu thụ dầu của Trung Quốc giảm mạnh trong năm qua, cho thấy nhu cầu đã đạt đỉnh",
   "15:54 Năng lượng 6264: Giá dầu giảm do thanh khoản cuối năm mỏng và lo ngại dư cung toàn cầu",
-  "15:58 Kim loại 6265: Kỳ vọng Fed tăng lãi suất ngày càng lớn gây áp lực lên kim loại quý"
+  "15:58 Kim loại 6265: Kỳ vọng Fed tăng lãi suất ngày càng lớn gây áp lực lên kim loại quý",
+  "16:01 Năng lượng 6266: IEA trong báo cáo hàng tháng cho biết nhu cầu dầu toàn cầu dự kiến giảm 2,7 triệu thùng/ngày trong năm 2026, sau đó tăng 2,18 triệu thùng/ngày trong năm 2027…",
+  "16:01 Năng lượng 6267: Theo báo cáo hàng tháng của IEA, sản lượng dầu thô Nga trong tháng 11 giảm 760.000 thùng/ngày so với tháng 10, xuống 8,06 triệu thùng/ngày do các đợt tấn công…",
+  "16:02 Năng lượng 6268: Theo IEA, nhu cầu dầu thô toàn cầu năm 2027 dự kiến tăng 2,18 triệu thùng/ngày, cao hơn 170.000 thùng/ngày so với dự báo trước đó",
+  "16:02 Năng lượng 6269: Theo IEA, trong kịch bản cơ sở, nguồn cung dầu thô toàn cầu năm 2027 dự kiến vượt cầu 2,5 triệu thùng/ngày (dự báo trước: vượt 3,8 triệu thùng/ngày)",
+  "16:02 Năng lượng 6270: IEA hạ dự báo nguồn cung dầu và condensate khí của Nga năm 2027 xuống 300.000 thùng/ngày, còn 9,6 triệu thùng/ngày",
+  "16:02 Năng lượng 6271: IEA cắt giảm dự báo nguồn cung dầu toàn cầu năm 2027 xuống 1,3 triệu thùng/ngày, còn 106,9 triệu thùng/ngày, do các cuộc tấn công vào hạ tầng năng lượng Trung…",
+  "16:02 Năng lượng 6272: Theo IEA, xuất khẩu dầu diesel và gasoil của Nga tăng tháng thứ hai liên tiếp trong tháng 11, tăng 120.000 thùng/ngày so với tháng trước, đạt 390.000 thùng/ngày",
+  "16:02 Kim loại 6273: Tồn kho nhôm trên LME giảm 575 tấn, đồng tăng 1.775 tấn, kẽm giảm 275 tấn, thiếc tăng 20 tấn, chì giảm 1.875 tấn và niken tăng 852 tấn",
+  "16:02 Năng lượng 6274: Theo báo cáo hàng tháng của IEA, xuất khẩu sản phẩm dầu của Nga trong tháng 11 không đổi so với tháng 10, ở mức 1,4 triệu thùng/ngày",
+  "16:03 Năng lượng 6275: Theo báo cáo hàng tháng của IEA, trong kịch bản cơ sở, tồn kho dầu thô và condensate đã cạn kiệt trong năm 2026 có thể sẽ không được bổ sung đầy đủ cho đến năm…",
+  "16:03 Năng lượng 6276: Theo IEA, nguồn cung dầu toàn cầu tháng 11 giảm 2,3 triệu thùng/ngày, xuống còn 103,1 triệu thùng/ngày",
+  "16:04 Năng lượng 6277: Theo IEA, nguồn cung dầu toàn cầu năm 2026 dự kiến giảm 5 triệu thùng/ngày, sâu hơn mức giảm 4,8 triệu thùng/ngày được dự báo trước đó",
+  "16:04 Kim loại 6278: Giá vàng giao ngay vượt 3.720 USD/ounce, tăng hơn 1% trong phiên"
  ]
 }
