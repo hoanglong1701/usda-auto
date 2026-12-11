@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13650,
+  "SFI Thông tin FA": 13652,
   "SFI - Báo cáo hàng hóa": 423,
   "SFI Thông tin Nông sản": 1875
  },
@@ -1720,11 +1720,11 @@
   "3fcd58a4e3d7",
   "6abbf24722ed",
   "2c57b1a06901",
-  "5208aef9ca76"
+  "5208aef9ca76",
+  "20b7f409c4ac"
  ],
- "luot": "2026-12-12 02:35",
+ "luot": "2026-12-12 02:40",
  "bai": [
-  "07:03 Nông sản 6066: Giá ngô xuống đáy tin tức khi USDA tăng dự báo tồn kho cuối vụ; đậu tương và lúa mì giữ đà tăng",
   "07:31 Vĩ mô 6067: Trump: Fed đang bóp nghẹt thị trường",
   "07:35 Vĩ mô 6068: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 5 năm giảm 7 điểm cơ bản xuống còn 2%",
   "08:00 Vĩ mô 6069: Các hợp đồng tương lai hàng hóa chính của Trung Quốc biến động trái chiều khi mở cửa",
@@ -1923,6 +1923,7 @@
   "02:32 Năng lượng 6418: Hợp đồng tương lai dầu WTI trên NYMEX đóng cửa ở mức 77,20 USD/thùng, giảm 4,71 USD, tương đương 5,75%",
   "02:32 Năng lượng 6419: Hợp đồng tương lai xăng tháng 1 NYMEX đóng cửa ở mức 2,3563 USD/gallon",
   "02:32 Năng lượng 6420: Hợp đồng tương lai dầu diesel tháng 1 NYMEX đóng cửa ở mức 3,2193 USD/gallon",
-  "02:34 Năng lượng 6421: Theo Báo cáo, IRGC bác bỏ nỗ lực của Mỹ nhằm nối lại đàm phán với Iran bằng viện trợ nhân đạo"
+  "02:34 Năng lượng 6421: Theo Báo cáo, IRGC bác bỏ nỗ lực của Mỹ nhằm nối lại đàm phán với Iran bằng viện trợ nhân đạo",
+  "02:39 Vĩ mô 6422: Cook (Fed): Fed tổ chức hội nghị ổn định tài chính vào 21/05/2027"
  ]
 }
