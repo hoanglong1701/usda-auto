@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13396,
+  "SFI Thông tin FA": 13398,
   "SFI - Báo cáo hàng hóa": 420,
   "SFI Thông tin Nông sản": 1841
  },
@@ -1529,11 +1529,11 @@
   "64c965c93d4d",
   "d75a2282239a",
   "dd8b2ca5c61e",
-  "59407a99b9b1"
+  "59407a99b9b1",
+  "fceb8092e24e"
  ],
- "luot": "2026-12-11 08:20",
+ "luot": "2026-12-11 08:25",
  "bai": [
-  "10:39 Vĩ mô 5736: Bộ Tài chính Trung Quốc chào bán trái phiếu kỳ hạn 3 tháng với lợi suất 1,0980%, theo các nhà giao dịch",
   "11:39 Nông sản 5785: Giá gạo châu Á tăng, ngày 9/12/2026 rủi ro thời tiết",
   "13:14 Nông sản 5788: Giá lúa mì ổn định tại Ukraine và EU, ngày 9 tháng 12 năm 2026 0,152 EUR/kg CPT",
   "13:20 Vĩ mô 5789: Thống đốc BoJ Ueda: Tôi không thể nói trước khoản thanh toán kho bạc sẽ là bao nhiêu",
@@ -1732,6 +1732,7 @@
   "08:01 Kim loại 6071: Hợp đồng bạc tương lai Thượng Hải có khối lượng giao dịch lớn nhất giảm gần 7%, xuống 10.200 nhân dân tệ/kg",
   "08:03 Kim loại 6072: Hợp đồng lithium hydroxide và lithium carbonate giao dịch nhiều nhất trên thị trường tương lai Trung Quốc giảm hơn 3% trong phiên, xuống lần lượt 72.280 nhân…",
   "08:12 Kim loại 6073: Hợp đồng thiếc Thượng Hải có khối lượng giao dịch lớn nhất giảm 4% trong phiên, xuống 307.580 nhân dân tệ/tấn",
-  "08:13 Kim loại 6074: Hợp đồng bạch kim tương lai có khối lượng giao dịch lớn nhất giảm hơn 5%, xuống 315,25 nhân dân tệ/gram"
+  "08:13 Kim loại 6074: Hợp đồng bạch kim tương lai có khối lượng giao dịch lớn nhất giảm hơn 5%, xuống 315,25 nhân dân tệ/gram",
+  "08:21 Vĩ mô 6075: PBOC đã thực hiện 256 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm hôm nay ở mức 1,25%, không thay đổi so với hoạt động trước đó"
  ]
 }
