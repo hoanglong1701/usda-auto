@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13483,
+  "SFI Thông tin FA": 13484,
   "SFI - Báo cáo hàng hóa": 421,
   "SFI Thông tin Nông sản": 1866
  },
@@ -1608,11 +1608,11 @@
   "91bef875edbc",
   "cb3947c7241b",
   "b02fca5e8c27",
-  "390637e8db68"
+  "390637e8db68",
+  "afba0625dd5e"
  ],
- "luot": "2026-12-11 15:50",
+ "luot": "2026-12-11 15:55",
  "bai": [
-  "05:01 Vĩ mô 5877: Thăm dò ý kiến: Những người kế nhiệm các thành viên hội đồng diều hâu của BoJ Takata, Tamura có thể sẽ ôn hòa, 58% các nhà kinh tế cho biết",
   "05:01 Vĩ mô 5878: Theo khảo sát, toàn bộ 70 nhà kinh tế được hỏi đều cho rằng BoJ sẽ nâng lãi suất chuẩn lên 1,5% trong tháng này",
   "05:13 Năng lượng 5879: Centalion: Thị trường dầu thô có khả năng dư cung khi bước vào năm 2027",
   "06:13 Năng lượng 5880: Theo tin, Mỹ cho rằng cơ quan ven biển California thiên vị SpaceX và ngành dầu khí, đồng thời tạm dừng cấp vốn cho cơ quan này",
@@ -1811,6 +1811,7 @@
   "15:30 Nguyên liệu công nghiệp 6260: Giá đường giảm trên ICE, FOB Brazil đi ngang, 11/12/2026",
   "15:30 Nông sản 6261: Giá ngô giảm xuống mức thấp nhất kể từ ngày 29/06 sau báo cáo WASDE tháng 12",
   "15:35 Năng lượng 6262: Giá khí đốt châu Âu giảm tuần thứ tư liên tiếp do nhu cầu châu Á yếu",
-  "15:44 Năng lượng 6263: Theo một tổ chức nghiên cứu, mức tiêu thụ dầu của Trung Quốc giảm mạnh trong năm qua, cho thấy nhu cầu đã đạt đỉnh"
+  "15:44 Năng lượng 6263: Theo một tổ chức nghiên cứu, mức tiêu thụ dầu của Trung Quốc giảm mạnh trong năm qua, cho thấy nhu cầu đã đạt đỉnh",
+  "15:54 Năng lượng 6264: Giá dầu giảm do thanh khoản cuối năm mỏng và lo ngại dư cung toàn cầu"
  ]
 }
