@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13579,
+  "SFI Thông tin FA": 13584,
   "SFI - Báo cáo hàng hóa": 423,
   "SFI Thông tin Nông sản": 1871
  },
@@ -1670,15 +1670,15 @@
   "f1dc4b2dc13c",
   "2bdbcaad1fd8",
   "e31a2ad71820",
-  "d1f1c3518ecd"
+  "d1f1c3518ecd",
+  "bbcb34c72ad0",
+  "a1a0e2cfd52b",
+  "dba0eb524f36",
+  "f0731bff5639",
+  "027134ced9e6"
  ],
- "luot": "2026-12-11 22:05",
+ "luot": "2026-12-11 22:10",
  "bai": [
-  "22:33 Năng lượng 6013: Hassett (Cố vấn cấp cao Nhà Trắng): Chi phí năng lượng đã qua đỉnh và hiện đang giảm",
-  "22:56 Nông sản 6014: Argus dự báo vụ lúa mì 2027 của Ukraine có thể là vụ nhỏ nhất kể từ khi Nga tiến hành cuộc xâm lược toàn diện",
-  "23:02 Vĩ mô 6015: Theo IMF, Fed đang đúng hướng trong chu kỳ thắt chặt tiền tệ. IMF hoàn toàn ủng hộ việc Fed tập trung vào ổn định giá cả và sẵn sàng hành động để đưa lạm phát…",
-  "23:52 Nguyên liệu công nghiệp 6016: Giá cà phê giảm do đồng USD mạnh lên và xuất khẩu của Brazil vẫn ở mức cao",
-  "00:00 Nông sản 6017: BÁO CÁO WASDE – THÁNG 12/2026",
   "00:00 Nguyên liệu công nghiệp 6018: THAY ĐỔI CUNG – CẦU MỸ – WASDE THÁNG 12/2026",
   "01:01 Vĩ mô 6022: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 30 năm đấu thầu phát hành trị giá 22 tỷ USD (dự kiến) đạt 5,289%",
   "01:01 Nông sản 6023: Theo USDA, dự báo tháng 12 hạ thấp xuất khẩu ngô của Mỹ và nâng giá bông (theo RFD-TV)",
@@ -1873,6 +1873,11 @@
   "21:49 Vĩ mô 6358: Goolsbee (Fed): Hoàn toàn có khả năng Fed đã chậm trễ trong việc hành động",
   "21:51 Vĩ mô 6359: Goolsbee (Fed): Lạm phát dịch vụ cho thấy động lực đã chuyển từ các cú sốc cung sang cầu dư thừa",
   "22:01 Vĩ mô 6360: Goolsbee (Fed): Lạm phát dịch vụ được thúc đẩy bởi nhu cầu quá nóng, uy tín của Fed là yếu tố then chốt",
-  "22:02 Vĩ mô 6361: Goolsbee (Fed): Đầu tư nhanh vào AI là một chuyện"
+  "22:02 Vĩ mô 6361: Goolsbee (Fed): Đầu tư nhanh vào AI là một chuyện",
+  "22:06 Vĩ mô 6362: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 5 năm và 10 năm tiếp tục giảm, chạm mức thấp nhất trong phiên",
+  "22:07 Năng lượng 6363: Giá dầu WTI giảm 7% trong phiên xuống còn 75,66 USD/thùng",
+  "22:07 Vĩ mô 6364: Goolsbee (Fed): Nếu 6 tháng trước Fed biết lạm phát chưa bắt đầu giảm và sẽ dai dẳng, Fed đã hành động khác",
+  "22:08 Vĩ mô 6365: Goolsbee (Fed): Lạm phát đã không hạ nhiệt trong hơn một năm",
+  "22:09 Vĩ mô 6366: Goolsbee (Fed): Lạm phát không có dấu hiệu biến mất trong năm qua"
  ]
 }
