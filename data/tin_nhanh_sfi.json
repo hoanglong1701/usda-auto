@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13394,
+  "SFI Thông tin FA": 13396,
   "SFI - Báo cáo hàng hóa": 420,
   "SFI Thông tin Nông sản": 1841
  },
@@ -1527,12 +1527,12 @@
   "697e0e36fba5",
   "8cefd4a6431f",
   "64c965c93d4d",
-  "d75a2282239a"
+  "d75a2282239a",
+  "dd8b2ca5c61e",
+  "59407a99b9b1"
  ],
- "luot": "2026-12-11 08:10",
+ "luot": "2026-12-11 08:15",
  "bai": [
-  "10:22 Vĩ mô 5732: Chỉ số giá sản xuất (PPI) của Trung Quốc tháng 11 giảm nhẹ khi giá dầu giảm và nhu cầu yếu",
-  "10:38 Vĩ mô 5735: Bộ Tài chính Trung Quốc chào bán trái phiếu kỳ hạn 7 năm với lợi suất 1,3281%, theo các nhà giao dịch",
   "10:39 Vĩ mô 5736: Bộ Tài chính Trung Quốc chào bán trái phiếu kỳ hạn 3 tháng với lợi suất 1,0980%, theo các nhà giao dịch",
   "11:39 Nông sản 5785: Giá gạo châu Á tăng, ngày 9/12/2026 rủi ro thời tiết",
   "13:14 Nông sản 5788: Giá lúa mì ổn định tại Ukraine và EU, ngày 9 tháng 12 năm 2026 0,152 EUR/kg CPT",
@@ -1730,6 +1730,8 @@
   "08:00 Vĩ mô 6069: Các hợp đồng tương lai hàng hóa chính của Trung Quốc biến động trái chiều khi mở cửa",
   "08:00 Kim loại 6070: Vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 2,64% xuống 789,26 nhân dân tệ/gram và bạc T+D giảm 5,88% xuống 10.206 nhân dân tệ/kg khi mở cửa phiên thứ Sáu",
   "08:01 Kim loại 6071: Hợp đồng bạc tương lai Thượng Hải có khối lượng giao dịch lớn nhất giảm gần 7%, xuống 10.200 nhân dân tệ/kg",
-  "08:03 Kim loại 6072: Hợp đồng lithium hydroxide và lithium carbonate giao dịch nhiều nhất trên thị trường tương lai Trung Quốc giảm hơn 3% trong phiên, xuống lần lượt 72.280 nhân…"
+  "08:03 Kim loại 6072: Hợp đồng lithium hydroxide và lithium carbonate giao dịch nhiều nhất trên thị trường tương lai Trung Quốc giảm hơn 3% trong phiên, xuống lần lượt 72.280 nhân…",
+  "08:12 Kim loại 6073: Hợp đồng thiếc Thượng Hải có khối lượng giao dịch lớn nhất giảm 4% trong phiên, xuống 307.580 nhân dân tệ/tấn",
+  "08:13 Kim loại 6074: Hợp đồng bạch kim tương lai có khối lượng giao dịch lớn nhất giảm hơn 5%, xuống 315,25 nhân dân tệ/gram"
  ]
 }
