@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13602,
+  "SFI Thông tin FA": 13605,
   "SFI - Báo cáo hàng hóa": 423,
   "SFI Thông tin Nông sản": 1872
  },
@@ -1690,13 +1690,13 @@
   "2a87f36febb5",
   "33c37e91010c",
   "6dbb55f5ba2e",
-  "8dfbfedc2a80"
+  "8dfbfedc2a80",
+  "8682eeba5468",
+  "a9731cd1cff0",
+  "a04ba596aa9f"
  ],
- "luot": "2026-12-11 23:00",
+ "luot": "2026-12-11 23:05",
  "bai": [
-  "01:34 Kim loại 6036: Tại Sở Giao dịch Vàng Thượng Hải (Trung Quốc), hợp đồng vàng T+D giảm 1,29% xuống 800,21 nhân dân tệ/gram trong phiên tối thứ Năm, trong khi hợp đồng bạc T+D…",
-  "01:34 Kim loại 6037: Phiên đêm: các hợp đồng tương lai giao dịch sôi động nhất khi đóng cửa",
-  "01:37 Nông sản 6038: Theo WASDE, xuất khẩu ngô của Mỹ ảm đạm, trong khi đậu tương tăng trưởng mạnh",
   "01:38 Kim loại 6039: Citigroup dự báo giá nhôm sẽ đạt 2.800 USD/tấn trong 0–3 tháng tới và 2.500 USD/tấn trong 6–12 tháng tới",
   "01:42 Kim loại 6040: Citigroup vẫn duy trì quan điểm bi quan về nhôm, do chưa có dấu hiệu nhu cầu cải thiện bền vững",
   "02:00 Kim loại 6041: Giá bạc giao ngay giảm xuống 44 USD/ounce, giảm 6,38% trong phiên",
@@ -1893,6 +1893,9 @@
   "22:53 Nông sản 6383: Xuất khẩu ngũ cốc đường sắt của Nga đạt kỷ lục mới trong giai đoạn tháng 7 đến tháng 11",
   "22:53 Nông sản 6384: Giá gạo đạt mức cao nhất trong gần hai năm khi vụ mùa của Ấn Độ thu hẹp",
   "22:53 Nông sản 6385: CoBank: Việc mở rộng nhiên liệu sinh học sẽ thúc đẩy thị trường ngô và hạt có dầu của Mỹ trong năm 2027",
-  "22:53 Nông sản 6386: Giá lúa mì KC kỳ hạn tăng khi bên bán kiểm soát xu hướng chung của thị trường"
+  "22:53 Nông sản 6386: Giá lúa mì KC kỳ hạn tăng khi bên bán kiểm soát xu hướng chung của thị trường",
+  "23:00 Vĩ mô 6387: Barkin (Fed): Doanh nghiệp đang chịu áp lực giá cả lan rộng và quyết tâm chuyển các chi phí này sang người tiêu dùng",
+  "23:02 Vĩ mô 6388: Theo sơ bộ, GDP quý III của Nga tăng 1,0% so với cùng kỳ năm trước, phù hợp với kỳ vọng",
+  "23:03 Năng lượng 6389: Dự luật nông nghiệp nhằm mở rộng tiếp cận xăng E15 đã được đệ trình tại Thượng viện"
  ]
 }
