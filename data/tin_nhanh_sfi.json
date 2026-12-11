@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13656,
+  "SFI Thông tin FA": 13659,
   "SFI - Báo cáo hàng hóa": 423,
-  "SFI Thông tin Nông sản": 1875
+  "SFI Thông tin Nông sản": 1876
  },
  "hash": [
   "42fcba482763",
@@ -1724,12 +1724,12 @@
   "20b7f409c4ac",
   "de7ff4b51fc7",
   "bbf578d9792b",
-  "9c09cae143ca"
+  "9c09cae143ca",
+  "c4aea6fb3fe5",
+  "2d73cf4c5ce2"
  ],
- "luot": "2026-12-12 02:50",
+ "luot": "2026-12-12 02:55",
  "bai": [
-  "08:00 Kim loại 6070: Vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 2,64% xuống 789,26 nhân dân tệ/gram và bạc T+D giảm 5,88% xuống 10.206 nhân dân tệ/kg khi mở cửa phiên thứ Sáu",
-  "08:01 Kim loại 6071: Hợp đồng bạc tương lai Thượng Hải có khối lượng giao dịch lớn nhất giảm gần 7%, xuống 10.200 nhân dân tệ/kg",
   "08:03 Kim loại 6072: Hợp đồng lithium hydroxide và lithium carbonate giao dịch nhiều nhất trên thị trường tương lai Trung Quốc giảm hơn 3% trong phiên, xuống lần lượt 72.280 nhân…",
   "08:12 Kim loại 6073: Hợp đồng thiếc Thượng Hải có khối lượng giao dịch lớn nhất giảm 4% trong phiên, xuống 307.580 nhân dân tệ/tấn",
   "08:13 Kim loại 6074: Hợp đồng bạch kim tương lai có khối lượng giao dịch lớn nhất giảm hơn 5%, xuống 315,25 nhân dân tệ/gram",
@@ -1927,6 +1927,8 @@
   "02:39 Vĩ mô 6422: Cook (Fed): Fed tổ chức hội nghị ổn định tài chính vào 21/05/2027",
   "02:41 Vĩ mô 6423: Waller (Fed): Mức tăng việc làm phi nông nghiệp hàng tháng từ 0 đến 50.000 có thể là \"bình thường mới\"",
   "02:42 Vĩ mô 6424: Cook (Fed): Fed phải kiểm soát lạm phát",
-  "02:48 Vĩ mô 6425: Cook (Fed): Rất hiểu được những thay đổi trong chính sách tiền tệ tác động đến điều kiện tài chính như thế nào"
+  "02:48 Vĩ mô 6425: Cook (Fed): Rất hiểu được những thay đổi trong chính sách tiền tệ tác động đến điều kiện tài chính như thế nào",
+  "02:53 Năng lượng 6426: Giá dầu Brent giao kỳ hạn đóng cửa ở mức 84,77 USD/thùng, giảm 5,41 USD, tương đương 6%",
+  "02:54 Nguyên liệu công nghiệp 6427: Giá cà phê chịu áp lực giảm sau báo cáo cho thấy hoạt động bán hàng của Brazil đang chậm lại"
  ]
 }
