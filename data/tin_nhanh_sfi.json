@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13607,
+  "SFI Thông tin FA": 13609,
   "SFI - Báo cáo hàng hóa": 423,
   "SFI Thông tin Nông sản": 1872
  },
@@ -1694,11 +1694,11 @@
   "8682eeba5468",
   "a9731cd1cff0",
   "a04ba596aa9f",
-  "8df44048ae35"
+  "8df44048ae35",
+  "0bf343ce3225"
  ],
- "luot": "2026-12-11 23:10",
+ "luot": "2026-12-11 23:15",
  "bai": [
-  "01:42 Kim loại 6040: Citigroup vẫn duy trì quan điểm bi quan về nhôm, do chưa có dấu hiệu nhu cầu cải thiện bền vững",
   "02:00 Kim loại 6041: Giá bạc giao ngay giảm xuống 44 USD/ounce, giảm 6,38% trong phiên",
   "02:02 Kim loại 6042: Giá vàng giao ngay giảm xuống dưới 3.710 USD/ounce, giảm 3,22% trong phiên",
   "02:04 Vĩ mô 6043: Theo Bộ Tài chính Mỹ, thâm hụt ngân sách tính đến nay của năm tài khóa đạt 587 tỷ USD, tăng so với mức 458 tỷ USD cùng kỳ năm tài khóa 2026",
@@ -1897,6 +1897,7 @@
   "23:00 Vĩ mô 6387: Barkin (Fed): Doanh nghiệp đang chịu áp lực giá cả lan rộng và quyết tâm chuyển các chi phí này sang người tiêu dùng",
   "23:02 Vĩ mô 6388: Theo sơ bộ, GDP quý III của Nga tăng 1,0% so với cùng kỳ năm trước, phù hợp với kỳ vọng",
   "23:03 Năng lượng 6389: Dự luật nông nghiệp nhằm mở rộng tiếp cận xăng E15 đã được đệ trình tại Thượng viện",
-  "23:05 Vĩ mô 6390: Barkin (Fed): Nền kinh tế nhìn chung chưa quá nóng, nhưng nhu cầu và tiêu dùng mạnh ở mọi lĩnh vực"
+  "23:05 Vĩ mô 6390: Barkin (Fed): Nền kinh tế nhìn chung chưa quá nóng, nhưng nhu cầu và tiêu dùng mạnh ở mọi lĩnh vực",
+  "23:15 Vĩ mô 6391: Giới giao dịch phần lớn xóa bỏ các cược Fed sẽ tăng lãi suất trên hai lần trong năm 2027"
  ]
 }
