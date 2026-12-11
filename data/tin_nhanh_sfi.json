@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13626,
+  "SFI Thông tin FA": 13627,
   "SFI - Báo cáo hàng hóa": 423,
   "SFI Thông tin Nông sản": 1874
  },
@@ -1700,11 +1700,11 @@
   "01ad20445e1b",
   "d56f4cd27f1e",
   "a438682358e0",
-  "a3ae46c96888"
+  "a3ae46c96888",
+  "fd07a22f8cf5"
  ],
- "luot": "2026-12-12 01:20",
+ "luot": "2026-12-12 01:25",
  "bai": [
-  "02:14 Vĩ mô 6046: Trump: Chính sách lãi suất của Fed hoàn toàn vô lý",
   "02:19 Nông sản 6047: Theo ANEC, xuất khẩu đậu tương của Brazil trong tháng 12 dự báo đạt 3,04 triệu tấn, tăng so với 2,97 triệu tấn cùng kỳ năm trước",
   "02:23 Năng lượng 6048: Iran đóng cửa toàn bộ trường học và đại học do thiếu hụt khí đốt, theo các báo cáo",
   "02:33 Nguyên liệu công nghiệp 6049: Giá cà phê Arabica được hỗ trợ bởi kỳ vọng về lệnh mua cân bằng lại chỉ số",
@@ -1903,6 +1903,7 @@
   "23:55 Vĩ mô 6393: Luật sư của Thống đốc Fed Lisa Cook cảnh báo phiên điều trần tại Nhà Trắng có thể mở đường cho truy tố hình sự",
   "00:53 Nông sản 6395: Sản lượng ngô của nông dân Mỹ năm 2026 đạt mức cao thứ hai trong lịch sử",
   "01:02 Năng lượng 6396: Theo Baker Hughes, số giàn khoan dầu đang hoạt động tại Mỹ trong tuần kết thúc ngày 11/12 tăng lên 472 giàn, từ mức 470 giàn của tuần trước",
-  "01:02 Năng lượng 6397: Theo Baker Hughes, số giàn khoan khí tự nhiên tại Mỹ trong tuần kết thúc ngày 11/12 giảm xuống còn 126 giàn, từ mức 127 giàn của tuần trước"
+  "01:02 Năng lượng 6397: Theo Baker Hughes, số giàn khoan khí tự nhiên tại Mỹ trong tuần kết thúc ngày 11/12 giảm xuống còn 126 giàn, từ mức 127 giàn của tuần trước",
+  "01:24 Năng lượng 6399: Wright (Bộ trưởng Năng lượng Mỹ): Thủy lôi ở eo biển Hormuz không phải là vấn đề có thể bỏ qua"
  ]
 }
