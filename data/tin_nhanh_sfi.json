@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13584,
+  "SFI Thông tin FA": 13588,
   "SFI - Báo cáo hàng hóa": 423,
   "SFI Thông tin Nông sản": 1871
  },
@@ -1675,13 +1675,13 @@
   "a1a0e2cfd52b",
   "dba0eb524f36",
   "f0731bff5639",
-  "027134ced9e6"
+  "027134ced9e6",
+  "1d9b3b83be7a",
+  "f1c961f13ccf",
+  "c289c7222dd3"
  ],
- "luot": "2026-12-11 22:10",
+ "luot": "2026-12-11 22:15",
  "bai": [
-  "00:00 Nguyên liệu công nghiệp 6018: THAY ĐỔI CUNG – CẦU MỸ – WASDE THÁNG 12/2026",
-  "01:01 Vĩ mô 6022: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 30 năm đấu thầu phát hành trị giá 22 tỷ USD (dự kiến) đạt 5,289%",
-  "01:01 Nông sản 6023: Theo USDA, dự báo tháng 12 hạ thấp xuất khẩu ngô của Mỹ và nâng giá bông (theo RFD-TV)",
   "01:02 Vĩ mô 6024: Phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 30 năm ngày 10/12: lợi suất cao nhất 5,3%, giảm so với 5,441% trước đó",
   "01:02 Kim loại 6025: Tỷ lệ phân bổ ở mức lợi suất cao trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 30 năm đạt 56,65%, so với 21,29% trước đó",
   "01:02 Vĩ mô 6026: Tỷ lệ bid-cover trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 30 năm ngày 10/12 đạt 2,57, so với 2,36 trước đó",
@@ -1878,6 +1878,9 @@
   "22:07 Năng lượng 6363: Giá dầu WTI giảm 7% trong phiên xuống còn 75,66 USD/thùng",
   "22:07 Vĩ mô 6364: Goolsbee (Fed): Nếu 6 tháng trước Fed biết lạm phát chưa bắt đầu giảm và sẽ dai dẳng, Fed đã hành động khác",
   "22:08 Vĩ mô 6365: Goolsbee (Fed): Lạm phát đã không hạ nhiệt trong hơn một năm",
-  "22:09 Vĩ mô 6366: Goolsbee (Fed): Lạm phát không có dấu hiệu biến mất trong năm qua"
+  "22:09 Vĩ mô 6366: Goolsbee (Fed): Lạm phát không có dấu hiệu biến mất trong năm qua",
+  "22:10 Vĩ mô 6367: Goolsbee (Fed): Nếu lạm phát xấu đi, lộ trình tăng lãi suất sẽ dốc hơn",
+  "22:12 Vĩ mô 6368: Goolsbee (Fed): Hiện chưa có bằng chứng rõ ràng cho thấy nền kinh tế đang quá nóng",
+  "22:14 Vĩ mô 6369: Goolsbee (Fed): Đáng lo ngại khi lạm phát do cú sốc cung đang chuyển thành lạm phát do cú sốc cầu"
  ]
 }
