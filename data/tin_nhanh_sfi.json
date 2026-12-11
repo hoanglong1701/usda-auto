@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13438,
+  "SFI Thông tin FA": 13441,
   "SFI - Báo cáo hàng hóa": 420,
-  "SFI Thông tin Nông sản": 1853
+  "SFI Thông tin Nông sản": 1854
  },
  "hash": [
   "42fcba482763",
@@ -1568,13 +1568,13 @@
   "d04ba68ad28b",
   "5073dae187df",
   "8b0facd699bd",
-  "9a485c02ef11"
+  "9a485c02ef11",
+  "ad0bda62fcc7",
+  "869364ef7974",
+  "b05505c401a5"
  ],
- "luot": "2026-12-11 13:20",
+ "luot": "2026-12-11 13:25",
  "bai": [
-  "21:16 Nguyên liệu công nghiệp 5834: Chính phủ nghiên cứu tính khả thi của việc nâng tỷ lệ pha trộn diesel sinh học",
-  "21:39 Nông sản 5835: Thời tiết nông nghiệp: Mưa miền Nam mang lại sự nhẹ nhõm khi đất ướt làm chậm thu hoạch ngô",
-  "21:48 Vĩ mô 5836: BoC: Tăng trưởng quý IV nhiều khả năng chậm lại do xuất khẩu bị kéo giảm bởi thuế quan mới của Mỹ. Tăng trưởng vẫn được kỳ vọng sẽ phục hồi vào đầu năm 2027",
   "22:45 Năng lượng 5838: Nhập khẩu dầu thô của EIA tuần kết thúc 04/12 ở Mỹ: 0,920M | Dự báo: - ; Kỳ trước: -0,999M",
   "23:03 Năng lượng 5839: Nhập khẩu sản phẩm dầu mỏ của EIA tuần kết thúc 04/12 ở Mỹ: 0,111M | Dự báo: - ; Kỳ trước: -0,091M",
   "23:37 Nông sản 5842: Giá đậu tương đi ngang quanh vùng kháng cự 1.279 khi lực mua hỗ trợ bù đắp các tín hiệu quá mua",
@@ -1771,6 +1771,9 @@
   "13:00 Năng lượng 6174: Hợp đồng tương lai dầu thô SC của Trung Quốc giảm 4% trong phiên xuống 567 nhân dân tệ/thùng",
   "13:07 Nguyên liệu công nghiệp 6183: Giá đường thô giảm 10% trong tháng 11 do đồng real Brazil yếu; ước tính sản lượng Ấn Độ hỗ trợ giá: ISO",
   "13:13 Nông sản 6197: Giá gạo tăng tại thị trường basmati Ấn Độ, 11 Dec 2026",
-  "13:13 Vĩ mô 6198: Lenk (DZ Bank): ECB có thể tăng lãi suất thêm 25 điểm cơ bản lên 2,75% vào tuần tới, rồi tăng tiếp lên 3% vào tháng 3"
+  "13:13 Vĩ mô 6198: Lenk (DZ Bank): ECB có thể tăng lãi suất thêm 25 điểm cơ bản lên 2,75% vào tuần tới, rồi tăng tiếp lên 3% vào tháng 3",
+  "13:22 Vĩ mô 6199: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 30 năm giảm 7 điểm cơ bản xuống 3,820%",
+  "13:22 Vĩ mô 6200: Theo Deutsche Bank, ECB có thể kết thúc chu kỳ tăng lãi suất tuần tới, nhưng vẫn có khả năng tăng vào tháng 3",
+  "13:25 Nông sản 6201: Giá ngô tại Maharashtra và Biển Đen đi ngang trái chiều, ngày 11/12/2026 ngô tại Maharashtra đối mặt với sản lượng suy giảm, hỗ trợ giá nội địa"
  ]
 }
