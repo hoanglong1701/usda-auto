@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13407,
+  "SFI Thông tin FA": 13408,
   "SFI - Báo cáo hàng hóa": 420,
   "SFI Thông tin Nông sản": 1845
  },
@@ -1539,11 +1539,11 @@
   "5bb0d7ea5954",
   "c926e9a6b474",
   "45ab7f9e9d5e",
-  "5b6353832c4f"
+  "5b6353832c4f",
+  "6438bcef7910"
  ],
- "luot": "2026-12-11 09:20",
+ "luot": "2026-12-11 09:25",
  "bai": [
-  "14:15 Năng lượng 5799: IOC của Ấn Độ mua dầu thô Basra Heavy giao hàng tháng 12–tháng 1, theo nguồn tin",
   "14:32 Nguyên liệu công nghiệp 5800: Giấy tờ lô hàng dầu cọ không khớp: Giấy chứng nhận xuất xứ ghi là dầu đã tinh chế, nhưng vận đơn ghi là dầu thô",
   "14:45 Năng lượng 5801: Theo EIA, sản lượng dầu thô Mỹ dự kiến đạt mức cao kỷ lục lần thứ tư liên tiếp vào năm 2026",
   "14:51 Kim loại 5804: Nhập khẩu đồng của Mỹ tăng lên mức kỷ lục trong tháng 10, đạt mức cao nhất trong 10 tháng của năm",
@@ -1742,6 +1742,7 @@
   "09:07 Kim loại 6081: Giá vàng giao sau tại New York giảm 2% trong phiên xuống 3.670,60 USD/ounce",
   "09:07 Kim loại 6082: Giá bạc giao sau tại New York giảm 4% trong phiên, xuống 42,55 USD/ounce",
   "09:10 Kim loại 6083: Các hợp đồng kim loại quý tương lai Trung Quốc tiếp tục giảm",
-  "09:14 Nguyên liệu công nghiệp 6084: Dầu cọ tăng do dầu cọ Đại Liên mạnh hơn"
+  "09:14 Nguyên liệu công nghiệp 6084: Dầu cọ tăng do dầu cọ Đại Liên mạnh hơn",
+  "09:21 Năng lượng 6085: Dầu giảm sau khi Hạ viện Mỹ bỏ phiếu hạn chế cuộc chiến Iran, Netanyahu bị lật đổ"
  ]
 }
