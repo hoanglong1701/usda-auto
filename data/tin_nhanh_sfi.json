@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13649,
+  "SFI Thông tin FA": 13650,
   "SFI - Báo cáo hàng hóa": 423,
   "SFI Thông tin Nông sản": 1875
  },
@@ -1719,11 +1719,11 @@
   "c30f8c94ef41",
   "3fcd58a4e3d7",
   "6abbf24722ed",
-  "2c57b1a06901"
+  "2c57b1a06901",
+  "5208aef9ca76"
  ],
- "luot": "2026-12-12 02:34",
+ "luot": "2026-12-12 02:35",
  "bai": [
-  "06:51 Nông sản 6065: Theo USDA, báo cáo WASDE tháng 12 giữ nguyên dự báo lượng dầu đậu tương sử dụng cho nhiên liệu sinh học trong niên vụ 2026-27",
   "07:03 Nông sản 6066: Giá ngô xuống đáy tin tức khi USDA tăng dự báo tồn kho cuối vụ; đậu tương và lúa mì giữ đà tăng",
   "07:31 Vĩ mô 6067: Trump: Fed đang bóp nghẹt thị trường",
   "07:35 Vĩ mô 6068: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 5 năm giảm 7 điểm cơ bản xuống còn 2%",
@@ -1922,6 +1922,7 @@
   "02:31 Vĩ mô 6417: Waller (Fed): Hộ gia đình Mỹ đang đối mặt với tỷ lệ giá nhà trên thu nhập rất cao; cắt giảm lãi suất sẽ không tự động cải thiện khả năng chi trả",
   "02:32 Năng lượng 6418: Hợp đồng tương lai dầu WTI trên NYMEX đóng cửa ở mức 77,20 USD/thùng, giảm 4,71 USD, tương đương 5,75%",
   "02:32 Năng lượng 6419: Hợp đồng tương lai xăng tháng 1 NYMEX đóng cửa ở mức 2,3563 USD/gallon",
-  "02:32 Năng lượng 6420: Hợp đồng tương lai dầu diesel tháng 1 NYMEX đóng cửa ở mức 3,2193 USD/gallon"
+  "02:32 Năng lượng 6420: Hợp đồng tương lai dầu diesel tháng 1 NYMEX đóng cửa ở mức 3,2193 USD/gallon",
+  "02:34 Năng lượng 6421: Theo Báo cáo, IRGC bác bỏ nỗ lực của Mỹ nhằm nối lại đàm phán với Iran bằng viện trợ nhân đạo"
  ]
 }
