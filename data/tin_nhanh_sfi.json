@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13692,
+  "SFI Thông tin FA": 13693,
   "SFI - Báo cáo hàng hóa": 430,
-  "SFI Thông tin Nông sản": 1879
+  "SFI Thông tin Nông sản": 1880
  },
  "hash": [
   "42fcba482763",
@@ -1741,11 +1741,11 @@
   "8fbc8b6158f2",
   "7d08134cd3b6",
   "87f01930e539",
-  "1ebe52936299"
+  "1ebe52936299",
+  "f1f27fb8b41b"
  ],
- "luot": "2026-12-12 06:35",
+ "luot": "2026-12-12 06:40",
  "bai": [
-  "09:31 Nông sản 6087: Giá lúa mì Ukraine tăng nhẹ ngày 11/12/2026 lên 0,14 EUR/kg FCA do nông dân bán hạn chế, thời tiết trung tính và nhu cầu xuất khẩu ổn định, triển vọng ngắn hạn…",
   "09:49 Nông sản 6091: Giá ngô xuất khẩu của Ukraine tại Odesa tăng nhẹ lên 0,16 EUR/kg FCA ngày 11/12/2026, được hỗ trợ bởi nhu cầu ổn định từ EU, nhưng bị hạn chế bởi rủi ro…",
   "09:49 Kim loại 6092: Giá vàng giao ngay giảm 1% trong phiên xuống 3.646,17 USD/ounce",
   "09:52 Kim loại 6093: Hợp đồng bạc tương lai Thượng Hải có khối lượng giao dịch lớn nhất giảm 8% trong phiên xuống 10.067 nhân dân tệ/kg",
@@ -1944,6 +1944,7 @@
   "04:09 Nông sản 6439: Giá lúa mì giảm khi nguồn cung toàn cầu có vẻ ổn định",
   "04:12 Vĩ mô 6440: Quan chức cấp cao Bộ Tài chính Mỹ cho biết Bộ Tài chính đã cung cấp cho Venezuela khoản tài trợ cầu nối 2,97 tỷ USD trong cùng ngày nhằm hỗ trợ nước này thanh…",
   "04:46 Vĩ mô 6441: Nghiên cứu của Fed: Nền kinh tế hạ nhiệt làm giảm tác động của giá năng lượng lên lạm phát lõi",
-  "06:11 Nông sản 6442: Giá gia súc giảm vào cuối tuần khi giá giao ngay yếu tạo thêm áp lực"
+  "06:11 Nông sản 6442: Giá gia súc giảm vào cuối tuần khi giá giao ngay yếu tạo thêm áp lực",
+  "06:38 Nông sản 6443: Giá gạo tăng tại Ấn Độ và châu Á, ngày 11/12/2026 cú sốc thời tiết"
  ]
 }
