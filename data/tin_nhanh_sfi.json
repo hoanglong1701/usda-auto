@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13416,
+  "SFI Thông tin FA": 13417,
   "SFI - Báo cáo hàng hóa": 420,
   "SFI Thông tin Nông sản": 1849
  },
@@ -1547,11 +1547,11 @@
   "685b0d3efb7a",
   "d6a7f4b0bbb8",
   "17a6c718d7a9",
-  "2d96bef19c43"
+  "2d96bef19c43",
+  "487a37a715c0"
  ],
- "luot": "2026-12-11 10:15",
+ "luot": "2026-12-11 10:20",
  "bai": [
-  "15:38 Năng lượng 5809: Giá dầu thực vật tiếp tục giảm do nguồn cung tăng và giá dầu thô giảm",
   "15:49 Nông sản 5810: Giá ngô tại thị trường nhập khẩu EU giảm nhẹ ngày 9/12/2026 0,129 EUR/kg CPT",
   "15:49 Nông sản 5811: Giá lúa mì giảm tại Biển Đen và EU, ngày 9/12/2026 0,152 EUR/kg CPT",
   "15:49 Nông sản 5812: Giá gạo ổn định tại Ấn Độ và Việt Nam, ngày 9/12/2026 0,87 EUR/kg FOB",
@@ -1750,6 +1750,7 @@
   "09:49 Kim loại 6092: Giá vàng giao ngay giảm 1% trong phiên xuống 3.646,17 USD/ounce",
   "09:52 Kim loại 6093: Hợp đồng bạc tương lai Thượng Hải có khối lượng giao dịch lớn nhất giảm 8% trong phiên xuống 10.067 nhân dân tệ/kg",
   "09:56 Nguyên liệu công nghiệp 6094: Tồn kho dầu cọ Malaysia được dự báo gây lo ngại về tình trạng dư cung, nhưng kỳ vọng sẽ hạ nhiệt sau tháng 2",
-  "10:14 Nguyên liệu công nghiệp 6095: Giai đoạn tồi tệ nhất có thể đã qua với dầu cọ khi tồn kho được dự báo giảm bớt trong quý 1/2027, theo các nhà phân tích"
+  "10:14 Nguyên liệu công nghiệp 6095: Giai đoạn tồi tệ nhất có thể đã qua với dầu cọ khi tồn kho được dự báo giảm bớt trong quý 1/2027, theo các nhà phân tích",
+  "10:15 Kim loại 6108: Vàng hướng tới mức giảm hàng tuần do đồng USD mạnh và triển vọng Fed thắt chặt tiền tệ"
  ]
 }
