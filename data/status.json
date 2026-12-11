@@ -71,13 +71,13 @@
  },
  "kl_nlcn": {
   "ok": true,
-  "at": "2026-12-11T09:27:27Z",
+  "at": "2026-12-11T11:48:02Z",
   "msg": "da ghi trang 1519: LME 2026-12-10; USGS 2026; PSD ca phe 2026; bao cao 14 muc"
  },
  "ns_enso": {
   "ok": true,
-  "at": "2026-12-10T10:50:55Z",
-  "msg": "da ghi trang 1526: WB den 2026-11; KC ngay 6755 phien; ONI 2026-10=2.73; 34 dot ENSO; futures 2026-12-10; robusta 2026-12-09 2771.0 USD/tan"
+  "at": "2026-12-11T11:48:30Z",
+  "msg": "da ghi trang 1526: WB den 2026-11; KC ngay 6756 phien; ONI 2026-10=2.73; 34 dot ENSO; futures 2026-12-11; robusta 2026-12-10 2740.0 USD/tan"
  },
  "gia_vn_thu": {
   "ok": true,
@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-11T10:51:12Z",
-  "msg": "47 trang, lan 1 tb 1842 ms, lan 2 tb 1315 ms, 47/47 trang co cache"
+  "at": "2026-12-11T11:49:04Z",
+  "msg": "47 trang, lan 1 tb 1091 ms, lan 2 tb 1040 ms, 46/47 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -206,8 +206,8 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-11T10:50:57Z",
-  "msg": "khong thay doi"
+  "at": "2026-12-11T11:48:45Z",
+  "msg": "ghi tom tat trang 1526, 227"
  },
  "ico_ton_kho_thu": {
   "ok": true,
@@ -251,7 +251,7 @@
  },
  "lai_suat_fed": {
   "ok": true,
-  "at": "2026-12-11T10:01:27Z",
+  "at": "2026-12-11T11:48:39Z",
   "msg": "da ghi trang 6295: 365 ky, cuoi 2026-12-09 h+25 bp, muc tieu 4.25; EFFR 2026-12-09 3.89"
  }
 }
