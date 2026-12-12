@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13705,
+  "SFI Thông tin FA": 13706,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1882
+  "SFI Thông tin Nông sản": 1883
  },
  "hash": [
   "42fcba482763",
@@ -1746,11 +1746,11 @@
   "f1cbd77d5a43",
   "57cdd5f745cb",
   "8f1c68e045c2",
-  "4253f32919de"
+  "4253f32919de",
+  "3fb42c31464b"
  ],
- "luot": "2026-12-12 14:10",
+ "luot": "2026-12-12 14:15",
  "bai": [
-  "10:14 Nguyên liệu công nghiệp 6095: Giai đoạn tồi tệ nhất có thể đã qua với dầu cọ khi tồn kho được dự báo giảm bớt trong quý 1/2027, theo các nhà phân tích",
   "10:15 Kim loại 6108: Vàng hướng tới mức giảm hàng tuần do đồng USD mạnh và triển vọng Fed thắt chặt tiền tệ",
   "10:31 Nguyên liệu công nghiệp 6146: Tại thời điểm giữa phiên, phần lớn các hợp đồng tương lai hàng hóa tháng gần nhất của Trung Quốc giảm",
   "10:33 Vĩ mô 6147: Goldman Sachs dự báo BoJ tăng lãi suất 25 điểm cơ bản lên 1,5% tại cuộc họp 17-18/12",
@@ -1949,6 +1949,7 @@
   "06:55 Nông sản 6444: Bulgaria xuất khẩu lô ngô Handysize đầu tiên kể từ năm 2024, theo dữ liệu thương nhân",
   "07:01 Kim loại 6445: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 11/12/2026",
   "07:27 Năng lượng 6446: UKMTO nhận báo cáo chậm về vụ tàu chở dầu bị trúng đạn không xác định ở eo biển Hormuz",
-  "12:29 Nông sản 6448: Giá gạo thế giới tăng mạnh, làm dấy lên lo ngại lạm phát lương thực quay trở lại"
+  "12:29 Nông sản 6448: Giá gạo thế giới tăng mạnh, làm dấy lên lo ngại lạm phát lương thực quay trở lại",
+  "14:13 Nông sản 6449: Áp lực cung tiếp tục khi giá lợn bình quân giảm thêm trong tuần này"
  ]
 }
