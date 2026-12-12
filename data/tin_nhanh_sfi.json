@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13757,
+  "SFI Thông tin FA": 13759,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1890
  },
@@ -1763,11 +1763,11 @@
   "4eebde19313d",
   "1df0d2b135e1",
   "839fd3d5761f",
-  "645773735e89"
+  "645773735e89",
+  "a332ca7becbd"
  ],
- "luot": "2026-12-13 03:35",
+ "luot": "2026-12-13 03:40",
  "bai": [
-  "12:38 Vĩ mô 6173: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 10 năm giảm 10,5 điểm cơ bản xuống 2,530%",
   "13:00 Năng lượng 6174: Hợp đồng tương lai dầu thô SC của Trung Quốc giảm 4% trong phiên xuống 567 nhân dân tệ/thùng",
   "13:07 Nguyên liệu công nghiệp 6183: Giá đường thô giảm 10% trong tháng 11 do đồng real Brazil yếu; ước tính sản lượng Ấn Độ hỗ trợ giá: ISO",
   "13:13 Nông sản 6197: Giá gạo tăng tại thị trường basmati Ấn Độ, 11 Dec 2026",
@@ -1966,6 +1966,7 @@
   "23:12 Năng lượng 6475: Công ty Dầu khí Quốc gia Abu Dhabi (ADNOC) đặt giá dầu Murban kỳ hạn tháng 1 ở mức cao hơn 3 USD/thùng so với dầu Dubai",
   "02:48 Năng lượng 6480: Iran áp dụng giảm 30% hóa đơn khí đốt cho hộ tiêu thụ tiết kiệm",
   "02:49 Năng lượng 6481: Iran cho phép người dân mua dầu thô qua sàn năng lượng",
-  "03:34 Năng lượng 6482: Houthi tấn công trạm bơm trên đường ống Đông–Tây của Saudi Arabia"
+  "03:34 Năng lượng 6482: Houthi tấn công trạm bơm trên đường ống Đông–Tây của Saudi Arabia",
+  "03:40 Năng lượng 6483: Houthi tuyên bố tấn công nhà máy khí Gasco cung cấp khí cho Riyadh"
  ]
 }
