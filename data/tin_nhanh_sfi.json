@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13741,
+  "SFI Thông tin FA": 13742,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1890
  },
@@ -1759,11 +1759,11 @@
   "ce2a667c7ac0",
   "ff563064fbb3",
   "e57c311e14e0",
-  "ecd05d118830"
+  "ecd05d118830",
+  "4eebde19313d"
  ],
- "luot": "2026-12-12 23:10",
+ "luot": "2026-12-12 23:15",
  "bai": [
-  "12:24 Vĩ mô 6169: Lợi suất trái phiếu Chính phủ Trung Quốc kỳ hạn 30 năm giảm 6,5 điểm cơ bản xuống 3,825%",
   "12:28 Nông sản 6170: Thời tiết cực đoan làm giảm sản lượng lúa gạo toàn cầu, giá tăng cao nhất gần hai năm",
   "12:29 Vĩ mô 6171: Các nhà kinh tế kéo dài dự báo ECB tăng lãi suất sang năm 2027 do rủi ro lạm phát gia tăng",
   "12:32 Năng lượng 6172: Các hợp đồng tương lai liên quan đến dầu mở cửa thấp hơn giá tham chiếu vào giữa phiên",
@@ -1962,6 +1962,7 @@
   "22:45 Nguyên liệu công nghiệp 6467: Giá bông tăng mạnh do nguồn cung thắt chặt",
   "22:56 Nguyên liệu công nghiệp 6471: Chính phủ Ấn Độ cho phép nhập khẩu đường thô miễn thuế, không giới hạn số lượng, theo lệnh của chính phủ",
   "22:59 Nguyên liệu công nghiệp 6472: Các nhà nhập khẩu Ấn Độ cần có giấy chứng nhận đăng ký để nhập khẩu đường thô miễn thuế, theo lệnh của chính phủ",
-  "23:00 Nguyên liệu công nghiệp 6473: Chính phủ Ấn Độ cho phép nhập khẩu đường thô miễn thuế, không giới hạn số lượng đến ngày 31/07/2027, theo lệnh của chính phủ"
+  "23:00 Nguyên liệu công nghiệp 6473: Chính phủ Ấn Độ cho phép nhập khẩu đường thô miễn thuế, không giới hạn số lượng đến ngày 31/07/2027, theo lệnh của chính phủ",
+  "23:12 Năng lượng 6475: Công ty Dầu khí Quốc gia Abu Dhabi (ADNOC) đặt giá dầu Murban kỳ hạn tháng 1 ở mức cao hơn 3 USD/thùng so với dầu Dubai"
  ]
 }
