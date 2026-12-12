@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13727,
+  "SFI Thông tin FA": 13728,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1886
  },
@@ -1753,11 +1753,11 @@
   "8cf5c173dd25",
   "0299bb9e9d5a",
   "0852ddfded26",
-  "f43ab72e01af"
+  "f43ab72e01af",
+  "3a86d63b46b1"
  ],
- "luot": "2026-12-12 22:00",
+ "luot": "2026-12-12 22:05",
  "bai": [
-  "11:09 Vĩ mô 6151: Đồng bảng Anh giảm xuống mức thấp nhất hơn một năm, chạm 1,2896 USD",
   "11:13 Vĩ mô 6152: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 20 năm giảm 5,5 điểm cơ bản xuống 3,495%, trong khi lợi suất kỳ hạn 30 năm giảm 5,0 điểm cơ bản xuống 3,840%",
   "12:02 Nông sản 6153: Nga cho biết đã tấn công cầu tại miền nam Kyiv, trạm biến áp vùng Kyiv và một tàu chở hàng ở Biển Đen",
   "12:13 Kim loại 6164: Đại sứ Nam Phi đề xuất thỏa thuận khoáng sản nhằm được mời tham dự G20 của Trump",
@@ -1956,6 +1956,7 @@
   "18:16 Nông sản 6454: Ấn Độ siết chặt tuân thủ xuất khẩu gạo không phải basmati theo các quy định kiểm tra mới",
   "19:28 Nguyên liệu công nghiệp 6461: Giá dầu cọ kỳ hạn dự kiến ​​giao dịch thấp hơn vào tuần tới, trong khoảng RM3.700 đến RM3.800/tấn",
   "20:24 Vĩ mô 6462: Chỉ số đánh giá của người dân Mỹ về Trump về lạm phát xuống mức thấp kỷ lục",
-  "21:43 Năng lượng 6463: Nga tuyên bố tấn công hàng loạt cơ sở hạ tầng giao thông và năng lượng của Ukraine"
+  "21:43 Năng lượng 6463: Nga tuyên bố tấn công hàng loạt cơ sở hạ tầng giao thông và năng lượng của Ukraine",
+  "22:01 Vĩ mô 6464: Quan chức Nhà Trắng cho biết Trump sẽ khép lại hội nghị G20 bằng bữa tối với Chủ tịch Trung Quốc Tập Cận Bình tại một khu nghỉ dưỡng ở Florida"
  ]
 }
