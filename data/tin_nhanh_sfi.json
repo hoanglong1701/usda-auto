@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13703,
+  "SFI Thông tin FA": 13704,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1881
+  "SFI Thông tin Nông sản": 1882
  },
  "hash": [
   "42fcba482763",
@@ -1745,11 +1745,11 @@
   "f1f27fb8b41b",
   "f1cbd77d5a43",
   "57cdd5f745cb",
-  "8f1c68e045c2"
+  "8f1c68e045c2",
+  "4253f32919de"
  ],
- "luot": "2026-12-12 12:25",
+ "luot": "2026-12-12 12:30",
  "bai": [
-  "09:56 Nguyên liệu công nghiệp 6094: Tồn kho dầu cọ Malaysia được dự báo gây lo ngại về tình trạng dư cung, nhưng kỳ vọng sẽ hạ nhiệt sau tháng 2",
   "10:14 Nguyên liệu công nghiệp 6095: Giai đoạn tồi tệ nhất có thể đã qua với dầu cọ khi tồn kho được dự báo giảm bớt trong quý 1/2027, theo các nhà phân tích",
   "10:15 Kim loại 6108: Vàng hướng tới mức giảm hàng tuần do đồng USD mạnh và triển vọng Fed thắt chặt tiền tệ",
   "10:31 Nguyên liệu công nghiệp 6146: Tại thời điểm giữa phiên, phần lớn các hợp đồng tương lai hàng hóa tháng gần nhất của Trung Quốc giảm",
@@ -1948,6 +1948,7 @@
   "06:38 Nông sản 6443: Giá gạo tăng tại Ấn Độ và châu Á, ngày 11/12/2026 cú sốc thời tiết",
   "06:55 Nông sản 6444: Bulgaria xuất khẩu lô ngô Handysize đầu tiên kể từ năm 2024, theo dữ liệu thương nhân",
   "07:01 Kim loại 6445: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 11/12/2026",
-  "07:27 Năng lượng 6446: UKMTO nhận báo cáo chậm về vụ tàu chở dầu bị trúng đạn không xác định ở eo biển Hormuz"
+  "07:27 Năng lượng 6446: UKMTO nhận báo cáo chậm về vụ tàu chở dầu bị trúng đạn không xác định ở eo biển Hormuz",
+  "12:29 Nông sản 6448: Giá gạo thế giới tăng mạnh, làm dấy lên lo ngại lạm phát lương thực quay trở lại"
  ]
 }
