@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13717,
+  "SFI Thông tin FA": 13718,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1885
+  "SFI Thông tin Nông sản": 1886
  },
  "hash": [
   "42fcba482763",
@@ -1750,11 +1750,11 @@
   "3fb42c31464b",
   "0cd4fe3e8fd3",
   "47f17d7d2662",
-  "8cf5c173dd25"
+  "8cf5c173dd25",
+  "0299bb9e9d5a"
  ],
- "luot": "2026-12-12 19:25",
+ "luot": "2026-12-12 19:30",
  "bai": [
-  "10:47 Vĩ mô 6148: Khảo sát tiền lương của BoJ củng cố lập luận cho các đợt tăng lãi suất tiếp theo",
   "10:54 Vĩ mô 6149: Credit Agricole: BOJ tăng lãi suất sớm có thể làm gián đoạn chu kỳ đầu tư của Nhật Bản",
   "11:01 Năng lượng 6150: Dầu WTI giảm xuống dưới 80 USD/thùng, giảm 1,67% trong phiên",
   "11:09 Vĩ mô 6151: Đồng bảng Anh giảm xuống mức thấp nhất hơn một năm, chạm 1,2896 USD",
@@ -1953,6 +1953,7 @@
   "14:13 Nông sản 6449: Áp lực cung tiếp tục khi giá lợn bình quân giảm thêm trong tuần này",
   "16:59 Năng lượng 6451: Lực lượng Vệ binh Cách mạng Iran cho biết một tàu chở dầu khổng lồ trúng thủy lôi và phát nổ, gây cháy tại phía nam eo biển Hormuz",
   "17:46 Nguyên liệu công nghiệp 6452: Đồng real yếu của Brazil đẩy giá đường tăng; các chuyên gia cảnh báo việc Ấn Độ trì hoãn nhập khẩu có thể khiến giá đường tăng cao hơn trong năm 2027",
-  "18:16 Nông sản 6454: Ấn Độ siết chặt tuân thủ xuất khẩu gạo không phải basmati theo các quy định kiểm tra mới"
+  "18:16 Nông sản 6454: Ấn Độ siết chặt tuân thủ xuất khẩu gạo không phải basmati theo các quy định kiểm tra mới",
+  "19:28 Nguyên liệu công nghiệp 6461: Giá dầu cọ kỳ hạn dự kiến ​​giao dịch thấp hơn vào tuần tới, trong khoảng RM3.700 đến RM3.800/tấn"
  ]
 }
