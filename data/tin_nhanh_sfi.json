@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13713,
+  "SFI Thông tin FA": 13714,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1884
+  "SFI Thông tin Nông sản": 1885
  },
  "hash": [
   "42fcba482763",
@@ -1749,11 +1749,11 @@
   "4253f32919de",
   "3fb42c31464b",
   "0cd4fe3e8fd3",
-  "47f17d7d2662"
+  "47f17d7d2662",
+  "8cf5c173dd25"
  ],
- "luot": "2026-12-12 18:15",
+ "luot": "2026-12-12 18:20",
  "bai": [
-  "10:33 Vĩ mô 6147: Goldman Sachs dự báo BoJ tăng lãi suất 25 điểm cơ bản lên 1,5% tại cuộc họp 17-18/12",
   "10:47 Vĩ mô 6148: Khảo sát tiền lương của BoJ củng cố lập luận cho các đợt tăng lãi suất tiếp theo",
   "10:54 Vĩ mô 6149: Credit Agricole: BOJ tăng lãi suất sớm có thể làm gián đoạn chu kỳ đầu tư của Nhật Bản",
   "11:01 Năng lượng 6150: Dầu WTI giảm xuống dưới 80 USD/thùng, giảm 1,67% trong phiên",
@@ -1952,6 +1952,7 @@
   "12:29 Nông sản 6448: Giá gạo thế giới tăng mạnh, làm dấy lên lo ngại lạm phát lương thực quay trở lại",
   "14:13 Nông sản 6449: Áp lực cung tiếp tục khi giá lợn bình quân giảm thêm trong tuần này",
   "16:59 Năng lượng 6451: Lực lượng Vệ binh Cách mạng Iran cho biết một tàu chở dầu khổng lồ trúng thủy lôi và phát nổ, gây cháy tại phía nam eo biển Hormuz",
-  "17:46 Nguyên liệu công nghiệp 6452: Đồng real yếu của Brazil đẩy giá đường tăng; các chuyên gia cảnh báo việc Ấn Độ trì hoãn nhập khẩu có thể khiến giá đường tăng cao hơn trong năm 2027"
+  "17:46 Nguyên liệu công nghiệp 6452: Đồng real yếu của Brazil đẩy giá đường tăng; các chuyên gia cảnh báo việc Ấn Độ trì hoãn nhập khẩu có thể khiến giá đường tăng cao hơn trong năm 2027",
+  "18:16 Nông sản 6454: Ấn Độ siết chặt tuân thủ xuất khẩu gạo không phải basmati theo các quy định kiểm tra mới"
  ]
 }
