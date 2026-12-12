@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13734,
+  "SFI Thông tin FA": 13735,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1886
+  "SFI Thông tin Nông sản": 1887
  },
  "hash": [
   "42fcba482763",
@@ -1755,11 +1755,11 @@
   "0852ddfded26",
   "f43ab72e01af",
   "3a86d63b46b1",
-  "3881925bc2e9"
+  "3881925bc2e9",
+  "ce2a667c7ac0"
  ],
- "luot": "2026-12-12 22:45",
+ "luot": "2026-12-12 22:50",
  "bai": [
-  "12:02 Nông sản 6153: Nga cho biết đã tấn công cầu tại miền nam Kyiv, trạm biến áp vùng Kyiv và một tàu chở hàng ở Biển Đen",
   "12:13 Kim loại 6164: Đại sứ Nam Phi đề xuất thỏa thuận khoáng sản nhằm được mời tham dự G20 của Trump",
   "12:13 Năng lượng 6165: Theo một quan chức Bộ Năng lượng Indonesia, lượng phân phối dầu diesel sinh học đã đạt 15,4 triệu kilolít tính đến ngày 9/12",
   "12:13 Nguyên liệu công nghiệp 6166: Quan chức Bộ Năng lượng Indonesia cho biết: Hạn ngạch ban đầu năm 2027 cho dầu diesel sinh học từ dầu cọ được đặt ở mức 16,8 triệu kilolít",
@@ -1958,6 +1958,7 @@
   "20:24 Vĩ mô 6462: Chỉ số đánh giá của người dân Mỹ về Trump về lạm phát xuống mức thấp kỷ lục",
   "21:43 Năng lượng 6463: Nga tuyên bố tấn công hàng loạt cơ sở hạ tầng giao thông và năng lượng của Ukraine",
   "22:01 Vĩ mô 6464: Quan chức Nhà Trắng cho biết Trump sẽ khép lại hội nghị G20 bằng bữa tối với Chủ tịch Trung Quốc Tập Cận Bình tại một khu nghỉ dưỡng ở Florida",
-  "22:39 Năng lượng 6466: Trump: Sẽ kêu gọi cam kết vững chắc trong việc thúc đẩy sản xuất năng lượng"
+  "22:39 Năng lượng 6466: Trump: Sẽ kêu gọi cam kết vững chắc trong việc thúc đẩy sản xuất năng lượng",
+  "22:45 Nguyên liệu công nghiệp 6467: Giá bông tăng mạnh do nguồn cung thắt chặt"
  ]
 }
