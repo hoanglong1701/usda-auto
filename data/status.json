@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-13T14:32:31Z",
-  "msg": "47 trang, lan 1 tb 1652 ms, lan 2 tb 1457 ms, 47/47 trang co cache"
+  "at": "2026-12-13T16:51:00Z",
+  "msg": "27 trang, lan 1 tb 8162 ms, lan 2 tb 8190 ms, 24/27 trang co cache; loi: /, /tin-tuc-nhanh/, /kien-thuc-dau-tu/"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -145,9 +145,10 @@
   "msg": "COT tuan 2026-12-08, 26 hop dong, LME 2026-12-04; ghi trang 1639"
  },
  "gia_ca_phe": {
-  "ok": true,
-  "at": "2026-12-12T17:20:08Z",
-  "msg": "Gia ca phe 2026-12-12 (Bao Ha Tinh): 4 vung, TB 69,625 d/kg, 4 dong the gioi"
+  "ok": false,
+  "at": "2026-12-13T16:39:50Z",
+  "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://giaodichhanghoa247.vn/index.php/wp-json/wp/v2/pages?slug=du-lieu-gia-ca-phe&context=edit&_fields=id",
+  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/usda-auto/usda-auto/run.py\", line 119, in main\n    msg = fn()\n          ^^^^\n  File \"/home/runner/work/usda-auto/usda-auto/gia_ca_phe.py\", line 217, in run\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: https://giaodichhanghoa247.vn/index.php/wp-json/wp/v2/pages?slug=du-lieu-gia-ca-phe&context=edit&_fields=id\n"
  },
  "gia_fob_thu": {
   "ok": true,
@@ -205,9 +206,10 @@
   "msg": "(thu) ghi tom tat trang 178, 1519, 1526, 801, 847, 176, 227, 1791"
  },
  "tom_tat": {
-  "ok": true,
-  "at": "2026-12-13T14:32:07Z",
-  "msg": "khong thay doi"
+  "ok": false,
+  "at": "2026-12-13T16:42:24Z",
+  "error": "RuntimeError: khong thay doi | LOI 178: RuntimeError WordPress tra 500 khi doc trang 178: {\"code\":\"wp_die\",\"message\":\"<h1>Error estab | 1791: RuntimeError WordPress tra 500 khi doc trang 1791: {\"code\":\"wp_die\",\"message\":\"<h1>Error esta",
+  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/usda-auto/usda-auto/run.py\", line 119, in main\n    msg = fn()\n          ^^^^\n  File \"/home/runner/work/usda-auto/usda-auto/tom_tat.py\", line 298, in run\n    raise RuntimeError(msg + \" | LOI \" + \" | \".join(loi))\nRuntimeError: khong thay doi | LOI 178: RuntimeError WordPress tra 500 khi doc trang 178: {\"code\":\"wp_die\",\"message\":\"<h1>Error estab | 1791: RuntimeError WordPress tra 500 khi doc trang 1791: {\"code\":\"wp_die\",\"message\":\"<h1>Error esta\n"
  },
  "ico_ton_kho_thu": {
   "ok": true,
