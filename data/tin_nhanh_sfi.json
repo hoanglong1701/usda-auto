@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13790,
+  "SFI Thông tin FA": 13791,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1900
  },
@@ -1780,11 +1780,11 @@
   "11a03d31b481",
   "c3c93711693d",
   "ed0a0395a3be",
-  "7cc0ca7484a9"
+  "7cc0ca7484a9",
+  "d963e1fe5f68"
  ],
- "luot": "2026-12-13 22:10",
+ "luot": "2026-12-13 22:15",
  "bai": [
-  "14:11 Nguyên liệu công nghiệp 6211: Sppoma: Sản lượng dầu cọ Malaysia giảm 8,2% trong 10 ngày đầu tháng 12 so với cùng kỳ tháng 11",
   "14:13 Nông sản 6212: Giá đậu tương tăng tại thị trường Mỹ và Trung Quốc, 11/12/2026 0,83 EUR/kg FOB",
   "14:19 Nông sản 6213: Giá đậu tương tăng tại thị trường Trung Quốc, 11/12/2026 0,94 EUR/kg FOB",
   "14:19 Vĩ mô 6214: Trump nói sẽ gia hạn thỏa thuận đình chiến thương mại với Trung Quốc; Bắc Kinh kêu gọi thực hiện đồng thuận của lãnh đạo hai nước",
@@ -1983,6 +1983,7 @@
   "19:37 Nguyên liệu công nghiệp 6498: Sản lượng dầu cọ Malaysia năm 2026 tăng 2,3%, tồn kho tăng 44,4%",
   "21:12 Năng lượng 6499: Qatar đặt giá bán chính thức (OSP) cho dầu thô xuất khẩu đường biển tháng 1 thấp hơn 11 USD/thùng so với trung bình Oman/Dubai, và giá OSP dầu thô nội địa thấp…",
   "21:12 Vĩ mô 6500: Greer (Đại diện Thương mại Mỹ): Việt Nam cũng sẽ cắt thuế quan về 0% đối với gần như toàn bộ sản phẩm nông nghiệp",
-  "22:00 Nông sản 6502: Bộ Quốc phòng Nga cho biết đã tấn công một trung tâm hậu cần ở tỉnh Odesa và một nhà ga đường sắt ở tỉnh Dnipropetrovsk"
+  "22:00 Nông sản 6502: Bộ Quốc phòng Nga cho biết đã tấn công một trung tâm hậu cần ở tỉnh Odesa và một nhà ga đường sắt ở tỉnh Dnipropetrovsk",
+  "22:13 Năng lượng 6503: IRGC: hai tàu chở dầu nữa trúng mìn và bốc cháy, nâng tổng số lên năm tàu bốc cháy trong ngày tại eo biển Hormuz"
  ]
 }
