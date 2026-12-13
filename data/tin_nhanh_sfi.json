@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13787,
+  "SFI Thông tin FA": 13788,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1900
  },
@@ -1777,12 +1777,12 @@
   "370ba5cca463",
   "1c2ec324075e",
   "ce4ef96ec34d",
-  "11a03d31b481"
+  "11a03d31b481",
+  "c3c93711693d",
+  "ed0a0395a3be"
  ],
- "luot": "2026-12-13 21:10",
+ "luot": "2026-12-13 21:15",
  "bai": [
-  "14:00 Vĩ mô 6208: GDP Anh tháng 10 không đổi so với tháng trước, trái với dự báo tăng 0,1% và mức tăng 0,2% của tháng 9",
-  "14:01 Vĩ mô 6209: Phiên giữa ngày các hợp đồng tương lai chính tại Trung Quốc đại lục giảm mạnh",
   "14:02 Vĩ mô 6210: Số liệu kinh tế tháng 11 ở Anh: Sản xuất công nghiệp MoM: 0,3% | dự báo 0,0% | trước 0,3%",
   "14:11 Nguyên liệu công nghiệp 6211: Sppoma: Sản lượng dầu cọ Malaysia giảm 8,2% trong 10 ngày đầu tháng 12 so với cùng kỳ tháng 11",
   "14:13 Nông sản 6212: Giá đậu tương tăng tại thị trường Mỹ và Trung Quốc, 11/12/2026 0,83 EUR/kg FOB",
@@ -1980,6 +1980,8 @@
   "17:26 Nguyên liệu công nghiệp 6494: Giá cà phê trong nước giảm mạnh, xuống dưới 70.000 đồng/kg",
   "17:43 Nguyên liệu công nghiệp 6495: Giá đường tại Ấn Độ hạ nhiệt, ngày 13/12/2026 nhập khẩu miễn thuế",
   "18:43 Nông sản 6497: Giá lúa mì vùng Biển Đen vững, 13/12/2026",
-  "19:37 Nguyên liệu công nghiệp 6498: Sản lượng dầu cọ Malaysia năm 2026 tăng 2,3%, tồn kho tăng 44,4%"
+  "19:37 Nguyên liệu công nghiệp 6498: Sản lượng dầu cọ Malaysia năm 2026 tăng 2,3%, tồn kho tăng 44,4%",
+  "21:12 Năng lượng 6499: Qatar đặt giá bán chính thức (OSP) cho dầu thô xuất khẩu đường biển tháng 1 thấp hơn 11 USD/thùng so với trung bình Oman/Dubai, và giá OSP dầu thô nội địa thấp…",
+  "21:12 Vĩ mô 6500: Greer (Đại diện Thương mại Mỹ): Việt Nam cũng sẽ cắt thuế quan về 0% đối với gần như toàn bộ sản phẩm nông nghiệp"
  ]
 }
