@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13813,
+  "SFI Thông tin FA": 13814,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1900
  },
@@ -1789,11 +1789,11 @@
   "8f1a9a613a57",
   "92e287c8e4ba",
   "bb4a3a246604",
-  "3bef0e6f81a7"
+  "3bef0e6f81a7",
+  "1cb247974983"
  ],
- "luot": "2026-12-14 03:30",
+ "luot": "2026-12-14 03:36",
  "bai": [
-  "14:46 Vĩ mô 6236: CPI cuối cùng tháng 11 của Pháp tăng 2,8% so với cùng kỳ, thấp hơn mức dự báo 2,9% và kỳ trước",
   "14:49 Nông sản 6237: Giá lúa mì tại châu Âu tăng, 11/12/2026 0,26 EUR/kg FOB",
   "14:49 Nông sản 6238: Giá gạo ổn định tại Ấn Độ và Việt Nam, 11/12/2026",
   "14:59 Kim loại 6239: Giá vàng giao ngay tăng 0,46% trong phiên, lên trên 3.700 USD/ounce",
@@ -1992,6 +1992,7 @@
   "23:45 Vĩ mô 6510: Kashkari (Fed): AI có gặp những trở ngại ngắn hạn và đầu tư sai hướng không? Tôi chắc là có",
   "01:32 Năng lượng 6512: Tổng Thư ký Hội đồng Hợp tác Vùng Vịnh cho biết: Tự do hàng hải qua eo biển Hormuz và eo biển Bab el-Mandeb là lợi ích chung của châu Âu và các nước vùng Vịnh",
   "01:55 Năng lượng 6513: BP đang gần đạt thỏa thuận bán các hoạt động ở Biển Bắc cho Serica Energy, theo Sky News đưa tin",
-  "02:42 Năng lượng 6514: Quân đội Mỹ cho biết không có tàu nào thực hiện hành trình quốc tế qua eo biển Hormuz đã bị trúng thủy lôi"
+  "02:42 Năng lượng 6514: Quân đội Mỹ cho biết không có tàu nào thực hiện hành trình quốc tế qua eo biển Hormuz đã bị trúng thủy lôi",
+  "03:32 Năng lượng 6516: Iraq cho biết sẽ ở lại OPEC trong khi tìm cách tăng xuất khẩu dầu"
  ]
 }
