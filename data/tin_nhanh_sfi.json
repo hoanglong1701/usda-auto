@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13809,
+  "SFI Thông tin FA": 13810,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1900
  },
@@ -1786,11 +1786,11 @@
   "ba6e9284b082",
   "a44edac55349",
   "81f30d1cc521",
-  "8f1a9a613a57"
+  "8f1a9a613a57",
+  "92e287c8e4ba"
  ],
- "luot": "2026-12-14 01:30",
+ "luot": "2026-12-14 01:35",
  "bai": [
-  "14:29 Nông sản 6217: Argentina nâng dự báo sản lượng lúa mì lên 25 triệu tấn",
   "14:29 Vĩ mô 6218: Theo Morgan Stanley, kỳ vọng tăng lãi suất của BOJ có thể sẽ được duy trì nếu Tankan đáp ứng dự báo",
   "14:34 Kim loại 6219: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 2,61% xuống 789,5 nhân dân tệ/gram khi đóng cửa phiên 11/12; bạc T+D giảm 5,81% xuống 10.214 nhân dân tệ/kg",
   "14:46 Vĩ mô 6236: CPI cuối cùng tháng 11 của Pháp tăng 2,8% so với cùng kỳ, thấp hơn mức dự báo 2,9% và kỳ trước",
@@ -1989,6 +1989,7 @@
   "22:45 Năng lượng 6505: Bộ trưởng Dầu mỏ Iraq cho biết các cuộc đàm phán với OPEC về việc nâng hạn ngạch sản lượng của nước này đang tiếp diễn",
   "23:20 Vĩ mô 6507: Kashkari (Fed): Hiện tại tôi chưa thấy dấu hiệu ngành AI là \"bong bóng hoàn toàn\"",
   "23:45 Vĩ mô 6509: Kashkari (Fed): Các doanh nghiệp đang tìm ra những ứng dụng thực tế cho AI và ghi nhận năng suất tăng lên",
-  "23:45 Vĩ mô 6510: Kashkari (Fed): AI có gặp những trở ngại ngắn hạn và đầu tư sai hướng không? Tôi chắc là có"
+  "23:45 Vĩ mô 6510: Kashkari (Fed): AI có gặp những trở ngại ngắn hạn và đầu tư sai hướng không? Tôi chắc là có",
+  "01:32 Năng lượng 6512: Tổng Thư ký Hội đồng Hợp tác Vùng Vịnh cho biết: Tự do hàng hải qua eo biển Hormuz và eo biển Bab el-Mandeb là lợi ích chung của châu Âu và các nước vùng Vịnh"
  ]
 }
