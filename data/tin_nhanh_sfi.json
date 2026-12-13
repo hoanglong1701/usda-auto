@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13775,
+  "SFI Thông tin FA": 13776,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1895
+  "SFI Thông tin Nông sản": 1896
  },
  "hash": [
   "42fcba482763",
@@ -1772,11 +1772,11 @@
   "b53c80d66965",
   "52f644ab4407",
   "01585e99c769",
-  "f8a6a15e83d3"
+  "f8a6a15e83d3",
+  "0141f4b71594"
  ],
- "luot": "2026-12-13 15:40",
+ "luot": "2026-12-13 15:45",
  "bai": [
-  "13:34 Vĩ mô 6203: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm giảm xuống 4,8712%, mức thấp nhất trong hai tuần",
   "13:34 Vĩ mô 6204: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 30 năm giảm xuống 5,2559%, mức thấp nhất trong hai tuần",
   "13:35 Nông sản 6205: Giá thịt lợn bán buôn trung bình của Trung Quốc giảm 1,1% so với ngày trước đó",
   "13:44 Kim loại 6206: Dây chuyền cán nóng thép silicon cao cấp 1.880 mm của Sinomach Heavy Equipment được đưa vào vận hành",
@@ -1975,6 +1975,7 @@
   "08:54 Năng lượng 6488: Cảng Ninh Ba-Chu Sơn đạt hơn 300.000 m³ nhiên liệu LNG tàu biển có bảo thuế tính đến ngày 12/12",
   "09:26 Nguyên liệu công nghiệp 6489: Ngành dầu cọ và cao su Malaysia duy trì sức chống chịu trong năm 2026",
   "09:55 Nông sản 6490: Giá gạo nhích giảm tại Ấn Độ và Việt Nam, ngày 13/12/2026 1,54 EUR/kg FOB",
-  "12:41 Nguyên liệu công nghiệp 6491: Giá cà phê hôm nay 13/12 giá nội địa giảm mạnh, Robusta giảm hơn 4%"
+  "12:41 Nguyên liệu công nghiệp 6491: Giá cà phê hôm nay 13/12 giá nội địa giảm mạnh, Robusta giảm hơn 4%",
+  "15:45 Nông sản 6493: USDA dự báo Philippines vẫn là nước nhập khẩu gạo lớn nhất thế giới trong năm 2026 và 2027"
  ]
 }
