@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13766,
+  "SFI Thông tin FA": 13767,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1892
  },
@@ -1768,11 +1768,11 @@
   "7610a8a33a1a",
   "c5ae8a9e5574",
   "aecefb26d048",
-  "f83f7e9526e1"
+  "f83f7e9526e1",
+  "b53c80d66965"
  ],
- "luot": "2026-12-13 08:50",
+ "luot": "2026-12-13 08:55",
  "bai": [
-  "13:22 Vĩ mô 6199: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 30 năm giảm 7 điểm cơ bản xuống 3,820%",
   "13:22 Vĩ mô 6200: Theo Deutsche Bank, ECB có thể kết thúc chu kỳ tăng lãi suất tuần tới, nhưng vẫn có khả năng tăng vào tháng 3",
   "13:25 Nông sản 6201: Giá ngô tại Maharashtra và Biển Đen đi ngang trái chiều, ngày 11/12/2026 ngô tại Maharashtra đối mặt với sản lượng suy giảm, hỗ trợ giá nội địa",
   "13:31 Nông sản 6202: Giá lúa mì ổn định trên thị trường xuất khẩu EU, 11/12/2026 0,14 EUR/kg FCA",
@@ -1971,6 +1971,7 @@
   "04:47 Năng lượng 6484: Lực lượng Houthi tấn công trụ sở lực lượng bảo vệ bờ biển Yemen tại Aden, gây thương vong",
   "06:10 Năng lượng 6485: Bessent: áp lực kinh tế lên Iran đang phát huy tác dụng, các đồng minh vùng Vịnh nghi ngờ kết quả",
   "07:33 Nông sản 6486: Xuất khẩu đậu tương của Mỹ sang Trung Quốc đạt 10,3 triệu tấn khi rủi ro thuế quan gia tăng",
-  "08:03 Nông sản 6487: Xuất khẩu lúa mì của Argentina khởi đầu vụ mới mạnh nhất trong ít nhất 5 năm"
+  "08:03 Nông sản 6487: Xuất khẩu lúa mì của Argentina khởi đầu vụ mới mạnh nhất trong ít nhất 5 năm",
+  "08:54 Năng lượng 6488: Cảng Ninh Ba-Chu Sơn đạt hơn 300.000 m³ nhiên liệu LNG tàu biển có bảo thuế tính đến ngày 12/12"
  ]
 }
