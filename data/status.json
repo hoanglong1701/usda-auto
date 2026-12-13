@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-13T16:51:00Z",
-  "msg": "27 trang, lan 1 tb 8162 ms, lan 2 tb 8190 ms, 24/27 trang co cache; loi: /, /tin-tuc-nhanh/, /kien-thuc-dau-tu/"
+  "at": "2026-12-13T18:24:24Z",
+  "msg": "47 trang, lan 1 tb 1441 ms, lan 2 tb 1016 ms, 47/47 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -187,7 +187,7 @@
  },
  "gia_nhap_khau": {
   "ok": true,
-  "at": "2026-12-06T12:27:15Z",
+  "at": "2026-12-13T18:18:09Z",
   "msg": "da ghi gia nhap khau theo xuat xu: Đậu tương 2025 (Trung Quốc); Lúa mì 2025 (Ai Cập, Indonesia); Khô đậu tương 2025 (Trung Quốc); Dầu đậu tương 2025 (Ấn Độ, Trung Quốc); Gạo 2025 (Trung Quốc, Philippines)"
  },
  "cuoc_bien_thu": {
@@ -206,10 +206,9 @@
   "msg": "(thu) ghi tom tat trang 178, 1519, 1526, 801, 847, 176, 227, 1791"
  },
  "tom_tat": {
-  "ok": false,
-  "at": "2026-12-13T16:42:24Z",
-  "error": "RuntimeError: khong thay doi | LOI 178: RuntimeError WordPress tra 500 khi doc trang 178: {\"code\":\"wp_die\",\"message\":\"<h1>Error estab | 1791: RuntimeError WordPress tra 500 khi doc trang 1791: {\"code\":\"wp_die\",\"message\":\"<h1>Error esta",
-  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/usda-auto/usda-auto/run.py\", line 119, in main\n    msg = fn()\n          ^^^^\n  File \"/home/runner/work/usda-auto/usda-auto/tom_tat.py\", line 298, in run\n    raise RuntimeError(msg + \" | LOI \" + \" | \".join(loi))\nRuntimeError: khong thay doi | LOI 178: RuntimeError WordPress tra 500 khi doc trang 178: {\"code\":\"wp_die\",\"message\":\"<h1>Error estab | 1791: RuntimeError WordPress tra 500 khi doc trang 1791: {\"code\":\"wp_die\",\"message\":\"<h1>Error esta\n"
+  "ok": true,
+  "at": "2026-12-13T18:24:12Z",
+  "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
   "ok": true,
