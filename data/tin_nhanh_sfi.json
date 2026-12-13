@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13793,
+  "SFI Thông tin FA": 13795,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1900
  },
@@ -1782,11 +1782,11 @@
   "ed0a0395a3be",
   "7cc0ca7484a9",
   "d963e1fe5f68",
-  "919f8b017994"
+  "919f8b017994",
+  "ba6e9284b082"
  ],
- "luot": "2026-12-13 22:45",
+ "luot": "2026-12-13 22:50",
  "bai": [
-  "14:19 Nông sản 6213: Giá đậu tương tăng tại thị trường Trung Quốc, 11/12/2026 0,94 EUR/kg FOB",
   "14:19 Vĩ mô 6214: Trump nói sẽ gia hạn thỏa thuận đình chiến thương mại với Trung Quốc; Bắc Kinh kêu gọi thực hiện đồng thuận của lãnh đạo hai nước",
   "14:21 Năng lượng 6215: Hợp đồng tương lai dầu WTI giảm 4% trong phiên xuống 78,63 USD/thùng",
   "14:21 Vĩ mô 6216: Trung Quốc sẽ dự Hội nghị thượng đỉnh các nhà lãnh đạo G20 lần thứ 21, theo Bộ Ngoại giao",
@@ -1985,6 +1985,7 @@
   "21:12 Vĩ mô 6500: Greer (Đại diện Thương mại Mỹ): Việt Nam cũng sẽ cắt thuế quan về 0% đối với gần như toàn bộ sản phẩm nông nghiệp",
   "22:00 Nông sản 6502: Bộ Quốc phòng Nga cho biết đã tấn công một trung tâm hậu cần ở tỉnh Odesa và một nhà ga đường sắt ở tỉnh Dnipropetrovsk",
   "22:13 Năng lượng 6503: IRGC: hai tàu chở dầu nữa trúng mìn và bốc cháy, nâng tổng số lên năm tàu bốc cháy trong ngày tại eo biển Hormuz",
-  "22:24 Năng lượng 6504: IRGC chế nhạo Bessent: hãy xem video vụ nổ tàu chở dầu trước khi tuyên bố chiến thắng"
+  "22:24 Năng lượng 6504: IRGC chế nhạo Bessent: hãy xem video vụ nổ tàu chở dầu trước khi tuyên bố chiến thắng",
+  "22:45 Năng lượng 6505: Bộ trưởng Dầu mỏ Iraq cho biết các cuộc đàm phán với OPEC về việc nâng hạn ngạch sản lượng của nước này đang tiếp diễn"
  ]
 }
