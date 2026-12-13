@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13762,
+  "SFI Thông tin FA": 13764,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1890
+  "SFI Thông tin Nông sản": 1891
  },
  "hash": [
   "42fcba482763",
@@ -1766,11 +1766,11 @@
   "645773735e89",
   "a332ca7becbd",
   "7610a8a33a1a",
-  "c5ae8a9e5574"
+  "c5ae8a9e5574",
+  "aecefb26d048"
  ],
- "luot": "2026-12-13 07:30",
+ "luot": "2026-12-13 07:35",
  "bai": [
-  "13:13 Nông sản 6197: Giá gạo tăng tại thị trường basmati Ấn Độ, 11 Dec 2026",
   "13:13 Vĩ mô 6198: Lenk (DZ Bank): ECB có thể tăng lãi suất thêm 25 điểm cơ bản lên 2,75% vào tuần tới, rồi tăng tiếp lên 3% vào tháng 3",
   "13:22 Vĩ mô 6199: Lợi suất trái phiếu Chính phủ Nhật Bản kỳ hạn 30 năm giảm 7 điểm cơ bản xuống 3,820%",
   "13:22 Vĩ mô 6200: Theo Deutsche Bank, ECB có thể kết thúc chu kỳ tăng lãi suất tuần tới, nhưng vẫn có khả năng tăng vào tháng 3",
@@ -1969,6 +1969,7 @@
   "03:34 Năng lượng 6482: Houthi tấn công trạm bơm trên đường ống Đông–Tây của Saudi Arabia",
   "03:40 Năng lượng 6483: Houthi tuyên bố tấn công nhà máy khí Gasco cung cấp khí cho Riyadh",
   "04:47 Năng lượng 6484: Lực lượng Houthi tấn công trụ sở lực lượng bảo vệ bờ biển Yemen tại Aden, gây thương vong",
-  "06:10 Năng lượng 6485: Bessent: áp lực kinh tế lên Iran đang phát huy tác dụng, các đồng minh vùng Vịnh nghi ngờ kết quả"
+  "06:10 Năng lượng 6485: Bessent: áp lực kinh tế lên Iran đang phát huy tác dụng, các đồng minh vùng Vịnh nghi ngờ kết quả",
+  "07:33 Nông sản 6486: Xuất khẩu đậu tương của Mỹ sang Trung Quốc đạt 10,3 triệu tấn khi rủi ro thuế quan gia tăng"
  ]
 }
