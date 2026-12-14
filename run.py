@@ -42,6 +42,7 @@ import ico_ton_kho
 import iandm_ca_phe
 import gia_ngay
 import lai_suat_fed
+import chi_so_kt
 from names import unmapped
 
 JOBS = {
@@ -97,6 +98,8 @@ JOBS = {
     "gia_ngay_thu": gia_ngay.thu,
     "lai_suat_fed": lai_suat_fed.run,
     "lai_suat_fed_thu": lai_suat_fed.run_dry,
+    "chi_so_kt": chi_so_kt.run,
+    "chi_so_kt_thu": chi_so_kt.run_dry,
 }
 
 
