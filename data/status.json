@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-13T18:24:24Z",
-  "msg": "47 trang, lan 1 tb 1441 ms, lan 2 tb 1016 ms, 47/47 trang co cache"
+  "at": "2026-12-14T04:25:06Z",
+  "msg": "47 trang, lan 1 tb 1244 ms, lan 2 tb 969 ms, 45/47 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -207,7 +207,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-13T18:24:12Z",
+  "at": "2026-12-14T04:24:55Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
@@ -254,5 +254,10 @@
   "ok": true,
   "at": "2026-12-12T12:00:30Z",
   "msg": "da ghi trang 6295: 365 ky, cuoi 2026-12-09 h+25 bp, muc tieu 4.25; EFFR 2026-12-10 4.14"
+ },
+ "chi_so_kt": {
+  "ok": true,
+  "at": "2026-12-14T04:24:46Z",
+  "msg": "da ghi trang 6602: CPI 2026-11, PCE 2026-10, NFP 2026-11, 12 chuoi"
  }
 }
