@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13886,
+  "SFI Thông tin FA": 13887,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1913
  },
@@ -1846,11 +1846,11 @@
   "dc949a63da02",
   "f8d89915f996",
   "70a9132ae490",
-  "abbdd1f91671"
+  "abbdd1f91671",
+  "1de7d4b037d9"
  ],
- "luot": "2026-12-14 14:10",
+ "luot": "2026-12-14 14:15",
  "bai": [
-  "19:11 Năng lượng 6336: Mỹ đã chuyển bằng đường hàng không 550 triệu USD tiền mặt tới Venezuela trong năm chuyến; việc sử dụng cuối cùng của số tiền có thể khó theo dõi",
   "19:20 Vĩ mô 6337: Khảo sát của Reuters: 34/60 nhà kinh tế dự báo BoE sẽ tăng lãi suất cơ bản lên 4,25% vào ngày 17/12, thay đổi so với khảo sát cập nhật ngày 10/12 khi đa số dự…",
   "19:24 Nông sản 6338: Lukashenko: Belarus có thể cho phép quá cảnh ngũ cốc của Ukraine nếu không gây hại cho lợi ích của Nga",
   "19:58 Vĩ mô 6341: Chủ tịch Ngân hàng Trung ương châu Âu (ECB) Christine Lagarde sẽ trở thành chủ tịch Diễn đàn Kinh tế Thế giới (WEF) vào nửa cuối tháng 3/2027",
@@ -2049,6 +2049,7 @@
   "13:41 Nguyên liệu công nghiệp 6633: Giá đường châu Âu biến động trái chiều khi nhập khẩu của Ấn Độ tăng, 14/12/2026",
   "13:42 Vĩ mô 6634: Deutsche Bank đóng vị thế mua chênh lệch lợi suất 2s10s, dự báo đường cong dốc dần trong năm sau",
   "14:05 Nông sản 6639: Giá gạo Ấn Độ giảm nhẹ, FOB New Delhi ngày 14/12/2026 0,86 EUR/kg FOB",
-  "14:06 Năng lượng 6640: TotalEnergies sẽ bán 65% cổ phần trong các mỏ dầu Yanga-Sendji"
+  "14:06 Năng lượng 6640: TotalEnergies sẽ bán 65% cổ phần trong các mỏ dầu Yanga-Sendji",
+  "14:13 Năng lượng 6642: Bình luận: Xuất khẩu dầu của vùng Vịnh đình trệ khi Iran mở rộng phạm vi tấn công tàu chở dầu"
  ]
 }
