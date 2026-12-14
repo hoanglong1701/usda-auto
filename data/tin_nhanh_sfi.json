@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14033,
+  "SFI Thông tin FA": 14037,
   "SFI - Báo cáo hàng hóa": 435,
   "SFI Thông tin Nông sản": 1932
  },
@@ -1963,12 +1963,12 @@
   "80d13c69bdfb",
   "7d52c8b736ec",
   "824f5dd698da",
-  "240bd46389a5"
+  "240bd46389a5",
+  "aecb93d96820",
+  "dd7bbec62211"
  ],
- "luot": "2026-12-15 00:15",
+ "luot": "2026-12-15 00:20",
  "bai": [
-  "03:40 Năng lượng 6483: Houthi tuyên bố tấn công nhà máy khí Gasco cung cấp khí cho Riyadh",
-  "04:47 Năng lượng 6484: Lực lượng Houthi tấn công trụ sở lực lượng bảo vệ bờ biển Yemen tại Aden, gây thương vong",
   "06:10 Năng lượng 6485: Bessent: áp lực kinh tế lên Iran đang phát huy tác dụng, các đồng minh vùng Vịnh nghi ngờ kết quả",
   "07:33 Nông sản 6486: Xuất khẩu đậu tương của Mỹ sang Trung Quốc đạt 10,3 triệu tấn khi rủi ro thuế quan gia tăng",
   "08:03 Nông sản 6487: Xuất khẩu lúa mì của Argentina khởi đầu vụ mới mạnh nhất trong ít nhất 5 năm",
@@ -2166,6 +2166,8 @@
   "23:59 Vĩ mô 6779: Lula: Chấp nhận thuế quan phân biệt đối xử đồng nghĩa với việc chấp nhận sử dụng thương mại như một vũ khí",
   "00:02 Năng lượng 6780: Iran cho biết năm tàu chở dầu bốc cháy tại eo biển Hormuz, đổ lỗi cho mìn",
   "00:06 Nông sản 6781: USGBC: Vụ ngô Mỹ năm 2026 có sản lượng lớn thứ hai trong lịch sử, hàm lượng protein tăng",
-  "00:11 Kim loại 6782: Giá vàng giao ngay giảm xuống dưới 3.660 USD/ounce, giảm 1,87% trong phiên"
+  "00:11 Kim loại 6782: Giá vàng giao ngay giảm xuống dưới 3.660 USD/ounce, giảm 1,87% trong phiên",
+  "00:19 Năng lượng 6783: Theo Tasnim, quân đội Iran cho biết một tàu chở dầu thứ sáu bốc cháy tại eo biển Hormuz",
+  "00:20 Năng lượng 6784: Quân đội Iran cho biết tàu chở dầu thứ sáu bốc cháy tại eo biển Hormuz"
  ]
 }
