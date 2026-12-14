@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13968,
+  "SFI Thông tin FA": 13970,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1924
+  "SFI Thông tin Nông sản": 1926
  },
  "hash": [
   "42fcba482763",
@@ -1915,12 +1915,12 @@
   "91b191fa8932",
   "1c2e97bba466",
   "d6cad2e9374b",
-  "c807df8b5d65"
+  "c807df8b5d65",
+  "d69752d67608",
+  "dfaf7479d359"
  ],
- "luot": "2026-12-14 20:10",
+ "luot": "2026-12-14 20:15",
  "bai": [
-  "02:31 Vĩ mô 6417: Waller (Fed): Hộ gia đình Mỹ đang đối mặt với tỷ lệ giá nhà trên thu nhập rất cao; cắt giảm lãi suất sẽ không tự động cải thiện khả năng chi trả",
-  "02:32 Năng lượng 6418: Hợp đồng tương lai dầu WTI trên NYMEX đóng cửa ở mức 77,20 USD/thùng, giảm 4,71 USD, tương đương 5,75%",
   "02:32 Năng lượng 6419: Hợp đồng tương lai xăng tháng 1 NYMEX đóng cửa ở mức 2,3563 USD/gallon",
   "02:32 Năng lượng 6420: Hợp đồng tương lai dầu diesel tháng 1 NYMEX đóng cửa ở mức 3,2193 USD/gallon",
   "02:34 Năng lượng 6421: Theo Báo cáo, IRGC bác bỏ nỗ lực của Mỹ nhằm nối lại đàm phán với Iran bằng viện trợ nhân đạo",
@@ -2118,6 +2118,8 @@
   "20:06 Năng lượng 6729: OPEC giữ nguyên dự báo tăng trưởng nguồn cung ngoài OPEC+ ở mức 640.000 thùng/ngày trong năm 2026",
   "20:07 Năng lượng 6730: OPEC giữ nguyên dự báo tăng trưởng kinh tế toàn cầu ở mức 3,1% cho năm 2026 và 3,2% cho năm 2027",
   "20:07 Năng lượng 6731: OPEC giữ nguyên dự báo tăng trưởng nguồn cung dầu ngoài OPEC+ năm 2027 ở mức 620.000 thùng/ngày, theo báo cáo tháng của tổ chức này",
-  "20:09 Năng lượng 6732: CENIT, công ty con của Ecopetrol, cho biết đường ống dẫn dầu của họ tại Arauca, Colombia đã bị tấn công hai lần"
+  "20:09 Năng lượng 6732: CENIT, công ty con của Ecopetrol, cho biết đường ống dẫn dầu của họ tại Arauca, Colombia đã bị tấn công hai lần",
+  "20:12 Nông sản 6733: Theo các báo cáo, diện tích gieo trồng đậu tương tại Brazil đạt 96% khi thời tiết khô hạn đe dọa tiềm năng sản lượng vụ mùa",
+  "20:13 Nguyên liệu công nghiệp 6734: Ukraine cho biết đã tấn công một trong những nhà máy cao su tổng hợp lớn nhất của Nga"
  ]
 }
