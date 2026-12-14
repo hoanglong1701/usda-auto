@@ -78,11 +78,64 @@ def lien_tuc(chuoi):
     return {"t": co[0], "v": v}, co[-1]
 
 
+NC_URL = "https://www.clevelandfed.org/-/media/files/webcharts/inflationnowcasting/nowcast_%s.json?sc_lang=en"
+NC_TEN = ["CPI Inflation", "Core CPI Inflation", "PCE Inflation", "Core PCE Inflation"]
+
+
+def nowcast():
+    """Du bao tuc thoi (nowcast) cua Fed Cleveland cho cac ky chua cong bo.
+    {"asof", "m": [[thang, cpi, cpi loi, pce, pce loi] % so thang truoc], "y": [... % so cung ky],
+     "q": [[quy, ...] % quy quy nam]}; o null = so thuc te da cong bo."""
+    out = {}
+    for k, f in (("m", "month"), ("y", "year"), ("q", "quarter")):
+        r = requests.get(NC_URL % f, headers={"User-Agent": wp.UA}, timeout=120)
+        r.raise_for_status()
+        charts = r.json()
+        rows = []
+        for c in charts[-3:]:
+            ds = {d.get("seriesname"): [x.get("value") for x in d.get("data", []) if x.get("value") not in ("", None)]
+                  for d in c.get("dataset", [])}
+            row, co = [c["chart"].get("subcaption", "")], False
+            for ten in NC_TEN:
+                if ds.get("Actual " + ten) or not ds.get(ten):
+                    row.append(None)
+                else:
+                    row.append(round(float(ds[ten][-1]), 2))
+                    co = True
+            if co:
+                rows.append(row)
+            out["asof"] = c["chart"].get("_comment", "")[:10]
+        out[k] = rows
+    return out
+
+
 def dung():
     s, cuoi = {}, {}
     for sid in CHUOI:
         s[sid], cuoi[sid] = lien_tuc(fred(sid))
-    return {"s": s, "cuoi": cuoi, "asof": datetime.date.today().isoformat()}
+    obj = {"s": s, "cuoi": cuoi, "asof": datetime.date.today().isoformat()}
+    try:
+        obj["nc"] = nowcast()
+    except Exception as e:      # Fed Cleveland loi thi van ghi so FRED, trang giu nowcast cu
+        print("nowcast loi:", e)
+        cu = doc_cu()
+        if cu.get("nc"):
+            obj["nc"] = cu["nc"]
+    return obj
+
+
+def doc_cu():
+    try:
+        r = requests.get(wp._cfg()[0] + "/index.php/wp-json/wp/v2/pages", params={"slug": SLUG, "_fields": "content"},
+                         headers={"User-Agent": wp.UA}, timeout=60)
+        h = r.json()[0]["content"]["rendered"]
+        import re
+        import html
+        import json
+        m = re.search(r'<pre id="gd-data"[^>]*>(.*?)</pre>', h, re.S)
+        return json.loads(html.unescape(m.group(1))) if m else {}
+    except Exception:
+        return {}
 
 
 def tim_trang(sess):
