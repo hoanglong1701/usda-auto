@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13835,
+  "SFI Thông tin FA": 13839,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1900
  },
@@ -1806,12 +1806,12 @@
   "a213dfb0d818",
   "35975569f345",
   "c1e2867106aa",
-  "5943eae99958"
+  "5943eae99958",
+  "d189884d7b25",
+  "441b4a819c9d"
  ],
- "luot": "2026-12-14 08:00",
+ "luot": "2026-12-14 08:05",
  "bai": [
-  "15:35 Năng lượng 6262: Giá khí đốt châu Âu giảm tuần thứ tư liên tiếp do nhu cầu châu Á yếu",
-  "15:44 Năng lượng 6263: Theo một tổ chức nghiên cứu, mức tiêu thụ dầu của Trung Quốc giảm mạnh trong năm qua, cho thấy nhu cầu đã đạt đỉnh",
   "15:54 Năng lượng 6264: Giá dầu giảm do thanh khoản cuối năm mỏng và lo ngại dư cung toàn cầu",
   "15:58 Kim loại 6265: Kỳ vọng Fed tăng lãi suất ngày càng lớn gây áp lực lên kim loại quý",
   "16:01 Năng lượng 6266: IEA trong báo cáo hàng tháng cho biết nhu cầu dầu toàn cầu dự kiến giảm 2,7 triệu thùng/ngày trong năm 2026, sau đó tăng 2,18 triệu thùng/ngày trong năm 2027…",
@@ -2009,6 +2009,8 @@
   "06:53 Vĩ mô 6529: Theo BOJ Tankan, chỉ số niềm tin của các nhà sản xuất lớn đạt mức cao nhất kể từ tháng 6 năm 2026",
   "06:53 Vĩ mô 6530: Theo Boj tankan, thước đo tâm lý dành cho các nhà sản xuất nhỏ, phi sản xuất đạt mức cao nhất kể từ tháng 8 năm 1991",
   "07:27 Vĩ mô 6531: Theo ước tính, PBOC sẽ đặt tỷ giá trung điểm đồng nhân dân tệ ở mức 6,6842 CNY/USD",
-  "07:50 Năng lượng 6532: Trump: Lực lượng Houthi sẽ đối mặt với khó khăn tài chính nghiêm trọng khi nguồn dầu cạn kiệt và sự hỗ trợ từ Iran suy giảm"
+  "07:50 Năng lượng 6532: Trump: Lực lượng Houthi sẽ đối mặt với khó khăn tài chính nghiêm trọng khi nguồn dầu cạn kiệt và sự hỗ trợ từ Iran suy giảm",
+  "08:00 Kim loại 6533: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 1,18% lên 802,01 nhân dân tệ/gram khi phiên sáng thứ Hai ngày 14/12 bắt đầu, trong khi giá bạc T+D giảm…",
+  "08:02 Kim loại 6534: Hợp đồng lithium carbonate kỳ hạn gần nhất trên thị trường Trung Quốc tăng hơn 4% lên 84.600 nhân dân tệ/tấn"
  ]
 }
