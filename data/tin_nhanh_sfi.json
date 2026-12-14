@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13964,
+  "SFI Thông tin FA": 13968,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1924
  },
@@ -1911,14 +1911,14 @@
   "23787029bb32",
   "d103555e8527",
   "898248f65c40",
-  "b0d951b4cf3b"
+  "b0d951b4cf3b",
+  "91b191fa8932",
+  "1c2e97bba466",
+  "d6cad2e9374b",
+  "c807df8b5d65"
  ],
- "luot": "2026-12-14 20:05",
+ "luot": "2026-12-14 20:10",
  "bai": [
-  "02:19 Vĩ mô 6413: Cook (Fed): Sức chống chịu của hệ thống tài chính được hưởng lợi từ bảng cân đối vững mạnh của hộ gia đình và doanh nghiệp",
-  "02:19 Vĩ mô 6414: Waller (Fed): Lạm phát lõi thay đổi rất ít và vẫn cao hơn mức Fed cần",
-  "02:20 Vĩ mô 6415: Waller (Fed): Việc phát tín hiệu nghiêng về tăng lãi suất có thể mang lại tác động mà Fed cần, cho thấy truyền thông là hữu ích",
-  "02:24 Vĩ mô 6416: Waller: tăng lãi suất 25 điểm cơ bản tháng 12 và tháng 1 tương đương một lần tăng lớn hơn trong tháng 12",
   "02:31 Vĩ mô 6417: Waller (Fed): Hộ gia đình Mỹ đang đối mặt với tỷ lệ giá nhà trên thu nhập rất cao; cắt giảm lãi suất sẽ không tự động cải thiện khả năng chi trả",
   "02:32 Năng lượng 6418: Hợp đồng tương lai dầu WTI trên NYMEX đóng cửa ở mức 77,20 USD/thùng, giảm 4,71 USD, tương đương 5,75%",
   "02:32 Năng lượng 6419: Hợp đồng tương lai xăng tháng 1 NYMEX đóng cửa ở mức 2,3563 USD/gallon",
@@ -2114,6 +2114,10 @@
   "20:00 Năng lượng 6725: OPEC đã cắt giảm dự báo tăng trưởng nhu cầu dầu toàn cầu năm 2026 xuống 120.000 thùng/ngày từ mức 180.000 thùng/ngày, đồng thời giữ nguyên dự báo năm 2027 ở…",
   "20:01 Năng lượng 6726: Báo cáo tháng của OPEC – sản lượng dầu thô từng nước: Saudi Arabia cho OPEC biết sản lượng dầu thô của nước này trong tháng 11 đạt 9,3 triệu thùng/ngày, giảm…",
   "20:02 Năng lượng 6727: Theo báo cáo tháng của OPEC, sản lượng dầu thô của Nga trong tháng 11 giảm 218.000 thùng/ngày, xuống còn 8,488 triệu thùng/ngày",
-  "20:04 Năng lượng 6728: Theo báo cáo tháng của OPEC, Saudi Arabia cho biết sản lượng dầu thô của nước này trong tháng 11 đạt 9,3 triệu thùng/ngày, giảm 12% so với mức 10,563 triệu…"
+  "20:04 Năng lượng 6728: Theo báo cáo tháng của OPEC, Saudi Arabia cho biết sản lượng dầu thô của nước này trong tháng 11 đạt 9,3 triệu thùng/ngày, giảm 12% so với mức 10,563 triệu…",
+  "20:06 Năng lượng 6729: OPEC giữ nguyên dự báo tăng trưởng nguồn cung ngoài OPEC+ ở mức 640.000 thùng/ngày trong năm 2026",
+  "20:07 Năng lượng 6730: OPEC giữ nguyên dự báo tăng trưởng kinh tế toàn cầu ở mức 3,1% cho năm 2026 và 3,2% cho năm 2027",
+  "20:07 Năng lượng 6731: OPEC giữ nguyên dự báo tăng trưởng nguồn cung dầu ngoài OPEC+ năm 2027 ở mức 620.000 thùng/ngày, theo báo cáo tháng của tổ chức này",
+  "20:09 Năng lượng 6732: CENIT, công ty con của Ecopetrol, cho biết đường ống dẫn dầu của họ tại Arauca, Colombia đã bị tấn công hai lần"
  ]
 }
