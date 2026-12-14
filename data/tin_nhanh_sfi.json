@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14082,
+  "SFI Thông tin FA": 14083,
   "SFI - Báo cáo hàng hóa": 437,
-  "SFI Thông tin Nông sản": 1938
+  "SFI Thông tin Nông sản": 1939
  },
  "hash": [
   "42fcba482763",
@@ -1984,11 +1984,11 @@
   "fff7e0cd02de",
   "2d0d530d5564",
   "300027344480",
-  "4e341c92abbe"
+  "4e341c92abbe",
+  "45683e3bf914"
  ],
- "luot": "2026-12-15 05:25",
+ "luot": "2026-12-15 05:30",
  "bai": [
-  "23:45 Vĩ mô 6509: Kashkari (Fed): Các doanh nghiệp đang tìm ra những ứng dụng thực tế cho AI và ghi nhận năng suất tăng lên",
   "23:45 Vĩ mô 6510: Kashkari (Fed): AI có gặp những trở ngại ngắn hạn và đầu tư sai hướng không? Tôi chắc là có",
   "01:32 Năng lượng 6512: Tổng Thư ký Hội đồng Hợp tác Vùng Vịnh cho biết: Tự do hàng hải qua eo biển Hormuz và eo biển Bab el-Mandeb là lợi ích chung của châu Âu và các nước vùng Vịnh",
   "01:55 Năng lượng 6513: BP đang gần đạt thỏa thuận bán các hoạt động ở Biển Bắc cho Serica Energy, theo Sky News đưa tin",
@@ -2187,6 +2187,7 @@
   "03:54 Vĩ mô 6808: Chỉ số USD tăng 0,39% lên 105,919 khi đóng cửa phiên New York ngày 14/12",
   "03:56 Năng lượng 6809: IRGC Iran: Hai tàu chở dầu trúng thủy lôi tại eo biển Hormuz, sáu tàu khác bốc cháy",
   "04:01 Vĩ mô 6810: Bowman (Phó Chủ tịch Fed): Fed đang xây dựng đề xuất cập nhật ngưỡng quy định đối với ngân hàng",
-  "04:01 Vĩ mô 6811: Bowman (Phó Chủ tịch Fed): Đề xuất bao gồm cơ chế tự động điều chỉnh ngưỡng này sau mỗi năm năm"
+  "04:01 Vĩ mô 6811: Bowman (Phó Chủ tịch Fed): Đề xuất bao gồm cơ chế tự động điều chỉnh ngưỡng này sau mỗi năm năm",
+  "05:26 Kim loại 6812: Canada công bố khung khoáng sản quan trọng quốc phòng đầu tiên, liệt kê 18 khoáng sản"
  ]
 }
