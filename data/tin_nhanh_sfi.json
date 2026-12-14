@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13879,
+  "SFI Thông tin FA": 13880,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1909
+  "SFI Thông tin Nông sản": 1910
  },
  "hash": [
   "42fcba482763",
@@ -1839,12 +1839,12 @@
   "3bb0d0b8c107",
   "30c57278ca35",
   "23d9c500ffd4",
-  "577323255949"
+  "577323255949",
+  "ebad195c2230",
+  "26692bf55d7f"
  ],
- "luot": "2026-12-14 13:20",
+ "luot": "2026-12-14 13:25",
  "bai": [
-  "18:24 Năng lượng 6318: Gabon sẽ tăng giá nhiên liệu hơn 30% từ tháng 1 do chi phí trợ cấp tăng mạnh",
-  "18:30 Vĩ mô 6319: PBOC sẽ sử dụng một loạt công cụ chính sách tiền tệ, bao gồm RRR và cắt giảm lãi suất, để duy trì thanh khoản dồi dào và điều chỉnh tăng trưởng tổng tài chính…",
   "18:31 Vĩ mô 6320: PBOC sẽ tiếp tục theo dõi và đánh giá thị trường tài chính, sử dụng hai công cụ chính sách tiền tệ để hỗ trợ thị trường vốn và hỗ trợ Central Huijin Investment…",
   "18:48 Vĩ mô 6325: Cơ quan Thuế Trung Quốc nhắm vào hoạt động hóa đơn và vấn đề thuế liên quan đến ưu đãi đầu tư không đúng quy định",
   "18:57 Vĩ mô 6326: Thủ tướng Pháp Lecornu vượt qua hai đề nghị bất tín nhiệm nhưng rủi ro chính trị vẫn còn",
@@ -2042,6 +2042,8 @@
   "13:12 Kim loại 6625: Rio Tinto dự kiến sản lượng alumina năm 2027 đạt 6,8-7,2 triệu tấn, nhôm 3,3-3,5 triệu tấn và lithium 67.000-75.000 tấn",
   "13:17 Nông sản 6626: Giá lúa mì giảm ở Biển Đen và EU, ngày 14/12/2026",
   "13:17 Nông sản 6627: Giá lúa mì giảm với người mua Bangladesh, ngày 14/12/2026",
-  "13:18 Vĩ mô 6628: Theo Tradeweb, chênh lệch lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm và 10 năm giảm xuống mức thấp nhất trong hai năm, ở 11,7 điểm cơ bản"
+  "13:18 Vĩ mô 6628: Theo Tradeweb, chênh lệch lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm và 10 năm giảm xuống mức thấp nhất trong hai năm, ở 11,7 điểm cơ bản",
+  "13:23 Nông sản 6629: Giá ngô châu Âu vững ngày 14/12/2026 0,25 EUR/kg FOB",
+  "13:23 Nông sản 6630: Giá ngô châu Âu giảm nhẹ ngày 14/12/2026 0,13 EUR/kg CPT"
  ]
 }
