@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13833,
+  "SFI Thông tin FA": 13835,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1900
  },
@@ -1805,11 +1805,11 @@
   "eb6041356158",
   "a213dfb0d818",
   "35975569f345",
-  "c1e2867106aa"
+  "c1e2867106aa",
+  "5943eae99958"
  ],
- "luot": "2026-12-14 07:45",
+ "luot": "2026-12-14 07:50",
  "bai": [
-  "15:30 Nông sản 6261: Giá ngô giảm xuống mức thấp nhất kể từ ngày 29/06 sau báo cáo WASDE tháng 12",
   "15:35 Năng lượng 6262: Giá khí đốt châu Âu giảm tuần thứ tư liên tiếp do nhu cầu châu Á yếu",
   "15:44 Năng lượng 6263: Theo một tổ chức nghiên cứu, mức tiêu thụ dầu của Trung Quốc giảm mạnh trong năm qua, cho thấy nhu cầu đã đạt đỉnh",
   "15:54 Năng lượng 6264: Giá dầu giảm do thanh khoản cuối năm mỏng và lo ngại dư cung toàn cầu",
@@ -2008,6 +2008,7 @@
   "06:53 Vĩ mô 6528: Theo khảo sát Tankan của BoJ, chỉ số tin tưởng của các nhà sản xuất lớn Nhật Bản tăng lên mức cao nhất kể từ tháng 5/1991",
   "06:53 Vĩ mô 6529: Theo BOJ Tankan, chỉ số niềm tin của các nhà sản xuất lớn đạt mức cao nhất kể từ tháng 6 năm 2026",
   "06:53 Vĩ mô 6530: Theo Boj tankan, thước đo tâm lý dành cho các nhà sản xuất nhỏ, phi sản xuất đạt mức cao nhất kể từ tháng 8 năm 1991",
-  "07:27 Vĩ mô 6531: Theo ước tính, PBOC sẽ đặt tỷ giá trung điểm đồng nhân dân tệ ở mức 6,6842 CNY/USD"
+  "07:27 Vĩ mô 6531: Theo ước tính, PBOC sẽ đặt tỷ giá trung điểm đồng nhân dân tệ ở mức 6,6842 CNY/USD",
+  "07:50 Năng lượng 6532: Trump: Lực lượng Houthi sẽ đối mặt với khó khăn tài chính nghiêm trọng khi nguồn dầu cạn kiệt và sự hỗ trợ từ Iran suy giảm"
  ]
 }
