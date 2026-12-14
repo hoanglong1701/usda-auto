@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13850,
+  "SFI Thông tin FA": 13851,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1903
  },
@@ -1815,11 +1815,11 @@
   "6dea82d1cbb7",
   "030ad136280f",
   "f9b8bc522bb9",
-  "f7d6c1c19257"
+  "f7d6c1c19257",
+  "e1614e02d794"
  ],
- "luot": "2026-12-14 09:25",
+ "luot": "2026-12-14 09:30",
  "bai": [
-  "16:02 Năng lượng 6271: IEA cắt giảm dự báo nguồn cung dầu toàn cầu năm 2027 xuống 1,3 triệu thùng/ngày, còn 106,9 triệu thùng/ngày, do các cuộc tấn công vào hạ tầng năng lượng Trung…",
   "16:02 Năng lượng 6272: Theo IEA, xuất khẩu dầu diesel và gasoil của Nga tăng tháng thứ hai liên tiếp trong tháng 11, tăng 120.000 thùng/ngày so với tháng trước, đạt 390.000 thùng/ngày",
   "16:02 Kim loại 6273: Tồn kho nhôm trên LME giảm 575 tấn, đồng tăng 1.775 tấn, kẽm giảm 275 tấn, thiếc tăng 20 tấn, chì giảm 1.875 tấn và niken tăng 852 tấn",
   "16:02 Năng lượng 6274: Theo báo cáo hàng tháng của IEA, xuất khẩu sản phẩm dầu của Nga trong tháng 11 không đổi so với tháng 10, ở mức 1,4 triệu thùng/ngày",
@@ -2018,6 +2018,7 @@
   "08:46 Vĩ mô 6538: Theo Capital Economics, boJ có thể đẩy nhanh siết chặt chính sách, dự báo tăng lãi suất 25 điểm cơ bản tuần này",
   "08:59 Năng lượng 6539: Tàu chở dầu bị đạn không xác định trúng mạn phải, bốc cháy ở ngoài khơi Oman",
   "09:00 Năng lượng 6540: Giá dầu phục hồi từ mức thấp nhất bốn tháng do lo ngại Houthi tiếp tục tấn công",
-  "09:11 Nông sản 6541: Hợp đồng tương lai lúa mì Chicago đi quanh mức thấp nhất 10 tháng do nhu cầu yếu gây áp lực lên giá"
+  "09:11 Nông sản 6541: Hợp đồng tương lai lúa mì Chicago đi quanh mức thấp nhất 10 tháng do nhu cầu yếu gây áp lực lên giá",
+  "09:29 Năng lượng 6542: Hợp đồng khí tự nhiên tương lai tháng gần nhất tại Hà Lan giảm gần 5% xuống 71 euro/megawatt-giờ"
  ]
 }
