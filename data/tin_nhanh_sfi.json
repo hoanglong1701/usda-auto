@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14018,
+  "SFI Thông tin FA": 14020,
   "SFI - Báo cáo hàng hóa": 435,
   "SFI Thông tin Nông sản": 1931
  },
@@ -1946,19 +1946,19 @@
   "ff99d745dd78",
   "f9241c7b9fdf",
   "a1e4741300df",
-  "a76e485ac60c"
+  "a76e485ac60c",
+  "41f1aacece05",
+  "4cdd9c169795",
+  "448b43b6de15",
+  "b09c12f4d669",
+  "a320880c3760",
+  "ec2defa2c00b",
+  "601bf252ceb6",
+  "51e9b6b34558",
+  "cde82d0cf6c0"
  ],
- "luot": "2026-12-14 23:30",
+ "luot": "2026-12-14 23:35",
  "bai": [
-  "14:13 Nông sản 6449: Áp lực cung tiếp tục khi giá lợn bình quân giảm thêm trong tuần này",
-  "16:59 Năng lượng 6451: Lực lượng Vệ binh Cách mạng Iran cho biết một tàu chở dầu khổng lồ trúng thủy lôi và phát nổ, gây cháy tại phía nam eo biển Hormuz",
-  "17:46 Nguyên liệu công nghiệp 6452: Đồng real yếu của Brazil đẩy giá đường tăng; các chuyên gia cảnh báo việc Ấn Độ trì hoãn nhập khẩu có thể khiến giá đường tăng cao hơn trong năm 2027",
-  "18:16 Nông sản 6454: Ấn Độ siết chặt tuân thủ xuất khẩu gạo không phải basmati theo các quy định kiểm tra mới",
-  "19:28 Nguyên liệu công nghiệp 6461: Giá dầu cọ kỳ hạn dự kiến ​​giao dịch thấp hơn vào tuần tới, trong khoảng RM3.700 đến RM3.800/tấn",
-  "20:24 Vĩ mô 6462: Chỉ số đánh giá của người dân Mỹ về Trump về lạm phát xuống mức thấp kỷ lục",
-  "21:43 Năng lượng 6463: Nga tuyên bố tấn công hàng loạt cơ sở hạ tầng giao thông và năng lượng của Ukraine",
-  "22:01 Vĩ mô 6464: Quan chức Nhà Trắng cho biết Trump sẽ khép lại hội nghị G20 bằng bữa tối với Chủ tịch Trung Quốc Tập Cận Bình tại một khu nghỉ dưỡng ở Florida",
-  "22:39 Năng lượng 6466: Trump: Sẽ kêu gọi cam kết vững chắc trong việc thúc đẩy sản xuất năng lượng",
   "22:45 Nguyên liệu công nghiệp 6467: Giá bông tăng mạnh do nguồn cung thắt chặt",
   "22:56 Nguyên liệu công nghiệp 6471: Chính phủ Ấn Độ cho phép nhập khẩu đường thô miễn thuế, không giới hạn số lượng, theo lệnh của chính phủ",
   "22:59 Nguyên liệu công nghiệp 6472: Các nhà nhập khẩu Ấn Độ cần có giấy chứng nhận đăng ký để nhập khẩu đường thô miễn thuế, theo lệnh của chính phủ",
@@ -2149,6 +2149,15 @@
   "22:53 Năng lượng 6762: Kho bạc Mỹ cho phép một số giao dịch nhất định liên quan đến dầu của Nga liên quan đến dự án Sakhalin-2",
   "22:58 Nông sản 6763: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 10/12/2026",
   "22:58 Nông sản 6764: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 10/12/2026",
-  "23:07 Năng lượng 6765: Theo Tasnim, Iran cho biết một tàu chở dầu khác bốc cháy tại eo biển Hormuz hôm thứ Hai"
+  "23:07 Năng lượng 6765: Theo Tasnim, Iran cho biết một tàu chở dầu khác bốc cháy tại eo biển Hormuz hôm thứ Hai",
+  "23:30 Năng lượng 6766: Giá khí tự nhiên châu Âu giảm xuống dưới 70 euro/MWh lần đầu tiên kể từ tháng 9",
+  "23:32 Vĩ mô 6767: Lợi suất đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng ở mức 4,28%, so với 4,26% trước đó",
+  "23:32 Kim loại 6768: Tỷ lệ đặt thầu trên khối lượng phát hành (bid-cover) của đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng đạt 2,72, tăng từ 2.61",
+  "23:32 Vĩ mô 6769: Trong đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng, 48,07% khối lượng được phân bổ ở mức lợi suất cao nhất, giảm từ 87,67% trước đó",
+  "23:32 Vĩ mô 6770: Lợi suất cao nhất trong đợt đấu thầu Kho bạc Mỹ kỳ hạn 6 tháng ở mức 4,435%, tăng từ 4,39% trước đó",
+  "23:32 Vĩ mô 6771: Tỷ lệ bid-cover của đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 6 tháng đạt 2,76, so với 2,83 trước đó",
+  "23:32 Vĩ mô 6772: Trong đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 6 tháng, 76,63% khối lượng được phân bổ ở mức lợi suất cao nhất, tăng từ 29,27% trước đó",
+  "23:32 Vĩ mô 6773: Tập Cận Bình: Điều quan trọng là xây dựng nền tảng vững chắc cho tăng trưởng toàn cầu",
+  "23:32 Vĩ mô 6774: Trump: Kinh tế Mỹ sẽ tăng trưởng chưa từng có nếu Fed cắt lãi suất, cáo buộc Fed không làm tròn nhiệm vụ"
  ]
 }
