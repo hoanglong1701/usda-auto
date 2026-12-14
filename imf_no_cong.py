@@ -1,11 +1,11 @@
-"""Trang 111 (Vang bac vat chat): no cong (#gdd) va than hut ngan sach (#gdbd) theo IMF World Economic Outlook.
+"""Trang 6605 (/kim-loai-quy/chi-so-kinh-te/, chuyen tu trang 111 ngay 14/12/2026): no cong (#gdd) va than hut ngan sach (#gdbd) theo IMF World Economic Outlook.
 
 Lay tu API SDMX cua IMF (api.imf.org, khong bi chan voi may chu GitHub nhu DataMapper):
 - GGXWDG_NGDP: no gop cua chinh phu, % GDP  -> var DATA trong #gdd
 - NGDPD: GDP danh nghia, ty USD             -> var USD = no % GDP x GDP (nghin ty USD)
 - GGXCNL_NGDP: can can ngan sach, % GDP     -> var D trong #gdbd
 Chay hang ngay nua cuoi thang 4 va thang 10; khi IMF chua ra WEO moi thi so khong doi va job bo qua.
-CHI sua trang 111, luu ban cu vao data/backup truoc khi ghi.
+CHI sua trang 6605, luu ban cu vao data/backup truoc khi ghi.
 """
 import re
 import csv
@@ -14,7 +14,7 @@ import json
 import requests
 import wp
 
-PAGE = 111
+PAGE = 6605
 Y0 = 2001
 KEYS = ["USA", "JPN", "DEU", "EURO", "GBR", "FRA", "ITA", "CAN", "CHN", "IND", "WEOWORLD"]
 SDMX_CODE = {"WEOWORLD": "G001", "EURO": "G163"}
@@ -72,7 +72,7 @@ def doc_khoi(raw, moc, bien):
     """Tim 'var <bien>={...};' nam sau moc id (chi 1 lan trong khoi)."""
     i = raw.find(moc)
     if i < 0:
-        raise RuntimeError("Trang 111 khong co %s" % moc)
+        raise RuntimeError("Trang %d khong co %s" % (PAGE, moc))
     j = raw.find("<!-- /wp:html -->", i)
     m = list(re.finditer(r"var %s=(\{.*?\});" % bien, raw[i:j]))
     if len(m) != 1:
@@ -134,7 +134,7 @@ def run():
     if tinh.thieu:
         tom.append("giu so cu do IMF khong co: " + ", ".join(tinh.thieu))
     if all(js(m) == js(c) for _, _, m, c in khoi):
-        return "IMF chua co so moi, trang 111 giu nguyen"
+        return "IMF chua co so moi, trang %d giu nguyen" % PAGE
     dem, mx = lech(khoi[0][2], khoi[0][3])
     dem2, mx2 = lech(khoi[1][2], khoi[1][3])
     if mx > 40 or mx2 > 10:
@@ -146,8 +146,8 @@ def run():
     back = wp.set_raw(PAGE, new)
     for _, _, moi, _ in khoi:
         if js(moi) not in back:
-            raise RuntimeError("Doc lai trang 111 khong thay so moi")
-    return "da cap nhat trang 111 theo WEO moi: " + "; ".join(tom)
+            raise RuntimeError("Doc lai trang %d khong thay so moi" % PAGE)
+    return "da cap nhat trang %d theo WEO moi: " % PAGE + "; ".join(tom)
 
 
 def run_dry():
