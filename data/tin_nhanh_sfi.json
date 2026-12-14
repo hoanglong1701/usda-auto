@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13978,
+  "SFI Thông tin FA": 13980,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1926
  },
@@ -1924,12 +1924,12 @@
   "3986a2b9dfa7",
   "3a7808c602e4",
   "9277b2d9a6d4",
-  "f1937530c044"
+  "f1937530c044",
+  "7e86d7a53f05",
+  "567e627a0a83"
  ],
- "luot": "2026-12-14 20:35",
+ "luot": "2026-12-14 20:40",
  "bai": [
-  "02:53 Năng lượng 6426: Giá dầu Brent giao kỳ hạn đóng cửa ở mức 84,77 USD/thùng, giảm 5,41 USD, tương đương 6%",
-  "02:54 Nguyên liệu công nghiệp 6427: Giá cà phê chịu áp lực giảm sau báo cáo cho thấy hoạt động bán hàng của Brazil đang chậm lại",
   "03:00 Vĩ mô 6428: Cook (Fed): Fed đang nỗ lực tăng cường khả năng phòng vệ trước rủi ro không gian mạng",
   "03:03 Vĩ mô 6429: Theo NY Fed, trong giai đoạn từ 14/12 đến 14/01, Fed sẽ thực hiện 12,4 tỷ USD mua tái đầu tư và 10 tỷ USD mua quản lý dự trữ",
   "03:30 Nông sản 6430: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 08/12/2026",
@@ -2127,6 +2127,8 @@
   "20:26 Vĩ mô 6738: Musalem (Fed): Cần thêm một vài đợt tăng lãi suất trong suốt mùa xuân để đưa lạm phát về mục tiêu 2% vào nửa đầu năm 2028",
   "20:27 Vĩ mô 6739: Musalem (Fed): Nền kinh tế đủ mạnh để hỗ trợ mức lãi suất cao hơn",
   "20:28 Vĩ mô 6740: Musalem (Fed): Lạm phát hiện tại phản ánh cả các cú sốc nguồn cung gần đây lẫn nhu cầu mạnh từ đầu tư xây dựng hạ tầng AI",
-  "20:29 Vĩ mô 6741: Phát ngôn viên Thủ tướng Anh cho biết thủ tướng Anh Burnham sẽ hội đàm với Chủ tịch Trung Quốc Tập Cận Bình hôm nay bên lề G20"
+  "20:29 Vĩ mô 6741: Phát ngôn viên Thủ tướng Anh cho biết thủ tướng Anh Burnham sẽ hội đàm với Chủ tịch Trung Quốc Tập Cận Bình hôm nay bên lề G20",
+  "20:37 Kim loại 6742: LME cắt giảm 50% phần bù thanh khoản trong quy định cho vay nhôm của mình",
+  "20:38 Kim loại 6743: Theo LME, trần phần bù giá giao ngay và cơ chế hoãn giao hợp đồng nhôm cũng sẽ được cắt giảm 50%, có hiệu lực từ thứ Ba ngày 15/12"
  ]
 }
