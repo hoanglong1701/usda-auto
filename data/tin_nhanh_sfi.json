@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14020,
+  "SFI Thông tin FA": 14022,
   "SFI - Báo cáo hàng hóa": 435,
   "SFI Thông tin Nông sản": 1931
  },
@@ -1955,12 +1955,12 @@
   "ec2defa2c00b",
   "601bf252ceb6",
   "51e9b6b34558",
-  "cde82d0cf6c0"
+  "cde82d0cf6c0",
+  "3b61d99397e1",
+  "b27c4d68c762"
  ],
- "luot": "2026-12-14 23:35",
+ "luot": "2026-12-14 23:40",
  "bai": [
-  "22:45 Nguyên liệu công nghiệp 6467: Giá bông tăng mạnh do nguồn cung thắt chặt",
-  "22:56 Nguyên liệu công nghiệp 6471: Chính phủ Ấn Độ cho phép nhập khẩu đường thô miễn thuế, không giới hạn số lượng, theo lệnh của chính phủ",
   "22:59 Nguyên liệu công nghiệp 6472: Các nhà nhập khẩu Ấn Độ cần có giấy chứng nhận đăng ký để nhập khẩu đường thô miễn thuế, theo lệnh của chính phủ",
   "23:00 Nguyên liệu công nghiệp 6473: Chính phủ Ấn Độ cho phép nhập khẩu đường thô miễn thuế, không giới hạn số lượng đến ngày 31/07/2027, theo lệnh của chính phủ",
   "23:12 Năng lượng 6475: Công ty Dầu khí Quốc gia Abu Dhabi (ADNOC) đặt giá dầu Murban kỳ hạn tháng 1 ở mức cao hơn 3 USD/thùng so với dầu Dubai",
@@ -2158,6 +2158,8 @@
   "23:32 Vĩ mô 6771: Tỷ lệ bid-cover của đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 6 tháng đạt 2,76, so với 2,83 trước đó",
   "23:32 Vĩ mô 6772: Trong đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 6 tháng, 76,63% khối lượng được phân bổ ở mức lợi suất cao nhất, tăng từ 29,27% trước đó",
   "23:32 Vĩ mô 6773: Tập Cận Bình: Điều quan trọng là xây dựng nền tảng vững chắc cho tăng trưởng toàn cầu",
-  "23:32 Vĩ mô 6774: Trump: Kinh tế Mỹ sẽ tăng trưởng chưa từng có nếu Fed cắt lãi suất, cáo buộc Fed không làm tròn nhiệm vụ"
+  "23:32 Vĩ mô 6774: Trump: Kinh tế Mỹ sẽ tăng trưởng chưa từng có nếu Fed cắt lãi suất, cáo buộc Fed không làm tròn nhiệm vụ",
+  "23:37 Năng lượng 6775: Thái tử Ả Rập Xê Út: Ả Rập Xê Út đang ở thời điểm then chốt giữa các căng thẳng địa chính trị",
+  "23:38 Kim loại 6776: Giá bạc giao ngay giảm 4% trong phiên, xuống 42,08 USD/ounce"
  ]
 }
