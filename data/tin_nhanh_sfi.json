@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14025,
+  "SFI Thông tin FA": 14027,
   "SFI - Báo cáo hàng hóa": 435,
   "SFI Thông tin Nông sản": 1931
  },
@@ -1957,11 +1957,11 @@
   "51e9b6b34558",
   "cde82d0cf6c0",
   "3b61d99397e1",
-  "b27c4d68c762"
+  "b27c4d68c762",
+  "6481b8f01526"
  ],
- "luot": "2026-12-14 23:50",
+ "luot": "2026-12-14 23:55",
  "bai": [
-  "22:59 Nguyên liệu công nghiệp 6472: Các nhà nhập khẩu Ấn Độ cần có giấy chứng nhận đăng ký để nhập khẩu đường thô miễn thuế, theo lệnh của chính phủ",
   "23:00 Nguyên liệu công nghiệp 6473: Chính phủ Ấn Độ cho phép nhập khẩu đường thô miễn thuế, không giới hạn số lượng đến ngày 31/07/2027, theo lệnh của chính phủ",
   "23:12 Năng lượng 6475: Công ty Dầu khí Quốc gia Abu Dhabi (ADNOC) đặt giá dầu Murban kỳ hạn tháng 1 ở mức cao hơn 3 USD/thùng so với dầu Dubai",
   "02:48 Năng lượng 6480: Iran áp dụng giảm 30% hóa đơn khí đốt cho hộ tiêu thụ tiết kiệm",
@@ -2160,6 +2160,7 @@
   "23:32 Vĩ mô 6773: Tập Cận Bình: Điều quan trọng là xây dựng nền tảng vững chắc cho tăng trưởng toàn cầu",
   "23:32 Vĩ mô 6774: Trump: Kinh tế Mỹ sẽ tăng trưởng chưa từng có nếu Fed cắt lãi suất, cáo buộc Fed không làm tròn nhiệm vụ",
   "23:37 Năng lượng 6775: Thái tử Ả Rập Xê Út: Ả Rập Xê Út đang ở thời điểm then chốt giữa các căng thẳng địa chính trị",
-  "23:38 Kim loại 6776: Giá bạc giao ngay giảm 4% trong phiên, xuống 42,08 USD/ounce"
+  "23:38 Kim loại 6776: Giá bạc giao ngay giảm 4% trong phiên, xuống 42,08 USD/ounce",
+  "23:51 Vĩ mô 6777: Xi: G20 cần tăng cường phối hợp chính sách và ủng hộ thương mại đa phương, phản đối bảo hộ"
  ]
 }
