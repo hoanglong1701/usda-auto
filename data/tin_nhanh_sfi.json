@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13844,
+  "SFI Thông tin FA": 13848,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1902
  },
@@ -1811,13 +1811,13 @@
   "441b4a819c9d",
   "88229eff03ed",
   "f07dc6e98a1d",
-  "99ea3579ab2f"
+  "99ea3579ab2f",
+  "6dea82d1cbb7",
+  "030ad136280f",
+  "f9b8bc522bb9"
  ],
- "luot": "2026-12-14 08:45",
+ "luot": "2026-12-14 09:03",
  "bai": [
-  "16:01 Năng lượng 6267: Theo báo cáo hàng tháng của IEA, sản lượng dầu thô Nga trong tháng 11 giảm 760.000 thùng/ngày so với tháng 10, xuống 8,06 triệu thùng/ngày do các đợt tấn công…",
-  "16:02 Năng lượng 6268: Theo IEA, nhu cầu dầu thô toàn cầu năm 2027 dự kiến tăng 2,18 triệu thùng/ngày, cao hơn 170.000 thùng/ngày so với dự báo trước đó",
-  "16:02 Năng lượng 6269: Theo IEA, trong kịch bản cơ sở, nguồn cung dầu thô toàn cầu năm 2027 dự kiến vượt cầu 2,5 triệu thùng/ngày (dự báo trước: vượt 3,8 triệu thùng/ngày)",
   "16:02 Năng lượng 6270: IEA hạ dự báo nguồn cung dầu và condensate khí của Nga năm 2027 xuống 300.000 thùng/ngày, còn 9,6 triệu thùng/ngày",
   "16:02 Năng lượng 6271: IEA cắt giảm dự báo nguồn cung dầu toàn cầu năm 2027 xuống 1,3 triệu thùng/ngày, còn 106,9 triệu thùng/ngày, do các cuộc tấn công vào hạ tầng năng lượng Trung…",
   "16:02 Năng lượng 6272: Theo IEA, xuất khẩu dầu diesel và gasoil của Nga tăng tháng thứ hai liên tiếp trong tháng 11, tăng 120.000 thùng/ngày so với tháng trước, đạt 390.000 thùng/ngày",
@@ -2014,6 +2014,9 @@
   "08:02 Kim loại 6534: Hợp đồng lithium carbonate kỳ hạn gần nhất trên thị trường Trung Quốc tăng hơn 4% lên 84.600 nhân dân tệ/tấn",
   "08:17 Nông sản 6535: Chi phí đậu tương và PET tăng mạnh khiến CITIC Securities kỳ vọng các nhà sản xuất gia vị hàng đầu sẽ tăng giá vừa phải",
   "08:21 Vĩ mô 6536: PBOC đã tiến hành các hợp đồng mua lại đảo ngược qua đêm trị giá 319 tỷ nhân dân tệ vào ngày hôm nay, với tổng giá trị chào mua và trao thầu là 319 tỷ nhân dân…",
-  "08:34 Nông sản 6537: Giá lợn hơi ba máu (lai ba) bình quân 9,7 nhân dân tệ/kg vào đầu tháng 12/2026"
+  "08:34 Nông sản 6537: Giá lợn hơi ba máu (lai ba) bình quân 9,7 nhân dân tệ/kg vào đầu tháng 12/2026",
+  "08:46 Vĩ mô 6538: Theo Capital Economics, boJ có thể đẩy nhanh siết chặt chính sách, dự báo tăng lãi suất 25 điểm cơ bản tuần này",
+  "08:59 Năng lượng 6539: Tàu chở dầu bị đạn không xác định trúng mạn phải, bốc cháy ở ngoài khơi Oman",
+  "09:00 Năng lượng 6540: Giá dầu phục hồi từ mức thấp nhất bốn tháng do lo ngại Houthi tiếp tục tấn công"
  ]
 }
