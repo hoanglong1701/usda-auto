@@ -5,8 +5,8 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14006,
-  "SFI - Báo cáo hàng hóa": 431,
+  "SFI Thông tin FA": 14014,
+  "SFI - Báo cáo hàng hóa": 435,
   "SFI Thông tin Nông sản": 1931
  },
  "hash": [
@@ -1941,15 +1941,15 @@
   "1c91cad1f67b",
   "85062826c5ed",
   "5b618ebdd1be",
-  "f2523d607edc"
+  "f2523d607edc",
+  "0d15b49fe952",
+  "ff99d745dd78",
+  "f9241c7b9fdf",
+  "a1e4741300df",
+  "a76e485ac60c"
  ],
- "luot": "2026-12-14 22:50",
+ "luot": "2026-12-14 23:08",
  "bai": [
-  "06:38 Nông sản 6443: Giá gạo tăng tại Ấn Độ và châu Á, ngày 11/12/2026 cú sốc thời tiết",
-  "06:55 Nông sản 6444: Bulgaria xuất khẩu lô ngô Handysize đầu tiên kể từ năm 2024, theo dữ liệu thương nhân",
-  "07:01 Kim loại 6445: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 11/12/2026",
-  "07:27 Năng lượng 6446: UKMTO nhận báo cáo chậm về vụ tàu chở dầu bị trúng đạn không xác định ở eo biển Hormuz",
-  "12:29 Nông sản 6448: Giá gạo thế giới tăng mạnh, làm dấy lên lo ngại lạm phát lương thực quay trở lại",
   "14:13 Nông sản 6449: Áp lực cung tiếp tục khi giá lợn bình quân giảm thêm trong tuần này",
   "16:59 Năng lượng 6451: Lực lượng Vệ binh Cách mạng Iran cho biết một tàu chở dầu khổng lồ trúng thủy lôi và phát nổ, gây cháy tại phía nam eo biển Hormuz",
   "17:46 Nguyên liệu công nghiệp 6452: Đồng real yếu của Brazil đẩy giá đường tăng; các chuyên gia cảnh báo việc Ấn Độ trì hoãn nhập khẩu có thể khiến giá đường tăng cao hơn trong năm 2027",
@@ -2144,6 +2144,11 @@
   "22:16 Vĩ mô 6755: ECB ủng hộ Hernández de Cos kế nhiệm bà Lagarde làm Chủ tịch",
   "22:20 Năng lượng 6756: Orano: Giá uranium hiện tại đủ hỗ trợ phát triển mỏ mới; nhu cầu có thể tăng gấp đôi vào năm 2040",
   "22:24 Nguyên liệu công nghiệp 6757: Ngành đường bước vào vụ mới với tồn kho hơn 176.000 tấn",
-  "22:26 Năng lượng 6758: Bộ Tài chính Mỹ cho phép một số dịch vụ liên quan đến Sakhalin-2 tiếp tục đến ngày 18/06/2027"
+  "22:26 Năng lượng 6758: Bộ Tài chính Mỹ cho phép một số dịch vụ liên quan đến Sakhalin-2 tiếp tục đến ngày 18/06/2027",
+  "22:51 Kim loại 6761: Giá vàng giao ngay giảm xuống dưới 3.670 USD/ounce, giảm 1,60% trong phiên",
+  "22:53 Năng lượng 6762: Kho bạc Mỹ cho phép một số giao dịch nhất định liên quan đến dầu của Nga liên quan đến dự án Sakhalin-2",
+  "22:58 Nông sản 6763: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 10/12/2026",
+  "22:58 Nông sản 6764: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 10/12/2026",
+  "23:07 Năng lượng 6765: Theo Tasnim, Iran cho biết một tàu chở dầu khác bốc cháy tại eo biển Hormuz hôm thứ Hai"
  ]
 }
