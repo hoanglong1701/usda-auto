@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14030,
+  "SFI Thông tin FA": 14031,
   "SFI - Báo cáo hàng hóa": 435,
   "SFI Thông tin Nông sản": 1931
  },
@@ -1960,11 +1960,11 @@
   "b27c4d68c762",
   "6481b8f01526",
   "ca6379c185b1",
-  "80d13c69bdfb"
+  "80d13c69bdfb",
+  "7d52c8b736ec"
  ],
- "luot": "2026-12-15 00:00",
+ "luot": "2026-12-15 00:06",
  "bai": [
-  "02:48 Năng lượng 6480: Iran áp dụng giảm 30% hóa đơn khí đốt cho hộ tiêu thụ tiết kiệm",
   "02:49 Năng lượng 6481: Iran cho phép người dân mua dầu thô qua sàn năng lượng",
   "03:34 Năng lượng 6482: Houthi tấn công trạm bơm trên đường ống Đông–Tây của Saudi Arabia",
   "03:40 Năng lượng 6483: Houthi tuyên bố tấn công nhà máy khí Gasco cung cấp khí cho Riyadh",
@@ -2163,6 +2163,7 @@
   "23:38 Kim loại 6776: Giá bạc giao ngay giảm 4% trong phiên, xuống 42,08 USD/ounce",
   "23:51 Vĩ mô 6777: Xi: G20 cần tăng cường phối hợp chính sách và ủng hộ thương mại đa phương, phản đối bảo hộ",
   "23:58 Kim loại 6778: Hợp đồng bạc Thượng Hải gần nhất giảm 4% trong phiên, xuống 9.878 nhân dân tệ/kg",
-  "23:59 Vĩ mô 6779: Lula: Chấp nhận thuế quan phân biệt đối xử đồng nghĩa với việc chấp nhận sử dụng thương mại như một vũ khí"
+  "23:59 Vĩ mô 6779: Lula: Chấp nhận thuế quan phân biệt đối xử đồng nghĩa với việc chấp nhận sử dụng thương mại như một vũ khí",
+  "00:02 Năng lượng 6780: Iran cho biết năm tàu chở dầu bốc cháy tại eo biển Hormuz, đổ lỗi cho mìn"
  ]
 }
