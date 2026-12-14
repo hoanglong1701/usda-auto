@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13871,
+  "SFI Thông tin FA": 13876,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1906
+  "SFI Thông tin Nông sản": 1908
  },
  "hash": [
   "42fcba482763",
@@ -1830,16 +1830,16 @@
   "50294e352752",
   "9676f8a7c8c8",
   "b5ade6a34646",
-  "ae34a0111303"
+  "ae34a0111303",
+  "0fe581d00925",
+  "5cd46add03c9",
+  "f0decfb33a11",
+  "989148981d18",
+  "2487798f4009",
+  "3bb0d0b8c107"
  ],
- "luot": "2026-12-14 12:55",
+ "luot": "2026-12-14 13:13",
  "bai": [
-  "17:10 Vĩ mô 6300: Theo nguồn tin thị trường, BOJ thấy đủ điều kiện để tiếp tục tăng lãi suất sau động thái tiếp theo",
-  "17:19 Vĩ mô 6301: BOJ có thể tiếp tục tăng lãi suất sau đợt tăng dự kiến tuần tới, một số quan chức hướng tới mức 2%",
-  "17:36 Vĩ mô 6311: Theo Ngân hàng Trung ương Anh (BoE), quy định mới về tái bảo hiểm có tài trợ sẽ có hiệu lực từ ngày 01/07/2027, giữ nguyên cấu trúc cơ bản của các đề xuất đưa…",
-  "17:37 Năng lượng 6312: Theo giám đốc, tuyến đường ống CPC của Kazakhstan sẽ tăng lượng dầu vận chuyển lên 71,5 triệu tấn trong năm 2027",
-  "17:45 Năng lượng 6313: Giá dầu WTI hiện ở 77,28 USD/thùng, Brent gần 85 USD/thùng; cả hai hợp đồng tương lai đều giảm hơn 5% trong phiên",
-  "17:46 Nông sản 6314: Australia tăng sản lượng và xuất khẩu lúa mạch, trong khi Ukraine cắt giảm lô hàng xuất khẩu",
   "17:49 Vĩ mô 6315: Hội đồng Nhà nước Trung Quốc do Thủ tướng Lý Cường chủ trì họp thảo luận các biện pháp thực hiện quyết định của Hội nghị Kinh tế Trung ương, xem xét tiến độ…",
   "17:51 Năng lượng 6316: Giá dầu Brent giảm xuống dưới 85 USD/thùng lần đầu tiên kể từ tháng 8",
   "18:13 Vĩ mô 6317: Giảm lạm phát ở Venezuela phụ thuộc vào doanh số bán dầu và các giới hạn đối với tín dụng doanh nghiệp",
@@ -2033,6 +2033,12 @@
   "12:25 Vĩ mô 6616: Miyamae (SMBC Nikko Securities): Điều kiện tài chính Nhật Bản vẫn nới lỏng, loại bỏ một trở ngại tiềm ẩn đối với các đợt tăng lãi suất tiếp theo",
   "12:36 Vĩ mô 6617: Mỹ và Việt Nam dự kiến ký thỏa thuận thương mại vào thứ Hai, Mỹ giảm thuế với hàng Việt Nam xuống 20%",
   "12:47 Năng lượng 6618: Dầu cọ hạ bớt mức tăng đầu phiên do tồn kho cao gây sức ép, bù đắp cho hỗ trợ từ giá dầu thô",
-  "12:49 Năng lượng 6619: Theo Tasnim, Hải quân Iran cho biết ba tàu chở dầu đã bị vô hiệu hóa sau khi va phải thủy lôi ở phía đông eo biển Hormuz sáng nay"
+  "12:49 Năng lượng 6619: Theo Tasnim, Hải quân Iran cho biết ba tàu chở dầu đã bị vô hiệu hóa sau khi va phải thủy lôi ở phía đông eo biển Hormuz sáng nay",
+  "12:57 Năng lượng 6620: EU trừng phạt Giám đốc cơ quan khoáng sản Rwanda vì cáo buộc buôn bán khoáng sản xung đột",
+  "12:58 Kim loại 6621: Rio Tinto đang tiến gần tới mục tiêu sản xuất 1 triệu tấn đồng mỗi năm vào năm 2030",
+  "13:10 Kim loại 6622: Rio Tinto dự kiến sản lượng đồng năm 2027 đạt 890.000-980.000 tấn",
+  "13:10 Nông sản 6623: Giá đậu tương tại Canada giảm, ngày 14/12/2026",
+  "13:11 Nguyên liệu công nghiệp 6624: Indonesia dự kiến xuất khẩu dầu cọ năm 2027 giảm hơn 10%",
+  "13:12 Kim loại 6625: Rio Tinto dự kiến sản lượng alumina năm 2027 đạt 6,8-7,2 triệu tấn, nhôm 3,3-3,5 triệu tấn và lithium 67.000-75.000 tấn"
  ]
 }
