@@ -71,7 +71,7 @@
  },
  "kl_nlcn": {
   "ok": true,
-  "at": "2026-12-12T11:59:26Z",
+  "at": "2026-12-14T08:30:04Z",
   "msg": "da ghi trang 1519: LME 2026-12-11; USGS 2026; PSD ca phe 2026; bao cao 14 muc"
  },
  "ns_enso": {
@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-14T06:37:23Z",
-  "msg": "48 trang, lan 1 tb 1445 ms, lan 2 tb 1416 ms, 48/48 trang co cache"
+  "at": "2026-12-14T08:31:08Z",
+  "msg": "48 trang, lan 1 tb 1580 ms, lan 2 tb 1248 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -207,8 +207,8 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-14T06:37:12Z",
-  "msg": "khong thay doi"
+  "at": "2026-12-14T08:30:44Z",
+  "msg": "ghi tom tat trang 1519, 227"
  },
  "ico_ton_kho_thu": {
   "ok": true,
