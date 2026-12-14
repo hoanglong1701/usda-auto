@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13841,
+  "SFI Thông tin FA": 13842,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1901
  },
@@ -1809,11 +1809,11 @@
   "5943eae99958",
   "d189884d7b25",
   "441b4a819c9d",
-  "88229eff03ed"
+  "88229eff03ed",
+  "f07dc6e98a1d"
  ],
- "luot": "2026-12-14 08:20",
+ "luot": "2026-12-14 08:25",
  "bai": [
-  "15:58 Kim loại 6265: Kỳ vọng Fed tăng lãi suất ngày càng lớn gây áp lực lên kim loại quý",
   "16:01 Năng lượng 6266: IEA trong báo cáo hàng tháng cho biết nhu cầu dầu toàn cầu dự kiến giảm 2,7 triệu thùng/ngày trong năm 2026, sau đó tăng 2,18 triệu thùng/ngày trong năm 2027…",
   "16:01 Năng lượng 6267: Theo báo cáo hàng tháng của IEA, sản lượng dầu thô Nga trong tháng 11 giảm 760.000 thùng/ngày so với tháng 10, xuống 8,06 triệu thùng/ngày do các đợt tấn công…",
   "16:02 Năng lượng 6268: Theo IEA, nhu cầu dầu thô toàn cầu năm 2027 dự kiến tăng 2,18 triệu thùng/ngày, cao hơn 170.000 thùng/ngày so với dự báo trước đó",
@@ -2012,6 +2012,7 @@
   "07:50 Năng lượng 6532: Trump: Lực lượng Houthi sẽ đối mặt với khó khăn tài chính nghiêm trọng khi nguồn dầu cạn kiệt và sự hỗ trợ từ Iran suy giảm",
   "08:00 Kim loại 6533: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 1,18% lên 802,01 nhân dân tệ/gram khi phiên sáng thứ Hai ngày 14/12 bắt đầu, trong khi giá bạc T+D giảm…",
   "08:02 Kim loại 6534: Hợp đồng lithium carbonate kỳ hạn gần nhất trên thị trường Trung Quốc tăng hơn 4% lên 84.600 nhân dân tệ/tấn",
-  "08:17 Nông sản 6535: Chi phí đậu tương và PET tăng mạnh khiến CITIC Securities kỳ vọng các nhà sản xuất gia vị hàng đầu sẽ tăng giá vừa phải"
+  "08:17 Nông sản 6535: Chi phí đậu tương và PET tăng mạnh khiến CITIC Securities kỳ vọng các nhà sản xuất gia vị hàng đầu sẽ tăng giá vừa phải",
+  "08:21 Vĩ mô 6536: PBOC đã tiến hành các hợp đồng mua lại đảo ngược qua đêm trị giá 319 tỷ nhân dân tệ vào ngày hôm nay, với tổng giá trị chào mua và trao thầu là 319 tỷ nhân dân…"
  ]
 }
