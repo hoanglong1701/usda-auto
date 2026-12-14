@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13973,
+  "SFI Thông tin FA": 13978,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1926
  },
@@ -1919,15 +1919,15 @@
   "d69752d67608",
   "dfaf7479d359",
   "4a34a48896d7",
-  "65526c8cc714"
+  "65526c8cc714",
+  "a72c3266d929",
+  "3986a2b9dfa7",
+  "3a7808c602e4",
+  "9277b2d9a6d4",
+  "f1937530c044"
  ],
- "luot": "2026-12-14 20:25",
+ "luot": "2026-12-14 20:30",
  "bai": [
-  "02:34 Năng lượng 6421: Theo Báo cáo, IRGC bác bỏ nỗ lực của Mỹ nhằm nối lại đàm phán với Iran bằng viện trợ nhân đạo",
-  "02:39 Vĩ mô 6422: Cook (Fed): Fed tổ chức hội nghị ổn định tài chính vào 21/05/2027",
-  "02:41 Vĩ mô 6423: Waller (Fed): Mức tăng việc làm phi nông nghiệp hàng tháng từ 0 đến 50.000 có thể là \"bình thường mới\"",
-  "02:42 Vĩ mô 6424: Cook (Fed): Fed phải kiểm soát lạm phát",
-  "02:48 Vĩ mô 6425: Cook (Fed): Rất hiểu được những thay đổi trong chính sách tiền tệ tác động đến điều kiện tài chính như thế nào",
   "02:53 Năng lượng 6426: Giá dầu Brent giao kỳ hạn đóng cửa ở mức 84,77 USD/thùng, giảm 5,41 USD, tương đương 6%",
   "02:54 Nguyên liệu công nghiệp 6427: Giá cà phê chịu áp lực giảm sau báo cáo cho thấy hoạt động bán hàng của Brazil đang chậm lại",
   "03:00 Vĩ mô 6428: Cook (Fed): Fed đang nỗ lực tăng cường khả năng phòng vệ trước rủi ro không gian mạng",
@@ -2122,6 +2122,11 @@
   "20:12 Nông sản 6733: Theo các báo cáo, diện tích gieo trồng đậu tương tại Brazil đạt 96% khi thời tiết khô hạn đe dọa tiềm năng sản lượng vụ mùa",
   "20:13 Nguyên liệu công nghiệp 6734: Ukraine cho biết đã tấn công một trong những nhà máy cao su tổng hợp lớn nhất của Nga",
   "20:18 Năng lượng 6735: Theo OPEC, sản lượng dầu thô của Nga tháng 11 giảm thêm 218.000 thùng/ngày, xuống 8,488 triệu thùng/ngày",
-  "20:20 Vĩ mô 6736: Musalem (Fed): Nền kinh tế đang mạnh và thị trường lao động vẫn cân bằng"
+  "20:20 Vĩ mô 6736: Musalem (Fed): Nền kinh tế đang mạnh và thị trường lao động vẫn cân bằng",
+  "20:25 Vĩ mô 6737: Musalem (Fed): Cần một vài đợt tăng lãi suất để đưa lạm phát về mức 2%",
+  "20:26 Vĩ mô 6738: Musalem (Fed): Cần thêm một vài đợt tăng lãi suất trong suốt mùa xuân để đưa lạm phát về mục tiêu 2% vào nửa đầu năm 2028",
+  "20:27 Vĩ mô 6739: Musalem (Fed): Nền kinh tế đủ mạnh để hỗ trợ mức lãi suất cao hơn",
+  "20:28 Vĩ mô 6740: Musalem (Fed): Lạm phát hiện tại phản ánh cả các cú sốc nguồn cung gần đây lẫn nhu cầu mạnh từ đầu tư xây dựng hạ tầng AI",
+  "20:29 Vĩ mô 6741: Phát ngôn viên Thủ tướng Anh cho biết thủ tướng Anh Burnham sẽ hội đàm với Chủ tịch Trung Quốc Tập Cận Bình hôm nay bên lề G20"
  ]
 }
