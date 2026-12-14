@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13991,
+  "SFI Thông tin FA": 13992,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1927
+  "SFI Thông tin Nông sản": 1928
  },
  "hash": [
   "42fcba482763",
@@ -1932,11 +1932,11 @@
   "0be324915069",
   "5d531eca5f36",
   "0ac143cdfbd5",
-  "f3ae89315e27"
+  "f3ae89315e27",
+  "74f2bcfe09f1"
  ],
- "luot": "2026-12-14 21:40",
+ "luot": "2026-12-14 21:45",
  "bai": [
-  "03:31 Kim loại 6434: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ kỳ hạn 2 năm trên CBOT 88.385 hợp…",
   "03:31 Kim loại 6435: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ Ultra trên CBOT 1.350 hợp đồng…",
   "03:33 Nông sản 6436: Lúa mì giảm khi tin về lệnh ngừng bắn gây áp lực lên hợp đồng tương lai",
   "03:44 Vĩ mô 6437: Fed sẽ tiếp tục mua tín phiếu kho bạc để quản lý dự trữ sau bốn tháng",
@@ -2135,6 +2135,7 @@
   "21:03 Nông sản 6746: Thủ tướng Romania cho biết: Nga là mối đe dọa lớn nhất ở khu vực Biển Đen",
   "21:14 Năng lượng 6747: Houthi cảnh báo sơ tán tại cảng Jeddah của Saudi Arabia",
   "21:15 Năng lượng 6748: Petrobras cho biết hoạt động sản xuất tại mỏ Albacora đã được khôi phục",
-  "21:23 Nông sản 6749: Interfax: Nga cho biết đã tấn công hai tàu chở hàng trên Biển Đen"
+  "21:23 Nông sản 6749: Interfax: Nga cho biết đã tấn công hai tàu chở hàng trên Biển Đen",
+  "21:42 Nông sản 6750: Nội các phê duyệt mức giá hỗ trợ tối thiểu (MSP) cao hơn cho 14 loại cây trồng vụ Kharif trong mùa vụ tiếp thị 2026-27"
  ]
 }
