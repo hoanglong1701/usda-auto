@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13936,
+  "SFI Thông tin FA": 13937,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1920
  },
@@ -1887,11 +1887,11 @@
   "d43cddaaf7d0",
   "e016532efe91",
   "770690b6f924",
-  "df2cb9eff3c6"
+  "df2cb9eff3c6",
+  "60abdd8a750e"
  ],
- "luot": "2026-12-14 17:30",
+ "luot": "2026-12-14 17:35",
  "bai": [
-  "22:53 Nông sản 6384: Giá gạo đạt mức cao nhất trong gần hai năm khi vụ mùa của Ấn Độ thu hẹp",
   "22:53 Nông sản 6385: CoBank: Việc mở rộng nhiên liệu sinh học sẽ thúc đẩy thị trường ngô và hạt có dầu của Mỹ trong năm 2027",
   "22:53 Nông sản 6386: Giá lúa mì KC kỳ hạn tăng khi bên bán kiểm soát xu hướng chung của thị trường",
   "23:00 Vĩ mô 6387: Barkin (Fed): Doanh nghiệp đang chịu áp lực giá cả lan rộng và quyết tâm chuyển các chi phí này sang người tiêu dùng",
@@ -2090,6 +2090,7 @@
   "17:13 Năng lượng 6700: Trung Quốc được cho là sẽ mở rộng mạnh sản xuất hóa chất từ than đá, dù sản lượng hiện tại đang chậm lại, theo báo cáo",
   "17:25 Năng lượng 6701: Iran cho biết tàu chở dầu thứ tư trúng mìn và bốc cháy ở phía đông eo biển Hormuz",
   "17:25 Vĩ mô 6702: PBOC: Lãi suất cho vay vẫn ở mức thấp lịch sử trong tháng 11",
-  "17:29 Kim loại 6703: Nguồn cung nhôm ngày càng thắt chặt, chi phí vay một tháng tăng lên 10%"
+  "17:29 Kim loại 6703: Nguồn cung nhôm ngày càng thắt chặt, chi phí vay một tháng tăng lên 10%",
+  "17:32 Kim loại 6704: Giá vàng giao ngay giảm xuống dưới 3.680 USD/ounce, giảm 1,33% trong phiên"
  ]
 }
