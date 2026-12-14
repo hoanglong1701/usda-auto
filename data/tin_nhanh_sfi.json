@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14047,
+  "SFI Thông tin FA": 14050,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1935
  },
@@ -1971,12 +1971,12 @@
   "9de9cfd2b3bb",
   "a45902be4f33",
   "5caa9a6d1773",
-  "83b9943b5e2c"
+  "83b9943b5e2c",
+  "16ac5270eca8",
+  "faecc6b38a16"
  ],
- "luot": "2026-12-15 01:30",
+ "luot": "2026-12-15 01:35",
  "bai": [
-  "12:41 Nguyên liệu công nghiệp 6491: Giá cà phê hôm nay 13/12 giá nội địa giảm mạnh, Robusta giảm hơn 4%",
-  "15:45 Nông sản 6493: USDA dự báo Philippines vẫn là nước nhập khẩu gạo lớn nhất thế giới trong năm 2026 và 2027",
   "17:26 Nguyên liệu công nghiệp 6494: Giá cà phê trong nước giảm mạnh, xuống dưới 70.000 đồng/kg",
   "17:43 Nguyên liệu công nghiệp 6495: Giá đường tại Ấn Độ hạ nhiệt, ngày 13/12/2026 nhập khẩu miễn thuế",
   "18:43 Nông sản 6497: Giá lúa mì vùng Biển Đen vững, 13/12/2026",
@@ -2174,6 +2174,8 @@
   "00:34 Năng lượng 6788: Theo người đứng đầu Cơ quan Quản lý Hoạt động Thượng nguồn Dầu khí Nigeria, từ đầu năm đến nay Nigeria đã cung cấp tổng cộng 169 triệu thùng dầu cho các nhà…",
   "00:56 Nguyên liệu công nghiệp 6792: Giá ca cao được hỗ trợ nhờ lượng giao hàng ca cao của Bờ Biển Ngà yếu",
   "01:00 Nông sản 6793: XUẤT KHẨU BRAZIL – TUẦN 2 THÁNG 12/2026",
-  "01:11 Nông sản 6794: Xuất khẩu đậu tương Mỹ tăng mạnh nhờ nhu cầu từ Trung Quốc và Mexico"
+  "01:11 Nông sản 6794: Xuất khẩu đậu tương Mỹ tăng mạnh nhờ nhu cầu từ Trung Quốc và Mexico",
+  "01:30 Kim loại 6795: Giá vàng T+D của Sở Giao dịch Vàng Thượng Hải giảm 1,14% xuống 789,2 nhân dân tệ/gram khi đóng cửa phiên tối thứ Hai ngày 14/12",
+  "01:35 Năng lượng 6796: Theo hai quan chức dầu khí, Iraq đã tạm ngừng xuất khẩu dầu thô sang Thổ Nhĩ Kỳ qua đường ống Kirkuk-Ceyhan sau một sự cố rò rỉ"
  ]
 }
