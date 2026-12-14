@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13866,
+  "SFI Thông tin FA": 13867,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1906
  },
@@ -1825,11 +1825,11 @@
   "c1c9428b6652",
   "944d5787df2a",
   "969877d9d221",
-  "e98cb6977e27"
+  "e98cb6977e27",
+  "aa86bd7fde80"
  ],
- "luot": "2026-12-14 12:00",
+ "luot": "2026-12-14 12:05",
  "bai": [
-  "16:06 Năng lượng 6281: Theo báo cáo hàng tháng của IEA, sản lượng OPEC+ dự kiến giảm 5,8 triệu thùng/ngày trong năm 2026 và tăng 3 triệu thùng/ngày trong năm 2027",
   "16:32 Vĩ mô 6290: Khảo sát của Ngân hàng Trung ương Anh cho thấy kỳ vọng lạm phát một năm tới ở mức 3,5%, tăng từ 3,2% của tháng 8",
   "16:49 Năng lượng 6293: Lực lượng Hải quân Vệ binh Cách mạng Iran cho biết hai tàu chở dầu đã va phải thủy lôi tại eo biển Hormuz, gây nổ và cháy",
   "16:55 Năng lượng 6294: UKMTO: Xuồng cao tốc nổ nhiều phát súng vào tàu chở dầu, đội bảo vệ vũ trang bắn trả và xuồng rời đi",
@@ -2028,6 +2028,7 @@
   "10:31 Kim loại 6576: Giá các hợp đồng tương lai trong nước Trung Quốc đa phần giảm vào phiên sáng",
   "11:24 Vĩ mô 6604: Goldman Sachs dự báo Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất 25 điểm cơ bản vào tháng 12/2026, đẩy sớm dự báo trước đó về đợt tăng lãi suất vào tháng…",
   "11:57 Nông sản 6613: Nga tấn công bốn tàu hàng Ukraine phục vụ mục đích quân sự ở Biển Đen",
-  "11:59 Nông sản 6614: Ấn Độ đề xuất kiểm tra chất lượng trước khi xuất khẩu gạo không phải basmati"
+  "11:59 Nông sản 6614: Ấn Độ đề xuất kiểm tra chất lượng trước khi xuất khẩu gạo không phải basmati",
+  "12:00 Kim loại 6615: Giá vàng giao ngay giảm xuống dưới 3.700 USD/oz, giảm 0,8% trong ngày"
  ]
 }
