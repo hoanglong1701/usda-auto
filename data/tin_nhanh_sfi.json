@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13998,
+  "SFI Thông tin FA": 14001,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1930
  },
@@ -1937,12 +1937,12 @@
   "afc096226810",
   "18e7c67f4af9",
   "63adb61ef0de",
-  "51a361f64786"
+  "51a361f64786",
+  "1c91cad1f67b",
+  "85062826c5ed"
  ],
- "luot": "2026-12-14 22:15",
+ "luot": "2026-12-14 22:20",
  "bai": [
-  "04:09 Nông sản 6439: Giá lúa mì giảm khi nguồn cung toàn cầu có vẻ ổn định",
-  "04:12 Vĩ mô 6440: Quan chức cấp cao Bộ Tài chính Mỹ cho biết Bộ Tài chính đã cung cấp cho Venezuela khoản tài trợ cầu nối 2,97 tỷ USD trong cùng ngày nhằm hỗ trợ nước này thanh…",
   "04:46 Vĩ mô 6441: Nghiên cứu của Fed: Nền kinh tế hạ nhiệt làm giảm tác động của giá năng lượng lên lạm phát lõi",
   "06:11 Nông sản 6442: Giá gia súc giảm vào cuối tuần khi giá giao ngay yếu tạo thêm áp lực",
   "06:38 Nông sản 6443: Giá gạo tăng tại Ấn Độ và châu Á, ngày 11/12/2026 cú sốc thời tiết",
@@ -2140,6 +2140,8 @@
   "21:54 Nguyên liệu công nghiệp 6751: Giá đường tăng gần 3%, mức tăng lớn nhất trong hai tháng, sau khi Ấn Độ nới lỏng quy định nhập khẩu",
   "22:01 Vĩ mô 6752: Các hợp đồng tương lai chuẩn của Trung Quốc đóng cửa trái chiều lúc 11 giờ đêm",
   "22:02 Vĩ mô 6753: Ngân hàng Trung ương châu Âu (ECB) đã bổ nhiệm Hernández de Cos làm chủ tịch tiếp theo, có hiệu lực từ ngày 8/2 năm sau",
-  "22:03 Vĩ mô 6754: Ngân hàng Trung ương Châu Âu đã bổ nhiệm Brunnermeier vào Hội đồng Điều hành, có hiệu lực từ ngày 1 tháng 6 năm 2027"
+  "22:03 Vĩ mô 6754: Ngân hàng Trung ương Châu Âu đã bổ nhiệm Brunnermeier vào Hội đồng Điều hành, có hiệu lực từ ngày 1 tháng 6 năm 2027",
+  "22:16 Vĩ mô 6755: ECB ủng hộ Hernández de Cos kế nhiệm bà Lagarde làm Chủ tịch",
+  "22:20 Năng lượng 6756: Orano: Giá uranium hiện tại đủ hỗ trợ phát triển mỏ mới; nhu cầu có thể tăng gấp đôi vào năm 2040"
  ]
 }
