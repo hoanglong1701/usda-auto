@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14038,
+  "SFI Thông tin FA": 14039,
   "SFI - Báo cáo hàng hóa": 435,
   "SFI Thông tin Nông sản": 1933
  },
@@ -1966,12 +1966,12 @@
   "240bd46389a5",
   "aecb93d96820",
   "dd7bbec62211",
-  "d72e0007ed22"
+  "d72e0007ed22",
+  "bbcdf994c8ca",
+  "9de9cfd2b3bb"
  ],
- "luot": "2026-12-15 00:30",
+ "luot": "2026-12-15 00:36",
  "bai": [
-  "07:33 Nông sản 6486: Xuất khẩu đậu tương của Mỹ sang Trung Quốc đạt 10,3 triệu tấn khi rủi ro thuế quan gia tăng",
-  "08:03 Nông sản 6487: Xuất khẩu lúa mì của Argentina khởi đầu vụ mới mạnh nhất trong ít nhất 5 năm",
   "08:54 Năng lượng 6488: Cảng Ninh Ba-Chu Sơn đạt hơn 300.000 m³ nhiên liệu LNG tàu biển có bảo thuế tính đến ngày 12/12",
   "09:26 Nguyên liệu công nghiệp 6489: Ngành dầu cọ và cao su Malaysia duy trì sức chống chịu trong năm 2026",
   "09:55 Nông sản 6490: Giá gạo nhích giảm tại Ấn Độ và Việt Nam, ngày 13/12/2026 1,54 EUR/kg FOB",
@@ -2169,6 +2169,8 @@
   "00:11 Kim loại 6782: Giá vàng giao ngay giảm xuống dưới 3.660 USD/ounce, giảm 1,87% trong phiên",
   "00:19 Năng lượng 6783: Theo Tasnim, quân đội Iran cho biết một tàu chở dầu thứ sáu bốc cháy tại eo biển Hormuz",
   "00:20 Năng lượng 6784: Quân đội Iran cho biết tàu chở dầu thứ sáu bốc cháy tại eo biển Hormuz",
-  "00:26 Nguyên liệu công nghiệp 6785: Giá cà phê chịu áp lực do lượng mưa ở Brazil tuần trước đầy đủ"
+  "00:26 Nguyên liệu công nghiệp 6785: Giá cà phê chịu áp lực do lượng mưa ở Brazil tuần trước đầy đủ",
+  "00:34 Năng lượng 6787: Theo Cơ quan Quản lý Hoạt động Thượng nguồn Dầu khí Nigeria, nước này hiện khai thác trung bình 1,7 triệu thùng dầu/ngày",
+  "00:34 Năng lượng 6788: Theo người đứng đầu Cơ quan Quản lý Hoạt động Thượng nguồn Dầu khí Nigeria, từ đầu năm đến nay Nigeria đã cung cấp tổng cộng 169 triệu thùng dầu cho các nhà…"
  ]
 }
