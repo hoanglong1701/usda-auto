@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14070,
+  "SFI Thông tin FA": 14075,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1938
  },
@@ -1981,13 +1981,13 @@
   "c1fbebe3e6e6",
   "efd8138ba284",
   "1e49a85e0888",
-  "fff7e0cd02de"
+  "fff7e0cd02de",
+  "2d0d530d5564",
+  "300027344480",
+  "4e341c92abbe"
  ],
- "luot": "2026-12-15 03:55",
+ "luot": "2026-12-15 04:13",
  "bai": [
-  "22:24 Năng lượng 6504: IRGC chế nhạo Bessent: hãy xem video vụ nổ tàu chở dầu trước khi tuyên bố chiến thắng",
-  "22:45 Năng lượng 6505: Bộ trưởng Dầu mỏ Iraq cho biết các cuộc đàm phán với OPEC về việc nâng hạn ngạch sản lượng của nước này đang tiếp diễn",
-  "23:20 Vĩ mô 6507: Kashkari (Fed): Hiện tại tôi chưa thấy dấu hiệu ngành AI là \"bong bóng hoàn toàn\"",
   "23:45 Vĩ mô 6509: Kashkari (Fed): Các doanh nghiệp đang tìm ra những ứng dụng thực tế cho AI và ghi nhận năng suất tăng lên",
   "23:45 Vĩ mô 6510: Kashkari (Fed): AI có gặp những trở ngại ngắn hạn và đầu tư sai hướng không? Tôi chắc là có",
   "01:32 Năng lượng 6512: Tổng Thư ký Hội đồng Hợp tác Vùng Vịnh cho biết: Tự do hàng hải qua eo biển Hormuz và eo biển Bab el-Mandeb là lợi ích chung của châu Âu và các nước vùng Vịnh",
@@ -2184,6 +2184,9 @@
   "03:10 Nông sản 6804: Lúa mì Chicago lập thêm mức đáy hợp đồng mới",
   "03:22 Nông sản 6805: Giá ngô tại Ukraine giảm nhẹ, 14 Dec 2026",
   "03:39 Vĩ mô 6806: Trump: Các công ty Việt Nam sẽ mua hơn 2,6 tỷ USD nông sản Mỹ theo thỏa thuận thương mại với Việt Nam",
-  "03:54 Vĩ mô 6808: Chỉ số USD tăng 0,39% lên 105,919 khi đóng cửa phiên New York ngày 14/12"
+  "03:54 Vĩ mô 6808: Chỉ số USD tăng 0,39% lên 105,919 khi đóng cửa phiên New York ngày 14/12",
+  "03:56 Năng lượng 6809: IRGC Iran: Hai tàu chở dầu trúng thủy lôi tại eo biển Hormuz, sáu tàu khác bốc cháy",
+  "04:01 Vĩ mô 6810: Bowman (Phó Chủ tịch Fed): Fed đang xây dựng đề xuất cập nhật ngưỡng quy định đối với ngân hàng",
+  "04:01 Vĩ mô 6811: Bowman (Phó Chủ tịch Fed): Đề xuất bao gồm cơ chế tự động điều chỉnh ngưỡng này sau mỗi năm năm"
  ]
 }
