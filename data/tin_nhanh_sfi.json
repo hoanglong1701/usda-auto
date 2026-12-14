@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13880,
+  "SFI Thông tin FA": 13881,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1910
+  "SFI Thông tin Nông sản": 1911
  },
  "hash": [
   "42fcba482763",
@@ -1841,11 +1841,11 @@
   "23d9c500ffd4",
   "577323255949",
   "ebad195c2230",
-  "26692bf55d7f"
+  "26692bf55d7f",
+  "c72a68b56b36"
  ],
- "luot": "2026-12-14 13:30",
+ "luot": "2026-12-14 13:35",
  "bai": [
-  "18:31 Vĩ mô 6320: PBOC sẽ tiếp tục theo dõi và đánh giá thị trường tài chính, sử dụng hai công cụ chính sách tiền tệ để hỗ trợ thị trường vốn và hỗ trợ Central Huijin Investment…",
   "18:48 Vĩ mô 6325: Cơ quan Thuế Trung Quốc nhắm vào hoạt động hóa đơn và vấn đề thuế liên quan đến ưu đãi đầu tư không đúng quy định",
   "18:57 Vĩ mô 6326: Thủ tướng Pháp Lecornu vượt qua hai đề nghị bất tín nhiệm nhưng rủi ro chính trị vẫn còn",
   "19:04 Kim loại 6327: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,13% lên 801,61 nhân dân tệ/gram, bạc T+D tăng 1,23% lên 10.485 nhân dân tệ/kg vào đầu phiên tối thứ Sáu",
@@ -2044,6 +2044,7 @@
   "13:17 Nông sản 6627: Giá lúa mì giảm với người mua Bangladesh, ngày 14/12/2026",
   "13:18 Vĩ mô 6628: Theo Tradeweb, chênh lệch lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm và 10 năm giảm xuống mức thấp nhất trong hai năm, ở 11,7 điểm cơ bản",
   "13:23 Nông sản 6629: Giá ngô châu Âu vững ngày 14/12/2026 0,25 EUR/kg FOB",
-  "13:23 Nông sản 6630: Giá ngô châu Âu giảm nhẹ ngày 14/12/2026 0,13 EUR/kg CPT"
+  "13:23 Nông sản 6630: Giá ngô châu Âu giảm nhẹ ngày 14/12/2026 0,13 EUR/kg CPT",
+  "13:35 Nguyên liệu công nghiệp 6631: Giá bông Brazil tăng khi xuất khẩu chuyển sang châu Á, ngày 14/12/2026"
  ]
 }
