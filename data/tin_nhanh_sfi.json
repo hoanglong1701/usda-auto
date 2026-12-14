@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14051,
+  "SFI Thông tin FA": 14054,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1936
  },
@@ -1974,11 +1974,11 @@
   "83b9943b5e2c",
   "16ac5270eca8",
   "faecc6b38a16",
-  "c60c7b52f3f1"
+  "c60c7b52f3f1",
+  "dd4783735c38"
  ],
- "luot": "2026-12-15 01:55",
+ "luot": "2026-12-15 02:00",
  "bai": [
-  "17:43 Nguyên liệu công nghiệp 6495: Giá đường tại Ấn Độ hạ nhiệt, ngày 13/12/2026 nhập khẩu miễn thuế",
   "18:43 Nông sản 6497: Giá lúa mì vùng Biển Đen vững, 13/12/2026",
   "19:37 Nguyên liệu công nghiệp 6498: Sản lượng dầu cọ Malaysia năm 2026 tăng 2,3%, tồn kho tăng 44,4%",
   "21:12 Năng lượng 6499: Qatar đặt giá bán chính thức (OSP) cho dầu thô xuất khẩu đường biển tháng 1 thấp hơn 11 USD/thùng so với trung bình Oman/Dubai, và giá OSP dầu thô nội địa thấp…",
@@ -2177,6 +2177,7 @@
   "01:11 Nông sản 6794: Xuất khẩu đậu tương Mỹ tăng mạnh nhờ nhu cầu từ Trung Quốc và Mexico",
   "01:30 Kim loại 6795: Giá vàng T+D của Sở Giao dịch Vàng Thượng Hải giảm 1,14% xuống 789,2 nhân dân tệ/gram khi đóng cửa phiên tối thứ Hai ngày 14/12",
   "01:35 Năng lượng 6796: Theo hai quan chức dầu khí, Iraq đã tạm ngừng xuất khẩu dầu thô sang Thổ Nhĩ Kỳ qua đường ống Kirkuk-Ceyhan sau một sự cố rò rỉ",
-  "01:41 Nguyên liệu công nghiệp 6797: Nhập khẩu bông của Ấn Độ tăng khi nhu cầu dệt may được củng cố"
+  "01:41 Nguyên liệu công nghiệp 6797: Nhập khẩu bông của Ấn Độ tăng khi nhu cầu dệt may được củng cố",
+  "01:59 Năng lượng 6800: IRGC của Iran tuyên bố 2 tàu chở dầu trúng thủy lôi đang được Mỹ hộ tống"
  ]
 }
