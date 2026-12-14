@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14001,
+  "SFI Thông tin FA": 14002,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1930
+  "SFI Thông tin Nông sản": 1931
  },
  "hash": [
   "42fcba482763",
@@ -1939,11 +1939,11 @@
   "63adb61ef0de",
   "51a361f64786",
   "1c91cad1f67b",
-  "85062826c5ed"
+  "85062826c5ed",
+  "5b618ebdd1be"
  ],
- "luot": "2026-12-14 22:20",
+ "luot": "2026-12-14 22:25",
  "bai": [
-  "04:46 Vĩ mô 6441: Nghiên cứu của Fed: Nền kinh tế hạ nhiệt làm giảm tác động của giá năng lượng lên lạm phát lõi",
   "06:11 Nông sản 6442: Giá gia súc giảm vào cuối tuần khi giá giao ngay yếu tạo thêm áp lực",
   "06:38 Nông sản 6443: Giá gạo tăng tại Ấn Độ và châu Á, ngày 11/12/2026 cú sốc thời tiết",
   "06:55 Nông sản 6444: Bulgaria xuất khẩu lô ngô Handysize đầu tiên kể từ năm 2024, theo dữ liệu thương nhân",
@@ -2142,6 +2142,7 @@
   "22:02 Vĩ mô 6753: Ngân hàng Trung ương châu Âu (ECB) đã bổ nhiệm Hernández de Cos làm chủ tịch tiếp theo, có hiệu lực từ ngày 8/2 năm sau",
   "22:03 Vĩ mô 6754: Ngân hàng Trung ương Châu Âu đã bổ nhiệm Brunnermeier vào Hội đồng Điều hành, có hiệu lực từ ngày 1 tháng 6 năm 2027",
   "22:16 Vĩ mô 6755: ECB ủng hộ Hernández de Cos kế nhiệm bà Lagarde làm Chủ tịch",
-  "22:20 Năng lượng 6756: Orano: Giá uranium hiện tại đủ hỗ trợ phát triển mỏ mới; nhu cầu có thể tăng gấp đôi vào năm 2040"
+  "22:20 Năng lượng 6756: Orano: Giá uranium hiện tại đủ hỗ trợ phát triển mỏ mới; nhu cầu có thể tăng gấp đôi vào năm 2040",
+  "22:24 Nguyên liệu công nghiệp 6757: Ngành đường bước vào vụ mới với tồn kho hơn 176.000 tấn"
  ]
 }
