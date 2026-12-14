@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13903,
+  "SFI Thông tin FA": 13910,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1916
  },
@@ -1858,18 +1858,18 @@
   "535f14837954",
   "ce7a48885a30",
   "e2fdc92371d2",
-  "b0596164ef26"
+  "b0596164ef26",
+  "38393a8314e8",
+  "845d898d05aa",
+  "2f33916c52b7",
+  "561d4ca97d09",
+  "812bdafcb39f",
+  "3eec0079910b",
+  "4b17413b0736",
+  "31557c1272b7"
  ],
- "luot": "2026-12-14 16:00",
+ "luot": "2026-12-14 16:05",
  "bai": [
-  "21:04 Nông sản 6350: Các nhà xuất khẩu Mỹ bán 106.000 tấn đậu tương cho Trung Quốc",
-  "21:06 Năng lượng 6351: Trung tâm xuất khẩu dầu thô quan trọng của Saudi nối lại bốc hàng sau gần hai tuần tạm dừng",
-  "21:15 Vĩ mô 6352: Lợi suất trái phiếu chính phủ Anh kỳ hạn 10 năm giảm xuống 5,035%, mức thấp nhất trong ba tháng",
-  "21:18 Vĩ mô 6353: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm giảm xuống 4,737%, mức thấp nhất trong một tháng",
-  "21:40 Nông sản 6354: Giá lúa mì kỳ hạn giảm xuống mức đáy hợp đồng mới",
-  "21:45 Năng lượng 6355: Dầu WTI và Brent đều giảm hơn 6% trong ngày, xuống còn 76,47 USD và 84,16 USD/thùng",
-  "21:47 Vĩ mô 6356: Goolsbee (Fed): Tăng trưởng kinh tế vẫn duy trì ở mức vững chắc",
-  "21:48 Vĩ mô 6357: Goolsbee (Fed): Lạm phát, ở mức tốt nhất, đã đình trệ, thậm chí có thể đang đi sai hướng",
   "21:49 Vĩ mô 6358: Goolsbee (Fed): Hoàn toàn có khả năng Fed đã chậm trễ trong việc hành động",
   "21:51 Vĩ mô 6359: Goolsbee (Fed): Lạm phát dịch vụ cho thấy động lực đã chuyển từ các cú sốc cung sang cầu dư thừa",
   "22:01 Vĩ mô 6360: Goolsbee (Fed): Lạm phát dịch vụ được thúc đẩy bởi nhu cầu quá nóng, uy tín của Fed là yếu tố then chốt",
@@ -2061,6 +2061,14 @@
   "15:08 Vĩ mô 6666: Chuyển khâu thu thuế tiêu thụ đặc biệt xuống khâu sau đối với năm nhóm hàng, gồm ô tô chở khách, có làm tăng gánh nặng thuế không? Các quan chức trả lời",
   "15:14 Kim loại 6667: Giá vàng giao ngay giảm 1% trong phiên xuống 3.692,36 USD/ounce",
   "15:35 Nguyên liệu công nghiệp 6671: Ấn Độ dỡ bỏ giới hạn nhập khẩu đường, cho phép nhập khẩu không hạn chế miễn thuế, làm gia tăng áp lực nguồn cung đường toàn cầu",
-  "15:59 Vĩ mô 6672: ECB gia hạn đến cuối năm 2027 việc cho phép các ngân hàng sử dụng xếp hạng tín nhiệm bên ngoài có giả định hỗ trợ ngầm từ chính phủ khi đánh giá rủi ro đối với…"
+  "15:59 Vĩ mô 6672: ECB gia hạn đến cuối năm 2027 việc cho phép các ngân hàng sử dụng xếp hạng tín nhiệm bên ngoài có giả định hỗ trợ ngầm từ chính phủ khi đánh giá rủi ro đối với…",
+  "16:01 Vĩ mô 6673: Tổng lượng tài chính xã hội (TSF) của Trung Quốc tăng 30,21 nghìn tỷ nhân dân tệ trong 11 tháng đầu năm 2026, thấp hơn 3,18 nghìn tỷ nhân dân tệ so với cùng kỳ…",
+  "16:01 Vĩ mô 6674: Cung tiền M2 của Trung Quốc đạt 361,04 nghìn tỷ nhân dân tệ vào cuối tháng 11, tăng 7,1% so với cùng kỳ. M1 đạt 117,67 nghìn tỷ nhân dân tệ, tăng 4,2%",
+  "16:01 Vĩ mô 6675: Ngân hàng Nhân dân Trung Quốc sẽ tiến hành một đợt repo ngược hoàn toàn trị giá 500 tỷ nhân dân tệ, kỳ hạn 6 tháng (182 ngày) vào ngày 15 tháng 12 năm 2026, để…",
+  "16:02 Vĩ mô 6676: Theo Ngân hàng trung ương Trung Quốc, dư nợ cho vay bằng nội tệ và ngoại tệ đạt tổng cộng 287,49 nghìn tỷ nhân dân tệ vào cuối tháng 11, tăng 4,6% so với cùng…",
+  "16:02 Vĩ mô 6677: Cung tiền M1 của Trung Quốc tháng 11 tăng 4,2% so với cùng kỳ, thấp hơn dự báo và thấp hơn mức 4,4% của kỳ trước",
+  "16:02 Vĩ mô 6678: Theo PBOC, các khoản cho vay bằng Nhân dân tệ tăng 11,64 nghìn tỷ Nhân dân tệ và tiền gửi tăng 23,03 nghìn tỷ Nhân dân tệ trong 11 tháng đầu năm",
+  "16:03 Vĩ mô 6679: Theo PBOC, tổng nguồn tài trợ dư nợ cho nền kinh tế thực đạt 470,67 nghìn tỷ nhân dân tệ vào cuối tháng 11 năm 2026, tăng 7% so với cùng kỳ năm ngoái",
+  "16:04 Vĩ mô 6680: Để duy trì thanh khoản dồi dào trong hệ thống ngân hàng, PBOC sẽ tiến hành hoạt động repo ngược 14 ngày trị giá 400 tỷ nhân dân tệ vào ngày 15 tháng 12 năm…"
  ]
 }
