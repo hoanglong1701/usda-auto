@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13893,
+  "SFI Thông tin FA": 13894,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1914
+  "SFI Thông tin Nông sản": 1915
  },
  "hash": [
   "42fcba482763",
@@ -1851,11 +1851,11 @@
   "c41320f44ef7",
   "5cbf80e53f07",
   "9b905e47d4f3",
-  "87e56da75d52"
+  "87e56da75d52",
+  "6d60c67788a3"
  ],
- "luot": "2026-12-14 14:55",
+ "luot": "2026-12-14 15:00",
  "bai": [
-  "20:06 Năng lượng 6343: Hội nghị công tác phát triển và cải cách quốc gia: Trung Quốc kiềm chế sử dụng than và tiêu thụ dầu, mở rộng nguồn cung điện xanh và phối hợp giữa điện toán…",
   "20:10 Nguyên liệu công nghiệp 6344: Các hợp đồng năng lượng và hóa dầu Trung Quốc giảm mạnh trong phiên",
   "20:43 Năng lượng 6345: Giá dầu giảm mạnh tác động đến các cổ phiếu ngành năng lượng và hàng không ở Mỹ",
   "20:49 Năng lượng 6346: Quân đội Ukraine cho biết đã tấn công một nhà máy lọc dầu của Nga tại vùng Leningrad. Thông tin chưa được xác nhận độc lập",
@@ -2054,6 +2054,7 @@
   "14:17 Nguyên liệu công nghiệp 6643: Giá dầu cọ biến động khi nhà giao dịch cân nhắc nguồn cung dư thừa và triển vọng nhu cầu",
   "14:33 Vĩ mô 6660: Trung Quốc bác bỏ cáo buộc chỉ bán mà không mua, nhập khẩu tháng 11 tăng nhanh nhất từ tháng 5/2021",
   "14:37 Vĩ mô 6661: Ballard (First Abu Dhabi Bank): Thanh khoản cuối năm suy giảm có thể hỗ trợ USD, gây sức ép lên tài sản rủi ro",
-  "14:53 Vĩ mô 6662: Katayama (Bộ trưởng Tài chính Nhật Bản): Phát hành trái phiếu hàng năm dự kiến được duy trì ở mức đủ để giữ niềm tin thị trường"
+  "14:53 Vĩ mô 6662: Katayama (Bộ trưởng Tài chính Nhật Bản): Phát hành trái phiếu hàng năm dự kiến được duy trì ở mức đủ để giữ niềm tin thị trường",
+  "14:59 Nông sản 6663: Giá đậu tương FOB Mỹ giảm xuống 0,51 EUR/kg ngày 14/12/2026 do dầu thực vật và dầu thô yếu, trong khi nhu cầu từ Trung Quốc và rủi ro thời tiết El Niño ở Nam…"
  ]
 }
