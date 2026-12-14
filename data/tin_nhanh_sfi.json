@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14086,
+  "SFI Thông tin FA": 14087,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1939
  },
@@ -1986,11 +1986,11 @@
   "300027344480",
   "4e341c92abbe",
   "45683e3bf914",
-  "820e1a2cea7d"
+  "820e1a2cea7d",
+  "83f892e7fca3"
  ],
- "luot": "2026-12-15 06:15",
+ "luot": "2026-12-15 06:20",
  "bai": [
-  "01:32 Năng lượng 6512: Tổng Thư ký Hội đồng Hợp tác Vùng Vịnh cho biết: Tự do hàng hải qua eo biển Hormuz và eo biển Bab el-Mandeb là lợi ích chung của châu Âu và các nước vùng Vịnh",
   "01:55 Năng lượng 6513: BP đang gần đạt thỏa thuận bán các hoạt động ở Biển Bắc cho Serica Energy, theo Sky News đưa tin",
   "02:42 Năng lượng 6514: Quân đội Mỹ cho biết không có tàu nào thực hiện hành trình quốc tế qua eo biển Hormuz đã bị trúng thủy lôi",
   "03:32 Năng lượng 6516: Iraq cho biết sẽ ở lại OPEC trong khi tìm cách tăng xuất khẩu dầu",
@@ -2189,6 +2189,7 @@
   "04:01 Vĩ mô 6810: Bowman (Phó Chủ tịch Fed): Fed đang xây dựng đề xuất cập nhật ngưỡng quy định đối với ngân hàng",
   "04:01 Vĩ mô 6811: Bowman (Phó Chủ tịch Fed): Đề xuất bao gồm cơ chế tự động điều chỉnh ngưỡng này sau mỗi năm năm",
   "05:26 Kim loại 6812: Canada công bố khung khoáng sản quan trọng quốc phòng đầu tiên, liệt kê 18 khoáng sản",
-  "05:31 Kim loại 6813: Kent (Phó Thống đốc RBA): Ngân hàng Dự trữ Úc đã bán khoảng 36 tấn vàng, chỉ thấp hơn một nửa lượng dự trữ"
+  "05:31 Kim loại 6813: Kent (Phó Thống đốc RBA): Ngân hàng Dự trữ Úc đã bán khoảng 36 tấn vàng, chỉ thấp hơn một nửa lượng dự trữ",
+  "06:18 Năng lượng 6814: Giá dầu dao động gần đáy 4 tháng khi thị trường cân nhắc nguồn cung dư thừa năm tới"
  ]
 }
