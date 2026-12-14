@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13855,
+  "SFI Thông tin FA": 13856,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1903
+  "SFI Thông tin Nông sản": 1904
  },
  "hash": [
   "42fcba482763",
@@ -1819,11 +1819,11 @@
   "e1614e02d794",
   "1ddfa23e46e8",
   "b6f73af4e388",
-  "a6d7f38bc49f"
+  "a6d7f38bc49f",
+  "9c13ddd7cc6c"
  ],
- "luot": "2026-12-14 10:00",
+ "luot": "2026-12-14 10:05",
  "bai": [
-  "16:03 Năng lượng 6275: Theo báo cáo hàng tháng của IEA, trong kịch bản cơ sở, tồn kho dầu thô và condensate đã cạn kiệt trong năm 2026 có thể sẽ không được bổ sung đầy đủ cho đến năm…",
   "16:03 Năng lượng 6276: Theo IEA, nguồn cung dầu toàn cầu tháng 11 giảm 2,3 triệu thùng/ngày, xuống còn 103,1 triệu thùng/ngày",
   "16:04 Năng lượng 6277: Theo IEA, nguồn cung dầu toàn cầu năm 2026 dự kiến giảm 5 triệu thùng/ngày, sâu hơn mức giảm 4,8 triệu thùng/ngày được dự báo trước đó",
   "16:04 Kim loại 6278: Giá vàng giao ngay vượt 3.720 USD/ounce, tăng hơn 1% trong phiên",
@@ -2022,6 +2022,7 @@
   "09:29 Năng lượng 6542: Hợp đồng khí tự nhiên tương lai tháng gần nhất tại Hà Lan giảm gần 5% xuống 71 euro/megawatt-giờ",
   "09:43 Kim loại 6546: Theo ANZ, đợt bán tháo cổ phiếu công nghệ làm dấy lên lo ngại về nhu cầu đồng, gây áp lực lên giá",
   "09:45 Vĩ mô 6547: Hợp đồng tương lai chip PET cấp chai của Trung Quốc (contract chính) chạm mức giảm tối đa, giảm 6,02% xuống 7.614 nhân dân tệ/tấn",
-  "09:57 Kim loại 6549: Các nhà luyện đồng hàng đầu Trung Quốc kêu gọi cắt giảm sản lượng chung hơn 10%"
+  "09:57 Kim loại 6549: Các nhà luyện đồng hàng đầu Trung Quốc kêu gọi cắt giảm sản lượng chung hơn 10%",
+  "10:04 Nông sản 6550: Giá đậu tương trái chiều khi xuất khẩu đậu tương hữu cơ không biến đổi gen của Trung Quốc tăng, ngày 14 tháng 12 năm 2026: 0,94 EUR/kg FOB"
  ]
 }
