@@ -1,145 +1,506 @@
 {
- "cap_nhat": "2026-11-27",
+ "cap_nhat": "2026-12-14",
  "ds": [
   {
-   "sp": "cu", "nhom": "kl", "org": "ICSG",
+   "sp": "cu",
+   "nhom": "kl",
+   "org": "ICSG",
    "ten": "Bản tin đồng tháng 11/2026 (số liệu 9 tháng) và dự báo 2026–2027",
-   "ngay": "2026-11-23", "xu_huong": "du",
-   "so": [["Cân đối tinh luyện 9 tháng 2026", "+222 nghìn tấn (dư), cùng kỳ 2025 dư 127 nghìn tấn"], ["Điều chỉnh theo tồn kho ngoại quan Trung Quốc", "+185 nghìn tấn (dư)"], ["Sản lượng mỏ / tinh luyện / tiêu thụ 9 tháng", "−0,9% / +1,4% / +1%"], ["Tồn kho LME, COMEX, SHFE cuối tháng 10", "1,068 triệu tấn (+43% so với cuối 2025, cao nhất từ 5/2003)"], ["Dự báo cân đối 2026 / 2027 (tháng 10)", "+104 / +368 nghìn tấn (dư)"]],
+   "ngay": "2026-11-23",
+   "xu_huong": "du",
+   "so": [
+    [
+     "Cân đối tinh luyện 9 tháng 2026",
+     "+222 nghìn tấn (dư), cùng kỳ 2025 dư 127 nghìn tấn"
+    ],
+    [
+     "Điều chỉnh theo tồn kho ngoại quan Trung Quốc",
+     "+185 nghìn tấn (dư)"
+    ],
+    [
+     "Sản lượng mỏ / tinh luyện / tiêu thụ 9 tháng",
+     "−0,9% / +1,4% / +1%"
+    ],
+    [
+     "Tồn kho LME, COMEX, SHFE cuối tháng 10",
+     "1,068 triệu tấn (+43% so với cuối 2025, cao nhất từ 5/2003)"
+    ],
+    [
+     "Dự báo cân đối 2026 / 2027 (tháng 10)",
+     "+104 / +368 nghìn tấn (dư)"
+    ]
+   ],
    "y": "Dư cung 9 tháng nới rộng so với cùng kỳ năm trước, tồn kho trên các sàn lên cao nhất hơn 23 năm. Sản lượng mỏ vẫn giảm do Chile (−8%), Grasberg ở Indonesia (tinh quặng −21%) và Kamoa ở CHDC Congo; tiêu thụ ngoài Trung Quốc giảm 0,4%. Giá LME bình quân tháng 10 đạt 14.532 USD/tấn.",
    "ke_tiep": "Bản tin tháng khoảng ngày 20 hằng tháng (số liệu tháng 10 khoảng cuối tháng 12/2026); dự báo tiếp theo tháng 4/2027",
    "link": "https://icsg.org/press-releases/",
-   "nguon": ["https://icsg.org/download/2026-11-23-monthly-press-release/", "https://www.miningweekly.com/article/icsg-sees-global-refined-copper-surplus-widening-in-2027-2026-10-14"]
+   "nguon": [
+    "https://icsg.org/download/2026-11-23-monthly-press-release/",
+    "https://www.miningweekly.com/article/icsg-sees-global-refined-copper-surplus-widening-in-2027-2026-10-14"
+   ]
   },
   {
-   "sp": "al", "nhom": "kl", "org": "IAI",
+   "sp": "al",
+   "nhom": "kl",
+   "org": "IAI",
    "ten": "Sản lượng nhôm nguyên sinh thế giới",
-   "ngay": "2026-11", "xu_huong": "thieu",
-   "so": [["Sản lượng tháng 10/2026", "6,25 triệu tấn (khoảng −1% so với cùng kỳ)"], ["Bình quân mỗi ngày", "201,6 nghìn tấn (tháng 9: 200,9 nghìn tấn)"], ["10 tháng đầu năm 2026", "61,05 triệu tấn (−0,9%)"], ["Vùng Vịnh (GCC) 10 tháng", "3,56 triệu tấn (−30,5%); tháng 10: 352 nghìn tấn (tháng 9: 325 nghìn tấn)"], ["Trung Quốc 10 tháng (IAI ước tính)", "37,71 triệu tấn (+2,5%)"]],
+   "ngay": "2026-11",
+   "xu_huong": "thieu",
+   "so": [
+    [
+     "Sản lượng tháng 10/2026",
+     "6,25 triệu tấn (khoảng −1% so với cùng kỳ)"
+    ],
+    [
+     "Bình quân mỗi ngày",
+     "201,6 nghìn tấn (tháng 9: 200,9 nghìn tấn)"
+    ],
+    [
+     "10 tháng đầu năm 2026",
+     "61,05 triệu tấn (−0,9%)"
+    ],
+    [
+     "Vùng Vịnh (GCC) 10 tháng",
+     "3,56 triệu tấn (−30,5%); tháng 10: 352 nghìn tấn (tháng 9: 325 nghìn tấn)"
+    ],
+    [
+     "Trung Quốc 10 tháng (IAI ước tính)",
+     "37,71 triệu tấn (+2,5%)"
+    ]
+   ],
    "y": "Sản lượng nhôm thế giới tháng 10 nhích lên theo ngày nhưng vẫn thấp hơn cùng kỳ. Vùng Vịnh hồi phục chậm (EGA Al Taweelah mới chạy lại khoảng 61% số bể điện phân, mục tiêu đủ công suất quý 1/2027), châu Phi giảm mạnh do Mozal đóng cửa. Châu Âu tăng 5,8% nhờ các nhà máy khởi động lại.",
    "ke_tiep": "IAI công bố số liệu tháng khoảng ngày 20 hằng tháng (số liệu tháng 11 khoảng 20/12/2026)",
    "link": "https://international-aluminium.org/statistics/primary-aluminium-production/",
-   "nguon": ["https://www.freepressjournal.in/business/global-aluminium-production-hits-625-million-tonnes-in-october-china-leads-the-charge-but-annual-output-slips", "https://www.bigmint.co/insights/detail/global-primary-aluminium-output-declines-about-1-in-10mcy26-amid-regional-supply-disruptions-811365"]
+   "nguon": [
+    "https://www.freepressjournal.in/business/global-aluminium-production-hits-625-million-tonnes-in-october-china-leads-the-charge-but-annual-output-slips",
+    "https://www.bigmint.co/insights/detail/global-primary-aluminium-output-declines-about-1-in-10mcy26-amid-regional-supply-disruptions-811365"
+   ]
   },
   {
-   "sp": "zn", "nhom": "kl", "org": "ILZSG",
+   "sp": "zn",
+   "nhom": "kl",
+   "org": "ILZSG",
    "ten": "Dự báo thị trường kẽm (phiên họp tháng 10/2026)",
-   "ngay": "2026-10-19", "xu_huong": "thieu",
-   "so": [["Cân đối kẽm tinh luyện 2026", "−88 nghìn tấn (thiếu)"], ["Cân đối 2027", "+25 nghìn tấn (dư)"], ["Sản lượng kẽm tinh luyện 2027", "14,21 triệu tấn (+2%)"], ["Tiêu thụ 2027", "14,19 triệu tấn (+1,2%)"], ["Sản lượng mỏ 2027", "12,78 triệu tấn (+3%)"]],
+   "ngay": "2026-10-19",
+   "xu_huong": "thieu",
+   "so": [
+    [
+     "Cân đối kẽm tinh luyện 2026",
+     "−88 nghìn tấn (thiếu)"
+    ],
+    [
+     "Cân đối 2027",
+     "+25 nghìn tấn (dư)"
+    ],
+    [
+     "Sản lượng kẽm tinh luyện 2027",
+     "14,21 triệu tấn (+2%)"
+    ],
+    [
+     "Tiêu thụ 2027",
+     "14,19 triệu tấn (+1,2%)"
+    ],
+    [
+     "Sản lượng mỏ 2027",
+     "12,78 triệu tấn (+3%)"
+    ]
+   ],
    "y": "Năm 2026 thiếu hụt (tháng 4 dự báo thiếu 19 nghìn tấn, nay nâng lên 88 nghìn tấn), sang 2027 chuyển sang dư nhẹ khi sản lượng mỏ tăng. Nhu cầu Trung Quốc chậm lại, chỉ +0,3% năm 2027.",
    "ke_tiep": "Bản tin tháng khoảng ngày 20; dự báo tiếp theo tháng 4/2027",
    "link": "https://www.ilzsg.org/press-releases/",
-   "nguon": ["https://www.indexbox.io/blog/ilzsg-forecasts-zinc-and-lead-market-surpluses-for-2027/"]
+   "nguon": [
+    "https://www.indexbox.io/blog/ilzsg-forecasts-zinc-and-lead-market-surpluses-for-2027/"
+   ]
   },
   {
-   "sp": "pb", "nhom": "kl", "org": "ILZSG",
+   "sp": "pb",
+   "nhom": "kl",
+   "org": "ILZSG",
    "ten": "Dự báo thị trường chì (phiên họp tháng 10/2026)",
-   "ngay": "2026-10-19", "xu_huong": "du",
-   "so": [["Cân đối chì tinh luyện 2026", "+90 nghìn tấn (dư)"], ["Cân đối 2027", "+163 nghìn tấn (dư)"], ["Sản lượng chì tinh luyện 2027", "14,08 triệu tấn (+1,5%)"], ["Tiêu thụ 2027", "13,92 triệu tấn (+1%)"], ["Sản lượng mỏ 2027", "4,58 triệu tấn (+2,9%)"]],
+   "ngay": "2026-10-19",
+   "xu_huong": "du",
+   "so": [
+    [
+     "Cân đối chì tinh luyện 2026",
+     "+90 nghìn tấn (dư)"
+    ],
+    [
+     "Cân đối 2027",
+     "+163 nghìn tấn (dư)"
+    ],
+    [
+     "Sản lượng chì tinh luyện 2027",
+     "14,08 triệu tấn (+1,5%)"
+    ],
+    [
+     "Tiêu thụ 2027",
+     "13,92 triệu tấn (+1%)"
+    ],
+    [
+     "Sản lượng mỏ 2027",
+     "4,58 triệu tấn (+2,9%)"
+    ]
+   ],
    "y": "Chì tiếp tục dư cung và khoản dư nới rộng năm 2027 vì nguồn cung tăng nhanh hơn tiêu thụ.",
    "ke_tiep": "Bản tin tháng khoảng ngày 20; dự báo tiếp theo tháng 4/2027",
    "link": "https://www.ilzsg.org/press-releases/",
-   "nguon": ["https://www.indexbox.io/blog/ilzsg-forecasts-zinc-and-lead-market-surpluses-for-2027/"]
+   "nguon": [
+    "https://www.indexbox.io/blog/ilzsg-forecasts-zinc-and-lead-market-surpluses-for-2027/"
+   ]
   },
   {
-   "sp": "ni", "nhom": "kl", "org": "INSG",
+   "sp": "ni",
+   "nhom": "kl",
+   "org": "INSG",
    "ten": "Dự báo thị trường niken (tháng 10/2026)",
-   "ngay": "2026-10", "xu_huong": "du",
-   "so": [["Cân đối 2026", "+19 nghìn tấn (dư), tháng 4 dự báo thiếu 32 nghìn tấn"], ["Cân đối 2027", "+70 nghìn tấn (dư)"], ["Tiêu thụ 2026", "3,85 triệu tấn (+7,6%)"], ["Sản lượng 2026", "3,87 triệu tấn"], ["Sản lượng 2027", "4,07 triệu tấn, tiêu thụ khoảng 4,0 triệu tấn"]],
+   "ngay": "2026-10-13",
+   "xu_huong": "du",
+   "so": [
+    [
+     "Cân đối 2026",
+     "+19 nghìn tấn (dư), tháng 4 dự báo thiếu 32 nghìn tấn"
+    ],
+    [
+     "Cân đối 2027",
+     "+70 nghìn tấn (dư)"
+    ],
+    [
+     "Tiêu thụ 2026",
+     "3,85 triệu tấn (+7,6%)"
+    ],
+    [
+     "Sản lượng 2026",
+     "3,87 triệu tấn"
+    ],
+    [
+     "Sản lượng 2027",
+     "4,07 triệu tấn, tiêu thụ khoảng 4,0 triệu tấn"
+    ]
+   ],
    "y": "Dự báo đảo chiều từ thiếu sang dư nhờ sản lượng Indonesia cao hơn kỳ vọng. Nhu cầu từ thép không gỉ còn tăng, còn pin xe điện tăng chậm do cạnh tranh từ pin LFP. Hạn ngạch khai thác (RKAB) của Indonesia vẫn là biến số lớn nhất.",
    "ke_tiep": "Bản tin tháng cuối mỗi tháng; dự báo tiếp theo tháng 4/2027",
    "link": "https://insg.org/",
-   "nguon": ["https://www.mining.com/web/global-nickel-market-set-for-surplus-this-year-and-next-insg-says", "https://www.petromindo.com/news/article/global-nickel-surplus-seen-widening-to-70-000-tons-in-2027-insg"]
+   "nguon": [
+    "https://www.mining.com/web/global-nickel-market-set-for-surplus-this-year-and-next-insg-says",
+    "https://www.petromindo.com/news/article/global-nickel-surplus-seen-widening-to-70-000-tons-in-2027-insg"
+   ]
   },
   {
-   "sp": "sn", "nhom": "kl", "org": "ITA",
+   "sp": "sn",
+   "nhom": "kl",
+   "org": "ITA",
    "ten": "Triển vọng cung cầu thiếc",
-   "ngay": "2026-10", "xu_huong": "thieu",
-   "so": [["Nhu cầu 2026–2035", "+22%"], ["Nguồn cung tinh luyện 2026–2035", "+16%"], ["Năm 2026 (Coface)", "sản lượng +3%, nhu cầu +3,5%: thiếu hụt"]],
+   "ngay": "2026-10",
+   "xu_huong": "thieu",
+   "so": [
+    [
+     "Nhu cầu 2026–2035",
+     "+22%"
+    ],
+    [
+     "Nguồn cung tinh luyện 2026–2035",
+     "+16%"
+    ],
+    [
+     "Năm 2026 (Coface)",
+     "sản lượng +3%, nhu cầu +3,5%: thiếu hụt"
+    ]
+   ],
    "y": "Nhu cầu thiếc (hàn linh kiện điện tử, bán dẫn, trung tâm dữ liệu) tăng nhanh hơn nguồn cung. Nguồn cung bị giới hạn ở Myanmar và CHDC Congo nên thị trường dự báo thiếu hụt kéo dài.",
    "ke_tiep": "ITA cập nhật tin hằng tuần, báo cáo chuyên sâu theo quý",
    "link": "https://www.internationaltin.org/",
-   "nguon": ["https://www.indexbox.io/blog/tin-demand-to-outpace-supply-by-2035-industry-forum-told/", "https://www.coface.com/news-economy-and-insights/tin-is-riding-high-on-the-metals-market-s-latest-surge"]
+   "nguon": [
+    "https://www.indexbox.io/blog/tin-demand-to-outpace-supply-by-2035-industry-forum-told/",
+    "https://www.coface.com/news-economy-and-insights/tin-is-riding-high-on-the-metals-market-s-latest-surge"
+   ]
   },
   {
-   "sp": "cf", "nhom": "nl", "org": "ICO",
-   "ten": "Báo cáo thị trường cà phê tháng 10/2026",
-   "ngay": "2026-11", "xu_huong": "du",
-   "so": [["Cân đối 2025/26", "dư 3,0 triệu bao (sản lượng 183,6, tiêu thụ 180,6 triệu bao)"], ["Giá chỉ số ICO tháng 10", "261,26 US cent/lb (−0,3% so với tháng 9)"], ["Arabica Brazil / Robusta tháng 10", "294,49 (+1,5%) / 164,19 US cent/lb (−2,0%)"], ["Xuất khẩu nhân xanh tháng 9", "10,19 triệu bao (+5,8%), trong đó Robusta 4,07 triệu bao (+15,7%)"], ["Xuất khẩu nhân xanh niên vụ 2025/26", "123,93 triệu bao (+1,3%), Robusta chiếm 40,4%"]],
-   "y": "Giá chỉ số đi ngang nhưng hai loại phân hóa: Arabica tăng nhờ tồn kho được chứng nhận ở Mỹ xuống 0,23 triệu bao (thấp nhất), Robusta giảm vì tồn kho London lên 1,13 triệu bao (cao nhất từ tháng 7/2025) và Việt Nam vào vụ thu hoạch. Lần đầu tiên Robusta chiếm trên 40% xuất khẩu nhân xanh cả niên vụ.",
-   "ke_tiep": "ICO ra báo cáo hằng tháng, khoảng tuần đầu tháng (báo cáo tháng 11 khoảng đầu tháng 12/2026)",
+   "sp": "cf",
+   "nhom": "nl",
+   "org": "ICO",
+   "ten": "Báo cáo thị trường cà phê tháng 11/2026",
+   "ngay": "2026-12",
+   "xu_huong": "du",
+   "so": [
+    [
+     "Cân đối 2025/26",
+     "dư 3,0 triệu bao (sản lượng 183,6, tiêu thụ 180,6 triệu bao)"
+    ],
+    [
+     "Giá chỉ số ICO tháng 11",
+     "246,00 US cent/lb (−5,8% so với tháng 10, giảm tháng thứ ba liên tiếp)"
+    ],
+    [
+     "Arabica Brazil / Robusta tháng 11",
+     "278,49 (−5,4%) / 150,56 US cent/lb (−8,3%)"
+    ],
+    [
+     "Xuất khẩu nhân xanh tháng 10",
+     "10,84 triệu bao (+14,0%), trong đó Robusta 3,66 triệu bao (+22,9%)"
+    ],
+    [
+     "Tồn kho chứng nhận cuối tháng 11",
+     "Arabica Mỹ 0,30 triệu bao (thấp hơn 31% so với cùng kỳ); Robusta London 0,98 triệu bao (cao hơn 34%)"
+    ],
+    [
+     "Xuất khẩu mọi dạng niên vụ 2025/26",
+     "142,38 triệu bao (+0,97%)"
+    ]
+   ],
+   "y": "Giá cà phê giảm trên diện rộng vì Brazil dồi dào hàng, Việt Nam vào thu hoạch và đồng real yếu (gần 6 BRL/USD ngày 23/11); Robusta giảm mạnh nhất, giá kỳ hạn London ngày 25/11 thấp nhất kể từ 4/1/2024. Tồn kho Arabica chứng nhận ở Mỹ xuống 186.414 bao ngày 16/11 (thấp nhất 27 năm) rồi hồi lại khi hàng Brazil về. El Niño mạnh là rủi ro lớn cho vụ 2027/28.",
+   "ke_tiep": "ICO ra báo cáo hằng tháng, khoảng tuần đầu tháng (báo cáo tháng 12 khoảng đầu tháng 1/2027)",
    "link": "https://ico.org/resources/coffee-market-report-statistics-section/",
-   "nguon": ["https://www.ico.org/documents/cy2026-27/cmr-1026-e.pdf"]
+   "nguon": [
+    "https://www.ico.org/documents/cy2026-27/cmr-1126-e.pdf"
+   ]
   },
   {
-   "sp": "cf", "nhom": "nl", "org": "USDA",
+   "sp": "cf",
+   "nhom": "nl",
+   "org": "USDA",
    "ten": "Coffee: World Markets and Trade (tháng 7/2026)",
-   "ngay": "2026-07", "xu_huong": "du",
-   "so": [["Sản lượng thế giới 2026/27", "189,7 triệu bao (+6%, kỷ lục)"], ["Brazil 2026/27", "71,9 triệu bao"], ["Tiêu thụ", "179,7 triệu bao (kỷ lục)"], ["Xuất khẩu", "131,4 triệu bao (kỷ lục)"], ["Tồn kho cuối vụ", "26,3 triệu bao (+1,9 triệu)"]],
+   "ngay": "2026-07",
+   "xu_huong": "du",
+   "so": [
+    [
+     "Sản lượng thế giới 2026/27",
+     "189,7 triệu bao (+6%, kỷ lục)"
+    ],
+    [
+     "Brazil 2026/27",
+     "71,9 triệu bao"
+    ],
+    [
+     "Tiêu thụ",
+     "179,7 triệu bao (kỷ lục)"
+    ],
+    [
+     "Xuất khẩu",
+     "131,4 triệu bao (kỷ lục)"
+    ],
+    [
+     "Tồn kho cuối vụ",
+     "26,3 triệu bao (+1,9 triệu)"
+    ]
+   ],
    "y": "USDA dự báo sản lượng kỷ lục ở Brazil, Việt Nam, Ethiopia, Uganda. Tồn kho tăng lại nhưng vẫn dưới mức trung bình dài hạn.",
    "ke_tiep": "Hai lần/năm; bản tiếp theo ngày 16/12/2026",
    "link": "https://apps.fas.usda.gov/psdonline/circulars/coffee.pdf",
-   "nguon": ["https://apps.fas.usda.gov/psdonline/circulars/coffee.pdf", "https://www.barchart.com/story/news/3431105/coffee-prices-fall-as-usda-predicts-6-increase-in-global-coffee-production"]
+   "nguon": [
+    "https://apps.fas.usda.gov/psdonline/circulars/coffee.pdf",
+    "https://www.barchart.com/story/news/3431105/coffee-prices-fall-as-usda-predicts-6-increase-in-global-coffee-production"
+   ]
   },
   {
-   "sp": "cf", "nhom": "nl", "org": "CONAB",
+   "sp": "cf",
+   "nhom": "nl",
+   "org": "CONAB",
    "ten": "Vụ cà phê Brazil 2026, đợt khảo sát thứ 3",
-   "ngay": "2026-09-24", "xu_huong": "du",
-   "so": [["Tổng sản lượng", "67,61 triệu bao (+19,6%, kỷ lục)"], ["Arabica", "48,2 triệu bao (+34,8%)"], ["Conilon (robusta)", "19,4 triệu bao (−6,6%)"], ["Năng suất", "34,6 bao/ha (+13,8%)"], ["Tiến độ thu hoạch", "99%"]],
+   "ngay": "2026-09-24",
+   "xu_huong": "du",
+   "so": [
+    [
+     "Tổng sản lượng",
+     "67,61 triệu bao (+19,6%, kỷ lục)"
+    ],
+    [
+     "Arabica",
+     "48,2 triệu bao (+34,8%)"
+    ],
+    [
+     "Conilon (robusta)",
+     "19,4 triệu bao (−6,6%)"
+    ],
+    [
+     "Năng suất",
+     "34,6 bao/ha (+13,8%)"
+    ],
+    [
+     "Tiến độ thu hoạch",
+     "99%"
+    ]
+   ],
    "y": "Năm được mùa của arabica (chu kỳ 2 năm) giúp Brazil đạt kỷ lục, cao hơn 4,5 triệu bao so với năm 2020. Minas Gerais chiếm hơn một nửa sản lượng.",
    "ke_tiep": "Đợt khảo sát thứ 4 khoảng tháng 12/2026",
    "link": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe",
-   "nguon": ["https://agenciagov.ebc.com.br/noticias/202609/producao-de-cafe-e-estimada-em-67-6-milhoes-de-sacas-influenciada-por-bienalidade-positiva-em-2026"]
+   "nguon": [
+    "https://agenciagov.ebc.com.br/noticias/202609/producao-de-cafe-e-estimada-em-67-6-milhoes-de-sacas-influenciada-por-bienalidade-positiva-em-2026"
+   ]
   },
   {
-   "sp": "cf", "nhom": "nl", "org": "Cecafé",
-   "ten": "Xuất khẩu cà phê Brazil tháng 10/2026",
-   "ngay": "2026-11-11", "xu_huong": "du",
-   "so": [["Tháng 10/2026", "5,327 triệu bao (+28,4%, kỷ lục mọi tháng)"], ["Kim ngạch tháng 10", "1,786 tỷ USD (+7,8%, kỷ lục)"], ["4 tháng đầu niên vụ (7–10/2026)", "16,591 triệu bao (+19,7%)"], ["10 tháng 2026", "34,478 triệu bao (+3,5%), kim ngạch 11,917 tỷ USD (−6,3%)"], ["Arabica / canephora 10 tháng", "24,9 triệu bao (−6,4%) / 6,065 triệu bao (+72,5%)"], ["Sang Mỹ", "tháng 10 +119%; 10 tháng 4,575 triệu bao (−2,9%)"]],
-   "y": "Hàng vụ mới về muộn do mưa làm chậm thu hoạch nên tháng 10 lập kỷ lục xuất khẩu, cho thấy nguồn cung Brazil dồi dào. Robusta/conilon chiếm khoảng 18% xuất khẩu (năm ngoái dưới 11%), giá bình quân 345,64 USD/bao (−9,5%). Xuất sang Mỹ phục hồi sau khi Mỹ bỏ hẳn thuế.",
-   "ke_tiep": "Cecafé công bố khoảng ngày 10 hằng tháng (số liệu tháng 11 khoảng 10/12/2026)",
+   "sp": "cf",
+   "nhom": "nl",
+   "org": "Cecafé",
+   "ten": "Xuất khẩu cà phê Brazil tháng 11/2026",
+   "ngay": "2026-12-09",
+   "xu_huong": "du",
+   "so": [
+    [
+     "Tháng 11/2026",
+     "4,430 triệu bao (+22,3%)"
+    ],
+    [
+     "Kim ngạch tháng 11",
+     "1,513 tỷ USD (−2,6%)"
+    ],
+    [
+     "5 tháng đầu niên vụ 2026/27 (7–11/2026)",
+     "21,113 triệu bao (+20,8%), kim ngạch 6,908 tỷ USD (+2,5%)"
+    ],
+    [
+     "11 tháng 2026",
+     "39 triệu bao (+5,6%), kim ngạch 13,462 tỷ USD (−5,7%)"
+    ],
+    [
+     "Arabica / canephora 11 tháng",
+     "28,653 triệu bao (−3,5%) / 6,513 triệu bao (+72,6%)"
+    ],
+    [
+     "Sang Mỹ",
+     "tháng 11: 807,3 nghìn bao (+142%); 11 tháng: 5,392 triệu bao (+6,84%)"
+    ]
+   ],
+   "y": "Lượng xuất tăng mạnh nhưng kim ngạch giảm, tức giá bán bình quân thấp hơn khi Brazil được mùa kỷ lục. Mỹ trở lại dẫn đầu nhập khẩu sau khi bỏ thuế, tháng 11 mua lượng Arabica lớn nhất kể từ tháng 12/2024. Canephora (Robusta/Conilon) tăng khoảng 73% trong năm, chiếm 16,7% tổng xuất khẩu.",
+   "ke_tiep": "Cecafé công bố khoảng ngày 10 hằng tháng (số liệu tháng 12 khoảng 10/1/2027)",
    "link": "https://www.cecafe.com.br/publicacoes/relatorio-de-exportacoes/",
-   "nguon": ["https://www.cecafe.com.br/publicacoes/noticias/brasil-exporta-recorde-cafe-outubro-20261111/"]
+   "nguon": [
+    "https://www.cecafe.com.br/publicacoes/noticias/brasil-exporta-4-4-milhoes-sacas-cafe-novembro-20261209/"
+   ]
   },
   {
-   "sp": "su", "nhom": "nl", "org": "ISO",
+   "sp": "su",
+   "nhom": "nl",
+   "org": "ISO",
    "ten": "Triển vọng thị trường đường quý (tháng 11/2026)",
-   "ngay": "2026-11", "xu_huong": "thieu",
-   "so": [["Cân đối 2025/26", "thiếu 0,2 triệu tấn (tháng 8: dư 1,1 triệu tấn)"], ["Cân đối 2026/27 (ước tính lần 2)", "thiếu 1,0 triệu tấn (tháng 8: thiếu 0,2 triệu tấn)"], ["Tiêu thụ 2025/26 / 2026/27", "179,2 / 179,9 triệu tấn (+0,4% mỗi năm)"], ["Giá ISA bình quân tháng 10", "19,6 US cent/lb (đến 10/11: 18,0 US cent/lb)"]],
+   "ngay": "2026-11",
+   "xu_huong": "thieu",
+   "so": [
+    [
+     "Cân đối 2025/26",
+     "thiếu 0,2 triệu tấn (tháng 8: dư 1,1 triệu tấn)"
+    ],
+    [
+     "Cân đối 2026/27 (ước tính lần 2)",
+     "thiếu 1,0 triệu tấn (tháng 8: thiếu 0,2 triệu tấn)"
+    ],
+    [
+     "Tiêu thụ 2025/26 / 2026/27",
+     "179,2 / 179,9 triệu tấn (+0,4% mỗi năm)"
+    ],
+    [
+     "Giá ISA bình quân tháng 10",
+     "19,6 US cent/lb (đến 10/11: 18,0 US cent/lb)"
+    ]
+   ],
    "y": "ISO chuyển niên vụ 2025/26 từ dư sang thiếu vì sản lượng đường Brazil quý 3 thấp hơn dự kiến, và nới rộng mức thiếu 2026/27 lên 1 triệu tấn. Vụ 2027 lớn của Brazil không bù được phần giảm ở Ấn Độ, EU và Thái Lan.",
    "ke_tiep": "Hằng quý: tháng 2, 5, 8, 11 (bản tiếp theo tháng 2/2027)",
    "link": "https://www.isosugar.org/publications/3/quarterly-market-outlook",
-   "nguon": ["https://www.isosugar.org/publication/471/quarterly-market-outlook---november-2026"]
+   "nguon": [
+    "https://www.isosugar.org/publication/471/quarterly-market-outlook---november-2026"
+   ]
   },
   {
-   "sp": "su", "nhom": "nl", "org": "USDA",
+   "sp": "su",
+   "nhom": "nl",
+   "org": "USDA",
    "ten": "Sugar: World Markets and Trade (tháng 11/2026)",
-   "ngay": "2026-11", "xu_huong": "thieu",
-   "so": [["Sản lượng thế giới 2026/27", "178,1 triệu tấn (khoảng −5%; 2025/26: 187,1 triệu tấn; tháng 5 dự báo 184,9)"], ["Tiêu thụ", "176,4 triệu tấn (gần như không đổi)"], ["Xuất khẩu", "61,5 triệu tấn (−5%)"], ["Tồn kho cuối vụ", "39,8 triệu tấn (−12%, thấp nhất từ 2011/12)"], ["Brazil / Ấn Độ / Thái Lan", "40,5 (−6%) / 29,5 / 9,5 triệu tấn (−18%)"]],
+   "ngay": "2026-11",
+   "xu_huong": "thieu",
+   "so": [
+    [
+     "Sản lượng thế giới 2026/27",
+     "178,1 triệu tấn (khoảng −5%; 2025/26: 187,1 triệu tấn; tháng 5 dự báo 184,9)"
+    ],
+    [
+     "Tiêu thụ",
+     "176,4 triệu tấn (gần như không đổi)"
+    ],
+    [
+     "Xuất khẩu",
+     "61,5 triệu tấn (−5%)"
+    ],
+    [
+     "Tồn kho cuối vụ",
+     "39,8 triệu tấn (−12%, thấp nhất từ 2011/12)"
+    ],
+    [
+     "Brazil / Ấn Độ / Thái Lan",
+     "40,5 (−6%) / 29,5 / 9,5 triệu tấn (−18%)"
+    ]
+   ],
    "y": "USDA hạ mạnh dự báo sản lượng 2026/27 so với tháng 5 do El Niño: mưa nhiều ở Trung Nam Brazil làm giảm lượng đường thu hồi, hạn hán ở Ấn Độ và Thái Lan. Tồn kho thế giới giảm về mức thấp nhất 15 năm, riêng Trung Quốc tồn kho tăng và nhập khẩu giảm.",
    "ke_tiep": "Hai lần/năm: tháng 5 và tháng 11 (bản tiếp theo tháng 5/2027)",
    "link": "https://apps.fas.usda.gov/psdonline/circulars/sugar.pdf",
-   "nguon": ["https://apps.fas.usda.gov/psdonline/circulars/sugar.pdf"]
+   "nguon": [
+    "https://apps.fas.usda.gov/psdonline/circulars/sugar.pdf"
+   ]
   },
   {
-   "sp": "su", "nhom": "nl", "org": "UNICA",
-   "ten": "Ép mía Trung Nam Brazil vụ 2026/27",
-   "ngay": "", "xu_huong": "trung",
-   "so": [["Tỷ lệ mía làm đường dự kiến vụ 2026/27 (USDA)", "48% đường, 52% ethanol"]],
-   "y": "Số liệu nửa tháng của UNICA chưa công khai đầy đủ trong mùa vụ này. Mục này được cập nhật khi có số mới.",
-   "ke_tiep": "UNICA công bố mỗi nửa tháng trong mùa ép (tháng 4 đến tháng 11)",
+   "sp": "su",
+   "nhom": "nl",
+   "org": "UNICA",
+   "ten": "Ép mía Trung Nam Brazil vụ 2026/27 (nửa đầu tháng 11, số liệu Bộ Nông nghiệp Brazil)",
+   "ngay": "2026-12-01",
+   "xu_huong": "trung",
+   "so": [
+    [
+     "Ép mía 1–15/11/2026",
+     "32,67 triệu tấn (+66,4%)"
+    ],
+    [
+     "Sản lượng đường 1–15/11/2026",
+     "2,05 triệu tấn (+112,5%)"
+    ],
+    [
+     "Lũy kế vụ 2026/27 đến 15/11",
+     "mía 574,67 triệu tấn (−0,2%); đường 34,93 triệu tấn (−10,7%); ethanol 29,73 tỷ lít (+3,7%)"
+    ],
+    [
+     "Tỷ lệ mía làm đường dự kiến vụ 2026/27 (USDA)",
+     "48% đường, 52% ethanol"
+    ]
+   ],
+   "y": "Số liệu nửa tháng do Bộ Nông nghiệp Brazil (MAPA) công bố, Reuters đưa tin; bản tin nửa tháng của UNICA chưa công khai. Ép mía tăng vọt sau nhiều kỳ mưa do El Niño làm chậm thu hoạch và nhà máy dành nhiều mía hơn cho đường, nhưng lũy kế sản lượng đường vẫn thấp hơn vụ trước 10,7%. Vụ ép dự kiến kéo dài sang tháng 12.",
+   "ke_tiep": "Số liệu nửa cuối tháng 11 khoảng giữa tháng 12/2026",
    "link": "https://unicadata.com.br/",
-   "nguon": ["https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Sugar+Annual_Brasilia_Brazil_BR2026-0020.pdf"]
+   "nguon": [
+    "https://www.novacana.com/noticias/producao-de-acucar-do-centro-sul-mais-que-dobra-na-1-quinzena-de-novembro-diz-mapa"
+   ]
   },
   {
-   "sp": "bo", "nhom": "nl", "org": "USDA",
+   "sp": "bo",
+   "nhom": "nl",
+   "org": "USDA",
    "ten": "WASDE và Cotton: World Markets and Trade (tháng 12/2026)",
-   "ngay": "2026-12", "xu_huong": "thieu",
-   "so": [["Sản lượng thế giới 2026/27", "115,9 triệu kiện (2025/26: 121,8 triệu kiện)"], ["Tiêu thụ 2026/27", "122,9 triệu kiện (2025/26: 121,5 triệu kiện)"], ["Tồn kho cuối vụ 2026/27", "67,7 triệu kiện (đầu vụ: 74,6 triệu kiện)"], ["Sản xuất lớn nhất", "Trung Quốc 34,0 / Ấn Độ 22,5 / Brazil 19,0 / Mỹ 12,6 triệu kiện"], ["Xuất khẩu / nhập khẩu lớn nhất", "Brazil 16,5, Mỹ 12,5 / Việt Nam 8,3, Bangladesh 7,2 triệu kiện"]],
+   "ngay": "2026-12",
+   "xu_huong": "thieu",
+   "so": [
+    [
+     "Sản lượng thế giới 2026/27",
+     "115,9 triệu kiện (2025/26: 121,8 triệu kiện)"
+    ],
+    [
+     "Tiêu thụ 2026/27",
+     "122,9 triệu kiện (2025/26: 121,5 triệu kiện)"
+    ],
+    [
+     "Tồn kho cuối vụ 2026/27",
+     "67,7 triệu kiện (đầu vụ: 74,6 triệu kiện)"
+    ],
+    [
+     "Sản xuất lớn nhất",
+     "Trung Quốc 34,0 / Ấn Độ 22,5 / Brazil 19,0 / Mỹ 12,6 triệu kiện"
+    ],
+    [
+     "Xuất khẩu / nhập khẩu lớn nhất",
+     "Brazil 16,5, Mỹ 12,5 / Việt Nam 8,3, Bangladesh 7,2 triệu kiện"
+    ]
+   ],
    "y": "USDA dự báo thế giới thiếu hụt bông niên vụ 2026/27: tiêu thụ vượt sản lượng khoảng 7 triệu kiện, tồn kho cuối vụ giảm gần 7 triệu kiện. Việt Nam là nước nhập khẩu bông lớn nhất thế giới. Đơn vị kiện 480 lb (khoảng 218 kg).",
    "ke_tiep": "Hằng tháng cùng WASDE, khoảng ngày 9 đến 12 (bản tiếp theo tháng 1/2027)",
    "link": "https://www.fas.usda.gov/data/cotton-world-markets-and-trade",
-   "nguon": ["https://apps.fas.usda.gov/psdonline/app/index.html#/app/downloads"]
+   "nguon": [
+    "https://apps.fas.usda.gov/psdonline/app/index.html#/app/downloads"
+   ]
   }
  ]
 }
