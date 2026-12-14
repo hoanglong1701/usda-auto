@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13949,
+  "SFI Thông tin FA": 13951,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1921
  },
@@ -1896,13 +1896,13 @@
   "0a23025bc643",
   "37e166ee2ae8",
   "144255c88d7e",
-  "4011005a59d8"
+  "4011005a59d8",
+  "25f1316ec362",
+  "a5ddab23f2d8",
+  "61e2b959dc5a"
  ],
- "luot": "2026-12-14 19:10",
+ "luot": "2026-12-14 19:15",
  "bai": [
-  "23:55 Vĩ mô 6393: Luật sư của Thống đốc Fed Lisa Cook cảnh báo phiên điều trần tại Nhà Trắng có thể mở đường cho truy tố hình sự",
-  "00:53 Nông sản 6395: Sản lượng ngô của nông dân Mỹ năm 2026 đạt mức cao thứ hai trong lịch sử",
-  "01:02 Năng lượng 6396: Theo Baker Hughes, số giàn khoan dầu đang hoạt động tại Mỹ trong tuần kết thúc ngày 11/12 tăng lên 472 giàn, từ mức 470 giàn của tuần trước",
   "01:02 Năng lượng 6397: Theo Baker Hughes, số giàn khoan khí tự nhiên tại Mỹ trong tuần kết thúc ngày 11/12 giảm xuống còn 126 giàn, từ mức 127 giàn của tuần trước",
   "01:24 Năng lượng 6399: Wright (Bộ trưởng Năng lượng Mỹ): Thủy lôi ở eo biển Hormuz không phải là vấn đề có thể bỏ qua",
   "01:27 Năng lượng 6400: Wright (Bộ trưởng Năng lượng Mỹ): Mỹ muốn có thêm tàu chở dầu đi qua eo biển Hormuz",
@@ -2099,6 +2099,9 @@
   "17:56 Năng lượng 6710: Ngoại trưởng Iran Araghchi thăm Niger nhằm đối phó với sự cô lập của Mỹ",
   "18:53 Năng lượng 6711: QatarEnergy đã thông báo với một số khách hàng châu Á và châu Âu rằng nguồn cung LNG sẽ cải thiện vào năm 2027, ba nguồn tin cho biết",
   "19:00 Kim loại 6712: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,49% lên 796,55 nhân dân tệ/gram vào đầu phiên giao dịch tối thứ Hai ngày 14/12, trong khi bạc T+D giảm…",
-  "19:07 Năng lượng 6713: Theo các nguồn tin, QatarEnergy đã thông báo với một số khách hàng châu Á và châu Âu rằng nguồn cung LNG sẽ tăng lên trong năm 2027"
+  "19:07 Năng lượng 6713: Theo các nguồn tin, QatarEnergy đã thông báo với một số khách hàng châu Á và châu Âu rằng nguồn cung LNG sẽ tăng lên trong năm 2027",
+  "19:12 Vĩ mô 6714: Cục Quản lý Ngoại hối Trung Quốc (SAFE) tiếp tục nới lỏng quy định đầu tư và tài trợ xuyên biên giới",
+  "19:13 Vĩ mô 6715: Thượng nghị sĩ Warren cho biết phiên điều trần nhắm vào Thống đốc Fed Cook là \"show trial\" bất hợp pháp",
+  "19:13 Vĩ mô 6716: SAFE Trung Quốc: giới hạn chuyển quỹ dự trữ đầu tư ra nước ngoài 200.000 USD/tháng"
  ]
 }
