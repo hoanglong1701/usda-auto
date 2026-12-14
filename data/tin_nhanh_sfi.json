@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13914,
+  "SFI Thông tin FA": 13917,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1918
  },
@@ -1870,13 +1870,13 @@
   "6d8be8272f11",
   "02fb761e9c93",
   "a5c270e83062",
-  "f494a1dcb25b"
+  "f494a1dcb25b",
+  "b91a89fe24c7",
+  "ddc3c725b3d5",
+  "ee30ab9c4563"
  ],
- "luot": "2026-12-14 16:10",
+ "luot": "2026-12-14 16:15",
  "bai": [
-  "22:06 Vĩ mô 6362: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 5 năm và 10 năm tiếp tục giảm, chạm mức thấp nhất trong phiên",
-  "22:07 Năng lượng 6363: Giá dầu WTI giảm 7% trong phiên xuống còn 75,66 USD/thùng",
-  "22:07 Vĩ mô 6364: Goolsbee (Fed): Nếu 6 tháng trước Fed biết lạm phát chưa bắt đầu giảm và sẽ dai dẳng, Fed đã hành động khác",
   "22:08 Vĩ mô 6365: Goolsbee (Fed): Lạm phát đã không hạ nhiệt trong hơn một năm",
   "22:09 Vĩ mô 6366: Goolsbee (Fed): Lạm phát không có dấu hiệu biến mất trong năm qua",
   "22:10 Vĩ mô 6367: Goolsbee (Fed): Nếu lạm phát xấu đi, lộ trình tăng lãi suất sẽ dốc hơn",
@@ -2073,6 +2073,9 @@
   "16:05 Nguyên liệu công nghiệp 6681: Các nhà máy đường ở Sindh đe dọa ngừng sản xuất trừ khi mức giá mía rupee/maund bị rút lại hoặc điều chỉnh",
   "16:05 Nguyên liệu công nghiệp 6682: Ấn Độ cho phép nhập khẩu đường thô không giới hạn, miễn thuế đến tháng 7/2027: tác động tới các nhà máy đường, giá cả và người tiêu dùng",
   "16:07 Kim loại 6683: Bank of Korea đã mua 350 kg vàng sản xuất trong nước, nâng tổng lượng vàng nắm giữ lên 104,75 tấn",
-  "16:08 Vĩ mô 6684: Văn phòng Công tác Tài chính và Kinh tế Trung ương Trung Quốc"
+  "16:08 Vĩ mô 6684: Văn phòng Công tác Tài chính và Kinh tế Trung ương Trung Quốc",
+  "16:11 Vĩ mô 6685: Trung Quốc vạch kế hoạch ổn định thị trường bất động sản",
+  "16:13 Vĩ mô 6686: Niềm tin doanh nghiệp Nhật Bản đạt mức cao nhất 35 năm, củng cố kỳ vọng BoJ tăng lãi suất",
+  "16:14 Vĩ mô 6687: Tăng trưởng tín dụng Trung Quốc chậm lại khi cơ cấu kinh tế chuyển dịch"
  ]
 }
