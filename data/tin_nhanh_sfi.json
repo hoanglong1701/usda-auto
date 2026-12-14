@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13955,
+  "SFI Thông tin FA": 13956,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1922
  },
@@ -1903,11 +1903,11 @@
   "d59b3924e77c",
   "348594d5ebd5",
   "a911f8214ef9",
-  "9c8a9d385e47"
+  "9c8a9d385e47",
+  "d48f640c372c"
  ],
- "luot": "2026-12-14 19:35",
+ "luot": "2026-12-14 19:40",
  "bai": [
-  "01:31 Kim loại 6402: Chốt phiên đêm hợp đồng tương lai",
   "01:34 Năng lượng 6403: Theo ICE, vị thế mua ròng đầu cơ đối với hợp đồng tương lai dầu diesel giảm 9.856 hợp đồng xuống còn 41.601 hợp đồng trong tuần kết thúc ngày 08/12",
   "01:35 Năng lượng 6404: Theo ICE, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế mua ròng đối với dầu Brent 35.252 hợp đồng xuống 140.012 hợp đồng",
   "01:39 Năng lượng 6405: Theo Fitch Ratings, giá dầu khí toàn cầu sẽ suy yếu nhưng vẫn hỗ trợ điều kiện tín dụng vững chắc",
@@ -2106,6 +2106,7 @@
   "19:19 Vĩ mô 6717: Hassett (Giám đốc Hội đồng Kinh tế Quốc gia Nhà Trắng): Hiện không có cuộc điều tra hình sự nào đối với Thống đốc Fed Cook",
   "19:28 Nông sản 6718: Bulgaria tăng xuất khẩu ngô trong bối cảnh logistics Biển Đen bị hạn chế",
   "19:28 Năng lượng 6719: Trung Quốc cắt giảm 80% xuất khẩu nhiên liệu hàng không bền vững sang châu Âu",
-  "19:28 Nông sản 6720: Argentina nâng dự báo sản lượng lúa mì lên 25,8 triệu tấn"
+  "19:28 Nông sản 6720: Argentina nâng dự báo sản lượng lúa mì lên 25,8 triệu tấn",
+  "19:38 Vĩ mô 6721: Amundi: Thị trường có thể lại đánh giá thấp lạm phát, ưu tiên trái phiếu liên kết lạm phát kỳ hạn dài"
  ]
 }
