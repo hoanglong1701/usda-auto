@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13939,
+  "SFI Thông tin FA": 13940,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1920
  },
@@ -1889,11 +1889,11 @@
   "770690b6f924",
   "df2cb9eff3c6",
   "60abdd8a750e",
-  "cb1428b12b1c"
+  "cb1428b12b1c",
+  "5deeb1350b61"
  ],
- "luot": "2026-12-14 17:50",
+ "luot": "2026-12-14 17:55",
  "bai": [
-  "22:53 Nông sản 6386: Giá lúa mì KC kỳ hạn tăng khi bên bán kiểm soát xu hướng chung của thị trường",
   "23:00 Vĩ mô 6387: Barkin (Fed): Doanh nghiệp đang chịu áp lực giá cả lan rộng và quyết tâm chuyển các chi phí này sang người tiêu dùng",
   "23:02 Vĩ mô 6388: Theo sơ bộ, GDP quý III của Nga tăng 1,0% so với cùng kỳ năm trước, phù hợp với kỳ vọng",
   "23:03 Năng lượng 6389: Dự luật nông nghiệp nhằm mở rộng tiếp cận xăng E15 đã được đệ trình tại Thượng viện",
@@ -2092,6 +2092,7 @@
   "17:25 Vĩ mô 6702: PBOC: Lãi suất cho vay vẫn ở mức thấp lịch sử trong tháng 11",
   "17:29 Kim loại 6703: Nguồn cung nhôm ngày càng thắt chặt, chi phí vay một tháng tăng lên 10%",
   "17:32 Kim loại 6704: Giá vàng giao ngay giảm xuống dưới 3.680 USD/ounce, giảm 1,33% trong phiên",
-  "17:46 Năng lượng 6706: Cơ quan Thương mại Hàng hải Anh (UKMTO) báo cáo một sự cố liên quan đến tàu chở dầu tại eo biển Hormuz ngày 13/12"
+  "17:46 Năng lượng 6706: Cơ quan Thương mại Hàng hải Anh (UKMTO) báo cáo một sự cố liên quan đến tàu chở dầu tại eo biển Hormuz ngày 13/12",
+  "17:51 Vĩ mô 6707: Thủ tướng Pháp vượt qua hai cuộc bỏ phiếu bất tín nhiệm, triển vọng thông qua ngân sách 2027 cải thiện"
  ]
 }
