@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13988,
+  "SFI Thông tin FA": 13990,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1926
+  "SFI Thông tin Nông sản": 1927
  },
  "hash": [
   "42fcba482763",
@@ -1931,11 +1931,11 @@
   "0a7d32c8812a",
   "0be324915069",
   "5d531eca5f36",
-  "0ac143cdfbd5"
+  "0ac143cdfbd5",
+  "f3ae89315e27"
  ],
- "luot": "2026-12-14 21:20",
+ "luot": "2026-12-14 21:25",
  "bai": [
-  "03:30 Năng lượng 6433: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ tăng vị thế bán ròng đối với các hợp đồng khí tự nhiên tại bốn thị trường NYMEX và ICE thêm 24.530 hợp…",
   "03:31 Kim loại 6434: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ kỳ hạn 2 năm trên CBOT 88.385 hợp…",
   "03:31 Kim loại 6435: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ Ultra trên CBOT 1.350 hợp đồng…",
   "03:33 Nông sản 6436: Lúa mì giảm khi tin về lệnh ngừng bắn gây áp lực lên hợp đồng tương lai",
@@ -2134,6 +2134,7 @@
   "20:55 Kim loại 6745: LME can thiệp lần thứ ba nhằm hạn chế tình trạng thắt chặt nguồn cung trên thị trường nhôm",
   "21:03 Nông sản 6746: Thủ tướng Romania cho biết: Nga là mối đe dọa lớn nhất ở khu vực Biển Đen",
   "21:14 Năng lượng 6747: Houthi cảnh báo sơ tán tại cảng Jeddah của Saudi Arabia",
-  "21:15 Năng lượng 6748: Petrobras cho biết hoạt động sản xuất tại mỏ Albacora đã được khôi phục"
+  "21:15 Năng lượng 6748: Petrobras cho biết hoạt động sản xuất tại mỏ Albacora đã được khôi phục",
+  "21:23 Nông sản 6749: Interfax: Nga cho biết đã tấn công hai tàu chở hàng trên Biển Đen"
  ]
 }
