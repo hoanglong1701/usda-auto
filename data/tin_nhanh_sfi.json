@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13863,
+  "SFI Thông tin FA": 13866,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1904
+  "SFI Thông tin Nông sản": 1906
  },
  "hash": [
   "42fcba482763",
@@ -1823,12 +1823,12 @@
   "9c13ddd7cc6c",
   "436c50a4b0eb",
   "c1c9428b6652",
-  "944d5787df2a"
+  "944d5787df2a",
+  "969877d9d221",
+  "e98cb6977e27"
  ],
- "luot": "2026-12-14 11:55",
+ "luot": "2026-12-14 12:00",
  "bai": [
-  "16:05 Năng lượng 6279: IEA hạ dự báo thặng dư dầu 2027, cảnh báo nguồn cung có thể thắt chặt hơn dự kiến",
-  "16:06 Năng lượng 6280: Theo báo cáo hàng tháng của IEA, nguồn cung dầu ngoài OPEC+ dự kiến tăng 740.000 thùng/ngày trong năm 2026 và 2,7 triệu thùng/ngày trong năm 2027",
   "16:06 Năng lượng 6281: Theo báo cáo hàng tháng của IEA, sản lượng OPEC+ dự kiến giảm 5,8 triệu thùng/ngày trong năm 2026 và tăng 3 triệu thùng/ngày trong năm 2027",
   "16:32 Vĩ mô 6290: Khảo sát của Ngân hàng Trung ương Anh cho thấy kỳ vọng lạm phát một năm tới ở mức 3,5%, tăng từ 3,2% của tháng 8",
   "16:49 Năng lượng 6293: Lực lượng Hải quân Vệ binh Cách mạng Iran cho biết hai tàu chở dầu đã va phải thủy lôi tại eo biển Hormuz, gây nổ và cháy",
@@ -2026,6 +2026,8 @@
   "10:04 Nông sản 6550: Giá đậu tương trái chiều khi xuất khẩu đậu tương hữu cơ không biến đổi gen của Trung Quốc tăng, ngày 14 tháng 12 năm 2026: 0,94 EUR/kg FOB",
   "10:05 Vĩ mô 6575: Hợp đồng methanol kỳ hạn giao dịch sôi động nhất chạm ngưỡng giảm 6% trong ngày, giảm 6,01% xuống 3.002 nhân dân tệ/tấn",
   "10:31 Kim loại 6576: Giá các hợp đồng tương lai trong nước Trung Quốc đa phần giảm vào phiên sáng",
-  "11:24 Vĩ mô 6604: Goldman Sachs dự báo Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất 25 điểm cơ bản vào tháng 12/2026, đẩy sớm dự báo trước đó về đợt tăng lãi suất vào tháng…"
+  "11:24 Vĩ mô 6604: Goldman Sachs dự báo Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất 25 điểm cơ bản vào tháng 12/2026, đẩy sớm dự báo trước đó về đợt tăng lãi suất vào tháng…",
+  "11:57 Nông sản 6613: Nga tấn công bốn tàu hàng Ukraine phục vụ mục đích quân sự ở Biển Đen",
+  "11:59 Nông sản 6614: Ấn Độ đề xuất kiểm tra chất lượng trước khi xuất khẩu gạo không phải basmati"
  ]
 }
