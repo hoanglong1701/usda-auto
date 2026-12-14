@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13930,
+  "SFI Thông tin FA": 13931,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1920
  },
@@ -1882,11 +1882,11 @@
   "2dbb66298e92",
   "30c739507ef4",
   "42f4b78118c7",
-  "f18bf1b1e0d2"
+  "f18bf1b1e0d2",
+  "f27e47895f8e"
  ],
- "luot": "2026-12-14 17:05",
+ "luot": "2026-12-14 17:10",
  "bai": [
-  "22:22 Vĩ mô 6374: Barkin (Fed): Vấn đề then chốt của quá trình chuyển đổi lực lượng lao động do AI là tốc độ chuyển đổi và mức độ lệch pha giữa việc làm và kỹ năng",
   "22:28 Vĩ mô 6375: Barkin (Fed): Khó thấy thị trường lao động suy yếu trong năm 2027",
   "22:31 Năng lượng 6376: Novak (Phó Thủ tướng Nga): Nga sẽ mở rộng năng lực xuất khẩu khí tự nhiên sang Trung Á",
   "22:51 Năng lượng 6382: Theo truyền thông nhà nước Serbia, Mỹ đã phê duyệt miễn trừ trừng phạt đối với NIS, công ty dầu khí Serbia do Nga kiểm soát",
@@ -2085,6 +2085,7 @@
   "16:51 Vĩ mô 6695: Theo Mizuho, boE có thể giữ nguyên lãi suất vào thứ Năm",
   "16:57 Nông sản 6696: Cơ quan Thống kê Quốc gia Anh (ONS) sẽ công bố dữ liệu lạm phát hàng tháng đã điều chỉnh theo mùa từ thứ Tư",
   "17:01 Kim loại 6697: Theo Norilsk Nickel (Nga), thặng dư niken toàn cầu dự kiến vượt 100.000 tấn trong năm 2026 và khoảng 100.000 tấn trong năm 2027",
-  "17:02 Kim loại 6698: Norilsk Nickel dự kiến thâm hụt palladium toàn cầu ở mức 100.000 ounce trong năm 2026 và 200.000 ounce trong năm 2027, chưa tính đầu tư và thay đổi tồn kho"
+  "17:02 Kim loại 6698: Norilsk Nickel dự kiến thâm hụt palladium toàn cầu ở mức 100.000 ounce trong năm 2026 và 200.000 ounce trong năm 2027, chưa tính đầu tư và thay đổi tồn kho",
+  "17:05 Kim loại 6699: Theo Bộ Thương mại Ấn Độ, nhập khẩu vàng của Ấn Độ trong tháng 11 đạt 9,68 tỷ USD"
  ]
 }
