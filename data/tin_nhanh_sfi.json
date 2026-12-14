@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13957,
+  "SFI Thông tin FA": 13958,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1922
+  "SFI Thông tin Nông sản": 1923
  },
  "hash": [
   "42fcba482763",
@@ -1905,11 +1905,11 @@
   "a911f8214ef9",
   "9c8a9d385e47",
   "d48f640c372c",
-  "8129d8ae587d"
+  "8129d8ae587d",
+  "15fc39618d82"
  ],
- "luot": "2026-12-14 19:45",
+ "luot": "2026-12-14 19:50",
  "bai": [
-  "01:35 Năng lượng 6404: Theo ICE, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế mua ròng đối với dầu Brent 35.252 hợp đồng xuống 140.012 hợp đồng",
   "01:39 Năng lượng 6405: Theo Fitch Ratings, giá dầu khí toàn cầu sẽ suy yếu nhưng vẫn hỗ trợ điều kiện tín dụng vững chắc",
   "02:13 Vĩ mô 6409: Waller (Fed): Tôi ủng hộ việc tăng lãi suất 25 điểm cơ bản mà không có phản đối, vì biểu đồ dot plot cho thấy tín hiệu diều hâu phù hợp",
   "02:15 Vĩ mô 6410: Cook (Fed): Từ chối bình luận về triển vọng chính sách tiền tệ",
@@ -2108,6 +2108,7 @@
   "19:28 Năng lượng 6719: Trung Quốc cắt giảm 80% xuất khẩu nhiên liệu hàng không bền vững sang châu Âu",
   "19:28 Nông sản 6720: Argentina nâng dự báo sản lượng lúa mì lên 25,8 triệu tấn",
   "19:38 Vĩ mô 6721: Amundi: Thị trường có thể lại đánh giá thấp lạm phát, ưu tiên trái phiếu liên kết lạm phát kỳ hạn dài",
-  "19:40 Năng lượng 6722: QatarEnergy cắt 1/3 nguồn cung LNG 2027 cho Petronet, nhà nhập khẩu lớn nhất Ấn Độ"
+  "19:40 Năng lượng 6722: QatarEnergy cắt 1/3 nguồn cung LNG 2027 cho Petronet, nhà nhập khẩu lớn nhất Ấn Độ",
+  "19:47 Nguyên liệu công nghiệp 6723: Giá hợp đồng tương lai đường thô tăng gần 3% khi áp lực giảm giá dịu bớt sau các đợt giảm gần đây"
  ]
 }
