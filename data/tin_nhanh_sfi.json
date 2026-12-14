@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13924,
+  "SFI Thông tin FA": 13925,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1920
  },
@@ -1876,11 +1876,11 @@
   "ee30ab9c4563",
   "a9032dd7276c",
   "57956eeec8a7",
-  "62b420c565bd"
+  "62b420c565bd",
+  "467023f53f69"
  ],
- "luot": "2026-12-14 16:40",
+ "luot": "2026-12-14 16:45",
  "bai": [
-  "22:12 Vĩ mô 6368: Goolsbee (Fed): Hiện chưa có bằng chứng rõ ràng cho thấy nền kinh tế đang quá nóng",
   "22:14 Vĩ mô 6369: Goolsbee (Fed): Đáng lo ngại khi lạm phát do cú sốc cung đang chuyển thành lạm phát do cú sốc cầu",
   "22:15 Vĩ mô 6370: Barkin (Fed): Chi tiêu tiêu dùng vẫn sôi động, người dân có việc làm và tiền lương đi ngang hoặc tăng nhẹ",
   "22:20 Vĩ mô 6371: Barkin (Fed): Thị trường lao động đang ở trạng thái \"kỳ lạ\", khi lực lượng lao động không tăng trưởng",
@@ -2079,6 +2079,7 @@
   "16:14 Vĩ mô 6687: Tăng trưởng tín dụng Trung Quốc chậm lại khi cơ cấu kinh tế chuyển dịch",
   "16:26 Nông sản 6688: Saudi Arabia mua 795.000 tấn lúa mì trong phiên đấu thầu thứ tám trong năm",
   "16:27 Vĩ mô 6689: CSRC Trung Quốc cam kết hỗ trợ tài chính cho các doanh nghiệp chất lượng cao trong lĩnh vực tiêu dùng mới, dịch vụ hiện đại và công nghiệp truyền thống, đồng…",
-  "16:35 Nông sản 6690: Giá lúa mì châu Âu giảm, 14/12/2026 0,25 EUR/kg FOB Paris"
+  "16:35 Nông sản 6690: Giá lúa mì châu Âu giảm, 14/12/2026 0,25 EUR/kg FOB Paris",
+  "16:41 Năng lượng 6691: CPCA: Doanh số xe bán tải Trung Quốc tháng 11 tăng 18,8% so với cùng kỳ lên 56.000 chiếc"
  ]
 }
