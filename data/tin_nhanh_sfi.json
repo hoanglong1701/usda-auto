@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13919,
+  "SFI Thông tin FA": 13921,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1918
+  "SFI Thông tin Nông sản": 1919
  },
  "hash": [
   "42fcba482763",
@@ -1873,12 +1873,12 @@
   "f494a1dcb25b",
   "b91a89fe24c7",
   "ddc3c725b3d5",
-  "ee30ab9c4563"
+  "ee30ab9c4563",
+  "a9032dd7276c",
+  "57956eeec8a7"
  ],
- "luot": "2026-12-14 16:25",
+ "luot": "2026-12-14 16:30",
  "bai": [
-  "22:08 Vĩ mô 6365: Goolsbee (Fed): Lạm phát đã không hạ nhiệt trong hơn một năm",
-  "22:09 Vĩ mô 6366: Goolsbee (Fed): Lạm phát không có dấu hiệu biến mất trong năm qua",
   "22:10 Vĩ mô 6367: Goolsbee (Fed): Nếu lạm phát xấu đi, lộ trình tăng lãi suất sẽ dốc hơn",
   "22:12 Vĩ mô 6368: Goolsbee (Fed): Hiện chưa có bằng chứng rõ ràng cho thấy nền kinh tế đang quá nóng",
   "22:14 Vĩ mô 6369: Goolsbee (Fed): Đáng lo ngại khi lạm phát do cú sốc cung đang chuyển thành lạm phát do cú sốc cầu",
@@ -2076,6 +2076,8 @@
   "16:08 Vĩ mô 6684: Văn phòng Công tác Tài chính và Kinh tế Trung ương Trung Quốc",
   "16:11 Vĩ mô 6685: Trung Quốc vạch kế hoạch ổn định thị trường bất động sản",
   "16:13 Vĩ mô 6686: Niềm tin doanh nghiệp Nhật Bản đạt mức cao nhất 35 năm, củng cố kỳ vọng BoJ tăng lãi suất",
-  "16:14 Vĩ mô 6687: Tăng trưởng tín dụng Trung Quốc chậm lại khi cơ cấu kinh tế chuyển dịch"
+  "16:14 Vĩ mô 6687: Tăng trưởng tín dụng Trung Quốc chậm lại khi cơ cấu kinh tế chuyển dịch",
+  "16:26 Nông sản 6688: Saudi Arabia mua 795.000 tấn lúa mì trong phiên đấu thầu thứ tám trong năm",
+  "16:27 Vĩ mô 6689: CSRC Trung Quốc cam kết hỗ trợ tài chính cho các doanh nghiệp chất lượng cao trong lĩnh vực tiêu dùng mới, dịch vụ hiện đại và công nghiệp truyền thống, đồng…"
  ]
 }
