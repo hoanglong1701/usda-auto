@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13958,
+  "SFI Thông tin FA": 13964,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1923
+  "SFI Thông tin Nông sản": 1924
  },
  "hash": [
   "42fcba482763",
@@ -1906,15 +1906,15 @@
   "9c8a9d385e47",
   "d48f640c372c",
   "8129d8ae587d",
-  "15fc39618d82"
+  "15fc39618d82",
+  "54ef7d8c6813",
+  "23787029bb32",
+  "d103555e8527",
+  "898248f65c40",
+  "b0d951b4cf3b"
  ],
- "luot": "2026-12-14 20:00",
+ "luot": "2026-12-14 20:05",
  "bai": [
-  "01:39 Năng lượng 6405: Theo Fitch Ratings, giá dầu khí toàn cầu sẽ suy yếu nhưng vẫn hỗ trợ điều kiện tín dụng vững chắc",
-  "02:13 Vĩ mô 6409: Waller (Fed): Tôi ủng hộ việc tăng lãi suất 25 điểm cơ bản mà không có phản đối, vì biểu đồ dot plot cho thấy tín hiệu diều hâu phù hợp",
-  "02:15 Vĩ mô 6410: Cook (Fed): Từ chối bình luận về triển vọng chính sách tiền tệ",
-  "02:16 Vĩ mô 6411: Waller (Fed): Việc bỏ qua các cú sốc cung riêng lẻ giả định rằng sẽ không có thêm cú sốc nào xảy ra, điều này có thể khiến kỳ vọng lạm phát gặp rủi ro",
-  "02:16 Vĩ mô 6412: Thống đốc Fed Christopher Waller cho biết có nhận được email từ Tổng thống Trump và đã xóa sau khi đọc",
   "02:19 Vĩ mô 6413: Cook (Fed): Sức chống chịu của hệ thống tài chính được hưởng lợi từ bảng cân đối vững mạnh của hộ gia đình và doanh nghiệp",
   "02:19 Vĩ mô 6414: Waller (Fed): Lạm phát lõi thay đổi rất ít và vẫn cao hơn mức Fed cần",
   "02:20 Vĩ mô 6415: Waller (Fed): Việc phát tín hiệu nghiêng về tăng lãi suất có thể mang lại tác động mà Fed cần, cho thấy truyền thông là hữu ích",
@@ -2109,6 +2109,11 @@
   "19:28 Nông sản 6720: Argentina nâng dự báo sản lượng lúa mì lên 25,8 triệu tấn",
   "19:38 Vĩ mô 6721: Amundi: Thị trường có thể lại đánh giá thấp lạm phát, ưu tiên trái phiếu liên kết lạm phát kỳ hạn dài",
   "19:40 Năng lượng 6722: QatarEnergy cắt 1/3 nguồn cung LNG 2027 cho Petronet, nhà nhập khẩu lớn nhất Ấn Độ",
-  "19:47 Nguyên liệu công nghiệp 6723: Giá hợp đồng tương lai đường thô tăng gần 3% khi áp lực giảm giá dịu bớt sau các đợt giảm gần đây"
+  "19:47 Nguyên liệu công nghiệp 6723: Giá hợp đồng tương lai đường thô tăng gần 3% khi áp lực giảm giá dịu bớt sau các đợt giảm gần đây",
+  "20:00 Vĩ mô 6724: Khi phiên đêm Trung Quốc mở cửa, phần lớn hợp đồng tương lai hàng hóa chính giảm giá",
+  "20:00 Năng lượng 6725: OPEC đã cắt giảm dự báo tăng trưởng nhu cầu dầu toàn cầu năm 2026 xuống 120.000 thùng/ngày từ mức 180.000 thùng/ngày, đồng thời giữ nguyên dự báo năm 2027 ở…",
+  "20:01 Năng lượng 6726: Báo cáo tháng của OPEC – sản lượng dầu thô từng nước: Saudi Arabia cho OPEC biết sản lượng dầu thô của nước này trong tháng 11 đạt 9,3 triệu thùng/ngày, giảm…",
+  "20:02 Năng lượng 6727: Theo báo cáo tháng của OPEC, sản lượng dầu thô của Nga trong tháng 11 giảm 218.000 thùng/ngày, xuống còn 8,488 triệu thùng/ngày",
+  "20:04 Năng lượng 6728: Theo báo cáo tháng của OPEC, Saudi Arabia cho biết sản lượng dầu thô của nước này trong tháng 11 đạt 9,3 triệu thùng/ngày, giảm 12% so với mức 10,563 triệu…"
  ]
 }
