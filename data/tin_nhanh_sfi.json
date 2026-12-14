@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13993,
+  "SFI Thông tin FA": 13997,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1928
+  "SFI Thông tin Nông sản": 1930
  },
  "hash": [
   "42fcba482763",
@@ -1933,14 +1933,14 @@
   "5d531eca5f36",
   "0ac143cdfbd5",
   "f3ae89315e27",
-  "74f2bcfe09f1"
+  "74f2bcfe09f1",
+  "afc096226810",
+  "18e7c67f4af9",
+  "63adb61ef0de",
+  "51a361f64786"
  ],
- "luot": "2026-12-14 21:50",
+ "luot": "2026-12-14 22:12",
  "bai": [
-  "03:31 Kim loại 6435: Theo CFTC, trong tuần kết thúc ngày 08/12, nhà đầu cơ giảm vị thế bán ròng đối với hợp đồng tương lai trái phiếu Kho bạc Mỹ Ultra trên CBOT 1.350 hợp đồng…",
-  "03:33 Nông sản 6436: Lúa mì giảm khi tin về lệnh ngừng bắn gây áp lực lên hợp đồng tương lai",
-  "03:44 Vĩ mô 6437: Fed sẽ tiếp tục mua tín phiếu kho bạc để quản lý dự trữ sau bốn tháng",
-  "04:06 Kim loại 6438: Giá vàng giao ngay chạm mức 3.720 USD/ounce, tăng 1,01% trong ngày",
   "04:09 Nông sản 6439: Giá lúa mì giảm khi nguồn cung toàn cầu có vẻ ổn định",
   "04:12 Vĩ mô 6440: Quan chức cấp cao Bộ Tài chính Mỹ cho biết Bộ Tài chính đã cung cấp cho Venezuela khoản tài trợ cầu nối 2,97 tỷ USD trong cùng ngày nhằm hỗ trợ nước này thanh…",
   "04:46 Vĩ mô 6441: Nghiên cứu của Fed: Nền kinh tế hạ nhiệt làm giảm tác động của giá năng lượng lên lạm phát lõi",
@@ -2136,6 +2136,10 @@
   "21:14 Năng lượng 6747: Houthi cảnh báo sơ tán tại cảng Jeddah của Saudi Arabia",
   "21:15 Năng lượng 6748: Petrobras cho biết hoạt động sản xuất tại mỏ Albacora đã được khôi phục",
   "21:23 Nông sản 6749: Interfax: Nga cho biết đã tấn công hai tàu chở hàng trên Biển Đen",
-  "21:42 Nông sản 6750: Nội các phê duyệt mức giá hỗ trợ tối thiểu (MSP) cao hơn cho 14 loại cây trồng vụ Kharif trong mùa vụ tiếp thị 2026-27"
+  "21:42 Nông sản 6750: Nội các phê duyệt mức giá hỗ trợ tối thiểu (MSP) cao hơn cho 14 loại cây trồng vụ Kharif trong mùa vụ tiếp thị 2026-27",
+  "21:54 Nguyên liệu công nghiệp 6751: Giá đường tăng gần 3%, mức tăng lớn nhất trong hai tháng, sau khi Ấn Độ nới lỏng quy định nhập khẩu",
+  "22:01 Vĩ mô 6752: Các hợp đồng tương lai chuẩn của Trung Quốc đóng cửa trái chiều lúc 11 giờ đêm",
+  "22:02 Vĩ mô 6753: Ngân hàng Trung ương châu Âu (ECB) đã bổ nhiệm Hernández de Cos làm chủ tịch tiếp theo, có hiệu lực từ ngày 8/2 năm sau",
+  "22:03 Vĩ mô 6754: Ngân hàng Trung ương Châu Âu đã bổ nhiệm Brunnermeier vào Hội đồng Điều hành, có hiệu lực từ ngày 1 tháng 6 năm 2027"
  ]
 }
