@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13858,
+  "SFI Thông tin FA": 13859,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1904
  },
@@ -1821,11 +1821,11 @@
   "b6f73af4e388",
   "a6d7f38bc49f",
   "9c13ddd7cc6c",
-  "436c50a4b0eb"
+  "436c50a4b0eb",
+  "c1c9428b6652"
  ],
- "luot": "2026-12-14 10:30",
+ "luot": "2026-12-14 10:35",
  "bai": [
-  "16:04 Năng lượng 6277: Theo IEA, nguồn cung dầu toàn cầu năm 2026 dự kiến giảm 5 triệu thùng/ngày, sâu hơn mức giảm 4,8 triệu thùng/ngày được dự báo trước đó",
   "16:04 Kim loại 6278: Giá vàng giao ngay vượt 3.720 USD/ounce, tăng hơn 1% trong phiên",
   "16:05 Năng lượng 6279: IEA hạ dự báo thặng dư dầu 2027, cảnh báo nguồn cung có thể thắt chặt hơn dự kiến",
   "16:06 Năng lượng 6280: Theo báo cáo hàng tháng của IEA, nguồn cung dầu ngoài OPEC+ dự kiến tăng 740.000 thùng/ngày trong năm 2026 và 2,7 triệu thùng/ngày trong năm 2027",
@@ -2024,6 +2024,7 @@
   "09:45 Vĩ mô 6547: Hợp đồng tương lai chip PET cấp chai của Trung Quốc (contract chính) chạm mức giảm tối đa, giảm 6,02% xuống 7.614 nhân dân tệ/tấn",
   "09:57 Kim loại 6549: Các nhà luyện đồng hàng đầu Trung Quốc kêu gọi cắt giảm sản lượng chung hơn 10%",
   "10:04 Nông sản 6550: Giá đậu tương trái chiều khi xuất khẩu đậu tương hữu cơ không biến đổi gen của Trung Quốc tăng, ngày 14 tháng 12 năm 2026: 0,94 EUR/kg FOB",
-  "10:05 Vĩ mô 6575: Hợp đồng methanol kỳ hạn giao dịch sôi động nhất chạm ngưỡng giảm 6% trong ngày, giảm 6,01% xuống 3.002 nhân dân tệ/tấn"
+  "10:05 Vĩ mô 6575: Hợp đồng methanol kỳ hạn giao dịch sôi động nhất chạm ngưỡng giảm 6% trong ngày, giảm 6,01% xuống 3.002 nhân dân tệ/tấn",
+  "10:31 Kim loại 6576: Giá các hợp đồng tương lai trong nước Trung Quốc đa phần giảm vào phiên sáng"
  ]
 }
