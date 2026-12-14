@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14050,
+  "SFI Thông tin FA": 14051,
   "SFI - Báo cáo hàng hóa": 437,
-  "SFI Thông tin Nông sản": 1935
+  "SFI Thông tin Nông sản": 1936
  },
  "hash": [
   "42fcba482763",
@@ -1973,11 +1973,11 @@
   "5caa9a6d1773",
   "83b9943b5e2c",
   "16ac5270eca8",
-  "faecc6b38a16"
+  "faecc6b38a16",
+  "c60c7b52f3f1"
  ],
- "luot": "2026-12-15 01:40",
+ "luot": "2026-12-15 01:45",
  "bai": [
-  "17:26 Nguyên liệu công nghiệp 6494: Giá cà phê trong nước giảm mạnh, xuống dưới 70.000 đồng/kg",
   "17:43 Nguyên liệu công nghiệp 6495: Giá đường tại Ấn Độ hạ nhiệt, ngày 13/12/2026 nhập khẩu miễn thuế",
   "18:43 Nông sản 6497: Giá lúa mì vùng Biển Đen vững, 13/12/2026",
   "19:37 Nguyên liệu công nghiệp 6498: Sản lượng dầu cọ Malaysia năm 2026 tăng 2,3%, tồn kho tăng 44,4%",
@@ -2176,6 +2176,7 @@
   "01:00 Nông sản 6793: XUẤT KHẨU BRAZIL – TUẦN 2 THÁNG 12/2026",
   "01:11 Nông sản 6794: Xuất khẩu đậu tương Mỹ tăng mạnh nhờ nhu cầu từ Trung Quốc và Mexico",
   "01:30 Kim loại 6795: Giá vàng T+D của Sở Giao dịch Vàng Thượng Hải giảm 1,14% xuống 789,2 nhân dân tệ/gram khi đóng cửa phiên tối thứ Hai ngày 14/12",
-  "01:35 Năng lượng 6796: Theo hai quan chức dầu khí, Iraq đã tạm ngừng xuất khẩu dầu thô sang Thổ Nhĩ Kỳ qua đường ống Kirkuk-Ceyhan sau một sự cố rò rỉ"
+  "01:35 Năng lượng 6796: Theo hai quan chức dầu khí, Iraq đã tạm ngừng xuất khẩu dầu thô sang Thổ Nhĩ Kỳ qua đường ống Kirkuk-Ceyhan sau một sự cố rò rỉ",
+  "01:41 Nguyên liệu công nghiệp 6797: Nhập khẩu bông của Ấn Độ tăng khi nhu cầu dệt may được củng cố"
  ]
 }
