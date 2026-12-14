@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13842,
+  "SFI Thông tin FA": 13843,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1901
+  "SFI Thông tin Nông sản": 1902
  },
  "hash": [
   "42fcba482763",
@@ -1810,11 +1810,11 @@
   "d189884d7b25",
   "441b4a819c9d",
   "88229eff03ed",
-  "f07dc6e98a1d"
+  "f07dc6e98a1d",
+  "99ea3579ab2f"
  ],
- "luot": "2026-12-14 08:30",
+ "luot": "2026-12-14 08:35",
  "bai": [
-  "16:01 Năng lượng 6266: IEA trong báo cáo hàng tháng cho biết nhu cầu dầu toàn cầu dự kiến giảm 2,7 triệu thùng/ngày trong năm 2026, sau đó tăng 2,18 triệu thùng/ngày trong năm 2027…",
   "16:01 Năng lượng 6267: Theo báo cáo hàng tháng của IEA, sản lượng dầu thô Nga trong tháng 11 giảm 760.000 thùng/ngày so với tháng 10, xuống 8,06 triệu thùng/ngày do các đợt tấn công…",
   "16:02 Năng lượng 6268: Theo IEA, nhu cầu dầu thô toàn cầu năm 2027 dự kiến tăng 2,18 triệu thùng/ngày, cao hơn 170.000 thùng/ngày so với dự báo trước đó",
   "16:02 Năng lượng 6269: Theo IEA, trong kịch bản cơ sở, nguồn cung dầu thô toàn cầu năm 2027 dự kiến vượt cầu 2,5 triệu thùng/ngày (dự báo trước: vượt 3,8 triệu thùng/ngày)",
@@ -2013,6 +2013,7 @@
   "08:00 Kim loại 6533: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 1,18% lên 802,01 nhân dân tệ/gram khi phiên sáng thứ Hai ngày 14/12 bắt đầu, trong khi giá bạc T+D giảm…",
   "08:02 Kim loại 6534: Hợp đồng lithium carbonate kỳ hạn gần nhất trên thị trường Trung Quốc tăng hơn 4% lên 84.600 nhân dân tệ/tấn",
   "08:17 Nông sản 6535: Chi phí đậu tương và PET tăng mạnh khiến CITIC Securities kỳ vọng các nhà sản xuất gia vị hàng đầu sẽ tăng giá vừa phải",
-  "08:21 Vĩ mô 6536: PBOC đã tiến hành các hợp đồng mua lại đảo ngược qua đêm trị giá 319 tỷ nhân dân tệ vào ngày hôm nay, với tổng giá trị chào mua và trao thầu là 319 tỷ nhân dân…"
+  "08:21 Vĩ mô 6536: PBOC đã tiến hành các hợp đồng mua lại đảo ngược qua đêm trị giá 319 tỷ nhân dân tệ vào ngày hôm nay, với tổng giá trị chào mua và trao thầu là 319 tỷ nhân dân…",
+  "08:34 Nông sản 6537: Giá lợn hơi ba máu (lai ba) bình quân 9,7 nhân dân tệ/kg vào đầu tháng 12/2026"
  ]
 }
