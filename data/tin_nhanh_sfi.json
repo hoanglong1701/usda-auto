@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13890,
+  "SFI Thông tin FA": 13892,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1914
  },
@@ -1848,12 +1848,12 @@
   "70a9132ae490",
   "abbdd1f91671",
   "1de7d4b037d9",
-  "c41320f44ef7"
+  "c41320f44ef7",
+  "5cbf80e53f07",
+  "9b905e47d4f3"
  ],
- "luot": "2026-12-14 14:30",
+ "luot": "2026-12-14 14:48",
  "bai": [
-  "19:24 Nông sản 6338: Lukashenko: Belarus có thể cho phép quá cảnh ngũ cốc của Ukraine nếu không gây hại cho lợi ích của Nga",
-  "19:58 Vĩ mô 6341: Chủ tịch Ngân hàng Trung ương châu Âu (ECB) Christine Lagarde sẽ trở thành chủ tịch Diễn đàn Kinh tế Thế giới (WEF) vào nửa cuối tháng 3/2027",
   "20:00 Vĩ mô 6342: Giá các hợp đồng tương lai trong nước Trung Quốc đa phần giảm khi bắt đầu phiên giao dịch đêm",
   "20:06 Năng lượng 6343: Hội nghị công tác phát triển và cải cách quốc gia: Trung Quốc kiềm chế sử dụng than và tiêu thụ dầu, mở rộng nguồn cung điện xanh và phối hợp giữa điện toán…",
   "20:10 Nguyên liệu công nghiệp 6344: Các hợp đồng năng lượng và hóa dầu Trung Quốc giảm mạnh trong phiên",
@@ -2051,6 +2051,8 @@
   "14:05 Nông sản 6639: Giá gạo Ấn Độ giảm nhẹ, FOB New Delhi ngày 14/12/2026 0,86 EUR/kg FOB",
   "14:06 Năng lượng 6640: TotalEnergies sẽ bán 65% cổ phần trong các mỏ dầu Yanga-Sendji",
   "14:13 Năng lượng 6642: Bình luận: Xuất khẩu dầu của vùng Vịnh đình trệ khi Iran mở rộng phạm vi tấn công tàu chở dầu",
-  "14:17 Nguyên liệu công nghiệp 6643: Giá dầu cọ biến động khi nhà giao dịch cân nhắc nguồn cung dư thừa và triển vọng nhu cầu"
+  "14:17 Nguyên liệu công nghiệp 6643: Giá dầu cọ biến động khi nhà giao dịch cân nhắc nguồn cung dư thừa và triển vọng nhu cầu",
+  "14:33 Vĩ mô 6660: Trung Quốc bác bỏ cáo buộc chỉ bán mà không mua, nhập khẩu tháng 11 tăng nhanh nhất từ tháng 5/2021",
+  "14:37 Vĩ mô 6661: Ballard (First Abu Dhabi Bank): Thanh khoản cuối năm suy giảm có thể hỗ trợ USD, gây sức ép lên tài sản rủi ro"
  ]
 }
