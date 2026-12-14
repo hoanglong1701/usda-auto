@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13945,
+  "SFI Thông tin FA": 13946,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1921
  },
@@ -1893,11 +1893,11 @@
   "5deeb1350b61",
   "4dec305f2541",
   "c45386bb97d6",
-  "0a23025bc643"
+  "0a23025bc643",
+  "37e166ee2ae8"
  ],
- "luot": "2026-12-14 18:50",
+ "luot": "2026-12-14 18:55",
  "bai": [
-  "23:05 Vĩ mô 6390: Barkin (Fed): Nền kinh tế nhìn chung chưa quá nóng, nhưng nhu cầu và tiêu dùng mạnh ở mọi lĩnh vực",
   "23:15 Vĩ mô 6391: Giới giao dịch phần lớn xóa bỏ các cược Fed sẽ tăng lãi suất trên hai lần trong năm 2027",
   "23:48 Nguyên liệu công nghiệp 6392: Giá dầu cọ thô (CPO) được kỳ vọng phục hồi đà tăng khi tồn kho dầu cọ giảm bớt, theo PIVB",
   "23:55 Vĩ mô 6393: Luật sư của Thống đốc Fed Lisa Cook cảnh báo phiên điều trần tại Nhà Trắng có thể mở đường cho truy tố hình sự",
@@ -2096,6 +2096,7 @@
   "17:51 Vĩ mô 6707: Thủ tướng Pháp vượt qua hai cuộc bỏ phiếu bất tín nhiệm, triển vọng thông qua ngân sách 2027 cải thiện",
   "17:55 Nông sản 6708: Hồng Kông tạm ngừng nhập khẩu gia cầm từ một số vùng của Đức, Mỹ và Ba Lan",
   "17:56 Kim loại 6709: China Life cam kết thực hiện các yêu cầu về vốn trung và dài hạn để thâm nhập thị trường",
-  "17:56 Năng lượng 6710: Ngoại trưởng Iran Araghchi thăm Niger nhằm đối phó với sự cô lập của Mỹ"
+  "17:56 Năng lượng 6710: Ngoại trưởng Iran Araghchi thăm Niger nhằm đối phó với sự cô lập của Mỹ",
+  "18:53 Năng lượng 6711: QatarEnergy đã thông báo với một số khách hàng châu Á và châu Âu rằng nguồn cung LNG sẽ cải thiện vào năm 2027, ba nguồn tin cho biết"
  ]
 }
