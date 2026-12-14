@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14045,
+  "SFI Thông tin FA": 14046,
   "SFI - Báo cáo hàng hóa": 437,
-  "SFI Thông tin Nông sản": 1934
+  "SFI Thông tin Nông sản": 1935
  },
  "hash": [
   "42fcba482763",
@@ -1970,11 +1970,11 @@
   "bbcdf994c8ca",
   "9de9cfd2b3bb",
   "a45902be4f33",
-  "5caa9a6d1773"
+  "5caa9a6d1773",
+  "83b9943b5e2c"
  ],
- "luot": "2026-12-15 01:10",
+ "luot": "2026-12-15 01:15",
  "bai": [
-  "09:55 Nông sản 6490: Giá gạo nhích giảm tại Ấn Độ và Việt Nam, ngày 13/12/2026 1,54 EUR/kg FOB",
   "12:41 Nguyên liệu công nghiệp 6491: Giá cà phê hôm nay 13/12 giá nội địa giảm mạnh, Robusta giảm hơn 4%",
   "15:45 Nông sản 6493: USDA dự báo Philippines vẫn là nước nhập khẩu gạo lớn nhất thế giới trong năm 2026 và 2027",
   "17:26 Nguyên liệu công nghiệp 6494: Giá cà phê trong nước giảm mạnh, xuống dưới 70.000 đồng/kg",
@@ -2173,6 +2173,7 @@
   "00:34 Năng lượng 6787: Theo Cơ quan Quản lý Hoạt động Thượng nguồn Dầu khí Nigeria, nước này hiện khai thác trung bình 1,7 triệu thùng dầu/ngày",
   "00:34 Năng lượng 6788: Theo người đứng đầu Cơ quan Quản lý Hoạt động Thượng nguồn Dầu khí Nigeria, từ đầu năm đến nay Nigeria đã cung cấp tổng cộng 169 triệu thùng dầu cho các nhà…",
   "00:56 Nguyên liệu công nghiệp 6792: Giá ca cao được hỗ trợ nhờ lượng giao hàng ca cao của Bờ Biển Ngà yếu",
-  "01:00 Nông sản 6793: XUẤT KHẨU BRAZIL – TUẦN 2 THÁNG 12/2026"
+  "01:00 Nông sản 6793: XUẤT KHẨU BRAZIL – TUẦN 2 THÁNG 12/2026",
+  "01:11 Nông sản 6794: Xuất khẩu đậu tương Mỹ tăng mạnh nhờ nhu cầu từ Trung Quốc và Mexico"
  ]
 }
