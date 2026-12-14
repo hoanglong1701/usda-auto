@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13910,
+  "SFI Thông tin FA": 13914,
   "SFI - Báo cáo hàng hóa": 431,
-  "SFI Thông tin Nông sản": 1916
+  "SFI Thông tin Nông sản": 1918
  },
  "hash": [
   "42fcba482763",
@@ -1866,14 +1866,14 @@
   "812bdafcb39f",
   "3eec0079910b",
   "4b17413b0736",
-  "31557c1272b7"
+  "31557c1272b7",
+  "6d8be8272f11",
+  "02fb761e9c93",
+  "a5c270e83062",
+  "f494a1dcb25b"
  ],
- "luot": "2026-12-14 16:05",
+ "luot": "2026-12-14 16:10",
  "bai": [
-  "21:49 Vĩ mô 6358: Goolsbee (Fed): Hoàn toàn có khả năng Fed đã chậm trễ trong việc hành động",
-  "21:51 Vĩ mô 6359: Goolsbee (Fed): Lạm phát dịch vụ cho thấy động lực đã chuyển từ các cú sốc cung sang cầu dư thừa",
-  "22:01 Vĩ mô 6360: Goolsbee (Fed): Lạm phát dịch vụ được thúc đẩy bởi nhu cầu quá nóng, uy tín của Fed là yếu tố then chốt",
-  "22:02 Vĩ mô 6361: Goolsbee (Fed): Đầu tư nhanh vào AI là một chuyện",
   "22:06 Vĩ mô 6362: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 5 năm và 10 năm tiếp tục giảm, chạm mức thấp nhất trong phiên",
   "22:07 Năng lượng 6363: Giá dầu WTI giảm 7% trong phiên xuống còn 75,66 USD/thùng",
   "22:07 Vĩ mô 6364: Goolsbee (Fed): Nếu 6 tháng trước Fed biết lạm phát chưa bắt đầu giảm và sẽ dai dẳng, Fed đã hành động khác",
@@ -2069,6 +2069,10 @@
   "16:02 Vĩ mô 6677: Cung tiền M1 của Trung Quốc tháng 11 tăng 4,2% so với cùng kỳ, thấp hơn dự báo và thấp hơn mức 4,4% của kỳ trước",
   "16:02 Vĩ mô 6678: Theo PBOC, các khoản cho vay bằng Nhân dân tệ tăng 11,64 nghìn tỷ Nhân dân tệ và tiền gửi tăng 23,03 nghìn tỷ Nhân dân tệ trong 11 tháng đầu năm",
   "16:03 Vĩ mô 6679: Theo PBOC, tổng nguồn tài trợ dư nợ cho nền kinh tế thực đạt 470,67 nghìn tỷ nhân dân tệ vào cuối tháng 11 năm 2026, tăng 7% so với cùng kỳ năm ngoái",
-  "16:04 Vĩ mô 6680: Để duy trì thanh khoản dồi dào trong hệ thống ngân hàng, PBOC sẽ tiến hành hoạt động repo ngược 14 ngày trị giá 400 tỷ nhân dân tệ vào ngày 15 tháng 12 năm…"
+  "16:04 Vĩ mô 6680: Để duy trì thanh khoản dồi dào trong hệ thống ngân hàng, PBOC sẽ tiến hành hoạt động repo ngược 14 ngày trị giá 400 tỷ nhân dân tệ vào ngày 15 tháng 12 năm…",
+  "16:05 Nguyên liệu công nghiệp 6681: Các nhà máy đường ở Sindh đe dọa ngừng sản xuất trừ khi mức giá mía rupee/maund bị rút lại hoặc điều chỉnh",
+  "16:05 Nguyên liệu công nghiệp 6682: Ấn Độ cho phép nhập khẩu đường thô không giới hạn, miễn thuế đến tháng 7/2027: tác động tới các nhà máy đường, giá cả và người tiêu dùng",
+  "16:07 Kim loại 6683: Bank of Korea đã mua 350 kg vàng sản xuất trong nước, nâng tổng lượng vàng nắm giữ lên 104,75 tấn",
+  "16:08 Vĩ mô 6684: Văn phòng Công tác Tài chính và Kinh tế Trung ương Trung Quốc"
  ]
 }
