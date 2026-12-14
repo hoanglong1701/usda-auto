@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13970,
+  "SFI Thông tin FA": 13971,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1926
  },
@@ -1917,11 +1917,11 @@
   "d6cad2e9374b",
   "c807df8b5d65",
   "d69752d67608",
-  "dfaf7479d359"
+  "dfaf7479d359",
+  "4a34a48896d7"
  ],
- "luot": "2026-12-14 20:15",
+ "luot": "2026-12-14 20:20",
  "bai": [
-  "02:32 Năng lượng 6419: Hợp đồng tương lai xăng tháng 1 NYMEX đóng cửa ở mức 2,3563 USD/gallon",
   "02:32 Năng lượng 6420: Hợp đồng tương lai dầu diesel tháng 1 NYMEX đóng cửa ở mức 3,2193 USD/gallon",
   "02:34 Năng lượng 6421: Theo Báo cáo, IRGC bác bỏ nỗ lực của Mỹ nhằm nối lại đàm phán với Iran bằng viện trợ nhân đạo",
   "02:39 Vĩ mô 6422: Cook (Fed): Fed tổ chức hội nghị ổn định tài chính vào 21/05/2027",
@@ -2120,6 +2120,7 @@
   "20:07 Năng lượng 6731: OPEC giữ nguyên dự báo tăng trưởng nguồn cung dầu ngoài OPEC+ năm 2027 ở mức 620.000 thùng/ngày, theo báo cáo tháng của tổ chức này",
   "20:09 Năng lượng 6732: CENIT, công ty con của Ecopetrol, cho biết đường ống dẫn dầu của họ tại Arauca, Colombia đã bị tấn công hai lần",
   "20:12 Nông sản 6733: Theo các báo cáo, diện tích gieo trồng đậu tương tại Brazil đạt 96% khi thời tiết khô hạn đe dọa tiềm năng sản lượng vụ mùa",
-  "20:13 Nguyên liệu công nghiệp 6734: Ukraine cho biết đã tấn công một trong những nhà máy cao su tổng hợp lớn nhất của Nga"
+  "20:13 Nguyên liệu công nghiệp 6734: Ukraine cho biết đã tấn công một trong những nhà máy cao su tổng hợp lớn nhất của Nga",
+  "20:18 Năng lượng 6735: Theo OPEC, sản lượng dầu thô của Nga tháng 11 giảm thêm 218.000 thùng/ngày, xuống 8,488 triệu thùng/ngày"
  ]
 }
