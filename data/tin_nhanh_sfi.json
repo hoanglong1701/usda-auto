@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13951,
+  "SFI Thông tin FA": 13952,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1921
  },
@@ -1899,11 +1899,11 @@
   "4011005a59d8",
   "25f1316ec362",
   "a5ddab23f2d8",
-  "61e2b959dc5a"
+  "61e2b959dc5a",
+  "d59b3924e77c"
  ],
- "luot": "2026-12-14 19:15",
+ "luot": "2026-12-14 19:20",
  "bai": [
-  "01:02 Năng lượng 6397: Theo Baker Hughes, số giàn khoan khí tự nhiên tại Mỹ trong tuần kết thúc ngày 11/12 giảm xuống còn 126 giàn, từ mức 127 giàn của tuần trước",
   "01:24 Năng lượng 6399: Wright (Bộ trưởng Năng lượng Mỹ): Thủy lôi ở eo biển Hormuz không phải là vấn đề có thể bỏ qua",
   "01:27 Năng lượng 6400: Wright (Bộ trưởng Năng lượng Mỹ): Mỹ muốn có thêm tàu chở dầu đi qua eo biển Hormuz",
   "01:31 Kim loại 6401: Giá vàng kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,87% lên 799,6 nhân dân tệ/gram khi đóng cửa phiên tối thứ Sáu ngày 11/12, trong khi bạc T+D giảm…",
@@ -2102,6 +2102,7 @@
   "19:07 Năng lượng 6713: Theo các nguồn tin, QatarEnergy đã thông báo với một số khách hàng châu Á và châu Âu rằng nguồn cung LNG sẽ tăng lên trong năm 2027",
   "19:12 Vĩ mô 6714: Cục Quản lý Ngoại hối Trung Quốc (SAFE) tiếp tục nới lỏng quy định đầu tư và tài trợ xuyên biên giới",
   "19:13 Vĩ mô 6715: Thượng nghị sĩ Warren cho biết phiên điều trần nhắm vào Thống đốc Fed Cook là \"show trial\" bất hợp pháp",
-  "19:13 Vĩ mô 6716: SAFE Trung Quốc: giới hạn chuyển quỹ dự trữ đầu tư ra nước ngoài 200.000 USD/tháng"
+  "19:13 Vĩ mô 6716: SAFE Trung Quốc: giới hạn chuyển quỹ dự trữ đầu tư ra nước ngoài 200.000 USD/tháng",
+  "19:19 Vĩ mô 6717: Hassett (Giám đốc Hội đồng Kinh tế Quốc gia Nhà Trắng): Hiện không có cuộc điều tra hình sự nào đối với Thống đốc Fed Cook"
  ]
 }
