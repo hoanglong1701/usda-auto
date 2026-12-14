@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 13895,
+  "SFI Thông tin FA": 13897,
   "SFI - Báo cáo hàng hóa": 431,
   "SFI Thông tin Nông sản": 1915
  },
@@ -1853,12 +1853,12 @@
   "9b905e47d4f3",
   "87e56da75d52",
   "6d60c67788a3",
-  "a64b819f7ecf"
+  "a64b819f7ecf",
+  "632f19f66985",
+  "535f14837954"
  ],
- "luot": "2026-12-14 15:05",
+ "luot": "2026-12-14 15:10",
  "bai": [
-  "20:43 Năng lượng 6345: Giá dầu giảm mạnh tác động đến các cổ phiếu ngành năng lượng và hàng không ở Mỹ",
-  "20:49 Năng lượng 6346: Quân đội Ukraine cho biết đã tấn công một nhà máy lọc dầu của Nga tại vùng Leningrad. Thông tin chưa được xác nhận độc lập",
   "20:57 Nông sản 6347: Ngày 10/12/2026, USDA xác nhận các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 130.000 tấn ngô đến điểm đến chưa xác định",
   "21:01 Nông sản 6348: Ngày 11/12/2026, USDA xác nhận các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 351.000 tấn grain sorghums đến Trung Quốc",
   "21:02 Vĩ mô 6349: Tâm lý thị trường Mỹ: Fed diều hâu hơn, CPI phù hợp dự báo khiến nhà đầu tư chuyển sang tâm lý tránh rủi ro",
@@ -2056,6 +2056,8 @@
   "14:37 Vĩ mô 6661: Ballard (First Abu Dhabi Bank): Thanh khoản cuối năm suy giảm có thể hỗ trợ USD, gây sức ép lên tài sản rủi ro",
   "14:53 Vĩ mô 6662: Katayama (Bộ trưởng Tài chính Nhật Bản): Phát hành trái phiếu hàng năm dự kiến được duy trì ở mức đủ để giữ niềm tin thị trường",
   "14:59 Nông sản 6663: Giá đậu tương FOB Mỹ giảm xuống 0,51 EUR/kg ngày 14/12/2026 do dầu thực vật và dầu thô yếu, trong khi nhu cầu từ Trung Quốc và rủi ro thời tiết El Niño ở Nam…",
-  "15:01 Vĩ mô 6664: Cặp GBP/USD giảm xuống 1,2887, mức thấp nhất trong 20 tháng"
+  "15:01 Vĩ mô 6664: Cặp GBP/USD giảm xuống 1,2887, mức thấp nhất trong 20 tháng",
+  "15:05 Vĩ mô 6665: Trung Quốc nhắm vào các rào cản đối với việc lưu thông tự do hàng hóa và yếu tố sản xuất",
+  "15:08 Vĩ mô 6666: Chuyển khâu thu thuế tiêu thụ đặc biệt xuống khâu sau đối với năm nhóm hàng, gồm ô tô chở khách, có làm tăng gánh nặng thuế không? Các quan chức trả lời"
  ]
 }
