@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14063,
+  "SFI Thông tin FA": 14064,
   "SFI - Báo cáo hàng hóa": 437,
-  "SFI Thông tin Nông sản": 1937
+  "SFI Thông tin Nông sản": 1938
  },
  "hash": [
   "42fcba482763",
@@ -1978,11 +1978,11 @@
   "dd4783735c38",
   "6f7f282bc20e",
   "0c5ed8609b60",
-  "c1fbebe3e6e6"
+  "c1fbebe3e6e6",
+  "efd8138ba284"
  ],
- "luot": "2026-12-15 03:20",
+ "luot": "2026-12-15 03:25",
  "bai": [
-  "21:12 Vĩ mô 6500: Greer (Đại diện Thương mại Mỹ): Việt Nam cũng sẽ cắt thuế quan về 0% đối với gần như toàn bộ sản phẩm nông nghiệp",
   "22:00 Nông sản 6502: Bộ Quốc phòng Nga cho biết đã tấn công một trung tâm hậu cần ở tỉnh Odesa và một nhà ga đường sắt ở tỉnh Dnipropetrovsk",
   "22:13 Năng lượng 6503: IRGC: hai tàu chở dầu nữa trúng mìn và bốc cháy, nâng tổng số lên năm tàu bốc cháy trong ngày tại eo biển Hormuz",
   "22:24 Năng lượng 6504: IRGC chế nhạo Bessent: hãy xem video vụ nổ tàu chở dầu trước khi tuyên bố chiến thắng",
@@ -2181,6 +2181,7 @@
   "01:59 Năng lượng 6800: IRGC của Iran tuyên bố 2 tàu chở dầu trúng thủy lôi đang được Mỹ hộ tống",
   "02:04 Năng lượng 6801: Bộ Dầu mỏ Iraq phủ nhận việc tạm ngừng dòng chảy dầu qua đường ống Iraq-Thổ Nhĩ Kỳ, cho biết hoạt động vẫn diễn ra bình thường",
   "02:42 Năng lượng 6803: CENTCOM: Theo Centcom, hơn 4.500 tàu thương mại đã đi qua eo biển Hormuz dưới sự bảo vệ của quân đội Mỹ trong những tháng gần đây",
-  "03:10 Nông sản 6804: Lúa mì Chicago lập thêm mức đáy hợp đồng mới"
+  "03:10 Nông sản 6804: Lúa mì Chicago lập thêm mức đáy hợp đồng mới",
+  "03:22 Nông sản 6805: Giá ngô tại Ukraine giảm nhẹ, 14 Dec 2026"
  ]
 }
