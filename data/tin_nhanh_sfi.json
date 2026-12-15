@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14218,
+  "SFI Thông tin FA": 14219,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1959
  },
@@ -2093,11 +2093,11 @@
   "45e7b7f626da",
   "4bc25eb40ff8",
   "7462556fcd16",
-  "c3db3ec4af52"
+  "c3db3ec4af52",
+  "f16fd05933b7"
  ],
- "luot": "2026-12-15 17:15",
+ "luot": "2026-12-15 17:20",
  "bai": [
-  "18:53 Năng lượng 6711: QatarEnergy đã thông báo với một số khách hàng châu Á và châu Âu rằng nguồn cung LNG sẽ cải thiện vào năm 2027, ba nguồn tin cho biết",
   "19:00 Kim loại 6712: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,49% lên 796,55 nhân dân tệ/gram vào đầu phiên giao dịch tối thứ Hai ngày 14/12, trong khi bạc T+D giảm…",
   "19:07 Năng lượng 6713: Theo các nguồn tin, QatarEnergy đã thông báo với một số khách hàng châu Á và châu Âu rằng nguồn cung LNG sẽ tăng lên trong năm 2027",
   "19:12 Vĩ mô 6714: Cục Quản lý Ngoại hối Trung Quốc (SAFE) tiếp tục nới lỏng quy định đầu tư và tài trợ xuyên biên giới",
@@ -2296,6 +2296,7 @@
   "17:06 Năng lượng 6991: Thượng Hải đặt mục tiêu 700 MW công suất tương tác xe – lưới điện vào cuối năm 2030",
   "17:14 Nông sản 6992: Ba Lan đối mặt thách thức thu hoạch và lưu kho ngô trong bối cảnh sản lượng ngũ cốc giảm",
   "17:14 Nông sản 6993: Trung Quốc thu hoạch sản lượng ngũ cốc kỷ lục trong năm 2026",
-  "17:14 Nông sản 6994: Giá khô hạt cải dầu tại Đức tăng 70% so với cùng kỳ, khô đậu tương tăng 46%"
+  "17:14 Nông sản 6994: Giá khô hạt cải dầu tại Đức tăng 70% so với cùng kỳ, khô đậu tương tăng 46%",
+  "17:19 Vĩ mô 6995: Theo Semafor, đảng Dân chủ có kế hoạch phản đối cuộc điều tra của Tổng thống Trump đối với Thống đốc Fed Cook"
  ]
 }
