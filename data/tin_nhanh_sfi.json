@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14223,
+  "SFI Thông tin FA": 14224,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1961
  },
@@ -2097,11 +2097,11 @@
   "f16fd05933b7",
   "98885cef83a7",
   "40d950f2204a",
-  "ca13fc2b77cf"
+  "ca13fc2b77cf",
+  "60e5499c5164"
  ],
- "luot": "2026-12-15 17:35",
+ "luot": "2026-12-15 17:40",
  "bai": [
-  "19:13 Vĩ mô 6715: Thượng nghị sĩ Warren cho biết phiên điều trần nhắm vào Thống đốc Fed Cook là \"show trial\" bất hợp pháp",
   "19:13 Vĩ mô 6716: SAFE Trung Quốc: giới hạn chuyển quỹ dự trữ đầu tư ra nước ngoài 200.000 USD/tháng",
   "19:19 Vĩ mô 6717: Hassett (Giám đốc Hội đồng Kinh tế Quốc gia Nhà Trắng): Hiện không có cuộc điều tra hình sự nào đối với Thống đốc Fed Cook",
   "19:28 Nông sản 6718: Bulgaria tăng xuất khẩu ngô trong bối cảnh logistics Biển Đen bị hạn chế",
@@ -2300,6 +2300,7 @@
   "17:19 Vĩ mô 6995: Theo Semafor, đảng Dân chủ có kế hoạch phản đối cuộc điều tra của Tổng thống Trump đối với Thống đốc Fed Cook",
   "17:23 Nông sản 6997: Coceral dự báo sản lượng lúa mì mềm của EU và Anh đạt 142,6 triệu tấn năm 2027, tăng so với mức 137,8 triệu tấn năm 2026",
   "17:26 Vĩ mô 6998: Ukraine nhận 700 triệu USD từ Ngân hàng Thế giới theo chương trình RISE",
-  "17:27 Nông sản 6999: Theo Coceral, sản lượng ngô của EU và Anh dự báo đạt 55,1 triệu tấn năm 2027, tăng từ mức 46,9 triệu tấn năm 2026"
+  "17:27 Nông sản 6999: Theo Coceral, sản lượng ngô của EU và Anh dự báo đạt 55,1 triệu tấn năm 2027, tăng từ mức 46,9 triệu tấn năm 2026",
+  "17:38 Năng lượng 7000: Theo Saudi Arabia, OPEC+ chỉ ấn định hạn ngạch sản lượng sau khi các vấn đề an ninh được giải quyết"
  ]
 }
