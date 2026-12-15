@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14276,
+  "SFI Thông tin FA": 14278,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1966
+  "SFI Thông tin Nông sản": 1967
  },
  "hash": [
   "42fcba482763",
@@ -2133,12 +2133,12 @@
   "a39eb805fe15",
   "05e6b331daac",
   "c62b720a2973",
-  "d52fd1e7aaf0"
+  "d52fd1e7aaf0",
+  "c03ee1a1eec2",
+  "636160654bbe"
  ],
- "luot": "2026-12-15 21:20",
+ "luot": "2026-12-15 21:25",
  "bai": [
-  "21:54 Nguyên liệu công nghiệp 6751: Giá đường tăng gần 3%, mức tăng lớn nhất trong hai tháng, sau khi Ấn Độ nới lỏng quy định nhập khẩu",
-  "22:01 Vĩ mô 6752: Các hợp đồng tương lai chuẩn của Trung Quốc đóng cửa trái chiều lúc 11 giờ đêm",
   "22:02 Vĩ mô 6753: Ngân hàng Trung ương châu Âu (ECB) đã bổ nhiệm Hernández de Cos làm chủ tịch tiếp theo, có hiệu lực từ ngày 8/2 năm sau",
   "22:03 Vĩ mô 6754: Ngân hàng Trung ương Châu Âu đã bổ nhiệm Brunnermeier vào Hội đồng Điều hành, có hiệu lực từ ngày 1 tháng 6 năm 2027",
   "22:16 Vĩ mô 6755: ECB ủng hộ Hernández de Cos kế nhiệm bà Lagarde làm Chủ tịch",
@@ -2336,6 +2336,8 @@
   "20:58 Năng lượng 7035: Nga nối lại xuất khẩu dầu thô sang Syria",
   "21:03 Kim loại 7036: Theo LME, trong tuần kết thúc ngày 11/12/2026, các quỹ đầu tư nắm giữ vị thế mua ròng 3.514 lot đối với đồng LME, tăng 2.439 lot so với tuần trước",
   "21:08 Năng lượng 7037: Nhập khẩu LNG châu Âu gần mức kỷ lục tuần",
-  "21:18 Năng lượng 7038: Giám đốc điều hành BP cho biết nhu cầu dầu tăng từ hóa dầu, phát điện và thị trường mới nổi sẽ bù đắp mức giảm do xe điện"
+  "21:18 Năng lượng 7038: Giám đốc điều hành BP cho biết nhu cầu dầu tăng từ hóa dầu, phát điện và thị trường mới nổi sẽ bù đắp mức giảm do xe điện",
+  "21:20 Năng lượng 7039: BP: Nhu cầu dầu và khí đốt sẽ tăng 5%-10% trong thập kỷ tới",
+  "21:22 Nông sản 7040: Nga tuyên bố tấn công tàu chở hàng tại cảng Odesa"
  ]
 }
