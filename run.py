@@ -43,6 +43,7 @@ import iandm_ca_phe
 import gia_ngay
 import lai_suat_fed
 import chi_so_kt
+import noindex_tin_ngan
 from names import unmapped
 
 JOBS = {
@@ -100,6 +101,8 @@ JOBS = {
     "lai_suat_fed_thu": lai_suat_fed.run_dry,
     "chi_so_kt": chi_so_kt.run,
     "chi_so_kt_thu": chi_so_kt.run_dry,
+    "noindex_tin_ngan": noindex_tin_ngan.run,
+    "noindex_tin_ngan_thu": noindex_tin_ngan.run_dry,
 }
 
 
