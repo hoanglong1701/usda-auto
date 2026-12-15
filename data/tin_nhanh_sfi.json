@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14248,
+  "SFI Thông tin FA": 14249,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1966
  },
@@ -2118,11 +2118,11 @@
   "31e027d00caa",
   "44b1faf30a32",
   "85b2fc209419",
-  "a6e2b78ac1ae"
+  "a6e2b78ac1ae",
+  "035bbd37e28d"
  ],
- "luot": "2026-12-15 20:05",
+ "luot": "2026-12-15 20:10",
  "bai": [
-  "20:20 Vĩ mô 6736: Musalem (Fed): Nền kinh tế đang mạnh và thị trường lao động vẫn cân bằng",
   "20:25 Vĩ mô 6737: Musalem (Fed): Cần một vài đợt tăng lãi suất để đưa lạm phát về mức 2%",
   "20:26 Vĩ mô 6738: Musalem (Fed): Cần thêm một vài đợt tăng lãi suất trong suốt mùa xuân để đưa lạm phát về mục tiêu 2% vào nửa đầu năm 2028",
   "20:27 Vĩ mô 6739: Musalem (Fed): Nền kinh tế đủ mạnh để hỗ trợ mức lãi suất cao hơn",
@@ -2321,6 +2321,7 @@
   "19:39 Năng lượng 7017: Khảo sát BofA tháng 12 cho thấy các nhà đầu tư kỳ vọng giá dầu Brent đến cuối năm 2027 chỉ thấp hơn một chút so với mức hiện tại",
   "19:57 Nông sản 7019: Conab hạ dự báo xuất khẩu đậu tương Brazil niên vụ 2026/27 xuống 114,9 triệu tấn do cạnh tranh từ Mỹ tăng",
   "20:00 Kim loại 7020: Giá các hợp đồng tương lai hàng hóa chủ lực tại Trung Quốc đan xen tăng giảm đầu phiên đêm",
-  "20:01 Năng lượng 7021: Hợp đồng than cốc (coking coal) kỳ hạn gần nhất tại Trung Quốc tăng 2% trong phiên, lên 1.368,50 nhân dân tệ/tấn"
+  "20:01 Năng lượng 7021: Hợp đồng than cốc (coking coal) kỳ hạn gần nhất tại Trung Quốc tăng 2% trong phiên, lên 1.368,50 nhân dân tệ/tấn",
+  "20:10 Kim loại 7022: Hợp đồng thiếc SHFE kỳ hạn đang hoạt động nhiều nhất tăng 2,0% trong phiên, lên 316.170 nhân dân tệ/tấn"
  ]
 }
