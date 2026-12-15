@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14140,
+  "SFI Thông tin FA": 14143,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1948
  },
@@ -2034,11 +2034,11 @@
   "5dde2801ff2b",
   "6a8f90cff221",
   "c1c7e06be4be",
-  "04768e7c1d25"
+  "04768e7c1d25",
+  "98d9f01a18d2"
  ],
- "luot": "2026-12-15 11:55",
+ "luot": "2026-12-15 12:26",
  "bai": [
-  "13:11 Nguyên liệu công nghiệp 6624: Indonesia dự kiến xuất khẩu dầu cọ năm 2027 giảm hơn 10%",
   "13:12 Kim loại 6625: Rio Tinto dự kiến sản lượng alumina năm 2027 đạt 6,8-7,2 triệu tấn, nhôm 3,3-3,5 triệu tấn và lithium 67.000-75.000 tấn",
   "13:17 Nông sản 6626: Giá lúa mì giảm ở Biển Đen và EU, ngày 14/12/2026",
   "13:17 Nông sản 6627: Giá lúa mì giảm với người mua Bangladesh, ngày 14/12/2026",
@@ -2237,6 +2237,7 @@
   "11:37 Vĩ mô 6918: Đồng yen tăng nhẹ khi rủi ro Nhật Bản can thiệp gia tăng",
   "11:38 Năng lượng 6919: Giá dầu Brent vượt 85 USD/thùng, tăng 0,63% trong phiên",
   "11:53 Nông sản 6921: Nga tấn công một tàu chở hàng ở Biển Đen mà theo Bộ Quốc phòng Nga được sử dụng cho mục đích quân sự của Ukraine, theo các hãng thông tấn Nga dẫn nguồn Bộ Quốc…",
-  "11:54 Năng lượng 6922: Bình luận: Dự trữ dầu thô của Trung Quốc tăng mạnh trong tháng 11 nhưng có thể sớm chững lại"
+  "11:54 Năng lượng 6922: Bình luận: Dự trữ dầu thô của Trung Quốc tăng mạnh trong tháng 11 nhưng có thể sớm chững lại",
+  "11:59 Kim loại 6924: Giá vàng giao ngay tăng hơn 1% trong phiên, lên 3.703,23 USD/ounce"
  ]
 }
