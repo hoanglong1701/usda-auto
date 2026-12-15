@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14357,
+  "SFI Thông tin FA": 14361,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1973
  },
@@ -2181,12 +2181,12 @@
   "c1b46c39106f",
   "12055257df94",
   "d50fefad9802",
-  "520c9accc73b"
+  "520c9accc73b",
+  "ca176ba15855",
+  "75041583a5ac"
  ],
- "luot": "2026-12-16 02:05",
+ "luot": "2026-12-16 02:27",
  "bai": [
-  "03:56 Năng lượng 6809: IRGC Iran: Hai tàu chở dầu trúng thủy lôi tại eo biển Hormuz, sáu tàu khác bốc cháy",
-  "04:01 Vĩ mô 6810: Bowman (Phó Chủ tịch Fed): Fed đang xây dựng đề xuất cập nhật ngưỡng quy định đối với ngân hàng",
   "04:01 Vĩ mô 6811: Bowman (Phó Chủ tịch Fed): Đề xuất bao gồm cơ chế tự động điều chỉnh ngưỡng này sau mỗi năm năm",
   "05:26 Kim loại 6812: Canada công bố khung khoáng sản quan trọng quốc phòng đầu tiên, liệt kê 18 khoáng sản",
   "05:31 Kim loại 6813: Kent (Phó Thống đốc RBA): Ngân hàng Dự trữ Úc đã bán khoảng 36 tấn vàng, chỉ thấp hơn một nửa lượng dự trữ",
@@ -2384,6 +2384,8 @@
   "01:51 Vĩ mô 7092: Williams (Fed): Chính sách tiền tệ có vai trò then chốt là hạn chế việc các cú sốc nguồn cung lan truyền vào lạm phát",
   "01:54 Năng lượng 7093: Tập Cận Bình (Chủ tịch Trung Quốc): Cục diện năng lượng quốc tế đang trải qua những thay đổi sâu sắc",
   "01:54 Vĩ mô 7094: Williams (Fed): Hiện đang đối mặt với một cú sốc cầu cổ điển từ làn sóng AI",
-  "01:56 Vĩ mô 7095: Williams (Fed): Hiện chưa phải lúc đưa ra định hướng dài hạn về lãi suất"
+  "01:56 Vĩ mô 7095: Williams (Fed): Hiện chưa phải lúc đưa ra định hướng dài hạn về lãi suất",
+  "02:08 Vĩ mô 7096: Williams (Fed): Các ngân hàng trung ương theo mục tiêu lạm phát đã có kinh nghiệm tốt hơn trong việc neo kỳ vọng lạm phát",
+  "02:23 Năng lượng 7097: Lula (Tổng thống Brazil): Tài nguyên năng lượng không được dùng như một công cụ ép buộc"
  ]
 }
