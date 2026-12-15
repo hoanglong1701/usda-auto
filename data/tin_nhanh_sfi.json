@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14183,
+  "SFI Thông tin FA": 14184,
   "SFI - Báo cáo hàng hóa": 437,
-  "SFI Thông tin Nông sản": 1956
+  "SFI Thông tin Nông sản": 1957
  },
  "hash": [
   "42fcba482763",
@@ -2067,11 +2067,11 @@
   "276e5937621f",
   "ed97470dbec5",
   "6b93e39dfd6a",
-  "b46b248fc078"
+  "b46b248fc078",
+  "f40abfee9b9d"
  ],
- "luot": "2026-12-15 15:25",
+ "luot": "2026-12-15 15:30",
  "bai": [
-  "16:05 Nguyên liệu công nghiệp 6682: Ấn Độ cho phép nhập khẩu đường thô không giới hạn, miễn thuế đến tháng 7/2027: tác động tới các nhà máy đường, giá cả và người tiêu dùng",
   "16:07 Kim loại 6683: Bank of Korea đã mua 350 kg vàng sản xuất trong nước, nâng tổng lượng vàng nắm giữ lên 104,75 tấn",
   "16:08 Vĩ mô 6684: Văn phòng Công tác Tài chính và Kinh tế Trung ương Trung Quốc",
   "16:11 Vĩ mô 6685: Trung Quốc vạch kế hoạch ổn định thị trường bất động sản",
@@ -2270,6 +2270,7 @@
   "14:49 Vĩ mô 6957: Lợi suất trái phiếu Chính phủ Đức kỳ hạn 10 năm dao động gần mức thấp nhất 4 tháng, do tâm lý rủi ro mong manh thúc đẩy nhu cầu trú ẩn an toàn và giá năng…",
   "14:56 Vĩ mô 6958: Chỉ số đô la Mỹ (DXY) tăng lên 106,08, cao nhất trong 21 tháng, nhờ kinh tế Mỹ mạnh và kỳ vọng Fed tiếp tục tăng lãi suất",
   "15:01 Năng lượng 6959: Dữ liệu vệ tinh cho thấy Qatar đã khởi động lại gần như toàn bộ các dây chuyền LNG không bị hư hại",
-  "15:10 Vĩ mô 6960: Ifo hạ dự báo tăng trưởng của Đức khi giá năng lượng thúc đẩy áp lực lạm phát"
+  "15:10 Vĩ mô 6960: Ifo hạ dự báo tăng trưởng của Đức khi giá năng lượng thúc đẩy áp lực lạm phát",
+  "15:28 Nguyên liệu công nghiệp 6961: Giá đường tăng nhẹ tại Brazil, 15/12/2026 0,512 EUR/kg FOB"
  ]
 }
