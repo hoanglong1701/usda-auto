@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14390,
+  "SFI Thông tin FA": 14398,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1978
+  "SFI Thông tin Nông sản": 1979
  },
  "hash": [
   "42fcba482763",
@@ -2196,16 +2196,16 @@
   "1e9fe13e173d",
   "8b07a157c51b",
   "4ede4f42d2f2",
-  "c516332308a2"
+  "c516332308a2",
+  "a7cb5a84661f",
+  "b2c6a0f7d4db",
+  "44cd974368ea",
+  "85da811e95f3",
+  "d0d8e419e281",
+  "badbb3fea7ef"
  ],
- "luot": "2026-12-16 04:00",
+ "luot": "2026-12-16 04:18",
  "bai": [
-  "08:30 Vĩ mô 6826: Theo Cục Thống kê Quốc gia Trung Quốc, giá nhà mới tháng 11/2026 tại các thành phố hạng nhất biến động trái chiều so với tháng trước nhưng tăng so với cùng kỳ…",
-  "08:48 Vĩ mô 6827: Xi Jinping tham dự tiệc chào mừng Hội nghị thượng đỉnh các nhà lãnh đạo G20",
-  "08:52 Năng lượng 6828: Qatar đã thông báo với một số khách hàng châu Âu và châu Á rằng sẽ tăng nguồn cung LNG trong năm 2027",
-  "09:00 Vĩ mô 6829: Giá trị tăng thêm của ngành công nghiệp do các doanh nghiệp trên quy mô chỉ định của Trung Quốc tăng 4,6% so với cùng kỳ trong tháng 11, thấp hơn dự báo 5% và…",
-  "09:00 Vĩ mô 6830: Đầu tư tài sản cố định đô thị của Trung Quốc từ tháng 1 đến tháng 11 giảm 8,9% so với cùng kỳ, thấp hơn dự báo giảm 8,3% và mức giảm 8,1% trước đó",
-  "09:00 Vĩ mô 6831: Doanh số bán lẻ tháng 11 ở Trung Quốc: Retail Sales (YoY): 0,5% | dự báo 0,7% | trước 0,4%",
   "09:00 Vĩ mô 6832: Theo Cục Thống kê Quốc gia Trung Quốc, nền kinh tế nước này duy trì ổn định trong tháng 11, với sự chuyển dịch rõ rệt sang tăng trưởng mới và chất lượng cao hơn",
   "09:01 Vĩ mô 6833: Lợi suất trái phiếu chính phủ Trung Quốc kỳ hạn 10 năm giảm xuống 1,4989%, mức thấp kỷ lục",
   "09:01 Vĩ mô 6834: Theo khảo sát, tỷ lệ thất nghiệp thành thị của Trung Quốc tháng 11 ở mức 5% tại 31 thành phố lớn",
@@ -2399,6 +2399,12 @@
   "03:36 Vĩ mô 7108: Chỉ số đô la Mỹ (DXY) giảm 0,19% xuống 105,721 khi đóng cửa phiên New York ngày 15/07",
   "03:44 Nông sản 7109: Coceral dự báo sản lượng ngũ cốc của Ukraine năm 2027 giảm 13,6%",
   "03:46 Nguyên liệu công nghiệp 7110: Giá cà phê Robusta bật tăng khỏi mức thấp nhất ba năm",
-  "03:46 Nông sản 7111: Sau phiên giao dịch, giá lúa mì phục hồi vào cuối phiên"
+  "03:46 Nông sản 7111: Sau phiên giao dịch, giá lúa mì phục hồi vào cuối phiên",
+  "04:01 Vĩ mô 7113: Nắm giữ trái phiếu Kho bạc Mỹ của Vương quốc Anh tháng 10 đạt 945 tỷ USD, so với 986 tỷ USD tháng 9",
+  "04:01 Vĩ mô 7114: Nắm giữ trái phiếu Kho bạc Mỹ của Nhật Bản tháng 10 đạt 1,094 nghìn tỷ USD, so với 1,063 nghìn tỷ USD tháng 9",
+  "04:02 Vĩ mô 7115: Nắm giữ trái phiếu Kho bạc Mỹ của Trung Quốc tháng 10 đạt 559 tỷ USD, so với 564 tỷ USD tháng 9",
+  "04:06 Vĩ mô 7116: Nắm giữ trái phiếu Kho bạc Mỹ của Anh và Trung Quốc giảm, Nhật Bản tăng trong tháng 10",
+  "04:10 Nông sản 7117: Đánh giá CBOT: Đậu tương giảm, chờ tin tức thương mại",
+  "04:16 Năng lượng 7118: Klingbeil (Bộ trưởng Tài chính Đức): Chiến tranh Iran phải chấm dứt và eo biển Hormuz phải được giữ mở"
  ]
 }
