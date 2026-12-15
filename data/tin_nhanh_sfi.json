@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14244,
+  "SFI Thông tin FA": 14247,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1965
+  "SFI Thông tin Nông sản": 1966
  },
  "hash": [
   "42fcba482763",
@@ -2115,12 +2115,12 @@
   "6f08c4dd1226",
   "643b96a38c52",
   "80dfd91f4133",
-  "31e027d00caa"
+  "31e027d00caa",
+  "44b1faf30a32",
+  "85b2fc209419"
  ],
- "luot": "2026-12-15 19:55",
+ "luot": "2026-12-15 20:00",
  "bai": [
-  "20:12 Nông sản 6733: Theo các báo cáo, diện tích gieo trồng đậu tương tại Brazil đạt 96% khi thời tiết khô hạn đe dọa tiềm năng sản lượng vụ mùa",
-  "20:13 Nguyên liệu công nghiệp 6734: Ukraine cho biết đã tấn công một trong những nhà máy cao su tổng hợp lớn nhất của Nga",
   "20:18 Năng lượng 6735: Theo OPEC, sản lượng dầu thô của Nga tháng 11 giảm thêm 218.000 thùng/ngày, xuống 8,488 triệu thùng/ngày",
   "20:20 Vĩ mô 6736: Musalem (Fed): Nền kinh tế đang mạnh và thị trường lao động vẫn cân bằng",
   "20:25 Vĩ mô 6737: Musalem (Fed): Cần một vài đợt tăng lãi suất để đưa lạm phát về mức 2%",
@@ -2318,6 +2318,8 @@
   "19:24 Năng lượng 7014: UKMTO: Tàu chở hàng rời bị vật thể không xác định bắn trúng cách Seeb (Oman) 17 hải lý",
   "19:27 Nông sản 7015: Nguồn cung thịt lợn châu Âu dư thừa tiếp tục gây áp lực lên ngành chăn nuôi lợn tại Anh",
   "19:33 Nguyên liệu công nghiệp 7016: Ấn Độ sẽ miễn thuế nhập khẩu bông Mỹ, gắn với nhượng bộ thuế quan đối với xuất khẩu hàng may mặc",
-  "19:39 Năng lượng 7017: Khảo sát BofA tháng 12 cho thấy các nhà đầu tư kỳ vọng giá dầu Brent đến cuối năm 2027 chỉ thấp hơn một chút so với mức hiện tại"
+  "19:39 Năng lượng 7017: Khảo sát BofA tháng 12 cho thấy các nhà đầu tư kỳ vọng giá dầu Brent đến cuối năm 2027 chỉ thấp hơn một chút so với mức hiện tại",
+  "19:57 Nông sản 7019: Conab hạ dự báo xuất khẩu đậu tương Brazil niên vụ 2026/27 xuống 114,9 triệu tấn do cạnh tranh từ Mỹ tăng",
+  "20:00 Kim loại 7020: Giá các hợp đồng tương lai hàng hóa chủ lực tại Trung Quốc đan xen tăng giảm đầu phiên đêm"
  ]
 }
