@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14099,
+  "SFI Thông tin FA": 14101,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1941
  },
@@ -1993,12 +1993,12 @@
   "161b501825af",
   "26141a81697f",
   "02ae650cd227",
-  "818daf5738f3"
+  "818daf5738f3",
+  "d7348b88bd34",
+  "a9fe1bdf7e86"
  ],
- "luot": "2026-12-15 08:00",
+ "luot": "2026-12-15 08:10",
  "bai": [
-  "06:51 Vĩ mô 6520: Theo BoJ Tankan, doanh nghiệp Nhật Bản dự báo lạm phát giá tiêu dùng tăng 2,5% hằng năm trong 3 năm tới, so với mức 2,6% trong khảo sát trước",
-  "06:51 Vĩ mô 6521: Theo BoJ Tankan, các doanh nghiệp sản xuất lớn Nhật Bản dự báo tỷ giá USD/JPY trung bình ở mức 155,75 yen trong năm tài chính 2026/27",
   "06:51 Vĩ mô 6522: Theo BoJ Tankan, chỉ số việc làm của tất cả các công ty tháng 12 ở mức -38",
   "06:51 Vĩ mô 6523: Theo BoJ Tankan, tất cả doanh nghiệp Nhật Bản dự báo tỷ giá EUR/JPY trung bình ở mức 178,38 yen trong năm tài chính 2026/27",
   "06:51 Vĩ mô 6524: Theo BoJ Tankan, các doanh nghiệp nhỏ Nhật Bản dự kiến chi tiêu vốn năm tài chính 2026/27 giảm 3,6% (khảo sát: giảm 1,8%)",
@@ -2196,6 +2196,8 @@
   "07:29 Năng lượng 6817: Iran tuyên bố phá hủy cơ sở tại căn cứ Mỹ ở Kuwait, quan chức Mỹ phủ nhận thiệt hại",
   "07:31 Nguyên liệu công nghiệp 6818: El Nino có khả năng tác động đến sản lượng dầu cọ, cà phê và ca cao",
   "07:42 Vĩ mô 6819: Xi (Chủ tịch Trung Quốc): Thúc đẩy hợp tác cùng có lợi giữa Trung Quốc và Anh dựa trên sự tôn trọng lẫn nhau phục vụ lợi ích chung của hai bên",
-  "07:42 Nông sản 6820: Phong tỏa Biển Đen gây thiệt hại cho xuất khẩu lúa mì Nga nhiều hơn so với Ukraine"
+  "07:42 Nông sản 6820: Phong tỏa Biển Đen gây thiệt hại cho xuất khẩu lúa mì Nga nhiều hơn so với Ukraine",
+  "08:02 Kim loại 6823: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 1,14% xuống 789,2 nhân dân tệ/gram trong phiên giao dịch sớm thứ Ba ngày 15/12",
+  "08:05 Vĩ mô 6824: Hợp đồng tương lai LPG2701 giảm 5,43% xuống 5.419 nhân dân tệ/tấn, khối lượng giao dịch đạt khoảng 8,13 tỷ nhân dân tệ"
  ]
 }
