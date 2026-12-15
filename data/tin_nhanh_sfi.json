@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14104,
+  "SFI Thông tin FA": 14105,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1941
  },
@@ -1998,11 +1998,11 @@
   "a9fe1bdf7e86",
   "f6934ddc2754",
   "93290cdd8266",
-  "059e3ff52dcd"
+  "059e3ff52dcd",
+  "2e3c1b87a830"
  ],
- "luot": "2026-12-15 08:50",
+ "luot": "2026-12-15 08:55",
  "bai": [
-  "06:51 Vĩ mô 6525: Theo Boj tankan, chỉ số công suất sản xuất của các nhà sản xuất lớn tháng 12 giảm xuống -4 từ -2 trong tháng 9",
   "06:51 Vĩ mô 6526: Theo BoJ Tankan, các doanh nghiệp sản xuất lớn Nhật Bản dự báo lợi nhuận định kỳ năm tài chính 2026/27 tăng 22%",
   "06:51 Vĩ mô 6527: Theo BoJ Tankan, tất cả doanh nghiệp Nhật Bản dự báo tỷ giá USD/JPY trung bình ở mức 155,36 yen trong năm tài chính 2026/27",
   "06:53 Vĩ mô 6528: Theo khảo sát Tankan của BoJ, chỉ số tin tưởng của các nhà sản xuất lớn Nhật Bản tăng lên mức cao nhất kể từ tháng 5/1991",
@@ -2201,6 +2201,7 @@
   "08:05 Vĩ mô 6824: Hợp đồng tương lai LPG2701 giảm 5,43% xuống 5.419 nhân dân tệ/tấn, khối lượng giao dịch đạt khoảng 8,13 tỷ nhân dân tệ",
   "08:21 Vĩ mô 6825: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 181,5 tỷ nhân dân tệ, với tổng giá trị chào mua và trao thầu là 181,5 tỷ nhân dân tệ",
   "08:30 Vĩ mô 6826: Theo Cục Thống kê Quốc gia Trung Quốc, giá nhà mới tháng 11/2026 tại các thành phố hạng nhất biến động trái chiều so với tháng trước nhưng tăng so với cùng kỳ…",
-  "08:48 Vĩ mô 6827: Xi Jinping tham dự tiệc chào mừng Hội nghị thượng đỉnh các nhà lãnh đạo G20"
+  "08:48 Vĩ mô 6827: Xi Jinping tham dự tiệc chào mừng Hội nghị thượng đỉnh các nhà lãnh đạo G20",
+  "08:52 Năng lượng 6828: Qatar đã thông báo với một số khách hàng châu Âu và châu Á rằng sẽ tăng nguồn cung LNG trong năm 2027"
  ]
 }
