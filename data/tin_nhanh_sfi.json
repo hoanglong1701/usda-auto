@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14155,
+  "SFI Thông tin FA": 14157,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1953
  },
@@ -2044,12 +2044,12 @@
   "8d764ba11581",
   "5131210f9592",
   "dff1be1065a8",
-  "b4b7cc7cc10d"
+  "b4b7cc7cc10d",
+  "7af7ea28e0f6",
+  "e975ffae66bf"
  ],
- "luot": "2026-12-15 13:50",
+ "luot": "2026-12-15 13:55",
  "bai": [
-  "14:05 Nông sản 6639: Giá gạo Ấn Độ giảm nhẹ, FOB New Delhi ngày 14/12/2026 0,86 EUR/kg FOB",
-  "14:06 Năng lượng 6640: TotalEnergies sẽ bán 65% cổ phần trong các mỏ dầu Yanga-Sendji",
   "14:13 Năng lượng 6642: Bình luận: Xuất khẩu dầu của vùng Vịnh đình trệ khi Iran mở rộng phạm vi tấn công tàu chở dầu",
   "14:17 Nguyên liệu công nghiệp 6643: Giá dầu cọ biến động khi nhà giao dịch cân nhắc nguồn cung dư thừa và triển vọng nhu cầu",
   "14:33 Vĩ mô 6660: Trung Quốc bác bỏ cáo buộc chỉ bán mà không mua, nhập khẩu tháng 11 tăng nhanh nhất từ tháng 5/2021",
@@ -2247,6 +2247,8 @@
   "13:38 Năng lượng 6931: Tàu LNG thứ hai của Qatar bị hư hại ở eo biển Hormuz trong tháng này",
   "13:48 Nguyên liệu công nghiệp 6932: Theo dữ liệu ngành, nhập khẩu dầu cọ của Ấn Độ tăng lên 965.528 tấn trong tháng 11 từ mức 874.740 tấn của tháng 10",
   "13:49 Nông sản 6933: Theo dữ liệu ngành, nhập khẩu dầu thực vật của Ấn Độ giảm xuống còn 1,53 triệu tấn trong tháng 11 từ mức 1,78 triệu tấn của tháng 10",
-  "13:50 Năng lượng 6934: Theo dữ liệu ngành, Ấn Độ nhập khẩu 114.855 tấn dầu hướng dương trong tháng 11, giảm so với 223.778 tấn của tháng 10"
+  "13:50 Năng lượng 6934: Theo dữ liệu ngành, Ấn Độ nhập khẩu 114.855 tấn dầu hướng dương trong tháng 11, giảm so với 223.778 tấn của tháng 10",
+  "13:51 Kim loại 6935: Ấn Độ đã đấu giá 27 lô vàng trong một thập kỷ nhưng chưa mỏ mới nào đi vào sản xuất",
+  "13:52 Vĩ mô 6936: Trung Quốc có nền tảng vững chắc để đạt các mục tiêu kinh tế cả năm, theo NBS"
  ]
 }
