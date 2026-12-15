@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14186,
+  "SFI Thông tin FA": 14188,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1957
  },
@@ -2070,12 +2070,12 @@
   "b46b248fc078",
   "f40abfee9b9d",
   "cef6e3c6dd29",
-  "d86afae2b5a7"
+  "d86afae2b5a7",
+  "80145af751d7",
+  "eb9a93a7df49"
  ],
- "luot": "2026-12-15 15:40",
+ "luot": "2026-12-15 15:45",
  "bai": [
-  "16:11 Vĩ mô 6685: Trung Quốc vạch kế hoạch ổn định thị trường bất động sản",
-  "16:13 Vĩ mô 6686: Niềm tin doanh nghiệp Nhật Bản đạt mức cao nhất 35 năm, củng cố kỳ vọng BoJ tăng lãi suất",
   "16:14 Vĩ mô 6687: Tăng trưởng tín dụng Trung Quốc chậm lại khi cơ cấu kinh tế chuyển dịch",
   "16:26 Nông sản 6688: Saudi Arabia mua 795.000 tấn lúa mì trong phiên đấu thầu thứ tám trong năm",
   "16:27 Vĩ mô 6689: CSRC Trung Quốc cam kết hỗ trợ tài chính cho các doanh nghiệp chất lượng cao trong lĩnh vực tiêu dùng mới, dịch vụ hiện đại và công nghiệp truyền thống, đồng…",
@@ -2273,6 +2273,8 @@
   "15:10 Vĩ mô 6960: Ifo hạ dự báo tăng trưởng của Đức khi giá năng lượng thúc đẩy áp lực lạm phát",
   "15:28 Nguyên liệu công nghiệp 6961: Giá đường tăng nhẹ tại Brazil, 15/12/2026 0,512 EUR/kg FOB",
   "15:32 Vĩ mô 6962: Theo SAFE, các ngân hàng đã thanh toán 1.934,2 tỷ nhân dân tệ (288,1 tỷ USD) và bán ra 1.577,1 tỷ nhân dân tệ (234,9 tỷ USD) ngoại hối trong tháng 11/2026",
-  "15:35 Kim loại 6963: Theo các nguồn tin, Ấn Độ đang xem xét đơn xin áp thuế nhập khẩu đối với đồng cathode và dây đồng từ các nhà sản xuất lớn"
+  "15:35 Kim loại 6963: Theo các nguồn tin, Ấn Độ đang xem xét đơn xin áp thuế nhập khẩu đối với đồng cathode và dây đồng từ các nhà sản xuất lớn",
+  "15:41 Năng lượng 6965: UKMTO ghi nhận sự cố tại eo biển Hormuz, cách Khasab (Oman) 11 hải lý về phía tây",
+  "15:42 Năng lượng 6966: Tàu LNG bị vật thể không xác định đánh trúng, gây cháy phòng máy"
  ]
 }
