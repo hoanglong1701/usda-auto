@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14331,
+  "SFI Thông tin FA": 14337,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1972
+  "SFI Thông tin Nông sản": 1973
  },
  "hash": [
   "42fcba482763",
@@ -2164,13 +2164,13 @@
   "f367a1e6d425",
   "719a7c59b7a5",
   "40cdd7bb7ecd",
-  "8f1bcc1771c4"
+  "8f1bcc1771c4",
+  "d2dd9cf03f3b",
+  "79f62c9f5c3d",
+  "1211003305ca"
  ],
- "luot": "2026-12-16 00:30",
+ "luot": "2026-12-16 01:01",
  "bai": [
-  "00:20 Năng lượng 6784: Quân đội Iran cho biết tàu chở dầu thứ sáu bốc cháy tại eo biển Hormuz",
-  "00:26 Nguyên liệu công nghiệp 6785: Giá cà phê chịu áp lực do lượng mưa ở Brazil tuần trước đầy đủ",
-  "00:34 Năng lượng 6787: Theo Cơ quan Quản lý Hoạt động Thượng nguồn Dầu khí Nigeria, nước này hiện khai thác trung bình 1,7 triệu thùng dầu/ngày",
   "00:34 Năng lượng 6788: Theo người đứng đầu Cơ quan Quản lý Hoạt động Thượng nguồn Dầu khí Nigeria, từ đầu năm đến nay Nigeria đã cung cấp tổng cộng 169 triệu thùng dầu cho các nhà…",
   "00:56 Nguyên liệu công nghiệp 6792: Giá ca cao được hỗ trợ nhờ lượng giao hàng ca cao của Bờ Biển Ngà yếu",
   "01:00 Nông sản 6793: XUẤT KHẨU BRAZIL – TUẦN 2 THÁNG 12/2026",
@@ -2367,6 +2367,9 @@
   "00:15 Năng lượng 7075: Rosatom cáo buộc Ukraine tấn công xe chở nhiên liệu hướng tới Nhà máy điện hạt nhân Zaporizhzhia",
   "00:15 Năng lượng 7076: Rosatom cho biết nhiên liệu trên xe được dùng cho các máy phát diesel, nhằm duy trì vận hành Nhà máy điện hạt nhân Zaporizhzhia nếu nguồn điện bên ngoài bị cắt",
   "00:27 Năng lượng 7077: Sisi (Tổng thống Ai Cập): Điều quan trọng là phải tìm ra các giải pháp thiết thực để đảm bảo dòng cung năng lượng tiếp tục được duy trì",
-  "00:29 Nông sản 7078: Giá ngô tại Biển Đen ổn định, 15/12/2026"
+  "00:29 Nông sản 7078: Giá ngô tại Biển Đen ổn định, 15/12/2026",
+  "00:32 Nguyên liệu công nghiệp 7079: Giá đường giảm khi Brazil đẩy mạnh sản xuất",
+  "00:59 Vĩ mô 7080: Thủ tướng Italy Meloni: Italy phải hợp tác với Mỹ để tránh nguy cơ bị áp thêm thuế quan",
+  "01:00 Kim loại 7081: Giá vàng giao ngay vượt mốc 3.720 USD/ounce, tăng 1,46% trong phiên"
  ]
 }
