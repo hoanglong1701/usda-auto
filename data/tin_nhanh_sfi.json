@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14349,
+  "SFI Thông tin FA": 14352,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1973
  },
@@ -2176,11 +2176,11 @@
   "ff64d8fda151",
   "74298ab9bd33",
   "89b7c5c19442",
-  "ee3aef57ea6a"
+  "ee3aef57ea6a",
+  "954fd29000be"
  ],
- "luot": "2026-12-16 01:45",
+ "luot": "2026-12-16 01:50",
  "bai": [
-  "02:42 Năng lượng 6803: CENTCOM: Theo Centcom, hơn 4.500 tàu thương mại đã đi qua eo biển Hormuz dưới sự bảo vệ của quân đội Mỹ trong những tháng gần đây",
   "03:10 Nông sản 6804: Lúa mì Chicago lập thêm mức đáy hợp đồng mới",
   "03:22 Nông sản 6805: Giá ngô tại Ukraine giảm nhẹ, 14 Dec 2026",
   "03:39 Vĩ mô 6806: Trump: Các công ty Việt Nam sẽ mua hơn 2,6 tỷ USD nông sản Mỹ theo thỏa thuận thương mại với Việt Nam",
@@ -2379,6 +2379,7 @@
   "01:22 Vĩ mô 7087: Timiraos: Williams đưa ra lý giải rõ ràng nhất từ trước đến nay về việc Fed chuyển hướng diều hâu trong những tháng gần đây",
   "01:27 Vĩ mô 7088: Greer (USTR): Trung Quốc đang có nhu cầu đối với các mặt hàng như lúa miến",
   "01:31 Kim loại 7089: Giá vàng T+D tại Sàn Vàng Thượng Hải tăng 0,9% lên 801,59 CNY/gram khi đóng cửa phiên tối thứ Ba ngày 15/12. Bạc T+D tăng 2,51% lên 10.280 CNY/kg",
-  "01:35 Vĩ mô 7090: Williams (Fed): Kỳ vọng làn sóng đầu tư AI sẽ tiếp tục và là động lực lớn cho tăng trưởng"
+  "01:35 Vĩ mô 7090: Williams (Fed): Kỳ vọng làn sóng đầu tư AI sẽ tiếp tục và là động lực lớn cho tăng trưởng",
+  "01:49 Vĩ mô 7091: Williams (Fed): Các cú sốc nguồn cung đang mất nhiều thời gian hơn dự kiến để lan truyền qua hệ thống"
  ]
 }
