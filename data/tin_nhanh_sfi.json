@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14329,
+  "SFI Thông tin FA": 14331,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1971
+  "SFI Thông tin Nông sản": 1972
  },
  "hash": [
   "42fcba482763",
@@ -2162,12 +2162,12 @@
   "60054fe1db02",
   "3331f7dbd36f",
   "f367a1e6d425",
-  "719a7c59b7a5"
+  "719a7c59b7a5",
+  "40cdd7bb7ecd",
+  "8f1bcc1771c4"
  ],
- "luot": "2026-12-16 00:25",
+ "luot": "2026-12-16 00:30",
  "bai": [
-  "00:11 Kim loại 6782: Giá vàng giao ngay giảm xuống dưới 3.660 USD/ounce, giảm 1,87% trong phiên",
-  "00:19 Năng lượng 6783: Theo Tasnim, quân đội Iran cho biết một tàu chở dầu thứ sáu bốc cháy tại eo biển Hormuz",
   "00:20 Năng lượng 6784: Quân đội Iran cho biết tàu chở dầu thứ sáu bốc cháy tại eo biển Hormuz",
   "00:26 Nguyên liệu công nghiệp 6785: Giá cà phê chịu áp lực do lượng mưa ở Brazil tuần trước đầy đủ",
   "00:34 Năng lượng 6787: Theo Cơ quan Quản lý Hoạt động Thượng nguồn Dầu khí Nigeria, nước này hiện khai thác trung bình 1,7 triệu thùng dầu/ngày",
@@ -2365,6 +2365,8 @@
   "00:14 Năng lượng 7073: Houthi cho biết đã tấn công công ty hóa dầu ở Tỉnh Đông Saudi Arabia",
   "00:15 Năng lượng 7074: Tổng thống Thổ Nhĩ Kỳ Erdogan: Thổ Nhĩ Kỳ dựa vào nguồn tài nguyên năng lượng từ các đối tác trong khu vực",
   "00:15 Năng lượng 7075: Rosatom cáo buộc Ukraine tấn công xe chở nhiên liệu hướng tới Nhà máy điện hạt nhân Zaporizhzhia",
-  "00:15 Năng lượng 7076: Rosatom cho biết nhiên liệu trên xe được dùng cho các máy phát diesel, nhằm duy trì vận hành Nhà máy điện hạt nhân Zaporizhzhia nếu nguồn điện bên ngoài bị cắt"
+  "00:15 Năng lượng 7076: Rosatom cho biết nhiên liệu trên xe được dùng cho các máy phát diesel, nhằm duy trì vận hành Nhà máy điện hạt nhân Zaporizhzhia nếu nguồn điện bên ngoài bị cắt",
+  "00:27 Năng lượng 7077: Sisi (Tổng thống Ai Cập): Điều quan trọng là phải tìm ra các giải pháp thiết thực để đảm bảo dòng cung năng lượng tiếp tục được duy trì",
+  "00:29 Nông sản 7078: Giá ngô tại Biển Đen ổn định, 15/12/2026"
  ]
 }
