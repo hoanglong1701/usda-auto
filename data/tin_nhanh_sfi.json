@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14200,
+  "SFI Thông tin FA": 14202,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1958
  },
@@ -2080,12 +2080,12 @@
   "181be0c9bb6a",
   "f67caf262efa",
   "5285747e2281",
-  "2b2728ca1ccf"
+  "2b2728ca1ccf",
+  "1092b706f61e",
+  "f47fe1bb0156"
  ],
- "luot": "2026-12-15 16:25",
+ "luot": "2026-12-15 16:30",
  "bai": [
-  "17:01 Kim loại 6697: Theo Norilsk Nickel (Nga), thặng dư niken toàn cầu dự kiến vượt 100.000 tấn trong năm 2026 và khoảng 100.000 tấn trong năm 2027",
-  "17:02 Kim loại 6698: Norilsk Nickel dự kiến thâm hụt palladium toàn cầu ở mức 100.000 ounce trong năm 2026 và 200.000 ounce trong năm 2027, chưa tính đầu tư và thay đổi tồn kho",
   "17:05 Kim loại 6699: Theo Bộ Thương mại Ấn Độ, nhập khẩu vàng của Ấn Độ trong tháng 11 đạt 9,68 tỷ USD",
   "17:13 Năng lượng 6700: Trung Quốc được cho là sẽ mở rộng mạnh sản xuất hóa chất từ than đá, dù sản lượng hiện tại đang chậm lại, theo báo cáo",
   "17:25 Năng lượng 6701: Iran cho biết tàu chở dầu thứ tư trúng mìn và bốc cháy ở phía đông eo biển Hormuz",
@@ -2283,6 +2283,8 @@
   "15:54 Kim loại 6977: Theo khảo sát của BofA, tỷ lệ người tham gia cho rằng vàng đang bị định giá thấp đạt mức kỷ lục, với 33% ròng",
   "15:57 Vĩ mô 6978: Các tổ chức nước ngoài nắm giữ 3,28 nghìn tỷ nhân dân tệ trái phiếu liên ngân hàng Trung Quốc cuối tháng 11",
   "16:01 Năng lượng 6979: Hải quân IRGC Iran cảnh báo chủ tàu và công ty vận tải không nên tin vào cam kết an ninh của quân đội Mỹ",
-  "16:02 Kim loại 6980: Theo LME, tồn kho nhôm tăng 6.600 tấn, đồng tăng 3.925 tấn; kẽm giảm 900 tấn, thiếc giảm 105 tấn, chì giảm 775 tấn và niken giảm 4.848 tấn"
+  "16:02 Kim loại 6980: Theo LME, tồn kho nhôm tăng 6.600 tấn, đồng tăng 3.925 tấn; kẽm giảm 900 tấn, thiếc giảm 105 tấn, chì giảm 775 tấn và niken giảm 4.848 tấn",
+  "16:26 Vĩ mô 6981: Smith (ING): Thị trường lao động Anh khó làm dấy lên lo ngại lạm phát, đợt tăng lãi suất BoE tuần này có thể là đợt cuối",
+  "16:27 Năng lượng 6982: Theo các nguồn tin, lượng xuất khẩu dầu qua Đường ống Caspian (CPC) giảm 26% so với tháng 10, xuống còn 4,74 triệu tấn trong tháng 11 do thời tiết bão tố"
  ]
 }
