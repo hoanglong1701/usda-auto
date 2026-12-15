@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14430,
+  "SFI Thông tin FA": 14432,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1979
  },
@@ -2215,12 +2215,12 @@
   "a19f9bbddc0d",
   "4393b14be586",
   "c654c5f288d1",
-  "606eda1faeec"
+  "606eda1faeec",
+  "24e7ed3f6eea",
+  "74d2e3beb7ea"
  ],
- "luot": "2026-12-16 06:40",
+ "luot": "2026-12-16 06:45",
  "bai": [
-  "09:18 Vĩ mô 6845: Bộ Thương mại Trung Quốc và Unctad công bố hai báo cáo về hợp tác thương mại và đầu tư G20",
-  "09:30 Vĩ mô 6846: UBS dự báo BOJ có thể linh hoạt điều chỉnh lãi suất, kỳ vọng tăng lên 1,5% trong tháng này",
   "09:40 Vĩ mô 6847: Bộ trưởng Thương mại Ấn Độ cho biết: Bộ trưởng: Thỏa thuận có các biện pháp bảo vệ để xử lý mọi mức thuế quan trong tương lai và duy trì lợi thế cạnh tranh",
   "09:50 Vĩ mô 6848: Bộ trưởng Thương mại Ấn Độ cho biết: Cam kết mua 500 tỷ USD hàng hóa từ Mỹ sẽ bao gồm quan điểm khu vực tư nhân, nhưng ông tin mục tiêu này sẽ đạt được",
   "09:51 Vĩ mô 6849: Ấn Độ có thể mua máy bay và thiết bị trung tâm dữ liệu từ Mỹ, với tổng giá trị mua hàng có thể vượt 500 tỷ USD trong dài hạn, theo Bộ trưởng Thương mại Ấn Độ",
@@ -2418,6 +2418,8 @@
   "04:46 Vĩ mô 7128: Nhận xét của Tập Cận Bình về sự đổi mới tại phiên họp thứ ba của Hội nghị thượng đỉnh các nhà lãnh đạo G20 ở Miami",
   "04:57 Vĩ mô 7129: Lượng nắm giữ trái phiếu Kho bạc Mỹ của nước ngoài trong tháng 10 tăng 84,8 tỷ USD lên 9,33 nghìn tỷ USD, mức cao nhất kể từ tháng 6, đảo ngược đà giảm xuống…",
   "06:17 Vĩ mô 7131: Chính quyền Trump đề nghị Quốc hội cấp khoảng 50 tỷ USD cho AI quân sự",
-  "06:21 Vĩ mô 7132: Nick Timiraos: Sau dữ liệu CPI và PPI, hầu hết các nhà dự báo hiện dự kiến lạm phát PCE lõi lại ở mức gần 3%"
+  "06:21 Vĩ mô 7132: Nick Timiraos: Sau dữ liệu CPI và PPI, hầu hết các nhà dự báo hiện dự kiến lạm phát PCE lõi lại ở mức gần 3%",
+  "06:44 Vĩ mô 7133: Theo báo cáo nhân viên IMF, lạm phát năm 2027 của Argentina dự báo ở mức 20%, cao hơn ước tính trước đó là 12,5%",
+  "06:45 Vĩ mô 7134: Theo Báo cáo nhân viên IMF, thặng dư sơ cấp tiền mặt của Argentina dự báo đạt 1,4% GDP năm 2026, ổn định trong năm 2027"
  ]
 }
