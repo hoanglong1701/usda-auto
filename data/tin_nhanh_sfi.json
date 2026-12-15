@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14251,
+  "SFI Thông tin FA": 14253,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1966
  },
@@ -2120,12 +2120,12 @@
   "85b2fc209419",
   "a6e2b78ac1ae",
   "035bbd37e28d",
-  "dd13b1d72130"
+  "dd13b1d72130",
+  "3e62990bf2a6",
+  "88b03dc21bcd"
  ],
- "luot": "2026-12-15 20:15",
+ "luot": "2026-12-15 20:20",
  "bai": [
-  "20:26 Vĩ mô 6738: Musalem (Fed): Cần thêm một vài đợt tăng lãi suất trong suốt mùa xuân để đưa lạm phát về mục tiêu 2% vào nửa đầu năm 2028",
-  "20:27 Vĩ mô 6739: Musalem (Fed): Nền kinh tế đủ mạnh để hỗ trợ mức lãi suất cao hơn",
   "20:28 Vĩ mô 6740: Musalem (Fed): Lạm phát hiện tại phản ánh cả các cú sốc nguồn cung gần đây lẫn nhu cầu mạnh từ đầu tư xây dựng hạ tầng AI",
   "20:29 Vĩ mô 6741: Phát ngôn viên Thủ tướng Anh cho biết thủ tướng Anh Burnham sẽ hội đàm với Chủ tịch Trung Quốc Tập Cận Bình hôm nay bên lề G20",
   "20:37 Kim loại 6742: LME cắt giảm 50% phần bù thanh khoản trong quy định cho vay nhôm của mình",
@@ -2323,6 +2323,8 @@
   "20:00 Kim loại 7020: Giá các hợp đồng tương lai hàng hóa chủ lực tại Trung Quốc đan xen tăng giảm đầu phiên đêm",
   "20:01 Năng lượng 7021: Hợp đồng than cốc (coking coal) kỳ hạn gần nhất tại Trung Quốc tăng 2% trong phiên, lên 1.368,50 nhân dân tệ/tấn",
   "20:10 Kim loại 7022: Hợp đồng thiếc SHFE kỳ hạn đang hoạt động nhiều nhất tăng 2,0% trong phiên, lên 316.170 nhân dân tệ/tấn",
-  "20:15 Vĩ mô 7023: Theo ADP, thay đổi việc làm hàng tuần của Mỹ trong tuần kết thúc ngày 28/11 đạt 1.250 người, giảm so với mức 9.000 người của kỳ trước"
+  "20:15 Vĩ mô 7023: Theo ADP, thay đổi việc làm hàng tuần của Mỹ trong tuần kết thúc ngày 28/11 đạt 1.250 người, giảm so với mức 9.000 người của kỳ trước",
+  "20:15 Vĩ mô 7024: Thay đổi việc làm hàng tuần theo ADP tháng 11 ở Mỹ: 1K | Dự báo: - ; Kỳ trước: 9K",
+  "20:20 Vĩ mô 7025: Greer (USTR): Không kỳ vọng sẽ gia hạn thỏa thuận đình chiến thương mại với Trung Quốc tại G20"
  ]
 }
