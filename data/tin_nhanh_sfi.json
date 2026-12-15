@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14402,
+  "SFI Thông tin FA": 14408,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1979
  },
@@ -2205,16 +2205,16 @@
   "badbb3fea7ef",
   "6892fed3e9dc",
   "775c1e5e3b0a",
-  "99064ba015c4"
+  "99064ba015c4",
+  "4d3a106e9148",
+  "5bb64fb043d3",
+  "39850fa9d65b",
+  "5d96a31c5fa7",
+  "e5ac7ca4723d",
+  "c284bff1d9d6"
  ],
- "luot": "2026-12-16 04:40",
+ "luot": "2026-12-16 04:45",
  "bai": [
-  "09:01 Vĩ mô 6835: Đầu tư phát triển bất động sản Trung Quốc giảm 22,1% so với cùng kỳ trong 11 tháng",
-  "09:01 Vĩ mô 6836: Số liệu kinh tế tháng 11 ở Trung Quốc: Doanh số bán lẻ YoY: 0,5% | dự báo 0,8% | trước 0,4%",
-  "09:01 Vĩ mô 6837: Theo Cục Thống kê Quốc gia Trung Quốc, giá trị tăng thêm của ngành công nghiệp tháng 11 tăng 4,6% so với cùng kỳ, tăng 0,31% so với tháng trước, và tăng 5,2%…",
-  "09:01 Vĩ mô 6838: Đầu tư tài sản cố định (không kể hộ nông thôn) của Trung Quốc trong 11 tháng đầu năm giảm 8,9% so với cùng kỳ, xuống còn 39,51 nghìn tỷ nhân dân tệ",
-  "09:02 Nông sản 6839: Sản lượng lương thực Trung Quốc vượt 1,4 nghìn tỷ cân trong năm thứ ba liên tiếp",
-  "09:02 Vĩ mô 6840: Sản lượng công nghiệp Trung Quốc tăng ổn định, dẫn dắt bởi sản xuất thiết bị và công nghệ cao",
   "09:02 Vĩ mô 6841: Đầu tư tài sản cố định đô thị của Trung Quốc giảm 0,57% so với tháng trước trong tháng 11, so với mức giảm 2,93% của tháng trước đó",
   "09:02 Năng lượng 6842: Sản lượng than công nghiệp của Trung Quốc giảm 7,7% so với cùng kỳ trong tháng 11; sản lượng dầu thô tăng",
   "09:03 Năng lượng 6843: Sản lượng điện công nghiệp Trung Quốc tăng 2,5% so với cùng kỳ trong tháng 11",
@@ -2408,6 +2408,12 @@
   "04:16 Năng lượng 7118: Klingbeil (Bộ trưởng Tài chính Đức): Chiến tranh Iran phải chấm dứt và eo biển Hormuz phải được giữ mở",
   "04:32 Năng lượng 7119: Theo Imperial Oil, sản lượng thượng nguồn năm 2027 dự kiến đạt 450.000-470.000 thùng dầu quy đổi/ngày (tổng gộp)",
   "04:32 Năng lượng 7120: Nhà sản xuất dầu Canada Imperial Oil cho biết chi tiêu vốn thượng nguồn sẽ tài trợ cho việc cải thiện dự án Kearl, hỗ trợ tổng sản lượng 300.000 thùng/ngày vào…",
-  "04:40 Năng lượng 7121: Theo API, tồn kho dầu thô Mỹ trong tuần kết thúc 11/12 giảm 1,432 triệu thùng (dự báo: tăng 453.000 thùng; kỳ trước: tăng 2,231 triệu thùng)"
+  "04:40 Năng lượng 7121: Theo API, tồn kho dầu thô Mỹ trong tuần kết thúc 11/12 giảm 1,432 triệu thùng (dự báo: tăng 453.000 thùng; kỳ trước: tăng 2,231 triệu thùng)",
+  "04:40 Năng lượng 7122: Theo API, tồn kho xăng Mỹ trong tuần kết thúc 11/12 tăng 495.000 thùng (dự báo: tăng 2,3 triệu thùng; kỳ trước: tăng 5,146 triệu thùng)",
+  "04:40 Năng lượng 7123: Theo API, tồn kho nhiên liệu chưng cất Mỹ trong tuần kết thúc 11/12 tăng 255.000 thùng (dự báo: tăng 1,5 triệu thùng; kỳ trước: tăng 5,064 triệu thùng)",
+  "04:40 Năng lượng 7124: Theo API, tồn kho dầu sưởi (heating oil) Mỹ trong tuần kết thúc 11/12 tăng 398.000 thùng, trái ngược với mức giảm 646.000 thùng của tuần trước",
+  "04:40 Năng lượng 7125: Số liệu API tuần kết thúc 11/12 ở Mỹ: API nhập khẩu dầu thô: -0,980M | trước 1,199M",
+  "04:40 Năng lượng 7126: Theo API, sản lượng dầu thô Mỹ trong tuần kết thúc 11/12 giảm 67.000 thùng/ngày, sau mức tăng 82.000 thùng/ngày của tuần trước",
+  "04:41 Năng lượng 7127: Theo API, tồn kho dầu thô tại Cushing (Mỹ) trong tuần kết thúc 11/12 giảm 695.000 thùng (kỳ trước: giảm 420.000 thùng)"
  ]
 }
