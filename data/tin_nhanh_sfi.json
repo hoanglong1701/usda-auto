@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14400,
+  "SFI Thông tin FA": 14402,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1979
  },
@@ -2204,11 +2204,11 @@
   "d0d8e419e281",
   "badbb3fea7ef",
   "6892fed3e9dc",
-  "775c1e5e3b0a"
+  "775c1e5e3b0a",
+  "99064ba015c4"
  ],
- "luot": "2026-12-16 04:35",
+ "luot": "2026-12-16 04:40",
  "bai": [
-  "09:01 Vĩ mô 6834: Theo khảo sát, tỷ lệ thất nghiệp thành thị của Trung Quốc tháng 11 ở mức 5% tại 31 thành phố lớn",
   "09:01 Vĩ mô 6835: Đầu tư phát triển bất động sản Trung Quốc giảm 22,1% so với cùng kỳ trong 11 tháng",
   "09:01 Vĩ mô 6836: Số liệu kinh tế tháng 11 ở Trung Quốc: Doanh số bán lẻ YoY: 0,5% | dự báo 0,8% | trước 0,4%",
   "09:01 Vĩ mô 6837: Theo Cục Thống kê Quốc gia Trung Quốc, giá trị tăng thêm của ngành công nghiệp tháng 11 tăng 4,6% so với cùng kỳ, tăng 0,31% so với tháng trước, và tăng 5,2%…",
@@ -2407,6 +2407,7 @@
   "04:10 Nông sản 7117: Đánh giá CBOT: Đậu tương giảm, chờ tin tức thương mại",
   "04:16 Năng lượng 7118: Klingbeil (Bộ trưởng Tài chính Đức): Chiến tranh Iran phải chấm dứt và eo biển Hormuz phải được giữ mở",
   "04:32 Năng lượng 7119: Theo Imperial Oil, sản lượng thượng nguồn năm 2027 dự kiến đạt 450.000-470.000 thùng dầu quy đổi/ngày (tổng gộp)",
-  "04:32 Năng lượng 7120: Nhà sản xuất dầu Canada Imperial Oil cho biết chi tiêu vốn thượng nguồn sẽ tài trợ cho việc cải thiện dự án Kearl, hỗ trợ tổng sản lượng 300.000 thùng/ngày vào…"
+  "04:32 Năng lượng 7120: Nhà sản xuất dầu Canada Imperial Oil cho biết chi tiêu vốn thượng nguồn sẽ tài trợ cho việc cải thiện dự án Kearl, hỗ trợ tổng sản lượng 300.000 thùng/ngày vào…",
+  "04:40 Năng lượng 7121: Theo API, tồn kho dầu thô Mỹ trong tuần kết thúc 11/12 giảm 1,432 triệu thùng (dự báo: tăng 453.000 thùng; kỳ trước: tăng 2,231 triệu thùng)"
  ]
 }
