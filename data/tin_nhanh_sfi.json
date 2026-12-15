@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14188,
+  "SFI Thông tin FA": 14195,
   "SFI - Báo cáo hàng hóa": 437,
-  "SFI Thông tin Nông sản": 1957
+  "SFI Thông tin Nông sản": 1958
  },
  "hash": [
   "42fcba482763",
@@ -2072,16 +2072,16 @@
   "cef6e3c6dd29",
   "d86afae2b5a7",
   "80145af751d7",
-  "eb9a93a7df49"
+  "eb9a93a7df49",
+  "7d9cfbea54c2",
+  "69a84700313f",
+  "fc6d5a0f68b6",
+  "2121488bd5ae",
+  "181be0c9bb6a",
+  "f67caf262efa"
  ],
- "luot": "2026-12-15 15:50",
+ "luot": "2026-12-15 16:00",
  "bai": [
-  "16:14 Vĩ mô 6687: Tăng trưởng tín dụng Trung Quốc chậm lại khi cơ cấu kinh tế chuyển dịch",
-  "16:26 Nông sản 6688: Saudi Arabia mua 795.000 tấn lúa mì trong phiên đấu thầu thứ tám trong năm",
-  "16:27 Vĩ mô 6689: CSRC Trung Quốc cam kết hỗ trợ tài chính cho các doanh nghiệp chất lượng cao trong lĩnh vực tiêu dùng mới, dịch vụ hiện đại và công nghiệp truyền thống, đồng…",
-  "16:35 Nông sản 6690: Giá lúa mì châu Âu giảm, 14/12/2026 0,25 EUR/kg FOB Paris",
-  "16:41 Năng lượng 6691: CPCA: Doanh số xe bán tải Trung Quốc tháng 11 tăng 18,8% so với cùng kỳ lên 56.000 chiếc",
-  "16:45 Vĩ mô 6694: Lợi suất trái phiếu chính phủ Anh kỳ hạn 30 năm giảm xuống 5,488%, mức thấp nhất trong năm tháng",
   "16:51 Vĩ mô 6695: Theo Mizuho, boE có thể giữ nguyên lãi suất vào thứ Năm",
   "16:57 Nông sản 6696: Cơ quan Thống kê Quốc gia Anh (ONS) sẽ công bố dữ liệu lạm phát hàng tháng đã điều chỉnh theo mùa từ thứ Tư",
   "17:01 Kim loại 6697: Theo Norilsk Nickel (Nga), thặng dư niken toàn cầu dự kiến vượt 100.000 tấn trong năm 2026 và khoảng 100.000 tấn trong năm 2027",
@@ -2275,6 +2275,12 @@
   "15:32 Vĩ mô 6962: Theo SAFE, các ngân hàng đã thanh toán 1.934,2 tỷ nhân dân tệ (288,1 tỷ USD) và bán ra 1.577,1 tỷ nhân dân tệ (234,9 tỷ USD) ngoại hối trong tháng 11/2026",
   "15:35 Kim loại 6963: Theo các nguồn tin, Ấn Độ đang xem xét đơn xin áp thuế nhập khẩu đối với đồng cathode và dây đồng từ các nhà sản xuất lớn",
   "15:41 Năng lượng 6965: UKMTO ghi nhận sự cố tại eo biển Hormuz, cách Khasab (Oman) 11 hải lý về phía tây",
-  "15:42 Năng lượng 6966: Tàu LNG bị vật thể không xác định đánh trúng, gây cháy phòng máy"
+  "15:42 Năng lượng 6966: Tàu LNG bị vật thể không xác định đánh trúng, gây cháy phòng máy",
+  "15:51 Năng lượng 6973: Hải quân IRGC Iran cho biết hai tàu chở dầu bốc cháy sau khi trúng thủy lôi ở eo biển Hormuz",
+  "15:52 Nguyên liệu công nghiệp 6974: Giá cao su kỳ hạn tiếp tục tăng nhờ lực mua đầu cơ và lo ngại nguồn cung",
+  "15:53 Vĩ mô 6975: Khảo sát BofA: 59% người được hỏi kỳ vọng chu kỳ tăng lãi suất của Fed sẽ kết thúc trong quý I/2027, trong khi 85% kỳ vọng chu kỳ này kết thúc trước tháng 7",
+  "15:53 Vĩ mô 6976: Khảo sát BofA: Mua USD là giao dịch đông đúc nhất lần đầu tiên kể từ tháng 1/2023",
+  "15:54 Kim loại 6977: Theo khảo sát của BofA, tỷ lệ người tham gia cho rằng vàng đang bị định giá thấp đạt mức kỷ lục, với 33% ròng",
+  "15:57 Vĩ mô 6978: Các tổ chức nước ngoài nắm giữ 3,28 nghìn tỷ nhân dân tệ trái phiếu liên ngân hàng Trung Quốc cuối tháng 11"
  ]
 }
