@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14322,
+  "SFI Thông tin FA": 14325,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1971
  },
@@ -2157,12 +2157,12 @@
   "ae8053055cc0",
   "06296c983a07",
   "0799f424aa3b",
-  "f46f7cb2a8dd"
+  "f46f7cb2a8dd",
+  "5b5a4b12d118",
+  "60054fe1db02"
  ],
- "luot": "2026-12-16 00:10",
+ "luot": "2026-12-16 00:16",
  "bai": [
-  "23:51 Vĩ mô 6777: Xi: G20 cần tăng cường phối hợp chính sách và ủng hộ thương mại đa phương, phản đối bảo hộ",
-  "23:58 Kim loại 6778: Hợp đồng bạc Thượng Hải gần nhất giảm 4% trong phiên, xuống 9.878 nhân dân tệ/kg",
   "23:59 Vĩ mô 6779: Lula: Chấp nhận thuế quan phân biệt đối xử đồng nghĩa với việc chấp nhận sử dụng thương mại như một vũ khí",
   "00:02 Năng lượng 6780: Iran cho biết năm tàu chở dầu bốc cháy tại eo biển Hormuz, đổ lỗi cho mìn",
   "00:06 Nông sản 6781: USGBC: Vụ ngô Mỹ năm 2026 có sản lượng lớn thứ hai trong lịch sử, hàm lượng protein tăng",
@@ -2360,6 +2360,8 @@
   "23:53 Nông sản 7066: Brazil cắt giảm dự báo xuất khẩu đậu tương 3 triệu tấn khi cạnh tranh từ Mỹ gia tăng",
   "23:57 Năng lượng 7069: Theo Fars News của Iran, Lực lượng Hải quân Vệ binh Cách mạng Hồi giáo Iran tuyên bố đã bắt giữ tàu mặt nước không người lái thứ ba của Mỹ tại eo biển Hormuz",
   "00:09 Năng lượng 7070: Bộ trưởng Ngoại giao Saudi Arabia nhắc lại tầm quan trọng của việc đảm bảo nguồn cung năng lượng và bảo vệ các nguồn của nguồn cung này",
-  "00:10 Năng lượng 7071: Bộ trưởng Ngoại giao Saudi Arabia cho biết an ninh năng lượng không chỉ phụ thuộc vào sản lượng đầy đủ mà còn phụ thuộc vào việc đảm bảo tự do hàng hải"
+  "00:10 Năng lượng 7071: Bộ trưởng Ngoại giao Saudi Arabia cho biết an ninh năng lượng không chỉ phụ thuộc vào sản lượng đầy đủ mà còn phụ thuộc vào việc đảm bảo tự do hàng hải",
+  "00:14 Năng lượng 7072: Houthi cho biết đã tấn công nhà máy điện và nhà máy lọc dầu tại Riyadh",
+  "00:14 Năng lượng 7073: Houthi cho biết đã tấn công công ty hóa dầu ở Tỉnh Đông Saudi Arabia"
  ]
 }
