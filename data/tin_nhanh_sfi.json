@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14408,
+  "SFI Thông tin FA": 14409,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1979
  },
@@ -2211,11 +2211,11 @@
   "39850fa9d65b",
   "5d96a31c5fa7",
   "e5ac7ca4723d",
-  "c284bff1d9d6"
+  "c284bff1d9d6",
+  "a19f9bbddc0d"
  ],
- "luot": "2026-12-16 04:45",
+ "luot": "2026-12-16 04:50",
  "bai": [
-  "09:02 Vĩ mô 6841: Đầu tư tài sản cố định đô thị của Trung Quốc giảm 0,57% so với tháng trước trong tháng 11, so với mức giảm 2,93% của tháng trước đó",
   "09:02 Năng lượng 6842: Sản lượng than công nghiệp của Trung Quốc giảm 7,7% so với cùng kỳ trong tháng 11; sản lượng dầu thô tăng",
   "09:03 Năng lượng 6843: Sản lượng điện công nghiệp Trung Quốc tăng 2,5% so với cùng kỳ trong tháng 11",
   "09:06 Vĩ mô 6844: Diện tích bán nhà mới của Trung Quốc giảm 14,6% so với cùng kỳ xuống 663,77 triệu m² trong tháng 1-11",
@@ -2414,6 +2414,7 @@
   "04:40 Năng lượng 7124: Theo API, tồn kho dầu sưởi (heating oil) Mỹ trong tuần kết thúc 11/12 tăng 398.000 thùng, trái ngược với mức giảm 646.000 thùng của tuần trước",
   "04:40 Năng lượng 7125: Số liệu API tuần kết thúc 11/12 ở Mỹ: API nhập khẩu dầu thô: -0,980M | trước 1,199M",
   "04:40 Năng lượng 7126: Theo API, sản lượng dầu thô Mỹ trong tuần kết thúc 11/12 giảm 67.000 thùng/ngày, sau mức tăng 82.000 thùng/ngày của tuần trước",
-  "04:41 Năng lượng 7127: Theo API, tồn kho dầu thô tại Cushing (Mỹ) trong tuần kết thúc 11/12 giảm 695.000 thùng (kỳ trước: giảm 420.000 thùng)"
+  "04:41 Năng lượng 7127: Theo API, tồn kho dầu thô tại Cushing (Mỹ) trong tuần kết thúc 11/12 giảm 695.000 thùng (kỳ trước: giảm 420.000 thùng)",
+  "04:46 Vĩ mô 7128: Nhận xét của Tập Cận Bình về sự đổi mới tại phiên họp thứ ba của Hội nghị thượng đỉnh các nhà lãnh đạo G20 ở Miami"
  ]
 }
