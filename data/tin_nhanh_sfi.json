@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14361,
+  "SFI Thông tin FA": 14368,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1973
+  "SFI Thông tin Nông sản": 1975
  },
  "hash": [
   "42fcba482763",
@@ -2183,16 +2183,16 @@
   "d50fefad9802",
   "520c9accc73b",
   "ca176ba15855",
-  "75041583a5ac"
+  "75041583a5ac",
+  "99657444b235",
+  "d656ead26a9d",
+  "e1f3f9f71369",
+  "524778e9c625",
+  "2330539f024f",
+  "f51f01fd973f"
  ],
- "luot": "2026-12-16 02:27",
+ "luot": "2026-12-16 02:43",
  "bai": [
-  "04:01 Vĩ mô 6811: Bowman (Phó Chủ tịch Fed): Đề xuất bao gồm cơ chế tự động điều chỉnh ngưỡng này sau mỗi năm năm",
-  "05:26 Kim loại 6812: Canada công bố khung khoáng sản quan trọng quốc phòng đầu tiên, liệt kê 18 khoáng sản",
-  "05:31 Kim loại 6813: Kent (Phó Thống đốc RBA): Ngân hàng Dự trữ Úc đã bán khoảng 36 tấn vàng, chỉ thấp hơn một nửa lượng dự trữ",
-  "06:18 Năng lượng 6814: Giá dầu dao động gần đáy 4 tháng khi thị trường cân nhắc nguồn cung dư thừa năm tới",
-  "06:36 Năng lượng 6815: Cơ quan Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo đã được xác nhận về một sự cố tại eo biển Hormuz",
-  "07:17 Kim loại 6816: Theo CITIC Securities, chính sách tiền tệ dưới thời Warsh có dư địa nới lỏng hơn",
   "07:29 Năng lượng 6817: Iran tuyên bố phá hủy cơ sở tại căn cứ Mỹ ở Kuwait, quan chức Mỹ phủ nhận thiệt hại",
   "07:31 Nguyên liệu công nghiệp 6818: El Nino có khả năng tác động đến sản lượng dầu cọ, cà phê và ca cao",
   "07:42 Vĩ mô 6819: Xi (Chủ tịch Trung Quốc): Thúc đẩy hợp tác cùng có lợi giữa Trung Quốc và Anh dựa trên sự tôn trọng lẫn nhau phục vụ lợi ích chung của hai bên",
@@ -2386,6 +2386,12 @@
   "01:54 Vĩ mô 7094: Williams (Fed): Hiện đang đối mặt với một cú sốc cầu cổ điển từ làn sóng AI",
   "01:56 Vĩ mô 7095: Williams (Fed): Hiện chưa phải lúc đưa ra định hướng dài hạn về lãi suất",
   "02:08 Vĩ mô 7096: Williams (Fed): Các ngân hàng trung ương theo mục tiêu lạm phát đã có kinh nghiệm tốt hơn trong việc neo kỳ vọng lạm phát",
-  "02:23 Năng lượng 7097: Lula (Tổng thống Brazil): Tài nguyên năng lượng không được dùng như một công cụ ép buộc"
+  "02:23 Năng lượng 7097: Lula (Tổng thống Brazil): Tài nguyên năng lượng không được dùng như một công cụ ép buộc",
+  "02:28 Vĩ mô 7098: Greer (USTR): Mỹ và Trung Quốc còn thời gian để gia hạn thỏa thuận đình chiến thương mại trước khi hết hạn vào ngày 10/01",
+  "02:36 Nông sản 7099: Theo ANEC, Brazil dự báo xuất khẩu đậu tương tháng 12 đạt 3,03 triệu tấn, giảm so với mức 3,04 triệu tấn ước tính một tuần trước",
+  "02:40 Năng lượng 7100: Giá hợp đồng tương lai xăng NYMEX kỳ hạn tháng 1 chốt phiên ở mức 2,3107 USD/gallon",
+  "02:40 Năng lượng 7101: Giá hợp đồng tương lai dầu diesel NYMEX kỳ hạn tháng 1 chốt phiên ở mức 3,1343 USD/gallon",
+  "02:42 Năng lượng 7102: Tuyên bố chung G20: Hàng hải tự do, an toàn và có thể dự đoán là yếu tố then chốt cho tăng trưởng",
+  "02:42 Nguyên liệu công nghiệp 7103: Cập nhật thị trường: Giá cà phê tương lai được hỗ trợ bởi lực mua bù khi đồng USD suy yếu"
  ]
 }
