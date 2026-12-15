@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14235,
+  "SFI Thông tin FA": 14236,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1963
  },
@@ -2109,11 +2109,11 @@
   "737f5c268850",
   "9519ffe26c04",
   "e459fe5f9fb4",
-  "285493ec6f5f"
+  "285493ec6f5f",
+  "227525bf52fe"
  ],
- "luot": "2026-12-15 19:05",
+ "luot": "2026-12-15 19:10",
  "bai": [
-  "20:02 Năng lượng 6727: Theo báo cáo tháng của OPEC, sản lượng dầu thô của Nga trong tháng 11 giảm 218.000 thùng/ngày, xuống còn 8,488 triệu thùng/ngày",
   "20:04 Năng lượng 6728: Theo báo cáo tháng của OPEC, Saudi Arabia cho biết sản lượng dầu thô của nước này trong tháng 11 đạt 9,3 triệu thùng/ngày, giảm 12% so với mức 10,563 triệu…",
   "20:06 Năng lượng 6729: OPEC giữ nguyên dự báo tăng trưởng nguồn cung ngoài OPEC+ ở mức 640.000 thùng/ngày trong năm 2026",
   "20:07 Năng lượng 6730: OPEC giữ nguyên dự báo tăng trưởng kinh tế toàn cầu ở mức 3,1% cho năm 2026 và 3,2% cho năm 2027",
@@ -2312,6 +2312,7 @@
   "18:19 Nông sản 7008: Theo Hiệp hội ngành Ấn Độ, nhập khẩu giảm và sản lượng sụt do El Niño sẽ giữ giá đậu tương ở mức cao",
   "18:19 Nông sản 7009: Theo các nhà giao dịch, người mua Ấn Độ đang tránh đậu tương có xuất xứ từ Niger do cuộc điều tra hải quan, chuyển sang mua từ Benin và Togo",
   "18:40 Năng lượng 7010: Anh rút lại kế hoạch sưởi ấm bằng hydro, ưu tiên bơm nhiệt",
-  "18:51 Vĩ mô 7011: Theo Financial Times, Ban Điều hành IMF dự kiến họp vào ngày 22/12 để phê duyệt khoản giải ngân 1,6 tỷ USD cho Ukraine"
+  "18:51 Vĩ mô 7011: Theo Financial Times, Ban Điều hành IMF dự kiến họp vào ngày 22/12 để phê duyệt khoản giải ngân 1,6 tỷ USD cho Ukraine",
+  "19:06 Vĩ mô 7012: Nghị viện châu Âu đã bỏ phiếu ủng hộ ông de Cos làm Chủ tịch ECB tiếp theo"
  ]
 }
