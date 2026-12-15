@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14094,
+  "SFI Thông tin FA": 14098,
   "SFI - Báo cáo hàng hóa": 437,
-  "SFI Thông tin Nông sản": 1940
+  "SFI Thông tin Nông sản": 1941
  },
  "hash": [
   "42fcba482763",
@@ -1991,12 +1991,12 @@
   "6a5beb9560a8",
   "7bf7e9cbae67",
   "161b501825af",
-  "26141a81697f"
+  "26141a81697f",
+  "02ae650cd227",
+  "818daf5738f3"
  ],
- "luot": "2026-12-15 07:40",
+ "luot": "2026-12-15 07:45",
  "bai": [
-  "06:50 Năng lượng 6518: Guojin Securities: thị trường LNG năm 2027 có thể nới lỏng nhẹ",
-  "06:51 Vĩ mô 6519: Theo BoJ Tankan, chỉ số điều kiện tài chính của tất cả các công ty tháng 12 tăng lên +11 từ mức +11 của tháng 9",
   "06:51 Vĩ mô 6520: Theo BoJ Tankan, doanh nghiệp Nhật Bản dự báo lạm phát giá tiêu dùng tăng 2,5% hằng năm trong 3 năm tới, so với mức 2,6% trong khảo sát trước",
   "06:51 Vĩ mô 6521: Theo BoJ Tankan, các doanh nghiệp sản xuất lớn Nhật Bản dự báo tỷ giá USD/JPY trung bình ở mức 155,75 yen trong năm tài chính 2026/27",
   "06:51 Vĩ mô 6522: Theo BoJ Tankan, chỉ số việc làm của tất cả các công ty tháng 12 ở mức -38",
@@ -2194,6 +2194,8 @@
   "06:36 Năng lượng 6815: Cơ quan Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo đã được xác nhận về một sự cố tại eo biển Hormuz",
   "07:17 Kim loại 6816: Theo CITIC Securities, chính sách tiền tệ dưới thời Warsh có dư địa nới lỏng hơn",
   "07:29 Năng lượng 6817: Iran tuyên bố phá hủy cơ sở tại căn cứ Mỹ ở Kuwait, quan chức Mỹ phủ nhận thiệt hại",
-  "07:31 Nguyên liệu công nghiệp 6818: El Nino có khả năng tác động đến sản lượng dầu cọ, cà phê và ca cao"
+  "07:31 Nguyên liệu công nghiệp 6818: El Nino có khả năng tác động đến sản lượng dầu cọ, cà phê và ca cao",
+  "07:42 Vĩ mô 6819: Xi (Chủ tịch Trung Quốc): Thúc đẩy hợp tác cùng có lợi giữa Trung Quốc và Anh dựa trên sự tôn trọng lẫn nhau phục vụ lợi ích chung của hai bên",
+  "07:42 Nông sản 6820: Phong tỏa Biển Đen gây thiệt hại cho xuất khẩu lúa mì Nga nhiều hơn so với Ukraine"
  ]
 }
