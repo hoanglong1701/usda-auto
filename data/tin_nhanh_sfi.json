@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14318,
+  "SFI Thông tin FA": 14322,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1971
  },
@@ -2155,12 +2155,12 @@
   "0ff33750d7cb",
   "f973df1fb63f",
   "ae8053055cc0",
-  "06296c983a07"
+  "06296c983a07",
+  "0799f424aa3b",
+  "f46f7cb2a8dd"
  ],
- "luot": "2026-12-16 00:05",
+ "luot": "2026-12-16 00:10",
  "bai": [
-  "23:37 Năng lượng 6775: Thái tử Ả Rập Xê Út: Ả Rập Xê Út đang ở thời điểm then chốt giữa các căng thẳng địa chính trị",
-  "23:38 Kim loại 6776: Giá bạc giao ngay giảm 4% trong phiên, xuống 42,08 USD/ounce",
   "23:51 Vĩ mô 6777: Xi: G20 cần tăng cường phối hợp chính sách và ủng hộ thương mại đa phương, phản đối bảo hộ",
   "23:58 Kim loại 6778: Hợp đồng bạc Thượng Hải gần nhất giảm 4% trong phiên, xuống 9.878 nhân dân tệ/kg",
   "23:59 Vĩ mô 6779: Lula: Chấp nhận thuế quan phân biệt đối xử đồng nghĩa với việc chấp nhận sử dụng thương mại như một vũ khí",
@@ -2358,6 +2358,8 @@
   "23:37 Kim loại 7064: Congo tạm hạn chế xuất khẩu của 45 nhà sản xuất đồng, cobalt",
   "23:51 Năng lượng 7065: Theo INA, một tàu chở dầu nước ngoài đã bị UAV tấn công ngoài khơi Basra, Iraq",
   "23:53 Nông sản 7066: Brazil cắt giảm dự báo xuất khẩu đậu tương 3 triệu tấn khi cạnh tranh từ Mỹ gia tăng",
-  "23:57 Năng lượng 7069: Theo Fars News của Iran, Lực lượng Hải quân Vệ binh Cách mạng Hồi giáo Iran tuyên bố đã bắt giữ tàu mặt nước không người lái thứ ba của Mỹ tại eo biển Hormuz"
+  "23:57 Năng lượng 7069: Theo Fars News của Iran, Lực lượng Hải quân Vệ binh Cách mạng Hồi giáo Iran tuyên bố đã bắt giữ tàu mặt nước không người lái thứ ba của Mỹ tại eo biển Hormuz",
+  "00:09 Năng lượng 7070: Bộ trưởng Ngoại giao Saudi Arabia nhắc lại tầm quan trọng của việc đảm bảo nguồn cung năng lượng và bảo vệ các nguồn của nguồn cung này",
+  "00:10 Năng lượng 7071: Bộ trưởng Ngoại giao Saudi Arabia cho biết an ninh năng lượng không chỉ phụ thuộc vào sản lượng đầy đủ mà còn phụ thuộc vào việc đảm bảo tự do hàng hải"
  ]
 }
