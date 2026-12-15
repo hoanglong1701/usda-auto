@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14346,
+  "SFI Thông tin FA": 14348,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1973
  },
@@ -2174,12 +2174,12 @@
   "0f925daf2443",
   "f8d642430f67",
   "ff64d8fda151",
-  "74298ab9bd33"
+  "74298ab9bd33",
+  "89b7c5c19442",
+  "ee3aef57ea6a"
  ],
- "luot": "2026-12-16 01:30",
+ "luot": "2026-12-16 01:35",
  "bai": [
-  "01:59 Năng lượng 6800: IRGC của Iran tuyên bố 2 tàu chở dầu trúng thủy lôi đang được Mỹ hộ tống",
-  "02:04 Năng lượng 6801: Bộ Dầu mỏ Iraq phủ nhận việc tạm ngừng dòng chảy dầu qua đường ống Iraq-Thổ Nhĩ Kỳ, cho biết hoạt động vẫn diễn ra bình thường",
   "02:42 Năng lượng 6803: CENTCOM: Theo Centcom, hơn 4.500 tàu thương mại đã đi qua eo biển Hormuz dưới sự bảo vệ của quân đội Mỹ trong những tháng gần đây",
   "03:10 Nông sản 6804: Lúa mì Chicago lập thêm mức đáy hợp đồng mới",
   "03:22 Nông sản 6805: Giá ngô tại Ukraine giảm nhẹ, 14 Dec 2026",
@@ -2377,6 +2377,8 @@
   "01:17 Vĩ mô 7085: Williams (Fed): Các số liệu gần đây xác nhận xu hướng lạm phát nền vẫn chưa đi theo hướng mong muốn",
   "01:18 Vĩ mô 7086: Williams (Fed): Áp lực lạm phát từ làn sóng bùng nổ AI hiện đã rõ ràng mang tính dai dẳng",
   "01:22 Vĩ mô 7087: Timiraos: Williams đưa ra lý giải rõ ràng nhất từ trước đến nay về việc Fed chuyển hướng diều hâu trong những tháng gần đây",
-  "01:27 Vĩ mô 7088: Greer (USTR): Trung Quốc đang có nhu cầu đối với các mặt hàng như lúa miến"
+  "01:27 Vĩ mô 7088: Greer (USTR): Trung Quốc đang có nhu cầu đối với các mặt hàng như lúa miến",
+  "01:31 Kim loại 7089: Giá vàng T+D tại Sàn Vàng Thượng Hải tăng 0,9% lên 801,59 CNY/gram khi đóng cửa phiên tối thứ Ba ngày 15/12. Bạc T+D tăng 2,51% lên 10.280 CNY/kg",
+  "01:35 Vĩ mô 7090: Williams (Fed): Kỳ vọng làn sóng đầu tư AI sẽ tiếp tục và là động lực lớn cho tăng trưởng"
  ]
 }
