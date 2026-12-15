@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14132,
+  "SFI Thông tin FA": 14133,
   "SFI - Báo cáo hàng hóa": 437,
-  "SFI Thông tin Nông sản": 1946
+  "SFI Thông tin Nông sản": 1947
  },
  "hash": [
   "42fcba482763",
@@ -2028,11 +2028,11 @@
   "cd2714286aa4",
   "8e3ce5ed6d0a",
   "b9012ed81654",
-  "1ecd6287184b"
+  "1ecd6287184b",
+  "4c74e18afcff"
  ],
- "luot": "2026-12-15 10:30",
+ "luot": "2026-12-15 10:35",
  "bai": [
-  "12:47 Năng lượng 6618: Dầu cọ hạ bớt mức tăng đầu phiên do tồn kho cao gây sức ép, bù đắp cho hỗ trợ từ giá dầu thô",
   "12:49 Năng lượng 6619: Theo Tasnim, Hải quân Iran cho biết ba tàu chở dầu đã bị vô hiệu hóa sau khi va phải thủy lôi ở phía đông eo biển Hormuz sáng nay",
   "12:57 Năng lượng 6620: EU trừng phạt Giám đốc cơ quan khoáng sản Rwanda vì cáo buộc buôn bán khoáng sản xung đột",
   "12:58 Kim loại 6621: Rio Tinto đang tiến gần tới mục tiêu sản xuất 1 triệu tấn đồng mỗi năm vào năm 2030",
@@ -2231,6 +2231,7 @@
   "10:10 Nông sản 6879: Bộ trưởng Thương mại Ấn Độ cho biết new Delhi không nhượng bộ Mỹ về ngũ cốc, gạo, ngô, kê, đậu tương, thịt, gia cầm, sữa hay hạt có dầu",
   "10:11 Nông sản 6880: Bộ trưởng Thương mại Ấn Độ: không đưa ra nhượng bộ nào với Mỹ đối với một số mặt hàng thức ăn chăn nuôi, đậu phộng, mật ong và thuốc lá",
   "10:16 Kim loại 6881: Hợp đồng bạc kỳ hạn gần nhất trên Sở Giao dịch Thượng Hải thu hẹp mức giảm trong ngày xuống còn 2%, giao dịch ở mức 10.084 nhân dân tệ/kg sau khi trước đó giảm…",
-  "10:23 Kim loại 6907: Giá palladium giao ngay vượt 900 USD/ounce, tăng 1,96% trong phiên"
+  "10:23 Kim loại 6907: Giá palladium giao ngay vượt 900 USD/ounce, tăng 1,96% trong phiên",
+  "10:30 Nông sản 6911: Tại thời điểm đóng cửa phiên sáng, phần lớn các hợp đồng tương lai nội địa được giao dịch tích cực giảm giá"
  ]
 }
