@@ -71,13 +71,13 @@
  },
  "kl_nlcn": {
   "ok": true,
-  "at": "2026-12-14T08:30:04Z",
-  "msg": "da ghi trang 1519: LME 2026-12-11; USGS 2026; PSD ca phe 2026; bao cao 14 muc"
+  "at": "2026-12-15T16:15:19Z",
+  "msg": "da ghi trang 1519: LME 2026-12-14; USGS 2026; PSD ca phe 2026; bao cao 14 muc"
  },
  "ns_enso": {
   "ok": true,
-  "at": "2026-12-12T12:00:18Z",
-  "msg": "da ghi trang 1526: WB den 2026-11; KC ngay 6756 phien; ONI 2026-10=2.73; 34 dot ENSO; futures 2026-12-11; robusta 2026-12-11 2661.0 USD/tan"
+  "at": "2026-12-15T16:15:53Z",
+  "msg": "da ghi trang 1526: WB den 2026-11; KC ngay 6758 phien; ONI 2026-10=2.73; 34 dot ENSO; futures 2026-12-15; robusta 2026-12-14 2633.0 USD/tan"
  },
  "gia_vn_thu": {
   "ok": true,
@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-15T15:21:32Z",
-  "msg": "48 trang, lan 1 tb 1462 ms, lan 2 tb 1388 ms, 48/48 trang co cache"
+  "at": "2026-12-15T16:20:17Z",
+  "msg": "48 trang, lan 1 tb 1674 ms, lan 2 tb 1345 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -206,8 +206,8 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-15T15:21:17Z",
-  "msg": "khong thay doi"
+  "at": "2026-12-15T16:19:46Z",
+  "msg": "ghi tom tat trang 1519, 1526"
  },
  "ico_ton_kho_thu": {
   "ok": true,
@@ -251,17 +251,22 @@
  },
  "lai_suat_fed": {
   "ok": true,
-  "at": "2026-12-12T12:00:30Z",
-  "msg": "da ghi trang 6295: 365 ky, cuoi 2026-12-09 h+25 bp, muc tieu 4.25; EFFR 2026-12-10 4.14"
+  "at": "2026-12-15T16:16:06Z",
+  "msg": "da ghi trang 6295: 365 ky, cuoi 2026-12-09 h+25 bp, muc tieu 4.25; EFFR 2026-12-14 4.14"
  },
  "chi_so_kt": {
   "ok": true,
-  "at": "2026-12-15T04:34:20Z",
+  "at": "2026-12-15T16:16:13Z",
   "msg": "da ghi trang 6602: CPI 2026-11, PCE 2026-10, NFP 2026-11, 12 chuoi"
  },
  "noindex_tin_ngan_thu": {
   "ok": true,
   "at": "2026-12-15T07:02:55Z",
   "msg": "(thu) 1109 bai trong cua so, 1074 se noindex"
+ },
+ "noindex_tin_ngan": {
+  "ok": true,
+  "at": "2026-12-15T16:16:29Z",
+  "msg": "318 bai trong cua so 2026-12-05..2026-12-08, noindex 311, loi 0"
  }
 }
