@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14379,
+  "SFI Thông tin FA": 14385,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1976
  },
@@ -2192,11 +2192,11 @@
   "f51f01fd973f",
   "61267be6a6ab",
   "a74317b37153",
-  "f60b400ad144"
+  "f60b400ad144",
+  "1e9fe13e173d"
  ],
- "luot": "2026-12-16 03:35",
+ "luot": "2026-12-16 03:40",
  "bai": [
-  "07:42 Nông sản 6820: Phong tỏa Biển Đen gây thiệt hại cho xuất khẩu lúa mì Nga nhiều hơn so với Ukraine",
   "08:02 Kim loại 6823: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 1,14% xuống 789,2 nhân dân tệ/gram trong phiên giao dịch sớm thứ Ba ngày 15/12",
   "08:05 Vĩ mô 6824: Hợp đồng tương lai LPG2701 giảm 5,43% xuống 5.419 nhân dân tệ/tấn, khối lượng giao dịch đạt khoảng 8,13 tỷ nhân dân tệ",
   "08:21 Vĩ mô 6825: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 181,5 tỷ nhân dân tệ, với tổng giá trị chào mua và trao thầu là 181,5 tỷ nhân dân tệ",
@@ -2395,6 +2395,7 @@
   "02:42 Nguyên liệu công nghiệp 7103: Cập nhật thị trường: Giá cà phê tương lai được hỗ trợ bởi lực mua bù khi đồng USD suy yếu",
   "03:00 Vĩ mô 7104: Williams (Fed): Hoạt động của Fed và kỳ vọng thị trường về các hoạt động này đã thắt chặt đáng kể điều kiện tài chính",
   "03:01 Vĩ mô 7105: Williams (Fed): Tăng trưởng tiền lương cho thấy thị trường lao động hiện không căng thẳng",
-  "03:14 Nông sản 7106: Các nhà sản xuất lúa mì châu Âu củng cố vị thế trong bối cảnh Biển Đen bị phong tỏa"
+  "03:14 Nông sản 7106: Các nhà sản xuất lúa mì châu Âu củng cố vị thế trong bối cảnh Biển Đen bị phong tỏa",
+  "03:36 Vĩ mô 7108: Chỉ số đô la Mỹ (DXY) giảm 0,19% xuống 105,721 khi đóng cửa phiên New York ngày 15/07"
  ]
 }
