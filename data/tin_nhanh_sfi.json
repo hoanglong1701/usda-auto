@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14175,
+  "SFI Thông tin FA": 14176,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1955
  },
@@ -2059,11 +2059,11 @@
   "8ba4fd544a78",
   "c3ef4c55ee8c",
   "cdfb2707aa36",
-  "c6675b3745be"
+  "c6675b3745be",
+  "ba82e219550c"
  ],
- "luot": "2026-12-15 14:30",
+ "luot": "2026-12-15 14:35",
  "bai": [
-  "16:01 Vĩ mô 6674: Cung tiền M2 của Trung Quốc đạt 361,04 nghìn tỷ nhân dân tệ vào cuối tháng 11, tăng 7,1% so với cùng kỳ. M1 đạt 117,67 nghìn tỷ nhân dân tệ, tăng 4,2%",
   "16:01 Vĩ mô 6675: Ngân hàng Nhân dân Trung Quốc sẽ tiến hành một đợt repo ngược hoàn toàn trị giá 500 tỷ nhân dân tệ, kỳ hạn 6 tháng (182 ngày) vào ngày 15 tháng 12 năm 2026, để…",
   "16:02 Vĩ mô 6676: Theo Ngân hàng trung ương Trung Quốc, dư nợ cho vay bằng nội tệ và ngoại tệ đạt tổng cộng 287,49 nghìn tỷ nhân dân tệ vào cuối tháng 11, tăng 4,6% so với cùng…",
   "16:02 Vĩ mô 6677: Cung tiền M1 của Trung Quốc tháng 11 tăng 4,2% so với cùng kỳ, thấp hơn dự báo và thấp hơn mức 4,4% của kỳ trước",
@@ -2262,6 +2262,7 @@
   "14:21 Vĩ mô 6949: Trung Quốc và Mỹ đồng ý gia hạn thỏa thuận ngừng áp thuế?",
   "14:22 Nông sản 6950: Giá ngô Ukraine và EU đi ngang, 15/12/2026 0,135 EUR/kg CPT",
   "14:22 Nông sản 6951: Giá lúa mì giảm ở châu Âu, 15/12/2026 0,25 EUR/kg FOB",
-  "14:29 Vĩ mô 6952: Yên Nhật giảm xuống dưới 162 USD, mức yếu nhất kể từ khi Nhật can thiệp hồi tháng 7"
+  "14:29 Vĩ mô 6952: Yên Nhật giảm xuống dưới 162 USD, mức yếu nhất kể từ khi Nhật can thiệp hồi tháng 7",
+  "14:32 Kim loại 6953: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,09% lên 799 nhân dân tệ/gram khi đóng cửa phiên 15/12, trong khi bạc T+D giảm 1,14% xuống 10.160 nhân dân…"
  ]
 }
