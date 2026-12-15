@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14184,
+  "SFI Thông tin FA": 14185,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1957
  },
@@ -2068,11 +2068,11 @@
   "ed97470dbec5",
   "6b93e39dfd6a",
   "b46b248fc078",
-  "f40abfee9b9d"
+  "f40abfee9b9d",
+  "cef6e3c6dd29"
  ],
- "luot": "2026-12-15 15:30",
+ "luot": "2026-12-15 15:35",
  "bai": [
-  "16:07 Kim loại 6683: Bank of Korea đã mua 350 kg vàng sản xuất trong nước, nâng tổng lượng vàng nắm giữ lên 104,75 tấn",
   "16:08 Vĩ mô 6684: Văn phòng Công tác Tài chính và Kinh tế Trung ương Trung Quốc",
   "16:11 Vĩ mô 6685: Trung Quốc vạch kế hoạch ổn định thị trường bất động sản",
   "16:13 Vĩ mô 6686: Niềm tin doanh nghiệp Nhật Bản đạt mức cao nhất 35 năm, củng cố kỳ vọng BoJ tăng lãi suất",
@@ -2271,6 +2271,7 @@
   "14:56 Vĩ mô 6958: Chỉ số đô la Mỹ (DXY) tăng lên 106,08, cao nhất trong 21 tháng, nhờ kinh tế Mỹ mạnh và kỳ vọng Fed tiếp tục tăng lãi suất",
   "15:01 Năng lượng 6959: Dữ liệu vệ tinh cho thấy Qatar đã khởi động lại gần như toàn bộ các dây chuyền LNG không bị hư hại",
   "15:10 Vĩ mô 6960: Ifo hạ dự báo tăng trưởng của Đức khi giá năng lượng thúc đẩy áp lực lạm phát",
-  "15:28 Nguyên liệu công nghiệp 6961: Giá đường tăng nhẹ tại Brazil, 15/12/2026 0,512 EUR/kg FOB"
+  "15:28 Nguyên liệu công nghiệp 6961: Giá đường tăng nhẹ tại Brazil, 15/12/2026 0,512 EUR/kg FOB",
+  "15:32 Vĩ mô 6962: Theo SAFE, các ngân hàng đã thanh toán 1.934,2 tỷ nhân dân tệ (288,1 tỷ USD) và bán ra 1.577,1 tỷ nhân dân tệ (234,9 tỷ USD) ngoại hối trong tháng 11/2026"
  ]
 }
