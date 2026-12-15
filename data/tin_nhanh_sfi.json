@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14227,
+  "SFI Thông tin FA": 14230,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1961
  },
@@ -2101,13 +2101,13 @@
   "60e5499c5164",
   "418254fe3360",
   "5f8b1a772020",
-  "ac6ae9ca8a63"
+  "ac6ae9ca8a63",
+  "48bc5f929c87",
+  "b4eac54a5ad4",
+  "0cef9afb833c"
  ],
- "luot": "2026-12-15 18:05",
+ "luot": "2026-12-15 18:10",
  "bai": [
-  "19:28 Năng lượng 6719: Trung Quốc cắt giảm 80% xuất khẩu nhiên liệu hàng không bền vững sang châu Âu",
-  "19:28 Nông sản 6720: Argentina nâng dự báo sản lượng lúa mì lên 25,8 triệu tấn",
-  "19:38 Vĩ mô 6721: Amundi: Thị trường có thể lại đánh giá thấp lạm phát, ưu tiên trái phiếu liên kết lạm phát kỳ hạn dài",
   "19:40 Năng lượng 6722: QatarEnergy cắt 1/3 nguồn cung LNG 2027 cho Petronet, nhà nhập khẩu lớn nhất Ấn Độ",
   "19:47 Nguyên liệu công nghiệp 6723: Giá hợp đồng tương lai đường thô tăng gần 3% khi áp lực giảm giá dịu bớt sau các đợt giảm gần đây",
   "20:00 Vĩ mô 6724: Khi phiên đêm Trung Quốc mở cửa, phần lớn hợp đồng tương lai hàng hóa chính giảm giá",
@@ -2304,6 +2304,9 @@
   "17:38 Năng lượng 7000: Theo Saudi Arabia, OPEC+ chỉ ấn định hạn ngạch sản lượng sau khi các vấn đề an ninh được giải quyết",
   "17:44 Năng lượng 7001: Bovard (Quyền Bộ trưởng Dầu mỏ Iran): Iran có dầu, tiếp tục bán và mọi thứ vẫn bình thường",
   "17:48 Vĩ mô 7002: Theo Nomura, thỏa thuận thương mại Mỹ–Ấn Độ mang lại lợi thế thuế quan hạn chế",
-  "18:01 Năng lượng 7003: Araghchi: Căng thẳng tại eo biển Hormuz xuất phát từ cuộc chiến áp đặt lên Iran"
+  "18:01 Năng lượng 7003: Araghchi: Căng thẳng tại eo biển Hormuz xuất phát từ cuộc chiến áp đặt lên Iran",
+  "18:06 Năng lượng 7004: Bộ Tổng tham mưu Ukraine cho biết lực lượng nước này đã tấn công một cơ sở cung ứng dầu tại tỉnh Tambov, Nga",
+  "18:08 Kim loại 7005: LME sẽ kéo dài kế hoạch khối lượng giao dịch điện tử thêm 12 tháng",
+  "18:10 Vĩ mô 7006: Khảo sát BofA: 59% nhà đầu tư kỳ vọng Fed kết thúc chu kỳ tăng lãi suất trong quý I/2027"
  ]
 }
