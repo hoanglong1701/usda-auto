@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14301,
+  "SFI Thông tin FA": 14304,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1969
+  "SFI Thông tin Nông sản": 1970
  },
  "hash": [
   "42fcba482763",
@@ -2146,11 +2146,11 @@
   "50e95f62d20c",
   "13f89a9da6d4",
   "2f5ad9b0f765",
-  "c55fca46af92"
+  "c55fca46af92",
+  "d67e62eb999c"
  ],
- "luot": "2026-12-15 22:55",
+ "luot": "2026-12-15 23:13",
  "bai": [
-  "23:30 Năng lượng 6766: Giá khí tự nhiên châu Âu giảm xuống dưới 70 euro/MWh lần đầu tiên kể từ tháng 9",
   "23:32 Vĩ mô 6767: Lợi suất đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng ở mức 4,28%, so với 4,26% trước đó",
   "23:32 Kim loại 6768: Tỷ lệ đặt thầu trên khối lượng phát hành (bid-cover) của đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng đạt 2,72, tăng từ 2.61",
   "23:32 Vĩ mô 6769: Trong đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng, 48,07% khối lượng được phân bổ ở mức lợi suất cao nhất, giảm từ 87,67% trước đó",
@@ -2349,6 +2349,7 @@
   "22:21 Nguyên liệu công nghiệp 7049: Giá dầu cọ Malaysia tăng do kỳ vọng sản lượng giảm",
   "22:33 Năng lượng 7050: Thời tiết cực đoan có thể làm giảm 92% lượng xuất khẩu dầu ô liu ròng của EU",
   "22:36 Vĩ mô 7051: Trump: Tập Cận Bình đặt mua 250 máy bay Boeing mới, sẽ thúc đẩy mua thêm 250 chiếc",
-  "22:40 Năng lượng 7052: Tàu chở dầu nước ngoài bị UAV tấn công gần cảng Basra"
+  "22:40 Năng lượng 7052: Tàu chở dầu nước ngoài bị UAV tấn công gần cảng Basra",
+  "22:59 Vĩ mô 7053: Chủ tịch Trung Quốc Tập Cận Bình và Thủ tướng Nhật Bản Takaichi trò chuyện ngắn gọn tại G20"
  ]
 }
