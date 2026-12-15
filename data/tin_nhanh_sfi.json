@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14172,
+  "SFI Thông tin FA": 14175,
   "SFI - Báo cáo hàng hóa": 437,
-  "SFI Thông tin Nông sản": 1954
+  "SFI Thông tin Nông sản": 1955
  },
  "hash": [
   "42fcba482763",
@@ -2055,14 +2055,14 @@
   "43e68ec5a4c0",
   "4ca842a2628d",
   "3c6a34be5bff",
-  "fc0f91f128f7"
+  "fc0f91f128f7",
+  "8ba4fd544a78",
+  "c3ef4c55ee8c",
+  "cdfb2707aa36",
+  "c6675b3745be"
  ],
- "luot": "2026-12-15 14:20",
+ "luot": "2026-12-15 14:30",
  "bai": [
-  "15:14 Kim loại 6667: Giá vàng giao ngay giảm 1% trong phiên xuống 3.692,36 USD/ounce",
-  "15:35 Nguyên liệu công nghiệp 6671: Ấn Độ dỡ bỏ giới hạn nhập khẩu đường, cho phép nhập khẩu không hạn chế miễn thuế, làm gia tăng áp lực nguồn cung đường toàn cầu",
-  "15:59 Vĩ mô 6672: ECB gia hạn đến cuối năm 2027 việc cho phép các ngân hàng sử dụng xếp hạng tín nhiệm bên ngoài có giả định hỗ trợ ngầm từ chính phủ khi đánh giá rủi ro đối với…",
-  "16:01 Vĩ mô 6673: Tổng lượng tài chính xã hội (TSF) của Trung Quốc tăng 30,21 nghìn tỷ nhân dân tệ trong 11 tháng đầu năm 2026, thấp hơn 3,18 nghìn tỷ nhân dân tệ so với cùng kỳ…",
   "16:01 Vĩ mô 6674: Cung tiền M2 của Trung Quốc đạt 361,04 nghìn tỷ nhân dân tệ vào cuối tháng 11, tăng 7,1% so với cùng kỳ. M1 đạt 117,67 nghìn tỷ nhân dân tệ, tăng 4,2%",
   "16:01 Vĩ mô 6675: Ngân hàng Nhân dân Trung Quốc sẽ tiến hành một đợt repo ngược hoàn toàn trị giá 500 tỷ nhân dân tệ, kỳ hạn 6 tháng (182 ngày) vào ngày 15 tháng 12 năm 2026, để…",
   "16:02 Vĩ mô 6676: Theo Ngân hàng trung ương Trung Quốc, dư nợ cho vay bằng nội tệ và ngoại tệ đạt tổng cộng 287,49 nghìn tỷ nhân dân tệ vào cuối tháng 11, tăng 4,6% so với cùng…",
@@ -2258,6 +2258,10 @@
   "14:09 Vĩ mô 6942: USD/JPY vượt mức 162 lần đầu tiên kể từ tháng 7",
   "14:10 Nguyên liệu công nghiệp 6943: Theo AmSpec, Malaysia xuất khẩu 801.342 tấn dầu cọ trong giai đoạn 1-15/12, tăng 6,11% so với 755.222 tấn cùng kỳ tháng trước",
   "14:13 Vĩ mô 6944: GBP/USD thoáng chạm mức thấp nhất 20 tháng mới tại 1.2812",
-  "14:14 Vĩ mô 6945: Garvey (ING): Thị trường trái phiếu cần nhiều hơn đỉnh lạm phát, cần lạm phát hạ nhiệt"
+  "14:14 Vĩ mô 6945: Garvey (ING): Thị trường trái phiếu cần nhiều hơn đỉnh lạm phát, cần lạm phát hạ nhiệt",
+  "14:21 Vĩ mô 6949: Trung Quốc và Mỹ đồng ý gia hạn thỏa thuận ngừng áp thuế?",
+  "14:22 Nông sản 6950: Giá ngô Ukraine và EU đi ngang, 15/12/2026 0,135 EUR/kg CPT",
+  "14:22 Nông sản 6951: Giá lúa mì giảm ở châu Âu, 15/12/2026 0,25 EUR/kg FOB",
+  "14:29 Vĩ mô 6952: Yên Nhật giảm xuống dưới 162 USD, mức yếu nhất kể từ khi Nhật can thiệp hồi tháng 7"
  ]
 }
