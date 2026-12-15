@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14226,
+  "SFI Thông tin FA": 14227,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1961
  },
@@ -2100,11 +2100,11 @@
   "ca13fc2b77cf",
   "60e5499c5164",
   "418254fe3360",
-  "5f8b1a772020"
+  "5f8b1a772020",
+  "ac6ae9ca8a63"
  ],
- "luot": "2026-12-15 18:00",
+ "luot": "2026-12-15 18:05",
  "bai": [
-  "19:28 Nông sản 6718: Bulgaria tăng xuất khẩu ngô trong bối cảnh logistics Biển Đen bị hạn chế",
   "19:28 Năng lượng 6719: Trung Quốc cắt giảm 80% xuất khẩu nhiên liệu hàng không bền vững sang châu Âu",
   "19:28 Nông sản 6720: Argentina nâng dự báo sản lượng lúa mì lên 25,8 triệu tấn",
   "19:38 Vĩ mô 6721: Amundi: Thị trường có thể lại đánh giá thấp lạm phát, ưu tiên trái phiếu liên kết lạm phát kỳ hạn dài",
@@ -2303,6 +2303,7 @@
   "17:27 Nông sản 6999: Theo Coceral, sản lượng ngô của EU và Anh dự báo đạt 55,1 triệu tấn năm 2027, tăng từ mức 46,9 triệu tấn năm 2026",
   "17:38 Năng lượng 7000: Theo Saudi Arabia, OPEC+ chỉ ấn định hạn ngạch sản lượng sau khi các vấn đề an ninh được giải quyết",
   "17:44 Năng lượng 7001: Bovard (Quyền Bộ trưởng Dầu mỏ Iran): Iran có dầu, tiếp tục bán và mọi thứ vẫn bình thường",
-  "17:48 Vĩ mô 7002: Theo Nomura, thỏa thuận thương mại Mỹ–Ấn Độ mang lại lợi thế thuế quan hạn chế"
+  "17:48 Vĩ mô 7002: Theo Nomura, thỏa thuận thương mại Mỹ–Ấn Độ mang lại lợi thế thuế quan hạn chế",
+  "18:01 Năng lượng 7003: Araghchi: Căng thẳng tại eo biển Hormuz xuất phát từ cuộc chiến áp đặt lên Iran"
  ]
 }
