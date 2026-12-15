@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14131,
+  "SFI Thông tin FA": 14132,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1946
  },
@@ -2027,11 +2027,11 @@
   "5cf06c37e4fc",
   "cd2714286aa4",
   "8e3ce5ed6d0a",
-  "b9012ed81654"
+  "b9012ed81654",
+  "1ecd6287184b"
  ],
- "luot": "2026-12-15 10:20",
+ "luot": "2026-12-15 10:25",
  "bai": [
-  "12:36 Vĩ mô 6617: Mỹ và Việt Nam dự kiến ký thỏa thuận thương mại vào thứ Hai, Mỹ giảm thuế với hàng Việt Nam xuống 20%",
   "12:47 Năng lượng 6618: Dầu cọ hạ bớt mức tăng đầu phiên do tồn kho cao gây sức ép, bù đắp cho hỗ trợ từ giá dầu thô",
   "12:49 Năng lượng 6619: Theo Tasnim, Hải quân Iran cho biết ba tàu chở dầu đã bị vô hiệu hóa sau khi va phải thủy lôi ở phía đông eo biển Hormuz sáng nay",
   "12:57 Năng lượng 6620: EU trừng phạt Giám đốc cơ quan khoáng sản Rwanda vì cáo buộc buôn bán khoáng sản xung đột",
@@ -2230,6 +2230,7 @@
   "10:00 Nguyên liệu công nghiệp 6865: Malaysia hạ giá tham chiếu dầu cọ thô tháng 1 để đưa thuế xuất khẩu về 9,5%",
   "10:10 Nông sản 6879: Bộ trưởng Thương mại Ấn Độ cho biết new Delhi không nhượng bộ Mỹ về ngũ cốc, gạo, ngô, kê, đậu tương, thịt, gia cầm, sữa hay hạt có dầu",
   "10:11 Nông sản 6880: Bộ trưởng Thương mại Ấn Độ: không đưa ra nhượng bộ nào với Mỹ đối với một số mặt hàng thức ăn chăn nuôi, đậu phộng, mật ong và thuốc lá",
-  "10:16 Kim loại 6881: Hợp đồng bạc kỳ hạn gần nhất trên Sở Giao dịch Thượng Hải thu hẹp mức giảm trong ngày xuống còn 2%, giao dịch ở mức 10.084 nhân dân tệ/kg sau khi trước đó giảm…"
+  "10:16 Kim loại 6881: Hợp đồng bạc kỳ hạn gần nhất trên Sở Giao dịch Thượng Hải thu hẹp mức giảm trong ngày xuống còn 2%, giao dịch ở mức 10.084 nhân dân tệ/kg sau khi trước đó giảm…",
+  "10:23 Kim loại 6907: Giá palladium giao ngay vượt 900 USD/ounce, tăng 1,96% trong phiên"
  ]
 }
