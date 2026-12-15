@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14352,
+  "SFI Thông tin FA": 14355,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1973
  },
@@ -2177,13 +2177,13 @@
   "74298ab9bd33",
   "89b7c5c19442",
   "ee3aef57ea6a",
-  "954fd29000be"
+  "954fd29000be",
+  "c1b46c39106f",
+  "12055257df94",
+  "d50fefad9802"
  ],
- "luot": "2026-12-16 01:50",
+ "luot": "2026-12-16 01:55",
  "bai": [
-  "03:10 Nông sản 6804: Lúa mì Chicago lập thêm mức đáy hợp đồng mới",
-  "03:22 Nông sản 6805: Giá ngô tại Ukraine giảm nhẹ, 14 Dec 2026",
-  "03:39 Vĩ mô 6806: Trump: Các công ty Việt Nam sẽ mua hơn 2,6 tỷ USD nông sản Mỹ theo thỏa thuận thương mại với Việt Nam",
   "03:54 Vĩ mô 6808: Chỉ số USD tăng 0,39% lên 105,919 khi đóng cửa phiên New York ngày 14/12",
   "03:56 Năng lượng 6809: IRGC Iran: Hai tàu chở dầu trúng thủy lôi tại eo biển Hormuz, sáu tàu khác bốc cháy",
   "04:01 Vĩ mô 6810: Bowman (Phó Chủ tịch Fed): Fed đang xây dựng đề xuất cập nhật ngưỡng quy định đối với ngân hàng",
@@ -2380,6 +2380,9 @@
   "01:27 Vĩ mô 7088: Greer (USTR): Trung Quốc đang có nhu cầu đối với các mặt hàng như lúa miến",
   "01:31 Kim loại 7089: Giá vàng T+D tại Sàn Vàng Thượng Hải tăng 0,9% lên 801,59 CNY/gram khi đóng cửa phiên tối thứ Ba ngày 15/12. Bạc T+D tăng 2,51% lên 10.280 CNY/kg",
   "01:35 Vĩ mô 7090: Williams (Fed): Kỳ vọng làn sóng đầu tư AI sẽ tiếp tục và là động lực lớn cho tăng trưởng",
-  "01:49 Vĩ mô 7091: Williams (Fed): Các cú sốc nguồn cung đang mất nhiều thời gian hơn dự kiến để lan truyền qua hệ thống"
+  "01:49 Vĩ mô 7091: Williams (Fed): Các cú sốc nguồn cung đang mất nhiều thời gian hơn dự kiến để lan truyền qua hệ thống",
+  "01:51 Vĩ mô 7092: Williams (Fed): Chính sách tiền tệ có vai trò then chốt là hạn chế việc các cú sốc nguồn cung lan truyền vào lạm phát",
+  "01:54 Năng lượng 7093: Tập Cận Bình (Chủ tịch Trung Quốc): Cục diện năng lượng quốc tế đang trải qua những thay đổi sâu sắc",
+  "01:54 Vĩ mô 7094: Williams (Fed): Hiện đang đối mặt với một cú sốc cầu cổ điển từ làn sóng AI"
  ]
 }
