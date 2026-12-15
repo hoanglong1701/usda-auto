@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14268,
+  "SFI Thông tin FA": 14270,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1966
  },
@@ -2129,11 +2129,11 @@
   "fb8dc22bfe77",
   "d259350f3a10",
   "750228550f49",
-  "95aa48c14329"
+  "95aa48c14329",
+  "a39eb805fe15"
  ],
- "luot": "2026-12-15 20:55",
+ "luot": "2026-12-15 21:00",
  "bai": [
-  "21:14 Năng lượng 6747: Houthi cảnh báo sơ tán tại cảng Jeddah của Saudi Arabia",
   "21:15 Năng lượng 6748: Petrobras cho biết hoạt động sản xuất tại mỏ Albacora đã được khôi phục",
   "21:23 Nông sản 6749: Interfax: Nga cho biết đã tấn công hai tàu chở hàng trên Biển Đen",
   "21:42 Nông sản 6750: Nội các phê duyệt mức giá hỗ trợ tối thiểu (MSP) cao hơn cho 14 loại cây trồng vụ Kharif trong mùa vụ tiếp thị 2026-27",
@@ -2332,6 +2332,7 @@
   "20:31 Kim loại 7031: Giá vào giao ngay giảm nhanh 10 USD sau khi số liệu PPI của Mỹ được công bố, tiệm cận mốc 3.700 USD/oz",
   "20:32 Vĩ mô 7032: Chỉ số giá nhận được (đầu vào) của Fed New York tháng 12 tăng lên 35,5 từ mức 27,2 của tháng trước",
   "20:32 Vĩ mô 7033: Chỉ số việc làm sản xuất của Fed New York tháng 12 tăng lên 25 từ mức 18,1 của tháng trước",
-  "20:44 Vĩ mô 7034: Hoạt động sản xuất New York mở rộng trong tháng 12; chỉ số việc làm đạt mức cao kỷ lục"
+  "20:44 Vĩ mô 7034: Hoạt động sản xuất New York mở rộng trong tháng 12; chỉ số việc làm đạt mức cao kỷ lục",
+  "20:58 Năng lượng 7035: Nga nối lại xuất khẩu dầu thô sang Syria"
  ]
 }
