@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14278,
+  "SFI Thông tin FA": 14280,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1967
  },
@@ -2135,12 +2135,12 @@
   "c62b720a2973",
   "d52fd1e7aaf0",
   "c03ee1a1eec2",
-  "636160654bbe"
+  "636160654bbe",
+  "577670aac322",
+  "3c6347e18693"
  ],
- "luot": "2026-12-15 21:25",
+ "luot": "2026-12-15 21:30",
  "bai": [
-  "22:02 Vĩ mô 6753: Ngân hàng Trung ương châu Âu (ECB) đã bổ nhiệm Hernández de Cos làm chủ tịch tiếp theo, có hiệu lực từ ngày 8/2 năm sau",
-  "22:03 Vĩ mô 6754: Ngân hàng Trung ương Châu Âu đã bổ nhiệm Brunnermeier vào Hội đồng Điều hành, có hiệu lực từ ngày 1 tháng 6 năm 2027",
   "22:16 Vĩ mô 6755: ECB ủng hộ Hernández de Cos kế nhiệm bà Lagarde làm Chủ tịch",
   "22:20 Năng lượng 6756: Orano: Giá uranium hiện tại đủ hỗ trợ phát triển mỏ mới; nhu cầu có thể tăng gấp đôi vào năm 2040",
   "22:24 Nguyên liệu công nghiệp 6757: Ngành đường bước vào vụ mới với tồn kho hơn 176.000 tấn",
@@ -2338,6 +2338,8 @@
   "21:08 Năng lượng 7037: Nhập khẩu LNG châu Âu gần mức kỷ lục tuần",
   "21:18 Năng lượng 7038: Giám đốc điều hành BP cho biết nhu cầu dầu tăng từ hóa dầu, phát điện và thị trường mới nổi sẽ bù đắp mức giảm do xe điện",
   "21:20 Năng lượng 7039: BP: Nhu cầu dầu và khí đốt sẽ tăng 5%-10% trong thập kỷ tới",
-  "21:22 Nông sản 7040: Nga tuyên bố tấn công tàu chở hàng tại cảng Odesa"
+  "21:22 Nông sản 7040: Nga tuyên bố tấn công tàu chở hàng tại cảng Odesa",
+  "21:26 Năng lượng 7041: Giám đốc điều hành BP cho biết sản lượng dầu và khí đốt dự kiến giảm xuống khoảng 2,1 triệu thùng quy đổi/ngày trước khi tăng trở lại",
+  "21:28 Kim loại 7042: Hải quan CHDC Congo tạm cấm 45 nhà sản xuất đồng xuất khẩu"
  ]
 }
