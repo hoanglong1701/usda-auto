@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14280,
+  "SFI Thông tin FA": 14282,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1967
  },
@@ -2137,11 +2137,11 @@
   "c03ee1a1eec2",
   "636160654bbe",
   "577670aac322",
-  "3c6347e18693"
+  "3c6347e18693",
+  "0d10d3c18390"
  ],
- "luot": "2026-12-15 21:35",
+ "luot": "2026-12-15 21:40",
  "bai": [
-  "22:16 Vĩ mô 6755: ECB ủng hộ Hernández de Cos kế nhiệm bà Lagarde làm Chủ tịch",
   "22:20 Năng lượng 6756: Orano: Giá uranium hiện tại đủ hỗ trợ phát triển mỏ mới; nhu cầu có thể tăng gấp đôi vào năm 2040",
   "22:24 Nguyên liệu công nghiệp 6757: Ngành đường bước vào vụ mới với tồn kho hơn 176.000 tấn",
   "22:26 Năng lượng 6758: Bộ Tài chính Mỹ cho phép một số dịch vụ liên quan đến Sakhalin-2 tiếp tục đến ngày 18/06/2027",
@@ -2340,6 +2340,7 @@
   "21:20 Năng lượng 7039: BP: Nhu cầu dầu và khí đốt sẽ tăng 5%-10% trong thập kỷ tới",
   "21:22 Nông sản 7040: Nga tuyên bố tấn công tàu chở hàng tại cảng Odesa",
   "21:26 Năng lượng 7041: Giám đốc điều hành BP cho biết sản lượng dầu và khí đốt dự kiến giảm xuống khoảng 2,1 triệu thùng quy đổi/ngày trước khi tăng trở lại",
-  "21:28 Kim loại 7042: Hải quan CHDC Congo tạm cấm 45 nhà sản xuất đồng xuất khẩu"
+  "21:28 Kim loại 7042: Hải quan CHDC Congo tạm cấm 45 nhà sản xuất đồng xuất khẩu",
+  "21:37 Vĩ mô 7043: Chuyên gia XM cho biết BOJ có thể khó biện minh cho can thiệp hỗ trợ đồng yên khi yên xuống đáy hơn bốn tháng"
  ]
 }
