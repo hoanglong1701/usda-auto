@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14121,
+  "SFI Thông tin FA": 14124,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1942
  },
@@ -2018,13 +2018,13 @@
   "5a166ebb54f4",
   "64766e1b50ca",
   "574d4fd56394",
-  "a323f5905916"
+  "a323f5905916",
+  "db7f9743236e",
+  "1d04713fe9ad",
+  "73c3e8fc9b25"
  ],
- "luot": "2026-12-15 09:50",
+ "luot": "2026-12-15 09:55",
  "bai": [
-  "09:57 Kim loại 6549: Các nhà luyện đồng hàng đầu Trung Quốc kêu gọi cắt giảm sản lượng chung hơn 10%",
-  "10:04 Nông sản 6550: Giá đậu tương trái chiều khi xuất khẩu đậu tương hữu cơ không biến đổi gen của Trung Quốc tăng, ngày 14 tháng 12 năm 2026: 0,94 EUR/kg FOB",
-  "10:05 Vĩ mô 6575: Hợp đồng methanol kỳ hạn giao dịch sôi động nhất chạm ngưỡng giảm 6% trong ngày, giảm 6,01% xuống 3.002 nhân dân tệ/tấn",
   "10:31 Kim loại 6576: Giá các hợp đồng tương lai trong nước Trung Quốc đa phần giảm vào phiên sáng",
   "11:24 Vĩ mô 6604: Goldman Sachs dự báo Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất 25 điểm cơ bản vào tháng 12/2026, đẩy sớm dự báo trước đó về đợt tăng lãi suất vào tháng…",
   "11:57 Nông sản 6613: Nga tấn công bốn tàu hàng Ukraine phục vụ mục đích quân sự ở Biển Đen",
@@ -2221,6 +2221,9 @@
   "09:06 Vĩ mô 6844: Diện tích bán nhà mới của Trung Quốc giảm 14,6% so với cùng kỳ xuống 663,77 triệu m² trong tháng 1-11",
   "09:18 Vĩ mô 6845: Bộ Thương mại Trung Quốc và Unctad công bố hai báo cáo về hợp tác thương mại và đầu tư G20",
   "09:30 Vĩ mô 6846: UBS dự báo BOJ có thể linh hoạt điều chỉnh lãi suất, kỳ vọng tăng lên 1,5% trong tháng này",
-  "09:40 Vĩ mô 6847: Bộ trưởng Thương mại Ấn Độ cho biết: Bộ trưởng: Thỏa thuận có các biện pháp bảo vệ để xử lý mọi mức thuế quan trong tương lai và duy trì lợi thế cạnh tranh"
+  "09:40 Vĩ mô 6847: Bộ trưởng Thương mại Ấn Độ cho biết: Bộ trưởng: Thỏa thuận có các biện pháp bảo vệ để xử lý mọi mức thuế quan trong tương lai và duy trì lợi thế cạnh tranh",
+  "09:50 Vĩ mô 6848: Bộ trưởng Thương mại Ấn Độ cho biết: Cam kết mua 500 tỷ USD hàng hóa từ Mỹ sẽ bao gồm quan điểm khu vực tư nhân, nhưng ông tin mục tiêu này sẽ đạt được",
+  "09:51 Vĩ mô 6849: Ấn Độ có thể mua máy bay và thiết bị trung tâm dữ liệu từ Mỹ, với tổng giá trị mua hàng có thể vượt 500 tỷ USD trong dài hạn, theo Bộ trưởng Thương mại Ấn Độ",
+  "09:53 Vĩ mô 6850: Khối lượng giao dịch ETF CSI 500 của Harvest tăng vọt, đạt 1,5 tỷ nhân dân tệ, cao hơn tổng khối lượng cả ngày hôm qua hơn 580%"
  ]
 }
