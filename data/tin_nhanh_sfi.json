@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14088,
+  "SFI Thông tin FA": 14089,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1939
  },
@@ -1988,11 +1988,11 @@
   "45683e3bf914",
   "820e1a2cea7d",
   "83f892e7fca3",
-  "6a5beb9560a8"
+  "6a5beb9560a8",
+  "7bf7e9cbae67"
  ],
- "luot": "2026-12-15 07:15",
+ "luot": "2026-12-15 07:20",
  "bai": [
-  "02:42 Năng lượng 6514: Quân đội Mỹ cho biết không có tàu nào thực hiện hành trình quốc tế qua eo biển Hormuz đã bị trúng thủy lôi",
   "03:32 Năng lượng 6516: Iraq cho biết sẽ ở lại OPEC trong khi tìm cách tăng xuất khẩu dầu",
   "04:45 Nông sản 6517: Doanh số bán lẻ qua thẻ điện tử của New Zealand, đã điều chỉnh theo mùa vụ, giảm 0,5% trong tháng 11 so với tháng trước",
   "06:50 Năng lượng 6518: Guojin Securities: thị trường LNG năm 2027 có thể nới lỏng nhẹ",
@@ -2191,6 +2191,7 @@
   "05:26 Kim loại 6812: Canada công bố khung khoáng sản quan trọng quốc phòng đầu tiên, liệt kê 18 khoáng sản",
   "05:31 Kim loại 6813: Kent (Phó Thống đốc RBA): Ngân hàng Dự trữ Úc đã bán khoảng 36 tấn vàng, chỉ thấp hơn một nửa lượng dự trữ",
   "06:18 Năng lượng 6814: Giá dầu dao động gần đáy 4 tháng khi thị trường cân nhắc nguồn cung dư thừa năm tới",
-  "06:36 Năng lượng 6815: Cơ quan Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo đã được xác nhận về một sự cố tại eo biển Hormuz"
+  "06:36 Năng lượng 6815: Cơ quan Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo đã được xác nhận về một sự cố tại eo biển Hormuz",
+  "07:17 Kim loại 6816: Theo CITIC Securities, chính sách tiền tệ dưới thời Warsh có dư địa nới lỏng hơn"
  ]
 }
