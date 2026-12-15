@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14232,
+  "SFI Thông tin FA": 14233,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1963
  },
@@ -2107,11 +2107,11 @@
   "0cef9afb833c",
   "1b97a6a8aea3",
   "737f5c268850",
-  "9519ffe26c04"
+  "9519ffe26c04",
+  "e459fe5f9fb4"
  ],
- "luot": "2026-12-15 18:37",
+ "luot": "2026-12-15 18:45",
  "bai": [
-  "20:00 Năng lượng 6725: OPEC đã cắt giảm dự báo tăng trưởng nhu cầu dầu toàn cầu năm 2026 xuống 120.000 thùng/ngày từ mức 180.000 thùng/ngày, đồng thời giữ nguyên dự báo năm 2027 ở…",
   "20:01 Năng lượng 6726: Báo cáo tháng của OPEC – sản lượng dầu thô từng nước: Saudi Arabia cho OPEC biết sản lượng dầu thô của nước này trong tháng 11 đạt 9,3 triệu thùng/ngày, giảm…",
   "20:02 Năng lượng 6727: Theo báo cáo tháng của OPEC, sản lượng dầu thô của Nga trong tháng 11 giảm 218.000 thùng/ngày, xuống còn 8,488 triệu thùng/ngày",
   "20:04 Năng lượng 6728: Theo báo cáo tháng của OPEC, Saudi Arabia cho biết sản lượng dầu thô của nước này trong tháng 11 đạt 9,3 triệu thùng/ngày, giảm 12% so với mức 10,563 triệu…",
@@ -2310,6 +2310,7 @@
   "18:10 Vĩ mô 7006: Khảo sát BofA: 59% nhà đầu tư kỳ vọng Fed kết thúc chu kỳ tăng lãi suất trong quý I/2027",
   "18:19 Nông sản 7007: Hiệp hội ngành Ấn Độ dự báo nhập khẩu đậu tương 2026/27 giảm xuống 500.000 tấn",
   "18:19 Nông sản 7008: Theo Hiệp hội ngành Ấn Độ, nhập khẩu giảm và sản lượng sụt do El Niño sẽ giữ giá đậu tương ở mức cao",
-  "18:19 Nông sản 7009: Theo các nhà giao dịch, người mua Ấn Độ đang tránh đậu tương có xuất xứ từ Niger do cuộc điều tra hải quan, chuyển sang mua từ Benin và Togo"
+  "18:19 Nông sản 7009: Theo các nhà giao dịch, người mua Ấn Độ đang tránh đậu tương có xuất xứ từ Niger do cuộc điều tra hải quan, chuyển sang mua từ Benin và Togo",
+  "18:40 Năng lượng 7010: Anh rút lại kế hoạch sưởi ấm bằng hydro, ưu tiên bơm nhiệt"
  ]
 }
