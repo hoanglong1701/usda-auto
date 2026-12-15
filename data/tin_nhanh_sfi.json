@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14180,
+  "SFI Thông tin FA": 14181,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1956
  },
@@ -2064,11 +2064,11 @@
   "c5e5c843d4c1",
   "9e5e8c6c9b18",
   "d87537375497",
-  "276e5937621f"
+  "276e5937621f",
+  "ed97470dbec5"
  ],
- "luot": "2026-12-15 14:55",
+ "luot": "2026-12-15 15:00",
  "bai": [
-  "16:03 Vĩ mô 6679: Theo PBOC, tổng nguồn tài trợ dư nợ cho nền kinh tế thực đạt 470,67 nghìn tỷ nhân dân tệ vào cuối tháng 11 năm 2026, tăng 7% so với cùng kỳ năm ngoái",
   "16:04 Vĩ mô 6680: Để duy trì thanh khoản dồi dào trong hệ thống ngân hàng, PBOC sẽ tiến hành hoạt động repo ngược 14 ngày trị giá 400 tỷ nhân dân tệ vào ngày 15 tháng 12 năm…",
   "16:05 Nguyên liệu công nghiệp 6681: Các nhà máy đường ở Sindh đe dọa ngừng sản xuất trừ khi mức giá mía rupee/maund bị rút lại hoặc điều chỉnh",
   "16:05 Nguyên liệu công nghiệp 6682: Ấn Độ cho phép nhập khẩu đường thô không giới hạn, miễn thuế đến tháng 7/2027: tác động tới các nhà máy đường, giá cả và người tiêu dùng",
@@ -2267,6 +2267,7 @@
   "14:44 Kim loại 6954: Theo Sở Giao dịch Vàng Thượng Hải, hợp đồng vàng Thượng Hải - New York NYAuTN12 sẽ thanh toán giao nhận vào ngày 15/12/2026 ở mức 798,10 nhân dân tệ/gram",
   "14:45 Vĩ mô 6955: Xi Jinping kêu gọi G20 thúc đẩy tăng trưởng toàn cầu, nêu bật cơ hội đầu tư tại Trung Quốc",
   "14:47 Nguyên liệu công nghiệp 6956: Nhập khẩu dầu cọ của Ấn Độ đạt mức cao nhất trong 15 tháng khi các nhà máy lọc chuyển từ dầu cạnh tranh",
-  "14:49 Vĩ mô 6957: Lợi suất trái phiếu Chính phủ Đức kỳ hạn 10 năm dao động gần mức thấp nhất 4 tháng, do tâm lý rủi ro mong manh thúc đẩy nhu cầu trú ẩn an toàn và giá năng…"
+  "14:49 Vĩ mô 6957: Lợi suất trái phiếu Chính phủ Đức kỳ hạn 10 năm dao động gần mức thấp nhất 4 tháng, do tâm lý rủi ro mong manh thúc đẩy nhu cầu trú ẩn an toàn và giá năng…",
+  "14:56 Vĩ mô 6958: Chỉ số đô la Mỹ (DXY) tăng lên 106,08, cao nhất trong 21 tháng, nhờ kinh tế Mỹ mạnh và kỳ vọng Fed tiếp tục tăng lãi suất"
  ]
 }
