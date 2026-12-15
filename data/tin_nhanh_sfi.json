@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14257,
+  "SFI Thông tin FA": 14261,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1966
  },
@@ -2125,13 +2125,13 @@
   "88b03dc21bcd",
   "70836dd09a83",
   "e09fb7893b8b",
-  "96874561552c"
+  "96874561552c",
+  "fb8dc22bfe77",
+  "d259350f3a10",
+  "750228550f49"
  ],
- "luot": "2026-12-15 20:30",
+ "luot": "2026-12-15 20:35",
  "bai": [
-  "20:38 Kim loại 6743: Theo LME, trần phần bù giá giao ngay và cơ chế hoãn giao hợp đồng nhôm cũng sẽ được cắt giảm 50%, có hiệu lực từ thứ Ba ngày 15/12",
-  "20:40 Kim loại 6744: LME lần thứ ba can thiệp nhằm hạn chế tình trạng thắt chặt nguồn cung (squeeze) trên thị trường nhôm",
-  "20:55 Kim loại 6745: LME can thiệp lần thứ ba nhằm hạn chế tình trạng thắt chặt nguồn cung trên thị trường nhôm",
   "21:03 Nông sản 6746: Thủ tướng Romania cho biết: Nga là mối đe dọa lớn nhất ở khu vực Biển Đen",
   "21:14 Năng lượng 6747: Houthi cảnh báo sơ tán tại cảng Jeddah của Saudi Arabia",
   "21:15 Năng lượng 6748: Petrobras cho biết hoạt động sản xuất tại mỏ Albacora đã được khôi phục",
@@ -2328,6 +2328,9 @@
   "20:20 Vĩ mô 7025: Greer (USTR): Không kỳ vọng sẽ gia hạn thỏa thuận đình chiến thương mại với Trung Quốc tại G20",
   "20:21 Vĩ mô 7028: Greer (USTR): Ông thích gia hạn thỏa thuận đình chiến thương mại với Trung Quốc trong thời gian ngắn hơn",
   "20:23 Kim loại 7029: Phí xử lý đồng cải thiện nhẹ khi cuộc đua mua quặng hạ nhiệt; các nhà sản xuất niêm yết xác nhận",
-  "20:30 Vĩ mô 7030: Chỉ số sản xuất Fed New York tháng 12 tăng lên 15,9, vượt dự báo 10 và cao hơn mức 7,8 của kỳ trước"
+  "20:30 Vĩ mô 7030: Chỉ số sản xuất Fed New York tháng 12 tăng lên 15,9, vượt dự báo 10 và cao hơn mức 7,8 của kỳ trước",
+  "20:31 Kim loại 7031: Giá vào giao ngay giảm nhanh 10 USD sau khi số liệu PPI của Mỹ được công bố, tiệm cận mốc 3.700 USD/oz",
+  "20:32 Vĩ mô 7032: Chỉ số giá nhận được (đầu vào) của Fed New York tháng 12 tăng lên 35,5 từ mức 27,2 của tháng trước",
+  "20:32 Vĩ mô 7033: Chỉ số việc làm sản xuất của Fed New York tháng 12 tăng lên 25 từ mức 18,1 của tháng trước"
  ]
 }
