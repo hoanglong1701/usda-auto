@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14177,
+  "SFI Thông tin FA": 14180,
   "SFI - Báo cáo hàng hóa": 437,
-  "SFI Thông tin Nông sản": 1955
+  "SFI Thông tin Nông sản": 1956
  },
  "hash": [
   "42fcba482763",
@@ -2061,13 +2061,13 @@
   "cdfb2707aa36",
   "c6675b3745be",
   "ba82e219550c",
-  "c5e5c843d4c1"
+  "c5e5c843d4c1",
+  "9e5e8c6c9b18",
+  "d87537375497",
+  "276e5937621f"
  ],
- "luot": "2026-12-15 14:45",
+ "luot": "2026-12-15 14:50",
  "bai": [
-  "16:02 Vĩ mô 6676: Theo Ngân hàng trung ương Trung Quốc, dư nợ cho vay bằng nội tệ và ngoại tệ đạt tổng cộng 287,49 nghìn tỷ nhân dân tệ vào cuối tháng 11, tăng 4,6% so với cùng…",
-  "16:02 Vĩ mô 6677: Cung tiền M1 của Trung Quốc tháng 11 tăng 4,2% so với cùng kỳ, thấp hơn dự báo và thấp hơn mức 4,4% của kỳ trước",
-  "16:02 Vĩ mô 6678: Theo PBOC, các khoản cho vay bằng Nhân dân tệ tăng 11,64 nghìn tỷ Nhân dân tệ và tiền gửi tăng 23,03 nghìn tỷ Nhân dân tệ trong 11 tháng đầu năm",
   "16:03 Vĩ mô 6679: Theo PBOC, tổng nguồn tài trợ dư nợ cho nền kinh tế thực đạt 470,67 nghìn tỷ nhân dân tệ vào cuối tháng 11 năm 2026, tăng 7% so với cùng kỳ năm ngoái",
   "16:04 Vĩ mô 6680: Để duy trì thanh khoản dồi dào trong hệ thống ngân hàng, PBOC sẽ tiến hành hoạt động repo ngược 14 ngày trị giá 400 tỷ nhân dân tệ vào ngày 15 tháng 12 năm…",
   "16:05 Nguyên liệu công nghiệp 6681: Các nhà máy đường ở Sindh đe dọa ngừng sản xuất trừ khi mức giá mía rupee/maund bị rút lại hoặc điều chỉnh",
@@ -2264,6 +2264,9 @@
   "14:22 Nông sản 6951: Giá lúa mì giảm ở châu Âu, 15/12/2026 0,25 EUR/kg FOB",
   "14:29 Vĩ mô 6952: Yên Nhật giảm xuống dưới 162 USD, mức yếu nhất kể từ khi Nhật can thiệp hồi tháng 7",
   "14:32 Kim loại 6953: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,09% lên 799 nhân dân tệ/gram khi đóng cửa phiên 15/12, trong khi bạc T+D giảm 1,14% xuống 10.160 nhân dân…",
-  "14:44 Kim loại 6954: Theo Sở Giao dịch Vàng Thượng Hải, hợp đồng vàng Thượng Hải - New York NYAuTN12 sẽ thanh toán giao nhận vào ngày 15/12/2026 ở mức 798,10 nhân dân tệ/gram"
+  "14:44 Kim loại 6954: Theo Sở Giao dịch Vàng Thượng Hải, hợp đồng vàng Thượng Hải - New York NYAuTN12 sẽ thanh toán giao nhận vào ngày 15/12/2026 ở mức 798,10 nhân dân tệ/gram",
+  "14:45 Vĩ mô 6955: Xi Jinping kêu gọi G20 thúc đẩy tăng trưởng toàn cầu, nêu bật cơ hội đầu tư tại Trung Quốc",
+  "14:47 Nguyên liệu công nghiệp 6956: Nhập khẩu dầu cọ của Ấn Độ đạt mức cao nhất trong 15 tháng khi các nhà máy lọc chuyển từ dầu cạnh tranh",
+  "14:49 Vĩ mô 6957: Lợi suất trái phiếu Chính phủ Đức kỳ hạn 10 năm dao động gần mức thấp nhất 4 tháng, do tâm lý rủi ro mong manh thúc đẩy nhu cầu trú ẩn an toàn và giá năng…"
  ]
 }
