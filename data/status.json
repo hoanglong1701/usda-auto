@@ -6,8 +6,8 @@
  },
  "insp": {
   "ok": true,
-  "at": "2026-12-15T13:22:57Z",
-  "msg": "da cap nhat tuan 2026-12-10"
+  "at": "2026-12-15T22:00:07Z",
+  "msg": "khong co bao cao moi (tuan 2026-12-10)"
  },
  "prog": {
   "ok": true,
@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-15T20:55:01Z",
-  "msg": "48 trang, lan 1 tb 1602 ms, lan 2 tb 1564 ms, 48/48 trang co cache"
+  "at": "2026-12-15T22:00:21Z",
+  "msg": "48 trang, lan 1 tb 1286 ms, lan 2 tb 981 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -206,7 +206,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-15T20:54:46Z",
+  "at": "2026-12-15T22:00:09Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
