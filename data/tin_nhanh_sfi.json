@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14101,
+  "SFI Thông tin FA": 14102,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1941
  },
@@ -1995,11 +1995,11 @@
   "02ae650cd227",
   "818daf5738f3",
   "d7348b88bd34",
-  "a9fe1bdf7e86"
+  "a9fe1bdf7e86",
+  "f6934ddc2754"
  ],
- "luot": "2026-12-15 08:20",
+ "luot": "2026-12-15 08:25",
  "bai": [
-  "06:51 Vĩ mô 6522: Theo BoJ Tankan, chỉ số việc làm của tất cả các công ty tháng 12 ở mức -38",
   "06:51 Vĩ mô 6523: Theo BoJ Tankan, tất cả doanh nghiệp Nhật Bản dự báo tỷ giá EUR/JPY trung bình ở mức 178,38 yen trong năm tài chính 2026/27",
   "06:51 Vĩ mô 6524: Theo BoJ Tankan, các doanh nghiệp nhỏ Nhật Bản dự kiến chi tiêu vốn năm tài chính 2026/27 giảm 3,6% (khảo sát: giảm 1,8%)",
   "06:51 Vĩ mô 6525: Theo Boj tankan, chỉ số công suất sản xuất của các nhà sản xuất lớn tháng 12 giảm xuống -4 từ -2 trong tháng 9",
@@ -2198,6 +2198,7 @@
   "07:42 Vĩ mô 6819: Xi (Chủ tịch Trung Quốc): Thúc đẩy hợp tác cùng có lợi giữa Trung Quốc và Anh dựa trên sự tôn trọng lẫn nhau phục vụ lợi ích chung của hai bên",
   "07:42 Nông sản 6820: Phong tỏa Biển Đen gây thiệt hại cho xuất khẩu lúa mì Nga nhiều hơn so với Ukraine",
   "08:02 Kim loại 6823: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 1,14% xuống 789,2 nhân dân tệ/gram trong phiên giao dịch sớm thứ Ba ngày 15/12",
-  "08:05 Vĩ mô 6824: Hợp đồng tương lai LPG2701 giảm 5,43% xuống 5.419 nhân dân tệ/tấn, khối lượng giao dịch đạt khoảng 8,13 tỷ nhân dân tệ"
+  "08:05 Vĩ mô 6824: Hợp đồng tương lai LPG2701 giảm 5,43% xuống 5.419 nhân dân tệ/tấn, khối lượng giao dịch đạt khoảng 8,13 tỷ nhân dân tệ",
+  "08:21 Vĩ mô 6825: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 181,5 tỷ nhân dân tệ, với tổng giá trị chào mua và trao thầu là 181,5 tỷ nhân dân tệ"
  ]
 }
