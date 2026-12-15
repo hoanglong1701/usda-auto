@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14118,
+  "SFI Thông tin FA": 14119,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1942
  },
@@ -2015,11 +2015,11 @@
   "6821af623d04",
   "6a1b01619f81",
   "90a00a3b5616",
-  "5a166ebb54f4"
+  "5a166ebb54f4",
+  "64766e1b50ca"
  ],
- "luot": "2026-12-15 09:19",
+ "luot": "2026-12-15 09:20",
  "bai": [
-  "09:29 Năng lượng 6542: Hợp đồng khí tự nhiên tương lai tháng gần nhất tại Hà Lan giảm gần 5% xuống 71 euro/megawatt-giờ",
   "09:43 Kim loại 6546: Theo ANZ, đợt bán tháo cổ phiếu công nghệ làm dấy lên lo ngại về nhu cầu đồng, gây áp lực lên giá",
   "09:45 Vĩ mô 6547: Hợp đồng tương lai chip PET cấp chai của Trung Quốc (contract chính) chạm mức giảm tối đa, giảm 6,02% xuống 7.614 nhân dân tệ/tấn",
   "09:57 Kim loại 6549: Các nhà luyện đồng hàng đầu Trung Quốc kêu gọi cắt giảm sản lượng chung hơn 10%",
@@ -2218,6 +2218,7 @@
   "09:02 Vĩ mô 6841: Đầu tư tài sản cố định đô thị của Trung Quốc giảm 0,57% so với tháng trước trong tháng 11, so với mức giảm 2,93% của tháng trước đó",
   "09:02 Năng lượng 6842: Sản lượng than công nghiệp của Trung Quốc giảm 7,7% so với cùng kỳ trong tháng 11; sản lượng dầu thô tăng",
   "09:03 Năng lượng 6843: Sản lượng điện công nghiệp Trung Quốc tăng 2,5% so với cùng kỳ trong tháng 11",
-  "09:06 Vĩ mô 6844: Diện tích bán nhà mới của Trung Quốc giảm 14,6% so với cùng kỳ xuống 663,77 triệu m² trong tháng 1-11"
+  "09:06 Vĩ mô 6844: Diện tích bán nhà mới của Trung Quốc giảm 14,6% so với cùng kỳ xuống 663,77 triệu m² trong tháng 1-11",
+  "09:18 Vĩ mô 6845: Bộ Thương mại Trung Quốc và Unctad công bố hai báo cáo về hợp tác thương mại và đầu tư G20"
  ]
 }
