@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14316,
+  "SFI Thông tin FA": 14318,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1971
  },
@@ -2154,11 +2154,11 @@
   "424c9fa0b080",
   "0ff33750d7cb",
   "f973df1fb63f",
-  "ae8053055cc0"
+  "ae8053055cc0",
+  "06296c983a07"
  ],
- "luot": "2026-12-15 23:55",
+ "luot": "2026-12-16 00:00",
  "bai": [
-  "23:32 Vĩ mô 6774: Trump: Kinh tế Mỹ sẽ tăng trưởng chưa từng có nếu Fed cắt lãi suất, cáo buộc Fed không làm tròn nhiệm vụ",
   "23:37 Năng lượng 6775: Thái tử Ả Rập Xê Út: Ả Rập Xê Út đang ở thời điểm then chốt giữa các căng thẳng địa chính trị",
   "23:38 Kim loại 6776: Giá bạc giao ngay giảm 4% trong phiên, xuống 42,08 USD/ounce",
   "23:51 Vĩ mô 6777: Xi: G20 cần tăng cường phối hợp chính sách và ủng hộ thương mại đa phương, phản đối bảo hộ",
@@ -2357,6 +2357,7 @@
   "23:32 Vĩ mô 7063: Đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 6 tuần: lãi suất cao nhất 4,135%, so với 4,13% trước đó",
   "23:37 Kim loại 7064: Congo tạm hạn chế xuất khẩu của 45 nhà sản xuất đồng, cobalt",
   "23:51 Năng lượng 7065: Theo INA, một tàu chở dầu nước ngoài đã bị UAV tấn công ngoài khơi Basra, Iraq",
-  "23:53 Nông sản 7066: Brazil cắt giảm dự báo xuất khẩu đậu tương 3 triệu tấn khi cạnh tranh từ Mỹ gia tăng"
+  "23:53 Nông sản 7066: Brazil cắt giảm dự báo xuất khẩu đậu tương 3 triệu tấn khi cạnh tranh từ Mỹ gia tăng",
+  "23:57 Năng lượng 7069: Theo Fars News của Iran, Lực lượng Hải quân Vệ binh Cách mạng Hồi giáo Iran tuyên bố đã bắt giữ tàu mặt nước không người lái thứ ba của Mỹ tại eo biển Hormuz"
  ]
 }
