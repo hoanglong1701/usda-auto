@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14375,
+  "SFI Thông tin FA": 14376,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1975
+  "SFI Thông tin Nông sản": 1976
  },
  "hash": [
   "42fcba482763",
@@ -2191,11 +2191,11 @@
   "2330539f024f",
   "f51f01fd973f",
   "61267be6a6ab",
-  "a74317b37153"
+  "a74317b37153",
+  "f60b400ad144"
  ],
- "luot": "2026-12-16 03:10",
+ "luot": "2026-12-16 03:15",
  "bai": [
-  "07:42 Vĩ mô 6819: Xi (Chủ tịch Trung Quốc): Thúc đẩy hợp tác cùng có lợi giữa Trung Quốc và Anh dựa trên sự tôn trọng lẫn nhau phục vụ lợi ích chung của hai bên",
   "07:42 Nông sản 6820: Phong tỏa Biển Đen gây thiệt hại cho xuất khẩu lúa mì Nga nhiều hơn so với Ukraine",
   "08:02 Kim loại 6823: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 1,14% xuống 789,2 nhân dân tệ/gram trong phiên giao dịch sớm thứ Ba ngày 15/12",
   "08:05 Vĩ mô 6824: Hợp đồng tương lai LPG2701 giảm 5,43% xuống 5.419 nhân dân tệ/tấn, khối lượng giao dịch đạt khoảng 8,13 tỷ nhân dân tệ",
@@ -2394,6 +2394,7 @@
   "02:42 Năng lượng 7102: Tuyên bố chung G20: Hàng hải tự do, an toàn và có thể dự đoán là yếu tố then chốt cho tăng trưởng",
   "02:42 Nguyên liệu công nghiệp 7103: Cập nhật thị trường: Giá cà phê tương lai được hỗ trợ bởi lực mua bù khi đồng USD suy yếu",
   "03:00 Vĩ mô 7104: Williams (Fed): Hoạt động của Fed và kỳ vọng thị trường về các hoạt động này đã thắt chặt đáng kể điều kiện tài chính",
-  "03:01 Vĩ mô 7105: Williams (Fed): Tăng trưởng tiền lương cho thấy thị trường lao động hiện không căng thẳng"
+  "03:01 Vĩ mô 7105: Williams (Fed): Tăng trưởng tiền lương cho thấy thị trường lao động hiện không căng thẳng",
+  "03:14 Nông sản 7106: Các nhà sản xuất lúa mì châu Âu củng cố vị thế trong bối cảnh Biển Đen bị phong tỏa"
  ]
 }
