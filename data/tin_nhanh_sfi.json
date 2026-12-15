@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14255,
+  "SFI Thông tin FA": 14257,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1966
  },
@@ -2124,11 +2124,11 @@
   "3e62990bf2a6",
   "88b03dc21bcd",
   "70836dd09a83",
-  "e09fb7893b8b"
+  "e09fb7893b8b",
+  "96874561552c"
  ],
- "luot": "2026-12-15 20:25",
+ "luot": "2026-12-15 20:30",
  "bai": [
-  "20:37 Kim loại 6742: LME cắt giảm 50% phần bù thanh khoản trong quy định cho vay nhôm của mình",
   "20:38 Kim loại 6743: Theo LME, trần phần bù giá giao ngay và cơ chế hoãn giao hợp đồng nhôm cũng sẽ được cắt giảm 50%, có hiệu lực từ thứ Ba ngày 15/12",
   "20:40 Kim loại 6744: LME lần thứ ba can thiệp nhằm hạn chế tình trạng thắt chặt nguồn cung (squeeze) trên thị trường nhôm",
   "20:55 Kim loại 6745: LME can thiệp lần thứ ba nhằm hạn chế tình trạng thắt chặt nguồn cung trên thị trường nhôm",
@@ -2327,6 +2327,7 @@
   "20:15 Vĩ mô 7024: Thay đổi việc làm hàng tuần theo ADP tháng 11 ở Mỹ: 1K | Dự báo: - ; Kỳ trước: 9K",
   "20:20 Vĩ mô 7025: Greer (USTR): Không kỳ vọng sẽ gia hạn thỏa thuận đình chiến thương mại với Trung Quốc tại G20",
   "20:21 Vĩ mô 7028: Greer (USTR): Ông thích gia hạn thỏa thuận đình chiến thương mại với Trung Quốc trong thời gian ngắn hơn",
-  "20:23 Kim loại 7029: Phí xử lý đồng cải thiện nhẹ khi cuộc đua mua quặng hạ nhiệt; các nhà sản xuất niêm yết xác nhận"
+  "20:23 Kim loại 7029: Phí xử lý đồng cải thiện nhẹ khi cuộc đua mua quặng hạ nhiệt; các nhà sản xuất niêm yết xác nhận",
+  "20:30 Vĩ mô 7030: Chỉ số sản xuất Fed New York tháng 12 tăng lên 15,9, vượt dự báo 10 và cao hơn mức 7,8 của kỳ trước"
  ]
 }
