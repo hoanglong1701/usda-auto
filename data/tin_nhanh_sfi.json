@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14161,
+  "SFI Thông tin FA": 14166,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1953
  },
@@ -2048,11 +2048,11 @@
   "7af7ea28e0f6",
   "e975ffae66bf",
   "c45b526158f7",
-  "cf4de85560fd"
+  "cf4de85560fd",
+  "68719ab1dd1c"
  ],
- "luot": "2026-12-15 14:00",
+ "luot": "2026-12-15 14:05",
  "bai": [
-  "14:33 Vĩ mô 6660: Trung Quốc bác bỏ cáo buộc chỉ bán mà không mua, nhập khẩu tháng 11 tăng nhanh nhất từ tháng 5/2021",
   "14:37 Vĩ mô 6661: Ballard (First Abu Dhabi Bank): Thanh khoản cuối năm suy giảm có thể hỗ trợ USD, gây sức ép lên tài sản rủi ro",
   "14:53 Vĩ mô 6662: Katayama (Bộ trưởng Tài chính Nhật Bản): Phát hành trái phiếu hàng năm dự kiến được duy trì ở mức đủ để giữ niềm tin thị trường",
   "14:59 Nông sản 6663: Giá đậu tương FOB Mỹ giảm xuống 0,51 EUR/kg ngày 14/12/2026 do dầu thực vật và dầu thô yếu, trong khi nhu cầu từ Trung Quốc và rủi ro thời tiết El Niño ở Nam…",
@@ -2251,6 +2251,7 @@
   "13:51 Kim loại 6935: Ấn Độ đã đấu giá 27 lô vàng trong một thập kỷ nhưng chưa mỏ mới nào đi vào sản xuất",
   "13:52 Vĩ mô 6936: Trung Quốc có nền tảng vững chắc để đạt các mục tiêu kinh tế cả năm, theo NBS",
   "13:56 Vĩ mô 6937: Thomas (SoFi): Fed nên tăng lãi suất thận trọng để tránh suy thoái",
-  "14:00 Vĩ mô 6938: Việc làm ở Anh tăng 114.000 trong ba tháng đến tháng 10, thấp hơn dự báo 165.000 và kỳ trước 155.000"
+  "14:00 Vĩ mô 6938: Việc làm ở Anh tăng 114.000 trong ba tháng đến tháng 10, thấp hơn dự báo 165.000 và kỳ trước 155.000",
+  "14:01 Năng lượng 6939: Các hợp đồng tương lai hàng hóa hoạt động mạnh nhất của Trung Quốc biến động trái chiều vào giữa phiên"
  ]
 }
