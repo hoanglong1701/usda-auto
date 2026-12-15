@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14195,
+  "SFI Thông tin FA": 14197,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1958
  },
@@ -2078,12 +2078,12 @@
   "fc6d5a0f68b6",
   "2121488bd5ae",
   "181be0c9bb6a",
-  "f67caf262efa"
+  "f67caf262efa",
+  "5285747e2281",
+  "2b2728ca1ccf"
  ],
- "luot": "2026-12-15 16:00",
+ "luot": "2026-12-15 16:05",
  "bai": [
-  "16:51 Vĩ mô 6695: Theo Mizuho, boE có thể giữ nguyên lãi suất vào thứ Năm",
-  "16:57 Nông sản 6696: Cơ quan Thống kê Quốc gia Anh (ONS) sẽ công bố dữ liệu lạm phát hàng tháng đã điều chỉnh theo mùa từ thứ Tư",
   "17:01 Kim loại 6697: Theo Norilsk Nickel (Nga), thặng dư niken toàn cầu dự kiến vượt 100.000 tấn trong năm 2026 và khoảng 100.000 tấn trong năm 2027",
   "17:02 Kim loại 6698: Norilsk Nickel dự kiến thâm hụt palladium toàn cầu ở mức 100.000 ounce trong năm 2026 và 200.000 ounce trong năm 2027, chưa tính đầu tư và thay đổi tồn kho",
   "17:05 Kim loại 6699: Theo Bộ Thương mại Ấn Độ, nhập khẩu vàng của Ấn Độ trong tháng 11 đạt 9,68 tỷ USD",
@@ -2281,6 +2281,8 @@
   "15:53 Vĩ mô 6975: Khảo sát BofA: 59% người được hỏi kỳ vọng chu kỳ tăng lãi suất của Fed sẽ kết thúc trong quý I/2027, trong khi 85% kỳ vọng chu kỳ này kết thúc trước tháng 7",
   "15:53 Vĩ mô 6976: Khảo sát BofA: Mua USD là giao dịch đông đúc nhất lần đầu tiên kể từ tháng 1/2023",
   "15:54 Kim loại 6977: Theo khảo sát của BofA, tỷ lệ người tham gia cho rằng vàng đang bị định giá thấp đạt mức kỷ lục, với 33% ròng",
-  "15:57 Vĩ mô 6978: Các tổ chức nước ngoài nắm giữ 3,28 nghìn tỷ nhân dân tệ trái phiếu liên ngân hàng Trung Quốc cuối tháng 11"
+  "15:57 Vĩ mô 6978: Các tổ chức nước ngoài nắm giữ 3,28 nghìn tỷ nhân dân tệ trái phiếu liên ngân hàng Trung Quốc cuối tháng 11",
+  "16:01 Năng lượng 6979: Hải quân IRGC Iran cảnh báo chủ tàu và công ty vận tải không nên tin vào cam kết an ninh của quân đội Mỹ",
+  "16:02 Kim loại 6980: Theo LME, tồn kho nhôm tăng 6.600 tấn, đồng tăng 3.925 tấn; kẽm giảm 900 tấn, thiếc giảm 105 tấn, chì giảm 775 tấn và niken giảm 4.848 tấn"
  ]
 }
