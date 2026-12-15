@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14134,
+  "SFI Thông tin FA": 14136,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1948
  },
@@ -2030,12 +2030,12 @@
   "b9012ed81654",
   "1ecd6287184b",
   "4c74e18afcff",
-  "e8b3be701c26"
+  "e8b3be701c26",
+  "5dde2801ff2b",
+  "6a8f90cff221"
  ],
- "luot": "2026-12-15 11:35",
+ "luot": "2026-12-15 11:40",
  "bai": [
-  "12:57 Năng lượng 6620: EU trừng phạt Giám đốc cơ quan khoáng sản Rwanda vì cáo buộc buôn bán khoáng sản xung đột",
-  "12:58 Kim loại 6621: Rio Tinto đang tiến gần tới mục tiêu sản xuất 1 triệu tấn đồng mỗi năm vào năm 2030",
   "13:10 Kim loại 6622: Rio Tinto dự kiến sản lượng đồng năm 2027 đạt 890.000-980.000 tấn",
   "13:10 Nông sản 6623: Giá đậu tương tại Canada giảm, ngày 14/12/2026",
   "13:11 Nguyên liệu công nghiệp 6624: Indonesia dự kiến xuất khẩu dầu cọ năm 2027 giảm hơn 10%",
@@ -2233,6 +2233,8 @@
   "10:16 Kim loại 6881: Hợp đồng bạc kỳ hạn gần nhất trên Sở Giao dịch Thượng Hải thu hẹp mức giảm trong ngày xuống còn 2%, giao dịch ở mức 10.084 nhân dân tệ/kg sau khi trước đó giảm…",
   "10:23 Kim loại 6907: Giá palladium giao ngay vượt 900 USD/ounce, tăng 1,96% trong phiên",
   "10:30 Nông sản 6911: Tại thời điểm đóng cửa phiên sáng, phần lớn các hợp đồng tương lai nội địa được giao dịch tích cực giảm giá",
-  "10:35 Nông sản 6912: Giá đậu tương giảm nhẹ tại Ấn Độ và Ukraine, ngày 15/12/2026 0,82 EUR/kg FOB"
+  "10:35 Nông sản 6912: Giá đậu tương giảm nhẹ tại Ấn Độ và Ukraine, ngày 15/12/2026 0,82 EUR/kg FOB",
+  "11:37 Vĩ mô 6918: Đồng yen tăng nhẹ khi rủi ro Nhật Bản can thiệp gia tăng",
+  "11:38 Năng lượng 6919: Giá dầu Brent vượt 85 USD/thùng, tăng 0,63% trong phiên"
  ]
 }
