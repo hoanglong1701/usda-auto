@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14434,
+  "SFI Thông tin FA": 14438,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1979
  },
@@ -2219,11 +2219,11 @@
   "24e7ed3f6eea",
   "74d2e3beb7ea",
   "c0c5c096300c",
-  "853b5120b73a"
+  "853b5120b73a",
+  "d28082b9e5c6"
  ],
- "luot": "2026-12-16 06:50",
+ "luot": "2026-12-16 06:55",
  "bai": [
-  "09:51 Vĩ mô 6849: Ấn Độ có thể mua máy bay và thiết bị trung tâm dữ liệu từ Mỹ, với tổng giá trị mua hàng có thể vượt 500 tỷ USD trong dài hạn, theo Bộ trưởng Thương mại Ấn Độ",
   "09:53 Vĩ mô 6850: Khối lượng giao dịch ETF CSI 500 của Harvest tăng vọt, đạt 1,5 tỷ nhân dân tệ, cao hơn tổng khối lượng cả ngày hôm qua hơn 580%",
   "09:58 Vĩ mô 6863: Doanh số bán lẻ thiết bị thông minh đeo được tại Trung Quốc tăng hơn 60% trong 11 tháng đầu năm",
   "09:59 Nông sản 6864: Giá ngô trái chiều tại Ukraine và Moldova, 15/12/2026",
@@ -2422,6 +2422,7 @@
   "06:44 Vĩ mô 7133: Theo báo cáo nhân viên IMF, lạm phát năm 2027 của Argentina dự báo ở mức 20%, cao hơn ước tính trước đó là 12,5%",
   "06:45 Vĩ mô 7134: Theo Báo cáo nhân viên IMF, thặng dư sơ cấp tiền mặt của Argentina dự báo đạt 1,4% GDP năm 2026, ổn định trong năm 2027",
   "06:47 Vĩ mô 7135: Trump chào đón Xi Jinping trước cuộc gặp thượng đỉnh Mỹ - Trung",
-  "06:49 Vĩ mô 7136: Theo báo cáo nhân viên IMF, dự báo tăng trưởng GDP năm 2026 của Argentina được cắt giảm xuống 1,0% từ mức 2,1% trong WEO tháng 10"
+  "06:49 Vĩ mô 7136: Theo báo cáo nhân viên IMF, dự báo tăng trưởng GDP năm 2026 của Argentina được cắt giảm xuống 1,0% từ mức 2,1% trong WEO tháng 10",
+  "06:51 Vĩ mô 7137: Theo báo cáo nhân viên IMF, dự báo tăng trưởng GDP năm 2027 của Argentina được cắt giảm xuống 3,0% từ mức 3,5% trong WEO tháng 10"
  ]
 }
