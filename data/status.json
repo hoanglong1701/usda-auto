@@ -258,5 +258,10 @@
   "ok": true,
   "at": "2026-12-15T04:34:20Z",
   "msg": "da ghi trang 6602: CPI 2026-11, PCE 2026-10, NFP 2026-11, 12 chuoi"
+ },
+ "noindex_tin_ngan_thu": {
+  "ok": true,
+  "at": "2026-12-15T07:02:55Z",
+  "msg": "(thu) 1109 bai trong cua so, 1074 se noindex"
  }
 }
