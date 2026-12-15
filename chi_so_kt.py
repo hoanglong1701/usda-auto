@@ -109,11 +109,56 @@ def nowcast():
     return out
 
 
+KV_CLE = ["EXPINF%dYR" % n for n in range(1, 11)]   # Fed Cleveland: lam phat ky vong binh quan n nam toi
+KV_TT = ["T5YIE", "T10YIE", "T5YIFR"]               # lam phat hoa von TIPS 5 nam, 10 nam, ky han 5 nam sau 5 nam
+
+
+def cuoi_cung(sid):
+    """(YYYY-MM-DD hoac YYYY-MM, gia tri) moi nhat khac null."""
+    x = [(t, v) for t, v in fred_ngay(sid) if v is not None]
+    return x[-1]
+
+
+def fred_ngay(sid):
+    """Nhu fred() nhung giu ngay day du, chi lay tu 2024 de nhe."""
+    key = os.environ.get("FRED_API_KEY", "").strip()
+    if key:
+        r = requests.get(FRED_API, params={"series_id": sid, "api_key": key, "file_type": "json",
+                                           "observation_start": "2024-01-01"},
+                         headers={"User-Agent": "gdhh247-chiso/1.0"}, timeout=60)
+        r.raise_for_status()
+        return [(o["date"], None if o["value"] in (".", "") else float(o["value"])) for o in r.json()["observations"]]
+    for lan in range(3):
+        try:
+            r = requests.get(FRED_CSV % sid + "&cosd=2024-01-01", headers={"User-Agent": "curl/8.0"}, timeout=60)
+            r.raise_for_status()
+            break
+        except requests.RequestException:
+            if lan == 2:
+                raise
+    return [(row[0], None if row[1] in (".", "") else float(row[1]))
+            for row in list(csv.reader(io.StringIO(r.text)))[1:] if len(row) == 2]
+
+
+def ky_vong():
+    """{"cle": {"t": thang, "v": [k1..k10]}, "tt": {ma: [ngay, gia tri]}}"""
+    cle = [cuoi_cung(s) for s in KV_CLE]
+    return {"cle": {"t": cle[0][0][:7], "v": [round(v, 3) for _, v in cle]},
+            "tt": {s: list(cuoi_cung(s)) for s in KV_TT}}
+
+
 def dung():
     s, cuoi = {}, {}
     for sid in CHUOI:
         s[sid], cuoi[sid] = lien_tuc(fred(sid))
     obj = {"s": s, "cuoi": cuoi, "asof": datetime.date.today().isoformat()}
+    try:
+        obj["kv"] = ky_vong()
+    except Exception as e:      # loi thi giu ky vong cu
+        print("ky vong loi:", e)
+        cu = doc_cu()
+        if cu.get("kv"):
+            obj["kv"] = cu["kv"]
     try:
         obj["nc"] = nowcast()
     except Exception as e:      # Fed Cleveland loi thi van ghi so FRED, trang giu nowcast cu
