@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14146,
+  "SFI Thông tin FA": 14147,
   "SFI - Báo cáo hàng hóa": 437,
-  "SFI Thông tin Nông sản": 1949
+  "SFI Thông tin Nông sản": 1950
  },
  "hash": [
   "42fcba482763",
@@ -2037,11 +2037,11 @@
   "04768e7c1d25",
   "98d9f01a18d2",
   "1ecae24d4648",
-  "6ef4b9693e9b"
+  "6ef4b9693e9b",
+  "8743ab9ae5e4"
  ],
- "luot": "2026-12-15 12:50",
+ "luot": "2026-12-15 12:55",
  "bai": [
-  "13:17 Nông sản 6627: Giá lúa mì giảm với người mua Bangladesh, ngày 14/12/2026",
   "13:18 Vĩ mô 6628: Theo Tradeweb, chênh lệch lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm và 10 năm giảm xuống mức thấp nhất trong hai năm, ở 11,7 điểm cơ bản",
   "13:23 Nông sản 6629: Giá ngô châu Âu vững ngày 14/12/2026 0,25 EUR/kg FOB",
   "13:23 Nông sản 6630: Giá ngô châu Âu giảm nhẹ ngày 14/12/2026 0,13 EUR/kg CPT",
@@ -2240,6 +2240,7 @@
   "11:54 Năng lượng 6922: Bình luận: Dự trữ dầu thô của Trung Quốc tăng mạnh trong tháng 11 nhưng có thể sớm chững lại",
   "11:59 Kim loại 6924: Giá vàng giao ngay tăng hơn 1% trong phiên, lên 3.703,23 USD/ounce",
   "12:41 Nông sản 6925: Giá lúa mì giảm ở châu Âu và Biển Đen, 15/12/2026",
-  "12:41 Nông sản 6926: Giá gạo giảm nhẹ tại châu Á, 15/12/2026 0,33 EUR/kg FOB"
+  "12:41 Nông sản 6926: Giá gạo giảm nhẹ tại châu Á, 15/12/2026 0,33 EUR/kg FOB",
+  "12:53 Nông sản 6927: Giá ngô tăng ở Ấn Độ, 15/12/2026 1,319 EUR/kg FOB"
  ]
 }
