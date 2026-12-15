@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14387,
+  "SFI Thông tin FA": 14388,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1977
+  "SFI Thông tin Nông sản": 1978
  },
  "hash": [
   "42fcba482763",
@@ -2194,12 +2194,12 @@
   "a74317b37153",
   "f60b400ad144",
   "1e9fe13e173d",
-  "8b07a157c51b"
+  "8b07a157c51b",
+  "4ede4f42d2f2",
+  "c516332308a2"
  ],
- "luot": "2026-12-16 03:45",
+ "luot": "2026-12-16 03:50",
  "bai": [
-  "08:05 Vĩ mô 6824: Hợp đồng tương lai LPG2701 giảm 5,43% xuống 5.419 nhân dân tệ/tấn, khối lượng giao dịch đạt khoảng 8,13 tỷ nhân dân tệ",
-  "08:21 Vĩ mô 6825: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 181,5 tỷ nhân dân tệ, với tổng giá trị chào mua và trao thầu là 181,5 tỷ nhân dân tệ",
   "08:30 Vĩ mô 6826: Theo Cục Thống kê Quốc gia Trung Quốc, giá nhà mới tháng 11/2026 tại các thành phố hạng nhất biến động trái chiều so với tháng trước nhưng tăng so với cùng kỳ…",
   "08:48 Vĩ mô 6827: Xi Jinping tham dự tiệc chào mừng Hội nghị thượng đỉnh các nhà lãnh đạo G20",
   "08:52 Năng lượng 6828: Qatar đã thông báo với một số khách hàng châu Âu và châu Á rằng sẽ tăng nguồn cung LNG trong năm 2027",
@@ -2397,6 +2397,8 @@
   "03:01 Vĩ mô 7105: Williams (Fed): Tăng trưởng tiền lương cho thấy thị trường lao động hiện không căng thẳng",
   "03:14 Nông sản 7106: Các nhà sản xuất lúa mì châu Âu củng cố vị thế trong bối cảnh Biển Đen bị phong tỏa",
   "03:36 Vĩ mô 7108: Chỉ số đô la Mỹ (DXY) giảm 0,19% xuống 105,721 khi đóng cửa phiên New York ngày 15/07",
-  "03:44 Nông sản 7109: Coceral dự báo sản lượng ngũ cốc của Ukraine năm 2027 giảm 13,6%"
+  "03:44 Nông sản 7109: Coceral dự báo sản lượng ngũ cốc của Ukraine năm 2027 giảm 13,6%",
+  "03:46 Nguyên liệu công nghiệp 7110: Giá cà phê Robusta bật tăng khỏi mức thấp nhất ba năm",
+  "03:46 Nông sản 7111: Sau phiên giao dịch, giá lúa mì phục hồi vào cuối phiên"
  ]
 }
