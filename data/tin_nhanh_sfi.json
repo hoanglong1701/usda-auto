@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14305,
+  "SFI Thông tin FA": 14306,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1970
  },
@@ -2148,11 +2148,11 @@
   "2f5ad9b0f765",
   "c55fca46af92",
   "d67e62eb999c",
-  "8281c564750a"
+  "8281c564750a",
+  "1078c9f86556"
  ],
- "luot": "2026-12-15 23:20",
+ "luot": "2026-12-15 23:25",
  "bai": [
-  "23:32 Kim loại 6768: Tỷ lệ đặt thầu trên khối lượng phát hành (bid-cover) của đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng đạt 2,72, tăng từ 2.61",
   "23:32 Vĩ mô 6769: Trong đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng, 48,07% khối lượng được phân bổ ở mức lợi suất cao nhất, giảm từ 87,67% trước đó",
   "23:32 Vĩ mô 6770: Lợi suất cao nhất trong đợt đấu thầu Kho bạc Mỹ kỳ hạn 6 tháng ở mức 4,435%, tăng từ 4,39% trước đó",
   "23:32 Vĩ mô 6771: Tỷ lệ bid-cover của đợt đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 6 tháng đạt 2,76, so với 2,83 trước đó",
@@ -2351,6 +2351,7 @@
   "22:36 Vĩ mô 7051: Trump: Tập Cận Bình đặt mua 250 máy bay Boeing mới, sẽ thúc đẩy mua thêm 250 chiếc",
   "22:40 Năng lượng 7052: Tàu chở dầu nước ngoài bị UAV tấn công gần cảng Basra",
   "22:59 Vĩ mô 7053: Chủ tịch Trung Quốc Tập Cận Bình và Thủ tướng Nhật Bản Takaichi trò chuyện ngắn gọn tại G20",
-  "23:15 Năng lượng 7060: Wright (Bộ trưởng Năng lượng Mỹ): Dòng chảy dầu từ Vịnh Ả Rập gần trở lại mức trước khủng hoảng, Iran là ngoại lệ"
+  "23:15 Năng lượng 7060: Wright (Bộ trưởng Năng lượng Mỹ): Dòng chảy dầu từ Vịnh Ả Rập gần trở lại mức trước khủng hoảng, Iran là ngoại lệ",
+  "23:21 Năng lượng 7061: Trump: Mỹ nắm rất rõ những gì đang diễn ra tại Venezuela"
  ]
 }
