@@ -12,7 +12,7 @@ import datetime
 import wp
 
 NGUONG = 1200
-CUA_SO = 14
+CUA_SO = 10  # job chay T2-T6 nen can phu khoang trong cuoi tuan (3 ngay)
 CM_BO_QUA = {9, 16}
 GIU = {761, 860, 873, 1100, 1132, 1230, 1677, 1685, 1756, 1939, 2025, 2183, 2200, 2304, 2463, 2853,
        2955, 3283, 5222, 5719, 5805}
