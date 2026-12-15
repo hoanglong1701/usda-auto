@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14236,
-  "SFI - Báo cáo hàng hóa": 437,
-  "SFI Thông tin Nông sản": 1963
+  "SFI Thông tin FA": 14241,
+  "SFI - Báo cáo hàng hóa": 440,
+  "SFI Thông tin Nông sản": 1964
  },
  "hash": [
   "42fcba482763",
@@ -2110,13 +2110,13 @@
   "9519ffe26c04",
   "e459fe5f9fb4",
   "285493ec6f5f",
-  "227525bf52fe"
+  "227525bf52fe",
+  "ed0d4ccdb285",
+  "6f08c4dd1226",
+  "643b96a38c52"
  ],
- "luot": "2026-12-15 19:10",
+ "luot": "2026-12-15 19:28",
  "bai": [
-  "20:04 Năng lượng 6728: Theo báo cáo tháng của OPEC, Saudi Arabia cho biết sản lượng dầu thô của nước này trong tháng 11 đạt 9,3 triệu thùng/ngày, giảm 12% so với mức 10,563 triệu…",
-  "20:06 Năng lượng 6729: OPEC giữ nguyên dự báo tăng trưởng nguồn cung ngoài OPEC+ ở mức 640.000 thùng/ngày trong năm 2026",
-  "20:07 Năng lượng 6730: OPEC giữ nguyên dự báo tăng trưởng kinh tế toàn cầu ở mức 3,1% cho năm 2026 và 3,2% cho năm 2027",
   "20:07 Năng lượng 6731: OPEC giữ nguyên dự báo tăng trưởng nguồn cung dầu ngoài OPEC+ năm 2027 ở mức 620.000 thùng/ngày, theo báo cáo tháng của tổ chức này",
   "20:09 Năng lượng 6732: CENIT, công ty con của Ecopetrol, cho biết đường ống dẫn dầu của họ tại Arauca, Colombia đã bị tấn công hai lần",
   "20:12 Nông sản 6733: Theo các báo cáo, diện tích gieo trồng đậu tương tại Brazil đạt 96% khi thời tiết khô hạn đe dọa tiềm năng sản lượng vụ mùa",
@@ -2313,6 +2313,9 @@
   "18:19 Nông sản 7009: Theo các nhà giao dịch, người mua Ấn Độ đang tránh đậu tương có xuất xứ từ Niger do cuộc điều tra hải quan, chuyển sang mua từ Benin và Togo",
   "18:40 Năng lượng 7010: Anh rút lại kế hoạch sưởi ấm bằng hydro, ưu tiên bơm nhiệt",
   "18:51 Vĩ mô 7011: Theo Financial Times, Ban Điều hành IMF dự kiến họp vào ngày 22/12 để phê duyệt khoản giải ngân 1,6 tỷ USD cho Ukraine",
-  "19:06 Vĩ mô 7012: Nghị viện châu Âu đã bỏ phiếu ủng hộ ông de Cos làm Chủ tịch ECB tiếp theo"
+  "19:06 Vĩ mô 7012: Nghị viện châu Âu đã bỏ phiếu ủng hộ ông de Cos làm Chủ tịch ECB tiếp theo",
+  "19:12 Nguyên liệu công nghiệp 7013: CONAB – MÙA VỤ và CUNG CẦU BRAZIL – THÁNG 12/2026",
+  "19:24 Năng lượng 7014: UKMTO: Tàu chở hàng rời bị vật thể không xác định bắn trúng cách Seeb (Oman) 17 hải lý",
+  "19:27 Nông sản 7015: Nguồn cung thịt lợn châu Âu dư thừa tiếp tục gây áp lực lên ngành chăn nuôi lợn tại Anh"
  ]
 }
