@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14339,
+  "SFI Thông tin FA": 14343,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1973
  },
@@ -2168,14 +2168,14 @@
   "d2dd9cf03f3b",
   "79f62c9f5c3d",
   "1211003305ca",
-  "2a02ef034b63"
+  "2a02ef034b63",
+  "52fde388500d",
+  "9d7ad29f9f52",
+  "0f925daf2443",
+  "f8d642430f67"
  ],
- "luot": "2026-12-16 01:15",
+ "luot": "2026-12-16 01:20",
  "bai": [
-  "00:56 Nguyên liệu công nghiệp 6792: Giá ca cao được hỗ trợ nhờ lượng giao hàng ca cao của Bờ Biển Ngà yếu",
-  "01:00 Nông sản 6793: XUẤT KHẨU BRAZIL – TUẦN 2 THÁNG 12/2026",
-  "01:11 Nông sản 6794: Xuất khẩu đậu tương Mỹ tăng mạnh nhờ nhu cầu từ Trung Quốc và Mexico",
-  "01:30 Kim loại 6795: Giá vàng T+D của Sở Giao dịch Vàng Thượng Hải giảm 1,14% xuống 789,2 nhân dân tệ/gram khi đóng cửa phiên tối thứ Hai ngày 14/12",
   "01:35 Năng lượng 6796: Theo hai quan chức dầu khí, Iraq đã tạm ngừng xuất khẩu dầu thô sang Thổ Nhĩ Kỳ qua đường ống Kirkuk-Ceyhan sau một sự cố rò rỉ",
   "01:41 Nguyên liệu công nghiệp 6797: Nhập khẩu bông của Ấn Độ tăng khi nhu cầu dệt may được củng cố",
   "01:59 Năng lượng 6800: IRGC của Iran tuyên bố 2 tàu chở dầu trúng thủy lôi đang được Mỹ hộ tống",
@@ -2371,6 +2371,10 @@
   "00:32 Nguyên liệu công nghiệp 7079: Giá đường giảm khi Brazil đẩy mạnh sản xuất",
   "00:59 Vĩ mô 7080: Thủ tướng Italy Meloni: Italy phải hợp tác với Mỹ để tránh nguy cơ bị áp thêm thuế quan",
   "01:00 Kim loại 7081: Giá vàng giao ngay vượt mốc 3.720 USD/ounce, tăng 1,46% trong phiên",
-  "01:07 Năng lượng 7082: Tổng thống lâm thời Venezuela cho biết nước này sẽ ký thỏa thuận với công ty năng lượng Tây Ban Nha Repsol vào ngày mai"
+  "01:07 Năng lượng 7082: Tổng thống lâm thời Venezuela cho biết nước này sẽ ký thỏa thuận với công ty năng lượng Tây Ban Nha Repsol vào ngày mai",
+  "01:16 Vĩ mô 7083: Williams (Fed): Fed phải đưa lạm phát về mức 2%, việc tăng lãi suất sẽ giúp đạt được điều đó",
+  "01:17 Vĩ mô 7084: Williams (Fed): Giảm lạm phát lõi trong nhóm dịch vụ đã đình trệ",
+  "01:17 Vĩ mô 7085: Williams (Fed): Các số liệu gần đây xác nhận xu hướng lạm phát nền vẫn chưa đi theo hướng mong muốn",
+  "01:18 Vĩ mô 7086: Williams (Fed): Áp lực lạm phát từ làn sóng bùng nổ AI hiện đã rõ ràng mang tính dai dẳng"
  ]
 }
