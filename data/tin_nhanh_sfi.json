@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14371,
+  "SFI Thông tin FA": 14375,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1975
  },
@@ -2189,12 +2189,12 @@
   "e1f3f9f71369",
   "524778e9c625",
   "2330539f024f",
-  "f51f01fd973f"
+  "f51f01fd973f",
+  "61267be6a6ab",
+  "a74317b37153"
  ],
- "luot": "2026-12-16 03:00",
+ "luot": "2026-12-16 03:05",
  "bai": [
-  "07:29 Năng lượng 6817: Iran tuyên bố phá hủy cơ sở tại căn cứ Mỹ ở Kuwait, quan chức Mỹ phủ nhận thiệt hại",
-  "07:31 Nguyên liệu công nghiệp 6818: El Nino có khả năng tác động đến sản lượng dầu cọ, cà phê và ca cao",
   "07:42 Vĩ mô 6819: Xi (Chủ tịch Trung Quốc): Thúc đẩy hợp tác cùng có lợi giữa Trung Quốc và Anh dựa trên sự tôn trọng lẫn nhau phục vụ lợi ích chung của hai bên",
   "07:42 Nông sản 6820: Phong tỏa Biển Đen gây thiệt hại cho xuất khẩu lúa mì Nga nhiều hơn so với Ukraine",
   "08:02 Kim loại 6823: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 1,14% xuống 789,2 nhân dân tệ/gram trong phiên giao dịch sớm thứ Ba ngày 15/12",
@@ -2392,6 +2392,8 @@
   "02:40 Năng lượng 7100: Giá hợp đồng tương lai xăng NYMEX kỳ hạn tháng 1 chốt phiên ở mức 2,3107 USD/gallon",
   "02:40 Năng lượng 7101: Giá hợp đồng tương lai dầu diesel NYMEX kỳ hạn tháng 1 chốt phiên ở mức 3,1343 USD/gallon",
   "02:42 Năng lượng 7102: Tuyên bố chung G20: Hàng hải tự do, an toàn và có thể dự đoán là yếu tố then chốt cho tăng trưởng",
-  "02:42 Nguyên liệu công nghiệp 7103: Cập nhật thị trường: Giá cà phê tương lai được hỗ trợ bởi lực mua bù khi đồng USD suy yếu"
+  "02:42 Nguyên liệu công nghiệp 7103: Cập nhật thị trường: Giá cà phê tương lai được hỗ trợ bởi lực mua bù khi đồng USD suy yếu",
+  "03:00 Vĩ mô 7104: Williams (Fed): Hoạt động của Fed và kỳ vọng thị trường về các hoạt động này đã thắt chặt đáng kể điều kiện tài chính",
+  "03:01 Vĩ mô 7105: Williams (Fed): Tăng trưởng tiền lương cho thấy thị trường lao động hiện không căng thẳng"
  ]
 }
