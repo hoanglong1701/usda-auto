@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14214,
+  "SFI Thông tin FA": 14215,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1958
  },
@@ -2089,11 +2089,11 @@
   "500fcdec3ff7",
   "1cb8a35dd931",
   "942bc510553e",
-  "20505fbf28df"
+  "20505fbf28df",
+  "45e7b7f626da"
  ],
- "luot": "2026-12-15 17:05",
+ "luot": "2026-12-15 17:10",
  "bai": [
-  "17:51 Vĩ mô 6707: Thủ tướng Pháp vượt qua hai cuộc bỏ phiếu bất tín nhiệm, triển vọng thông qua ngân sách 2027 cải thiện",
   "17:55 Nông sản 6708: Hồng Kông tạm ngừng nhập khẩu gia cầm từ một số vùng của Đức, Mỹ và Ba Lan",
   "17:56 Kim loại 6709: China Life cam kết thực hiện các yêu cầu về vốn trung và dài hạn để thâm nhập thị trường",
   "17:56 Năng lượng 6710: Ngoại trưởng Iran Araghchi thăm Niger nhằm đối phó với sự cô lập của Mỹ",
@@ -2292,6 +2292,7 @@
   "16:50 Năng lượng 6987: UKMTO cho biết đã nhận được báo cáo về một sự cố cách Nishtun (Yemen) 98 hải lý về phía nam",
   "17:00 Kim loại 6988: Ấn Độ đang cân nhắc áp thuế đối với đồng nhập khẩu, theo nguồn tin",
   "17:03 Năng lượng 6989: Thượng Hải chuẩn bị cho nhu cầu năng lượng cực lớn 53-GW",
-  "17:04 Năng lượng 6990: Thượng Hải đặt mục tiêu đạt 10 bcm công suất khí đốt qua đường ống nội địa"
+  "17:04 Năng lượng 6990: Thượng Hải đặt mục tiêu đạt 10 bcm công suất khí đốt qua đường ống nội địa",
+  "17:06 Năng lượng 6991: Thượng Hải đặt mục tiêu 700 MW công suất tương tác xe – lưới điện vào cuối năm 2030"
  ]
 }
