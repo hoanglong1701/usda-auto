@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14290,
+  "SFI Thông tin FA": 14292,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1968
+  "SFI Thông tin Nông sản": 1969
  },
  "hash": [
   "42fcba482763",
@@ -2142,11 +2142,11 @@
   "74f912c26258",
   "f924e5e7b227",
   "e413644cc73c",
-  "ab2fea7cc40d"
+  "ab2fea7cc40d",
+  "50e95f62d20c"
  ],
- "luot": "2026-12-15 22:20",
+ "luot": "2026-12-15 22:25",
  "bai": [
-  "22:53 Năng lượng 6762: Kho bạc Mỹ cho phép một số giao dịch nhất định liên quan đến dầu của Nga liên quan đến dự án Sakhalin-2",
   "22:58 Nông sản 6763: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 10/12/2026",
   "22:58 Nông sản 6764: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 10/12/2026",
   "23:07 Năng lượng 6765: Theo Tasnim, Iran cho biết một tàu chở dầu khác bốc cháy tại eo biển Hormuz hôm thứ Hai",
@@ -2345,6 +2345,7 @@
   "21:46 Vĩ mô 7044: Capital Economics nâng dự báo lạm phát lõi PCE tháng 11 của Fed sau dữ liệu PPI mạnh",
   "21:52 Kim loại 7045: Hợp đồng đồng SHFE kỳ hạn hoạt động nhiều nhất tăng gần 3% lên 92.270 nhân dân tệ/tấn sau khi giảm 0,5% trong phiên trước",
   "22:01 Vĩ mô 7046: Hợp đồng tương lai hàng hóa Trung Quốc đan xen tăng giảm khi đóng cửa phiên 11 giờ đêm",
-  "22:12 Năng lượng 7047: Namibia trao hợp đồng cung cấp nhiên liệu từ tháng 2 cho Vitol, qua đó Vitol trở lại vị trí nhà cung cấp chính"
+  "22:12 Năng lượng 7047: Namibia trao hợp đồng cung cấp nhiên liệu từ tháng 2 cho Vitol, qua đó Vitol trở lại vị trí nhà cung cấp chính",
+  "22:21 Nguyên liệu công nghiệp 7049: Giá dầu cọ Malaysia tăng do kỳ vọng sản lượng giảm"
  ]
 }
