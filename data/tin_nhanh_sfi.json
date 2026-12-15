@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14343,
+  "SFI Thông tin FA": 14344,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1973
  },
@@ -2172,11 +2172,11 @@
   "52fde388500d",
   "9d7ad29f9f52",
   "0f925daf2443",
-  "f8d642430f67"
+  "f8d642430f67",
+  "ff64d8fda151"
  ],
- "luot": "2026-12-16 01:20",
+ "luot": "2026-12-16 01:25",
  "bai": [
-  "01:35 Năng lượng 6796: Theo hai quan chức dầu khí, Iraq đã tạm ngừng xuất khẩu dầu thô sang Thổ Nhĩ Kỳ qua đường ống Kirkuk-Ceyhan sau một sự cố rò rỉ",
   "01:41 Nguyên liệu công nghiệp 6797: Nhập khẩu bông của Ấn Độ tăng khi nhu cầu dệt may được củng cố",
   "01:59 Năng lượng 6800: IRGC của Iran tuyên bố 2 tàu chở dầu trúng thủy lôi đang được Mỹ hộ tống",
   "02:04 Năng lượng 6801: Bộ Dầu mỏ Iraq phủ nhận việc tạm ngừng dòng chảy dầu qua đường ống Iraq-Thổ Nhĩ Kỳ, cho biết hoạt động vẫn diễn ra bình thường",
@@ -2375,6 +2375,7 @@
   "01:16 Vĩ mô 7083: Williams (Fed): Fed phải đưa lạm phát về mức 2%, việc tăng lãi suất sẽ giúp đạt được điều đó",
   "01:17 Vĩ mô 7084: Williams (Fed): Giảm lạm phát lõi trong nhóm dịch vụ đã đình trệ",
   "01:17 Vĩ mô 7085: Williams (Fed): Các số liệu gần đây xác nhận xu hướng lạm phát nền vẫn chưa đi theo hướng mong muốn",
-  "01:18 Vĩ mô 7086: Williams (Fed): Áp lực lạm phát từ làn sóng bùng nổ AI hiện đã rõ ràng mang tính dai dẳng"
+  "01:18 Vĩ mô 7086: Williams (Fed): Áp lực lạm phát từ làn sóng bùng nổ AI hiện đã rõ ràng mang tính dai dẳng",
+  "01:22 Vĩ mô 7087: Timiraos: Williams đưa ra lý giải rõ ràng nhất từ trước đến nay về việc Fed chuyển hướng diều hâu trong những tháng gần đây"
  ]
 }
