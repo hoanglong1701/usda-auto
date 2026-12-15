@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14241,
+  "SFI Thông tin FA": 14242,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1964
+  "SFI Thông tin Nông sản": 1965
  },
  "hash": [
   "42fcba482763",
@@ -2113,11 +2113,11 @@
   "227525bf52fe",
   "ed0d4ccdb285",
   "6f08c4dd1226",
-  "643b96a38c52"
+  "643b96a38c52",
+  "80dfd91f4133"
  ],
- "luot": "2026-12-15 19:30",
+ "luot": "2026-12-15 19:35",
  "bai": [
-  "20:07 Năng lượng 6731: OPEC giữ nguyên dự báo tăng trưởng nguồn cung dầu ngoài OPEC+ năm 2027 ở mức 620.000 thùng/ngày, theo báo cáo tháng của tổ chức này",
   "20:09 Năng lượng 6732: CENIT, công ty con của Ecopetrol, cho biết đường ống dẫn dầu của họ tại Arauca, Colombia đã bị tấn công hai lần",
   "20:12 Nông sản 6733: Theo các báo cáo, diện tích gieo trồng đậu tương tại Brazil đạt 96% khi thời tiết khô hạn đe dọa tiềm năng sản lượng vụ mùa",
   "20:13 Nguyên liệu công nghiệp 6734: Ukraine cho biết đã tấn công một trong những nhà máy cao su tổng hợp lớn nhất của Nga",
@@ -2316,6 +2316,7 @@
   "19:06 Vĩ mô 7012: Nghị viện châu Âu đã bỏ phiếu ủng hộ ông de Cos làm Chủ tịch ECB tiếp theo",
   "19:12 Nguyên liệu công nghiệp 7013: CONAB – MÙA VỤ và CUNG CẦU BRAZIL – THÁNG 12/2026",
   "19:24 Năng lượng 7014: UKMTO: Tàu chở hàng rời bị vật thể không xác định bắn trúng cách Seeb (Oman) 17 hải lý",
-  "19:27 Nông sản 7015: Nguồn cung thịt lợn châu Âu dư thừa tiếp tục gây áp lực lên ngành chăn nuôi lợn tại Anh"
+  "19:27 Nông sản 7015: Nguồn cung thịt lợn châu Âu dư thừa tiếp tục gây áp lực lên ngành chăn nuôi lợn tại Anh",
+  "19:33 Nguyên liệu công nghiệp 7016: Ấn Độ sẽ miễn thuế nhập khẩu bông Mỹ, gắn với nhượng bộ thuế quan đối với xuất khẩu hàng may mặc"
  ]
 }
