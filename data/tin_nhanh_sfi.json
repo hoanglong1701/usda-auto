@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14105,
+  "SFI Thông tin FA": 14106,
   "SFI - Báo cáo hàng hóa": 437,
   "SFI Thông tin Nông sản": 1941
  },
@@ -1999,12 +1999,12 @@
   "f6934ddc2754",
   "93290cdd8266",
   "059e3ff52dcd",
-  "2e3c1b87a830"
+  "2e3c1b87a830",
+  "43e317b2c5f5",
+  "5df6a5e3f39f"
  ],
- "luot": "2026-12-15 08:55",
+ "luot": "2026-12-15 09:00",
  "bai": [
-  "06:51 Vĩ mô 6526: Theo BoJ Tankan, các doanh nghiệp sản xuất lớn Nhật Bản dự báo lợi nhuận định kỳ năm tài chính 2026/27 tăng 22%",
-  "06:51 Vĩ mô 6527: Theo BoJ Tankan, tất cả doanh nghiệp Nhật Bản dự báo tỷ giá USD/JPY trung bình ở mức 155,36 yen trong năm tài chính 2026/27",
   "06:53 Vĩ mô 6528: Theo khảo sát Tankan của BoJ, chỉ số tin tưởng của các nhà sản xuất lớn Nhật Bản tăng lên mức cao nhất kể từ tháng 5/1991",
   "06:53 Vĩ mô 6529: Theo BOJ Tankan, chỉ số niềm tin của các nhà sản xuất lớn đạt mức cao nhất kể từ tháng 6 năm 2026",
   "06:53 Vĩ mô 6530: Theo Boj tankan, thước đo tâm lý dành cho các nhà sản xuất nhỏ, phi sản xuất đạt mức cao nhất kể từ tháng 8 năm 1991",
@@ -2202,6 +2202,8 @@
   "08:21 Vĩ mô 6825: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 181,5 tỷ nhân dân tệ, với tổng giá trị chào mua và trao thầu là 181,5 tỷ nhân dân tệ",
   "08:30 Vĩ mô 6826: Theo Cục Thống kê Quốc gia Trung Quốc, giá nhà mới tháng 11/2026 tại các thành phố hạng nhất biến động trái chiều so với tháng trước nhưng tăng so với cùng kỳ…",
   "08:48 Vĩ mô 6827: Xi Jinping tham dự tiệc chào mừng Hội nghị thượng đỉnh các nhà lãnh đạo G20",
-  "08:52 Năng lượng 6828: Qatar đã thông báo với một số khách hàng châu Âu và châu Á rằng sẽ tăng nguồn cung LNG trong năm 2027"
+  "08:52 Năng lượng 6828: Qatar đã thông báo với một số khách hàng châu Âu và châu Á rằng sẽ tăng nguồn cung LNG trong năm 2027",
+  "09:00 Vĩ mô 6829: Giá trị tăng thêm của ngành công nghiệp do các doanh nghiệp trên quy mô chỉ định của Trung Quốc tăng 4,6% so với cùng kỳ trong tháng 11, thấp hơn dự báo 5% và…",
+  "09:00 Vĩ mô 6830: Đầu tư tài sản cố định đô thị của Trung Quốc từ tháng 1 đến tháng 11 giảm 8,9% so với cùng kỳ, thấp hơn dự báo giảm 8,3% và mức giảm 8,1% trước đó"
  ]
 }
