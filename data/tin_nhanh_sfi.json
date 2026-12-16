@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14445,
+  "SFI Thông tin FA": 14446,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1979
  },
@@ -2222,11 +2222,11 @@
   "853b5120b73a",
   "d28082b9e5c6",
   "340cba075627",
-  "399bade12645"
+  "399bade12645",
+  "e5c7f9feb9d0"
  ],
- "luot": "2026-12-16 08:00",
+ "luot": "2026-12-16 08:05",
  "bai": [
-  "09:59 Nông sản 6864: Giá ngô trái chiều tại Ukraine và Moldova, 15/12/2026",
   "10:00 Nguyên liệu công nghiệp 6865: Malaysia hạ giá tham chiếu dầu cọ thô tháng 1 để đưa thuế xuất khẩu về 9,5%",
   "10:10 Nông sản 6879: Bộ trưởng Thương mại Ấn Độ cho biết new Delhi không nhượng bộ Mỹ về ngũ cốc, gạo, ngô, kê, đậu tương, thịt, gia cầm, sữa hay hạt có dầu",
   "10:11 Nông sản 6880: Bộ trưởng Thương mại Ấn Độ: không đưa ra nhượng bộ nào với Mỹ đối với một số mặt hàng thức ăn chăn nuôi, đậu phộng, mật ong và thuốc lá",
@@ -2425,6 +2425,7 @@
   "06:49 Vĩ mô 7136: Theo báo cáo nhân viên IMF, dự báo tăng trưởng GDP năm 2026 của Argentina được cắt giảm xuống 1,0% từ mức 2,1% trong WEO tháng 10",
   "06:51 Vĩ mô 7137: Theo báo cáo nhân viên IMF, dự báo tăng trưởng GDP năm 2027 của Argentina được cắt giảm xuống 3,0% từ mức 3,5% trong WEO tháng 10",
   "07:23 Vĩ mô 7138: Theo ước tính, PBOC sẽ đặt tỷ giá trung tâm nhân dân tệ ở mức 6,6960 CNY/USD",
-  "07:30 Vĩ mô 7139: Chỉ số PMI tháng 12 ở Nhật Bản: Flash PMI sản xuất (sơ bộ): 54,8 | trước 53,6"
+  "07:30 Vĩ mô 7139: Chỉ số PMI tháng 12 ở Nhật Bản: Flash PMI sản xuất (sơ bộ): 54,8 | trước 53,6",
+  "08:01 Kim loại 7140: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,9% lên 801,59 nhân dân tệ/gram, bạc T+D tăng 1,62% lên 10.190 nhân dân tệ/kg trong phiên giao dịch đầu…"
  ]
 }
