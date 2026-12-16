@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14657,
+  "SFI Thông tin FA": 14658,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 2005
  },
@@ -2392,12 +2392,12 @@
   "769b63c515ab",
   "3f9d56564c2c",
   "e83a9e4b0f72",
-  "e3d4baaa6d60"
+  "e3d4baaa6d60",
+  "306664701f90",
+  "7a1645821e76"
  ],
- "luot": "2026-12-17 00:00",
+ "luot": "2026-12-17 00:06",
  "bai": [
-  "03:36 Vĩ mô 7108: Chỉ số đô la Mỹ (DXY) giảm 0,19% xuống 105,721 khi đóng cửa phiên New York ngày 15/07",
-  "03:44 Nông sản 7109: Coceral dự báo sản lượng ngũ cốc của Ukraine năm 2027 giảm 13,6%",
   "03:46 Nguyên liệu công nghiệp 7110: Giá cà phê Robusta bật tăng khỏi mức thấp nhất ba năm",
   "03:46 Nông sản 7111: Sau phiên giao dịch, giá lúa mì phục hồi vào cuối phiên",
   "04:01 Vĩ mô 7113: Nắm giữ trái phiếu Kho bạc Mỹ của Vương quốc Anh tháng 10 đạt 945 tỷ USD, so với 986 tỷ USD tháng 9",
@@ -2595,6 +2595,8 @@
   "23:02 Vĩ mô 7441: Rosstat cho biết CPI tháng 11 của Nga tăng 0,81% so với tháng trước, so với kỳ vọng tăng 0,8% từ khảo sát",
   "23:33 Vĩ mô 7442: Lãi suất đấu thầu tín phiếu kỳ hạn 4 tháng ngày 16/12 ở mức cao nhất 4,365%, so với 4,34% của lần trước",
   "23:41 Nông sản 7443: Rủi ro mùa vụ tại Brazil có thể thúc đẩy đà tăng giá ngô và đậu tương vào mùa đông",
-  "23:52 Năng lượng 7444: Cơ quan Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo xác nhận một vụ tấn công vào tàu chở dầu ngoài khơi Djibouti"
+  "23:52 Năng lượng 7444: Cơ quan Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo xác nhận một vụ tấn công vào tàu chở dầu ngoài khơi Djibouti",
+  "00:01 Năng lượng 7445: IRGC Iran cáo buộc 4 tàu chở dầu trúng thủy lôi ở eo biển Hormuz",
+  "00:01 Năng lượng 7446: Reliance dự kiến tham gia dự án dầu nặng ở Venezuela cùng Repsol và ONGC"
  ]
 }
