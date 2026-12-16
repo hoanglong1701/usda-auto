@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14633,
+  "SFI Thông tin FA": 14634,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 2003
  },
@@ -2367,11 +2367,11 @@
   "343e937e4ea5",
   "0d8d84514354",
   "95f0c65892b5",
-  "94af850f56a2"
+  "94af850f56a2",
+  "344a9a751877"
  ],
- "luot": "2026-12-16 22:25",
+ "luot": "2026-12-16 22:30",
  "bai": [
-  "01:07 Năng lượng 7082: Tổng thống lâm thời Venezuela cho biết nước này sẽ ký thỏa thuận với công ty năng lượng Tây Ban Nha Repsol vào ngày mai",
   "01:16 Vĩ mô 7083: Williams (Fed): Fed phải đưa lạm phát về mức 2%, việc tăng lãi suất sẽ giúp đạt được điều đó",
   "01:17 Vĩ mô 7084: Williams (Fed): Giảm lạm phát lõi trong nhóm dịch vụ đã đình trệ",
   "01:17 Vĩ mô 7085: Williams (Fed): Các số liệu gần đây xác nhận xu hướng lạm phát nền vẫn chưa đi theo hướng mong muốn",
@@ -2570,6 +2570,7 @@
   "22:06 Vĩ mô 7416: Vương Nghị: Chủ tịch Tập Cận Bình và Tổng thống Trump đã đồng ý duy trì đối thoại về thương mại",
   "22:11 Vĩ mô 7417: Theo Trung Quốc, hợp tác với châu Âu quan trọng hơn cạnh tranh, điểm chung lớn hơn khác biệt",
   "22:14 Năng lượng 7418: Ảnh vệ tinh cho thấy lượng dầu Saudi xuất tải tăng bất chấp số vụ tấn công tàu gia tăng mạnh",
-  "22:23 Vĩ mô 7419: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 30 năm tăng 6 điểm cơ bản lên 5,29%"
+  "22:23 Vĩ mô 7419: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 30 năm tăng 6 điểm cơ bản lên 5,29%",
+  "22:28 Năng lượng 7420: Lượng dầu Saudi xuất tải tăng trở lại bất chấp làn sóng tấn công tàu chở dầu"
  ]
 }
