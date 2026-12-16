@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14617,
+  "SFI Thông tin FA": 14623,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 2000
+  "SFI Thông tin Nông sản": 2001
  },
  "hash": [
   "42fcba482763",
@@ -2355,14 +2355,14 @@
   "4e105742e9ce",
   "ca176647a40f",
   "35020d104404",
-  "7492a39fde29"
+  "7492a39fde29",
+  "3d27c103a14d",
+  "c40e43affefd",
+  "c6077425e809",
+  "1e8e538151c8"
  ],
- "luot": "2026-12-16 21:40",
+ "luot": "2026-12-16 21:45",
  "bai": [
-  "00:09 Năng lượng 7070: Bộ trưởng Ngoại giao Saudi Arabia nhắc lại tầm quan trọng của việc đảm bảo nguồn cung năng lượng và bảo vệ các nguồn của nguồn cung này",
-  "00:10 Năng lượng 7071: Bộ trưởng Ngoại giao Saudi Arabia cho biết an ninh năng lượng không chỉ phụ thuộc vào sản lượng đầy đủ mà còn phụ thuộc vào việc đảm bảo tự do hàng hải",
-  "00:14 Năng lượng 7072: Houthi cho biết đã tấn công nhà máy điện và nhà máy lọc dầu tại Riyadh",
-  "00:14 Năng lượng 7073: Houthi cho biết đã tấn công công ty hóa dầu ở Tỉnh Đông Saudi Arabia",
   "00:15 Năng lượng 7074: Tổng thống Thổ Nhĩ Kỳ Erdogan: Thổ Nhĩ Kỳ dựa vào nguồn tài nguyên năng lượng từ các đối tác trong khu vực",
   "00:15 Năng lượng 7075: Rosatom cáo buộc Ukraine tấn công xe chở nhiên liệu hướng tới Nhà máy điện hạt nhân Zaporizhzhia",
   "00:15 Năng lượng 7076: Rosatom cho biết nhiên liệu trên xe được dùng cho các máy phát diesel, nhằm duy trì vận hành Nhà máy điện hạt nhân Zaporizhzhia nếu nguồn điện bên ngoài bị cắt",
@@ -2558,6 +2558,10 @@
   "21:27 Vĩ mô 7404: Bowman (Fed): Các điều kiện có thể thay đổi đáng kể theo chiều tốt hơn hoặc xấu đi",
   "21:34 Nông sản 7405: Giá đậu tương tại Brazil giảm, 16/12/2026",
   "21:36 Năng lượng 7406: Thời tiết lạnh hơn thúc đẩy nhu cầu, đẩy hợp đồng tương lai khí tự nhiên Mỹ tăng",
-  "21:36 Nông sản 7407: Interfax: Nga có kế hoạch kéo dài chính sách xuất khẩu ngũ cốc với thuế suất bằng 0"
+  "21:36 Nông sản 7407: Interfax: Nga có kế hoạch kéo dài chính sách xuất khẩu ngũ cốc với thuế suất bằng 0",
+  "21:40 Năng lượng 7408: Chủ tịch OPEC cho biết hoàn toàn không có dự kiến dư cung dầu mỏ nào",
+  "21:40 Nông sản 7409: Giá ngô non-GM của Ukraine tại Tây Ban Nha tăng, 16/12/2026",
+  "21:43 Năng lượng 7410: Tổng Thư ký OPEC cho biết việc UAE rời khỏi tổ chức sẽ có tác động rất nhỏ đến nhóm",
+  "21:45 Vĩ mô 7411: Bowman (Fed): Kỳ vọng lạm phát sẽ hạ nhiệt khi giá năng lượng giảm"
  ]
 }
