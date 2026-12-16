@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14582,
+  "SFI Thông tin FA": 14584,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1996
  },
@@ -2329,12 +2329,12 @@
   "d79293def263",
   "05cd55acedd8",
   "41c9b5f3212a",
-  "4a6e7c820b3c"
+  "4a6e7c820b3c",
+  "ac470e4bce76",
+  "d199ec797cf1"
  ],
- "luot": "2026-12-16 20:10",
+ "luot": "2026-12-16 20:15",
  "bai": [
-  "20:58 Năng lượng 7035: Nga nối lại xuất khẩu dầu thô sang Syria",
-  "21:03 Kim loại 7036: Theo LME, trong tuần kết thúc ngày 11/12/2026, các quỹ đầu tư nắm giữ vị thế mua ròng 3.514 lot đối với đồng LME, tăng 2.439 lot so với tuần trước",
   "21:08 Năng lượng 7037: Nhập khẩu LNG châu Âu gần mức kỷ lục tuần",
   "21:18 Năng lượng 7038: Giám đốc điều hành BP cho biết nhu cầu dầu tăng từ hóa dầu, phát điện và thị trường mới nổi sẽ bù đắp mức giảm do xe điện",
   "21:20 Năng lượng 7039: BP: Nhu cầu dầu và khí đốt sẽ tăng 5%-10% trong thập kỷ tới",
@@ -2532,6 +2532,8 @@
   "19:39 Vĩ mô 7374: Các CFO doanh nghiệp kỳ vọng lạm phát tiếp tục tăng trong năm 2027",
   "19:42 Năng lượng 7375: Iraq cho biết hai tàu bị UAV tấn công trong vùng lãnh hải",
   "19:50 Vĩ mô 7376: MUFG: Đợt tăng lãi suất dự kiến của Ngân hàng Trung ương Nhật Bản khó hỗ trợ đồng yên",
-  "20:00 Năng lượng 7378: Giá dầu Brent vượt 85 USD/thùng, tăng 2,07% trong phiên"
+  "20:00 Năng lượng 7378: Giá dầu Brent vượt 85 USD/thùng, tăng 2,07% trong phiên",
+  "20:10 Kim loại 7379: Giá vàng kỳ hạn New York giảm 2% trong phiên, xuống 3.663,30 USD/ounce",
+  "20:13 Năng lượng 7380: Các hợp đồng dầu thô và sản phẩm dầu tương lai có tính giao dịch sôi động nhất tại Trung Quốc tăng trong ngắn hạn"
  ]
 }
