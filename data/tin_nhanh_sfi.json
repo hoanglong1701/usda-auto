@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14683,
+  "SFI Thông tin FA": 14684,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 2007
+  "SFI Thông tin Nông sản": 2008
  },
  "hash": [
   "42fcba482763",
@@ -2405,11 +2405,11 @@
   "c61878d1963f",
   "bc9e83e86641",
   "d3318e4a2b55",
-  "800c4d545c01"
+  "800c4d545c01",
+  "58550836d257"
  ],
- "luot": "2026-12-17 02:55",
+ "luot": "2026-12-17 03:00",
  "bai": [
-  "04:40 Năng lượng 7122: Theo API, tồn kho xăng Mỹ trong tuần kết thúc 11/12 tăng 495.000 thùng (dự báo: tăng 2,3 triệu thùng; kỳ trước: tăng 5,146 triệu thùng)",
   "04:40 Năng lượng 7123: Theo API, tồn kho nhiên liệu chưng cất Mỹ trong tuần kết thúc 11/12 tăng 255.000 thùng (dự báo: tăng 1,5 triệu thùng; kỳ trước: tăng 5,064 triệu thùng)",
   "04:40 Năng lượng 7124: Theo API, tồn kho dầu sưởi (heating oil) Mỹ trong tuần kết thúc 11/12 tăng 398.000 thùng, trái ngược với mức giảm 646.000 thùng của tuần trước",
   "04:40 Năng lượng 7125: Số liệu API tuần kết thúc 11/12 ở Mỹ: API nhập khẩu dầu thô: -0,980M | trước 1,199M",
@@ -2608,6 +2608,7 @@
   "01:31 Kim loại 7454: Đóng cửa phiên đêm",
   "01:45 Năng lượng 7455: Obregón (Chủ tịch PDVSA): Venezuela đã xuất khẩu trung bình 22 triệu thùng dầu mỗi tháng trong năm nay",
   "02:03 Vĩ mô 7456: Carney (Thủ tướng Canada): Các quan chức Canada và Mỹ đã có những cuộc đàm phán chi tiết về một thỏa thuận thương mại tiềm năng",
-  "02:37 Vĩ mô 7457: Bessent (Bộ trưởng Tài chính Mỹ): Không lo ngại về việc tăng thuế trong ngắn hạn từ đảng Dân chủ do Tổng thống Trump phủ quyết"
+  "02:37 Vĩ mô 7457: Bessent (Bộ trưởng Tài chính Mỹ): Không lo ngại về việc tăng thuế trong ngắn hạn từ đảng Dân chủ do Tổng thống Trump phủ quyết",
+  "02:59 Nông sản 7458: Sau phiên | Đồng USD mạnh đè nặng lên tổ hợp ngũ cốc"
  ]
 }
