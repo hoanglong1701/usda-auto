@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14564,
+  "SFI Thông tin FA": 14565,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1993
  },
@@ -2317,11 +2317,11 @@
   "864e2d348ac7",
   "eba6b46a2eeb",
   "afd6cd17464d",
-  "95097b586552"
+  "95097b586552",
+  "8aac23013f38"
  ],
- "luot": "2026-12-16 19:05",
+ "luot": "2026-12-16 19:10",
  "bai": [
-  "20:01 Năng lượng 7021: Hợp đồng than cốc (coking coal) kỳ hạn gần nhất tại Trung Quốc tăng 2% trong phiên, lên 1.368,50 nhân dân tệ/tấn",
   "20:10 Kim loại 7022: Hợp đồng thiếc SHFE kỳ hạn đang hoạt động nhiều nhất tăng 2,0% trong phiên, lên 316.170 nhân dân tệ/tấn",
   "20:15 Vĩ mô 7023: Theo ADP, thay đổi việc làm hàng tuần của Mỹ trong tuần kết thúc ngày 28/11 đạt 1.250 người, giảm so với mức 9.000 người của kỳ trước",
   "20:15 Vĩ mô 7024: Thay đổi việc làm hàng tuần theo ADP tháng 11 ở Mỹ: 1K | Dự báo: - ; Kỳ trước: 9K",
@@ -2520,6 +2520,7 @@
   "18:32 Vĩ mô 7360: Đồng peso Chile mở cửa tăng 1,2% sau khi ngân hàng trung ương bất ngờ tăng lãi suất",
   "18:48 Vĩ mô 7363: Ngân hàng Trung ương Nga cho biết kỳ vọng lạm phát của hộ gia đình tháng 12 tăng lên 13,8% từ mức 13,5% của tháng 11",
   "18:49 Vĩ mô 7364: Biến động tỷ giá EUR/GBP trong một ngày tăng lên mức cao nhất trong một năm là 9,66% trước các quyết định của Ngân hàng Trung ương Châu Âu và Ngân hàng Trung…",
-  "18:53 Năng lượng 7365: Nga sẽ mở rộng năng lực thông qua cảng để nhập khẩu nhiên liệu vào đầu năm 2027, theo nguồn tin thị trường"
+  "18:53 Năng lượng 7365: Nga sẽ mở rộng năng lực thông qua cảng để nhập khẩu nhiên liệu vào đầu năm 2027, theo nguồn tin thị trường",
+  "19:07 Vĩ mô 7366: Giá nhà Anh đi ngang sáu tháng khi lãi suất cao kìm hãm thị trường"
  ]
 }
