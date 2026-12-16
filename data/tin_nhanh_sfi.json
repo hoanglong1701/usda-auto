@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14552,
+  "SFI Thông tin FA": 14553,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1991
+  "SFI Thông tin Nông sản": 1992
  },
  "hash": [
   "42fcba482763",
@@ -2311,11 +2311,11 @@
   "400d1dacb960",
   "4e32df81c5cd",
   "7f1a47f23221",
-  "8024eb5544ae"
+  "8024eb5544ae",
+  "1fc3993d768a"
  ],
- "luot": "2026-12-16 18:10",
+ "luot": "2026-12-16 18:15",
  "bai": [
-  "19:24 Năng lượng 7014: UKMTO: Tàu chở hàng rời bị vật thể không xác định bắn trúng cách Seeb (Oman) 17 hải lý",
   "19:27 Nông sản 7015: Nguồn cung thịt lợn châu Âu dư thừa tiếp tục gây áp lực lên ngành chăn nuôi lợn tại Anh",
   "19:33 Nguyên liệu công nghiệp 7016: Ấn Độ sẽ miễn thuế nhập khẩu bông Mỹ, gắn với nhượng bộ thuế quan đối với xuất khẩu hàng may mặc",
   "19:39 Năng lượng 7017: Khảo sát BofA tháng 12 cho thấy các nhà đầu tư kỳ vọng giá dầu Brent đến cuối năm 2027 chỉ thấp hơn một chút so với mức hiện tại",
@@ -2514,6 +2514,7 @@
   "17:39 Năng lượng 7349: Đức sẽ tổ chức thêm một đợt đấu thầu quyền chọn khí tự nhiên từ ngày 18/01 đến 01/02",
   "17:44 Năng lượng 7353: Giá khí tự nhiên châu Âu có thời điểm giảm hơn 5%, xuống 68,01 euro/MWh",
   "17:53 Năng lượng 7356: Theo Interfax, sản lượng dầu của Azerbaijan giảm 3,2% so với cùng kỳ năm trước trong giai đoạn tháng 1 đến tháng 11",
-  "17:58 Vĩ mô 7357: Quỹ Mediolanum: ECB có thể tăng lãi suất lần cuối trong chu kỳ hiện tại"
+  "17:58 Vĩ mô 7357: Quỹ Mediolanum: ECB có thể tăng lãi suất lần cuối trong chu kỳ hiện tại",
+  "18:11 Nguyên liệu công nghiệp 7358: Giá dầu cọ đạt đỉnh một tháng nhờ kỳ vọng nhu cầu tăng"
  ]
 }
