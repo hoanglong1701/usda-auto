@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14645,
+  "SFI Thông tin FA": 14646,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 2003
+  "SFI Thông tin Nông sản": 2004
  },
  "hash": [
   "42fcba482763",
@@ -2386,11 +2386,11 @@
   "78282434e1d2",
   "926a737cb555",
   "15b8f3f24932",
-  "e9e03da7b9f0"
+  "e9e03da7b9f0",
+  "44f57a0fe666"
  ],
- "luot": "2026-12-16 22:55",
+ "luot": "2026-12-16 23:00",
  "bai": [
-  "02:40 Năng lượng 7101: Giá hợp đồng tương lai dầu diesel NYMEX kỳ hạn tháng 1 chốt phiên ở mức 3,1343 USD/gallon",
   "02:42 Năng lượng 7102: Tuyên bố chung G20: Hàng hải tự do, an toàn và có thể dự đoán là yếu tố then chốt cho tăng trưởng",
   "02:42 Nguyên liệu công nghiệp 7103: Cập nhật thị trường: Giá cà phê tương lai được hỗ trợ bởi lực mua bù khi đồng USD suy yếu",
   "03:00 Vĩ mô 7104: Williams (Fed): Hoạt động của Fed và kỳ vọng thị trường về các hoạt động này đã thắt chặt đáng kể điều kiện tài chính",
@@ -2589,6 +2589,7 @@
   "22:35 Năng lượng 7435: Hợp đồng tương lai dầu thô SC của Trung Quốc tăng 4% trong phiên lên 556,20 nhân dân tệ/thùng",
   "22:44 Năng lượng 7436: Theo khảo sát quý IV của Fed Dallas, hoạt động dầu khí tại Texas, Louisiana và New Mexico tăng chậm lại, trong khi sản lượng dầu khí tăng nhanh hơn",
   "22:47 Năng lượng 7437: Theo Fed Dallas, sản lượng dầu khí tăng nhanh hơn trong quý IV, trong khi hoạt động dầu khí tại Texas, Louisiana và New Mexico tăng chậm hơn",
-  "22:52 Vĩ mô 7438: EU và Ấn Độ ký hiệp định thương mại, giảm bớt phụ thuộc vào Mỹ"
+  "22:52 Vĩ mô 7438: EU và Ấn Độ ký hiệp định thương mại, giảm bớt phụ thuộc vào Mỹ",
+  "22:57 Nông sản 7439: Theo dự báo, Romania có thể thu hoạch hơn 13 triệu tấn lúa mì trong năm 2027"
  ]
 }
