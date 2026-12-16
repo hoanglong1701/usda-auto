@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14480,
+  "SFI Thông tin FA": 14481,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1985
  },
@@ -2252,11 +2252,11 @@
   "5408fdd6d155",
   "7d0fec1d590f",
   "13bacaf25191",
-  "ca6c2f505950"
+  "ca6c2f505950",
+  "9d97be576fcd"
  ],
- "luot": "2026-12-16 13:15",
+ "luot": "2026-12-16 13:20",
  "bai": [
-  "14:10 Nguyên liệu công nghiệp 6943: Theo AmSpec, Malaysia xuất khẩu 801.342 tấn dầu cọ trong giai đoạn 1-15/12, tăng 6,11% so với 755.222 tấn cùng kỳ tháng trước",
   "14:13 Vĩ mô 6944: GBP/USD thoáng chạm mức thấp nhất 20 tháng mới tại 1.2812",
   "14:14 Vĩ mô 6945: Garvey (ING): Thị trường trái phiếu cần nhiều hơn đỉnh lạm phát, cần lạm phát hạ nhiệt",
   "14:21 Vĩ mô 6949: Trung Quốc và Mỹ đồng ý gia hạn thỏa thuận ngừng áp thuế?",
@@ -2455,6 +2455,7 @@
   "12:47 Vĩ mô 7229: Ngân hàng Trung ương Uzbekistan giữ nguyên lãi suất chính sách ở mức 14%",
   "12:50 Vĩ mô 7230: LGT hạ dự báo USD/JPY, kỳ vọng yên được hỗ trợ dài hạn mạnh hơn",
   "12:59 Nông sản 7231: Giá gạo giảm nhẹ tại Việt Nam và Ấn Độ, ngày 16/12/2026 0,33 EUR/kg FOB",
-  "13:05 Nguyên liệu công nghiệp 7232: Giá dầu cọ ổn định tại Ấn Độ, ngày 16/12/2026 chuyển dịch nhập khẩu"
+  "13:05 Nguyên liệu công nghiệp 7232: Giá dầu cọ ổn định tại Ấn Độ, ngày 16/12/2026 chuyển dịch nhập khẩu",
+  "13:19 Vĩ mô 7233: Thành viên ủy ban đầu tư Kevin Thozet cho biết"
  ]
 }
