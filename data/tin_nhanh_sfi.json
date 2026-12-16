@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14601,
+  "SFI Thông tin FA": 14604,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1998
  },
@@ -2344,12 +2344,12 @@
   "4c5cab2032e3",
   "3e13831ef73f",
   "f6dc8cda2a35",
-  "ada7ffcacd8e"
+  "ada7ffcacd8e",
+  "a5465eb934fb",
+  "7a5d5f53bc54"
  ],
- "luot": "2026-12-16 21:05",
+ "luot": "2026-12-16 21:10",
  "bai": [
-  "22:36 Vĩ mô 7051: Trump: Tập Cận Bình đặt mua 250 máy bay Boeing mới, sẽ thúc đẩy mua thêm 250 chiếc",
-  "22:40 Năng lượng 7052: Tàu chở dầu nước ngoài bị UAV tấn công gần cảng Basra",
   "22:59 Vĩ mô 7053: Chủ tịch Trung Quốc Tập Cận Bình và Thủ tướng Nhật Bản Takaichi trò chuyện ngắn gọn tại G20",
   "23:15 Năng lượng 7060: Wright (Bộ trưởng Năng lượng Mỹ): Dòng chảy dầu từ Vịnh Ả Rập gần trở lại mức trước khủng hoảng, Iran là ngoại lệ",
   "23:21 Năng lượng 7061: Trump: Mỹ nắm rất rõ những gì đang diễn ra tại Venezuela",
@@ -2547,6 +2547,8 @@
   "21:02 Vĩ mô 7392: Bowman (Fed): Cần xem xét liệu tác động của dữ liệu gần đây có cho phép đưa ra quyết định chính sách dựa trên dự báo hướng tới tương lai, thay vì phản ứng với…",
   "21:03 Vĩ mô 7394: Bowman (Fed): Việc tài trợ phức tạp và vòng lặp trong xây dựng trung tâm dữ liệu khiến việc đánh giá rủi ro trở nên khó khăn hơn",
   "21:04 Vĩ mô 7395: Bowman (Fed): Kỳ vọng việc áp dụng AI sẽ nâng cao năng suất và giảm áp lực lạm phát",
-  "21:05 Nông sản 7396: Trung Quốc công bố danh sách 100 giống và 33 gói kỹ thuật cải tiến cho lúa, lúa mì, ngô, đậu tương và cải dầu năm 2027"
+  "21:05 Nông sản 7396: Trung Quốc công bố danh sách 100 giống và 33 gói kỹ thuật cải tiến cho lúa, lúa mì, ngô, đậu tương và cải dầu năm 2027",
+  "21:06 Vĩ mô 7397: Bowman (Fed): Các ngân hàng lớn nhất Mỹ đối mặt với rủi ro từ AI nhưng có mức vốn hóa tốt",
+  "21:07 Vĩ mô 7398: Bowman (Fed): Kiềm chế lạm phát vẫn là ưu tiên hàng đầu của tôi"
  ]
 }
