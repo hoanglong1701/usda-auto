@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14486,
+  "SFI Thông tin FA": 14488,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1986
+  "SFI Thông tin Nông sản": 1987
  },
  "hash": [
   "42fcba482763",
@@ -2258,11 +2258,11 @@
   "a161ed59b0d5",
   "a630a1f97f7f",
   "ce86eda0ea91",
-  "da61e0a75ccc"
+  "da61e0a75ccc",
+  "5491aadc08d2"
  ],
- "luot": "2026-12-16 13:55",
+ "luot": "2026-12-16 14:00",
  "bai": [
-  "14:29 Vĩ mô 6952: Yên Nhật giảm xuống dưới 162 USD, mức yếu nhất kể từ khi Nhật can thiệp hồi tháng 7",
   "14:32 Kim loại 6953: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,09% lên 799 nhân dân tệ/gram khi đóng cửa phiên 15/12, trong khi bạc T+D giảm 1,14% xuống 10.160 nhân dân…",
   "14:44 Kim loại 6954: Theo Sở Giao dịch Vàng Thượng Hải, hợp đồng vàng Thượng Hải - New York NYAuTN12 sẽ thanh toán giao nhận vào ngày 15/12/2026 ở mức 798,10 nhân dân tệ/gram",
   "14:45 Vĩ mô 6955: Xi Jinping kêu gọi G20 thúc đẩy tăng trưởng toàn cầu, nêu bật cơ hội đầu tư tại Trung Quốc",
@@ -2461,6 +2461,7 @@
   "13:34 Vĩ mô 7235: Xác suất lãi suất ECB: thị trường dự báo tác động đến lãi suất chính sách của Ngân hàng Trung ương châu Âu",
   "13:41 Nông sản 7236: Giá ngô giảm do áp lực xuất khẩu từ Brazil, ngày 16/12/2026 Brazil duy trì dự báo vụ thu hoạch cao hơn so với vụ trước, làm tăng cạnh tranh xuất khẩu với Mỹ…",
   "13:45 Kim loại 7237: Theo Commerzbank, thâm hụt thương mại kỷ lục của Ấn Độ có thể hạn chế đà tăng của rupee",
-  "13:45 Kim loại 7238: Hợp đồng hydroxit liti 2706 tăng 5,61% trong phiên lên 80.260 nhân dân tệ/tấn, khối lượng vị thế mở tăng gần 9.700 hợp đồng"
+  "13:45 Kim loại 7238: Hợp đồng hydroxit liti 2706 tăng 5,61% trong phiên lên 80.260 nhân dân tệ/tấn, khối lượng vị thế mở tăng gần 9.700 hợp đồng",
+  "13:59 Nông sản 7239: Giá ngô ổn định tại châu Âu, nhu cầu từ Bắc Phi, 16/12/2026"
  ]
 }
