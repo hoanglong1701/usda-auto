@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14509,
+  "SFI Thông tin FA": 14510,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1990
  },
@@ -2277,11 +2277,11 @@
   "84c62cd404a5",
   "0ff2acce0f2b",
   "181888172b37",
-  "138767502cbb"
+  "138767502cbb",
+  "839c351848d7"
  ],
- "luot": "2026-12-16 15:00",
+ "luot": "2026-12-16 15:05",
  "bai": [
-  "15:57 Vĩ mô 6978: Các tổ chức nước ngoài nắm giữ 3,28 nghìn tỷ nhân dân tệ trái phiếu liên ngân hàng Trung Quốc cuối tháng 11",
   "16:01 Năng lượng 6979: Hải quân IRGC Iran cảnh báo chủ tàu và công ty vận tải không nên tin vào cam kết an ninh của quân đội Mỹ",
   "16:02 Kim loại 6980: Theo LME, tồn kho nhôm tăng 6.600 tấn, đồng tăng 3.925 tấn; kẽm giảm 900 tấn, thiếc giảm 105 tấn, chì giảm 775 tấn và niken giảm 4.848 tấn",
   "16:26 Vĩ mô 6981: Smith (ING): Thị trường lao động Anh khó làm dấy lên lo ngại lạm phát, đợt tăng lãi suất BoE tuần này có thể là đợt cuối",
@@ -2480,6 +2480,7 @@
   "14:45 Vĩ mô 7306: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm có thể quay lại vùng 2,8% trong ba tháng tới: viện nghiên cứu",
   "14:49 Vĩ mô 7307: Tsuyoshi Ueno (NLI Research Institute): Chênh lệch chu kỳ lãi suất Mỹ–Nhật có thể tiếp tục gây áp lực lên đồng yên",
   "14:52 Vĩ mô 7308: Đồng USD tăng khi cược Fed tăng lãi suất tháng 1 gia tăng",
-  "14:59 Nông sản 7309: Giá lúa mì tại thị trường xuất khẩu EU giảm, ngày 16/12/2026"
+  "14:59 Nông sản 7309: Giá lúa mì tại thị trường xuất khẩu EU giảm, ngày 16/12/2026",
+  "15:01 Năng lượng 7310: Theo ENI, công ty đã ký thỏa thuận cung cấp khí tự nhiên 10 năm cho Pháp với Equinor"
  ]
 }
