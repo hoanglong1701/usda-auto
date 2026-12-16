@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14623,
+  "SFI Thông tin FA": 14624,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 2001
  },
@@ -2359,11 +2359,11 @@
   "3d27c103a14d",
   "c40e43affefd",
   "c6077425e809",
-  "1e8e538151c8"
+  "1e8e538151c8",
+  "b3277c46f814"
  ],
- "luot": "2026-12-16 21:45",
+ "luot": "2026-12-16 21:50",
  "bai": [
-  "00:15 Năng lượng 7074: Tổng thống Thổ Nhĩ Kỳ Erdogan: Thổ Nhĩ Kỳ dựa vào nguồn tài nguyên năng lượng từ các đối tác trong khu vực",
   "00:15 Năng lượng 7075: Rosatom cáo buộc Ukraine tấn công xe chở nhiên liệu hướng tới Nhà máy điện hạt nhân Zaporizhzhia",
   "00:15 Năng lượng 7076: Rosatom cho biết nhiên liệu trên xe được dùng cho các máy phát diesel, nhằm duy trì vận hành Nhà máy điện hạt nhân Zaporizhzhia nếu nguồn điện bên ngoài bị cắt",
   "00:27 Năng lượng 7077: Sisi (Tổng thống Ai Cập): Điều quan trọng là phải tìm ra các giải pháp thiết thực để đảm bảo dòng cung năng lượng tiếp tục được duy trì",
@@ -2562,6 +2562,7 @@
   "21:40 Năng lượng 7408: Chủ tịch OPEC cho biết hoàn toàn không có dự kiến dư cung dầu mỏ nào",
   "21:40 Nông sản 7409: Giá ngô non-GM của Ukraine tại Tây Ban Nha tăng, 16/12/2026",
   "21:43 Năng lượng 7410: Tổng Thư ký OPEC cho biết việc UAE rời khỏi tổ chức sẽ có tác động rất nhỏ đến nhóm",
-  "21:45 Vĩ mô 7411: Bowman (Fed): Kỳ vọng lạm phát sẽ hạ nhiệt khi giá năng lượng giảm"
+  "21:45 Vĩ mô 7411: Bowman (Fed): Kỳ vọng lạm phát sẽ hạ nhiệt khi giá năng lượng giảm",
+  "21:45 Vĩ mô 7412: Chỉ số PMI tháng 12 ở Mỹ: Dịch vụ PMI Flash (sơ bộ): 51,7 | dự báo 54,4 | trước 53,8"
  ]
 }
