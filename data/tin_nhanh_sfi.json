@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14529,
+  "SFI Thông tin FA": 14538,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1991
  },
@@ -2297,16 +2297,16 @@
   "a331abb902a8",
   "1ade0cc0c772",
   "5e6d0f3625d3",
-  "ea3958af362e"
+  "ea3958af362e",
+  "55205c0272fe",
+  "950b9a906ff9",
+  "a304abccf6b0",
+  "9cbcf1380387",
+  "3957714b584e",
+  "26c238032a50"
  ],
- "luot": "2026-12-16 16:15",
+ "luot": "2026-12-16 16:35",
  "bai": [
-  "17:38 Năng lượng 7000: Theo Saudi Arabia, OPEC+ chỉ ấn định hạn ngạch sản lượng sau khi các vấn đề an ninh được giải quyết",
-  "17:44 Năng lượng 7001: Bovard (Quyền Bộ trưởng Dầu mỏ Iran): Iran có dầu, tiếp tục bán và mọi thứ vẫn bình thường",
-  "17:48 Vĩ mô 7002: Theo Nomura, thỏa thuận thương mại Mỹ–Ấn Độ mang lại lợi thế thuế quan hạn chế",
-  "18:01 Năng lượng 7003: Araghchi: Căng thẳng tại eo biển Hormuz xuất phát từ cuộc chiến áp đặt lên Iran",
-  "18:06 Năng lượng 7004: Bộ Tổng tham mưu Ukraine cho biết lực lượng nước này đã tấn công một cơ sở cung ứng dầu tại tỉnh Tambov, Nga",
-  "18:08 Kim loại 7005: LME sẽ kéo dài kế hoạch khối lượng giao dịch điện tử thêm 12 tháng",
   "18:10 Vĩ mô 7006: Khảo sát BofA: 59% nhà đầu tư kỳ vọng Fed kết thúc chu kỳ tăng lãi suất trong quý I/2027",
   "18:19 Nông sản 7007: Hiệp hội ngành Ấn Độ dự báo nhập khẩu đậu tương 2026/27 giảm xuống 500.000 tấn",
   "18:19 Nông sản 7008: Theo Hiệp hội ngành Ấn Độ, nhập khẩu giảm và sản lượng sụt do El Niño sẽ giữ giá đậu tương ở mức cao",
@@ -2500,6 +2500,12 @@
   "15:43 Năng lượng 7326: Nhập khẩu dầu thô tháng 11 của Ấn Độ giảm xuống mức thấp nhất kể từ tháng 8",
   "15:48 Vĩ mô 7327: Doanh số bán lẻ xe điện (NEV) đạt 438.000 chiếc trong 1–13/12",
   "16:00 Vĩ mô 7328: Chỉ số PMI tháng 12 ở Eurozone: Dịch vụ PMI Flash (sơ bộ): 50,9 | dự báo 51,5 | trước 51,4",
-  "16:01 Kim loại 7329: Theo LME, tồn kho nhôm tăng 3.125 tấn, đồng tăng 3.450 tấn và thiếc tăng 160 tấn; kẽm giảm 1.050 tấn, chì giảm 1.500 tấn và niken giảm 618 tấn"
+  "16:01 Kim loại 7329: Theo LME, tồn kho nhôm tăng 3.125 tấn, đồng tăng 3.450 tấn và thiếc tăng 160 tấn; kẽm giảm 1.050 tấn, chì giảm 1.500 tấn và niken giảm 618 tấn",
+  "16:16 Vĩ mô 7331: Thổ Nhĩ Kỳ tìm cách được đưa vào quy định \"Made in Europe\" để bảo vệ xuất khẩu ô tô",
+  "16:17 Vĩ mô 7332: Đồng USD lên đỉnh 21 tháng khi kỳ vọng Fed tăng lãi suất liên tiếp gia tăng",
+  "16:20 Năng lượng 7333: Giá khí TTF châu Âu giảm xuống dưới 70 EUR/MWh",
+  "16:21 Năng lượng 7334: Mỹ đàm phán với các nước vùng Vịnh về việc mở khóa các tàu chở dầu đang bị trừng phạt",
+  "16:22 Năng lượng 7335: Mỹ đang đàm phán với các nhà sản xuất dầu vùng Vịnh về việc dỡ bỏ lệnh trừng phạt đối với các tàu chở dầu",
+  "16:30 Vĩ mô 7336: Chỉ số PMI tháng 12 ở Anh: PMI dịch vụ, sơ bộ: 50,5 | dự báo 52,9 | trước 53,3"
  ]
 }
