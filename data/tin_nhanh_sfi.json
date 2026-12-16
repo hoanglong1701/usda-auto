@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14630,
+  "SFI Thông tin FA": 14632,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 2003
  },
@@ -2364,12 +2364,12 @@
   "4b218afb2389",
   "140e9d1db8c9",
   "653dad13aa30",
-  "343e937e4ea5"
+  "343e937e4ea5",
+  "0d8d84514354",
+  "95f0c65892b5"
  ],
- "luot": "2026-12-16 22:10",
+ "luot": "2026-12-16 22:15",
  "bai": [
-  "00:32 Nguyên liệu công nghiệp 7079: Giá đường giảm khi Brazil đẩy mạnh sản xuất",
-  "00:59 Vĩ mô 7080: Thủ tướng Italy Meloni: Italy phải hợp tác với Mỹ để tránh nguy cơ bị áp thêm thuế quan",
   "01:00 Kim loại 7081: Giá vàng giao ngay vượt mốc 3.720 USD/ounce, tăng 1,46% trong phiên",
   "01:07 Năng lượng 7082: Tổng thống lâm thời Venezuela cho biết nước này sẽ ký thỏa thuận với công ty năng lượng Tây Ban Nha Repsol vào ngày mai",
   "01:16 Vĩ mô 7083: Williams (Fed): Fed phải đưa lạm phát về mức 2%, việc tăng lãi suất sẽ giúp đạt được điều đó",
@@ -2567,6 +2567,8 @@
   "21:52 Nông sản 7413: Đàm phán Trump–Tập ít mang lại lợi ích cho nông sản, giá đậu tương giảm",
   "22:01 Nguyên liệu công nghiệp 7414: Theo dữ liệu đóng cửa lúc 23:00, phần lớn hợp đồng tương lai trong nước được giao dịch sôi động tăng giá",
   "22:02 Vĩ mô 7415: Niềm tin nhà thầu xây dựng Mỹ giảm xuống mức thấp nhất kể từ năm 2011",
-  "22:06 Vĩ mô 7416: Vương Nghị: Chủ tịch Tập Cận Bình và Tổng thống Trump đã đồng ý duy trì đối thoại về thương mại"
+  "22:06 Vĩ mô 7416: Vương Nghị: Chủ tịch Tập Cận Bình và Tổng thống Trump đã đồng ý duy trì đối thoại về thương mại",
+  "22:11 Vĩ mô 7417: Theo Trung Quốc, hợp tác với châu Âu quan trọng hơn cạnh tranh, điểm chung lớn hơn khác biệt",
+  "22:14 Năng lượng 7418: Ảnh vệ tinh cho thấy lượng dầu Saudi xuất tải tăng bất chấp số vụ tấn công tàu gia tăng mạnh"
  ]
 }
