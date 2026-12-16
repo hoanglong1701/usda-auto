@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14499,
+  "SFI Thông tin FA": 14501,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1989
  },
@@ -2269,11 +2269,11 @@
   "5385713c8b66",
   "b109d9a2ffec",
   "74cf73f947ad",
-  "647e3525a3b3"
+  "647e3525a3b3",
+  "6951ec663b68"
  ],
- "luot": "2026-12-16 14:23",
+ "luot": "2026-12-16 14:25",
  "bai": [
-  "15:35 Kim loại 6963: Theo các nguồn tin, Ấn Độ đang xem xét đơn xin áp thuế nhập khẩu đối với đồng cathode và dây đồng từ các nhà sản xuất lớn",
   "15:41 Năng lượng 6965: UKMTO ghi nhận sự cố tại eo biển Hormuz, cách Khasab (Oman) 11 hải lý về phía tây",
   "15:42 Năng lượng 6966: Tàu LNG bị vật thể không xác định đánh trúng, gây cháy phòng máy",
   "15:51 Năng lượng 6973: Hải quân IRGC Iran cho biết hai tàu chở dầu bốc cháy sau khi trúng thủy lôi ở eo biển Hormuz",
@@ -2472,6 +2472,7 @@
   "14:16 Nông sản 7296: CONAB hạ dự báo sản lượng ngô Brazil niên vụ 2026/27",
   "14:17 Vĩ mô 7297: GBP/USD giảm xuống mức thấp nhất trong 20 tháng, chạm 1,2783, sau khi có số liệu lạm phát Anh. Cặp tiền này chịu áp lực bán mạnh sau dữ liệu CPI",
   "14:21 Nông sản 7298: Coceral dự báo sản lượng ngũ cốc của EU và Anh sẽ phục hồi trong năm 2027",
-  "14:22 Năng lượng 7299: Morgan Stanley dự báo thị trường LNG toàn cầu dư cung năm 2027, giá TTF có thể giảm hơn 50%"
+  "14:22 Năng lượng 7299: Morgan Stanley dự báo thị trường LNG toàn cầu dư cung năm 2027, giá TTF có thể giảm hơn 50%",
+  "14:24 Vĩ mô 7300: Theo ING, khả năng ECB giảm lãi suất đang xuất hiện, lạm phát vẫn là bất định chính"
  ]
 }
