@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14624,
+  "SFI Thông tin FA": 14630,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 2001
+  "SFI Thông tin Nông sản": 2003
  },
  "hash": [
   "42fcba482763",
@@ -2360,14 +2360,14 @@
   "c40e43affefd",
   "c6077425e809",
   "1e8e538151c8",
-  "b3277c46f814"
+  "b3277c46f814",
+  "4b218afb2389",
+  "140e9d1db8c9",
+  "653dad13aa30",
+  "343e937e4ea5"
  ],
- "luot": "2026-12-16 21:50",
+ "luot": "2026-12-16 22:08",
  "bai": [
-  "00:15 Năng lượng 7075: Rosatom cáo buộc Ukraine tấn công xe chở nhiên liệu hướng tới Nhà máy điện hạt nhân Zaporizhzhia",
-  "00:15 Năng lượng 7076: Rosatom cho biết nhiên liệu trên xe được dùng cho các máy phát diesel, nhằm duy trì vận hành Nhà máy điện hạt nhân Zaporizhzhia nếu nguồn điện bên ngoài bị cắt",
-  "00:27 Năng lượng 7077: Sisi (Tổng thống Ai Cập): Điều quan trọng là phải tìm ra các giải pháp thiết thực để đảm bảo dòng cung năng lượng tiếp tục được duy trì",
-  "00:29 Nông sản 7078: Giá ngô tại Biển Đen ổn định, 15/12/2026",
   "00:32 Nguyên liệu công nghiệp 7079: Giá đường giảm khi Brazil đẩy mạnh sản xuất",
   "00:59 Vĩ mô 7080: Thủ tướng Italy Meloni: Italy phải hợp tác với Mỹ để tránh nguy cơ bị áp thêm thuế quan",
   "01:00 Kim loại 7081: Giá vàng giao ngay vượt mốc 3.720 USD/ounce, tăng 1,46% trong phiên",
@@ -2563,6 +2563,10 @@
   "21:40 Nông sản 7409: Giá ngô non-GM của Ukraine tại Tây Ban Nha tăng, 16/12/2026",
   "21:43 Năng lượng 7410: Tổng Thư ký OPEC cho biết việc UAE rời khỏi tổ chức sẽ có tác động rất nhỏ đến nhóm",
   "21:45 Vĩ mô 7411: Bowman (Fed): Kỳ vọng lạm phát sẽ hạ nhiệt khi giá năng lượng giảm",
-  "21:45 Vĩ mô 7412: Chỉ số PMI tháng 12 ở Mỹ: Dịch vụ PMI Flash (sơ bộ): 51,7 | dự báo 54,4 | trước 53,8"
+  "21:45 Vĩ mô 7412: Chỉ số PMI tháng 12 ở Mỹ: Dịch vụ PMI Flash (sơ bộ): 51,7 | dự báo 54,4 | trước 53,8",
+  "21:52 Nông sản 7413: Đàm phán Trump–Tập ít mang lại lợi ích cho nông sản, giá đậu tương giảm",
+  "22:01 Nguyên liệu công nghiệp 7414: Theo dữ liệu đóng cửa lúc 23:00, phần lớn hợp đồng tương lai trong nước được giao dịch sôi động tăng giá",
+  "22:02 Vĩ mô 7415: Niềm tin nhà thầu xây dựng Mỹ giảm xuống mức thấp nhất kể từ năm 2011",
+  "22:06 Vĩ mô 7416: Vương Nghị: Chủ tịch Tập Cận Bình và Tổng thống Trump đã đồng ý duy trì đối thoại về thương mại"
  ]
 }
