@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14493,
+  "SFI Thông tin FA": 14499,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1987
+  "SFI Thông tin Nông sản": 1989
  },
  "hash": [
   "42fcba482763",
@@ -2262,17 +2262,17 @@
   "5491aadc08d2",
   "e26d2ed3cfb1",
   "063e92d4171d",
-  "65e5c138d0b0"
+  "65e5c138d0b0",
+  "fd0478a47fa1",
+  "e8c540c4ec18",
+  "e83362119e40",
+  "5385713c8b66",
+  "b109d9a2ffec",
+  "74cf73f947ad",
+  "647e3525a3b3"
  ],
- "luot": "2026-12-16 14:05",
+ "luot": "2026-12-16 14:23",
  "bai": [
-  "14:47 Nguyên liệu công nghiệp 6956: Nhập khẩu dầu cọ của Ấn Độ đạt mức cao nhất trong 15 tháng khi các nhà máy lọc chuyển từ dầu cạnh tranh",
-  "14:49 Vĩ mô 6957: Lợi suất trái phiếu Chính phủ Đức kỳ hạn 10 năm dao động gần mức thấp nhất 4 tháng, do tâm lý rủi ro mong manh thúc đẩy nhu cầu trú ẩn an toàn và giá năng…",
-  "14:56 Vĩ mô 6958: Chỉ số đô la Mỹ (DXY) tăng lên 106,08, cao nhất trong 21 tháng, nhờ kinh tế Mỹ mạnh và kỳ vọng Fed tiếp tục tăng lãi suất",
-  "15:01 Năng lượng 6959: Dữ liệu vệ tinh cho thấy Qatar đã khởi động lại gần như toàn bộ các dây chuyền LNG không bị hư hại",
-  "15:10 Vĩ mô 6960: Ifo hạ dự báo tăng trưởng của Đức khi giá năng lượng thúc đẩy áp lực lạm phát",
-  "15:28 Nguyên liệu công nghiệp 6961: Giá đường tăng nhẹ tại Brazil, 15/12/2026 0,512 EUR/kg FOB",
-  "15:32 Vĩ mô 6962: Theo SAFE, các ngân hàng đã thanh toán 1.934,2 tỷ nhân dân tệ (288,1 tỷ USD) và bán ra 1.577,1 tỷ nhân dân tệ (234,9 tỷ USD) ngoại hối trong tháng 11/2026",
   "15:35 Kim loại 6963: Theo các nguồn tin, Ấn Độ đang xem xét đơn xin áp thuế nhập khẩu đối với đồng cathode và dây đồng từ các nhà sản xuất lớn",
   "15:41 Năng lượng 6965: UKMTO ghi nhận sự cố tại eo biển Hormuz, cách Khasab (Oman) 11 hải lý về phía tây",
   "15:42 Năng lượng 6966: Tàu LNG bị vật thể không xác định đánh trúng, gây cháy phòng máy",
@@ -2465,6 +2465,13 @@
   "13:59 Nông sản 7239: Giá ngô ổn định tại châu Âu, nhu cầu từ Bắc Phi, 16/12/2026",
   "14:00 Vĩ mô 7240: Lạm phát lõi RPI của Anh tháng 11 đạt 4,4% so với cùng kỳ, tăng từ mức 4,1%",
   "14:01 Kim loại 7241: Đến giữa phiên, hầu hết các hợp đồng hàng hóa Trung Quốc giao dịch tích cực đều tăng giá",
-  "14:03 Vĩ mô 7242: Lạm phát hàng hóa và sản phẩm đầu ra tại cổng nhà máy (PPI) tăng ba tháng liên tiếp nay chậm lại, khi giá dầu thô và xăng giảm"
+  "14:03 Vĩ mô 7242: Lạm phát hàng hóa và sản phẩm đầu ra tại cổng nhà máy (PPI) tăng ba tháng liên tiếp nay chậm lại, khi giá dầu thô và xăng giảm",
+  "14:06 Vĩ mô 7293: Thống đốc Ngân hàng Trung ương Indonesia kỳ vọng giá năng lượng toàn cầu sẽ giảm trong năm 2027",
+  "14:06 Vĩ mô 7294: Bank Indonesia Governor: Lãi suất toàn cầu, bao gồm lãi suất Mỹ, dự kiến sẽ duy trì ở mức cao trong thời gian dài hơn",
+  "14:07 Vĩ mô 7295: Lạm phát Anh tháng 11 bất ngờ giữ ở mức 3,6% so với cùng kỳ, áp lực từ năng lượng phần lớn chưa được phản ánh",
+  "14:16 Nông sản 7296: CONAB hạ dự báo sản lượng ngô Brazil niên vụ 2026/27",
+  "14:17 Vĩ mô 7297: GBP/USD giảm xuống mức thấp nhất trong 20 tháng, chạm 1,2783, sau khi có số liệu lạm phát Anh. Cặp tiền này chịu áp lực bán mạnh sau dữ liệu CPI",
+  "14:21 Nông sản 7298: Coceral dự báo sản lượng ngũ cốc của EU và Anh sẽ phục hồi trong năm 2027",
+  "14:22 Năng lượng 7299: Morgan Stanley dự báo thị trường LNG toàn cầu dư cung năm 2027, giá TTF có thể giảm hơn 50%"
  ]
 }
