@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14703,
+  "SFI Thông tin FA": 14704,
   "SFI - Báo cáo hàng hóa": 450,
-  "SFI Thông tin Nông sản": 2009
+  "SFI Thông tin Nông sản": 2010
  },
  "hash": [
   "42fcba482763",
@@ -2413,12 +2413,12 @@
   "bb97bf5b5abf",
   "eb48ed2f4308",
   "f0db57caf792",
-  "4659b9bef763"
+  "4659b9bef763",
+  "b8ad490bddb8",
+  "910253855119"
  ],
- "luot": "2026-12-17 04:25",
+ "luot": "2026-12-17 04:30",
  "bai": [
-  "06:17 Vĩ mô 7131: Chính quyền Trump đề nghị Quốc hội cấp khoảng 50 tỷ USD cho AI quân sự",
-  "06:21 Vĩ mô 7132: Nick Timiraos: Sau dữ liệu CPI và PPI, hầu hết các nhà dự báo hiện dự kiến lạm phát PCE lõi lại ở mức gần 3%",
   "06:44 Vĩ mô 7133: Theo báo cáo nhân viên IMF, lạm phát năm 2027 của Argentina dự báo ở mức 20%, cao hơn ước tính trước đó là 12,5%",
   "06:45 Vĩ mô 7134: Theo Báo cáo nhân viên IMF, thặng dư sơ cấp tiền mặt của Argentina dự báo đạt 1,4% GDP năm 2026, ổn định trong năm 2027",
   "06:47 Vĩ mô 7135: Trump chào đón Xi Jinping trước cuộc gặp thượng đỉnh Mỹ - Trung",
@@ -2616,6 +2616,8 @@
   "03:30 Nông sản 7462: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 14/12/2026",
   "03:35 Nông sản 7463: Canada đặt mục tiêu thu hoạch 9 triệu tấn đậu tương vào năm 2031",
   "03:35 Nông sản 7464: Giá ngô và lúa mì giảm khi hoạt động nghiền đậu tương mở rộng",
-  "04:08 Vĩ mô 7465: Trump: Ông Tập Cận Bình có xu hướng \"làm điều gì đó\" về các rào chắn an toàn AI"
+  "04:08 Vĩ mô 7465: Trump: Ông Tập Cận Bình có xu hướng \"làm điều gì đó\" về các rào chắn an toàn AI",
+  "04:28 Nông sản 7468: Xuất khẩu khô đậu tương của Mỹ đạt mức kỷ lục mới trong niên vụ 2025/26 khi các thị trường toàn cầu đa dạng thể hiện khả năng chống chịu",
+  "04:28 Vĩ mô 7469: BOJ được kỳ vọng tăng lãi suất nhiều lần nhất trong 37 năm"
  ]
 }
