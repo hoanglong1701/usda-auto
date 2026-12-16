@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14504,
+  "SFI Thông tin FA": 14505,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1989
  },
@@ -2272,11 +2272,11 @@
   "647e3525a3b3",
   "6951ec663b68",
   "de4787002412",
-  "762e46edf99a"
+  "762e46edf99a",
+  "45e2e9353dee"
  ],
- "luot": "2026-12-16 14:35",
+ "luot": "2026-12-16 14:40",
  "bai": [
-  "15:51 Năng lượng 6973: Hải quân IRGC Iran cho biết hai tàu chở dầu bốc cháy sau khi trúng thủy lôi ở eo biển Hormuz",
   "15:52 Nguyên liệu công nghiệp 6974: Giá cao su kỳ hạn tiếp tục tăng nhờ lực mua đầu cơ và lo ngại nguồn cung",
   "15:53 Vĩ mô 6975: Khảo sát BofA: 59% người được hỏi kỳ vọng chu kỳ tăng lãi suất của Fed sẽ kết thúc trong quý I/2027, trong khi 85% kỳ vọng chu kỳ này kết thúc trước tháng 7",
   "15:53 Vĩ mô 6976: Khảo sát BofA: Mua USD là giao dịch đông đúc nhất lần đầu tiên kể từ tháng 1/2023",
@@ -2475,6 +2475,7 @@
   "14:22 Năng lượng 7299: Morgan Stanley dự báo thị trường LNG toàn cầu dư cung năm 2027, giá TTF có thể giảm hơn 50%",
   "14:24 Vĩ mô 7300: Theo ING, khả năng ECB giảm lãi suất đang xuất hiện, lạm phát vẫn là bất định chính",
   "14:31 Vĩ mô 7301: Thống đốc Ngân hàng Trung ương Indonesia dự báo Fed sẽ tăng lãi suất thêm hai lần nữa trong năm 2027, nhưng cho biết triển vọng phụ thuộc vào các dữ liệu sắp…",
-  "14:32 Kim loại 7302: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 0,19% lên 795,98 nhân dân tệ/gram khi đóng cửa phiên 16/12; bạc T+D tăng 0,92% lên 10.120 nhân dân tệ/kg"
+  "14:32 Kim loại 7302: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 0,19% lên 795,98 nhân dân tệ/gram khi đóng cửa phiên 16/12; bạc T+D tăng 0,92% lên 10.120 nhân dân tệ/kg",
+  "14:36 Vĩ mô 7303: Theo Trung Quốc, Trung Quốc và Mỹ nên duy trì ổn định quan hệ thương mại"
  ]
 }
