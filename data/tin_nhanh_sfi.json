@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14616,
+  "SFI Thông tin FA": 14617,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1999
+  "SFI Thông tin Nông sản": 2000
  },
  "hash": [
   "42fcba482763",
@@ -2353,12 +2353,12 @@
   "c7221503d8a3",
   "f041318f6796",
   "4e105742e9ce",
-  "ca176647a40f"
+  "ca176647a40f",
+  "35020d104404",
+  "7492a39fde29"
  ],
- "luot": "2026-12-16 21:35",
+ "luot": "2026-12-16 21:40",
  "bai": [
-  "23:53 Nông sản 7066: Brazil cắt giảm dự báo xuất khẩu đậu tương 3 triệu tấn khi cạnh tranh từ Mỹ gia tăng",
-  "23:57 Năng lượng 7069: Theo Fars News của Iran, Lực lượng Hải quân Vệ binh Cách mạng Hồi giáo Iran tuyên bố đã bắt giữ tàu mặt nước không người lái thứ ba của Mỹ tại eo biển Hormuz",
   "00:09 Năng lượng 7070: Bộ trưởng Ngoại giao Saudi Arabia nhắc lại tầm quan trọng của việc đảm bảo nguồn cung năng lượng và bảo vệ các nguồn của nguồn cung này",
   "00:10 Năng lượng 7071: Bộ trưởng Ngoại giao Saudi Arabia cho biết an ninh năng lượng không chỉ phụ thuộc vào sản lượng đầy đủ mà còn phụ thuộc vào việc đảm bảo tự do hàng hải",
   "00:14 Năng lượng 7072: Houthi cho biết đã tấn công nhà máy điện và nhà máy lọc dầu tại Riyadh",
@@ -2556,6 +2556,8 @@
   "21:25 Vĩ mô 7402: Bowman (Fed): Điều quan trọng là xem điều kiện tài chính phản ứng như thế nào trước các đợt tăng lãi suất trước đó, rồi mới cân nhắc bước tiếp theo",
   "21:26 Vĩ mô 7403: Bowman (Fed): Bà sẽ không tiết lộ liệu điểm dự báo ngoại lệ trong dự báo lãi suất năm 2027 có phải của mình hay không",
   "21:27 Vĩ mô 7404: Bowman (Fed): Các điều kiện có thể thay đổi đáng kể theo chiều tốt hơn hoặc xấu đi",
-  "21:34 Nông sản 7405: Giá đậu tương tại Brazil giảm, 16/12/2026"
+  "21:34 Nông sản 7405: Giá đậu tương tại Brazil giảm, 16/12/2026",
+  "21:36 Năng lượng 7406: Thời tiết lạnh hơn thúc đẩy nhu cầu, đẩy hợp đồng tương lai khí tự nhiên Mỹ tăng",
+  "21:36 Nông sản 7407: Interfax: Nga có kế hoạch kéo dài chính sách xuất khẩu ngũ cốc với thuế suất bằng 0"
  ]
 }
