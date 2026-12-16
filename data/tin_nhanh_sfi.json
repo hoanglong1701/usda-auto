@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14644,
+  "SFI Thông tin FA": 14645,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 2003
  },
@@ -2385,11 +2385,11 @@
   "26c1e50cd10b",
   "78282434e1d2",
   "926a737cb555",
-  "15b8f3f24932"
+  "15b8f3f24932",
+  "e9e03da7b9f0"
  ],
- "luot": "2026-12-16 22:50",
+ "luot": "2026-12-16 22:55",
  "bai": [
-  "02:40 Năng lượng 7100: Giá hợp đồng tương lai xăng NYMEX kỳ hạn tháng 1 chốt phiên ở mức 2,3107 USD/gallon",
   "02:40 Năng lượng 7101: Giá hợp đồng tương lai dầu diesel NYMEX kỳ hạn tháng 1 chốt phiên ở mức 3,1343 USD/gallon",
   "02:42 Năng lượng 7102: Tuyên bố chung G20: Hàng hải tự do, an toàn và có thể dự đoán là yếu tố then chốt cho tăng trưởng",
   "02:42 Nguyên liệu công nghiệp 7103: Cập nhật thị trường: Giá cà phê tương lai được hỗ trợ bởi lực mua bù khi đồng USD suy yếu",
@@ -2588,6 +2588,7 @@
   "22:34 Năng lượng 7434: Theo EIA, sản lượng nhiên liệu chưng cất của Mỹ trong tuần kết thúc 11/12 tăng 24.000 thùng/ngày (kỳ trước: giảm 59.000 thùng/ngày)",
   "22:35 Năng lượng 7435: Hợp đồng tương lai dầu thô SC của Trung Quốc tăng 4% trong phiên lên 556,20 nhân dân tệ/thùng",
   "22:44 Năng lượng 7436: Theo khảo sát quý IV của Fed Dallas, hoạt động dầu khí tại Texas, Louisiana và New Mexico tăng chậm lại, trong khi sản lượng dầu khí tăng nhanh hơn",
-  "22:47 Năng lượng 7437: Theo Fed Dallas, sản lượng dầu khí tăng nhanh hơn trong quý IV, trong khi hoạt động dầu khí tại Texas, Louisiana và New Mexico tăng chậm hơn"
+  "22:47 Năng lượng 7437: Theo Fed Dallas, sản lượng dầu khí tăng nhanh hơn trong quý IV, trong khi hoạt động dầu khí tại Texas, Louisiana và New Mexico tăng chậm hơn",
+  "22:52 Vĩ mô 7438: EU và Ấn Độ ký hiệp định thương mại, giảm bớt phụ thuộc vào Mỹ"
  ]
 }
