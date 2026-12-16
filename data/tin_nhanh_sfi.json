@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14670,
+  "SFI Thông tin FA": 14671,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 2006
+  "SFI Thông tin Nông sản": 2007
  },
  "hash": [
   "42fcba482763",
@@ -2400,12 +2400,12 @@
   "26b2d2205b54",
   "57a591873ef5",
   "414766bf0568",
-  "3609b8c613d8"
+  "3609b8c613d8",
+  "4506e831a8b8",
+  "c61878d1963f"
  ],
- "luot": "2026-12-17 01:30",
+ "luot": "2026-12-17 01:35",
  "bai": [
-  "04:10 Nông sản 7117: Đánh giá CBOT: Đậu tương giảm, chờ tin tức thương mại",
-  "04:16 Năng lượng 7118: Klingbeil (Bộ trưởng Tài chính Đức): Chiến tranh Iran phải chấm dứt và eo biển Hormuz phải được giữ mở",
   "04:32 Năng lượng 7119: Theo Imperial Oil, sản lượng thượng nguồn năm 2027 dự kiến đạt 450.000-470.000 thùng dầu quy đổi/ngày (tổng gộp)",
   "04:32 Năng lượng 7120: Nhà sản xuất dầu Canada Imperial Oil cho biết chi tiêu vốn thượng nguồn sẽ tài trợ cho việc cải thiện dự án Kearl, hỗ trợ tổng sản lượng 300.000 thùng/ngày vào…",
   "04:40 Năng lượng 7121: Theo API, tồn kho dầu thô Mỹ trong tuần kết thúc 11/12 giảm 1,432 triệu thùng (dự báo: tăng 453.000 thùng; kỳ trước: tăng 2,231 triệu thùng)",
@@ -2603,6 +2603,8 @@
   "00:50 Năng lượng 7449: Iran cho biết bốn tàu chở dầu phát nổ và bốc cháy gần eo biển Hormuz",
   "00:53 Vĩ mô 7450: Đảng Dân chủ tại Hạ viện Mỹ công bố khung Tuyên ngôn Quyền AI với 10 nguyên tắc",
   "00:59 Năng lượng 7451: Novak (Phó Thủ tướng Nga): Đã thảo luận về hợp tác năng lượng với Bộ trưởng Dầu mỏ Kuwait",
-  "01:27 Năng lượng 7452: Tổng thống lâm thời Venezuela cho biết: Các dự án dầu mỏ ở Vành đai dầu nặng Orinoco sẽ cần đầu tư khoảng 7 tỷ USD"
+  "01:27 Năng lượng 7452: Tổng thống lâm thời Venezuela cho biết: Các dự án dầu mỏ ở Vành đai dầu nặng Orinoco sẽ cần đầu tư khoảng 7 tỷ USD",
+  "01:31 Kim loại 7453: Giá vàng T+D trên Sàn Vàng Thượng Hải giảm 1,66% xuống 782,3 nhân dân tệ/gram vào cuối phiên tối thứ Tư ngày 16/12. Giá bạc T+D giảm 1,52% xuống 9.949 nhân dân…",
+  "01:31 Kim loại 7454: Đóng cửa phiên đêm"
  ]
 }
