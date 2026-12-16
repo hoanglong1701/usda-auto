@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14718,
+  "SFI Thông tin FA": 14721,
   "SFI - Báo cáo hàng hóa": 450,
-  "SFI Thông tin Nông sản": 2010
+  "SFI Thông tin Nông sản": 2011
  },
  "hash": [
   "42fcba482763",
@@ -2422,12 +2422,12 @@
   "c5f2e8a358b1",
   "cbf9f5f34094",
   "9f449eac6570",
-  "047a879250c6"
+  "047a879250c6",
+  "af614b0a9f1d",
+  "2bc12d26a0a1"
  ],
- "luot": "2026-12-17 06:20",
+ "luot": "2026-12-17 06:38",
  "bai": [
-  "08:01 Kim loại 7140: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,9% lên 801,59 nhân dân tệ/gram, bạc T+D tăng 1,62% lên 10.190 nhân dân tệ/kg trong phiên giao dịch đầu…",
-  "08:21 Vĩ mô 7141: PBOC đã thực hiện 53,5 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm hôm nay, với giá thầu 53,5 tỷ nhân dân tệ và được trao ở mức 1,25%, không…",
   "08:34 Vĩ mô 7142: Hợp đồng tương lai polysilicon tháng 1/2027 tăng 3,67% trong phiên lên 35.325 nhân dân tệ/tấn, trong khi khối lượng vị thế mở giảm gần 1.000 hợp đồng",
   "08:44 Kim loại 7143: Giá lithium carbonate hợp đồng 2705 tại Trung Quốc tăng 3,23% lên 87.460 nhân dân tệ/tấn, trong khi lithium hydroxide 2706 tăng 2,66% lên 78.020 nhân dân tệ/tấn",
   "08:54 Kim loại 7144: Hợp đồng lithium carbonate giao dịch nhiều nhất tại Trung Quốc tiếp tục tăng trong phiên, lên 4%, giao dịch ở mức 88.140 nhân dân tệ/tấn",
@@ -2625,6 +2625,8 @@
   "05:55 Vĩ mô 7473: Tổng thống Colombia cho biết 81% kim ngạch xuất khẩu của Colombia sang Mỹ được miễn thuế quan đối ứng, tăng từ 69%",
   "05:57 Vĩ mô 7474: Nhà Trắng cho biết Colombia đã cam kết xóa bỏ các mức thuế quan và hạn ngạch còn lại đối với hàng nông sản nhập khẩu từ Mỹ",
   "05:58 Vĩ mô 7475: Nhà Trắng cho biết Colombia cam kết loại bỏ và ngăn ngừa các rào cản phi thuế quan đối với xuất khẩu nông sản của Mỹ",
-  "06:09 Năng lượng 7476: Ecopetrol chuyển trọng tâm trở lại dầu khí trong kế hoạch tăng trưởng đến năm 2030"
+  "06:09 Năng lượng 7476: Ecopetrol chuyển trọng tâm trở lại dầu khí trong kế hoạch tăng trưởng đến năm 2030",
+  "06:22 Nông sản 7477: Đậu tương giảm trở lại vào thứ Tư khi biên lợi nhuận nghiền tiếp tục yếu",
+  "06:34 Nông sản 7478: Đô la Mỹ lên đỉnh 22 tháng, lúa mì, ngô, gia súc và vàng chịu áp lực"
  ]
 }
