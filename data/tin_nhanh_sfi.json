@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14481,
+  "SFI Thông tin FA": 14486,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1985
+  "SFI Thông tin Nông sản": 1986
  },
  "hash": [
   "42fcba482763",
@@ -2253,15 +2253,15 @@
   "7d0fec1d590f",
   "13bacaf25191",
   "ca6c2f505950",
-  "9d97be576fcd"
+  "9d97be576fcd",
+  "c20eaaf08455",
+  "a161ed59b0d5",
+  "a630a1f97f7f",
+  "ce86eda0ea91",
+  "da61e0a75ccc"
  ],
- "luot": "2026-12-16 13:30",
+ "luot": "2026-12-16 13:48",
  "bai": [
-  "14:13 Vĩ mô 6944: GBP/USD thoáng chạm mức thấp nhất 20 tháng mới tại 1.2812",
-  "14:14 Vĩ mô 6945: Garvey (ING): Thị trường trái phiếu cần nhiều hơn đỉnh lạm phát, cần lạm phát hạ nhiệt",
-  "14:21 Vĩ mô 6949: Trung Quốc và Mỹ đồng ý gia hạn thỏa thuận ngừng áp thuế?",
-  "14:22 Nông sản 6950: Giá ngô Ukraine và EU đi ngang, 15/12/2026 0,135 EUR/kg CPT",
-  "14:22 Nông sản 6951: Giá lúa mì giảm ở châu Âu, 15/12/2026 0,25 EUR/kg FOB",
   "14:29 Vĩ mô 6952: Yên Nhật giảm xuống dưới 162 USD, mức yếu nhất kể từ khi Nhật can thiệp hồi tháng 7",
   "14:32 Kim loại 6953: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,09% lên 799 nhân dân tệ/gram khi đóng cửa phiên 15/12, trong khi bạc T+D giảm 1,14% xuống 10.160 nhân dân…",
   "14:44 Kim loại 6954: Theo Sở Giao dịch Vàng Thượng Hải, hợp đồng vàng Thượng Hải - New York NYAuTN12 sẽ thanh toán giao nhận vào ngày 15/12/2026 ở mức 798,10 nhân dân tệ/gram",
@@ -2456,6 +2456,11 @@
   "12:50 Vĩ mô 7230: LGT hạ dự báo USD/JPY, kỳ vọng yên được hỗ trợ dài hạn mạnh hơn",
   "12:59 Nông sản 7231: Giá gạo giảm nhẹ tại Việt Nam và Ấn Độ, ngày 16/12/2026 0,33 EUR/kg FOB",
   "13:05 Nguyên liệu công nghiệp 7232: Giá dầu cọ ổn định tại Ấn Độ, ngày 16/12/2026 chuyển dịch nhập khẩu",
-  "13:19 Vĩ mô 7233: Thành viên ủy ban đầu tư Kevin Thozet cho biết"
+  "13:19 Vĩ mô 7233: Thành viên ủy ban đầu tư Kevin Thozet cho biết",
+  "13:34 Vĩ mô 7234: Xác suất lãi suất Fed: thị trường dự báo tác động đến lãi suất chính sách của Cục Dự trữ Liên bang Mỹ",
+  "13:34 Vĩ mô 7235: Xác suất lãi suất ECB: thị trường dự báo tác động đến lãi suất chính sách của Ngân hàng Trung ương châu Âu",
+  "13:41 Nông sản 7236: Giá ngô giảm do áp lực xuất khẩu từ Brazil, ngày 16/12/2026 Brazil duy trì dự báo vụ thu hoạch cao hơn so với vụ trước, làm tăng cạnh tranh xuất khẩu với Mỹ…",
+  "13:45 Kim loại 7237: Theo Commerzbank, thâm hụt thương mại kỷ lục của Ấn Độ có thể hạn chế đà tăng của rupee",
+  "13:45 Kim loại 7238: Hợp đồng hydroxit liti 2706 tăng 5,61% trong phiên lên 80.260 nhân dân tệ/tấn, khối lượng vị thế mở tăng gần 9.700 hợp đồng"
  ]
 }
