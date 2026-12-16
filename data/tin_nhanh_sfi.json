@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14526,
+  "SFI Thông tin FA": 14529,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1991
  },
@@ -2295,12 +2295,12 @@
   "855b0d9cfac8",
   "7758748a428b",
   "a331abb902a8",
-  "1ade0cc0c772"
+  "1ade0cc0c772",
+  "5e6d0f3625d3",
+  "ea3958af362e"
  ],
- "luot": "2026-12-16 16:00",
+ "luot": "2026-12-16 16:05",
  "bai": [
-  "17:26 Vĩ mô 6998: Ukraine nhận 700 triệu USD từ Ngân hàng Thế giới theo chương trình RISE",
-  "17:27 Nông sản 6999: Theo Coceral, sản lượng ngô của EU và Anh dự báo đạt 55,1 triệu tấn năm 2027, tăng từ mức 46,9 triệu tấn năm 2026",
   "17:38 Năng lượng 7000: Theo Saudi Arabia, OPEC+ chỉ ấn định hạn ngạch sản lượng sau khi các vấn đề an ninh được giải quyết",
   "17:44 Năng lượng 7001: Bovard (Quyền Bộ trưởng Dầu mỏ Iran): Iran có dầu, tiếp tục bán và mọi thứ vẫn bình thường",
   "17:48 Vĩ mô 7002: Theo Nomura, thỏa thuận thương mại Mỹ–Ấn Độ mang lại lợi thế thuế quan hạn chế",
@@ -2498,6 +2498,8 @@
   "15:31 Vĩ mô 7324: Nhân dân tệ ngoài khơi tăng 168 pips lên 6,71489 USD tại thời điểm 16:30 ngày 16/12",
   "15:36 Năng lượng 7325: Giá dầu cọ đi ngang khi olein Đại Liên mạnh, dầu thô và dầu đậu tương yếu hơn bù trừ",
   "15:43 Năng lượng 7326: Nhập khẩu dầu thô tháng 11 của Ấn Độ giảm xuống mức thấp nhất kể từ tháng 8",
-  "15:48 Vĩ mô 7327: Doanh số bán lẻ xe điện (NEV) đạt 438.000 chiếc trong 1–13/12"
+  "15:48 Vĩ mô 7327: Doanh số bán lẻ xe điện (NEV) đạt 438.000 chiếc trong 1–13/12",
+  "16:00 Vĩ mô 7328: Chỉ số PMI tháng 12 ở Eurozone: Dịch vụ PMI Flash (sơ bộ): 50,9 | dự báo 51,5 | trước 51,4",
+  "16:01 Kim loại 7329: Theo LME, tồn kho nhôm tăng 3.125 tấn, đồng tăng 3.450 tấn và thiếc tăng 160 tấn; kẽm giảm 1.050 tấn, chì giảm 1.500 tấn và niken giảm 618 tấn"
  ]
 }
