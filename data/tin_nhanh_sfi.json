@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14661,
+  "SFI Thông tin FA": 14662,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 2006
  },
@@ -2395,11 +2395,11 @@
   "e3d4baaa6d60",
   "306664701f90",
   "7a1645821e76",
-  "0350b84096aa"
+  "0350b84096aa",
+  "25ae34f1b5e0"
  ],
- "luot": "2026-12-17 00:35",
+ "luot": "2026-12-17 00:40",
  "bai": [
-  "03:46 Nông sản 7111: Sau phiên giao dịch, giá lúa mì phục hồi vào cuối phiên",
   "04:01 Vĩ mô 7113: Nắm giữ trái phiếu Kho bạc Mỹ của Vương quốc Anh tháng 10 đạt 945 tỷ USD, so với 986 tỷ USD tháng 9",
   "04:01 Vĩ mô 7114: Nắm giữ trái phiếu Kho bạc Mỹ của Nhật Bản tháng 10 đạt 1,094 nghìn tỷ USD, so với 1,063 nghìn tỷ USD tháng 9",
   "04:02 Vĩ mô 7115: Nắm giữ trái phiếu Kho bạc Mỹ của Trung Quốc tháng 10 đạt 559 tỷ USD, so với 564 tỷ USD tháng 9",
@@ -2598,6 +2598,7 @@
   "23:52 Năng lượng 7444: Cơ quan Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo xác nhận một vụ tấn công vào tàu chở dầu ngoài khơi Djibouti",
   "00:01 Năng lượng 7445: IRGC Iran cáo buộc 4 tàu chở dầu trúng thủy lôi ở eo biển Hormuz",
   "00:01 Năng lượng 7446: Reliance dự kiến tham gia dự án dầu nặng ở Venezuela cùng Repsol và ONGC",
-  "00:26 Nguyên liệu công nghiệp 7447: Giá ca cao phục hồi nhờ nhà đầu cơ mua bù bán khống"
+  "00:26 Nguyên liệu công nghiệp 7447: Giá ca cao phục hồi nhờ nhà đầu cơ mua bù bán khống",
+  "00:39 Năng lượng 7448: Cơ quan Thương mại Hàng hải Anh (UKMTO) xác nhận nhận được báo cáo đã được kiểm chứng về vụ tấn công một tàu chở dầu cách bờ biển Djibouti khoảng 33 hải lý về…"
  ]
 }
