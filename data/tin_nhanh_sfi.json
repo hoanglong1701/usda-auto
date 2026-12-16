@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14517,
+  "SFI Thông tin FA": 14524,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1990
+  "SFI Thông tin Nông sản": 1991
  },
  "hash": [
   "42fcba482763",
@@ -2287,17 +2287,17 @@
   "d880e14b1cfd",
   "7ddc00579bee",
   "513bb807b44e",
-  "5557b825319a"
+  "5557b825319a",
+  "05d39cc6b445",
+  "033e94b845ae",
+  "84a31f1896ce",
+  "f69a43008ee4",
+  "855b0d9cfac8",
+  "7758748a428b",
+  "a331abb902a8"
  ],
- "luot": "2026-12-16 15:25",
+ "luot": "2026-12-16 15:44",
  "bai": [
-  "17:03 Năng lượng 6989: Thượng Hải chuẩn bị cho nhu cầu năng lượng cực lớn 53-GW",
-  "17:04 Năng lượng 6990: Thượng Hải đặt mục tiêu đạt 10 bcm công suất khí đốt qua đường ống nội địa",
-  "17:06 Năng lượng 6991: Thượng Hải đặt mục tiêu 700 MW công suất tương tác xe – lưới điện vào cuối năm 2030",
-  "17:14 Nông sản 6992: Ba Lan đối mặt thách thức thu hoạch và lưu kho ngô trong bối cảnh sản lượng ngũ cốc giảm",
-  "17:14 Nông sản 6993: Trung Quốc thu hoạch sản lượng ngũ cốc kỷ lục trong năm 2026",
-  "17:14 Nông sản 6994: Giá khô hạt cải dầu tại Đức tăng 70% so với cùng kỳ, khô đậu tương tăng 46%",
-  "17:19 Vĩ mô 6995: Theo Semafor, đảng Dân chủ có kế hoạch phản đối cuộc điều tra của Tổng thống Trump đối với Thống đốc Fed Cook",
   "17:23 Nông sản 6997: Coceral dự báo sản lượng lúa mì mềm của EU và Anh đạt 142,6 triệu tấn năm 2027, tăng so với mức 137,8 triệu tấn năm 2026",
   "17:26 Vĩ mô 6998: Ukraine nhận 700 triệu USD từ Ngân hàng Thế giới theo chương trình RISE",
   "17:27 Nông sản 6999: Theo Coceral, sản lượng ngô của EU và Anh dự báo đạt 55,1 triệu tấn năm 2027, tăng từ mức 46,9 triệu tấn năm 2026",
@@ -2490,6 +2490,13 @@
   "15:19 Vĩ mô 7316: PMI sản xuất sơ bộ tháng 12 ở Pháp tăng lên mức cao nhất trong hai tháng, và chỉ số đầu ra cũng đạt mức cao nhất hai tháng",
   "15:21 Vĩ mô 7317: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm giảm xuống 4,629%, mức thấp nhất trong ba tháng",
   "15:23 Vĩ mô 7318: Phó Giám đốc Hải quan Trung Quốc Vương Quân thảo luận với đại diện UNIDO về miễn thuế cho châu Phi",
-  "15:24 Vĩ mô 7319: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm giảm 4 điểm cơ bản xuống 4,627%, mức thấp nhất kể từ ngày 9/9"
+  "15:24 Vĩ mô 7319: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm giảm 4 điểm cơ bản xuống 4,627%, mức thấp nhất kể từ ngày 9/9",
+  "15:26 Vĩ mô 7320: Lợi suất trái phiếu chính phủ Anh kỳ hạn 10 năm giảm 3 điểm cơ bản xuống 4,944%, mức thấp nhất kể từ ngày 13/8",
+  "15:29 Nguyên liệu công nghiệp 7321: Giá dầu cọ tại Malaysia tăng, ngày 16/12/2026",
+  "15:30 Vĩ mô 7322: Chỉ số PMI tháng 12 ở Đức: Chỉ số PMI sản xuất sơ bộ: 52,1 | dự báo 54,6 | trước 55,1",
+  "15:31 Vĩ mô 7323: Riksbank: Khả năng tăng lãi suất vào đầu năm nay đã giảm nhẹ",
+  "15:31 Vĩ mô 7324: Nhân dân tệ ngoài khơi tăng 168 pips lên 6,71489 USD tại thời điểm 16:30 ngày 16/12",
+  "15:36 Năng lượng 7325: Giá dầu cọ đi ngang khi olein Đại Liên mạnh, dầu thô và dầu đậu tương yếu hơn bù trừ",
+  "15:43 Năng lượng 7326: Nhập khẩu dầu thô tháng 11 của Ấn Độ giảm xuống mức thấp nhất kể từ tháng 8"
  ]
 }
