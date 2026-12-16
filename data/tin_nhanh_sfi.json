@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14488,
+  "SFI Thông tin FA": 14493,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1987
  },
@@ -2259,13 +2259,13 @@
   "a630a1f97f7f",
   "ce86eda0ea91",
   "da61e0a75ccc",
-  "5491aadc08d2"
+  "5491aadc08d2",
+  "e26d2ed3cfb1",
+  "063e92d4171d",
+  "65e5c138d0b0"
  ],
- "luot": "2026-12-16 14:00",
+ "luot": "2026-12-16 14:05",
  "bai": [
-  "14:32 Kim loại 6953: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,09% lên 799 nhân dân tệ/gram khi đóng cửa phiên 15/12, trong khi bạc T+D giảm 1,14% xuống 10.160 nhân dân…",
-  "14:44 Kim loại 6954: Theo Sở Giao dịch Vàng Thượng Hải, hợp đồng vàng Thượng Hải - New York NYAuTN12 sẽ thanh toán giao nhận vào ngày 15/12/2026 ở mức 798,10 nhân dân tệ/gram",
-  "14:45 Vĩ mô 6955: Xi Jinping kêu gọi G20 thúc đẩy tăng trưởng toàn cầu, nêu bật cơ hội đầu tư tại Trung Quốc",
   "14:47 Nguyên liệu công nghiệp 6956: Nhập khẩu dầu cọ của Ấn Độ đạt mức cao nhất trong 15 tháng khi các nhà máy lọc chuyển từ dầu cạnh tranh",
   "14:49 Vĩ mô 6957: Lợi suất trái phiếu Chính phủ Đức kỳ hạn 10 năm dao động gần mức thấp nhất 4 tháng, do tâm lý rủi ro mong manh thúc đẩy nhu cầu trú ẩn an toàn và giá năng…",
   "14:56 Vĩ mô 6958: Chỉ số đô la Mỹ (DXY) tăng lên 106,08, cao nhất trong 21 tháng, nhờ kinh tế Mỹ mạnh và kỳ vọng Fed tiếp tục tăng lãi suất",
@@ -2462,6 +2462,9 @@
   "13:41 Nông sản 7236: Giá ngô giảm do áp lực xuất khẩu từ Brazil, ngày 16/12/2026 Brazil duy trì dự báo vụ thu hoạch cao hơn so với vụ trước, làm tăng cạnh tranh xuất khẩu với Mỹ…",
   "13:45 Kim loại 7237: Theo Commerzbank, thâm hụt thương mại kỷ lục của Ấn Độ có thể hạn chế đà tăng của rupee",
   "13:45 Kim loại 7238: Hợp đồng hydroxit liti 2706 tăng 5,61% trong phiên lên 80.260 nhân dân tệ/tấn, khối lượng vị thế mở tăng gần 9.700 hợp đồng",
-  "13:59 Nông sản 7239: Giá ngô ổn định tại châu Âu, nhu cầu từ Bắc Phi, 16/12/2026"
+  "13:59 Nông sản 7239: Giá ngô ổn định tại châu Âu, nhu cầu từ Bắc Phi, 16/12/2026",
+  "14:00 Vĩ mô 7240: Lạm phát lõi RPI của Anh tháng 11 đạt 4,4% so với cùng kỳ, tăng từ mức 4,1%",
+  "14:01 Kim loại 7241: Đến giữa phiên, hầu hết các hợp đồng hàng hóa Trung Quốc giao dịch tích cực đều tăng giá",
+  "14:03 Vĩ mô 7242: Lạm phát hàng hóa và sản phẩm đầu ra tại cổng nhà máy (PPI) tăng ba tháng liên tiếp nay chậm lại, khi giá dầu thô và xăng giảm"
  ]
 }
