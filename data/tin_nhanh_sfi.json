@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14511,
+  "SFI Thông tin FA": 14514,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1990
  },
@@ -2279,15 +2279,15 @@
   "181888172b37",
   "138767502cbb",
   "839c351848d7",
-  "432186b468dc"
+  "432186b468dc",
+  "fdbd23178ca6",
+  "79ad112e02e9",
+  "fd0e8b82d8b9",
+  "6c9453b85b70",
+  "d880e14b1cfd"
  ],
- "luot": "2026-12-16 15:15",
+ "luot": "2026-12-16 15:20",
  "bai": [
-  "16:02 Kim loại 6980: Theo LME, tồn kho nhôm tăng 6.600 tấn, đồng tăng 3.925 tấn; kẽm giảm 900 tấn, thiếc giảm 105 tấn, chì giảm 775 tấn và niken giảm 4.848 tấn",
-  "16:26 Vĩ mô 6981: Smith (ING): Thị trường lao động Anh khó làm dấy lên lo ngại lạm phát, đợt tăng lãi suất BoE tuần này có thể là đợt cuối",
-  "16:27 Năng lượng 6982: Theo các nguồn tin, lượng xuất khẩu dầu qua Đường ống Caspian (CPC) giảm 26% so với tháng 10, xuống còn 4,74 triệu tấn trong tháng 11 do thời tiết bão tố",
-  "16:31 Năng lượng 6983: Xuất khẩu dầu thô qua CPC tháng 11 giảm 26% do thời tiết xấu",
-  "16:34 Năng lượng 6984: Theo Fars, IRGC của Iran tuyên bố 2 tàu chở dầu trúng thủy lôi ở eo biển Hormuz qua đêm",
   "16:43 Năng lượng 6986: Giá dầu Brent giảm 1% xuống 83,93 USD/thùng do lo ngại dư cung",
   "16:50 Năng lượng 6987: UKMTO cho biết đã nhận được báo cáo về một sự cố cách Nishtun (Yemen) 98 hải lý về phía nam",
   "17:00 Kim loại 6988: Ấn Độ đang cân nhắc áp thuế đối với đồng nhập khẩu, theo nguồn tin",
@@ -2482,6 +2482,11 @@
   "14:52 Vĩ mô 7308: Đồng USD tăng khi cược Fed tăng lãi suất tháng 1 gia tăng",
   "14:59 Nông sản 7309: Giá lúa mì tại thị trường xuất khẩu EU giảm, ngày 16/12/2026",
   "15:01 Năng lượng 7310: Theo ENI, công ty đã ký thỏa thuận cung cấp khí tự nhiên 10 năm cho Pháp với Equinor",
-  "15:11 Vĩ mô 7311: Lợi suất trái phiếu chính phủ Anh kỳ hạn 10 năm giảm xuống 4,956%, mức thấp nhất trong bốn tháng"
+  "15:11 Vĩ mô 7311: Lợi suất trái phiếu chính phủ Anh kỳ hạn 10 năm giảm xuống 4,956%, mức thấp nhất trong bốn tháng",
+  "15:15 Vĩ mô 7312: Chỉ số PMI sản xuất sơ bộ tháng 12 ở Pháp 48,7 | Dự báo: 48; Kỳ trước: 47,6",
+  "15:15 Vĩ mô 7313: Chỉ số PMI tổng hợp sơ bộ tháng 12 của Pháp giảm xuống 46,0, thấp hơn mức dự báo 47,7 và kết quả kỳ trước là 47.1",
+  "15:15 Vĩ mô 7314: Chỉ số PMI dịch vụ sơ bộ tại Pháp tháng 12 giảm xuống 45,9, thấp hơn dự báo 48 và kỳ trước 47.7",
+  "15:17 Vĩ mô 7315: PMI Pháp cho thấy hoạt động kinh doanh đình trệ trước bầu cử tổng thống 2027",
+  "15:19 Vĩ mô 7316: PMI sản xuất sơ bộ tháng 12 ở Pháp tăng lên mức cao nhất trong hai tháng, và chỉ số đầu ra cũng đạt mức cao nhất hai tháng"
  ]
 }
