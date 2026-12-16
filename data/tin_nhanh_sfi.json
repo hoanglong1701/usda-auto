@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14592,
+  "SFI Thông tin FA": 14594,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1996
+  "SFI Thông tin Nông sản": 1997
  },
  "hash": [
   "42fcba482763",
@@ -2335,13 +2335,13 @@
   "dbdd61f40e3c",
   "779f35c13d64",
   "532aa1d3221d",
-  "79e7348247e0"
+  "79e7348247e0",
+  "cf4d84e4d10a",
+  "671a6eb23001",
+  "9e6521c13c17"
  ],
- "luot": "2026-12-16 20:40",
+ "luot": "2026-12-16 20:45",
  "bai": [
-  "21:26 Năng lượng 7041: Giám đốc điều hành BP cho biết sản lượng dầu và khí đốt dự kiến giảm xuống khoảng 2,1 triệu thùng quy đổi/ngày trước khi tăng trở lại",
-  "21:28 Kim loại 7042: Hải quan CHDC Congo tạm cấm 45 nhà sản xuất đồng xuất khẩu",
-  "21:37 Vĩ mô 7043: Chuyên gia XM cho biết BOJ có thể khó biện minh cho can thiệp hỗ trợ đồng yên khi yên xuống đáy hơn bốn tháng",
   "21:46 Vĩ mô 7044: Capital Economics nâng dự báo lạm phát lõi PCE tháng 11 của Fed sau dữ liệu PPI mạnh",
   "21:52 Kim loại 7045: Hợp đồng đồng SHFE kỳ hạn hoạt động nhiều nhất tăng gần 3% lên 92.270 nhân dân tệ/tấn sau khi giảm 0,5% trong phiên trước",
   "22:01 Vĩ mô 7046: Hợp đồng tương lai hàng hóa Trung Quốc đan xen tăng giảm khi đóng cửa phiên 11 giờ đêm",
@@ -2538,6 +2538,9 @@
   "20:15 Vĩ mô 7381: Lula (Tổng thống Brazil): Brazil đang cân nhắc hạn chế xuất khẩu đất hiếm sang các công ty công nghệ Mỹ để đáp trả thuế quan của Tổng thống Trump",
   "20:23 Năng lượng 7382: Bản điều khoản sơ bộ (term sheet) giữa Iraq và ExxonMobil nhằm nâng sản lượng tại mỏ dầu Majnoon lên 970.000 thùng/ngày và tại West Qurna lên 800.000 thùng/ngày",
   "20:32 Kim loại 7383: Giá vàng giao ngay giảm 15 USD, xuống dưới 3.630 USD/ounce và giảm 2,02% trong phiên",
-  "20:33 Vĩ mô 7384: Lợi suất trái phiếu Kho bạc Mỹ hầu như không đổi sau dữ liệu doanh số bán lẻ"
+  "20:33 Vĩ mô 7384: Lợi suất trái phiếu Kho bạc Mỹ hầu như không đổi sau dữ liệu doanh số bán lẻ",
+  "20:40 Nông sản 7386: Theo USDA, dự báo giá lúa mì tháng 12 giảm 0,10 USD khi nguồn cung thế giới bắt đầu gia tăng",
+  "20:42 Kim loại 7387: EU dỡ hạn chế xuất khẩu phế liệu sang Ấn Độ trước thềm hiệp định thương mại",
+  "20:42 Vĩ mô 7388: Bộ trưởng Tài chính Mỹ Bessent và Bộ trưởng Tài chính Anh Healey đã thảo luận về các diễn biến trên thị trường trái phiếu châu Âu"
  ]
 }
