@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14594,
+  "SFI Thông tin FA": 14595,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1997
  },
@@ -2338,11 +2338,11 @@
   "79e7348247e0",
   "cf4d84e4d10a",
   "671a6eb23001",
-  "9e6521c13c17"
+  "9e6521c13c17",
+  "d03f0b55305e"
  ],
- "luot": "2026-12-16 20:45",
+ "luot": "2026-12-16 20:50",
  "bai": [
-  "21:46 Vĩ mô 7044: Capital Economics nâng dự báo lạm phát lõi PCE tháng 11 của Fed sau dữ liệu PPI mạnh",
   "21:52 Kim loại 7045: Hợp đồng đồng SHFE kỳ hạn hoạt động nhiều nhất tăng gần 3% lên 92.270 nhân dân tệ/tấn sau khi giảm 0,5% trong phiên trước",
   "22:01 Vĩ mô 7046: Hợp đồng tương lai hàng hóa Trung Quốc đan xen tăng giảm khi đóng cửa phiên 11 giờ đêm",
   "22:12 Năng lượng 7047: Namibia trao hợp đồng cung cấp nhiên liệu từ tháng 2 cho Vitol, qua đó Vitol trở lại vị trí nhà cung cấp chính",
@@ -2541,6 +2541,7 @@
   "20:33 Vĩ mô 7384: Lợi suất trái phiếu Kho bạc Mỹ hầu như không đổi sau dữ liệu doanh số bán lẻ",
   "20:40 Nông sản 7386: Theo USDA, dự báo giá lúa mì tháng 12 giảm 0,10 USD khi nguồn cung thế giới bắt đầu gia tăng",
   "20:42 Kim loại 7387: EU dỡ hạn chế xuất khẩu phế liệu sang Ấn Độ trước thềm hiệp định thương mại",
-  "20:42 Vĩ mô 7388: Bộ trưởng Tài chính Mỹ Bessent và Bộ trưởng Tài chính Anh Healey đã thảo luận về các diễn biến trên thị trường trái phiếu châu Âu"
+  "20:42 Vĩ mô 7388: Bộ trưởng Tài chính Mỹ Bessent và Bộ trưởng Tài chính Anh Healey đã thảo luận về các diễn biến trên thị trường trái phiếu châu Âu",
+  "20:48 Năng lượng 7389: Iraq cho biết nhiều tàu chở dầu thuộc SOMO bị UAV không xác định tấn công"
  ]
 }
