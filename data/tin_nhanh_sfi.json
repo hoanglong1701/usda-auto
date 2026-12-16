@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14632,
+  "SFI Thông tin FA": 14633,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 2003
  },
@@ -2366,11 +2366,11 @@
   "653dad13aa30",
   "343e937e4ea5",
   "0d8d84514354",
-  "95f0c65892b5"
+  "95f0c65892b5",
+  "94af850f56a2"
  ],
- "luot": "2026-12-16 22:20",
+ "luot": "2026-12-16 22:25",
  "bai": [
-  "01:00 Kim loại 7081: Giá vàng giao ngay vượt mốc 3.720 USD/ounce, tăng 1,46% trong phiên",
   "01:07 Năng lượng 7082: Tổng thống lâm thời Venezuela cho biết nước này sẽ ký thỏa thuận với công ty năng lượng Tây Ban Nha Repsol vào ngày mai",
   "01:16 Vĩ mô 7083: Williams (Fed): Fed phải đưa lạm phát về mức 2%, việc tăng lãi suất sẽ giúp đạt được điều đó",
   "01:17 Vĩ mô 7084: Williams (Fed): Giảm lạm phát lõi trong nhóm dịch vụ đã đình trệ",
@@ -2569,6 +2569,7 @@
   "22:02 Vĩ mô 7415: Niềm tin nhà thầu xây dựng Mỹ giảm xuống mức thấp nhất kể từ năm 2011",
   "22:06 Vĩ mô 7416: Vương Nghị: Chủ tịch Tập Cận Bình và Tổng thống Trump đã đồng ý duy trì đối thoại về thương mại",
   "22:11 Vĩ mô 7417: Theo Trung Quốc, hợp tác với châu Âu quan trọng hơn cạnh tranh, điểm chung lớn hơn khác biệt",
-  "22:14 Năng lượng 7418: Ảnh vệ tinh cho thấy lượng dầu Saudi xuất tải tăng bất chấp số vụ tấn công tàu gia tăng mạnh"
+  "22:14 Năng lượng 7418: Ảnh vệ tinh cho thấy lượng dầu Saudi xuất tải tăng bất chấp số vụ tấn công tàu gia tăng mạnh",
+  "22:23 Vĩ mô 7419: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 30 năm tăng 6 điểm cơ bản lên 5,29%"
  ]
 }
