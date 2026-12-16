@@ -236,6 +236,20 @@ def dang(cat, v, td, dong):
     """Dang 1 tin thanh 1 bai, ngay dang = gio tin."""
     s = wp._sess()
     base = wp._cfg()[0] + "/index.php/wp-json/wp/v2/posts"
+    # chan dang trung: bai cung thoi diem (toi giay) va cung tieu de da co thi bo qua
+    t = v.astimezone(datetime.timezone.utc)
+    try:
+        q = s.get(base, params={"after": (t - datetime.timedelta(seconds=2)).strftime("%Y-%m-%dT%H:%M:%S"),
+                                "before": (t + datetime.timedelta(seconds=2)).strftime("%Y-%m-%dT%H:%M:%S"),
+                                "per_page": 50, "_fields": "id,title", "status": "publish"}, timeout=30)
+        if q.ok:
+            k = lambda x: re.sub(r"\W+", "", html.unescape(re.sub(r"<[^>]+>", "", x)).lower())  # noqa: E731
+            for b in q.json():
+                if k(b["title"]["rendered"]) == k(html.unescape(e(td))):
+                    print("Bo qua tin da co tren web:", b["id"], td[:60])
+                    return b["id"]
+    except Exception as ex:  # noqa: BLE001
+        print("Khong kiem tra duoc trung:", ex)
     r = s.post(base, json={"title": e(td), "content": noi_dung_tin(v, dong), "status": "publish", "categories": [cat],
                            # web dat mui gio UTC: gui date_gmt (UTC), gui gio VN se thanh bai hen gio (future) +7h
                            "date_gmt": v.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")}, timeout=60)
