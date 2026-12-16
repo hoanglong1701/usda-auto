@@ -20,6 +20,10 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+        with:
+          # lay ban moi nhat cua main luc job BAT DAU chay (khong phai luc duoc xep hang),
+          # neu khong luot cho sau luot cham se doc trang thai cu va dang lai tin
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -52,5 +56,12 @@ jobs:
           git add data/bot_tin_hieu.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -m "tin nhanh sfi: $(date -u +%FT%TZ)"
-            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+            ok=0
+          for i in 1 2 3; do
+            # -X theirs: khi xung dot thi giu ban trang thai cua luot nay (moi nhat)
+            if git pull --rebase -q -X theirs && git push; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          if [ "$ok" != 1 ]; then echo "::error::Khong day duoc trang thai tin nhanh - luot sau co the dang trung"; exit 1; fi
           fi
