@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14705,
+  "SFI Thông tin FA": 14707,
   "SFI - Báo cáo hàng hóa": 450,
   "SFI Thông tin Nông sản": 2010
  },
@@ -2415,12 +2415,12 @@
   "f0db57caf792",
   "4659b9bef763",
   "b8ad490bddb8",
-  "910253855119"
+  "910253855119",
+  "33dbefaab660",
+  "1c4b6e5ab09e"
  ],
- "luot": "2026-12-17 04:45",
+ "luot": "2026-12-17 04:50",
  "bai": [
-  "06:44 Vĩ mô 7133: Theo báo cáo nhân viên IMF, lạm phát năm 2027 của Argentina dự báo ở mức 20%, cao hơn ước tính trước đó là 12,5%",
-  "06:45 Vĩ mô 7134: Theo Báo cáo nhân viên IMF, thặng dư sơ cấp tiền mặt của Argentina dự báo đạt 1,4% GDP năm 2026, ổn định trong năm 2027",
   "06:47 Vĩ mô 7135: Trump chào đón Xi Jinping trước cuộc gặp thượng đỉnh Mỹ - Trung",
   "06:49 Vĩ mô 7136: Theo báo cáo nhân viên IMF, dự báo tăng trưởng GDP năm 2026 của Argentina được cắt giảm xuống 1,0% từ mức 2,1% trong WEO tháng 10",
   "06:51 Vĩ mô 7137: Theo báo cáo nhân viên IMF, dự báo tăng trưởng GDP năm 2027 của Argentina được cắt giảm xuống 3,0% từ mức 3,5% trong WEO tháng 10",
@@ -2618,6 +2618,8 @@
   "03:35 Nông sản 7464: Giá ngô và lúa mì giảm khi hoạt động nghiền đậu tương mở rộng",
   "04:08 Vĩ mô 7465: Trump: Ông Tập Cận Bình có xu hướng \"làm điều gì đó\" về các rào chắn an toàn AI",
   "04:28 Nông sản 7468: Xuất khẩu khô đậu tương của Mỹ đạt mức kỷ lục mới trong niên vụ 2025/26 khi các thị trường toàn cầu đa dạng thể hiện khả năng chống chịu",
-  "04:28 Vĩ mô 7469: BOJ được kỳ vọng tăng lãi suất nhiều lần nhất trong 37 năm"
+  "04:28 Vĩ mô 7469: BOJ được kỳ vọng tăng lãi suất nhiều lần nhất trong 37 năm",
+  "04:46 Vĩ mô 7470: Chỉ số đô la Mỹ tăng 0,85% lên 106,617 khi đóng cửa phiên New York",
+  "04:48 Vĩ mô 7471: Lãnh đạo EU bổ nhiệm COS làm chủ tịch ECB kế nhiệm, thay thế Lagarde từ tháng 2"
  ]
 }
