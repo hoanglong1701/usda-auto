@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14660,
+  "SFI Thông tin FA": 14661,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 2005
+  "SFI Thông tin Nông sản": 2006
  },
  "hash": [
   "42fcba482763",
@@ -2394,11 +2394,11 @@
   "e83a9e4b0f72",
   "e3d4baaa6d60",
   "306664701f90",
-  "7a1645821e76"
+  "7a1645821e76",
+  "0350b84096aa"
  ],
- "luot": "2026-12-17 00:25",
+ "luot": "2026-12-17 00:30",
  "bai": [
-  "03:46 Nguyên liệu công nghiệp 7110: Giá cà phê Robusta bật tăng khỏi mức thấp nhất ba năm",
   "03:46 Nông sản 7111: Sau phiên giao dịch, giá lúa mì phục hồi vào cuối phiên",
   "04:01 Vĩ mô 7113: Nắm giữ trái phiếu Kho bạc Mỹ của Vương quốc Anh tháng 10 đạt 945 tỷ USD, so với 986 tỷ USD tháng 9",
   "04:01 Vĩ mô 7114: Nắm giữ trái phiếu Kho bạc Mỹ của Nhật Bản tháng 10 đạt 1,094 nghìn tỷ USD, so với 1,063 nghìn tỷ USD tháng 9",
@@ -2597,6 +2597,7 @@
   "23:41 Nông sản 7443: Rủi ro mùa vụ tại Brazil có thể thúc đẩy đà tăng giá ngô và đậu tương vào mùa đông",
   "23:52 Năng lượng 7444: Cơ quan Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo xác nhận một vụ tấn công vào tàu chở dầu ngoài khơi Djibouti",
   "00:01 Năng lượng 7445: IRGC Iran cáo buộc 4 tàu chở dầu trúng thủy lôi ở eo biển Hormuz",
-  "00:01 Năng lượng 7446: Reliance dự kiến tham gia dự án dầu nặng ở Venezuela cùng Repsol và ONGC"
+  "00:01 Năng lượng 7446: Reliance dự kiến tham gia dự án dầu nặng ở Venezuela cùng Repsol và ONGC",
+  "00:26 Nguyên liệu công nghiệp 7447: Giá ca cao phục hồi nhờ nhà đầu cơ mua bù bán khống"
  ]
 }
