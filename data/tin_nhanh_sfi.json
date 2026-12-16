@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14655,
+  "SFI Thông tin FA": 14656,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 2004
+  "SFI Thông tin Nông sản": 2005
  },
  "hash": [
   "42fcba482763",
@@ -2390,11 +2390,11 @@
   "44f57a0fe666",
   "a90667851dee",
   "769b63c515ab",
-  "3f9d56564c2c"
+  "3f9d56564c2c",
+  "e83a9e4b0f72"
  ],
- "luot": "2026-12-16 23:40",
+ "luot": "2026-12-16 23:45",
  "bai": [
-  "03:01 Vĩ mô 7105: Williams (Fed): Tăng trưởng tiền lương cho thấy thị trường lao động hiện không căng thẳng",
   "03:14 Nông sản 7106: Các nhà sản xuất lúa mì châu Âu củng cố vị thế trong bối cảnh Biển Đen bị phong tỏa",
   "03:36 Vĩ mô 7108: Chỉ số đô la Mỹ (DXY) giảm 0,19% xuống 105,721 khi đóng cửa phiên New York ngày 15/07",
   "03:44 Nông sản 7109: Coceral dự báo sản lượng ngũ cốc của Ukraine năm 2027 giảm 13,6%",
@@ -2593,6 +2593,7 @@
   "22:57 Nông sản 7439: Theo dự báo, Romania có thể thu hoạch hơn 13 triệu tấn lúa mì trong năm 2027",
   "23:00 Vĩ mô 7440: CPI của Nga tháng 11 tăng 7,29% so với cùng kỳ năm trước, cao hơn mức 6,87% của tháng 10 và cao hơn mức dự báo 7,2%, theo Rosstat",
   "23:02 Vĩ mô 7441: Rosstat cho biết CPI tháng 11 của Nga tăng 0,81% so với tháng trước, so với kỳ vọng tăng 0,8% từ khảo sát",
-  "23:33 Vĩ mô 7442: Lãi suất đấu thầu tín phiếu kỳ hạn 4 tháng ngày 16/12 ở mức cao nhất 4,365%, so với 4,34% của lần trước"
+  "23:33 Vĩ mô 7442: Lãi suất đấu thầu tín phiếu kỳ hạn 4 tháng ngày 16/12 ở mức cao nhất 4,365%, so với 4,34% của lần trước",
+  "23:41 Nông sản 7443: Rủi ro mùa vụ tại Brazil có thể thúc đẩy đà tăng giá ngô và đậu tương vào mùa đông"
  ]
 }
