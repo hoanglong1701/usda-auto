@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14514,
+  "SFI Thông tin FA": 14517,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1990
  },
@@ -2284,13 +2284,13 @@
   "79ad112e02e9",
   "fd0e8b82d8b9",
   "6c9453b85b70",
-  "d880e14b1cfd"
+  "d880e14b1cfd",
+  "7ddc00579bee",
+  "513bb807b44e",
+  "5557b825319a"
  ],
- "luot": "2026-12-16 15:20",
+ "luot": "2026-12-16 15:25",
  "bai": [
-  "16:43 Năng lượng 6986: Giá dầu Brent giảm 1% xuống 83,93 USD/thùng do lo ngại dư cung",
-  "16:50 Năng lượng 6987: UKMTO cho biết đã nhận được báo cáo về một sự cố cách Nishtun (Yemen) 98 hải lý về phía nam",
-  "17:00 Kim loại 6988: Ấn Độ đang cân nhắc áp thuế đối với đồng nhập khẩu, theo nguồn tin",
   "17:03 Năng lượng 6989: Thượng Hải chuẩn bị cho nhu cầu năng lượng cực lớn 53-GW",
   "17:04 Năng lượng 6990: Thượng Hải đặt mục tiêu đạt 10 bcm công suất khí đốt qua đường ống nội địa",
   "17:06 Năng lượng 6991: Thượng Hải đặt mục tiêu 700 MW công suất tương tác xe – lưới điện vào cuối năm 2030",
@@ -2487,6 +2487,9 @@
   "15:15 Vĩ mô 7313: Chỉ số PMI tổng hợp sơ bộ tháng 12 của Pháp giảm xuống 46,0, thấp hơn mức dự báo 47,7 và kết quả kỳ trước là 47.1",
   "15:15 Vĩ mô 7314: Chỉ số PMI dịch vụ sơ bộ tại Pháp tháng 12 giảm xuống 45,9, thấp hơn dự báo 48 và kỳ trước 47.7",
   "15:17 Vĩ mô 7315: PMI Pháp cho thấy hoạt động kinh doanh đình trệ trước bầu cử tổng thống 2027",
-  "15:19 Vĩ mô 7316: PMI sản xuất sơ bộ tháng 12 ở Pháp tăng lên mức cao nhất trong hai tháng, và chỉ số đầu ra cũng đạt mức cao nhất hai tháng"
+  "15:19 Vĩ mô 7316: PMI sản xuất sơ bộ tháng 12 ở Pháp tăng lên mức cao nhất trong hai tháng, và chỉ số đầu ra cũng đạt mức cao nhất hai tháng",
+  "15:21 Vĩ mô 7317: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm giảm xuống 4,629%, mức thấp nhất trong ba tháng",
+  "15:23 Vĩ mô 7318: Phó Giám đốc Hải quan Trung Quốc Vương Quân thảo luận với đại diện UNIDO về miễn thuế cho châu Phi",
+  "15:24 Vĩ mô 7319: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm giảm 4 điểm cơ bản xuống 4,627%, mức thấp nhất kể từ ngày 9/9"
  ]
 }
