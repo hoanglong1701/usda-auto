@@ -1,11 +1,11 @@
 {
- "asof": "2026-12-12",
+ "asof": "2026-12-16",
  "gold": {
-  "date": "2026-12-11",
-  "close": 3743.699951171875,
+  "date": "2026-12-15",
+  "close": 3738.10009765625,
   "month_ago": [
-   "2026-11-11",
-   4000.5
+   "2026-11-13",
+   3886.300048828125
   ],
   "record_close": [
    "2026-01-29",
@@ -17,56 +17,56 @@
   ]
  },
  "silver": {
-  "date": "2026-12-11",
-  "close": 43.29199981689453,
+  "date": "2026-12-15",
+  "close": 42.9379997253418,
   "month_ago": [
-   "2026-11-11",
-   51.88100051879883
+   "2026-11-13",
+   49.03099822998047
   ]
  },
- "ratio": 86.4755605425026,
+ "ratio": 87.05808657989351,
  "fred": {
   "DGS10": {
-   "date": "2026-12-10",
-   "value": 4.93,
+   "date": "2026-12-14",
+   "value": 4.86,
    "month_ago": [
-    "2026-11-10",
-    4.98
+    "2026-11-13",
+    5.15
    ]
   },
   "DFII10": {
-   "date": "2026-12-10",
-   "value": 2.8,
+   "date": "2026-12-14",
+   "value": 2.78,
    "month_ago": [
-    "2026-11-10",
-    2.78
+    "2026-11-13",
+    2.91
    ]
   },
   "DTWEXBGS": {
-   "date": "2026-12-04",
-   "value": 124.5892,
+   "date": "2026-12-11",
+   "value": 125.1602,
    "month_ago": [
-    "2026-11-04",
-    121.3983
+    "2026-11-10",
+    122.1143
    ]
   },
   "DFEDTARL": {
-   "date": "2026-12-12",
+   "date": "2026-12-15",
    "value": 4.0,
    "month_ago": [
-    "2026-11-12",
+    "2026-11-15",
     3.75
    ]
   },
   "DFEDTARU": {
-   "date": "2026-12-12",
+   "date": "2026-12-15",
    "value": 4.25,
    "month_ago": [
-    "2026-11-12",
+    "2026-11-15",
     4.0
    ]
   }
  },
  "fred_errors": {},
- "html": "<!-- gd:so-lieu-vang:start -->\n<p class=\"wp-block-paragraph\"><strong>Cập nhật ngày 12/12/2026</strong> (số liệu tự động, giá đóng cửa phiên 11/12). Giá vàng thế giới (hợp đồng tương lai COMEX) quanh 3.744 USD/oz, giảm 6,4% so với một tháng trước và thấp hơn 29,6% so với mức đóng cửa cao kỷ lục 5.318 USD/oz (29/01/2026). Bạc quanh 43,29 USD/oz (giảm 16,6% trong một tháng), tỷ lệ vàng/bạc khoảng 86 lần.</p>\n<p class=\"wp-block-paragraph\">Lợi suất trái phiếu Mỹ kỳ hạn 10 năm 4,93% (10/12; giảm 0,05 điểm % so với một tháng trước), lợi suất thực 10 năm 2,80%, chỉ số USD rộng của Fed 124,6 (04/12; tăng 2,6% trong một tháng), lãi suất mục tiêu của Fed 4,00–4,25%.</p>\n<p class=\"has-small-font-size wp-block-paragraph\"><em>Nguồn: Yahoo Finance (COMEX GC=F, SI=F), FRED (DGS10, DFII10, DTWEXBGS, DFEDTARL/DFEDTARU). Đoạn số liệu tự động cập nhật mỗi sáng thứ Ba–thứ Bảy; phần nhận định bên dưới do GDHH247 biên soạn hằng tuần.</em></p>\n<!-- gd:so-lieu-vang:end -->"
+ "html": "<!-- gd:so-lieu-vang:start -->\n<p class=\"wp-block-paragraph\"><strong>Cập nhật ngày 16/12/2026</strong> (số liệu tự động, giá đóng cửa phiên 15/12). Giá vàng thế giới (hợp đồng tương lai COMEX) quanh 3.738 USD/oz, giảm 3,8% so với một tháng trước và thấp hơn 29,7% so với mức đóng cửa cao kỷ lục 5.318 USD/oz (29/01/2026). Bạc quanh 42,94 USD/oz (giảm 12,4% trong một tháng), tỷ lệ vàng/bạc khoảng 87 lần.</p>\n<p class=\"wp-block-paragraph\">Lợi suất trái phiếu Mỹ kỳ hạn 10 năm 4,86% (14/12; giảm 0,29 điểm % so với một tháng trước), lợi suất thực 10 năm 2,78%, chỉ số USD rộng của Fed 125,2 (11/12; tăng 2,5% trong một tháng), lãi suất mục tiêu của Fed 4,00–4,25%.</p>\n<p class=\"has-small-font-size wp-block-paragraph\"><em>Nguồn: Yahoo Finance (COMEX GC=F, SI=F), FRED (DGS10, DFII10, DTWEXBGS, DFEDTARL/DFEDTARU). Đoạn số liệu tự động cập nhật mỗi sáng thứ Ba–thứ Bảy; phần nhận định bên dưới do GDHH247 biên soạn hằng tuần.</em></p>\n<!-- gd:so-lieu-vang:end -->"
 }
