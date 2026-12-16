@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14452,
+  "SFI Thông tin FA": 14453,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1979
  },
@@ -2229,11 +2229,11 @@
   "0bfefbb01b8b",
   "e048fdd6ab0c",
   "3dce81a296f7",
-  "f87c267b35a1"
+  "f87c267b35a1",
+  "0610bd4568ea"
  ],
- "luot": "2026-12-16 09:20",
+ "luot": "2026-12-16 09:25",
  "bai": [
-  "10:35 Nông sản 6912: Giá đậu tương giảm nhẹ tại Ấn Độ và Ukraine, ngày 15/12/2026 0,82 EUR/kg FOB",
   "11:37 Vĩ mô 6918: Đồng yen tăng nhẹ khi rủi ro Nhật Bản can thiệp gia tăng",
   "11:38 Năng lượng 6919: Giá dầu Brent vượt 85 USD/thùng, tăng 0,63% trong phiên",
   "11:53 Nông sản 6921: Nga tấn công một tàu chở hàng ở Biển Đen mà theo Bộ Quốc phòng Nga được sử dụng cho mục đích quân sự của Ukraine, theo các hãng thông tấn Nga dẫn nguồn Bộ Quốc…",
@@ -2432,6 +2432,7 @@
   "08:44 Kim loại 7143: Giá lithium carbonate hợp đồng 2705 tại Trung Quốc tăng 3,23% lên 87.460 nhân dân tệ/tấn, trong khi lithium hydroxide 2706 tăng 2,66% lên 78.020 nhân dân tệ/tấn",
   "08:54 Kim loại 7144: Hợp đồng lithium carbonate giao dịch nhiều nhất tại Trung Quốc tiếp tục tăng trong phiên, lên 4%, giao dịch ở mức 88.140 nhân dân tệ/tấn",
   "09:12 Kim loại 7145: Hợp đồng lithium carbonate 2705 tại Trung Quốc tăng 5,03% lên 88.980 nhân dân tệ/tấn",
-  "09:14 Năng lượng 7146: Giá dầu nhích tăng nhờ tồn kho dầu Mỹ giảm"
+  "09:14 Năng lượng 7146: Giá dầu nhích tăng nhờ tồn kho dầu Mỹ giảm",
+  "09:20 Kim loại 7147: Vàng giảm do kỳ vọng Fed tăng lãi suất"
  ]
 }
