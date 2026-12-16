@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14459,
+  "SFI Thông tin FA": 14460,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1981
  },
@@ -2236,11 +2236,11 @@
   "0729543b39ef",
   "83e72d56d7ce",
   "faeb019bf4c6",
-  "225f1429297d"
+  "225f1429297d",
+  "e22501e9ed93"
  ],
- "luot": "2026-12-16 10:20",
+ "luot": "2026-12-16 10:25",
  "bai": [
-  "12:41 Nông sản 6926: Giá gạo giảm nhẹ tại châu Á, 15/12/2026 0,33 EUR/kg FOB",
   "12:53 Nông sản 6927: Giá ngô tăng ở Ấn Độ, 15/12/2026 1,319 EUR/kg FOB",
   "13:16 Nông sản 6929: Giá gạo giảm nhẹ tại Ấn Độ và Việt Nam, 15/12/2026 1,54 EUR/kg FOB",
   "13:24 Năng lượng 6930: Sản lượng lọc dầu của Trung Quốc trong tháng 11 giảm 3,1%, trong khi nhập khẩu dầu thô làm tăng tồn kho ngầm định",
@@ -2439,6 +2439,7 @@
   "09:38 Vĩ mô 7153: Thương mại Thượng Hải 11 tháng vượt tổng năm ngoái",
   "09:40 Vĩ mô 7154: Đàm phán lao động tại Volkswagen đổ vỡ lần nữa, làm tăng nguy cơ đình công từ tháng 1",
   "09:54 Năng lượng 7155: Hợp đồng tương lai than cốc tháng gần nhất tại Trung Quốc tăng 2% lên 2.233 nhân dân tệ/tấn",
-  "10:01 Năng lượng 7156: Hợp đồng than cốc giao dịch nhiều nhất tại Trung Quốc tăng 4% trong phiên, lên 1.395,50 nhân dân tệ/tấn"
+  "10:01 Năng lượng 7156: Hợp đồng than cốc giao dịch nhiều nhất tại Trung Quốc tăng 4% trong phiên, lên 1.395,50 nhân dân tệ/tấn",
+  "10:22 Vĩ mô 7181: Ngân hàng Phát triển Trung Quốc phát hành hơn 1,4 nghìn tỷ nhân dân tệ dưới dạng cho vay cơ sở hạ tầng trong tháng 1 đến tháng 11"
  ]
 }
