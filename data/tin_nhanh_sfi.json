@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14639,
+  "SFI Thông tin FA": 14640,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 2003
  },
@@ -2382,11 +2382,11 @@
   "9ea347847ddc",
   "3124787dfe0b",
   "ada211c7ff39",
-  "26c1e50cd10b"
+  "26c1e50cd10b",
+  "78282434e1d2"
  ],
- "luot": "2026-12-16 22:36",
+ "luot": "2026-12-16 22:40",
  "bai": [
-  "02:23 Năng lượng 7097: Lula (Tổng thống Brazil): Tài nguyên năng lượng không được dùng như một công cụ ép buộc",
   "02:28 Vĩ mô 7098: Greer (USTR): Mỹ và Trung Quốc còn thời gian để gia hạn thỏa thuận đình chiến thương mại trước khi hết hạn vào ngày 10/01",
   "02:36 Nông sản 7099: Theo ANEC, Brazil dự báo xuất khẩu đậu tương tháng 12 đạt 3,03 triệu tấn, giảm so với mức 3,04 triệu tấn ước tính một tuần trước",
   "02:40 Năng lượng 7100: Giá hợp đồng tương lai xăng NYMEX kỳ hạn tháng 1 chốt phiên ở mức 2,3107 USD/gallon",
@@ -2585,6 +2585,7 @@
   "22:31 Năng lượng 7431: Theo EIA, nhu cầu xăng ngầm định của Mỹ trong tuần kết thúc 11/12 đạt 9,3849 triệu thùng/ngày, giảm so với 9,6204 triệu thùng/ngày của tuần trước",
   "22:31 Năng lượng 7432: Theo EIA, nhu cầu nhiên liệu chưng cất ngầm định của Mỹ trong tuần kết thúc 11/12 đạt 5,56 triệu thùng/ngày, tăng so với 4,743 triệu thùng/ngày của tuần trước",
   "22:34 Năng lượng 7433: Theo EIA, sản lượng xăng Mỹ trong tuần kết thúc 11/12 giảm 22.000 thùng/ngày (kỳ trước: giảm 286.000 thùng/ngày)",
-  "22:34 Năng lượng 7434: Theo EIA, sản lượng nhiên liệu chưng cất của Mỹ trong tuần kết thúc 11/12 tăng 24.000 thùng/ngày (kỳ trước: giảm 59.000 thùng/ngày)"
+  "22:34 Năng lượng 7434: Theo EIA, sản lượng nhiên liệu chưng cất của Mỹ trong tuần kết thúc 11/12 tăng 24.000 thùng/ngày (kỳ trước: giảm 59.000 thùng/ngày)",
+  "22:35 Năng lượng 7435: Hợp đồng tương lai dầu thô SC của Trung Quốc tăng 4% trong phiên lên 556,20 nhân dân tệ/thùng"
  ]
 }
