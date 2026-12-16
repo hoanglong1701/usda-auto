@@ -5,8 +5,8 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14691,
-  "SFI - Báo cáo hàng hóa": 443,
+  "SFI Thông tin FA": 14699,
+  "SFI - Báo cáo hàng hóa": 450,
   "SFI Thông tin Nông sản": 2008
  },
  "hash": [
@@ -2409,11 +2409,11 @@
   "58550836d257",
   "786d227efdb6",
   "a13a75144cc7",
-  "0515bf3336d6"
+  "0515bf3336d6",
+  "bb97bf5b5abf"
  ],
- "luot": "2026-12-17 03:25",
+ "luot": "2026-12-17 03:30",
  "bai": [
-  "04:40 Năng lượng 7126: Theo API, sản lượng dầu thô Mỹ trong tuần kết thúc 11/12 giảm 67.000 thùng/ngày, sau mức tăng 82.000 thùng/ngày của tuần trước",
   "04:41 Năng lượng 7127: Theo API, tồn kho dầu thô tại Cushing (Mỹ) trong tuần kết thúc 11/12 giảm 695.000 thùng (kỳ trước: giảm 420.000 thùng)",
   "04:46 Vĩ mô 7128: Nhận xét của Tập Cận Bình về sự đổi mới tại phiên họp thứ ba của Hội nghị thượng đỉnh các nhà lãnh đạo G20 ở Miami",
   "04:57 Vĩ mô 7129: Lượng nắm giữ trái phiếu Kho bạc Mỹ của nước ngoài trong tháng 10 tăng 84,8 tỷ USD lên 9,33 nghìn tỷ USD, mức cao nhất kể từ tháng 6, đảo ngược đà giảm xuống…",
@@ -2612,6 +2612,7 @@
   "02:59 Nông sản 7458: Sau phiên | Đồng USD mạnh đè nặng lên tổ hợp ngũ cốc",
   "03:04 Nguyên liệu công nghiệp 7459: USDA CUNG CẦU CÀ PHÊ THẾ GIỚI THÁNG 12/2026",
   "03:04 Nguyên liệu công nghiệp 7460: 📌 Nhận định: USDA nâng sản lượng cà phê thế giới 2026/27 lên kỷ lục 191,6 triệu bao nhờ Arabica Brazil; tiêu thụ tăng chậm hơn nên tồn kho cuối vụ tăng",
-  "03:08 Năng lượng 7461: Giá dầu Brent tăng 4% trong phiên lên 86,63 USD/thùng"
+  "03:08 Năng lượng 7461: Giá dầu Brent tăng 4% trong phiên lên 86,63 USD/thùng",
+  "03:30 Nông sản 7462: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 14/12/2026"
  ]
 }
