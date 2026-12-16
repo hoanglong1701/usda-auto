@@ -31,9 +31,8 @@ M_END = "<!-- bot-ket-qua:end -->"
 
 BOTS = [
     {"key": "bac", "ten": "Bạc", "chat": -1006030382274, "kenh": "GDHH247 - Bạc",
-     "mo_ta": "Bám theo giai đoạn thị trường (xu hướng D1, trạng thái H1), vào lệnh khi có tín hiệu phá vỡ hoặc "
-              "từ chối trên khung M15, M30, H1. Mỗi lệnh có sẵn điểm cắt lỗ và chốt lời; một số phương án chốt "
-              "50% ở TP1 rồi dời cắt lỗ về hòa vốn.",
+     "mo_ta": "Bot SMC đa khung, giao dịch theo xu hướng lớn đã được cấu trúc thị trường xác nhận. "
+              "Mỗi lệnh có sẵn điểm cắt lỗ và chốt lời.",
      "san": "Bạc COMEX qua MXV"},
 ]
 
