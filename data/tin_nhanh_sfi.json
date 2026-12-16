@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14464,
+  "SFI Thông tin FA": 14465,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1982
  },
@@ -2240,11 +2240,11 @@
   "e22501e9ed93",
   "87f09eaf6082",
   "bae2b13fdf3d",
-  "0061a741b190"
+  "0061a741b190",
+  "da03be9b1085"
  ],
- "luot": "2026-12-16 11:00",
+ "luot": "2026-12-16 11:05",
  "bai": [
-  "13:38 Năng lượng 6931: Tàu LNG thứ hai của Qatar bị hư hại ở eo biển Hormuz trong tháng này",
   "13:48 Nguyên liệu công nghiệp 6932: Theo dữ liệu ngành, nhập khẩu dầu cọ của Ấn Độ tăng lên 965.528 tấn trong tháng 11 từ mức 874.740 tấn của tháng 10",
   "13:49 Nông sản 6933: Theo dữ liệu ngành, nhập khẩu dầu thực vật của Ấn Độ giảm xuống còn 1,53 triệu tấn trong tháng 11 từ mức 1,78 triệu tấn của tháng 10",
   "13:50 Năng lượng 6934: Theo dữ liệu ngành, Ấn Độ nhập khẩu 114.855 tấn dầu hướng dương trong tháng 11, giảm so với 223.778 tấn của tháng 10",
@@ -2443,6 +2443,7 @@
   "10:22 Vĩ mô 7181: Ngân hàng Phát triển Trung Quốc phát hành hơn 1,4 nghìn tỷ nhân dân tệ dưới dạng cho vay cơ sở hạ tầng trong tháng 1 đến tháng 11",
   "10:36 Nguyên liệu công nghiệp 7186: Thị trường dầu cọ bước vào năm 2027 với nguồn cung dồi dào trong kho nhưng nguồn cung thực tế thắt chặt",
   "10:37 Năng lượng 7187: Phillips 66 đề xuất đường ống nhằm giảm áp lực giá nhiên liệu tại California",
-  "10:38 Vĩ mô 7188: Chỉ số USD DXY vượt mốc 106, tăng 0,17% trong phiên"
+  "10:38 Vĩ mô 7188: Chỉ số USD DXY vượt mốc 106, tăng 0,17% trong phiên",
+  "11:03 Vĩ mô 7191: Goldman Sachs dự báo Fed sẽ tăng lãi suất 25 điểm cơ bản vào tháng 1/2027, sớm hơn dự báo trước đó là tăng vào tháng 3"
  ]
 }
