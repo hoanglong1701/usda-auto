@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14604,
+  "SFI Thông tin FA": 14615,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1998
  },
@@ -2346,16 +2346,16 @@
   "f6dc8cda2a35",
   "ada7ffcacd8e",
   "a5465eb934fb",
-  "7a5d5f53bc54"
+  "7a5d5f53bc54",
+  "f16a17cda33f",
+  "5f03a9a60ab9",
+  "69705fffbd4a",
+  "c7221503d8a3",
+  "f041318f6796",
+  "4e105742e9ce"
  ],
- "luot": "2026-12-16 21:10",
+ "luot": "2026-12-16 21:28",
  "bai": [
-  "22:59 Vĩ mô 7053: Chủ tịch Trung Quốc Tập Cận Bình và Thủ tướng Nhật Bản Takaichi trò chuyện ngắn gọn tại G20",
-  "23:15 Năng lượng 7060: Wright (Bộ trưởng Năng lượng Mỹ): Dòng chảy dầu từ Vịnh Ả Rập gần trở lại mức trước khủng hoảng, Iran là ngoại lệ",
-  "23:21 Năng lượng 7061: Trump: Mỹ nắm rất rõ những gì đang diễn ra tại Venezuela",
-  "23:25 Năng lượng 7062: Trump: Xuất khẩu dầu Iran bằng đường biển đã về 0",
-  "23:32 Vĩ mô 7063: Đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 6 tuần: lãi suất cao nhất 4,135%, so với 4,13% trước đó",
-  "23:37 Kim loại 7064: Congo tạm hạn chế xuất khẩu của 45 nhà sản xuất đồng, cobalt",
   "23:51 Năng lượng 7065: Theo INA, một tàu chở dầu nước ngoài đã bị UAV tấn công ngoài khơi Basra, Iraq",
   "23:53 Nông sản 7066: Brazil cắt giảm dự báo xuất khẩu đậu tương 3 triệu tấn khi cạnh tranh từ Mỹ gia tăng",
   "23:57 Năng lượng 7069: Theo Fars News của Iran, Lực lượng Hải quân Vệ binh Cách mạng Hồi giáo Iran tuyên bố đã bắt giữ tàu mặt nước không người lái thứ ba của Mỹ tại eo biển Hormuz",
@@ -2549,6 +2549,12 @@
   "21:04 Vĩ mô 7395: Bowman (Fed): Kỳ vọng việc áp dụng AI sẽ nâng cao năng suất và giảm áp lực lạm phát",
   "21:05 Nông sản 7396: Trung Quốc công bố danh sách 100 giống và 33 gói kỹ thuật cải tiến cho lúa, lúa mì, ngô, đậu tương và cải dầu năm 2027",
   "21:06 Vĩ mô 7397: Bowman (Fed): Các ngân hàng lớn nhất Mỹ đối mặt với rủi ro từ AI nhưng có mức vốn hóa tốt",
-  "21:07 Vĩ mô 7398: Bowman (Fed): Kiềm chế lạm phát vẫn là ưu tiên hàng đầu của tôi"
+  "21:07 Vĩ mô 7398: Bowman (Fed): Kiềm chế lạm phát vẫn là ưu tiên hàng đầu của tôi",
+  "21:15 Vĩ mô 7399: Bowman (Fed): Lạm phát vẫn dai dẳng; áp lực giá có thể giảm nhanh trong năm 2027",
+  "21:23 Vĩ mô 7400: Bowman (Fed): Cần theo dõi chặt các điều kiện trước khi tăng lãi suất thêm lần nữa. Để thị trường năng lượng tự điều chỉnh là điều quan trọng",
+  "21:25 Vĩ mô 7401: Bowman (Fed): Tôi ủng hộ đợt tăng lãi suất tuần trước",
+  "21:25 Vĩ mô 7402: Bowman (Fed): Điều quan trọng là xem điều kiện tài chính phản ứng như thế nào trước các đợt tăng lãi suất trước đó, rồi mới cân nhắc bước tiếp theo",
+  "21:26 Vĩ mô 7403: Bowman (Fed): Bà sẽ không tiết lộ liệu điểm dự báo ngoại lệ trong dự báo lãi suất năm 2027 có phải của mình hay không",
+  "21:27 Vĩ mô 7404: Bowman (Fed): Các điều kiện có thể thay đổi đáng kể theo chiều tốt hơn hoặc xấu đi"
  ]
 }
