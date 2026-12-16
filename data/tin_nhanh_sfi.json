@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14712,
+  "SFI Thông tin FA": 14717,
   "SFI - Báo cáo hàng hóa": 450,
   "SFI Thông tin Nông sản": 2010
  },
@@ -2419,12 +2419,12 @@
   "33dbefaab660",
   "1c4b6e5ab09e",
   "ed3808658147",
-  "c5f2e8a358b1"
+  "c5f2e8a358b1",
+  "cbf9f5f34094",
+  "9f449eac6570"
  ],
- "luot": "2026-12-17 05:55",
+ "luot": "2026-12-17 06:00",
  "bai": [
-  "06:51 Vĩ mô 7137: Theo báo cáo nhân viên IMF, dự báo tăng trưởng GDP năm 2027 của Argentina được cắt giảm xuống 3,0% từ mức 3,5% trong WEO tháng 10",
-  "07:23 Vĩ mô 7138: Theo ước tính, PBOC sẽ đặt tỷ giá trung tâm nhân dân tệ ở mức 6,6960 CNY/USD",
   "07:30 Vĩ mô 7139: Chỉ số PMI tháng 12 ở Nhật Bản: Flash PMI sản xuất (sơ bộ): 54,8 | trước 53,6",
   "08:01 Kim loại 7140: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,9% lên 801,59 nhân dân tệ/gram, bạc T+D tăng 1,62% lên 10.190 nhân dân tệ/kg trong phiên giao dịch đầu…",
   "08:21 Vĩ mô 7141: PBOC đã thực hiện 53,5 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm hôm nay, với giá thầu 53,5 tỷ nhân dân tệ và được trao ở mức 1,25%, không…",
@@ -2622,6 +2622,8 @@
   "04:46 Vĩ mô 7470: Chỉ số đô la Mỹ tăng 0,85% lên 106,617 khi đóng cửa phiên New York",
   "04:48 Vĩ mô 7471: Lãnh đạo EU bổ nhiệm COS làm chủ tịch ECB kế nhiệm, thay thế Lagarde từ tháng 2",
   "05:08 Năng lượng 7472: Theo nguồn tin Bộ Năng lượng được hãng tin nhà nước Saudi dẫn lại, dịch vụ đã được khôi phục cho phần lớn thuê bao; đang nỗ lực khôi phục dần nguồn điện cho số…",
-  "05:55 Vĩ mô 7473: Tổng thống Colombia cho biết 81% kim ngạch xuất khẩu của Colombia sang Mỹ được miễn thuế quan đối ứng, tăng từ 69%"
+  "05:55 Vĩ mô 7473: Tổng thống Colombia cho biết 81% kim ngạch xuất khẩu của Colombia sang Mỹ được miễn thuế quan đối ứng, tăng từ 69%",
+  "05:57 Vĩ mô 7474: Nhà Trắng cho biết Colombia đã cam kết xóa bỏ các mức thuế quan và hạn ngạch còn lại đối với hàng nông sản nhập khẩu từ Mỹ",
+  "05:58 Vĩ mô 7475: Nhà Trắng cho biết Colombia cam kết loại bỏ và ngăn ngừa các rào cản phi thuế quan đối với xuất khẩu nông sản của Mỹ"
  ]
 }
