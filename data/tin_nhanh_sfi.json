@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14558,
+  "SFI Thông tin FA": 14559,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1993
  },
@@ -2313,11 +2313,11 @@
   "7f1a47f23221",
   "8024eb5544ae",
   "1fc3993d768a",
-  "8a11d7768f31"
+  "8a11d7768f31",
+  "864e2d348ac7"
  ],
- "luot": "2026-12-16 18:30",
+ "luot": "2026-12-16 18:40",
  "bai": [
-  "19:33 Nguyên liệu công nghiệp 7016: Ấn Độ sẽ miễn thuế nhập khẩu bông Mỹ, gắn với nhượng bộ thuế quan đối với xuất khẩu hàng may mặc",
   "19:39 Năng lượng 7017: Khảo sát BofA tháng 12 cho thấy các nhà đầu tư kỳ vọng giá dầu Brent đến cuối năm 2027 chỉ thấp hơn một chút so với mức hiện tại",
   "19:57 Nông sản 7019: Conab hạ dự báo xuất khẩu đậu tương Brazil niên vụ 2026/27 xuống 114,9 triệu tấn do cạnh tranh từ Mỹ tăng",
   "20:00 Kim loại 7020: Giá các hợp đồng tương lai hàng hóa chủ lực tại Trung Quốc đan xen tăng giảm đầu phiên đêm",
@@ -2516,6 +2516,7 @@
   "17:53 Năng lượng 7356: Theo Interfax, sản lượng dầu của Azerbaijan giảm 3,2% so với cùng kỳ năm trước trong giai đoạn tháng 1 đến tháng 11",
   "17:58 Vĩ mô 7357: Quỹ Mediolanum: ECB có thể tăng lãi suất lần cuối trong chu kỳ hiện tại",
   "18:11 Nguyên liệu công nghiệp 7358: Giá dầu cọ đạt đỉnh một tháng nhờ kỳ vọng nhu cầu tăng",
-  "18:22 Nông sản 7359: Ông Trump và ông Tập kết thúc đàm phán G20 mà không có cam kết mua đậu tương mới hay gia hạn thỏa thuận đình chiến thương mại"
+  "18:22 Nông sản 7359: Ông Trump và ông Tập kết thúc đàm phán G20 mà không có cam kết mua đậu tương mới hay gia hạn thỏa thuận đình chiến thương mại",
+  "18:32 Vĩ mô 7360: Đồng peso Chile mở cửa tăng 1,2% sau khi ngân hàng trung ương bất ngờ tăng lãi suất"
  ]
 }
