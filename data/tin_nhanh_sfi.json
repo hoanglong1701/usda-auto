@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14453,
+  "SFI Thông tin FA": 14454,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1979
+  "SFI Thông tin Nông sản": 1980
  },
  "hash": [
   "42fcba482763",
@@ -2230,11 +2230,11 @@
   "e048fdd6ab0c",
   "3dce81a296f7",
   "f87c267b35a1",
-  "0610bd4568ea"
+  "0610bd4568ea",
+  "8387d939a5d5"
  ],
- "luot": "2026-12-16 09:25",
+ "luot": "2026-12-16 09:30",
  "bai": [
-  "11:37 Vĩ mô 6918: Đồng yen tăng nhẹ khi rủi ro Nhật Bản can thiệp gia tăng",
   "11:38 Năng lượng 6919: Giá dầu Brent vượt 85 USD/thùng, tăng 0,63% trong phiên",
   "11:53 Nông sản 6921: Nga tấn công một tàu chở hàng ở Biển Đen mà theo Bộ Quốc phòng Nga được sử dụng cho mục đích quân sự của Ukraine, theo các hãng thông tấn Nga dẫn nguồn Bộ Quốc…",
   "11:54 Năng lượng 6922: Bình luận: Dự trữ dầu thô của Trung Quốc tăng mạnh trong tháng 11 nhưng có thể sớm chững lại",
@@ -2433,6 +2433,7 @@
   "08:54 Kim loại 7144: Hợp đồng lithium carbonate giao dịch nhiều nhất tại Trung Quốc tiếp tục tăng trong phiên, lên 4%, giao dịch ở mức 88.140 nhân dân tệ/tấn",
   "09:12 Kim loại 7145: Hợp đồng lithium carbonate 2705 tại Trung Quốc tăng 5,03% lên 88.980 nhân dân tệ/tấn",
   "09:14 Năng lượng 7146: Giá dầu nhích tăng nhờ tồn kho dầu Mỹ giảm",
-  "09:20 Kim loại 7147: Vàng giảm do kỳ vọng Fed tăng lãi suất"
+  "09:20 Kim loại 7147: Vàng giảm do kỳ vọng Fed tăng lãi suất",
+  "09:25 Nguyên liệu công nghiệp 7148: Indonesia sửa đổi thỏa thuận thương mại với Mỹ để tránh các mức thuế bổ sung liên quan đến cuộc điều tra Mục 301"
  ]
 }
