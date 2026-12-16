@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14551,
+  "SFI Thông tin FA": 14552,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1991
  },
@@ -2310,11 +2310,11 @@
   "4bf2e92cefaa",
   "400d1dacb960",
   "4e32df81c5cd",
-  "7f1a47f23221"
+  "7f1a47f23221",
+  "8024eb5544ae"
  ],
- "luot": "2026-12-16 17:55",
+ "luot": "2026-12-16 18:00",
  "bai": [
-  "19:12 Nguyên liệu công nghiệp 7013: CONAB – MÙA VỤ và CUNG CẦU BRAZIL – THÁNG 12/2026",
   "19:24 Năng lượng 7014: UKMTO: Tàu chở hàng rời bị vật thể không xác định bắn trúng cách Seeb (Oman) 17 hải lý",
   "19:27 Nông sản 7015: Nguồn cung thịt lợn châu Âu dư thừa tiếp tục gây áp lực lên ngành chăn nuôi lợn tại Anh",
   "19:33 Nguyên liệu công nghiệp 7016: Ấn Độ sẽ miễn thuế nhập khẩu bông Mỹ, gắn với nhượng bộ thuế quan đối với xuất khẩu hàng may mặc",
@@ -2513,6 +2513,7 @@
   "17:08 Vĩ mô 7346: Lạm phát Anh thấp hơn dự báo, nhà đầu tư giảm kỳ vọng tăng lãi suất của BoE",
   "17:39 Năng lượng 7349: Đức sẽ tổ chức thêm một đợt đấu thầu quyền chọn khí tự nhiên từ ngày 18/01 đến 01/02",
   "17:44 Năng lượng 7353: Giá khí tự nhiên châu Âu có thời điểm giảm hơn 5%, xuống 68,01 euro/MWh",
-  "17:53 Năng lượng 7356: Theo Interfax, sản lượng dầu của Azerbaijan giảm 3,2% so với cùng kỳ năm trước trong giai đoạn tháng 1 đến tháng 11"
+  "17:53 Năng lượng 7356: Theo Interfax, sản lượng dầu của Azerbaijan giảm 3,2% so với cùng kỳ năm trước trong giai đoạn tháng 1 đến tháng 11",
+  "17:58 Vĩ mô 7357: Quỹ Mediolanum: ECB có thể tăng lãi suất lần cuối trong chu kỳ hiện tại"
  ]
 }
