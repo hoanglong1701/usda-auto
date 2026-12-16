@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14574,
+  "SFI Thông tin FA": 14576,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1996
  },
@@ -2325,11 +2325,11 @@
   "cab7c5377d0e",
   "f7decf6d9403",
   "4ea5edd6234b",
-  "a31d9eb5f148"
+  "a31d9eb5f148",
+  "d79293def263"
  ],
- "luot": "2026-12-16 19:35",
+ "luot": "2026-12-16 19:40",
  "bai": [
-  "20:31 Kim loại 7031: Giá vào giao ngay giảm nhanh 10 USD sau khi số liệu PPI của Mỹ được công bố, tiệm cận mốc 3.700 USD/oz",
   "20:32 Vĩ mô 7032: Chỉ số giá nhận được (đầu vào) của Fed New York tháng 12 tăng lên 35,5 từ mức 27,2 của tháng trước",
   "20:32 Vĩ mô 7033: Chỉ số việc làm sản xuất của Fed New York tháng 12 tăng lên 25 từ mức 18,1 của tháng trước",
   "20:44 Vĩ mô 7034: Hoạt động sản xuất New York mở rộng trong tháng 12; chỉ số việc làm đạt mức cao kỷ lục",
@@ -2528,6 +2528,7 @@
   "19:26 Nông sản 7370: Ukraine mất thị phần trên thị trường đậu tương và khô đậu tương của EU",
   "19:28 Nông sản 7371: Vụ đậu tương Brazil vẫn giữ ổn định bất chấp hạn hán ở vùng Đông Bắc và ngập lụt ở miền Nam",
   "19:28 Nông sản 7372: Nguồn cung lúa mì thế giới tăng lên, giá lúa mì Mỹ chịu áp lực giảm",
-  "19:33 Năng lượng 7373: Theo quan chức an ninh Iraq, một UAV đã tấn công một tàu chở dầu trong vùng lãnh hải Iraq"
+  "19:33 Năng lượng 7373: Theo quan chức an ninh Iraq, một UAV đã tấn công một tàu chở dầu trong vùng lãnh hải Iraq",
+  "19:39 Vĩ mô 7374: Các CFO doanh nghiệp kỳ vọng lạm phát tiếp tục tăng trong năm 2027"
  ]
 }
