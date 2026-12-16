@@ -118,7 +118,7 @@ def pq_history(pid, key):
 
 
 def sjc_now():
-    j = requests.post(SJC_URL, headers=dict(H, Referer="https://sjc.com.vn/gia-vang-online"), timeout=T).json()
+    j = requests.post(SJC_URL, headers=dict(H, Referer="https://sjc.com.vn/gia-vang-online"), timeout=(10, 20)).json()
     rows = [r for r in j.get("data", []) if r.get("TypeName") == "Vàng SJC 1L, 10L, 1KG"]
     if not rows:
         raise RuntimeError("SJC khong co dong vang mieng")
@@ -134,7 +134,7 @@ def sjc_history(days=30, chunk=10):
     cur = to - datetime.timedelta(days=days)
     while cur < to:
         end = min(cur + datetime.timedelta(days=chunk), to)
-        j = requests.post(SJC_URL, headers=dict(H, Referer="https://sjc.com.vn/gia-vang-online"), timeout=60,
+        j = requests.post(SJC_URL, headers=dict(H, Referer="https://sjc.com.vn/gia-vang-online"), timeout=(10, 30),
                           data={"method": "GetGoldPriceHistory", "goldPriceId": 1,
                                 "fromDate": cur.strftime("%d/%m/%Y"), "toDate": end.strftime("%d/%m/%Y")}).json()
         for r in j.get("data", []):
@@ -172,8 +172,9 @@ def collect():
     xau, xag, rate = safe("gold-api XAU", intl, "XAU"), safe("gold-api XAG", intl, "XAG"), safe("VCB", vcb)
     pq = safe("Phu Quy", phuquy)
     sjc = safe("SJC", sjc_now)
-    # lich su: ghep them, khong thay the
-    h = safe("SJC lich su", sjc_history)
+    # lich su: ghep them, khong thay the. SJC chan may chu GitHub (moi lan goi cho den het gio),
+    # nen chi hoi lich su khi lay duoc gia hien tai.
+    h = safe("SJC lich su", sjc_history) if sjc else None
     if h:
         a, b = merge(F_SJC, h)
         notes.append("SJC lich su +%d ngay (%d dong)" % (b - a, b))

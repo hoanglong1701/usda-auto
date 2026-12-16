@@ -4,6 +4,21 @@ import json
 import os
 import datetime
 import traceback
+import signal
+
+# Gioi han thoi gian tung job (giay): job treo (mang/WordPress) se bao loi thay vi lam ca workflow bi huy o 35 phut
+# va mat status. Job khong co trong bang dung GIOI_HAN_MAC_DINH.
+GIOI_HAN_MAC_DINH = 1200
+GIOI_HAN = {"gia_vn": 420, "gia_vn_thu": 420, "lich_kt": 600, "lich_kt_thu": 600, "tom_tat": 300, "lam_nong_cache": 600,
+            "gia_ca_phe": 420, "ban_tin_anh": 900, "noindex_tin_ngan": 1200}
+
+
+class QuaGio(Exception):
+    pass
+
+
+def _het_gio(signum, frame):
+    raise QuaGio("qua thoi gian cho phep, job bi dung")
 
 import usda_esr
 import usda_insp
@@ -121,6 +136,10 @@ def main(names):
             failed = True
             continue
         now = datetime.datetime.utcnow().replace(microsecond=0).isoformat() + "Z"
+        han = GIOI_HAN.get(n, GIOI_HAN_MAC_DINH)
+        if hasattr(signal, "SIGALRM"):
+            signal.signal(signal.SIGALRM, _het_gio)
+            signal.alarm(han)
         try:
             msg = fn()
             status[n] = {"ok": True, "at": now, "msg": msg}
@@ -131,6 +150,10 @@ def main(names):
             status[n] = {"ok": False, "at": now, "error": "%s: %s" % (type(e).__name__, e), "trace": tb[-1500:]}
             print("[%s] LOI: %s" % (n, e))
             print(tb)
+        finally:
+            if hasattr(signal, "SIGALRM"):
+                signal.alarm(0)
+        sys.stdout.flush()
     if unmapped:
         status["_ten_nuoc_chua_dich"] = sorted(unmapped)
     with open(path, "w", encoding="utf-8") as f:
