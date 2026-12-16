@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14457,
+  "SFI Thông tin FA": 14458,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1981
  },
@@ -2234,11 +2234,11 @@
   "8387d939a5d5",
   "760d0d3fc670",
   "0729543b39ef",
-  "83e72d56d7ce"
+  "83e72d56d7ce",
+  "faeb019bf4c6"
  ],
- "luot": "2026-12-16 09:50",
+ "luot": "2026-12-16 09:55",
  "bai": [
-  "11:59 Kim loại 6924: Giá vàng giao ngay tăng hơn 1% trong phiên, lên 3.703,23 USD/ounce",
   "12:41 Nông sản 6925: Giá lúa mì giảm ở châu Âu và Biển Đen, 15/12/2026",
   "12:41 Nông sản 6926: Giá gạo giảm nhẹ tại châu Á, 15/12/2026 0,33 EUR/kg FOB",
   "12:53 Nông sản 6927: Giá ngô tăng ở Ấn Độ, 15/12/2026 1,319 EUR/kg FOB",
@@ -2437,6 +2437,7 @@
   "09:25 Nguyên liệu công nghiệp 7148: Indonesia sửa đổi thỏa thuận thương mại với Mỹ để tránh các mức thuế bổ sung liên quan đến cuộc điều tra Mục 301",
   "09:37 Nông sản 7152: Khối lượng giao dịch Harvest CSI 500 ETF (159922) gần gấp sáu lần so với cùng thời điểm phiên trước",
   "09:38 Vĩ mô 7153: Thương mại Thượng Hải 11 tháng vượt tổng năm ngoái",
-  "09:40 Vĩ mô 7154: Đàm phán lao động tại Volkswagen đổ vỡ lần nữa, làm tăng nguy cơ đình công từ tháng 1"
+  "09:40 Vĩ mô 7154: Đàm phán lao động tại Volkswagen đổ vỡ lần nữa, làm tăng nguy cơ đình công từ tháng 1",
+  "09:54 Năng lượng 7155: Hợp đồng tương lai than cốc tháng gần nhất tại Trung Quốc tăng 2% lên 2.233 nhân dân tệ/tấn"
  ]
 }
