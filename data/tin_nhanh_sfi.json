@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14663,
+  "SFI Thông tin FA": 14668,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 2006
  },
@@ -2397,12 +2397,12 @@
   "7a1645821e76",
   "0350b84096aa",
   "25ae34f1b5e0",
-  "26b2d2205b54"
+  "26b2d2205b54",
+  "57a591873ef5",
+  "414766bf0568"
  ],
- "luot": "2026-12-17 00:50",
+ "luot": "2026-12-17 01:08",
  "bai": [
-  "04:01 Vĩ mô 7114: Nắm giữ trái phiếu Kho bạc Mỹ của Nhật Bản tháng 10 đạt 1,094 nghìn tỷ USD, so với 1,063 nghìn tỷ USD tháng 9",
-  "04:02 Vĩ mô 7115: Nắm giữ trái phiếu Kho bạc Mỹ của Trung Quốc tháng 10 đạt 559 tỷ USD, so với 564 tỷ USD tháng 9",
   "04:06 Vĩ mô 7116: Nắm giữ trái phiếu Kho bạc Mỹ của Anh và Trung Quốc giảm, Nhật Bản tăng trong tháng 10",
   "04:10 Nông sản 7117: Đánh giá CBOT: Đậu tương giảm, chờ tin tức thương mại",
   "04:16 Năng lượng 7118: Klingbeil (Bộ trưởng Tài chính Đức): Chiến tranh Iran phải chấm dứt và eo biển Hormuz phải được giữ mở",
@@ -2600,6 +2600,8 @@
   "00:01 Năng lượng 7446: Reliance dự kiến tham gia dự án dầu nặng ở Venezuela cùng Repsol và ONGC",
   "00:26 Nguyên liệu công nghiệp 7447: Giá ca cao phục hồi nhờ nhà đầu cơ mua bù bán khống",
   "00:39 Năng lượng 7448: Cơ quan Thương mại Hàng hải Anh (UKMTO) xác nhận nhận được báo cáo đã được kiểm chứng về vụ tấn công một tàu chở dầu cách bờ biển Djibouti khoảng 33 hải lý về…",
-  "00:50 Năng lượng 7449: Iran cho biết bốn tàu chở dầu phát nổ và bốc cháy gần eo biển Hormuz"
+  "00:50 Năng lượng 7449: Iran cho biết bốn tàu chở dầu phát nổ và bốc cháy gần eo biển Hormuz",
+  "00:53 Vĩ mô 7450: Đảng Dân chủ tại Hạ viện Mỹ công bố khung Tuyên ngôn Quyền AI với 10 nguyên tắc",
+  "00:59 Năng lượng 7451: Novak (Phó Thủ tướng Nga): Đã thảo luận về hợp tác năng lượng với Bộ trưởng Dầu mỏ Kuwait"
  ]
 }
