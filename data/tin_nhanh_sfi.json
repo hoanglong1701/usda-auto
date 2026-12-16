@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14505,
+  "SFI Thông tin FA": 14507,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1989
  },
@@ -2273,12 +2273,12 @@
   "6951ec663b68",
   "de4787002412",
   "762e46edf99a",
-  "45e2e9353dee"
+  "45e2e9353dee",
+  "84c62cd404a5",
+  "0ff2acce0f2b"
  ],
- "luot": "2026-12-16 14:45",
+ "luot": "2026-12-16 14:50",
  "bai": [
-  "15:52 Nguyên liệu công nghiệp 6974: Giá cao su kỳ hạn tiếp tục tăng nhờ lực mua đầu cơ và lo ngại nguồn cung",
-  "15:53 Vĩ mô 6975: Khảo sát BofA: 59% người được hỏi kỳ vọng chu kỳ tăng lãi suất của Fed sẽ kết thúc trong quý I/2027, trong khi 85% kỳ vọng chu kỳ này kết thúc trước tháng 7",
   "15:53 Vĩ mô 6976: Khảo sát BofA: Mua USD là giao dịch đông đúc nhất lần đầu tiên kể từ tháng 1/2023",
   "15:54 Kim loại 6977: Theo khảo sát của BofA, tỷ lệ người tham gia cho rằng vàng đang bị định giá thấp đạt mức kỷ lục, với 33% ròng",
   "15:57 Vĩ mô 6978: Các tổ chức nước ngoài nắm giữ 3,28 nghìn tỷ nhân dân tệ trái phiếu liên ngân hàng Trung Quốc cuối tháng 11",
@@ -2476,6 +2476,8 @@
   "14:24 Vĩ mô 7300: Theo ING, khả năng ECB giảm lãi suất đang xuất hiện, lạm phát vẫn là bất định chính",
   "14:31 Vĩ mô 7301: Thống đốc Ngân hàng Trung ương Indonesia dự báo Fed sẽ tăng lãi suất thêm hai lần nữa trong năm 2027, nhưng cho biết triển vọng phụ thuộc vào các dữ liệu sắp…",
   "14:32 Kim loại 7302: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 0,19% lên 795,98 nhân dân tệ/gram khi đóng cửa phiên 16/12; bạc T+D tăng 0,92% lên 10.120 nhân dân tệ/kg",
-  "14:36 Vĩ mô 7303: Theo Trung Quốc, Trung Quốc và Mỹ nên duy trì ổn định quan hệ thương mại"
+  "14:36 Vĩ mô 7303: Theo Trung Quốc, Trung Quốc và Mỹ nên duy trì ổn định quan hệ thương mại",
+  "14:45 Vĩ mô 7306: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm có thể quay lại vùng 2,8% trong ba tháng tới: viện nghiên cứu",
+  "14:49 Vĩ mô 7307: Tsuyoshi Ueno (NLI Research Institute): Chênh lệch chu kỳ lãi suất Mỹ–Nhật có thể tiếp tục gây áp lực lên đồng yên"
  ]
 }
