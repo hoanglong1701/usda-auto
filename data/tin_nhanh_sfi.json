@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14646,
+  "SFI Thông tin FA": 14648,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 2004
  },
@@ -2387,12 +2387,12 @@
   "926a737cb555",
   "15b8f3f24932",
   "e9e03da7b9f0",
-  "44f57a0fe666"
+  "44f57a0fe666",
+  "a90667851dee",
+  "769b63c515ab"
  ],
- "luot": "2026-12-16 23:00",
+ "luot": "2026-12-16 23:05",
  "bai": [
-  "02:42 Năng lượng 7102: Tuyên bố chung G20: Hàng hải tự do, an toàn và có thể dự đoán là yếu tố then chốt cho tăng trưởng",
-  "02:42 Nguyên liệu công nghiệp 7103: Cập nhật thị trường: Giá cà phê tương lai được hỗ trợ bởi lực mua bù khi đồng USD suy yếu",
   "03:00 Vĩ mô 7104: Williams (Fed): Hoạt động của Fed và kỳ vọng thị trường về các hoạt động này đã thắt chặt đáng kể điều kiện tài chính",
   "03:01 Vĩ mô 7105: Williams (Fed): Tăng trưởng tiền lương cho thấy thị trường lao động hiện không căng thẳng",
   "03:14 Nông sản 7106: Các nhà sản xuất lúa mì châu Âu củng cố vị thế trong bối cảnh Biển Đen bị phong tỏa",
@@ -2590,6 +2590,8 @@
   "22:44 Năng lượng 7436: Theo khảo sát quý IV của Fed Dallas, hoạt động dầu khí tại Texas, Louisiana và New Mexico tăng chậm lại, trong khi sản lượng dầu khí tăng nhanh hơn",
   "22:47 Năng lượng 7437: Theo Fed Dallas, sản lượng dầu khí tăng nhanh hơn trong quý IV, trong khi hoạt động dầu khí tại Texas, Louisiana và New Mexico tăng chậm hơn",
   "22:52 Vĩ mô 7438: EU và Ấn Độ ký hiệp định thương mại, giảm bớt phụ thuộc vào Mỹ",
-  "22:57 Nông sản 7439: Theo dự báo, Romania có thể thu hoạch hơn 13 triệu tấn lúa mì trong năm 2027"
+  "22:57 Nông sản 7439: Theo dự báo, Romania có thể thu hoạch hơn 13 triệu tấn lúa mì trong năm 2027",
+  "23:00 Vĩ mô 7440: CPI của Nga tháng 11 tăng 7,29% so với cùng kỳ năm trước, cao hơn mức 6,87% của tháng 10 và cao hơn mức dự báo 7,2%, theo Rosstat",
+  "23:02 Vĩ mô 7441: Rosstat cho biết CPI tháng 11 của Nga tăng 0,81% so với tháng trước, so với kỳ vọng tăng 0,8% từ khảo sát"
  ]
 }
