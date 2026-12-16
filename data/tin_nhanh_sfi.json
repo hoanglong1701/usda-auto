@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14458,
+  "SFI Thông tin FA": 14459,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1981
  },
@@ -2235,11 +2235,11 @@
   "760d0d3fc670",
   "0729543b39ef",
   "83e72d56d7ce",
-  "faeb019bf4c6"
+  "faeb019bf4c6",
+  "225f1429297d"
  ],
- "luot": "2026-12-16 10:00",
+ "luot": "2026-12-16 10:05",
  "bai": [
-  "12:41 Nông sản 6925: Giá lúa mì giảm ở châu Âu và Biển Đen, 15/12/2026",
   "12:41 Nông sản 6926: Giá gạo giảm nhẹ tại châu Á, 15/12/2026 0,33 EUR/kg FOB",
   "12:53 Nông sản 6927: Giá ngô tăng ở Ấn Độ, 15/12/2026 1,319 EUR/kg FOB",
   "13:16 Nông sản 6929: Giá gạo giảm nhẹ tại Ấn Độ và Việt Nam, 15/12/2026 1,54 EUR/kg FOB",
@@ -2438,6 +2438,7 @@
   "09:37 Nông sản 7152: Khối lượng giao dịch Harvest CSI 500 ETF (159922) gần gấp sáu lần so với cùng thời điểm phiên trước",
   "09:38 Vĩ mô 7153: Thương mại Thượng Hải 11 tháng vượt tổng năm ngoái",
   "09:40 Vĩ mô 7154: Đàm phán lao động tại Volkswagen đổ vỡ lần nữa, làm tăng nguy cơ đình công từ tháng 1",
-  "09:54 Năng lượng 7155: Hợp đồng tương lai than cốc tháng gần nhất tại Trung Quốc tăng 2% lên 2.233 nhân dân tệ/tấn"
+  "09:54 Năng lượng 7155: Hợp đồng tương lai than cốc tháng gần nhất tại Trung Quốc tăng 2% lên 2.233 nhân dân tệ/tấn",
+  "10:01 Năng lượng 7156: Hợp đồng than cốc giao dịch nhiều nhất tại Trung Quốc tăng 4% trong phiên, lên 1.395,50 nhân dân tệ/tấn"
  ]
 }
