@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14701,
+  "SFI Thông tin FA": 14703,
   "SFI - Báo cáo hàng hóa": 450,
   "SFI Thông tin Nông sản": 2009
  },
@@ -2412,11 +2412,11 @@
   "0515bf3336d6",
   "bb97bf5b5abf",
   "eb48ed2f4308",
-  "f0db57caf792"
+  "f0db57caf792",
+  "4659b9bef763"
  ],
- "luot": "2026-12-17 04:05",
+ "luot": "2026-12-17 04:10",
  "bai": [
-  "04:57 Vĩ mô 7129: Lượng nắm giữ trái phiếu Kho bạc Mỹ của nước ngoài trong tháng 10 tăng 84,8 tỷ USD lên 9,33 nghìn tỷ USD, mức cao nhất kể từ tháng 6, đảo ngược đà giảm xuống…",
   "06:17 Vĩ mô 7131: Chính quyền Trump đề nghị Quốc hội cấp khoảng 50 tỷ USD cho AI quân sự",
   "06:21 Vĩ mô 7132: Nick Timiraos: Sau dữ liệu CPI và PPI, hầu hết các nhà dự báo hiện dự kiến lạm phát PCE lõi lại ở mức gần 3%",
   "06:44 Vĩ mô 7133: Theo báo cáo nhân viên IMF, lạm phát năm 2027 của Argentina dự báo ở mức 20%, cao hơn ước tính trước đó là 12,5%",
@@ -2615,6 +2615,7 @@
   "03:08 Năng lượng 7461: Giá dầu Brent tăng 4% trong phiên lên 86,63 USD/thùng",
   "03:30 Nông sản 7462: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 14/12/2026",
   "03:35 Nông sản 7463: Canada đặt mục tiêu thu hoạch 9 triệu tấn đậu tương vào năm 2031",
-  "03:35 Nông sản 7464: Giá ngô và lúa mì giảm khi hoạt động nghiền đậu tương mở rộng"
+  "03:35 Nông sản 7464: Giá ngô và lúa mì giảm khi hoạt động nghiền đậu tương mở rộng",
+  "04:08 Vĩ mô 7465: Trump: Ông Tập Cận Bình có xu hướng \"làm điều gì đó\" về các rào chắn an toàn AI"
  ]
 }
