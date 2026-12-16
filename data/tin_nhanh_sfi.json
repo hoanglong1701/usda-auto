@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14565,
+  "SFI Thông tin FA": 14574,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1993
+  "SFI Thông tin Nông sản": 1996
  },
  "hash": [
   "42fcba482763",
@@ -2318,17 +2318,17 @@
   "eba6b46a2eeb",
   "afd6cd17464d",
   "95097b586552",
-  "8aac23013f38"
+  "8aac23013f38",
+  "c9beb8710d76",
+  "1912dd00dd97",
+  "6e64387563f7",
+  "cab7c5377d0e",
+  "f7decf6d9403",
+  "4ea5edd6234b",
+  "a31d9eb5f148"
  ],
- "luot": "2026-12-16 19:15",
+ "luot": "2026-12-16 19:33",
  "bai": [
-  "20:10 Kim loại 7022: Hợp đồng thiếc SHFE kỳ hạn đang hoạt động nhiều nhất tăng 2,0% trong phiên, lên 316.170 nhân dân tệ/tấn",
-  "20:15 Vĩ mô 7023: Theo ADP, thay đổi việc làm hàng tuần của Mỹ trong tuần kết thúc ngày 28/11 đạt 1.250 người, giảm so với mức 9.000 người của kỳ trước",
-  "20:15 Vĩ mô 7024: Thay đổi việc làm hàng tuần theo ADP tháng 11 ở Mỹ: 1K | Dự báo: - ; Kỳ trước: 9K",
-  "20:20 Vĩ mô 7025: Greer (USTR): Không kỳ vọng sẽ gia hạn thỏa thuận đình chiến thương mại với Trung Quốc tại G20",
-  "20:21 Vĩ mô 7028: Greer (USTR): Ông thích gia hạn thỏa thuận đình chiến thương mại với Trung Quốc trong thời gian ngắn hơn",
-  "20:23 Kim loại 7029: Phí xử lý đồng cải thiện nhẹ khi cuộc đua mua quặng hạ nhiệt; các nhà sản xuất niêm yết xác nhận",
-  "20:30 Vĩ mô 7030: Chỉ số sản xuất Fed New York tháng 12 tăng lên 15,9, vượt dự báo 10 và cao hơn mức 7,8 của kỳ trước",
   "20:31 Kim loại 7031: Giá vào giao ngay giảm nhanh 10 USD sau khi số liệu PPI của Mỹ được công bố, tiệm cận mốc 3.700 USD/oz",
   "20:32 Vĩ mô 7032: Chỉ số giá nhận được (đầu vào) của Fed New York tháng 12 tăng lên 35,5 từ mức 27,2 của tháng trước",
   "20:32 Vĩ mô 7033: Chỉ số việc làm sản xuất của Fed New York tháng 12 tăng lên 25 từ mức 18,1 của tháng trước",
@@ -2521,6 +2521,13 @@
   "18:48 Vĩ mô 7363: Ngân hàng Trung ương Nga cho biết kỳ vọng lạm phát của hộ gia đình tháng 12 tăng lên 13,8% từ mức 13,5% của tháng 11",
   "18:49 Vĩ mô 7364: Biến động tỷ giá EUR/GBP trong một ngày tăng lên mức cao nhất trong một năm là 9,66% trước các quyết định của Ngân hàng Trung ương Châu Âu và Ngân hàng Trung…",
   "18:53 Năng lượng 7365: Nga sẽ mở rộng năng lực thông qua cảng để nhập khẩu nhiên liệu vào đầu năm 2027, theo nguồn tin thị trường",
-  "19:07 Vĩ mô 7366: Giá nhà Anh đi ngang sáu tháng khi lãi suất cao kìm hãm thị trường"
+  "19:07 Vĩ mô 7366: Giá nhà Anh đi ngang sáu tháng khi lãi suất cao kìm hãm thị trường",
+  "19:17 Vĩ mô 7367: EUR/USD giảm xuống dưới 1,07 lần đầu tiên kể từ tháng 3/2025",
+  "19:21 Nông sản 7368: Mức chênh giá ngô Ukraine so với thị trường châu Âu lên mức cao kỷ lục",
+  "19:21 Vĩ mô 7369: Dữ liệu lạm phát làm phức tạp đường dẫn tỷ giá của Ngân hàng Trung ương Anh, biến động của đồng bảng Anh tăng mạnh",
+  "19:26 Nông sản 7370: Ukraine mất thị phần trên thị trường đậu tương và khô đậu tương của EU",
+  "19:28 Nông sản 7371: Vụ đậu tương Brazil vẫn giữ ổn định bất chấp hạn hán ở vùng Đông Bắc và ngập lụt ở miền Nam",
+  "19:28 Nông sản 7372: Nguồn cung lúa mì thế giới tăng lên, giá lúa mì Mỹ chịu áp lực giảm",
+  "19:33 Năng lượng 7373: Theo quan chức an ninh Iraq, một UAV đã tấn công một tàu chở dầu trong vùng lãnh hải Iraq"
  ]
 }
