@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14477,
+  "SFI Thông tin FA": 14478,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1983
  },
@@ -2249,11 +2249,11 @@
   "7fa80f9c9d70",
   "13cf833d3912",
   "f89e683af4e6",
-  "5408fdd6d155"
+  "5408fdd6d155",
+  "7d0fec1d590f"
  ],
- "luot": "2026-12-16 12:50",
+ "luot": "2026-12-16 12:55",
  "bai": [
-  "14:05 Vĩ mô 6940: Theo ONS, dữ liệu mới nhất cho thấy bức tranh trái chiều",
   "14:05 Vĩ mô 6941: ONS cho biết tăng trưởng lương thường xuyên tiếp tục chậm lại, chủ yếu phản ánh tăng trưởng khu vực công chậm hơn khi tác động của hiệu ứng thời điểm trả lương…",
   "14:09 Vĩ mô 6942: USD/JPY vượt mức 162 lần đầu tiên kể từ tháng 7",
   "14:10 Nguyên liệu công nghiệp 6943: Theo AmSpec, Malaysia xuất khẩu 801.342 tấn dầu cọ trong giai đoạn 1-15/12, tăng 6,11% so với 755.222 tấn cùng kỳ tháng trước",
@@ -2452,6 +2452,7 @@
   "12:13 Năng lượng 7223: Số người thiệt mạng trong vụ nổ mỏ than ở Ấn Độ tăng lên 18 người, là thảm họa tồi tệ nhất trong hai thập kỷ qua",
   "12:14 Năng lượng 7224: Theo Goldman, gián đoạn qua eo biển Hormuz thúc đẩy đầu tư năng lượng toàn cầu",
   "12:38 Vĩ mô 7227: Hợp đồng polysilicon giao dịch nhiều nhất thu hẹp mức tăng xuống 3,52%, còn 35.250 nhân dân tệ/tấn, sau khi tăng hơn 7% trước đó trong phiên",
-  "12:47 Vĩ mô 7229: Ngân hàng Trung ương Uzbekistan giữ nguyên lãi suất chính sách ở mức 14%"
+  "12:47 Vĩ mô 7229: Ngân hàng Trung ương Uzbekistan giữ nguyên lãi suất chính sách ở mức 14%",
+  "12:50 Vĩ mô 7230: LGT hạ dự báo USD/JPY, kỳ vọng yên được hỗ trợ dài hạn mạnh hơn"
  ]
 }
