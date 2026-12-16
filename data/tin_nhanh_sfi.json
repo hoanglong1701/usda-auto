@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14471,
+  "SFI Thông tin FA": 14472,
   "SFI - Báo cáo hàng hóa": 440,
-  "SFI Thông tin Nông sản": 1982
+  "SFI Thông tin Nông sản": 1983
  },
  "hash": [
   "42fcba482763",
@@ -2244,11 +2244,11 @@
   "da03be9b1085",
   "141973cd4afc",
   "d0ead8137c20",
-  "32454f91d436"
+  "32454f91d436",
+  "189072799ddf"
  ],
- "luot": "2026-12-16 11:35",
+ "luot": "2026-12-16 11:40",
  "bai": [
-  "13:51 Kim loại 6935: Ấn Độ đã đấu giá 27 lô vàng trong một thập kỷ nhưng chưa mỏ mới nào đi vào sản xuất",
   "13:52 Vĩ mô 6936: Trung Quốc có nền tảng vững chắc để đạt các mục tiêu kinh tế cả năm, theo NBS",
   "13:56 Vĩ mô 6937: Thomas (SoFi): Fed nên tăng lãi suất thận trọng để tránh suy thoái",
   "14:00 Vĩ mô 6938: Việc làm ở Anh tăng 114.000 trong ba tháng đến tháng 10, thấp hơn dự báo 165.000 và kỳ trước 155.000",
@@ -2447,6 +2447,7 @@
   "11:03 Vĩ mô 7191: Goldman Sachs dự báo Fed sẽ tăng lãi suất 25 điểm cơ bản vào tháng 1/2027, sớm hơn dự báo trước đó là tăng vào tháng 3",
   "11:08 Vĩ mô 7217: Bộ Tài chính Trung Quốc chào bán tín phiếu kỳ hạn 6 tháng với lợi suất 1,0159%, theo giao dịch viên",
   "11:26 Năng lượng 7219: Giá dầu nhập khẩu của Nhật Bản tính bằng yen đạt mức cao kỷ lục trong tháng 11 trong bối cảnh chiến sự Iran tiếp diễn",
-  "11:30 Năng lượng 7220: Giá dầu nhập khẩu của Nhật Bản bằng yen đạt mức kỷ lục, tăng 82,1% so với cùng kỳ"
+  "11:30 Năng lượng 7220: Giá dầu nhập khẩu của Nhật Bản bằng yen đạt mức kỷ lục, tăng 82,1% so với cùng kỳ",
+  "11:38 Nông sản 7221: Nhiều nhà chăn nuôi lợn hàng đầu Trung Quốc có chỉ số PSY trên 30"
  ]
 }
