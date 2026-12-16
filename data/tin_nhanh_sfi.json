@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14676,
+  "SFI Thông tin FA": 14678,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 2007
  },
@@ -2404,11 +2404,11 @@
   "4506e831a8b8",
   "c61878d1963f",
   "bc9e83e86641",
-  "d3318e4a2b55"
+  "d3318e4a2b55",
+  "800c4d545c01"
  ],
- "luot": "2026-12-17 02:35",
+ "luot": "2026-12-17 02:41",
  "bai": [
-  "04:40 Năng lượng 7121: Theo API, tồn kho dầu thô Mỹ trong tuần kết thúc 11/12 giảm 1,432 triệu thùng (dự báo: tăng 453.000 thùng; kỳ trước: tăng 2,231 triệu thùng)",
   "04:40 Năng lượng 7122: Theo API, tồn kho xăng Mỹ trong tuần kết thúc 11/12 tăng 495.000 thùng (dự báo: tăng 2,3 triệu thùng; kỳ trước: tăng 5,146 triệu thùng)",
   "04:40 Năng lượng 7123: Theo API, tồn kho nhiên liệu chưng cất Mỹ trong tuần kết thúc 11/12 tăng 255.000 thùng (dự báo: tăng 1,5 triệu thùng; kỳ trước: tăng 5,064 triệu thùng)",
   "04:40 Năng lượng 7124: Theo API, tồn kho dầu sưởi (heating oil) Mỹ trong tuần kết thúc 11/12 tăng 398.000 thùng, trái ngược với mức giảm 646.000 thùng của tuần trước",
@@ -2607,6 +2607,7 @@
   "01:31 Kim loại 7453: Giá vàng T+D trên Sàn Vàng Thượng Hải giảm 1,66% xuống 782,3 nhân dân tệ/gram vào cuối phiên tối thứ Tư ngày 16/12. Giá bạc T+D giảm 1,52% xuống 9.949 nhân dân…",
   "01:31 Kim loại 7454: Đóng cửa phiên đêm",
   "01:45 Năng lượng 7455: Obregón (Chủ tịch PDVSA): Venezuela đã xuất khẩu trung bình 22 triệu thùng dầu mỗi tháng trong năm nay",
-  "02:03 Vĩ mô 7456: Carney (Thủ tướng Canada): Các quan chức Canada và Mỹ đã có những cuộc đàm phán chi tiết về một thỏa thuận thương mại tiềm năng"
+  "02:03 Vĩ mô 7456: Carney (Thủ tướng Canada): Các quan chức Canada và Mỹ đã có những cuộc đàm phán chi tiết về một thỏa thuận thương mại tiềm năng",
+  "02:37 Vĩ mô 7457: Bessent (Bộ trưởng Tài chính Mỹ): Không lo ngại về việc tăng thuế trong ngắn hạn từ đảng Dân chủ do Tổng thống Trump phủ quyết"
  ]
 }
