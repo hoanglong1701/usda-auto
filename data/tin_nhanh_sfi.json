@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14541,
+  "SFI Thông tin FA": 14547,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1991
  },
@@ -2303,14 +2303,14 @@
   "a304abccf6b0",
   "9cbcf1380387",
   "3957714b584e",
-  "26c238032a50"
+  "26c238032a50",
+  "fc5c12f37557",
+  "8565c44522d7",
+  "df6190d3ec51",
+  "4bf2e92cefaa"
  ],
- "luot": "2026-12-16 16:50",
+ "luot": "2026-12-16 17:08",
  "bai": [
-  "18:10 Vĩ mô 7006: Khảo sát BofA: 59% nhà đầu tư kỳ vọng Fed kết thúc chu kỳ tăng lãi suất trong quý I/2027",
-  "18:19 Nông sản 7007: Hiệp hội ngành Ấn Độ dự báo nhập khẩu đậu tương 2026/27 giảm xuống 500.000 tấn",
-  "18:19 Nông sản 7008: Theo Hiệp hội ngành Ấn Độ, nhập khẩu giảm và sản lượng sụt do El Niño sẽ giữ giá đậu tương ở mức cao",
-  "18:19 Nông sản 7009: Theo các nhà giao dịch, người mua Ấn Độ đang tránh đậu tương có xuất xứ từ Niger do cuộc điều tra hải quan, chuyển sang mua từ Benin và Togo",
   "18:40 Năng lượng 7010: Anh rút lại kế hoạch sưởi ấm bằng hydro, ưu tiên bơm nhiệt",
   "18:51 Vĩ mô 7011: Theo Financial Times, Ban Điều hành IMF dự kiến họp vào ngày 22/12 để phê duyệt khoản giải ngân 1,6 tỷ USD cho Ukraine",
   "19:06 Vĩ mô 7012: Nghị viện châu Âu đã bỏ phiếu ủng hộ ông de Cos làm Chủ tịch ECB tiếp theo",
@@ -2506,6 +2506,10 @@
   "16:20 Năng lượng 7333: Giá khí TTF châu Âu giảm xuống dưới 70 EUR/MWh",
   "16:21 Năng lượng 7334: Mỹ đàm phán với các nước vùng Vịnh về việc mở khóa các tàu chở dầu đang bị trừng phạt",
   "16:22 Năng lượng 7335: Mỹ đang đàm phán với các nhà sản xuất dầu vùng Vịnh về việc dỡ bỏ lệnh trừng phạt đối với các tàu chở dầu",
-  "16:30 Vĩ mô 7336: Chỉ số PMI tháng 12 ở Anh: PMI dịch vụ, sơ bộ: 50,5 | dự báo 52,9 | trước 53,3"
+  "16:30 Vĩ mô 7336: Chỉ số PMI tháng 12 ở Anh: PMI dịch vụ, sơ bộ: 50,5 | dự báo 52,9 | trước 53,3",
+  "16:52 Năng lượng 7343: Naftogaz cho biết Nga đã tấn công một cơ sở sản xuất khí đốt tại tỉnh Sumy, Ukraine",
+  "17:00 Vĩ mô 7344: Tổng thư ký CPCA Cui Dongshu cho biết nhu cầu thay thế xe hiện là động lực hỗ trợ chính cho thị trường ô tô Trung Quốc",
+  "17:01 Vĩ mô 7345: Đồng yên đang trong vùng có thể kích hoạt can thiệp trước cuộc họp BOJ và kỳ nghỉ Giáng sinh",
+  "17:08 Vĩ mô 7346: Lạm phát Anh thấp hơn dự báo, nhà đầu tư giảm kỳ vọng tăng lãi suất của BoE"
  ]
 }
