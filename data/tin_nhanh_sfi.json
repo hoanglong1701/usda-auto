@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14579,
+  "SFI Thông tin FA": 14580,
   "SFI - Báo cáo hàng hóa": 440,
   "SFI Thông tin Nông sản": 1996
  },
@@ -2327,11 +2327,11 @@
   "4ea5edd6234b",
   "a31d9eb5f148",
   "d79293def263",
-  "05cd55acedd8"
+  "05cd55acedd8",
+  "41c9b5f3212a"
  ],
- "luot": "2026-12-16 19:45",
+ "luot": "2026-12-16 19:50",
  "bai": [
-  "20:32 Vĩ mô 7033: Chỉ số việc làm sản xuất của Fed New York tháng 12 tăng lên 25 từ mức 18,1 của tháng trước",
   "20:44 Vĩ mô 7034: Hoạt động sản xuất New York mở rộng trong tháng 12; chỉ số việc làm đạt mức cao kỷ lục",
   "20:58 Năng lượng 7035: Nga nối lại xuất khẩu dầu thô sang Syria",
   "21:03 Kim loại 7036: Theo LME, trong tuần kết thúc ngày 11/12/2026, các quỹ đầu tư nắm giữ vị thế mua ròng 3.514 lot đối với đồng LME, tăng 2.439 lot so với tuần trước",
@@ -2530,6 +2530,7 @@
   "19:28 Nông sản 7372: Nguồn cung lúa mì thế giới tăng lên, giá lúa mì Mỹ chịu áp lực giảm",
   "19:33 Năng lượng 7373: Theo quan chức an ninh Iraq, một UAV đã tấn công một tàu chở dầu trong vùng lãnh hải Iraq",
   "19:39 Vĩ mô 7374: Các CFO doanh nghiệp kỳ vọng lạm phát tiếp tục tăng trong năm 2027",
-  "19:42 Năng lượng 7375: Iraq cho biết hai tàu bị UAV tấn công trong vùng lãnh hải"
+  "19:42 Năng lượng 7375: Iraq cho biết hai tàu bị UAV tấn công trong vùng lãnh hải",
+  "19:50 Vĩ mô 7376: MUFG: Đợt tăng lãi suất dự kiến của Ngân hàng Trung ương Nhật Bản khó hỗ trợ đồng yên"
  ]
 }
