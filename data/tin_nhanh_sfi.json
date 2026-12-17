@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14786,
+  "SFI Thông tin FA": 14787,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2020
  },
@@ -2472,11 +2472,11 @@
   "1bb0b5e905ba",
   "ff34c702ef50",
   "7ae9ed99867d",
-  "abc6ceadaa1b"
+  "abc6ceadaa1b",
+  "800de4a0cda0"
  ],
- "luot": "2026-12-17 14:50",
+ "luot": "2026-12-17 14:55",
  "bai": [
-  "14:36 Vĩ mô 7303: Theo Trung Quốc, Trung Quốc và Mỹ nên duy trì ổn định quan hệ thương mại",
   "14:45 Vĩ mô 7306: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm có thể quay lại vùng 2,8% trong ba tháng tới: viện nghiên cứu",
   "14:49 Vĩ mô 7307: Tsuyoshi Ueno (NLI Research Institute): Chênh lệch chu kỳ lãi suất Mỹ–Nhật có thể tiếp tục gây áp lực lên đồng yên",
   "14:52 Vĩ mô 7308: Đồng USD tăng khi cược Fed tăng lãi suất tháng 1 gia tăng",
@@ -2675,6 +2675,7 @@
   "14:16 Vĩ mô 7584: Bộ Thương mại Trung Quốc (MOFCOM) cho biết Trung Quốc và Mỹ sẽ tiếp tục gia hạn việc thực hiện các thỏa thuận chung đạt được tại các cuộc đàm phán thương mại ở…",
   "14:20 Vĩ mô 7585: Phát ngôn viên MOFCOM Hoàng Linh cho biết ngày 17/12 rằng Trung Quốc không chịu trách nhiệm cho các vấn đề kinh tế và thương mại của châu Âu, nhưng có thể giúp…",
   "14:29 Vĩ mô 7586: Jefferies nhận thấy cuộc bỏ phiếu của Ngân hàng Trung ương Anh có khả năng rất gần",
-  "14:31 Kim loại 7587: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,1% lên 796,3 nhân dân tệ/gram khi đóng cửa ngày 17/12. Bạc T+D tăng 2,54% lên 10.360 nhân dân tệ/kg"
+  "14:31 Kim loại 7587: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,1% lên 796,3 nhân dân tệ/gram khi đóng cửa ngày 17/12. Bạc T+D tăng 2,54% lên 10.360 nhân dân tệ/kg",
+  "14:53 Vĩ mô 7589: Lợi suất trái phiếu châu Âu tăng trước quyết định lãi suất của ECB"
  ]
 }
