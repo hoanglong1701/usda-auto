@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14925,
+  "SFI Thông tin FA": 14927,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2037
  },
@@ -2602,12 +2602,12 @@
   "865f4a8076d6",
   "2b134692da4a",
   "f8f3ef1ea3a2",
-  "0495dfc9824b"
+  "0495dfc9824b",
+  "cfb508488496",
+  "ac2b5fcfdba5"
  ],
- "luot": "2026-12-17 21:40",
+ "luot": "2026-12-17 21:45",
  "bai": [
-  "01:45 Năng lượng 7455: Obregón (Chủ tịch PDVSA): Venezuela đã xuất khẩu trung bình 22 triệu thùng dầu mỗi tháng trong năm nay",
-  "02:03 Vĩ mô 7456: Carney (Thủ tướng Canada): Các quan chức Canada và Mỹ đã có những cuộc đàm phán chi tiết về một thỏa thuận thương mại tiềm năng",
   "02:37 Vĩ mô 7457: Bessent (Bộ trưởng Tài chính Mỹ): Không lo ngại về việc tăng thuế trong ngắn hạn từ đảng Dân chủ do Tổng thống Trump phủ quyết",
   "02:59 Nông sản 7458: Sau phiên | Đồng USD mạnh đè nặng lên tổ hợp ngũ cốc",
   "03:04 Nguyên liệu công nghiệp 7459: USDA CUNG CẦU CÀ PHÊ THẾ GIỚI THÁNG 12/2026",
@@ -2805,6 +2805,8 @@
   "21:22 Năng lượng 7718: Ấn Độ cắt mạnh thuế lợi nhuận bất ngờ đối với xuất khẩu diesel và nhiên liệu hàng không",
   "21:24 Vĩ mô 7719: §SP§ Global: Triển vọng ECB tăng lãi suất thêm vẫn còn bất định",
   "21:24 Vĩ mô 7720: Lagarde (ECB): Rất khó xác định mức lãi suất trung tính",
-  "21:35 Năng lượng 7721: Rủi ro vận tải tăng khiến các vị thế bán dầu thô chốt lời"
+  "21:35 Năng lượng 7721: Rủi ro vận tải tăng khiến các vị thế bán dầu thô chốt lời",
+  "21:42 Vĩ mô 7722: Standard Chartered kỳ vọng BoE sẽ tăng lãi suất 25 điểm cơ bản vào tháng 2 năm 2027",
+  "21:42 Vĩ mô 7723: Lutnick (Bộ trưởng Thương mại Mỹ): Chip lậu hiện đang được bán với giá cao hơn ở Trung Quốc"
  ]
 }
