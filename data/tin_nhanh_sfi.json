@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14798,
+  "SFI Thông tin FA": 14799,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2026
  },
@@ -2484,11 +2484,11 @@
   "e4078a883e3c",
   "bd46605d299d",
   "6ea48564023a",
-  "0d6010bb08d5"
+  "0d6010bb08d5",
+  "52ef4c0412dd"
  ],
- "luot": "2026-12-17 16:10",
+ "luot": "2026-12-17 16:15",
  "bai": [
-  "15:21 Vĩ mô 7317: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm giảm xuống 4,629%, mức thấp nhất trong ba tháng",
   "15:23 Vĩ mô 7318: Phó Giám đốc Hải quan Trung Quốc Vương Quân thảo luận với đại diện UNIDO về miễn thuế cho châu Phi",
   "15:24 Vĩ mô 7319: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm giảm 4 điểm cơ bản xuống 4,627%, mức thấp nhất kể từ ngày 9/9",
   "15:26 Vĩ mô 7320: Lợi suất trái phiếu chính phủ Anh kỳ hạn 10 năm giảm 3 điểm cơ bản xuống 4,944%, mức thấp nhất kể từ ngày 13/8",
@@ -2687,6 +2687,7 @@
   "15:48 Nông sản 7597: Giá đậu tương tại Trung Quốc FOB tăng, ngày 17/12/2026 0,85 EUR/kg FOB",
   "16:00 Năng lượng 7599: Nguồn cung LNG cải thiện đưa giá khí châu Âu trên đà giảm 13% trong tuần",
   "16:02 Kim loại 7600: Theo LME, tồn kho nhôm giảm 375 tấn, đồng giảm 750 tấn, thiếc giảm 15 tấn, chì giảm 1.875 tấn và niken giảm 1.134 tấn; kẽm không đổi",
-  "16:06 Nguyên liệu công nghiệp 7601: Giá đường tại Brazil nhích lên, 17/12/2026 0,512 EUR/kg FOB"
+  "16:06 Nguyên liệu công nghiệp 7601: Giá đường tại Brazil nhích lên, 17/12/2026 0,512 EUR/kg FOB",
+  "16:14 Năng lượng 7602: Hải quân Iran cho biết một tàu chở dầu đã va phải thủy lôi ở phía đông eo biển Hormuz sáng nay, theo Fars News"
  ]
 }
