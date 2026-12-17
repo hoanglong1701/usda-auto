@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14987,
+  "SFI Thông tin FA": 14989,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2043
+  "SFI Thông tin Nông sản": 2044
  },
  "hash": [
   "42fcba482763",
@@ -2640,11 +2640,11 @@
   "88003582a65d",
   "bece5d7f2da6",
   "56952b68fd7e",
-  "318431c5d91b"
+  "318431c5d91b",
+  "4ca5790ee252"
  ],
- "luot": "2026-12-18 01:15",
+ "luot": "2026-12-18 01:20",
  "bai": [
-  "09:51 Vĩ mô 7500: Pulte (FHFA): Fed nên cắt giảm lãi suất",
   "10:11 Vĩ mô 7503: Hợp đồng ethylene glycol giao dịch sôi động nhất tại Trung Quốc chạm mức tăng giới hạn trong ngày, tăng 5,98% lên 5.191 nhân dân tệ/tấn",
   "10:16 Kim loại 7504: Giá palladium giao ngay tăng 1,30% trong ngày, vượt mốc 900 USD/ounce",
   "10:31 Vĩ mô 7515: Theo các hợp đồng tương lai hàng hóa Trung Quốc, tại thời điểm đóng cửa buổi sáng, hầu hết các hợp đồng chính đều tăng giá",
@@ -2843,6 +2843,7 @@
   "00:33 Kim loại 7757: Giá vàng giao ngay vượt 3.700 USD/ounce, tăng 1,15% trong phiên",
   "00:43 Năng lượng 7758: Fars News dẫn lời chỉ huy phụ trách giao thông tại eo biển Hormuz cho biết nhiều tàu trúng thủy lôi đã không được ghi nhận chính thức theo yêu cầu cứng rắn của…",
   "00:55 Kim loại 7759: Giá vàng giao ngay vượt mốc 3.710 USD/ounce, tăng 1,43% trong phiên",
-  "01:08 Năng lượng 7764: Theo IRNA, Iran cho biết một tàu đã trúng thủy lôi và bốc cháy ở khu vực phía đông eo biển Hormuz. Thông tin chưa được xác nhận độc lập"
+  "01:08 Năng lượng 7764: Theo IRNA, Iran cho biết một tàu đã trúng thủy lôi và bốc cháy ở khu vực phía đông eo biển Hormuz. Thông tin chưa được xác nhận độc lập",
+  "01:16 Nông sản 7765: Báo cáo Cattle on Feed ngày 1/12 của USDA: Lượng gia súc đưa vào trại vỗ béo tháng 11 có thể tăng"
  ]
 }
