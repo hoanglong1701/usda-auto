@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14794,
+  "SFI Thông tin FA": 14795,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2025
  },
@@ -2481,11 +2481,11 @@
   "a5f64f1ec4c2",
   "05b318830c2d",
   "578356a9c3ba",
-  "e4078a883e3c"
+  "e4078a883e3c",
+  "bd46605d299d"
  ],
- "luot": "2026-12-17 15:55",
+ "luot": "2026-12-17 16:00",
  "bai": [
-  "15:15 Vĩ mô 7314: Chỉ số PMI dịch vụ sơ bộ tại Pháp tháng 12 giảm xuống 45,9, thấp hơn dự báo 48 và kỳ trước 47.7",
   "15:17 Vĩ mô 7315: PMI Pháp cho thấy hoạt động kinh doanh đình trệ trước bầu cử tổng thống 2027",
   "15:19 Vĩ mô 7316: PMI sản xuất sơ bộ tháng 12 ở Pháp tăng lên mức cao nhất trong hai tháng, và chỉ số đầu ra cũng đạt mức cao nhất hai tháng",
   "15:21 Vĩ mô 7317: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm giảm xuống 4,629%, mức thấp nhất trong ba tháng",
@@ -2684,6 +2684,7 @@
   "15:36 Nông sản 7594: Giá lúa mì ở Biển Đen và EU giảm, ngày 17/12/2026 0,16 EUR/kg CPT",
   "15:36 Nông sản 7595: Giá gạo ở Việt Nam và Ấn Độ giảm nhẹ, ngày 17/12/2026",
   "15:36 Nông sản 7596: Giá lúa mạch ổn định ở Ukraine và EU, ngày 17/12/2026 0,13 EUR/kg FCA",
-  "15:48 Nông sản 7597: Giá đậu tương tại Trung Quốc FOB tăng, ngày 17/12/2026 0,85 EUR/kg FOB"
+  "15:48 Nông sản 7597: Giá đậu tương tại Trung Quốc FOB tăng, ngày 17/12/2026 0,85 EUR/kg FOB",
+  "16:00 Năng lượng 7599: Nguồn cung LNG cải thiện đưa giá khí châu Âu trên đà giảm 13% trong tuần"
  ]
 }
