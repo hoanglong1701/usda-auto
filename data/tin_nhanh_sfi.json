@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14801,
+  "SFI Thông tin FA": 14803,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2026
  },
@@ -2485,12 +2485,12 @@
   "bd46605d299d",
   "6ea48564023a",
   "0d6010bb08d5",
-  "52ef4c0412dd"
+  "52ef4c0412dd",
+  "370363447326",
+  "9c39cac2ebad"
  ],
- "luot": "2026-12-17 16:40",
+ "luot": "2026-12-17 16:45",
  "bai": [
-  "15:23 Vĩ mô 7318: Phó Giám đốc Hải quan Trung Quốc Vương Quân thảo luận với đại diện UNIDO về miễn thuế cho châu Phi",
-  "15:24 Vĩ mô 7319: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm giảm 4 điểm cơ bản xuống 4,627%, mức thấp nhất kể từ ngày 9/9",
   "15:26 Vĩ mô 7320: Lợi suất trái phiếu chính phủ Anh kỳ hạn 10 năm giảm 3 điểm cơ bản xuống 4,944%, mức thấp nhất kể từ ngày 13/8",
   "15:29 Nguyên liệu công nghiệp 7321: Giá dầu cọ tại Malaysia tăng, ngày 16/12/2026",
   "15:30 Vĩ mô 7322: Chỉ số PMI tháng 12 ở Đức: Chỉ số PMI sản xuất sơ bộ: 52,1 | dự báo 54,6 | trước 55,1",
@@ -2688,6 +2688,8 @@
   "16:00 Năng lượng 7599: Nguồn cung LNG cải thiện đưa giá khí châu Âu trên đà giảm 13% trong tuần",
   "16:02 Kim loại 7600: Theo LME, tồn kho nhôm giảm 375 tấn, đồng giảm 750 tấn, thiếc giảm 15 tấn, chì giảm 1.875 tấn và niken giảm 1.134 tấn; kẽm không đổi",
   "16:06 Nguyên liệu công nghiệp 7601: Giá đường tại Brazil nhích lên, 17/12/2026 0,512 EUR/kg FOB",
-  "16:14 Năng lượng 7602: Hải quân Iran cho biết một tàu chở dầu đã va phải thủy lôi ở phía đông eo biển Hormuz sáng nay, theo Fars News"
+  "16:14 Năng lượng 7602: Hải quân Iran cho biết một tàu chở dầu đã va phải thủy lôi ở phía đông eo biển Hormuz sáng nay, theo Fars News",
+  "16:44 Nông sản 7605: Lukashenko (Tổng thống Belarus): Belarus sẽ ủng hộ hành lang nhân đạo đề xuất cho ngũ cốc Ukraine nếu Ukraine, Nga và Mỹ đạt được thỏa thuận",
+  "16:44 Nông sản 7606: Điện Kremlin cho biết điều khoản ngừng bắn dịp lễ không đề cập đến Biển Đen"
  ]
 }
