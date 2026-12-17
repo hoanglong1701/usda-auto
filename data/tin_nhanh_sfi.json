@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14991,
+  "SFI Thông tin FA": 14992,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2046
  },
@@ -2643,11 +2643,11 @@
   "318431c5d91b",
   "4ca5790ee252",
   "ea78bba6b5db",
-  "d6650f2dc3f2"
+  "d6650f2dc3f2",
+  "f72c3eebedfd"
  ],
- "luot": "2026-12-18 01:35",
+ "luot": "2026-12-18 01:40",
  "bai": [
-  "10:31 Vĩ mô 7515: Theo các hợp đồng tương lai hàng hóa Trung Quốc, tại thời điểm đóng cửa buổi sáng, hầu hết các hợp đồng chính đều tăng giá",
   "10:32 Vĩ mô 7516: Theo nhiều báo cáo, Nhật Bản dự kiến phát hành khoảng 40 nghìn tỷ yen trái phiếu mới trong năm tài chính 2027",
   "10:49 Vĩ mô 7520: Nhu cầu đấu thầu trái phiếu 20 năm Nhật Bản thấp hơn mức trung bình 12 tháng",
   "11:00 Vĩ mô 7533: Phiên đấu thầu trái phiếu chính phủ kỳ hạn 20 năm của Nhật Bản yếu, đẩy lợi suất trái phiếu 10 năm tăng 9 điểm cơ bản lên 2,650%",
@@ -2846,6 +2846,7 @@
   "01:08 Năng lượng 7764: Theo IRNA, Iran cho biết một tàu đã trúng thủy lôi và bốc cháy ở khu vực phía đông eo biển Hormuz. Thông tin chưa được xác nhận độc lập",
   "01:16 Nông sản 7765: Báo cáo Cattle on Feed ngày 1/12 của USDA: Lượng gia súc đưa vào trại vỗ béo tháng 11 có thể tăng",
   "01:28 Nông sản 7766: Giá ngô tại Biển Đen ổn định, ngày 17/12/2026",
-  "01:32 Kim loại 7767: Vàng, bạc và dầu thô SC cùng tăng trong phiên đêm"
+  "01:32 Kim loại 7767: Vàng, bạc và dầu thô SC cùng tăng trong phiên đêm",
+  "01:36 Năng lượng 7768: Chỉ huy giao thông eo biển Hormuz cho biết eo biển sẽ không mở cửa trong thời gian tới"
  ]
 }
