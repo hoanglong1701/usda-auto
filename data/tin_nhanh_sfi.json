@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14793,
+  "SFI Thông tin FA": 14794,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2024
+  "SFI Thông tin Nông sản": 2025
  },
  "hash": [
   "42fcba482763",
@@ -2480,11 +2480,11 @@
   "0388a929123f",
   "a5f64f1ec4c2",
   "05b318830c2d",
-  "578356a9c3ba"
+  "578356a9c3ba",
+  "e4078a883e3c"
  ],
- "luot": "2026-12-17 15:45",
+ "luot": "2026-12-17 15:50",
  "bai": [
-  "15:15 Vĩ mô 7313: Chỉ số PMI tổng hợp sơ bộ tháng 12 của Pháp giảm xuống 46,0, thấp hơn mức dự báo 47,7 và kết quả kỳ trước là 47.1",
   "15:15 Vĩ mô 7314: Chỉ số PMI dịch vụ sơ bộ tại Pháp tháng 12 giảm xuống 45,9, thấp hơn dự báo 48 và kỳ trước 47.7",
   "15:17 Vĩ mô 7315: PMI Pháp cho thấy hoạt động kinh doanh đình trệ trước bầu cử tổng thống 2027",
   "15:19 Vĩ mô 7316: PMI sản xuất sơ bộ tháng 12 ở Pháp tăng lên mức cao nhất trong hai tháng, và chỉ số đầu ra cũng đạt mức cao nhất hai tháng",
@@ -2683,6 +2683,7 @@
   "15:36 Năng lượng 7593: Iraq đã cách chức Chủ tịch Tổ chức Tiếp thị Dầu mỏ Nhà nước (SOMO) Ali al-Shatari, Cơ quan Thông tấn Iraq đưa tin",
   "15:36 Nông sản 7594: Giá lúa mì ở Biển Đen và EU giảm, ngày 17/12/2026 0,16 EUR/kg CPT",
   "15:36 Nông sản 7595: Giá gạo ở Việt Nam và Ấn Độ giảm nhẹ, ngày 17/12/2026",
-  "15:36 Nông sản 7596: Giá lúa mạch ổn định ở Ukraine và EU, ngày 17/12/2026 0,13 EUR/kg FCA"
+  "15:36 Nông sản 7596: Giá lúa mạch ổn định ở Ukraine và EU, ngày 17/12/2026 0,13 EUR/kg FCA",
+  "15:48 Nông sản 7597: Giá đậu tương tại Trung Quốc FOB tăng, ngày 17/12/2026 0,85 EUR/kg FOB"
  ]
 }
