@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14942,
+  "SFI Thông tin FA": 14945,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2039
+  "SFI Thông tin Nông sản": 2040
  },
  "hash": [
   "42fcba482763",
@@ -2618,12 +2618,12 @@
   "cbf0d56e73f8",
   "1366993f21c0",
   "d12bfceebf7a",
-  "1625ab4bf5f6"
+  "1625ab4bf5f6",
+  "60415f964c5c",
+  "65397d91bb62"
  ],
- "luot": "2026-12-17 22:15",
+ "luot": "2026-12-17 22:20",
  "bai": [
-  "05:55 Vĩ mô 7473: Tổng thống Colombia cho biết 81% kim ngạch xuất khẩu của Colombia sang Mỹ được miễn thuế quan đối ứng, tăng từ 69%",
-  "05:57 Vĩ mô 7474: Nhà Trắng cho biết Colombia đã cam kết xóa bỏ các mức thuế quan và hạn ngạch còn lại đối với hàng nông sản nhập khẩu từ Mỹ",
   "05:58 Vĩ mô 7475: Nhà Trắng cho biết Colombia cam kết loại bỏ và ngăn ngừa các rào cản phi thuế quan đối với xuất khẩu nông sản của Mỹ",
   "06:09 Năng lượng 7476: Ecopetrol chuyển trọng tâm trở lại dầu khí trong kế hoạch tăng trưởng đến năm 2030",
   "06:22 Nông sản 7477: Đậu tương giảm trở lại vào thứ Tư khi biên lợi nhuận nghiền tiếp tục yếu",
@@ -2821,6 +2821,8 @@
   "21:58 Nông sản 7734: Xuất khẩu khô đậu tương của Mỹ đạt mức kỷ lục 18,1 triệu tấn",
   "22:02 Vĩ mô 7735: Bailey (BoE): Tôi hiểu vì sao mọi người lo ngại về rủi ro an ninh mạng; Ngân hàng Trung ương Anh đang tăng cường phòng thủ",
   "22:08 Vĩ mô 7736: Lợi suất trái phiếu chính phủ Đức kỳ hạn 2 năm tăng 10 điểm cơ bản lên 3,01%, mức tăng mạnh nhất trong một ngày trong năm tuần qua",
-  "22:15 Nông sản 7737: Ukraine có thể xuất khẩu tối đa 1 triệu tấn ngô sang Hungary trước vụ thu hoạch tiếp theo"
+  "22:15 Nông sản 7737: Ukraine có thể xuất khẩu tối đa 1 triệu tấn ngô sang Hungary trước vụ thu hoạch tiếp theo",
+  "22:15 Năng lượng 7738: Theo hai nguồn tin trong ngành, lượng dầu thô Nga đưa vào chế biến trong tháng 12 vẫn gần mức thấp nhất kể từ khi Liên Xô sụp đổ, chỉ bằng một nửa công suất…",
+  "22:16 Nguyên liệu công nghiệp 7739: Ấn Độ có khả năng nhập khẩu 2-3 triệu tấn đường thô để kiềm chế giá bán lẻ, theo Thứ trưởng Bộ Thực phẩm"
  ]
 }
