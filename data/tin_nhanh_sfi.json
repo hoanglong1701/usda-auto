@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14952,
+  "SFI Thông tin FA": 14954,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2041
  },
@@ -2625,11 +2625,11 @@
   "7239bb5ce64b",
   "8ff34e8978c5",
   "5e1c10db99f6",
-  "9cd161cf4a11"
+  "9cd161cf4a11",
+  "d02ac2698ebf"
  ],
- "luot": "2026-12-17 22:35",
+ "luot": "2026-12-17 22:40",
  "bai": [
-  "07:21 Năng lượng 7480: Saudi Arabia cho biết mối đe dọa ở Tỉnh Miền Đông đã qua đi",
   "08:00 Nguyên liệu công nghiệp 7481: Tại thời điểm mở cửa, hầu hết các hợp đồng tương lai hàng hóa Trung Quốc được giao dịch nhiều nhất đều tăng",
   "08:00 Kim loại 7482: Vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,69% xuống 790,01 nhân dân tệ/gram trong phiên giao dịch đầu ngày thứ Tư, 17/12",
   "08:00 Vĩ mô 7483: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm tăng 5,0 điểm cơ bản lên 2,610%",
@@ -2828,6 +2828,7 @@
   "22:28 Vĩ mô 7741: Nguồn tin ECB cho biết khả năng tăng lãi suất vào tháng 2 là rất thấp",
   "22:30 Năng lượng 7742: Theo EIA, tồn kho khí tự nhiên Mỹ trong tuần kết thúc ngày 11/12 giảm 55 tỷ feet khối, so với dự báo giảm 42 tỷ feet khối và mức giảm 23 tỷ feet khối của tuần…",
   "22:30 Năng lượng 7743: Lượng dầu thô được chế biến tại Nga vẫn ở mức thấp nhất kể từ khi Liên Xô sụp đổ",
-  "22:31 Vĩ mô 7744: Bailey (BoE): Lạm phát dịch vụ mạnh, đang theo dõi sát sao"
+  "22:31 Vĩ mô 7744: Bailey (BoE): Lạm phát dịch vụ mạnh, đang theo dõi sát sao",
+  "22:36 Năng lượng 7745: Iran tấn công ít nhất tám tàu chở dầu trong một ngày"
  ]
 }
