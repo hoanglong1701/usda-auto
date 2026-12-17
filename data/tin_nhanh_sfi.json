@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15019,
+  "SFI Thông tin FA": 15021,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2046
  },
@@ -2658,12 +2658,12 @@
   "edf570585d9d",
   "7d290558bc62",
   "13bd22251fa3",
-  "92f6f4306c76"
+  "92f6f4306c76",
+  "062e0e7210b6",
+  "07acd2bc3377"
  ],
- "luot": "2026-12-18 06:30",
+ "luot": "2026-12-18 06:35",
  "bai": [
-  "13:16 Kim loại 7574: Giá đồng LME tăng hơn 3%, vượt mốc 12.000 USD/tấn",
-  "13:33 Vĩ mô 7575: Okumura (SMBC Nikko): BoJ khó ám chỉ lập trường bồ câu trong tuần này",
   "13:35 Vĩ mô 7576: Barbe (Neuberger): Niềm tin vào cuộc chiến chống lạm phát của ECB có thể kéo lợi suất trái phiếu xuống thấp hơn",
   "13:37 Vĩ mô 7577: Chiến lược gia: Cam kết tăng lãi suất của BOJ lên 2% có thể hạn chế sự suy yếu của đồng Yên",
   "13:48 Nguyên liệu công nghiệp 7578: Giá bông ICE giảm phiên thứ ba liên tiếp khi đồng đô la chạm mức cao nhất trong 21 tháng",
@@ -2861,6 +2861,8 @@
   "03:36 Vĩ mô 7779: Chỉ số USD (DXY) giảm 0,54% trong phiên ngày 17, xuống 106.045",
   "04:31 Vĩ mô 7781: Lượng trái phiếu Kho bạc Mỹ do ngân hàng trung ương nước ngoài nắm giữ tăng 28,767 tỷ USD trong tuần kết thúc ngày 11/12, sau khi giảm 5,647 tỷ USD trong tuần…",
   "04:39 Vĩ mô 7782: Morgan Stanley dự báo vay vốn đầu tư AI có thể đạt đỉnh vào năm 2027",
-  "04:51 Năng lượng 7783: Theo Bộ trưởng Năng lượng Mỹ, nguyên tắc ALARA yêu cầu mức bức xạ phải được giữ ở mức thấp nhất có thể hợp lý"
+  "04:51 Năng lượng 7783: Theo Bộ trưởng Năng lượng Mỹ, nguyên tắc ALARA yêu cầu mức bức xạ phải được giữ ở mức thấp nhất có thể hợp lý",
+  "06:30 Vĩ mô 7784: Lạm phát CPI tháng 11 ở Nhật Bản: CPI cốt lõi (YoY): 2,6% | dự báo 2,6% | trước 2,2%",
+  "06:31 Vĩ mô 7785: Lạm phát CPI lõi-lõi (loại trừ thực phẩm tươi sống và năng lượng) tháng 11 ở Nhật Bản tăng 2,2% so với cùng kỳ năm trước: chính phủ cho biết"
  ]
 }
