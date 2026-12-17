@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15012,
+  "SFI Thông tin FA": 15013,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2046
  },
@@ -2654,11 +2654,11 @@
   "6c903a3e1316",
   "0b873ffc4d2f",
   "26db8f53194a",
-  "46b3e4b5e5fd"
+  "46b3e4b5e5fd",
+  "edf570585d9d"
  ],
- "luot": "2026-12-18 03:35",
+ "luot": "2026-12-18 03:40",
  "bai": [
-  "13:00 Nguyên liệu công nghiệp 7569: Giá bông ổn định tại Ấn Độ, ngày 17/12/2026",
   "13:06 Năng lượng 7571: Theo IEA, nhu cầu than toàn cầu năm nay có thể đạt mức kỷ lục 8,9 tỷ tấn",
   "13:10 Vĩ mô 7572: Ichikawa: BoJ có thể tăng lãi suất nhanh hơn thị trường kỳ vọng",
   "13:13 Kim loại 7573: Gillum (LPL Financial): Chậm lại đầu tư AI có thể hỗ trợ thị trường trái phiếu Mỹ",
@@ -2857,6 +2857,7 @@
   "03:03 Năng lượng 7775: Wright (Bộ trưởng Năng lượng Mỹ): Tổng thống Trump sẽ rất muốn thấy nhiều dầu của Mỹ, Venezuela và Tây Bán cầu được xuất sang Trung Quốc hơn",
   "03:07 Vĩ mô 7776: Trump: Tổng thống sẽ phủ quyết đề xuất tăng thuế của đảng Dân chủ",
   "03:08 Vĩ mô 7777: Trump: Các thành viên Fed rất mang tính chính trị",
-  "03:20 Năng lượng 7778: Lực lượng Vệ binh Cách mạng Iran cho biết tàu chở dầu thứ tư bị cáo buộc vi phạm quy định đã phát nổ tại eo biển Hormuz"
+  "03:20 Năng lượng 7778: Lực lượng Vệ binh Cách mạng Iran cho biết tàu chở dầu thứ tư bị cáo buộc vi phạm quy định đã phát nổ tại eo biển Hormuz",
+  "03:36 Vĩ mô 7779: Chỉ số USD (DXY) giảm 0,54% trong phiên ngày 17, xuống 106.045"
  ]
 }
