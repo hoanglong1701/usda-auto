@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14766,
+  "SFI Thông tin FA": 14768,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2018
  },
@@ -2460,12 +2460,12 @@
   "febb137e746c",
   "d63032d01be0",
   "d63edc2ff3a1",
-  "7ad2b0b8324b"
+  "7ad2b0b8324b",
+  "0aaea0118ff9",
+  "42dee087e436"
  ],
- "luot": "2026-12-17 13:35",
+ "luot": "2026-12-17 13:40",
  "bai": [
-  "14:01 Kim loại 7241: Đến giữa phiên, hầu hết các hợp đồng hàng hóa Trung Quốc giao dịch tích cực đều tăng giá",
-  "14:03 Vĩ mô 7242: Lạm phát hàng hóa và sản phẩm đầu ra tại cổng nhà máy (PPI) tăng ba tháng liên tiếp nay chậm lại, khi giá dầu thô và xăng giảm",
   "14:06 Vĩ mô 7293: Thống đốc Ngân hàng Trung ương Indonesia kỳ vọng giá năng lượng toàn cầu sẽ giảm trong năm 2027",
   "14:06 Vĩ mô 7294: Bank Indonesia Governor: Lãi suất toàn cầu, bao gồm lãi suất Mỹ, dự kiến sẽ duy trì ở mức cao trong thời gian dài hơn",
   "14:07 Vĩ mô 7295: Lạm phát Anh tháng 11 bất ngờ giữ ở mức 3,6% so với cùng kỳ, áp lực từ năng lượng phần lớn chưa được phản ánh",
@@ -2663,6 +2663,8 @@
   "13:10 Vĩ mô 7572: Ichikawa: BoJ có thể tăng lãi suất nhanh hơn thị trường kỳ vọng",
   "13:13 Kim loại 7573: Gillum (LPL Financial): Chậm lại đầu tư AI có thể hỗ trợ thị trường trái phiếu Mỹ",
   "13:16 Kim loại 7574: Giá đồng LME tăng hơn 3%, vượt mốc 12.000 USD/tấn",
-  "13:33 Vĩ mô 7575: Okumura (SMBC Nikko): BoJ khó ám chỉ lập trường bồ câu trong tuần này"
+  "13:33 Vĩ mô 7575: Okumura (SMBC Nikko): BoJ khó ám chỉ lập trường bồ câu trong tuần này",
+  "13:35 Vĩ mô 7576: Barbe (Neuberger): Niềm tin vào cuộc chiến chống lạm phát của ECB có thể kéo lợi suất trái phiếu xuống thấp hơn",
+  "13:37 Vĩ mô 7577: Chiến lược gia: Cam kết tăng lãi suất của BOJ lên 2% có thể hạn chế sự suy yếu của đồng Yên"
  ]
 }
