@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14887,
+  "SFI Thông tin FA": 14889,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2036
  },
@@ -2577,12 +2577,12 @@
   "a3225a98f824",
   "6c20673b0470",
   "231a1610011a",
-  "130630acfd85"
+  "130630acfd85",
+  "ec31aa81d6a1",
+  "e99abbf82d30"
  ],
- "luot": "2026-12-17 20:40",
+ "luot": "2026-12-17 20:45",
  "bai": [
-  "22:31 Năng lượng 7430: Theo EIA, nhu cầu dầu thô ngầm định của Mỹ trong tuần kết thúc 11/12 đạt 19,998 triệu thùng/ngày, giảm so với 20,322 triệu thùng/ngày của tuần trước",
-  "22:31 Năng lượng 7431: Theo EIA, nhu cầu xăng ngầm định của Mỹ trong tuần kết thúc 11/12 đạt 9,3849 triệu thùng/ngày, giảm so với 9,6204 triệu thùng/ngày của tuần trước",
   "22:31 Năng lượng 7432: Theo EIA, nhu cầu nhiên liệu chưng cất ngầm định của Mỹ trong tuần kết thúc 11/12 đạt 5,56 triệu thùng/ngày, tăng so với 4,743 triệu thùng/ngày của tuần trước",
   "22:34 Năng lượng 7433: Theo EIA, sản lượng xăng Mỹ trong tuần kết thúc 11/12 giảm 22.000 thùng/ngày (kỳ trước: giảm 286.000 thùng/ngày)",
   "22:34 Năng lượng 7434: Theo EIA, sản lượng nhiên liệu chưng cất của Mỹ trong tuần kết thúc 11/12 tăng 24.000 thùng/ngày (kỳ trước: giảm 59.000 thùng/ngày)",
@@ -2780,6 +2780,8 @@
   "20:31 Vĩ mô 7693: Chỉ số chỉ số giao hàng ngành sản xuất vùng Philadelphia (Fed) tháng 12 ở Mỹ 26,7 | Dự báo: -; Kỳ trước: 25,7",
   "20:31 Vĩ mô 7694: Chỉ số giá nhận được ngành sản xuất vùng Philadelphia (Fed) tháng 12 ở Mỹ giảm xuống 23,2 từ mức 47 trước đó",
   "20:34 Vĩ mô 7695: Euro nhích lên sau khi ECB tăng lãi suất 25 điểm cơ bản",
-  "20:35 Nông sản 7696: Theo Điện Kremlin, ngừng bắn tạm thời Nga–Ukraine sẽ mở rộng ra Biển Đen nếu Kyiv không tấn công"
+  "20:35 Nông sản 7696: Theo Điện Kremlin, ngừng bắn tạm thời Nga–Ukraine sẽ mở rộng ra Biển Đen nếu Kyiv không tấn công",
+  "20:41 Vĩ mô 7697: Goolsbee (Fed): Thị trường lao động có vẻ khá ổn định",
+  "20:45 Vĩ mô 7698: Goolsbee (Fed): Cần tiếp tục cảnh giác với áp lực giá liên quan đến AI có thể gây quá nhiệt"
  ]
 }
