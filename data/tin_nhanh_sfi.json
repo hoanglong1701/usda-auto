@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14821,
+  "SFI Thông tin FA": 14826,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2029
+  "SFI Thông tin Nông sản": 2031
  },
  "hash": [
   "42fcba482763",
@@ -2500,14 +2500,14 @@
   "377eb74d9215",
   "37e329f2a6d3",
   "3e11239d592c",
-  "bc2077a2490d"
+  "bc2077a2490d",
+  "4dcfdd1e4207",
+  "0c4cca70013f",
+  "709daf2782b3",
+  "e53f209bc703"
  ],
- "luot": "2026-12-17 18:00",
+ "luot": "2026-12-17 18:19",
  "bai": [
-  "16:21 Năng lượng 7334: Mỹ đàm phán với các nước vùng Vịnh về việc mở khóa các tàu chở dầu đang bị trừng phạt",
-  "16:22 Năng lượng 7335: Mỹ đang đàm phán với các nhà sản xuất dầu vùng Vịnh về việc dỡ bỏ lệnh trừng phạt đối với các tàu chở dầu",
-  "16:30 Vĩ mô 7336: Chỉ số PMI tháng 12 ở Anh: PMI dịch vụ, sơ bộ: 50,5 | dự báo 52,9 | trước 53,3",
-  "16:52 Năng lượng 7343: Naftogaz cho biết Nga đã tấn công một cơ sở sản xuất khí đốt tại tỉnh Sumy, Ukraine",
   "17:00 Vĩ mô 7344: Tổng thư ký CPCA Cui Dongshu cho biết nhu cầu thay thế xe hiện là động lực hỗ trợ chính cho thị trường ô tô Trung Quốc",
   "17:01 Vĩ mô 7345: Đồng yên đang trong vùng có thể kích hoạt can thiệp trước cuộc họp BOJ và kỳ nghỉ Giáng sinh",
   "17:08 Vĩ mô 7346: Lạm phát Anh thấp hơn dự báo, nhà đầu tư giảm kỳ vọng tăng lãi suất của BoE",
@@ -2703,6 +2703,10 @@
   "17:23 Năng lượng 7616: Theo chương trình xuất khẩu dầu thô sơ bộ, Angola dự kiến xuất khẩu 989.000 thùng/ngày trong tháng 2",
   "17:27 Năng lượng 7617: Kazakhstan mất khoảng 5 triệu tấn sản lượng dầu trong năm 2026 do tấn công UAV",
   "17:34 Nguyên liệu công nghiệp 7618: Một quan chức Ấn Độ dự kiến nhập khẩu đường miễn thuế của nước này trong niên vụ 2026/27 sẽ vượt 2-3 triệu tấn",
-  "17:46 Năng lượng 7619: Ukraine cho biết đã tấn công nhà máy lọc dầu Ryazan của Nga"
+  "17:46 Năng lượng 7619: Ukraine cho biết đã tấn công nhà máy lọc dầu Ryazan của Nga",
+  "18:03 Năng lượng 7620: Bộ trưởng Năng lượng Kazakhstan cho biết hai mỏ dầu lớn sẽ cần bảo trì trong năm 2027",
+  "18:05 Nông sản 7621: Mưa lớn ở Trung Tây giúp đồng cỏ phục hồi nhưng gây khó khăn cho chăn nuôi bò",
+  "18:05 Nông sản 7622: RI đang nhắm tới 1 triệu hecta đất nông nghiệp để tự cung tự cấp đậu tương",
+  "18:08 Năng lượng 7623: Tàu chở dầu bị vật thể không xác định đâm trúng ở eo biển Hormuz"
  ]
 }
