@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14729,
+  "SFI Thông tin FA": 14731,
   "SFI - Báo cáo hàng hóa": 450,
   "SFI Thông tin Nông sản": 2012
  },
@@ -2431,12 +2431,12 @@
   "9b0a933f3e40",
   "1f5cbb431a37",
   "43ffed5bb38c",
-  "8faf6d2e2bbd"
+  "8faf6d2e2bbd",
+  "f4901f49820b",
+  "22d77e40d59e"
  ],
- "luot": "2026-12-17 08:25",
+ "luot": "2026-12-17 08:30",
  "bai": [
-  "09:37 Nông sản 7152: Khối lượng giao dịch Harvest CSI 500 ETF (159922) gần gấp sáu lần so với cùng thời điểm phiên trước",
-  "09:38 Vĩ mô 7153: Thương mại Thượng Hải 11 tháng vượt tổng năm ngoái",
   "09:40 Vĩ mô 7154: Đàm phán lao động tại Volkswagen đổ vỡ lần nữa, làm tăng nguy cơ đình công từ tháng 1",
   "09:54 Năng lượng 7155: Hợp đồng tương lai than cốc tháng gần nhất tại Trung Quốc tăng 2% lên 2.233 nhân dân tệ/tấn",
   "10:01 Năng lượng 7156: Hợp đồng than cốc giao dịch nhiều nhất tại Trung Quốc tăng 4% trong phiên, lên 1.395,50 nhân dân tệ/tấn",
@@ -2634,6 +2634,8 @@
   "08:00 Kim loại 7482: Vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,69% xuống 790,01 nhân dân tệ/gram trong phiên giao dịch đầu ngày thứ Tư, 17/12",
   "08:00 Vĩ mô 7483: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm tăng 5,0 điểm cơ bản lên 2,610%",
   "08:15 Năng lượng 7484: Các hợp đồng dầu tương lai được giao dịch sôi động nhất tại Trung Quốc tăng mạnh",
-  "08:21 Vĩ mô 7485: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 262,5 tỷ nhân dân tệ, với tổng giá trị chào mua và trao thầu là 262,5 tỷ nhân dân tệ"
+  "08:21 Vĩ mô 7485: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 262,5 tỷ nhân dân tệ, với tổng giá trị chào mua và trao thầu là 262,5 tỷ nhân dân tệ",
+  "08:29 Năng lượng 7486: Giá dầu tăng ở châu Á nhờ rủi ro nguồn cung Trung Đông",
+  "08:29 Kim loại 7487: Giá thiếc giao ngay tại London tăng hơn 2% trong phiên lên 41.165 USD/tấn. Hợp đồng thiếc giao dịch sôi động nhất tại Thượng Hải tăng 2% lên 322.780 nhân dân…"
  ]
 }
