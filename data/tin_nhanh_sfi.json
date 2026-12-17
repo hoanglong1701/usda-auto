@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14792,
+  "SFI Thông tin FA": 14793,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2023
+  "SFI Thông tin Nông sản": 2024
  },
  "hash": [
   "42fcba482763",
@@ -2476,14 +2476,14 @@
   "800de4a0cda0",
   "0d059247396a",
   "1be5c3582514",
-  "5d45fd82d842"
+  "5d45fd82d842",
+  "0388a929123f",
+  "a5f64f1ec4c2",
+  "05b318830c2d",
+  "578356a9c3ba"
  ],
- "luot": "2026-12-17 15:35",
+ "luot": "2026-12-17 15:40",
  "bai": [
-  "14:59 Nông sản 7309: Giá lúa mì tại thị trường xuất khẩu EU giảm, ngày 16/12/2026",
-  "15:01 Năng lượng 7310: Theo ENI, công ty đã ký thỏa thuận cung cấp khí tự nhiên 10 năm cho Pháp với Equinor",
-  "15:11 Vĩ mô 7311: Lợi suất trái phiếu chính phủ Anh kỳ hạn 10 năm giảm xuống 4,956%, mức thấp nhất trong bốn tháng",
-  "15:15 Vĩ mô 7312: Chỉ số PMI sản xuất sơ bộ tháng 12 ở Pháp 48,7 | Dự báo: 48; Kỳ trước: 47,6",
   "15:15 Vĩ mô 7313: Chỉ số PMI tổng hợp sơ bộ tháng 12 của Pháp giảm xuống 46,0, thấp hơn mức dự báo 47,7 và kết quả kỳ trước là 47.1",
   "15:15 Vĩ mô 7314: Chỉ số PMI dịch vụ sơ bộ tại Pháp tháng 12 giảm xuống 45,9, thấp hơn dự báo 48 và kỳ trước 47.7",
   "15:17 Vĩ mô 7315: PMI Pháp cho thấy hoạt động kinh doanh đình trệ trước bầu cử tổng thống 2027",
@@ -2679,6 +2679,10 @@
   "14:53 Vĩ mô 7589: Lợi suất trái phiếu châu Âu tăng trước quyết định lãi suất của ECB",
   "15:06 Nông sản 7590: Giá lúa mì giảm do Argentina đẩy mạnh xuất khẩu sang châu Á, 17/12/2026 argentina xuất khẩu khối lượng kỷ lục",
   "15:12 Nông sản 7591: Giá ngô và lúa mì giảm xuống mức thấp mới, trong khi đậu tương đảo chiều giảm",
-  "15:30 Nguyên liệu công nghiệp 7592: Giá dầu cọ tăng tại Malaysia, ngày 17/12/2026"
+  "15:30 Nguyên liệu công nghiệp 7592: Giá dầu cọ tăng tại Malaysia, ngày 17/12/2026",
+  "15:36 Năng lượng 7593: Iraq đã cách chức Chủ tịch Tổ chức Tiếp thị Dầu mỏ Nhà nước (SOMO) Ali al-Shatari, Cơ quan Thông tấn Iraq đưa tin",
+  "15:36 Nông sản 7594: Giá lúa mì ở Biển Đen và EU giảm, ngày 17/12/2026 0,16 EUR/kg CPT",
+  "15:36 Nông sản 7595: Giá gạo ở Việt Nam và Ấn Độ giảm nhẹ, ngày 17/12/2026",
+  "15:36 Nông sản 7596: Giá lúa mạch ổn định ở Ukraine và EU, ngày 17/12/2026 0,13 EUR/kg FCA"
  ]
 }
