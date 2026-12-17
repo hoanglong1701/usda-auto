@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14934,
+  "SFI Thông tin FA": 14938,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2037
+  "SFI Thông tin Nông sản": 2038
  },
  "hash": [
   "42fcba482763",
@@ -2614,11 +2614,11 @@
   "88ba71759b0f",
   "38c3612eb8f2",
   "6a7b5832f0fa",
-  "6f1f534a1419"
+  "6f1f534a1419",
+  "cbf0d56e73f8"
  ],
- "luot": "2026-12-17 21:55",
+ "luot": "2026-12-17 22:00",
  "bai": [
-  "04:28 Vĩ mô 7469: BOJ được kỳ vọng tăng lãi suất nhiều lần nhất trong 37 năm",
   "04:46 Vĩ mô 7470: Chỉ số đô la Mỹ tăng 0,85% lên 106,617 khi đóng cửa phiên New York",
   "04:48 Vĩ mô 7471: Lãnh đạo EU bổ nhiệm COS làm chủ tịch ECB kế nhiệm, thay thế Lagarde từ tháng 2",
   "05:08 Năng lượng 7472: Theo nguồn tin Bộ Năng lượng được hãng tin nhà nước Saudi dẫn lại, dịch vụ đã được khôi phục cho phần lớn thuê bao; đang nỗ lực khôi phục dần nguồn điện cho số…",
@@ -2817,6 +2817,7 @@
   "21:50 Năng lượng 7730: Dự báo của ECB giả định giá dầu năm 2029 ở mức 71,2 USD/thùng",
   "21:50 Vĩ mô 7731: Theo kịch bản nhẹ hơn của ECB, lạm phát năm 2027 được dự báo ở mức 2,5%",
   "21:51 Vĩ mô 7732: Dự báo của ECB cho thấy lạm phát có thể đạt đỉnh 3,9% trong quý I năm 2027",
-  "21:52 Vĩ mô 7733: Dự báo của ECB cho thấy lạm phát sẽ quay về mức 2% trong quý II năm 2029"
+  "21:52 Vĩ mô 7733: Dự báo của ECB cho thấy lạm phát sẽ quay về mức 2% trong quý II năm 2029",
+  "21:58 Nông sản 7734: Xuất khẩu khô đậu tương của Mỹ đạt mức kỷ lục 18,1 triệu tấn"
  ]
 }
