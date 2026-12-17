@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14848,
+  "SFI Thông tin FA": 14850,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2032
  },
@@ -2529,12 +2529,12 @@
   "34a00ca00b7e",
   "21283fbfd251",
   "610c0e335bd6",
-  "27e300fd9866"
+  "27e300fd9866",
+  "24b1200604ee",
+  "b114776131aa"
  ],
- "luot": "2026-12-17 19:20",
+ "luot": "2026-12-17 19:25",
  "bai": [
-  "20:10 Kim loại 7379: Giá vàng kỳ hạn New York giảm 2% trong phiên, xuống 3.663,30 USD/ounce",
-  "20:13 Năng lượng 7380: Các hợp đồng dầu thô và sản phẩm dầu tương lai có tính giao dịch sôi động nhất tại Trung Quốc tăng trong ngắn hạn",
   "20:15 Vĩ mô 7381: Lula (Tổng thống Brazil): Brazil đang cân nhắc hạn chế xuất khẩu đất hiếm sang các công ty công nghệ Mỹ để đáp trả thuế quan của Tổng thống Trump",
   "20:23 Năng lượng 7382: Bản điều khoản sơ bộ (term sheet) giữa Iraq và ExxonMobil nhằm nâng sản lượng tại mỏ dầu Majnoon lên 970.000 thùng/ngày và tại West Qurna lên 800.000 thùng/ngày",
   "20:32 Kim loại 7383: Giá vàng giao ngay giảm 15 USD, xuống dưới 3.630 USD/ounce và giảm 2,02% trong phiên",
@@ -2732,6 +2732,8 @@
   "19:08 Vĩ mô 7645: Ngân hàng Trung ương Anh cho biết có sự bất định đáng kể trong đánh giá về mức độ dư thừa năng lực kinh tế và sẽ đánh giá lại vào tháng 2 năm sau",
   "19:10 Nông sản 7646: Nhập khẩu lúa mì của Brazil có thể đạt mức kỷ lục giữa lúc sản lượng giảm mạnh",
   "19:18 Năng lượng 7647: Kazakhstan cam kết tiếp tục thực hiện thỏa thuận OPEC+, một bộ trưởng nước này cho biết",
-  "19:18 Năng lượng 7648: Theo IFX, Kazakhstan cho biết không tìm cách điều chỉnh năng lực sản xuất trong khuôn khổ OPEC+"
+  "19:18 Năng lượng 7648: Theo IFX, Kazakhstan cho biết không tìm cách điều chỉnh năng lực sản xuất trong khuôn khổ OPEC+",
+  "19:21 Kim loại 7649: Citigroup dự kiến giá đồng sẽ tăng trong năm tới, đạt 13.000 USD/tấn trong kịch bản cơ sở",
+  "19:23 Kim loại 7650: Citigroup cho rằng điện khí hóa vẫn là động lực dài hạn tích cực đối với đồng và là động lực cầu mang tính cấu trúc; xu hướng vẫn còn nguyên"
  ]
 }
