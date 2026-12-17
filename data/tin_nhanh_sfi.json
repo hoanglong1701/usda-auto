@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14726,
+  "SFI Thông tin FA": 14728,
   "SFI - Báo cáo hàng hóa": 450,
   "SFI Thông tin Nông sản": 2012
  },
@@ -2429,11 +2429,11 @@
   "4ad75e38c570",
   "e3b13902c960",
   "9b0a933f3e40",
-  "1f5cbb431a37"
+  "1f5cbb431a37",
+  "43ffed5bb38c"
  ],
- "luot": "2026-12-17 08:10",
+ "luot": "2026-12-17 08:18",
  "bai": [
-  "09:20 Kim loại 7147: Vàng giảm do kỳ vọng Fed tăng lãi suất",
   "09:25 Nguyên liệu công nghiệp 7148: Indonesia sửa đổi thỏa thuận thương mại với Mỹ để tránh các mức thuế bổ sung liên quan đến cuộc điều tra Mục 301",
   "09:37 Nông sản 7152: Khối lượng giao dịch Harvest CSI 500 ETF (159922) gần gấp sáu lần so với cùng thời điểm phiên trước",
   "09:38 Vĩ mô 7153: Thương mại Thượng Hải 11 tháng vượt tổng năm ngoái",
@@ -2632,6 +2632,7 @@
   "07:21 Năng lượng 7480: Saudi Arabia cho biết mối đe dọa ở Tỉnh Miền Đông đã qua đi",
   "08:00 Nguyên liệu công nghiệp 7481: Tại thời điểm mở cửa, hầu hết các hợp đồng tương lai hàng hóa Trung Quốc được giao dịch nhiều nhất đều tăng",
   "08:00 Kim loại 7482: Vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,69% xuống 790,01 nhân dân tệ/gram trong phiên giao dịch đầu ngày thứ Tư, 17/12",
-  "08:00 Vĩ mô 7483: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm tăng 5,0 điểm cơ bản lên 2,610%"
+  "08:00 Vĩ mô 7483: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm tăng 5,0 điểm cơ bản lên 2,610%",
+  "08:15 Năng lượng 7484: Các hợp đồng dầu tương lai được giao dịch sôi động nhất tại Trung Quốc tăng mạnh"
  ]
 }
