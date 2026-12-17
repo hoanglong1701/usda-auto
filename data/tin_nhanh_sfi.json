@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14752,
+  "SFI Thông tin FA": 14753,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2015
  },
@@ -2447,11 +2447,11 @@
   "8631d55e163a",
   "e65dedf2ea80",
   "c68aba760f92",
-  "eb66001b94cd"
+  "eb66001b94cd",
+  "10261e21c54d"
  ],
- "luot": "2026-12-17 12:05",
+ "luot": "2026-12-17 12:10",
  "bai": [
-  "12:38 Vĩ mô 7227: Hợp đồng polysilicon giao dịch nhiều nhất thu hẹp mức tăng xuống 3,52%, còn 35.250 nhân dân tệ/tấn, sau khi tăng hơn 7% trước đó trong phiên",
   "12:47 Vĩ mô 7229: Ngân hàng Trung ương Uzbekistan giữ nguyên lãi suất chính sách ở mức 14%",
   "12:50 Vĩ mô 7230: LGT hạ dự báo USD/JPY, kỳ vọng yên được hỗ trợ dài hạn mạnh hơn",
   "12:59 Nông sản 7231: Giá gạo giảm nhẹ tại Việt Nam và Ấn Độ, ngày 16/12/2026 0,33 EUR/kg FOB",
@@ -2650,6 +2650,7 @@
   "10:31 Vĩ mô 7515: Theo các hợp đồng tương lai hàng hóa Trung Quốc, tại thời điểm đóng cửa buổi sáng, hầu hết các hợp đồng chính đều tăng giá",
   "10:32 Vĩ mô 7516: Theo nhiều báo cáo, Nhật Bản dự kiến phát hành khoảng 40 nghìn tỷ yen trái phiếu mới trong năm tài chính 2027",
   "10:49 Vĩ mô 7520: Nhu cầu đấu thầu trái phiếu 20 năm Nhật Bản thấp hơn mức trung bình 12 tháng",
-  "11:00 Vĩ mô 7533: Phiên đấu thầu trái phiếu chính phủ kỳ hạn 20 năm của Nhật Bản yếu, đẩy lợi suất trái phiếu 10 năm tăng 9 điểm cơ bản lên 2,650%"
+  "11:00 Vĩ mô 7533: Phiên đấu thầu trái phiếu chính phủ kỳ hạn 20 năm của Nhật Bản yếu, đẩy lợi suất trái phiếu 10 năm tăng 9 điểm cơ bản lên 2,650%",
+  "12:05 Nông sản 7562: Bộ Quốc phòng Nga cho biết một tàu chở hàng quân sự bị trúng đòn ở Biển Đen"
  ]
 }
