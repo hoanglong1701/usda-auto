@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14964,
+  "SFI Thông tin FA": 14967,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2041
+  "SFI Thông tin Nông sản": 2042
  },
  "hash": [
   "42fcba482763",
@@ -2632,12 +2632,12 @@
   "37f294a48343",
   "80da3e576849",
   "89984bf8e8d5",
-  "9c3e394b829d"
+  "9c3e394b829d",
+  "0f616aaf95e8",
+  "d23db0ee7dd1"
  ],
- "luot": "2026-12-17 23:15",
+ "luot": "2026-12-17 23:20",
  "bai": [
-  "08:29 Kim loại 7487: Giá thiếc giao ngay tại London tăng hơn 2% trong phiên lên 41.165 USD/tấn. Hợp đồng thiếc giao dịch sôi động nhất tại Thượng Hải tăng 2% lên 322.780 nhân dân…",
-  "08:33 Năng lượng 7488: Giá dầu tăng khi các vụ tấn công tàu chở dầu tại Trung Đông làm sống lại lo ngại về nguồn cung",
   "08:48 Kim loại 7490: Theo ANZ, cổ phiếu công nghệ phục hồi, kỳ vọng thắt chặt nguồn cung hỗ trợ đồng",
   "09:01 Năng lượng 7491: Theo The Wall Street Journal, Iran đã mở rộng các cuộc tấn công nhắm vào tàu thuyền chở đủ loại hàng hóa, từ khí tự nhiên đến dê",
   "09:09 Năng lượng 7492: Iran mở rộng tấn công tàu thuyền ra ngoài eo biển Hormuz, nhắm vào vịnh Ba Tư",
@@ -2835,6 +2835,8 @@
   "22:44 Vĩ mô 7748: Lutnick (Bộ trưởng Thương mại Mỹ): Cho rằng Bộ trưởng Tài chính Bessent và Đại diện Thương mại Greer có liên quan đến danh sách thực thể và vấn đề Trung Quốc",
   "22:55 Vĩ mô 7749: Lutnick (Bộ trưởng Thương mại Mỹ): Sắp có quy định về việc nước ngoài lạm dụng các trung tâm dữ liệu đặt tại Mỹ",
   "23:00 Vĩ mô 7750: Chỉ số sản xuất Fed Kansas City tháng 12 ở Mỹ 20 | Kỳ trước: 23",
-  "23:12 Năng lượng 7751: Wright (Bộ trưởng Năng lượng Mỹ): Mọi thỏa thuận cung cấp dầu thô cho Trung Quốc sẽ là giao dịch thương mại giữa các doanh nghiệp, chứ không phải giữa các…"
+  "23:12 Năng lượng 7751: Wright (Bộ trưởng Năng lượng Mỹ): Mọi thỏa thuận cung cấp dầu thô cho Trung Quốc sẽ là giao dịch thương mại giữa các doanh nghiệp, chứ không phải giữa các…",
+  "23:16 Nông sản 7752: Thị trường lúa mì có thể đang tìm đáy khi đồng USD mạnh và sự bất định về E15 gây áp lực lên nhóm ngũ cốc",
+  "23:18 Vĩ mô 7753: Danmarks Nationalbank tăng lãi suất 25 điểm cơ bản lên 2,35%, theo ECB"
  ]
 }
