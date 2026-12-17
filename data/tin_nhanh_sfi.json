@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14742,
+  "SFI Thông tin FA": 14744,
   "SFI - Báo cáo hàng hóa": 450,
-  "SFI Thông tin Nông sản": 2014
+  "SFI Thông tin Nông sản": 2015
  },
  "hash": [
   "42fcba482763",
@@ -2443,12 +2443,12 @@
   "6bdcc1d5ff9e",
   "229e44221a7f",
   "750b1bc56e86",
-  "ecb60134f010"
+  "ecb60134f010",
+  "8631d55e163a",
+  "e65dedf2ea80"
  ],
- "luot": "2026-12-17 10:30",
+ "luot": "2026-12-17 10:35",
  "bai": [
-  "11:30 Năng lượng 7220: Giá dầu nhập khẩu của Nhật Bản bằng yen đạt mức kỷ lục, tăng 82,1% so với cùng kỳ",
-  "11:38 Nông sản 7221: Nhiều nhà chăn nuôi lợn hàng đầu Trung Quốc có chỉ số PSY trên 30",
   "12:13 Năng lượng 7223: Số người thiệt mạng trong vụ nổ mỏ than ở Ấn Độ tăng lên 18 người, là thảm họa tồi tệ nhất trong hai thập kỷ qua",
   "12:14 Năng lượng 7224: Theo Goldman, gián đoạn qua eo biển Hormuz thúc đẩy đầu tư năng lượng toàn cầu",
   "12:38 Vĩ mô 7227: Hợp đồng polysilicon giao dịch nhiều nhất thu hẹp mức tăng xuống 3,52%, còn 35.250 nhân dân tệ/tấn, sau khi tăng hơn 7% trước đó trong phiên",
@@ -2646,6 +2646,8 @@
   "09:32 Nguyên liệu công nghiệp 7495: Giá dầu cọ lên đỉnh 1 tháng nhờ kỳ vọng nhu cầu",
   "09:51 Vĩ mô 7500: Pulte (FHFA): Fed nên cắt giảm lãi suất",
   "10:11 Vĩ mô 7503: Hợp đồng ethylene glycol giao dịch sôi động nhất tại Trung Quốc chạm mức tăng giới hạn trong ngày, tăng 5,98% lên 5.191 nhân dân tệ/tấn",
-  "10:16 Kim loại 7504: Giá palladium giao ngay tăng 1,30% trong ngày, vượt mốc 900 USD/ounce"
+  "10:16 Kim loại 7504: Giá palladium giao ngay tăng 1,30% trong ngày, vượt mốc 900 USD/ounce",
+  "10:31 Vĩ mô 7515: Theo các hợp đồng tương lai hàng hóa Trung Quốc, tại thời điểm đóng cửa buổi sáng, hầu hết các hợp đồng chính đều tăng giá",
+  "10:32 Vĩ mô 7516: Theo nhiều báo cáo, Nhật Bản dự kiến phát hành khoảng 40 nghìn tỷ yen trái phiếu mới trong năm tài chính 2027"
  ]
 }
