@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14885,
+  "SFI Thông tin FA": 14887,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2034
+  "SFI Thông tin Nông sản": 2036
  },
  "hash": [
   "42fcba482763",
@@ -2576,11 +2576,11 @@
   "bf91bd751356",
   "a3225a98f824",
   "6c20673b0470",
-  "231a1610011a"
+  "231a1610011a",
+  "130630acfd85"
  ],
- "luot": "2026-12-17 20:35",
+ "luot": "2026-12-17 20:40",
  "bai": [
-  "22:31 Năng lượng 7429: Tỷ lệ vận hành nhà máy lọc dầu Mỹ trong tuần kết thúc ngày 11/12 đạt 96,9%, thấp hơn mức dự báo 97,6% và mức 97,7% của kỳ trước",
   "22:31 Năng lượng 7430: Theo EIA, nhu cầu dầu thô ngầm định của Mỹ trong tuần kết thúc 11/12 đạt 19,998 triệu thùng/ngày, giảm so với 20,322 triệu thùng/ngày của tuần trước",
   "22:31 Năng lượng 7431: Theo EIA, nhu cầu xăng ngầm định của Mỹ trong tuần kết thúc 11/12 đạt 9,3849 triệu thùng/ngày, giảm so với 9,6204 triệu thùng/ngày của tuần trước",
   "22:31 Năng lượng 7432: Theo EIA, nhu cầu nhiên liệu chưng cất ngầm định của Mỹ trong tuần kết thúc 11/12 đạt 5,56 triệu thùng/ngày, tăng so với 4,743 triệu thùng/ngày của tuần trước",
@@ -2779,6 +2779,7 @@
   "20:30 Vĩ mô 7692: Chỉ số sản xuất vùng Philadelphia (Fed) của Mỹ tháng 12 giảm xuống 2,3 | Dự báo 12; Kỳ trước: 6,3",
   "20:31 Vĩ mô 7693: Chỉ số chỉ số giao hàng ngành sản xuất vùng Philadelphia (Fed) tháng 12 ở Mỹ 26,7 | Dự báo: -; Kỳ trước: 25,7",
   "20:31 Vĩ mô 7694: Chỉ số giá nhận được ngành sản xuất vùng Philadelphia (Fed) tháng 12 ở Mỹ giảm xuống 23,2 từ mức 47 trước đó",
-  "20:34 Vĩ mô 7695: Euro nhích lên sau khi ECB tăng lãi suất 25 điểm cơ bản"
+  "20:34 Vĩ mô 7695: Euro nhích lên sau khi ECB tăng lãi suất 25 điểm cơ bản",
+  "20:35 Nông sản 7696: Theo Điện Kremlin, ngừng bắn tạm thời Nga–Ukraine sẽ mở rộng ra Biển Đen nếu Kyiv không tấn công"
  ]
 }
