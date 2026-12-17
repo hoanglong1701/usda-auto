@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14853,
+  "SFI Thông tin FA": 14854,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2032
+  "SFI Thông tin Nông sản": 2033
  },
  "hash": [
   "42fcba482763",
@@ -2532,11 +2532,11 @@
   "27e300fd9866",
   "24b1200604ee",
   "b114776131aa",
-  "258af8e8b1ed"
+  "258af8e8b1ed",
+  "db478a94ed88"
  ],
- "luot": "2026-12-17 19:45",
+ "luot": "2026-12-17 19:50",
  "bai": [
-  "20:23 Năng lượng 7382: Bản điều khoản sơ bộ (term sheet) giữa Iraq và ExxonMobil nhằm nâng sản lượng tại mỏ dầu Majnoon lên 970.000 thùng/ngày và tại West Qurna lên 800.000 thùng/ngày",
   "20:32 Kim loại 7383: Giá vàng giao ngay giảm 15 USD, xuống dưới 3.630 USD/ounce và giảm 2,02% trong phiên",
   "20:33 Vĩ mô 7384: Lợi suất trái phiếu Kho bạc Mỹ hầu như không đổi sau dữ liệu doanh số bán lẻ",
   "20:40 Nông sản 7386: Theo USDA, dự báo giá lúa mì tháng 12 giảm 0,10 USD khi nguồn cung thế giới bắt đầu gia tăng",
@@ -2735,6 +2735,7 @@
   "19:18 Năng lượng 7648: Theo IFX, Kazakhstan cho biết không tìm cách điều chỉnh năng lực sản xuất trong khuôn khổ OPEC+",
   "19:21 Kim loại 7649: Citigroup dự kiến giá đồng sẽ tăng trong năm tới, đạt 13.000 USD/tấn trong kịch bản cơ sở",
   "19:23 Kim loại 7650: Citigroup cho rằng điện khí hóa vẫn là động lực dài hạn tích cực đối với đồng và là động lực cầu mang tính cấu trúc; xu hướng vẫn còn nguyên",
-  "19:34 Vĩ mô 7651: Hammack (Fed): Fed sẽ cần tăng lãi suất thêm \"vài lần nữa trong năm 2027\""
+  "19:34 Vĩ mô 7651: Hammack (Fed): Fed sẽ cần tăng lãi suất thêm \"vài lần nữa trong năm 2027\"",
+  "19:47 Nguyên liệu công nghiệp 7652: Giá đường sẽ dịu bớt trong những ngày tới do nhập khẩu và sản lượng cao hơn làm tăng nguồn cung, Thư ký Bộ Thực phẩm cho biết"
  ]
 }
