@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14968,
+  "SFI Thông tin FA": 14970,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2042
  },
@@ -2634,11 +2634,11 @@
   "89984bf8e8d5",
   "9c3e394b829d",
   "0f616aaf95e8",
-  "d23db0ee7dd1"
+  "d23db0ee7dd1",
+  "fb714dc8b9c6"
  ],
- "luot": "2026-12-17 23:35",
+ "luot": "2026-12-17 23:40",
  "bai": [
-  "08:48 Kim loại 7490: Theo ANZ, cổ phiếu công nghệ phục hồi, kỳ vọng thắt chặt nguồn cung hỗ trợ đồng",
   "09:01 Năng lượng 7491: Theo The Wall Street Journal, Iran đã mở rộng các cuộc tấn công nhắm vào tàu thuyền chở đủ loại hàng hóa, từ khí tự nhiên đến dê",
   "09:09 Năng lượng 7492: Iran mở rộng tấn công tàu thuyền ra ngoài eo biển Hormuz, nhắm vào vịnh Ba Tư",
   "09:19 Kim loại 7493: Thái Lan phê duyệt thuế xuất khẩu 50% đối với một số phế liệu kim loại",
@@ -2837,6 +2837,7 @@
   "23:00 Vĩ mô 7750: Chỉ số sản xuất Fed Kansas City tháng 12 ở Mỹ 20 | Kỳ trước: 23",
   "23:12 Năng lượng 7751: Wright (Bộ trưởng Năng lượng Mỹ): Mọi thỏa thuận cung cấp dầu thô cho Trung Quốc sẽ là giao dịch thương mại giữa các doanh nghiệp, chứ không phải giữa các…",
   "23:16 Nông sản 7752: Thị trường lúa mì có thể đang tìm đáy khi đồng USD mạnh và sự bất định về E15 gây áp lực lên nhóm ngũ cốc",
-  "23:18 Vĩ mô 7753: Danmarks Nationalbank tăng lãi suất 25 điểm cơ bản lên 2,35%, theo ECB"
+  "23:18 Vĩ mô 7753: Danmarks Nationalbank tăng lãi suất 25 điểm cơ bản lên 2,35%, theo ECB",
+  "23:38 Năng lượng 7754: Giá dầu WTI tăng 4% lên 81,81 USD/thùng, dầu Brent tăng 3,44% lên 89,43 USD/thùng"
  ]
 }
