@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14814,
+  "SFI Thông tin FA": 14815,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2028
  },
@@ -2496,11 +2496,11 @@
   "b483105dae50",
   "b8b00174e9b4",
   "dc227f70808b",
-  "b8b7b1d6292d"
+  "b8b7b1d6292d",
+  "377eb74d9215"
  ],
- "luot": "2026-12-17 17:22",
+ "luot": "2026-12-17 17:25",
  "bai": [
-  "16:01 Kim loại 7329: Theo LME, tồn kho nhôm tăng 3.125 tấn, đồng tăng 3.450 tấn và thiếc tăng 160 tấn; kẽm giảm 1.050 tấn, chì giảm 1.500 tấn và niken giảm 618 tấn",
   "16:16 Vĩ mô 7331: Thổ Nhĩ Kỳ tìm cách được đưa vào quy định \"Made in Europe\" để bảo vệ xuất khẩu ô tô",
   "16:17 Vĩ mô 7332: Đồng USD lên đỉnh 21 tháng khi kỳ vọng Fed tăng lãi suất liên tiếp gia tăng",
   "16:20 Năng lượng 7333: Giá khí TTF châu Âu giảm xuống dưới 70 EUR/MWh",
@@ -2699,6 +2699,7 @@
   "17:12 Vĩ mô 7612: UBS dự báo BoE tăng lãi suất 25 điểm cơ bản với tỷ lệ bỏ phiếu sát nhau",
   "17:15 Năng lượng 7613: Theo Iran, 2 tàu chở dầu tham gia chuyển tải dầu đã va phải thủy lôi tại eo biển Hormuz",
   "17:20 Năng lượng 7614: Theo Bộ Năng lượng Kazakhstan, nước này sản xuất 86,2 triệu tấn dầu trong 11 tháng đầu năm (tháng 1–11), dự báo đạt 95 triệu tấn trong năm 2026",
-  "17:21 Nguyên liệu công nghiệp 7615: Bộ trưởng Bộ Thực phẩm Ấn Độ cho biết kỳ vọng sản lượng đường niên vụ 2026-27 đạt 27 triệu tấn, thấp hơn mức tiêu thụ 29 triệu tấn"
+  "17:21 Nguyên liệu công nghiệp 7615: Bộ trưởng Bộ Thực phẩm Ấn Độ cho biết kỳ vọng sản lượng đường niên vụ 2026-27 đạt 27 triệu tấn, thấp hơn mức tiêu thụ 29 triệu tấn",
+  "17:23 Năng lượng 7616: Theo chương trình xuất khẩu dầu thô sơ bộ, Angola dự kiến xuất khẩu 989.000 thùng/ngày trong tháng 2"
  ]
 }
