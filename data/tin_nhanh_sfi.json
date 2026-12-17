@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14811,
+  "SFI Thông tin FA": 14814,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2027
+  "SFI Thông tin Nông sản": 2028
  },
  "hash": [
   "42fcba482763",
@@ -2494,12 +2494,12 @@
   "22dc8114bac0",
   "f3501d818059",
   "b483105dae50",
-  "b8b00174e9b4"
+  "b8b00174e9b4",
+  "dc227f70808b",
+  "b8b7b1d6292d"
  ],
- "luot": "2026-12-17 17:20",
+ "luot": "2026-12-17 17:22",
  "bai": [
-  "15:48 Vĩ mô 7327: Doanh số bán lẻ xe điện (NEV) đạt 438.000 chiếc trong 1–13/12",
-  "16:00 Vĩ mô 7328: Chỉ số PMI tháng 12 ở Eurozone: Dịch vụ PMI Flash (sơ bộ): 50,9 | dự báo 51,5 | trước 51,4",
   "16:01 Kim loại 7329: Theo LME, tồn kho nhôm tăng 3.125 tấn, đồng tăng 3.450 tấn và thiếc tăng 160 tấn; kẽm giảm 1.050 tấn, chì giảm 1.500 tấn và niken giảm 618 tấn",
   "16:16 Vĩ mô 7331: Thổ Nhĩ Kỳ tìm cách được đưa vào quy định \"Made in Europe\" để bảo vệ xuất khẩu ô tô",
   "16:17 Vĩ mô 7332: Đồng USD lên đỉnh 21 tháng khi kỳ vọng Fed tăng lãi suất liên tiếp gia tăng",
@@ -2697,6 +2697,8 @@
   "17:00 Vĩ mô 7610: Lạm phát CPI tháng 11 ở Eurozone: CPI, (MoM) (bản cuối): -0,6% | dự báo -0,6% | trước -0,6%",
   "17:03 Năng lượng 7611: Hiệp hội Khí đốt Nhật Bản nhận định thị trường LNG toàn cầu có thể thắt chặt trong mùa đông này",
   "17:12 Vĩ mô 7612: UBS dự báo BoE tăng lãi suất 25 điểm cơ bản với tỷ lệ bỏ phiếu sát nhau",
-  "17:15 Năng lượng 7613: Theo Iran, 2 tàu chở dầu tham gia chuyển tải dầu đã va phải thủy lôi tại eo biển Hormuz"
+  "17:15 Năng lượng 7613: Theo Iran, 2 tàu chở dầu tham gia chuyển tải dầu đã va phải thủy lôi tại eo biển Hormuz",
+  "17:20 Năng lượng 7614: Theo Bộ Năng lượng Kazakhstan, nước này sản xuất 86,2 triệu tấn dầu trong 11 tháng đầu năm (tháng 1–11), dự báo đạt 95 triệu tấn trong năm 2026",
+  "17:21 Nguyên liệu công nghiệp 7615: Bộ trưởng Bộ Thực phẩm Ấn Độ cho biết kỳ vọng sản lượng đường niên vụ 2026-27 đạt 27 triệu tấn, thấp hơn mức tiêu thụ 29 triệu tấn"
  ]
 }
