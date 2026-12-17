@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14777,
+  "SFI Thông tin FA": 14779,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2020
  },
@@ -2469,11 +2469,11 @@
   "ba5a12ed5cca",
   "106f4c0beb1b",
   "3f80d0689cab",
-  "1bb0b5e905ba"
+  "1bb0b5e905ba",
+  "ff34c702ef50"
  ],
- "luot": "2026-12-17 14:20",
+ "luot": "2026-12-17 14:25",
  "bai": [
-  "14:24 Vĩ mô 7300: Theo ING, khả năng ECB giảm lãi suất đang xuất hiện, lạm phát vẫn là bất định chính",
   "14:31 Vĩ mô 7301: Thống đốc Ngân hàng Trung ương Indonesia dự báo Fed sẽ tăng lãi suất thêm hai lần nữa trong năm 2027, nhưng cho biết triển vọng phụ thuộc vào các dữ liệu sắp…",
   "14:32 Kim loại 7302: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 0,19% lên 795,98 nhân dân tệ/gram khi đóng cửa phiên 16/12; bạc T+D tăng 0,92% lên 10.120 nhân dân tệ/kg",
   "14:36 Vĩ mô 7303: Theo Trung Quốc, Trung Quốc và Mỹ nên duy trì ổn định quan hệ thương mại",
@@ -2672,6 +2672,7 @@
   "14:00 Vĩ mô 7581: Theo SEB, thị trường đang kỳ vọng ECB sẽ tăng lãi suất thêm hai lần nữa, một lần vào hôm nay và một lần vào tháng 3/2027",
   "14:01 Vĩ mô 7582: Nhiều hợp đồng hàng hóa Trung Quốc tăng mạnh vào giữa phiên",
   "14:06 Vĩ mô 7583: Lạm phát lõi Nhật Bản tháng 11 dự báo tăng lên 2,6%, có thể củng cố kỳ vọng tăng lãi suất",
-  "14:16 Vĩ mô 7584: Bộ Thương mại Trung Quốc (MOFCOM) cho biết Trung Quốc và Mỹ sẽ tiếp tục gia hạn việc thực hiện các thỏa thuận chung đạt được tại các cuộc đàm phán thương mại ở…"
+  "14:16 Vĩ mô 7584: Bộ Thương mại Trung Quốc (MOFCOM) cho biết Trung Quốc và Mỹ sẽ tiếp tục gia hạn việc thực hiện các thỏa thuận chung đạt được tại các cuộc đàm phán thương mại ở…",
+  "14:20 Vĩ mô 7585: Phát ngôn viên MOFCOM Hoàng Linh cho biết ngày 17/12 rằng Trung Quốc không chịu trách nhiệm cho các vấn đề kinh tế và thương mại của châu Âu, nhưng có thể giúp…"
  ]
 }
