@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14948,
+  "SFI Thông tin FA": 14952,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2041
  },
@@ -2622,13 +2622,13 @@
   "60415f964c5c",
   "65397d91bb62",
   "99a7f9fd3fcb",
-  "7239bb5ce64b"
+  "7239bb5ce64b",
+  "8ff34e8978c5",
+  "5e1c10db99f6",
+  "9cd161cf4a11"
  ],
- "luot": "2026-12-17 22:30",
+ "luot": "2026-12-17 22:35",
  "bai": [
-  "06:22 Nông sản 7477: Đậu tương giảm trở lại vào thứ Tư khi biên lợi nhuận nghiền tiếp tục yếu",
-  "06:34 Nông sản 7478: Đô la Mỹ lên đỉnh 22 tháng, lúa mì, ngô, gia súc và vàng chịu áp lực",
-  "07:14 Vĩ mô 7479: Ước tính cho thấy Ngân hàng Nhân dân Trung Quốc (PBOC) dự kiến đặt tỷ giá trung tâm đồng nhân dân tệ ở mức 6,7241 CNY/USD",
   "07:21 Năng lượng 7480: Saudi Arabia cho biết mối đe dọa ở Tỉnh Miền Đông đã qua đi",
   "08:00 Nguyên liệu công nghiệp 7481: Tại thời điểm mở cửa, hầu hết các hợp đồng tương lai hàng hóa Trung Quốc được giao dịch nhiều nhất đều tăng",
   "08:00 Kim loại 7482: Vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,69% xuống 790,01 nhân dân tệ/gram trong phiên giao dịch đầu ngày thứ Tư, 17/12",
@@ -2825,6 +2825,9 @@
   "22:15 Năng lượng 7738: Theo hai nguồn tin trong ngành, lượng dầu thô Nga đưa vào chế biến trong tháng 12 vẫn gần mức thấp nhất kể từ khi Liên Xô sụp đổ, chỉ bằng một nửa công suất…",
   "22:16 Nguyên liệu công nghiệp 7739: Ấn Độ có khả năng nhập khẩu 2-3 triệu tấn đường thô để kiềm chế giá bán lẻ, theo Thứ trưởng Bộ Thực phẩm",
   "22:27 Nguyên liệu công nghiệp 7740: Ấn Độ bãi bỏ thuế nhập khẩu đường thô và hạn ngạch đến tháng 7/2027",
-  "22:28 Vĩ mô 7741: Nguồn tin ECB cho biết khả năng tăng lãi suất vào tháng 2 là rất thấp"
+  "22:28 Vĩ mô 7741: Nguồn tin ECB cho biết khả năng tăng lãi suất vào tháng 2 là rất thấp",
+  "22:30 Năng lượng 7742: Theo EIA, tồn kho khí tự nhiên Mỹ trong tuần kết thúc ngày 11/12 giảm 55 tỷ feet khối, so với dự báo giảm 42 tỷ feet khối và mức giảm 23 tỷ feet khối của tuần…",
+  "22:30 Năng lượng 7743: Lượng dầu thô được chế biến tại Nga vẫn ở mức thấp nhất kể từ khi Liên Xô sụp đổ",
+  "22:31 Vĩ mô 7744: Bailey (BoE): Lạm phát dịch vụ mạnh, đang theo dõi sát sao"
  ]
 }
