@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14995,
+  "SFI Thông tin FA": 14997,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2046
  },
@@ -2644,12 +2644,12 @@
   "4ca5790ee252",
   "ea78bba6b5db",
   "d6650f2dc3f2",
-  "f72c3eebedfd"
+  "f72c3eebedfd",
+  "b92a83413f8c",
+  "fb741343be2c"
  ],
- "luot": "2026-12-18 02:05",
+ "luot": "2026-12-18 02:10",
  "bai": [
-  "10:32 Vĩ mô 7516: Theo nhiều báo cáo, Nhật Bản dự kiến phát hành khoảng 40 nghìn tỷ yen trái phiếu mới trong năm tài chính 2027",
-  "10:49 Vĩ mô 7520: Nhu cầu đấu thầu trái phiếu 20 năm Nhật Bản thấp hơn mức trung bình 12 tháng",
   "11:00 Vĩ mô 7533: Phiên đấu thầu trái phiếu chính phủ kỳ hạn 20 năm của Nhật Bản yếu, đẩy lợi suất trái phiếu 10 năm tăng 9 điểm cơ bản lên 2,650%",
   "12:05 Nông sản 7562: Bộ Quốc phòng Nga cho biết một tàu chở hàng quân sự bị trúng đòn ở Biển Đen",
   "12:15 Vĩ mô 7563: Cổ phiếu Tiệm ăn Tây An (Xi'an Catering) của Trung Quốc tăng hơn 7% trong phiên chiều, sau khi trước đó chạm mức giảm sàn 10%",
@@ -2847,6 +2847,8 @@
   "01:16 Nông sản 7765: Báo cáo Cattle on Feed ngày 1/12 của USDA: Lượng gia súc đưa vào trại vỗ béo tháng 11 có thể tăng",
   "01:28 Nông sản 7766: Giá ngô tại Biển Đen ổn định, ngày 17/12/2026",
   "01:32 Kim loại 7767: Vàng, bạc và dầu thô SC cùng tăng trong phiên đêm",
-  "01:36 Năng lượng 7768: Chỉ huy giao thông eo biển Hormuz cho biết eo biển sẽ không mở cửa trong thời gian tới"
+  "01:36 Năng lượng 7768: Chỉ huy giao thông eo biển Hormuz cho biết eo biển sẽ không mở cửa trong thời gian tới",
+  "02:05 Năng lượng 7769: Araghchi (Ngoại trưởng Iran): Mỹ đã mất ưu thế trong cuộc chiến ở eo biển Hormuz và vị thế bất khả chiến bại của Mỹ đã bị phá vỡ",
+  "02:09 Vĩ mô 7770: Banxico giữ lãi suất chuẩn ở mức 6,25%, đúng như dự báo"
  ]
 }
