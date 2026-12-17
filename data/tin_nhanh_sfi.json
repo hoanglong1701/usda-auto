@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14843,
+  "SFI Thông tin FA": 14846,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2031
+  "SFI Thông tin Nông sản": 2032
  },
  "hash": [
   "42fcba482763",
@@ -2525,12 +2525,12 @@
   "9575e86c6f2c",
   "5df5080c74c6",
   "83821293ded0",
-  "09be3fdbefc3"
+  "09be3fdbefc3",
+  "34a00ca00b7e",
+  "21283fbfd251"
  ],
- "luot": "2026-12-17 19:06",
+ "luot": "2026-12-17 19:10",
  "bai": [
-  "19:39 Vĩ mô 7374: Các CFO doanh nghiệp kỳ vọng lạm phát tiếp tục tăng trong năm 2027",
-  "19:42 Năng lượng 7375: Iraq cho biết hai tàu bị UAV tấn công trong vùng lãnh hải",
   "19:50 Vĩ mô 7376: MUFG: Đợt tăng lãi suất dự kiến của Ngân hàng Trung ương Nhật Bản khó hỗ trợ đồng yên",
   "20:00 Năng lượng 7378: Giá dầu Brent vượt 85 USD/thùng, tăng 2,07% trong phiên",
   "20:10 Kim loại 7379: Giá vàng kỳ hạn New York giảm 2% trong phiên, xuống 3.663,30 USD/ounce",
@@ -2728,6 +2728,8 @@
   "19:04 Vĩ mô 7641: Theo Ngân hàng Trung ương Anh, còn quá sớm để kết luận rằng đà giảm gần đây của giá năng lượng sẽ tiếp diễn",
   "19:04 Vĩ mô 7642: Taylor (BoE): Theo số liệu hiện tại, không có cơ sở để tăng lãi suất thêm",
   "19:04 Vĩ mô 7643: Theo Ngân hàng Trung ương Anh, hoạt động kinh tế thể hiện sức chống chịu, phần nào nhờ AI, điều này có thể làm tăng khả năng hiệu ứng lan tỏa",
-  "19:05 Vĩ mô 7644: Ủy ban Chính sách Tiền tệ (MPC) của Ngân hàng Trung ương Anh cho rằng có một số dư địa để chờ thêm bằng chứng về hiệu ứng lạm phát vòng hai, nhưng việc trì…"
+  "19:05 Vĩ mô 7644: Ủy ban Chính sách Tiền tệ (MPC) của Ngân hàng Trung ương Anh cho rằng có một số dư địa để chờ thêm bằng chứng về hiệu ứng lạm phát vòng hai, nhưng việc trì…",
+  "19:08 Vĩ mô 7645: Ngân hàng Trung ương Anh cho biết có sự bất định đáng kể trong đánh giá về mức độ dư thừa năng lực kinh tế và sẽ đánh giá lại vào tháng 2 năm sau",
+  "19:10 Nông sản 7646: Nhập khẩu lúa mì của Brazil có thể đạt mức kỷ lục giữa lúc sản lượng giảm mạnh"
  ]
 }
