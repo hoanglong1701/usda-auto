@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14847,
+  "SFI Thông tin FA": 14848,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2032
  },
@@ -2527,12 +2527,12 @@
   "83821293ded0",
   "09be3fdbefc3",
   "34a00ca00b7e",
-  "21283fbfd251"
+  "21283fbfd251",
+  "610c0e335bd6",
+  "27e300fd9866"
  ],
- "luot": "2026-12-17 19:15",
+ "luot": "2026-12-17 19:20",
  "bai": [
-  "19:50 Vĩ mô 7376: MUFG: Đợt tăng lãi suất dự kiến của Ngân hàng Trung ương Nhật Bản khó hỗ trợ đồng yên",
-  "20:00 Năng lượng 7378: Giá dầu Brent vượt 85 USD/thùng, tăng 2,07% trong phiên",
   "20:10 Kim loại 7379: Giá vàng kỳ hạn New York giảm 2% trong phiên, xuống 3.663,30 USD/ounce",
   "20:13 Năng lượng 7380: Các hợp đồng dầu thô và sản phẩm dầu tương lai có tính giao dịch sôi động nhất tại Trung Quốc tăng trong ngắn hạn",
   "20:15 Vĩ mô 7381: Lula (Tổng thống Brazil): Brazil đang cân nhắc hạn chế xuất khẩu đất hiếm sang các công ty công nghệ Mỹ để đáp trả thuế quan của Tổng thống Trump",
@@ -2730,6 +2730,8 @@
   "19:04 Vĩ mô 7643: Theo Ngân hàng Trung ương Anh, hoạt động kinh tế thể hiện sức chống chịu, phần nào nhờ AI, điều này có thể làm tăng khả năng hiệu ứng lan tỏa",
   "19:05 Vĩ mô 7644: Ủy ban Chính sách Tiền tệ (MPC) của Ngân hàng Trung ương Anh cho rằng có một số dư địa để chờ thêm bằng chứng về hiệu ứng lạm phát vòng hai, nhưng việc trì…",
   "19:08 Vĩ mô 7645: Ngân hàng Trung ương Anh cho biết có sự bất định đáng kể trong đánh giá về mức độ dư thừa năng lực kinh tế và sẽ đánh giá lại vào tháng 2 năm sau",
-  "19:10 Nông sản 7646: Nhập khẩu lúa mì của Brazil có thể đạt mức kỷ lục giữa lúc sản lượng giảm mạnh"
+  "19:10 Nông sản 7646: Nhập khẩu lúa mì của Brazil có thể đạt mức kỷ lục giữa lúc sản lượng giảm mạnh",
+  "19:18 Năng lượng 7647: Kazakhstan cam kết tiếp tục thực hiện thỏa thuận OPEC+, một bộ trưởng nước này cho biết",
+  "19:18 Năng lượng 7648: Theo IFX, Kazakhstan cho biết không tìm cách điều chỉnh năng lực sản xuất trong khuôn khổ OPEC+"
  ]
 }
