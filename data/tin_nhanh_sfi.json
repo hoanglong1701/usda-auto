@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14724,
+  "SFI Thông tin FA": 14726,
   "SFI - Báo cáo hàng hóa": 450,
-  "SFI Thông tin Nông sản": 2011
+  "SFI Thông tin Nông sản": 2012
  },
  "hash": [
   "42fcba482763",
@@ -2426,13 +2426,13 @@
   "af614b0a9f1d",
   "2bc12d26a0a1",
   "f4e6a087c016",
-  "4ad75e38c570"
+  "4ad75e38c570",
+  "e3b13902c960",
+  "9b0a933f3e40",
+  "1f5cbb431a37"
  ],
- "luot": "2026-12-17 08:00",
+ "luot": "2026-12-17 08:05",
  "bai": [
-  "08:54 Kim loại 7144: Hợp đồng lithium carbonate giao dịch nhiều nhất tại Trung Quốc tiếp tục tăng trong phiên, lên 4%, giao dịch ở mức 88.140 nhân dân tệ/tấn",
-  "09:12 Kim loại 7145: Hợp đồng lithium carbonate 2705 tại Trung Quốc tăng 5,03% lên 88.980 nhân dân tệ/tấn",
-  "09:14 Năng lượng 7146: Giá dầu nhích tăng nhờ tồn kho dầu Mỹ giảm",
   "09:20 Kim loại 7147: Vàng giảm do kỳ vọng Fed tăng lãi suất",
   "09:25 Nguyên liệu công nghiệp 7148: Indonesia sửa đổi thỏa thuận thương mại với Mỹ để tránh các mức thuế bổ sung liên quan đến cuộc điều tra Mục 301",
   "09:37 Nông sản 7152: Khối lượng giao dịch Harvest CSI 500 ETF (159922) gần gấp sáu lần so với cùng thời điểm phiên trước",
@@ -2629,6 +2629,9 @@
   "06:22 Nông sản 7477: Đậu tương giảm trở lại vào thứ Tư khi biên lợi nhuận nghiền tiếp tục yếu",
   "06:34 Nông sản 7478: Đô la Mỹ lên đỉnh 22 tháng, lúa mì, ngô, gia súc và vàng chịu áp lực",
   "07:14 Vĩ mô 7479: Ước tính cho thấy Ngân hàng Nhân dân Trung Quốc (PBOC) dự kiến đặt tỷ giá trung tâm đồng nhân dân tệ ở mức 6,7241 CNY/USD",
-  "07:21 Năng lượng 7480: Saudi Arabia cho biết mối đe dọa ở Tỉnh Miền Đông đã qua đi"
+  "07:21 Năng lượng 7480: Saudi Arabia cho biết mối đe dọa ở Tỉnh Miền Đông đã qua đi",
+  "08:00 Nguyên liệu công nghiệp 7481: Tại thời điểm mở cửa, hầu hết các hợp đồng tương lai hàng hóa Trung Quốc được giao dịch nhiều nhất đều tăng",
+  "08:00 Kim loại 7482: Vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,69% xuống 790,01 nhân dân tệ/gram trong phiên giao dịch đầu ngày thứ Tư, 17/12",
+  "08:00 Vĩ mô 7483: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm tăng 5,0 điểm cơ bản lên 2,610%"
  ]
 }
