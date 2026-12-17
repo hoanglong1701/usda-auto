@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14789,
+  "SFI Thông tin FA": 14790,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2021
+  "SFI Thông tin Nông sản": 2022
  },
  "hash": [
   "42fcba482763",
@@ -2474,11 +2474,11 @@
   "7ae9ed99867d",
   "abc6ceadaa1b",
   "800de4a0cda0",
-  "0d059247396a"
+  "0d059247396a",
+  "1be5c3582514"
  ],
- "luot": "2026-12-17 15:10",
+ "luot": "2026-12-17 15:15",
  "bai": [
-  "14:49 Vĩ mô 7307: Tsuyoshi Ueno (NLI Research Institute): Chênh lệch chu kỳ lãi suất Mỹ–Nhật có thể tiếp tục gây áp lực lên đồng yên",
   "14:52 Vĩ mô 7308: Đồng USD tăng khi cược Fed tăng lãi suất tháng 1 gia tăng",
   "14:59 Nông sản 7309: Giá lúa mì tại thị trường xuất khẩu EU giảm, ngày 16/12/2026",
   "15:01 Năng lượng 7310: Theo ENI, công ty đã ký thỏa thuận cung cấp khí tự nhiên 10 năm cho Pháp với Equinor",
@@ -2677,6 +2677,7 @@
   "14:29 Vĩ mô 7586: Jefferies nhận thấy cuộc bỏ phiếu của Ngân hàng Trung ương Anh có khả năng rất gần",
   "14:31 Kim loại 7587: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,1% lên 796,3 nhân dân tệ/gram khi đóng cửa ngày 17/12. Bạc T+D tăng 2,54% lên 10.360 nhân dân tệ/kg",
   "14:53 Vĩ mô 7589: Lợi suất trái phiếu châu Âu tăng trước quyết định lãi suất của ECB",
-  "15:06 Nông sản 7590: Giá lúa mì giảm do Argentina đẩy mạnh xuất khẩu sang châu Á, 17/12/2026 argentina xuất khẩu khối lượng kỷ lục"
+  "15:06 Nông sản 7590: Giá lúa mì giảm do Argentina đẩy mạnh xuất khẩu sang châu Á, 17/12/2026 argentina xuất khẩu khối lượng kỷ lục",
+  "15:12 Nông sản 7591: Giá ngô và lúa mì giảm xuống mức thấp mới, trong khi đậu tương đảo chiều giảm"
  ]
 }
