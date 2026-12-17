@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14911,
+  "SFI Thông tin FA": 14918,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2036
+  "SFI Thông tin Nông sản": 2037
  },
  "hash": [
   "42fcba482763",
@@ -2596,15 +2596,15 @@
   "e0ef23bc4ff5",
   "67b276ed4069",
   "289482cf1b13",
-  "614397a18566"
+  "614397a18566",
+  "b8b0a52c4363",
+  "89f0bba14b1e",
+  "865f4a8076d6",
+  "2b134692da4a",
+  "f8f3ef1ea3a2"
  ],
- "luot": "2026-12-17 21:20",
+ "luot": "2026-12-17 21:25",
  "bai": [
-  "00:50 Năng lượng 7449: Iran cho biết bốn tàu chở dầu phát nổ và bốc cháy gần eo biển Hormuz",
-  "00:53 Vĩ mô 7450: Đảng Dân chủ tại Hạ viện Mỹ công bố khung Tuyên ngôn Quyền AI với 10 nguyên tắc",
-  "00:59 Năng lượng 7451: Novak (Phó Thủ tướng Nga): Đã thảo luận về hợp tác năng lượng với Bộ trưởng Dầu mỏ Kuwait",
-  "01:27 Năng lượng 7452: Tổng thống lâm thời Venezuela cho biết: Các dự án dầu mỏ ở Vành đai dầu nặng Orinoco sẽ cần đầu tư khoảng 7 tỷ USD",
-  "01:31 Kim loại 7453: Giá vàng T+D trên Sàn Vàng Thượng Hải giảm 1,66% xuống 782,3 nhân dân tệ/gram vào cuối phiên tối thứ Tư ngày 16/12. Giá bạc T+D giảm 1,52% xuống 9.949 nhân dân…",
   "01:31 Kim loại 7454: Đóng cửa phiên đêm",
   "01:45 Năng lượng 7455: Obregón (Chủ tịch PDVSA): Venezuela đã xuất khẩu trung bình 22 triệu thùng dầu mỗi tháng trong năm nay",
   "02:03 Vĩ mô 7456: Carney (Thủ tướng Canada): Các quan chức Canada và Mỹ đã có những cuộc đàm phán chi tiết về một thỏa thuận thương mại tiềm năng",
@@ -2799,6 +2799,11 @@
   "21:12 Nông sản 7712: Interfax: Nga cho biết đã tấn công một tàu chở hàng ở Biển Đen",
   "21:13 Năng lượng 7713: Ấn Độ giảm thuế đánh vào lợi nhuận bất ngờ đối với xuất khẩu diesel xuống 0,5 rupee/lít từ mức 8 rupee",
   "21:13 Vĩ mô 7714: Lagarde (ECB): Sẽ có nhiều thông tin hơn trong quý I năm 2027",
-  "21:14 Vĩ mô 7715: Lagarde (ECB): ECB không nhắm đến tỷ giá cụ thể nào"
+  "21:14 Vĩ mô 7715: Lagarde (ECB): ECB không nhắm đến tỷ giá cụ thể nào",
+  "21:22 Vĩ mô 7716: Theo ING, ECB vẫn thấy rủi ro tác động lạm phát vòng hai",
+  "21:22 Nguyên liệu công nghiệp 7717: Ấn Độ sẽ nhập khẩu tối đa 3 triệu tấn đường nhằm hạ nhiệt giá đang tăng",
+  "21:22 Năng lượng 7718: Ấn Độ cắt mạnh thuế lợi nhuận bất ngờ đối với xuất khẩu diesel và nhiên liệu hàng không",
+  "21:24 Vĩ mô 7719: §SP§ Global: Triển vọng ECB tăng lãi suất thêm vẫn còn bất định",
+  "21:24 Vĩ mô 7720: Lagarde (ECB): Rất khó xác định mức lãi suất trung tính"
  ]
 }
