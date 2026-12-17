@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14761,
+  "SFI Thông tin FA": 14763,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2018
  },
@@ -2456,12 +2456,12 @@
   "174393a4b013",
   "f825baa5bc6a",
   "c471bb90774d",
-  "192cbcfbb0ce"
+  "192cbcfbb0ce",
+  "febb137e746c",
+  "d63032d01be0"
  ],
- "luot": "2026-12-17 13:10",
+ "luot": "2026-12-17 13:15",
  "bai": [
-  "13:45 Kim loại 7237: Theo Commerzbank, thâm hụt thương mại kỷ lục của Ấn Độ có thể hạn chế đà tăng của rupee",
-  "13:45 Kim loại 7238: Hợp đồng hydroxit liti 2706 tăng 5,61% trong phiên lên 80.260 nhân dân tệ/tấn, khối lượng vị thế mở tăng gần 9.700 hợp đồng",
   "13:59 Nông sản 7239: Giá ngô ổn định tại châu Âu, nhu cầu từ Bắc Phi, 16/12/2026",
   "14:00 Vĩ mô 7240: Lạm phát lõi RPI của Anh tháng 11 đạt 4,4% so với cùng kỳ, tăng từ mức 4,1%",
   "14:01 Kim loại 7241: Đến giữa phiên, hầu hết các hợp đồng hàng hóa Trung Quốc giao dịch tích cực đều tăng giá",
@@ -2659,6 +2659,8 @@
   "12:56 Vĩ mô 7567: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm tăng 9,5 điểm cơ bản lên 2,655%",
   "13:00 Năng lượng 7568: 13 bộ ban hành hướng dẫn mở rộng ứng dụng công nghệ hạt nhân trong nền kinh tế và dịch vụ công",
   "13:00 Nguyên liệu công nghiệp 7569: Giá bông ổn định tại Ấn Độ, ngày 17/12/2026",
-  "13:06 Năng lượng 7571: Theo IEA, nhu cầu than toàn cầu năm nay có thể đạt mức kỷ lục 8,9 tỷ tấn"
+  "13:06 Năng lượng 7571: Theo IEA, nhu cầu than toàn cầu năm nay có thể đạt mức kỷ lục 8,9 tỷ tấn",
+  "13:10 Vĩ mô 7572: Ichikawa: BoJ có thể tăng lãi suất nhanh hơn thị trường kỳ vọng",
+  "13:13 Kim loại 7573: Gillum (LPL Financial): Chậm lại đầu tư AI có thể hỗ trợ thị trường trái phiếu Mỹ"
  ]
 }
