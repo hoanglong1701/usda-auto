@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14902,
+  "SFI Thông tin FA": 14904,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2036
  },
@@ -2590,11 +2590,11 @@
   "0b0bb81e2550",
   "6b20a1768f96",
   "9f5b62ff508c",
-  "9515224f4e21"
+  "9515224f4e21",
+  "b10de09afcb9"
  ],
- "luot": "2026-12-17 21:05",
+ "luot": "2026-12-17 21:10",
  "bai": [
-  "23:41 Nông sản 7443: Rủi ro mùa vụ tại Brazil có thể thúc đẩy đà tăng giá ngô và đậu tương vào mùa đông",
   "23:52 Năng lượng 7444: Cơ quan Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo xác nhận một vụ tấn công vào tàu chở dầu ngoài khơi Djibouti",
   "00:01 Năng lượng 7445: IRGC Iran cáo buộc 4 tàu chở dầu trúng thủy lôi ở eo biển Hormuz",
   "00:01 Năng lượng 7446: Reliance dự kiến tham gia dự án dầu nặng ở Venezuela cùng Repsol và ONGC",
@@ -2793,6 +2793,7 @@
   "20:59 Vĩ mô 7706: Goolsbee (Fed): Fed không nên cam kết trước lộ trình lãi suất, lạm phát vẫn là mối lo hàng đầu",
   "20:59 Vĩ mô 7707: Lagarde (ECB): Hầu hết các thước đo kỳ vọng lạm phát dài hạn đang ở quanh mức 2%",
   "21:00 Vĩ mô 7708: Lagarde (ECB): Xung đột có thể khiến giá năng lượng duy trì ở mức cao trong thời gian dài hơn",
-  "21:03 Năng lượng 7709: Các ngân hàng lớn nâng dự báo giá dầu Brent năm 1927 - khảo sát của WSJ"
+  "21:03 Năng lượng 7709: Các ngân hàng lớn nâng dự báo giá dầu Brent năm 1927 - khảo sát của WSJ",
+  "21:09 Vĩ mô 7710: Lagarde (ECB): Chưa thảo luận về yêu cầu dự trữ tối thiểu"
  ]
 }
