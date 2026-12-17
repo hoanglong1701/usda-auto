@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14978,
+  "SFI Thông tin FA": 14980,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2042
+  "SFI Thông tin Nông sản": 2043
  },
  "hash": [
   "42fcba482763",
@@ -2635,11 +2635,11 @@
   "9c3e394b829d",
   "0f616aaf95e8",
   "d23db0ee7dd1",
-  "fb714dc8b9c6"
+  "fb714dc8b9c6",
+  "31994685cf13"
  ],
- "luot": "2026-12-18 00:20",
+ "luot": "2026-12-18 00:25",
  "bai": [
-  "09:01 Năng lượng 7491: Theo The Wall Street Journal, Iran đã mở rộng các cuộc tấn công nhắm vào tàu thuyền chở đủ loại hàng hóa, từ khí tự nhiên đến dê",
   "09:09 Năng lượng 7492: Iran mở rộng tấn công tàu thuyền ra ngoài eo biển Hormuz, nhắm vào vịnh Ba Tư",
   "09:19 Kim loại 7493: Thái Lan phê duyệt thuế xuất khẩu 50% đối với một số phế liệu kim loại",
   "09:30 Vĩ mô 7494: Hợp đồng paraxylene giao dịch sôi động nhất tại Trung Quốc chạm mức tăng giới hạn 6% trong ngày, lên 8.298 nhân dân tệ/tấn",
@@ -2838,6 +2838,7 @@
   "23:12 Năng lượng 7751: Wright (Bộ trưởng Năng lượng Mỹ): Mọi thỏa thuận cung cấp dầu thô cho Trung Quốc sẽ là giao dịch thương mại giữa các doanh nghiệp, chứ không phải giữa các…",
   "23:16 Nông sản 7752: Thị trường lúa mì có thể đang tìm đáy khi đồng USD mạnh và sự bất định về E15 gây áp lực lên nhóm ngũ cốc",
   "23:18 Vĩ mô 7753: Danmarks Nationalbank tăng lãi suất 25 điểm cơ bản lên 2,35%, theo ECB",
-  "23:38 Năng lượng 7754: Giá dầu WTI tăng 4% lên 81,81 USD/thùng, dầu Brent tăng 3,44% lên 89,43 USD/thùng"
+  "23:38 Năng lượng 7754: Giá dầu WTI tăng 4% lên 81,81 USD/thùng, dầu Brent tăng 3,44% lên 89,43 USD/thùng",
+  "00:22 Nông sản 7756: Giá đậu tương theo dõi thời tiết Nam Mỹ, cạnh tranh xuất khẩu và biên lợi nhuận nghiền"
  ]
 }
