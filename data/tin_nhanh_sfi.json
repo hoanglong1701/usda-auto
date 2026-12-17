@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14816,
+  "SFI Thông tin FA": 14817,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2028
+  "SFI Thông tin Nông sản": 2029
  },
  "hash": [
   "42fcba482763",
@@ -2498,11 +2498,11 @@
   "dc227f70808b",
   "b8b7b1d6292d",
   "377eb74d9215",
-  "37e329f2a6d3"
+  "37e329f2a6d3",
+  "3e11239d592c"
  ],
- "luot": "2026-12-17 17:30",
+ "luot": "2026-12-17 17:35",
  "bai": [
-  "16:17 Vĩ mô 7332: Đồng USD lên đỉnh 21 tháng khi kỳ vọng Fed tăng lãi suất liên tiếp gia tăng",
   "16:20 Năng lượng 7333: Giá khí TTF châu Âu giảm xuống dưới 70 EUR/MWh",
   "16:21 Năng lượng 7334: Mỹ đàm phán với các nước vùng Vịnh về việc mở khóa các tàu chở dầu đang bị trừng phạt",
   "16:22 Năng lượng 7335: Mỹ đang đàm phán với các nhà sản xuất dầu vùng Vịnh về việc dỡ bỏ lệnh trừng phạt đối với các tàu chở dầu",
@@ -2701,6 +2701,7 @@
   "17:20 Năng lượng 7614: Theo Bộ Năng lượng Kazakhstan, nước này sản xuất 86,2 triệu tấn dầu trong 11 tháng đầu năm (tháng 1–11), dự báo đạt 95 triệu tấn trong năm 2026",
   "17:21 Nguyên liệu công nghiệp 7615: Bộ trưởng Bộ Thực phẩm Ấn Độ cho biết kỳ vọng sản lượng đường niên vụ 2026-27 đạt 27 triệu tấn, thấp hơn mức tiêu thụ 29 triệu tấn",
   "17:23 Năng lượng 7616: Theo chương trình xuất khẩu dầu thô sơ bộ, Angola dự kiến xuất khẩu 989.000 thùng/ngày trong tháng 2",
-  "17:27 Năng lượng 7617: Kazakhstan mất khoảng 5 triệu tấn sản lượng dầu trong năm 2026 do tấn công UAV"
+  "17:27 Năng lượng 7617: Kazakhstan mất khoảng 5 triệu tấn sản lượng dầu trong năm 2026 do tấn công UAV",
+  "17:34 Nguyên liệu công nghiệp 7618: Một quan chức Ấn Độ dự kiến nhập khẩu đường miễn thuế của nước này trong niên vụ 2026/27 sẽ vượt 2-3 triệu tấn"
  ]
 }
