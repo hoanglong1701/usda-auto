@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14990,
+  "SFI Thông tin FA": 14991,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2045
+  "SFI Thông tin Nông sản": 2046
  },
  "hash": [
   "42fcba482763",
@@ -2642,11 +2642,11 @@
   "56952b68fd7e",
   "318431c5d91b",
   "4ca5790ee252",
-  "ea78bba6b5db"
+  "ea78bba6b5db",
+  "d6650f2dc3f2"
  ],
- "luot": "2026-12-18 01:30",
+ "luot": "2026-12-18 01:35",
  "bai": [
-  "10:16 Kim loại 7504: Giá palladium giao ngay tăng 1,30% trong ngày, vượt mốc 900 USD/ounce",
   "10:31 Vĩ mô 7515: Theo các hợp đồng tương lai hàng hóa Trung Quốc, tại thời điểm đóng cửa buổi sáng, hầu hết các hợp đồng chính đều tăng giá",
   "10:32 Vĩ mô 7516: Theo nhiều báo cáo, Nhật Bản dự kiến phát hành khoảng 40 nghìn tỷ yen trái phiếu mới trong năm tài chính 2027",
   "10:49 Vĩ mô 7520: Nhu cầu đấu thầu trái phiếu 20 năm Nhật Bản thấp hơn mức trung bình 12 tháng",
@@ -2845,6 +2845,7 @@
   "00:55 Kim loại 7759: Giá vàng giao ngay vượt mốc 3.710 USD/ounce, tăng 1,43% trong phiên",
   "01:08 Năng lượng 7764: Theo IRNA, Iran cho biết một tàu đã trúng thủy lôi và bốc cháy ở khu vực phía đông eo biển Hormuz. Thông tin chưa được xác nhận độc lập",
   "01:16 Nông sản 7765: Báo cáo Cattle on Feed ngày 1/12 của USDA: Lượng gia súc đưa vào trại vỗ béo tháng 11 có thể tăng",
-  "01:28 Nông sản 7766: Giá ngô tại Biển Đen ổn định, ngày 17/12/2026"
+  "01:28 Nông sản 7766: Giá ngô tại Biển Đen ổn định, ngày 17/12/2026",
+  "01:32 Kim loại 7767: Vàng, bạc và dầu thô SC cùng tăng trong phiên đêm"
  ]
 }
