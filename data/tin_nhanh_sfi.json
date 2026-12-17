@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15016,
+  "SFI Thông tin FA": 15017,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2046
  },
@@ -2657,11 +2657,11 @@
   "46b3e4b5e5fd",
   "edf570585d9d",
   "7d290558bc62",
-  "13bd22251fa3"
+  "13bd22251fa3",
+  "92f6f4306c76"
  ],
- "luot": "2026-12-18 04:50",
+ "luot": "2026-12-18 04:55",
  "bai": [
-  "13:13 Kim loại 7573: Gillum (LPL Financial): Chậm lại đầu tư AI có thể hỗ trợ thị trường trái phiếu Mỹ",
   "13:16 Kim loại 7574: Giá đồng LME tăng hơn 3%, vượt mốc 12.000 USD/tấn",
   "13:33 Vĩ mô 7575: Okumura (SMBC Nikko): BoJ khó ám chỉ lập trường bồ câu trong tuần này",
   "13:35 Vĩ mô 7576: Barbe (Neuberger): Niềm tin vào cuộc chiến chống lạm phát của ECB có thể kéo lợi suất trái phiếu xuống thấp hơn",
@@ -2860,6 +2860,7 @@
   "03:20 Năng lượng 7778: Lực lượng Vệ binh Cách mạng Iran cho biết tàu chở dầu thứ tư bị cáo buộc vi phạm quy định đã phát nổ tại eo biển Hormuz",
   "03:36 Vĩ mô 7779: Chỉ số USD (DXY) giảm 0,54% trong phiên ngày 17, xuống 106.045",
   "04:31 Vĩ mô 7781: Lượng trái phiếu Kho bạc Mỹ do ngân hàng trung ương nước ngoài nắm giữ tăng 28,767 tỷ USD trong tuần kết thúc ngày 11/12, sau khi giảm 5,647 tỷ USD trong tuần…",
-  "04:39 Vĩ mô 7782: Morgan Stanley dự báo vay vốn đầu tư AI có thể đạt đỉnh vào năm 2027"
+  "04:39 Vĩ mô 7782: Morgan Stanley dự báo vay vốn đầu tư AI có thể đạt đỉnh vào năm 2027",
+  "04:51 Năng lượng 7783: Theo Bộ trưởng Năng lượng Mỹ, nguyên tắc ALARA yêu cầu mức bức xạ phải được giữ ở mức thấp nhất có thể hợp lý"
  ]
 }
