@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14817,
+  "SFI Thông tin FA": 14819,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2029
  },
@@ -2499,11 +2499,11 @@
   "b8b7b1d6292d",
   "377eb74d9215",
   "37e329f2a6d3",
-  "3e11239d592c"
+  "3e11239d592c",
+  "bc2077a2490d"
  ],
- "luot": "2026-12-17 17:45",
+ "luot": "2026-12-17 17:50",
  "bai": [
-  "16:20 Năng lượng 7333: Giá khí TTF châu Âu giảm xuống dưới 70 EUR/MWh",
   "16:21 Năng lượng 7334: Mỹ đàm phán với các nước vùng Vịnh về việc mở khóa các tàu chở dầu đang bị trừng phạt",
   "16:22 Năng lượng 7335: Mỹ đang đàm phán với các nhà sản xuất dầu vùng Vịnh về việc dỡ bỏ lệnh trừng phạt đối với các tàu chở dầu",
   "16:30 Vĩ mô 7336: Chỉ số PMI tháng 12 ở Anh: PMI dịch vụ, sơ bộ: 50,5 | dự báo 52,9 | trước 53,3",
@@ -2702,6 +2702,7 @@
   "17:21 Nguyên liệu công nghiệp 7615: Bộ trưởng Bộ Thực phẩm Ấn Độ cho biết kỳ vọng sản lượng đường niên vụ 2026-27 đạt 27 triệu tấn, thấp hơn mức tiêu thụ 29 triệu tấn",
   "17:23 Năng lượng 7616: Theo chương trình xuất khẩu dầu thô sơ bộ, Angola dự kiến xuất khẩu 989.000 thùng/ngày trong tháng 2",
   "17:27 Năng lượng 7617: Kazakhstan mất khoảng 5 triệu tấn sản lượng dầu trong năm 2026 do tấn công UAV",
-  "17:34 Nguyên liệu công nghiệp 7618: Một quan chức Ấn Độ dự kiến nhập khẩu đường miễn thuế của nước này trong niên vụ 2026/27 sẽ vượt 2-3 triệu tấn"
+  "17:34 Nguyên liệu công nghiệp 7618: Một quan chức Ấn Độ dự kiến nhập khẩu đường miễn thuế của nước này trong niên vụ 2026/27 sẽ vượt 2-3 triệu tấn",
+  "17:46 Năng lượng 7619: Ukraine cho biết đã tấn công nhà máy lọc dầu Ryazan của Nga"
  ]
 }
