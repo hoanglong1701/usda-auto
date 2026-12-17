@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14856,
+  "SFI Thông tin FA": 14860,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2033
  },
@@ -2535,14 +2535,14 @@
   "258af8e8b1ed",
   "db478a94ed88",
   "336053b379b2",
-  "3243cda578ab"
+  "3243cda578ab",
+  "20f955f35aa9",
+  "0a6b3c44f749",
+  "ee629b6191eb",
+  "b3022db5e44b"
  ],
- "luot": "2026-12-17 20:00",
+ "luot": "2026-12-17 20:05",
  "bai": [
-  "20:40 Nông sản 7386: Theo USDA, dự báo giá lúa mì tháng 12 giảm 0,10 USD khi nguồn cung thế giới bắt đầu gia tăng",
-  "20:42 Kim loại 7387: EU dỡ hạn chế xuất khẩu phế liệu sang Ấn Độ trước thềm hiệp định thương mại",
-  "20:42 Vĩ mô 7388: Bộ trưởng Tài chính Mỹ Bessent và Bộ trưởng Tài chính Anh Healey đã thảo luận về các diễn biến trên thị trường trái phiếu châu Âu",
-  "20:48 Năng lượng 7389: Iraq cho biết nhiều tàu chở dầu thuộc SOMO bị UAV không xác định tấn công",
   "21:00 Vĩ mô 7391: Bowman (Fed): Đang theo dõi xem giá dầu giảm có duy trì không và liệu đà đầu tư mạnh vào siêu trí tuệ có thể tiếp tục hay không",
   "21:02 Vĩ mô 7392: Bowman (Fed): Cần xem xét liệu tác động của dữ liệu gần đây có cho phép đưa ra quyết định chính sách dựa trên dự báo hướng tới tương lai, thay vì phản ứng với…",
   "21:03 Vĩ mô 7394: Bowman (Fed): Việc tài trợ phức tạp và vòng lặp trong xây dựng trung tâm dữ liệu khiến việc đánh giá rủi ro trở nên khó khăn hơn",
@@ -2738,6 +2738,10 @@
   "19:34 Vĩ mô 7651: Hammack (Fed): Fed sẽ cần tăng lãi suất thêm \"vài lần nữa trong năm 2027\"",
   "19:47 Nguyên liệu công nghiệp 7652: Giá đường sẽ dịu bớt trong những ngày tới do nhập khẩu và sản lượng cao hơn làm tăng nguồn cung, Thư ký Bộ Thực phẩm cho biết",
   "19:51 Vĩ mô 7653: Hammack (Fed): Fed cần tăng lãi suất thêm vài lần nữa trong năm 2027",
-  "20:00 Năng lượng 7654: Các hợp đồng tương lai nội địa Trung Quốc tăng đồng loạt khi mở phiên đêm"
+  "20:00 Năng lượng 7654: Các hợp đồng tương lai nội địa Trung Quốc tăng đồng loạt khi mở phiên đêm",
+  "20:01 Kim loại 7655: Giá bạc kỳ hạn New York tăng 5,0% lên 43,86 USD/ounce. Giá bạc giao ngay tăng 3,0% lên 43,65 USD/ounce, trong khi giá vàng giao ngay tăng hơn 0,9%",
+  "20:02 Kim loại 7656: Giá vàng giao ngay tăng 1% trong phiên lên 3.694,46 USD/ounce",
+  "20:03 Kim loại 7657: Giá palladium giao ngay tăng gần 5% lên 927 USD/ounce",
+  "20:03 Kim loại 7658: Hợp đồng bạc Thượng Hải có khối lượng giao dịch lớn nhất tăng 4% trong phiên lên 10.495 nhân dân tệ/kg"
  ]
 }
