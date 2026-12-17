@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14941,
+  "SFI Thông tin FA": 14942,
   "SFI - Báo cáo hàng hóa": 453,
-  "SFI Thông tin Nông sản": 2038
+  "SFI Thông tin Nông sản": 2039
  },
  "hash": [
   "42fcba482763",
@@ -2617,11 +2617,11 @@
   "6f1f534a1419",
   "cbf0d56e73f8",
   "1366993f21c0",
-  "d12bfceebf7a"
+  "d12bfceebf7a",
+  "1625ab4bf5f6"
  ],
- "luot": "2026-12-17 22:10",
+ "luot": "2026-12-17 22:15",
  "bai": [
-  "05:08 Năng lượng 7472: Theo nguồn tin Bộ Năng lượng được hãng tin nhà nước Saudi dẫn lại, dịch vụ đã được khôi phục cho phần lớn thuê bao; đang nỗ lực khôi phục dần nguồn điện cho số…",
   "05:55 Vĩ mô 7473: Tổng thống Colombia cho biết 81% kim ngạch xuất khẩu của Colombia sang Mỹ được miễn thuế quan đối ứng, tăng từ 69%",
   "05:57 Vĩ mô 7474: Nhà Trắng cho biết Colombia đã cam kết xóa bỏ các mức thuế quan và hạn ngạch còn lại đối với hàng nông sản nhập khẩu từ Mỹ",
   "05:58 Vĩ mô 7475: Nhà Trắng cho biết Colombia cam kết loại bỏ và ngăn ngừa các rào cản phi thuế quan đối với xuất khẩu nông sản của Mỹ",
@@ -2820,6 +2820,7 @@
   "21:52 Vĩ mô 7733: Dự báo của ECB cho thấy lạm phát sẽ quay về mức 2% trong quý II năm 2029",
   "21:58 Nông sản 7734: Xuất khẩu khô đậu tương của Mỹ đạt mức kỷ lục 18,1 triệu tấn",
   "22:02 Vĩ mô 7735: Bailey (BoE): Tôi hiểu vì sao mọi người lo ngại về rủi ro an ninh mạng; Ngân hàng Trung ương Anh đang tăng cường phòng thủ",
-  "22:08 Vĩ mô 7736: Lợi suất trái phiếu chính phủ Đức kỳ hạn 2 năm tăng 10 điểm cơ bản lên 3,01%, mức tăng mạnh nhất trong một ngày trong năm tuần qua"
+  "22:08 Vĩ mô 7736: Lợi suất trái phiếu chính phủ Đức kỳ hạn 2 năm tăng 10 điểm cơ bản lên 3,01%, mức tăng mạnh nhất trong một ngày trong năm tuần qua",
+  "22:15 Nông sản 7737: Ukraine có thể xuất khẩu tối đa 1 triệu tấn ngô sang Hungary trước vụ thu hoạch tiếp theo"
  ]
 }
