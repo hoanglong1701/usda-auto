@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14872,
+  "SFI Thông tin FA": 14876,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2033
  },
@@ -2563,14 +2563,14 @@
   "d1fc12c939b2",
   "51bf324e7b4e",
   "03a3a9a6afa1",
-  "4bf0c3a7d8b8"
+  "4bf0c3a7d8b8",
+  "749d5a8c4991",
+  "e291f0d1b39d",
+  "862455d8c15b",
+  "19bfcd9c8090"
  ],
- "luot": "2026-12-17 20:21",
+ "luot": "2026-12-17 20:25",
  "bai": [
-  "22:06 Vĩ mô 7416: Vương Nghị: Chủ tịch Tập Cận Bình và Tổng thống Trump đã đồng ý duy trì đối thoại về thương mại",
-  "22:11 Vĩ mô 7417: Theo Trung Quốc, hợp tác với châu Âu quan trọng hơn cạnh tranh, điểm chung lớn hơn khác biệt",
-  "22:14 Năng lượng 7418: Ảnh vệ tinh cho thấy lượng dầu Saudi xuất tải tăng bất chấp số vụ tấn công tàu gia tăng mạnh",
-  "22:23 Vĩ mô 7419: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 30 năm tăng 6 điểm cơ bản lên 5,29%",
   "22:28 Năng lượng 7420: Lượng dầu Saudi xuất tải tăng trở lại bất chấp làn sóng tấn công tàu chở dầu",
   "22:31 Năng lượng 7421: Số liệu EIA tuần kết thúc 11/12 ở Mỹ: Nhập khẩu sản phẩm dầu mỏ của EIA: -0,195M | trước 0,111M",
   "22:31 Kim loại 7422: Niken kỳ hạn ba tháng của LME giảm xuống 14.915 USD/tấn, mức thấp nhất trong 12 tháng, giảm 0,6% trong ngày",
@@ -2766,6 +2766,10 @@
   "20:17 Vĩ mô 7679: ECB dự báo lạm phát năm 2026 không tính thực phẩm và năng lượng ở mức 2,4%, so với 2,5% trước đó",
   "20:17 Vĩ mô 7680: ECB dự báo lạm phát lõi đạt 2,4% năm 2026, 2,8% năm 2027, 2,4% năm 2028 và 2,3% năm 2029",
   "20:17 Vĩ mô 7681: Theo dự báo của ECB, lạm phát sẽ đạt mục tiêu 2% vào năm 2029",
-  "20:18 Vĩ mô 7682: Theo ECB, tăng trưởng GDP khu vực đồng euro dự báo đạt 1,1% năm 2026, 1,4% năm 2027 và 1,4% năm 2028, so với dự báo tháng 9 lần lượt là 0,9%, 1,4% và 1,5%"
+  "20:18 Vĩ mô 7682: Theo ECB, tăng trưởng GDP khu vực đồng euro dự báo đạt 1,1% năm 2026, 1,4% năm 2027 và 1,4% năm 2028, so với dự báo tháng 9 lần lượt là 0,9%, 1,4% và 1,5%",
+  "20:20 Vĩ mô 7683: Theo ECB, lạm phát trung bình dự báo đạt 2,0% vào năm 2029",
+  "20:21 Vĩ mô 7684: Theo ECB, tăng trưởng GDP khu vực đồng euro dự báo đạt 1,4% năm 2029",
+  "20:22 Năng lượng 7685: Naftogaz cho biết Nga tấn công các cơ sở sản xuất khí đốt ở vùng Kharkiv",
+  "20:23 Vĩ mô 7686: Trái phiếu Đức tiếp tục giảm, lợi suất kỳ hạn 2 năm tăng 8 điểm cơ bản lên 2,99%"
  ]
 }
