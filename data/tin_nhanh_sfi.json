@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14860,
+  "SFI Thông tin FA": 14863,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2033
  },
@@ -2539,13 +2539,13 @@
   "20f955f35aa9",
   "0a6b3c44f749",
   "ee629b6191eb",
-  "b3022db5e44b"
+  "b3022db5e44b",
+  "c1505581e71d",
+  "45f715fc5485",
+  "728d5a3d2493"
  ],
- "luot": "2026-12-17 20:10",
+ "luot": "2026-12-17 20:15",
  "bai": [
-  "21:00 Vĩ mô 7391: Bowman (Fed): Đang theo dõi xem giá dầu giảm có duy trì không và liệu đà đầu tư mạnh vào siêu trí tuệ có thể tiếp tục hay không",
-  "21:02 Vĩ mô 7392: Bowman (Fed): Cần xem xét liệu tác động của dữ liệu gần đây có cho phép đưa ra quyết định chính sách dựa trên dự báo hướng tới tương lai, thay vì phản ứng với…",
-  "21:03 Vĩ mô 7394: Bowman (Fed): Việc tài trợ phức tạp và vòng lặp trong xây dựng trung tâm dữ liệu khiến việc đánh giá rủi ro trở nên khó khăn hơn",
   "21:04 Vĩ mô 7395: Bowman (Fed): Kỳ vọng việc áp dụng AI sẽ nâng cao năng suất và giảm áp lực lạm phát",
   "21:05 Nông sản 7396: Trung Quốc công bố danh sách 100 giống và 33 gói kỹ thuật cải tiến cho lúa, lúa mì, ngô, đậu tương và cải dầu năm 2027",
   "21:06 Vĩ mô 7397: Bowman (Fed): Các ngân hàng lớn nhất Mỹ đối mặt với rủi ro từ AI nhưng có mức vốn hóa tốt",
@@ -2742,6 +2742,9 @@
   "20:01 Kim loại 7655: Giá bạc kỳ hạn New York tăng 5,0% lên 43,86 USD/ounce. Giá bạc giao ngay tăng 3,0% lên 43,65 USD/ounce, trong khi giá vàng giao ngay tăng hơn 0,9%",
   "20:02 Kim loại 7656: Giá vàng giao ngay tăng 1% trong phiên lên 3.694,46 USD/ounce",
   "20:03 Kim loại 7657: Giá palladium giao ngay tăng gần 5% lên 927 USD/ounce",
-  "20:03 Kim loại 7658: Hợp đồng bạc Thượng Hải có khối lượng giao dịch lớn nhất tăng 4% trong phiên lên 10.495 nhân dân tệ/kg"
+  "20:03 Kim loại 7658: Hợp đồng bạc Thượng Hải có khối lượng giao dịch lớn nhất tăng 4% trong phiên lên 10.495 nhân dân tệ/kg",
+  "20:13 Kim loại 7659: Theo Nhóm Nghiên cứu Niken Quốc tế (INSG), thị trường niken sơ cấp toàn cầu thặng dư 109.000 tấn trong 10 tháng đầu năm 2026",
+  "20:13 Kim loại 7660: Theo Nhóm Nghiên cứu Niken Quốc tế (INSG), sản lượng khai thác niken toàn cầu giảm 2,3% so với cùng kỳ năm trước tính đến thời điểm hiện tại",
+  "20:14 Kim loại 7661: Theo Nhóm Nghiên cứu Niken Quốc tế (INSG), sản lượng khai thác niken toàn cầu tính đến thời điểm hiện tại giảm 0,2% so với cùng kỳ năm trước"
  ]
 }
