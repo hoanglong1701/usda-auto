@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14828,
+  "SFI Thông tin FA": 14829,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2031
  },
@@ -2505,11 +2505,11 @@
   "0c4cca70013f",
   "709daf2782b3",
   "e53f209bc703",
-  "4100b10f7a8d"
+  "4100b10f7a8d",
+  "f1695ae357e7"
  ],
- "luot": "2026-12-17 18:59",
+ "luot": "2026-12-17 19:00",
  "bai": [
-  "17:01 Vĩ mô 7345: Đồng yên đang trong vùng có thể kích hoạt can thiệp trước cuộc họp BOJ và kỳ nghỉ Giáng sinh",
   "17:08 Vĩ mô 7346: Lạm phát Anh thấp hơn dự báo, nhà đầu tư giảm kỳ vọng tăng lãi suất của BoE",
   "17:39 Năng lượng 7349: Đức sẽ tổ chức thêm một đợt đấu thầu quyền chọn khí tự nhiên từ ngày 18/01 đến 01/02",
   "17:44 Năng lượng 7353: Giá khí tự nhiên châu Âu có thời điểm giảm hơn 5%, xuống 68,01 euro/MWh",
@@ -2708,6 +2708,7 @@
   "18:05 Nông sản 7621: Mưa lớn ở Trung Tây giúp đồng cỏ phục hồi nhưng gây khó khăn cho chăn nuôi bò",
   "18:05 Nông sản 7622: RI đang nhắm tới 1 triệu hecta đất nông nghiệp để tự cung tự cấp đậu tương",
   "18:08 Năng lượng 7623: Tàu chở dầu bị vật thể không xác định đâm trúng ở eo biển Hormuz",
-  "18:19 Vĩ mô 7624: Theo Commerzbank, quyết định lãi suất ECB có thể tác động hạn chế lên đồng euro"
+  "18:19 Vĩ mô 7624: Theo Commerzbank, quyết định lãi suất ECB có thể tác động hạn chế lên đồng euro",
+  "18:59 Năng lượng 7625: Burnham (Thủ tướng Anh): Kế hoạch 10 năm nhằm đưa chi phí năng lượng của Anh ngang bằng các nước châu Âu"
  ]
 }
