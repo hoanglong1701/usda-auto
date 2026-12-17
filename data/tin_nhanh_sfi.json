@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14959,
+  "SFI Thông tin FA": 14961,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2041
  },
@@ -2629,11 +2629,11 @@
   "d02ac2698ebf",
   "1ec339aa0efd",
   "02324fb29682",
-  "37f294a48343"
+  "37f294a48343",
+  "80da3e576849"
  ],
- "luot": "2026-12-17 22:50",
+ "luot": "2026-12-17 22:55",
  "bai": [
-  "08:15 Năng lượng 7484: Các hợp đồng dầu tương lai được giao dịch sôi động nhất tại Trung Quốc tăng mạnh",
   "08:21 Vĩ mô 7485: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 262,5 tỷ nhân dân tệ, với tổng giá trị chào mua và trao thầu là 262,5 tỷ nhân dân tệ",
   "08:29 Năng lượng 7486: Giá dầu tăng ở châu Á nhờ rủi ro nguồn cung Trung Đông",
   "08:29 Kim loại 7487: Giá thiếc giao ngay tại London tăng hơn 2% trong phiên lên 41.165 USD/tấn. Hợp đồng thiếc giao dịch sôi động nhất tại Thượng Hải tăng 2% lên 322.780 nhân dân…",
@@ -2832,6 +2832,7 @@
   "22:36 Năng lượng 7745: Iran tấn công ít nhất tám tàu chở dầu trong một ngày",
   "22:43 Năng lượng 7746: Theo Fitch, nguồn cung dầu toàn cầu dư thừa sẽ sâu hơn trong năm 2027, gây sức ép lên giá",
   "22:44 Năng lượng 7747: Theo Fitch Ratings, giá dầu sẽ giảm trong năm 2027, nhưng phần bù rủi ro địa chính trị vẫn duy trì",
-  "22:44 Vĩ mô 7748: Lutnick (Bộ trưởng Thương mại Mỹ): Cho rằng Bộ trưởng Tài chính Bessent và Đại diện Thương mại Greer có liên quan đến danh sách thực thể và vấn đề Trung Quốc"
+  "22:44 Vĩ mô 7748: Lutnick (Bộ trưởng Thương mại Mỹ): Cho rằng Bộ trưởng Tài chính Bessent và Đại diện Thương mại Greer có liên quan đến danh sách thực thể và vấn đề Trung Quốc",
+  "22:55 Vĩ mô 7749: Lutnick (Bộ trưởng Thương mại Mỹ): Sắp có quy định về việc nước ngoài lạm dụng các trung tâm dữ liệu đặt tại Mỹ"
  ]
 }
