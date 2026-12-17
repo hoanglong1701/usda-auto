@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15005,
+  "SFI Thông tin FA": 15007,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2046
  },
@@ -2649,11 +2649,11 @@
   "fb741343be2c",
   "57e508f1b6f9",
   "5abd39ff5784",
-  "a077206b06d7"
+  "a077206b06d7",
+  "0e43c69fac4e"
  ],
- "luot": "2026-12-18 02:55",
+ "luot": "2026-12-18 03:00",
  "bai": [
-  "12:26 Năng lượng 7564: Tàu chở dầu bị vật thể bay không xác định tấn công tại eo biển Hormuz",
   "12:31 Nông sản 7565: Giá gạo Việt Nam FOB giảm ngày 17/12/2026 0,33 EUR/kg",
   "12:43 Nguyên liệu công nghiệp 7566: Giá dầu cọ ổn định tại Ấn Độ, 17/12/2026",
   "12:56 Vĩ mô 7567: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm tăng 9,5 điểm cơ bản lên 2,655%",
@@ -2852,6 +2852,7 @@
   "02:09 Vĩ mô 7770: Banxico giữ lãi suất chuẩn ở mức 6,25%, đúng như dự báo",
   "02:31 Năng lượng 7771: Giá chốt phiên hợp đồng tương lai dầu WTI ở mức 81,51 USD/thùng, tăng 3,17 USD, tương đương 4,05%",
   "02:42 Năng lượng 7772: Giá chốt phiên hợp đồng tương lai dầu Brent ở mức 89,66 USD/thùng, tăng 3,48 USD, tương đương 4,04%",
-  "02:47 Vĩ mô 7773: Chỉ số USD (DXY) giảm 0,50% trong phiên, xuống 106.06"
+  "02:47 Vĩ mô 7773: Chỉ số USD (DXY) giảm 0,50% trong phiên, xuống 106.06",
+  "02:57 Vĩ mô 7774: Trump: Nghĩ rằng Mỹ sẽ gia hạn thỏa thuận thương mại với Trung Quốc"
  ]
 }
