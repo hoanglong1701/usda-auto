@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14878,
+  "SFI Thông tin FA": 14885,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2034
  },
@@ -2569,17 +2569,17 @@
   "862455d8c15b",
   "19bfcd9c8090",
   "20c7e2ec73b5",
-  "556d0634ea12"
+  "556d0634ea12",
+  "bad233e8cce0",
+  "4aed1ee8148d",
+  "e9c29ea933ab",
+  "bf91bd751356",
+  "a3225a98f824",
+  "6c20673b0470",
+  "231a1610011a"
  ],
- "luot": "2026-12-17 20:30",
+ "luot": "2026-12-17 20:35",
  "bai": [
-  "22:31 Kim loại 7422: Niken kỳ hạn ba tháng của LME giảm xuống 14.915 USD/tấn, mức thấp nhất trong 12 tháng, giảm 0,6% trong ngày",
-  "22:31 Năng lượng 7423: Tồn kho dầu sưởi EIA của Mỹ tăng 159.000 thùng trong tuần kết thúc ngày 11 tháng 12, so với mức giảm 938.000 thùng trong tuần trước",
-  "22:31 Năng lượng 7424: Nhập khẩu sản phẩm đã lọc của EIA của Mỹ giảm 195.000 thùng/ngày trong tuần kết thúc ngày 11 tháng 12, so với mức tăng 111.000 thùng/ngày của tuần trước",
-  "22:31 Năng lượng 7425: Tồn kho xăng EIA của Mỹ đã tăng 3,109 triệu thùng trong tuần kết thúc ngày 11 tháng 12, so với kỳ vọng tăng 2,3 triệu thùng và mức tăng 4,415 triệu thùng trước…",
-  "22:31 Năng lượng 7426: Tồn kho dầu thô EIA của Mỹ giảm 2,074 triệu thùng trong tuần kết thúc ngày 11 tháng 12, so với kỳ vọng tăng 453.000 thùng và tăng 2,361 triệu thùng vào tuần…",
-  "22:31 Năng lượng 7427: Tồn kho dầu thô của EIA tại Cushing, Oklahoma, giảm 257.000 thùng trong tuần kết thúc ngày 11/12, so với mức giảm 532.000 thùng vào tuần trước",
-  "22:31 Năng lượng 7428: Đầu vào dầu thô của nhà máy lọc dầu EIA của Mỹ đã giảm 272.000 thùng/ngày trong tuần kết thúc ngày 11 tháng 12, so với mức tăng 37.000 thùng/ngày trước đó",
   "22:31 Năng lượng 7429: Tỷ lệ vận hành nhà máy lọc dầu Mỹ trong tuần kết thúc ngày 11/12 đạt 96,9%, thấp hơn mức dự báo 97,6% và mức 97,7% của kỳ trước",
   "22:31 Năng lượng 7430: Theo EIA, nhu cầu dầu thô ngầm định của Mỹ trong tuần kết thúc 11/12 đạt 19,998 triệu thùng/ngày, giảm so với 20,322 triệu thùng/ngày của tuần trước",
   "22:31 Năng lượng 7431: Theo EIA, nhu cầu xăng ngầm định của Mỹ trong tuần kết thúc 11/12 đạt 9,3849 triệu thùng/ngày, giảm so với 9,6204 triệu thùng/ngày của tuần trước",
@@ -2772,6 +2772,13 @@
   "20:22 Năng lượng 7685: Naftogaz cho biết Nga tấn công các cơ sở sản xuất khí đốt ở vùng Kharkiv",
   "20:23 Vĩ mô 7686: Trái phiếu Đức tiếp tục giảm, lợi suất kỳ hạn 2 năm tăng 8 điểm cơ bản lên 2,99%",
   "20:29 Nông sản 7687: Giá phân bón có thể tiếp tục ở mức cao trong năm 2027 khi eo biển Hormuz làm gián đoạn nguồn cung toàn cầu",
-  "20:30 Vĩ mô 7688: Healey: Chính phủ Burnham trình đánh giá chi tiêu đầu tiên vào mùa thu 2027"
+  "20:30 Vĩ mô 7688: Healey: Chính phủ Burnham trình đánh giá chi tiêu đầu tiên vào mùa thu 2027",
+  "20:30 Vĩ mô 7689: Chỉ số đơn đặt hàng mới của ngành sản xuất vùng Philadelphia (Fed) tháng 12 ở Mỹ 21,5 | Kỳ trước: -0,4",
+  "20:30 Vĩ mô 7690: Chỉ số giá đầu vào ngành sản xuất vùng Philadelphia (Fed) của Mỹ tháng 12 giảm xuống 51,3 từ 58.2",
+  "20:30 Vĩ mô 7691: Chỉ số việc làm ngành sản xuất vùng Philadelphia (Fed) của Mỹ tháng 12 giảm xuống 5,3 từ 11.6",
+  "20:30 Vĩ mô 7692: Chỉ số sản xuất vùng Philadelphia (Fed) của Mỹ tháng 12 giảm xuống 2,3 | Dự báo 12; Kỳ trước: 6,3",
+  "20:31 Vĩ mô 7693: Chỉ số chỉ số giao hàng ngành sản xuất vùng Philadelphia (Fed) tháng 12 ở Mỹ 26,7 | Dự báo: -; Kỳ trước: 25,7",
+  "20:31 Vĩ mô 7694: Chỉ số giá nhận được ngành sản xuất vùng Philadelphia (Fed) tháng 12 ở Mỹ giảm xuống 23,2 từ mức 47 trước đó",
+  "20:34 Vĩ mô 7695: Euro nhích lên sau khi ECB tăng lãi suất 25 điểm cơ bản"
  ]
 }
