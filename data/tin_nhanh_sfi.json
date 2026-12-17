@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14741,
+  "SFI Thông tin FA": 14742,
   "SFI - Báo cáo hàng hóa": 450,
   "SFI Thông tin Nông sản": 2014
  },
@@ -2442,11 +2442,11 @@
   "04be5e80b941",
   "6bdcc1d5ff9e",
   "229e44221a7f",
-  "750b1bc56e86"
+  "750b1bc56e86",
+  "ecb60134f010"
  ],
- "luot": "2026-12-17 10:15",
+ "luot": "2026-12-17 10:17",
  "bai": [
-  "11:26 Năng lượng 7219: Giá dầu nhập khẩu của Nhật Bản tính bằng yen đạt mức cao kỷ lục trong tháng 11 trong bối cảnh chiến sự Iran tiếp diễn",
   "11:30 Năng lượng 7220: Giá dầu nhập khẩu của Nhật Bản bằng yen đạt mức kỷ lục, tăng 82,1% so với cùng kỳ",
   "11:38 Nông sản 7221: Nhiều nhà chăn nuôi lợn hàng đầu Trung Quốc có chỉ số PSY trên 30",
   "12:13 Năng lượng 7223: Số người thiệt mạng trong vụ nổ mỏ than ở Ấn Độ tăng lên 18 người, là thảm họa tồi tệ nhất trong hai thập kỷ qua",
@@ -2645,6 +2645,7 @@
   "09:30 Vĩ mô 7494: Hợp đồng paraxylene giao dịch sôi động nhất tại Trung Quốc chạm mức tăng giới hạn 6% trong ngày, lên 8.298 nhân dân tệ/tấn",
   "09:32 Nguyên liệu công nghiệp 7495: Giá dầu cọ lên đỉnh 1 tháng nhờ kỳ vọng nhu cầu",
   "09:51 Vĩ mô 7500: Pulte (FHFA): Fed nên cắt giảm lãi suất",
-  "10:11 Vĩ mô 7503: Hợp đồng ethylene glycol giao dịch sôi động nhất tại Trung Quốc chạm mức tăng giới hạn trong ngày, tăng 5,98% lên 5.191 nhân dân tệ/tấn"
+  "10:11 Vĩ mô 7503: Hợp đồng ethylene glycol giao dịch sôi động nhất tại Trung Quốc chạm mức tăng giới hạn trong ngày, tăng 5,98% lên 5.191 nhân dân tệ/tấn",
+  "10:16 Kim loại 7504: Giá palladium giao ngay tăng 1,30% trong ngày, vượt mốc 900 USD/ounce"
  ]
 }
