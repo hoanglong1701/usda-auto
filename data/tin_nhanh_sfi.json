@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14739,
+  "SFI Thông tin FA": 14740,
   "SFI - Báo cáo hàng hóa": 450,
   "SFI Thông tin Nông sản": 2014
  },
@@ -2440,11 +2440,11 @@
   "bc22a109a22c",
   "49ba0ef437c8",
   "04be5e80b941",
-  "6bdcc1d5ff9e"
+  "6bdcc1d5ff9e",
+  "229e44221a7f"
  ],
- "luot": "2026-12-17 09:50",
+ "luot": "2026-12-17 09:55",
  "bai": [
-  "11:03 Vĩ mô 7191: Goldman Sachs dự báo Fed sẽ tăng lãi suất 25 điểm cơ bản vào tháng 1/2027, sớm hơn dự báo trước đó là tăng vào tháng 3",
   "11:08 Vĩ mô 7217: Bộ Tài chính Trung Quốc chào bán tín phiếu kỳ hạn 6 tháng với lợi suất 1,0159%, theo giao dịch viên",
   "11:26 Năng lượng 7219: Giá dầu nhập khẩu của Nhật Bản tính bằng yen đạt mức cao kỷ lục trong tháng 11 trong bối cảnh chiến sự Iran tiếp diễn",
   "11:30 Năng lượng 7220: Giá dầu nhập khẩu của Nhật Bản bằng yen đạt mức kỷ lục, tăng 82,1% so với cùng kỳ",
@@ -2643,6 +2643,7 @@
   "09:09 Năng lượng 7492: Iran mở rộng tấn công tàu thuyền ra ngoài eo biển Hormuz, nhắm vào vịnh Ba Tư",
   "09:19 Kim loại 7493: Thái Lan phê duyệt thuế xuất khẩu 50% đối với một số phế liệu kim loại",
   "09:30 Vĩ mô 7494: Hợp đồng paraxylene giao dịch sôi động nhất tại Trung Quốc chạm mức tăng giới hạn 6% trong ngày, lên 8.298 nhân dân tệ/tấn",
-  "09:32 Nguyên liệu công nghiệp 7495: Giá dầu cọ lên đỉnh 1 tháng nhờ kỳ vọng nhu cầu"
+  "09:32 Nguyên liệu công nghiệp 7495: Giá dầu cọ lên đỉnh 1 tháng nhờ kỳ vọng nhu cầu",
+  "09:51 Vĩ mô 7500: Pulte (FHFA): Fed nên cắt giảm lãi suất"
  ]
 }
