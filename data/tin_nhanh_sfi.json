@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14755,
+  "SFI Thông tin FA": 14756,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2015
  },
@@ -2449,11 +2449,11 @@
   "c68aba760f92",
   "eb66001b94cd",
   "10261e21c54d",
-  "37a1b1cc98fb"
+  "37a1b1cc98fb",
+  "f37404ecf13a"
  ],
- "luot": "2026-12-17 12:25",
+ "luot": "2026-12-17 12:30",
  "bai": [
-  "12:50 Vĩ mô 7230: LGT hạ dự báo USD/JPY, kỳ vọng yên được hỗ trợ dài hạn mạnh hơn",
   "12:59 Nông sản 7231: Giá gạo giảm nhẹ tại Việt Nam và Ấn Độ, ngày 16/12/2026 0,33 EUR/kg FOB",
   "13:05 Nguyên liệu công nghiệp 7232: Giá dầu cọ ổn định tại Ấn Độ, ngày 16/12/2026 chuyển dịch nhập khẩu",
   "13:19 Vĩ mô 7233: Thành viên ủy ban đầu tư Kevin Thozet cho biết",
@@ -2652,6 +2652,7 @@
   "10:49 Vĩ mô 7520: Nhu cầu đấu thầu trái phiếu 20 năm Nhật Bản thấp hơn mức trung bình 12 tháng",
   "11:00 Vĩ mô 7533: Phiên đấu thầu trái phiếu chính phủ kỳ hạn 20 năm của Nhật Bản yếu, đẩy lợi suất trái phiếu 10 năm tăng 9 điểm cơ bản lên 2,650%",
   "12:05 Nông sản 7562: Bộ Quốc phòng Nga cho biết một tàu chở hàng quân sự bị trúng đòn ở Biển Đen",
-  "12:15 Vĩ mô 7563: Cổ phiếu Tiệm ăn Tây An (Xi'an Catering) của Trung Quốc tăng hơn 7% trong phiên chiều, sau khi trước đó chạm mức giảm sàn 10%"
+  "12:15 Vĩ mô 7563: Cổ phiếu Tiệm ăn Tây An (Xi'an Catering) của Trung Quốc tăng hơn 7% trong phiên chiều, sau khi trước đó chạm mức giảm sàn 10%",
+  "12:26 Năng lượng 7564: Tàu chở dầu bị vật thể bay không xác định tấn công tại eo biển Hormuz"
  ]
 }
