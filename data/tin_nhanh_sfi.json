@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14889,
+  "SFI Thông tin FA": 14901,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2036
  },
@@ -2579,21 +2579,21 @@
   "231a1610011a",
   "130630acfd85",
   "ec31aa81d6a1",
-  "e99abbf82d30"
+  "e99abbf82d30",
+  "ab2866ab481c",
+  "df8ec32b9af5",
+  "0b77c1bea19c",
+  "3aa1ddb75bf2",
+  "4714be8b0c10",
+  "12fbd63b582f",
+  "8f9dd863bbcf",
+  "0b0bb81e2550",
+  "6b20a1768f96",
+  "9f5b62ff508c",
+  "9515224f4e21"
  ],
- "luot": "2026-12-17 20:45",
+ "luot": "2026-12-17 21:04",
  "bai": [
-  "22:31 Năng lượng 7432: Theo EIA, nhu cầu nhiên liệu chưng cất ngầm định của Mỹ trong tuần kết thúc 11/12 đạt 5,56 triệu thùng/ngày, tăng so với 4,743 triệu thùng/ngày của tuần trước",
-  "22:34 Năng lượng 7433: Theo EIA, sản lượng xăng Mỹ trong tuần kết thúc 11/12 giảm 22.000 thùng/ngày (kỳ trước: giảm 286.000 thùng/ngày)",
-  "22:34 Năng lượng 7434: Theo EIA, sản lượng nhiên liệu chưng cất của Mỹ trong tuần kết thúc 11/12 tăng 24.000 thùng/ngày (kỳ trước: giảm 59.000 thùng/ngày)",
-  "22:35 Năng lượng 7435: Hợp đồng tương lai dầu thô SC của Trung Quốc tăng 4% trong phiên lên 556,20 nhân dân tệ/thùng",
-  "22:44 Năng lượng 7436: Theo khảo sát quý IV của Fed Dallas, hoạt động dầu khí tại Texas, Louisiana và New Mexico tăng chậm lại, trong khi sản lượng dầu khí tăng nhanh hơn",
-  "22:47 Năng lượng 7437: Theo Fed Dallas, sản lượng dầu khí tăng nhanh hơn trong quý IV, trong khi hoạt động dầu khí tại Texas, Louisiana và New Mexico tăng chậm hơn",
-  "22:52 Vĩ mô 7438: EU và Ấn Độ ký hiệp định thương mại, giảm bớt phụ thuộc vào Mỹ",
-  "22:57 Nông sản 7439: Theo dự báo, Romania có thể thu hoạch hơn 13 triệu tấn lúa mì trong năm 2027",
-  "23:00 Vĩ mô 7440: CPI của Nga tháng 11 tăng 7,29% so với cùng kỳ năm trước, cao hơn mức 6,87% của tháng 10 và cao hơn mức dự báo 7,2%, theo Rosstat",
-  "23:02 Vĩ mô 7441: Rosstat cho biết CPI tháng 11 của Nga tăng 0,81% so với tháng trước, so với kỳ vọng tăng 0,8% từ khảo sát",
-  "23:33 Vĩ mô 7442: Lãi suất đấu thầu tín phiếu kỳ hạn 4 tháng ngày 16/12 ở mức cao nhất 4,365%, so với 4,34% của lần trước",
   "23:41 Nông sản 7443: Rủi ro mùa vụ tại Brazil có thể thúc đẩy đà tăng giá ngô và đậu tương vào mùa đông",
   "23:52 Năng lượng 7444: Cơ quan Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo xác nhận một vụ tấn công vào tàu chở dầu ngoài khơi Djibouti",
   "00:01 Năng lượng 7445: IRGC Iran cáo buộc 4 tàu chở dầu trúng thủy lôi ở eo biển Hormuz",
@@ -2782,6 +2782,17 @@
   "20:34 Vĩ mô 7695: Euro nhích lên sau khi ECB tăng lãi suất 25 điểm cơ bản",
   "20:35 Nông sản 7696: Theo Điện Kremlin, ngừng bắn tạm thời Nga–Ukraine sẽ mở rộng ra Biển Đen nếu Kyiv không tấn công",
   "20:41 Vĩ mô 7697: Goolsbee (Fed): Thị trường lao động có vẻ khá ổn định",
-  "20:45 Vĩ mô 7698: Goolsbee (Fed): Cần tiếp tục cảnh giác với áp lực giá liên quan đến AI có thể gây quá nhiệt"
+  "20:45 Vĩ mô 7698: Goolsbee (Fed): Cần tiếp tục cảnh giác với áp lực giá liên quan đến AI có thể gây quá nhiệt",
+  "20:46 Vĩ mô 7699: ECB tăng lãi suất 25 điểm cơ bản như dự kiến và nâng dự báo lạm phát; lợi suất trái phiếu khu vực euro tăng",
+  "20:50 Năng lượng 7700: Giá khí tự nhiên tương lai Mỹ giảm 5% khi sản lượng gần mức kỷ lục và tồn kho đủ đáp ứng nhu cầu sưởi ấm mùa đông",
+  "20:52 Vĩ mô 7701: Lagarde (ECB): Thị trường lao động vẫn kiên cường nhưng đang có một số dấu hiệu suy yếu",
+  "20:56 Kim loại 7702: INSG: Thị trường niken toàn cầu thặng dư 109.000 tấn trong 10 tháng đầu năm",
+  "20:58 Vĩ mô 7703: Lagarde (ECB): Lạm phát trung hạn sẽ duy trì ổn định quanh mục tiêu",
+  "20:58 Vĩ mô 7704: Goolsbee (Fed): Fed không nên cam kết về lộ trình lãi suất mà cần tập trung vào dữ liệu",
+  "20:59 Vĩ mô 7705: Lagarde (ECB): Dự báo kinh tế đã tính đến việc giá tăng do triển khai ETS2, hệ thống giao dịch phát thải thứ hai của EU",
+  "20:59 Vĩ mô 7706: Goolsbee (Fed): Fed không nên cam kết trước lộ trình lãi suất, lạm phát vẫn là mối lo hàng đầu",
+  "20:59 Vĩ mô 7707: Lagarde (ECB): Hầu hết các thước đo kỳ vọng lạm phát dài hạn đang ở quanh mức 2%",
+  "21:00 Vĩ mô 7708: Lagarde (ECB): Xung đột có thể khiến giá năng lượng duy trì ở mức cao trong thời gian dài hơn",
+  "21:03 Năng lượng 7709: Các ngân hàng lớn nâng dự báo giá dầu Brent năm 1927 - khảo sát của WSJ"
  ]
 }
