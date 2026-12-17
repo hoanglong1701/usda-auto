@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14855,
+  "SFI Thông tin FA": 14856,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2033
  },
@@ -2534,11 +2534,11 @@
   "b114776131aa",
   "258af8e8b1ed",
   "db478a94ed88",
-  "336053b379b2"
+  "336053b379b2",
+  "3243cda578ab"
  ],
- "luot": "2026-12-17 19:55",
+ "luot": "2026-12-17 20:00",
  "bai": [
-  "20:33 Vĩ mô 7384: Lợi suất trái phiếu Kho bạc Mỹ hầu như không đổi sau dữ liệu doanh số bán lẻ",
   "20:40 Nông sản 7386: Theo USDA, dự báo giá lúa mì tháng 12 giảm 0,10 USD khi nguồn cung thế giới bắt đầu gia tăng",
   "20:42 Kim loại 7387: EU dỡ hạn chế xuất khẩu phế liệu sang Ấn Độ trước thềm hiệp định thương mại",
   "20:42 Vĩ mô 7388: Bộ trưởng Tài chính Mỹ Bessent và Bộ trưởng Tài chính Anh Healey đã thảo luận về các diễn biến trên thị trường trái phiếu châu Âu",
@@ -2737,6 +2737,7 @@
   "19:23 Kim loại 7650: Citigroup cho rằng điện khí hóa vẫn là động lực dài hạn tích cực đối với đồng và là động lực cầu mang tính cấu trúc; xu hướng vẫn còn nguyên",
   "19:34 Vĩ mô 7651: Hammack (Fed): Fed sẽ cần tăng lãi suất thêm \"vài lần nữa trong năm 2027\"",
   "19:47 Nguyên liệu công nghiệp 7652: Giá đường sẽ dịu bớt trong những ngày tới do nhập khẩu và sản lượng cao hơn làm tăng nguồn cung, Thư ký Bộ Thực phẩm cho biết",
-  "19:51 Vĩ mô 7653: Hammack (Fed): Fed cần tăng lãi suất thêm vài lần nữa trong năm 2027"
+  "19:51 Vĩ mô 7653: Hammack (Fed): Fed cần tăng lãi suất thêm vài lần nữa trong năm 2027",
+  "20:00 Năng lượng 7654: Các hợp đồng tương lai nội địa Trung Quốc tăng đồng loạt khi mở phiên đêm"
  ]
 }
