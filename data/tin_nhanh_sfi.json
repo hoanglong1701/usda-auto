@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14795,
+  "SFI Thông tin FA": 14797,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2025
  },
@@ -2482,11 +2482,11 @@
   "05b318830c2d",
   "578356a9c3ba",
   "e4078a883e3c",
-  "bd46605d299d"
+  "bd46605d299d",
+  "6ea48564023a"
  ],
- "luot": "2026-12-17 16:00",
+ "luot": "2026-12-17 16:05",
  "bai": [
-  "15:17 Vĩ mô 7315: PMI Pháp cho thấy hoạt động kinh doanh đình trệ trước bầu cử tổng thống 2027",
   "15:19 Vĩ mô 7316: PMI sản xuất sơ bộ tháng 12 ở Pháp tăng lên mức cao nhất trong hai tháng, và chỉ số đầu ra cũng đạt mức cao nhất hai tháng",
   "15:21 Vĩ mô 7317: Lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm giảm xuống 4,629%, mức thấp nhất trong ba tháng",
   "15:23 Vĩ mô 7318: Phó Giám đốc Hải quan Trung Quốc Vương Quân thảo luận với đại diện UNIDO về miễn thuế cho châu Phi",
@@ -2685,6 +2685,7 @@
   "15:36 Nông sản 7595: Giá gạo ở Việt Nam và Ấn Độ giảm nhẹ, ngày 17/12/2026",
   "15:36 Nông sản 7596: Giá lúa mạch ổn định ở Ukraine và EU, ngày 17/12/2026 0,13 EUR/kg FCA",
   "15:48 Nông sản 7597: Giá đậu tương tại Trung Quốc FOB tăng, ngày 17/12/2026 0,85 EUR/kg FOB",
-  "16:00 Năng lượng 7599: Nguồn cung LNG cải thiện đưa giá khí châu Âu trên đà giảm 13% trong tuần"
+  "16:00 Năng lượng 7599: Nguồn cung LNG cải thiện đưa giá khí châu Âu trên đà giảm 13% trong tuần",
+  "16:02 Kim loại 7600: Theo LME, tồn kho nhôm giảm 375 tấn, đồng giảm 750 tấn, thiếc giảm 15 tấn, chì giảm 1.875 tấn và niken giảm 1.134 tấn; kẽm không đổi"
  ]
 }
