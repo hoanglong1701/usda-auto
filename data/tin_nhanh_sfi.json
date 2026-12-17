@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 14733,
+  "SFI Thông tin FA": 14734,
   "SFI - Báo cáo hàng hóa": 450,
-  "SFI Thông tin Nông sản": 2012
+  "SFI Thông tin Nông sản": 2013
  },
  "hash": [
   "42fcba482763",
@@ -2435,11 +2435,11 @@
   "f4901f49820b",
   "22d77e40d59e",
   "4afa694a67dd",
-  "b680bcd8d33d"
+  "b680bcd8d33d",
+  "72d5317c0eae"
  ],
- "luot": "2026-12-17 09:00",
+ "luot": "2026-12-17 09:05",
  "bai": [
-  "10:01 Năng lượng 7156: Hợp đồng than cốc giao dịch nhiều nhất tại Trung Quốc tăng 4% trong phiên, lên 1.395,50 nhân dân tệ/tấn",
   "10:22 Vĩ mô 7181: Ngân hàng Phát triển Trung Quốc phát hành hơn 1,4 nghìn tỷ nhân dân tệ dưới dạng cho vay cơ sở hạ tầng trong tháng 1 đến tháng 11",
   "10:36 Nguyên liệu công nghiệp 7186: Thị trường dầu cọ bước vào năm 2027 với nguồn cung dồi dào trong kho nhưng nguồn cung thực tế thắt chặt",
   "10:37 Năng lượng 7187: Phillips 66 đề xuất đường ống nhằm giảm áp lực giá nhiên liệu tại California",
@@ -2638,6 +2638,7 @@
   "08:29 Năng lượng 7486: Giá dầu tăng ở châu Á nhờ rủi ro nguồn cung Trung Đông",
   "08:29 Kim loại 7487: Giá thiếc giao ngay tại London tăng hơn 2% trong phiên lên 41.165 USD/tấn. Hợp đồng thiếc giao dịch sôi động nhất tại Thượng Hải tăng 2% lên 322.780 nhân dân…",
   "08:33 Năng lượng 7488: Giá dầu tăng khi các vụ tấn công tàu chở dầu tại Trung Đông làm sống lại lo ngại về nguồn cung",
-  "08:48 Kim loại 7490: Theo ANZ, cổ phiếu công nghệ phục hồi, kỳ vọng thắt chặt nguồn cung hỗ trợ đồng"
+  "08:48 Kim loại 7490: Theo ANZ, cổ phiếu công nghệ phục hồi, kỳ vọng thắt chặt nguồn cung hỗ trợ đồng",
+  "09:01 Năng lượng 7491: Theo The Wall Street Journal, Iran đã mở rộng các cuộc tấn công nhắm vào tàu thuyền chở đủ loại hàng hóa, từ khí tự nhiên đến dê"
  ]
 }
