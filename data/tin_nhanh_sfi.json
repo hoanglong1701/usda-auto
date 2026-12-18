@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15046,
+  "SFI Thông tin FA": 15052,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2047
  },
@@ -2682,16 +2682,16 @@
   "8e9f07394f72",
   "1a6960c4ff84",
   "1ea65d0fb415",
-  "680665cc8281"
+  "680665cc8281",
+  "a5061770bfcf",
+  "ca11e1abd009",
+  "68f02cb4f69b",
+  "4fe28dd69885",
+  "b17079a402b4",
+  "2924ff09b764"
  ],
- "luot": "2026-12-18 09:50",
+ "luot": "2026-12-18 09:55",
  "bai": [
-  "16:02 Kim loại 7600: Theo LME, tồn kho nhôm giảm 375 tấn, đồng giảm 750 tấn, thiếc giảm 15 tấn, chì giảm 1.875 tấn và niken giảm 1.134 tấn; kẽm không đổi",
-  "16:06 Nguyên liệu công nghiệp 7601: Giá đường tại Brazil nhích lên, 17/12/2026 0,512 EUR/kg FOB",
-  "16:14 Năng lượng 7602: Hải quân Iran cho biết một tàu chở dầu đã va phải thủy lôi ở phía đông eo biển Hormuz sáng nay, theo Fars News",
-  "16:44 Nông sản 7605: Lukashenko (Tổng thống Belarus): Belarus sẽ ủng hộ hành lang nhân đạo đề xuất cho ngũ cốc Ukraine nếu Ukraine, Nga và Mỹ đạt được thỏa thuận",
-  "16:44 Nông sản 7606: Điện Kremlin cho biết điều khoản ngừng bắn dịp lễ không đề cập đến Biển Đen",
-  "16:46 Nông sản 7607: Điện Kremlin cho biết không có đàm phán về an toàn Biển Đen, kể cả với EU và Mỹ",
   "16:48 Nông sản 7608: Điện Kremlin cho biết chưa có cuộc thảo luận cụ thể nào với EU hoặc Mỹ về an ninh vận tải biển ở Biển Đen",
   "16:48 Nông sản 7609: Xuất khẩu lúa mì biển của Nga và Ukraine dự kiến giảm 16% vào năm tới",
   "17:00 Vĩ mô 7610: Lạm phát CPI tháng 11 ở Eurozone: CPI, (MoM) (bản cuối): -0,6% | dự báo -0,6% | trước -0,6%",
@@ -2885,6 +2885,12 @@
   "09:14 Năng lượng 7810: Theo Goldman Sachs, mô hình chênh lệch Brent-WTI (Cushing) mới dự báo mức chênh lệch trung bình 7 USD/thùng trong năm 2027, cao hơn 2 USD/thùng so với giá kỳ…",
   "09:19 Năng lượng 7811: Cuba tăng cường quốc phòng giữa các đe dọa quân sự từ Mỹ",
   "09:41 Vĩ mô 7814: Chuyên gia kinh tế Kento Minami của Daiwa Securities cho biết: \"Daiwa Securities nhận thấy sự truyền giá rộng rãi ở Nhật Bản vẫn tiếp tục tăng\"",
-  "09:45 Vĩ mô 7815: Nhật Bản lên kế hoạch tăng thuế doanh nghiệp theo từng giai đoạn đến năm tài khóa để tài trợ chi tiêu quốc phòng"
+  "09:45 Vĩ mô 7815: Nhật Bản lên kế hoạch tăng thuế doanh nghiệp theo từng giai đoạn đến năm tài khóa để tài trợ chi tiêu quốc phòng",
+  "09:53 Vĩ mô 7816: Ngân hàng Trung ương Nhật Bản (BoJ) tăng lãi suất 25 điểm cơ bản lên 1,5%, đúng như dự kiến, đánh dấu lần tăng lãi suất thứ ba trong một năm, lần đầu tiên sau…",
+  "09:53 Vĩ mô 7817: BOJ thiết lập chính sách lãi suất với tỷ lệ bỏ phiếu chia 7-2",
+  "09:53 Vĩ mô 7818: Ngân hàng Trung ương Nhật Bản (BoJ) dự kiến sẽ tiếp tục tăng lãi suất tùy thuộc vào diễn biến kinh tế, giá cả và điều kiện tài chính",
+  "09:54 Vĩ mô 7819: USD/JPY tăng gần 30 pip ngay sau quyết định lãi suất của Ngân hàng Trung ương Nhật Bản (BoJ), giao dịch ở mức 161.25",
+  "09:54 Vĩ mô 7820: Ngân hàng Trung ương Nhật Bản (BoJ): Lãi suất thực vẫn ở mức thấp, đặc biệt là ở kỳ hạn ngắn",
+  "09:54 Vĩ mô 7821: Asada (BoJ): Tác động tích lũy của các đợt tăng lãi suất trước đó cần được xem xét thêm, vì chúng sẽ dần thể hiện rõ hơn trong hoạt động kinh tế và giá cả theo…"
  ]
 }
