@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15022,
+  "SFI Thông tin FA": 15024,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2046
  },
@@ -2661,11 +2661,11 @@
   "92f6f4306c76",
   "062e0e7210b6",
   "07acd2bc3377",
-  "632a80f8a8d5"
+  "632a80f8a8d5",
+  "c0dc8f8410ef"
  ],
- "luot": "2026-12-18 07:00",
+ "luot": "2026-12-18 07:05",
  "bai": [
-  "13:37 Vĩ mô 7577: Chiến lược gia: Cam kết tăng lãi suất của BOJ lên 2% có thể hạn chế sự suy yếu của đồng Yên",
   "13:48 Nguyên liệu công nghiệp 7578: Giá bông ICE giảm phiên thứ ba liên tiếp khi đồng đô la chạm mức cao nhất trong 21 tháng",
   "13:55 Vĩ mô 7579: Hợp đồng LPG tương lai giao dịch nhiều nhất chạm mức tăng trần 9%, lên 6.105 nhân dân tệ/tấn",
   "13:56 Năng lượng 7580: Hỏa hoạn tại nhà máy hóa chất ở Texas, một đơn vị sản xuất ethylene bị ngừng hoạt động",
@@ -2864,6 +2864,7 @@
   "04:51 Năng lượng 7783: Theo Bộ trưởng Năng lượng Mỹ, nguyên tắc ALARA yêu cầu mức bức xạ phải được giữ ở mức thấp nhất có thể hợp lý",
   "06:30 Vĩ mô 7784: Lạm phát CPI tháng 11 ở Nhật Bản: CPI cốt lõi (YoY): 2,6% | dự báo 2,6% | trước 2,2%",
   "06:31 Vĩ mô 7785: Lạm phát CPI lõi-lõi (loại trừ thực phẩm tươi sống và năng lượng) tháng 11 ở Nhật Bản tăng 2,2% so với cùng kỳ năm trước: chính phủ cho biết",
-  "06:57 Vĩ mô 7786: Bộ trưởng kinh tế Nhật Bản kiuchi: hy vọng BoJ sẽ tiếp tục hợp tác và liên lạc chặt chẽ với chính phủ, hướng tới mục tiêu lạm phát 2% ổn định và bền vững"
+  "06:57 Vĩ mô 7786: Bộ trưởng kinh tế Nhật Bản kiuchi: hy vọng BoJ sẽ tiếp tục hợp tác và liên lạc chặt chẽ với chính phủ, hướng tới mục tiêu lạm phát 2% ổn định và bền vững",
+  "07:01 Năng lượng 7787: Miliband (Ngoại trưởng Anh): Sẽ theo đuổi giải pháp ngoại giao cho xung đột Iran và khôi phục hàng hải an toàn qua eo biển Hormuz"
  ]
 }
