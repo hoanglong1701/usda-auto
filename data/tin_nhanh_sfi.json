@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15179,
+  "SFI Thông tin FA": 15180,
   "SFI - Báo cáo hàng hóa": 460,
-  "SFI Thông tin Nông sản": 2063
+  "SFI Thông tin Nông sản": 2064
  },
  "hash": [
   "42fcba482763",
@@ -2812,11 +2812,11 @@
   "9cda80d2be6b",
   "8791913e3ac9",
   "09412cf2b196",
-  "6eb4661207f3"
+  "6eb4661207f3",
+  "5d2e56c69add"
  ],
- "luot": "2026-12-18 17:20",
+ "luot": "2026-12-18 17:25",
  "bai": [
-  "21:51 Vĩ mô 7732: Dự báo của ECB cho thấy lạm phát có thể đạt đỉnh 3,9% trong quý I năm 2027",
   "21:52 Vĩ mô 7733: Dự báo của ECB cho thấy lạm phát sẽ quay về mức 2% trong quý II năm 2029",
   "21:58 Nông sản 7734: Xuất khẩu khô đậu tương của Mỹ đạt mức kỷ lục 18,1 triệu tấn",
   "22:02 Vĩ mô 7735: Bailey (BoE): Tôi hiểu vì sao mọi người lo ngại về rủi ro an ninh mạng; Ngân hàng Trung ương Anh đang tăng cường phòng thủ",
@@ -3015,6 +3015,7 @@
   "17:00 Vĩ mô 8009: Theo Bundesbank, lạm phát Đức sẽ hạ xuống 2,6% vào năm 2028 và 2,1% vào năm 2029",
   "17:02 Vĩ mô 8010: Kazimir (ECB): Dự báo của ECB cho thấy lạm phát dai dẳng, nhưng dữ liệu thực tế chưa cho thấy giá cả và tiền lương tăng tốc trên diện rộng",
   "17:02 Vĩ mô 8011: Bundesbank nâng dự báo lạm phát Đức, dự kiến lạm phát tăng lên 3,2% năm 2027 từ mức 2,7% năm 2026",
-  "17:13 Vĩ mô 8012: Mann (BoE): Ngân hàng Trung ương nên tăng lãi suất sớm để ngăn rủi ro lạm phát"
+  "17:13 Vĩ mô 8012: Mann (BoE): Ngân hàng Trung ương nên tăng lãi suất sớm để ngăn rủi ro lạm phát",
+  "17:22 Nông sản 8017: Giá gạo Ấn Độ tăng khi lo ngại về khả năng hạn chế xuất khẩu"
  ]
 }
