@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15082,
+  "SFI Thông tin FA": 15083,
   "SFI - Báo cáo hàng hóa": 459,
   "SFI Thông tin Nông sản": 2050
  },
@@ -2716,11 +2716,11 @@
   "8a26d52a2671",
   "cc8000a2c6cb",
   "9f48ba4b8f81",
-  "262b1f90496d"
+  "262b1f90496d",
+  "9873c5349b9b"
  ],
- "luot": "2026-12-18 11:50",
+ "luot": "2026-12-18 11:55",
  "bai": [
-  "19:03 Vĩ mô 7636: Ngân hàng Trung ương Anh cho biết tác động lan tỏa từ giá năng lượng cao hơn còn hạn chế",
   "19:03 Vĩ mô 7637: Ngân hàng Trung ương Anh (BoE) dự kiến lạm phát sẽ đạt đỉnh khoảng 4% vào giữa năm 2027, giảm so với dự báo 4,9% trong tháng 11",
   "19:03 Vĩ mô 7638: Ramsden (BoE): Có thể cần ít nhất thêm một lần tăng lãi suất chính sách, có thể sớm nhất vào tháng 2",
   "19:03 Vĩ mô 7639: Mann (BoE): Nghiên cứu về uy tín của ngân hàng trung ương cho thấy rủi ro cao vượt ngưỡng neo lạm phát",
@@ -2919,6 +2919,7 @@
   "11:01 Nông sản 7898: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 10/12/2026",
   "11:17 Nông sản 7899: Giá lúa mì EU giảm do kế hoạch ngừng bắn ở Biển Đen và đồng euro phục hồi",
   "11:31 Vĩ mô 7900: EFG International kỳ vọng Ngân hàng Trung ương Nhật Bản sẽ tăng lãi suất hai lần trong nửa đầu năm tới",
-  "11:47 Năng lượng 7901: Siêu El Niño sắp đạt đỉnh, khối lượng giao dịch hợp đồng nhiệt độ mùa hè Australia tăng vọt 300%"
+  "11:47 Năng lượng 7901: Siêu El Niño sắp đạt đỉnh, khối lượng giao dịch hợp đồng nhiệt độ mùa hè Australia tăng vọt 300%",
+  "11:53 Vĩ mô 7902: Theo Capital Economics, BOJ có thể nâng lãi suất lên 2,5% vào quý III/2027"
  ]
 }
