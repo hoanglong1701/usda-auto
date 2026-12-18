@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15327,
+  "SFI Thông tin FA": 15330,
   "SFI - Báo cáo hàng hóa": 470,
-  "SFI Thông tin Nông sản": 2086
+  "SFI Thông tin Nông sản": 2087
  },
  "hash": [
   "42fcba482763",
@@ -2926,12 +2926,12 @@
   "086055bfc866",
   "a98fa951bf36",
   "fc1fc2b3b67f",
-  "0a56f455579d"
+  "0a56f455579d",
+  "712f00c24ae8",
+  "212755789713"
  ],
- "luot": "2026-12-19 04:25",
+ "luot": "2026-12-19 04:30",
  "bai": [
-  "13:34 Vĩ mô 7913: Kondo: Lãi suất BoJ vẫn thấp hơn lạm phát 1,1 điểm phần trăm, còn dư địa tăng thêm",
-  "13:35 Vĩ mô 7914: Ueda (Thống đốc BOJ): Điều kiện tài chính của Nhật Bản vẫn duy trì ở mức nới lỏng",
   "13:35 Vĩ mô 7915: Ueda (Thống đốc BOJ): Cần tiếp tục theo dõi tác động của tình hình Trung Đông, phát triển AI và biến động tỷ giá đối với kinh tế và giá cả Nhật Bản",
   "13:37 Vĩ mô 7916: Thống đốc BOJ Kazuo Ueda: Ổn định lạm phát cơ bản quanh mức 2% là rất quan trọng",
   "13:39 Vĩ mô 7917: Thống đốc BoJ Ueda: Cần lưu ý đến nhiều rủi ro tăng giá khác nhau",
@@ -3129,6 +3129,8 @@
   "03:35 Năng lượng 8139: Nguồn tin Bộ Năng lượng Saudi cho biết sự cố gián đoạn dịch vụ hạn chế tại trạm phân phối điện, hiện đã được khôi phục, theo truyền thông nhà nước",
   "04:10 Vĩ mô 8140: EUR/USD giảm hơn 0,50% trong phiên xuống 1.0670",
   "04:11 Nguyên liệu công nghiệp 8141: Đồng real Brazil mạnh lên đẩy giá cà phê tăng",
-  "04:11 Vĩ mô 8142: Chỉ số USD tăng 0,23% trong ngày 18 lên 106,292 khi đóng cửa phiên New York"
+  "04:11 Vĩ mô 8142: Chỉ số USD tăng 0,23% trong ngày 18 lên 106,292 khi đóng cửa phiên New York",
+  "04:28 Năng lượng 8143: Trump: Tôi muốn Tổng thống Hàn Quốc Lee và nhà lãnh đạo Triều Tiên Kim Jong Un có thể trò chuyện với nhau",
+  "04:28 Nguyên liệu công nghiệp 8144: Theo Hiệp hội ngành, xuất khẩu cà phê của Brazil trong tháng 11 tăng 24%, được thúc đẩy bởi nhu cầu từ Mỹ"
  ]
 }
