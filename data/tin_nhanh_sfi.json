@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15287,
+  "SFI Thông tin FA": 15288,
   "SFI - Báo cáo hàng hóa": 463,
   "SFI Thông tin Nông sản": 2082
  },
@@ -2904,11 +2904,11 @@
   "cf24cc9a6d8e",
   "cedd9a7b5048",
   "da33bf2cb764",
-  "2f9bfd30fcf0"
+  "2f9bfd30fcf0",
+  "e363b77dc311"
  ],
- "luot": "2026-12-19 01:05",
+ "luot": "2026-12-19 01:10",
  "bai": [
-  "10:30 Năng lượng 7863: Giữa phiên, phần lớn các hợp đồng hàng hóa chuẩn của Trung Quốc tăng",
   "10:33 Năng lượng 7864: Mỏ dầu đá phiến đầu tiên của lưu vực Tứ Xuyên có trữ lượng dầu đã xác minh hơn 100 triệu tấn",
   "10:39 Năng lượng 7865: Theo Goldman, giá cước vận tải sẽ tiếp tục tăng cao cho đến khi xung đột ở Trung Đông kết thúc; Giá cước tàu chở dầu dự kiến ​​sẽ giảm vào năm 2027",
   "10:40 Vĩ mô 7866: Bộ Tài chính Trung Quốc chào bán trái phiếu kỳ hạn 3 năm với lợi suất 1,0289%: các nhà giao dịch cho biết",
@@ -3107,6 +3107,7 @@
   "01:02 Năng lượng 8116: Theo Baker Hughes, tổng số giàn khoan dầu khí Mỹ trong tuần kết thúc ngày 18/12 tăng lên 612 giàn, từ mức 608 giàn trước đó",
   "01:02 Năng lượng 8117: Theo Baker Hughes, số giàn khoan dầu Mỹ trong tuần kết thúc ngày 18/12 là 476 giàn, tăng từ 472 giàn trước đó",
   "01:02 Năng lượng 8118: Theo Baker Hughes, số giàn khoan khí tự nhiên Mỹ trong tuần kết thúc ngày 18/12 đạt 126 giàn, không đổi so với tuần trước",
-  "01:05 Năng lượng 8119: Theo Baker Hughes, số giàn khoan dầu khí Mỹ trong tuần kết thúc ngày 18/12 tăng lên 612 giàn, từ mức 608 giàn trước đó, đánh dấu tuần tăng thứ hai liên tiếp"
+  "01:05 Năng lượng 8119: Theo Baker Hughes, số giàn khoan dầu khí Mỹ trong tuần kết thúc ngày 18/12 tăng lên 612 giàn, từ mức 608 giàn trước đó, đánh dấu tuần tăng thứ hai liên tiếp",
+  "01:08 Vĩ mô 8120: CBO Mỹ chứng kiến ​​Fed tiếp tục tăng lãi suất vào năm 2027, đầu tư AI hỗ trợ tăng trưởng"
  ]
 }
