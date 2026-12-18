@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15262,
+  "SFI Thông tin FA": 15263,
   "SFI - Báo cáo hàng hóa": 463,
   "SFI Thông tin Nông sản": 2078
  },
@@ -2886,12 +2886,12 @@
   "6ef13f0fa3f9",
   "d35fa0d22b9a",
   "a89f28b24261",
-  "a6a5848f4044"
+  "a6a5848f4044",
+  "b4ed0340a7c2",
+  "f6f5623527d4"
  ],
- "luot": "2026-12-18 22:15",
+ "luot": "2026-12-18 22:20",
  "bai": [
-  "09:54 Vĩ mô 7820: Ngân hàng Trung ương Nhật Bản (BoJ): Lãi suất thực vẫn ở mức thấp, đặc biệt là ở kỳ hạn ngắn",
-  "09:54 Vĩ mô 7821: Asada (BoJ): Tác động tích lũy của các đợt tăng lãi suất trước đó cần được xem xét thêm, vì chúng sẽ dần thể hiện rõ hơn trong hoạt động kinh tế và giá cả theo…",
   "09:56 Vĩ mô 7822: Theo BOJ, nguy cơ kỳ vọng lạm phát trung và dài hạn tăng cao và lạm phát CPI cơ bản vượt quá mục tiêu ổn định giá 2%",
   "09:56 Vĩ mô 7823: Theo BoJ, cần cảnh giác trước các rủi ro như xung đột Trung Đông, tiến bộ AI, biến động tỷ giá và tác động đến kinh tế và giá cả Nhật Bản",
   "09:56 Vĩ mô 7824: Sato (BoJ): Sato của BOJ cân nhắc cả những bất ổn tăng và giảm trong hoạt động kinh tế, giá cả tăng gần đây",
@@ -3089,6 +3089,8 @@
   "22:05 Nông sản 8097: Theo Interfax, Nga cho biết đã tấn công hai tàu ở Biển Đen và gần Chornomorsk",
   "22:07 Năng lượng 8098: Nguồn cung tăng và nhu cầu yếu gây áp lực lên thị trường dầu hạt cải của Trung Quốc",
   "22:07 Nông sản 8099: Ấn Độ có thể nhập khẩu 2 triệu tấn ngô trong bối cảnh nguồn nguyên liệu sản xuất ethanol thiếu hụt",
-  "22:13 Nông sản 8100: Cảng Constanta tăng cường vận chuyển ngũ cốc khi Ukraine chuyển hướng xuất khẩu"
+  "22:13 Nông sản 8100: Cảng Constanta tăng cường vận chuyển ngũ cốc khi Ukraine chuyển hướng xuất khẩu",
+  "22:19 Vĩ mô 8101: Danske Bank: USD giữ sức hấp dẫn trú ẩn an toàn; euro có thể suy yếu thêm trong năm tới",
+  "22:19 Vĩ mô 8102: Truyền thông nhà nước Cuba cho biết kế hoạch kinh tế 2027 của nước này dự kiến tăng trưởng GDP khoảng 2%"
  ]
 }
