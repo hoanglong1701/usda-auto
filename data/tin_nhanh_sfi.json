@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15131,
+  "SFI Thông tin FA": 15134,
   "SFI - Báo cáo hàng hóa": 459,
   "SFI Thông tin Nông sản": 2053
  },
@@ -2765,13 +2765,13 @@
   "73687402454a",
   "bc8ce7307f33",
   "987d432b9dc8",
-  "469a24021d7a"
+  "469a24021d7a",
+  "f4979b25edff",
+  "e199bca3efa4",
+  "3effe9242032"
  ],
- "luot": "2026-12-18 14:20",
+ "luot": "2026-12-18 14:25",
  "bai": [
-  "20:22 Năng lượng 7685: Naftogaz cho biết Nga tấn công các cơ sở sản xuất khí đốt ở vùng Kharkiv",
-  "20:23 Vĩ mô 7686: Trái phiếu Đức tiếp tục giảm, lợi suất kỳ hạn 2 năm tăng 8 điểm cơ bản lên 2,99%",
-  "20:29 Nông sản 7687: Giá phân bón có thể tiếp tục ở mức cao trong năm 2027 khi eo biển Hormuz làm gián đoạn nguồn cung toàn cầu",
   "20:30 Vĩ mô 7688: Healey: Chính phủ Burnham trình đánh giá chi tiêu đầu tiên vào mùa thu 2027",
   "20:30 Vĩ mô 7689: Chỉ số đơn đặt hàng mới của ngành sản xuất vùng Philadelphia (Fed) tháng 12 ở Mỹ 21,5 | Kỳ trước: -0,4",
   "20:30 Vĩ mô 7690: Chỉ số giá đầu vào ngành sản xuất vùng Philadelphia (Fed) của Mỹ tháng 12 giảm xuống 51,3 từ 58.2",
@@ -2968,6 +2968,9 @@
   "14:14 Nông sản 7948: Các tuyên bố mâu thuẫn từ Điện Kremlin làm gia tăng bất định về khả năng ngừng bắn ở Biển Đen",
   "14:15 Vĩ mô 7950: Moulin (ECB): Việc tăng lãi suất khó có khả năng kìm hãm tăng trưởng kinh tế Pháp",
   "14:16 Vĩ mô 7951: Biến động ngầm định của đồng yen tiến gần mức thấp hơn trung bình G10 khi kỳ vọng về bất ngờ chính sách giảm bớt",
-  "14:19 Vĩ mô 7952: Ueda (Thống đốc BOJ): Ngân hàng Trung ương không bình luận về diễn biến tỷ giá ngay sau khi điều chỉnh chính sách"
+  "14:19 Vĩ mô 7952: Ueda (Thống đốc BOJ): Ngân hàng Trung ương không bình luận về diễn biến tỷ giá ngay sau khi điều chỉnh chính sách",
+  "14:20 Vĩ mô 7953: Ueda (Thống đốc BOJ): Ngoài chính sách của nước ngoài, cần xem xét các yếu tố khác khi đánh giá đà suy yếu gần đây của đồng yen",
+  "14:20 Vĩ mô 7954: Moulin (ECB): Lãi suất vẫn rất nới lỏng dù đã tăng ba lần trong năm nay",
+  "14:23 Vĩ mô 7955: Thống đốc BOJ Kazuo Ueda: Lạm phát cơ bản ở mức khoảng 2%, nhưng điều đó không có nghĩa là mục tiêu 2% đã đạt được một cách bền vững và ổn định"
  ]
 }
