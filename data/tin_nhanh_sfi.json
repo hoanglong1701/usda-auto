@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15032,
+  "SFI Thông tin FA": 15035,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2046
  },
@@ -2670,11 +2670,11 @@
   "f3ca1a67c05c",
   "eeb648bf5dcd",
   "b5d87e697847",
-  "14a7aeab1afe"
+  "14a7aeab1afe",
+  "be2500a0354b"
  ],
- "luot": "2026-12-18 08:10",
+ "luot": "2026-12-18 08:15",
  "bai": [
-  "14:29 Vĩ mô 7586: Jefferies nhận thấy cuộc bỏ phiếu của Ngân hàng Trung ương Anh có khả năng rất gần",
   "14:31 Kim loại 7587: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,1% lên 796,3 nhân dân tệ/gram khi đóng cửa ngày 17/12. Bạc T+D tăng 2,54% lên 10.360 nhân dân tệ/kg",
   "14:53 Vĩ mô 7589: Lợi suất trái phiếu châu Âu tăng trước quyết định lãi suất của ECB",
   "15:06 Nông sản 7590: Giá lúa mì giảm do Argentina đẩy mạnh xuất khẩu sang châu Á, 17/12/2026 argentina xuất khẩu khối lượng kỷ lục",
@@ -2873,6 +2873,7 @@
   "08:00 Vĩ mô 7792: Hợp đồng tương lai giấy carton sóng của Trung Quốc bắt đầu giao dịch hôm nay trên Sở Giao dịch Kỳ hạn Thượng Hải với giá tham chiếu niêm yết là 2.580 nhân dân…",
   "08:01 Kim loại 7793: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,92% lên 799,24 nhân dân tệ/gram khi bắt đầu phiên giao dịch sáng thứ Sáu",
   "08:01 Vĩ mô 7794: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 20 năm tăng 7,0 điểm cơ bản lên 3,600%",
-  "08:01 Vĩ mô 7795: Hợp đồng tương lai giấy carton sóng có khối lượng giao dịch lớn nhất tăng hơn 5% lên 2.705 nhân dân tệ/tấn"
+  "08:01 Vĩ mô 7795: Hợp đồng tương lai giấy carton sóng có khối lượng giao dịch lớn nhất tăng hơn 5% lên 2.705 nhân dân tệ/tấn",
+  "08:15 Vĩ mô 7796: Katagi (Mizuho Securities): Căng thẳng Trung Đông đã đẩy giá dầu tăng, nhưng tác động lên giá thực phẩm Nhật Bản lan rộng ít hơn dự kiến"
  ]
 }
