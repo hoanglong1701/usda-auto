@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15124,
+  "SFI Thông tin FA": 15126,
   "SFI - Báo cáo hàng hóa": 459,
   "SFI Thông tin Nông sản": 2053
  },
@@ -2758,12 +2758,12 @@
   "6e01d18180af",
   "c44bd22f88b3",
   "c2543df19c3f",
-  "418b486ba0b5"
+  "418b486ba0b5",
+  "3732dadf2eb5",
+  "ad9da0d2acc2"
  ],
- "luot": "2026-12-18 14:05",
+ "luot": "2026-12-18 14:10",
  "bai": [
-  "20:17 Vĩ mô 7678: Theo ECB, quyết định hôm nay sẽ giúp kiềm chế tác động lan tỏa từ giá năng lượng cao sang lạm phát rộng hơn, thông qua việc thắt chặt điều kiện tài chính và…",
-  "20:17 Vĩ mô 7679: ECB dự báo lạm phát năm 2026 không tính thực phẩm và năng lượng ở mức 2,4%, so với 2,5% trước đó",
   "20:17 Vĩ mô 7680: ECB dự báo lạm phát lõi đạt 2,4% năm 2026, 2,8% năm 2027, 2,4% năm 2028 và 2,3% năm 2029",
   "20:17 Vĩ mô 7681: Theo dự báo của ECB, lạm phát sẽ đạt mục tiêu 2% vào năm 2029",
   "20:18 Vĩ mô 7682: Theo ECB, tăng trưởng GDP khu vực đồng euro dự báo đạt 1,1% năm 2026, 1,4% năm 2027 và 1,4% năm 2028, so với dự báo tháng 9 lần lượt là 0,9%, 1,4% và 1,5%",
@@ -2961,6 +2961,8 @@
   "14:03 Vĩ mô 7941: Moulin (ECB): Lãi suất chính sách hiện vẫn ở mức \"rất vừa phải\"",
   "14:04 Vĩ mô 7942: Chỉ số SCFI tăng 97,28 điểm lên 3.812,91; chỉ số CCFI giảm 1,5% xuống 1.889,1",
   "14:04 Nông sản 7943: Giá lúa mì giảm do cạnh tranh xuất khẩu toàn cầu, 18/12/2026",
-  "14:04 Nông sản 7944: Giá ngô tăng với người mua thức ăn chăn nuôi EU, 18/12/2026"
+  "14:04 Nông sản 7944: Giá ngô tăng với người mua thức ăn chăn nuôi EU, 18/12/2026",
+  "14:06 Vĩ mô 7945: Ueda (Thống đốc BOJ): Chi tiêu tiêu dùng tư nhân bị ảnh hưởng bởi thời tiết và các yếu tố nhất thời nhưng vẫn tương đối bền vững",
+  "14:08 Vĩ mô 7946: Ueda (Thống đốc BOJ): Một số chỉ báo dẫn trước cho thấy tác động của các đợt tăng lãi suất trước đó đang bắt đầu xuất hiện"
  ]
 }
