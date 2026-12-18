@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15021,
+  "SFI Thông tin FA": 15022,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2046
  },
@@ -2660,11 +2660,11 @@
   "13bd22251fa3",
   "92f6f4306c76",
   "062e0e7210b6",
-  "07acd2bc3377"
+  "07acd2bc3377",
+  "632a80f8a8d5"
  ],
- "luot": "2026-12-18 06:55",
+ "luot": "2026-12-18 07:00",
  "bai": [
-  "13:35 Vĩ mô 7576: Barbe (Neuberger): Niềm tin vào cuộc chiến chống lạm phát của ECB có thể kéo lợi suất trái phiếu xuống thấp hơn",
   "13:37 Vĩ mô 7577: Chiến lược gia: Cam kết tăng lãi suất của BOJ lên 2% có thể hạn chế sự suy yếu của đồng Yên",
   "13:48 Nguyên liệu công nghiệp 7578: Giá bông ICE giảm phiên thứ ba liên tiếp khi đồng đô la chạm mức cao nhất trong 21 tháng",
   "13:55 Vĩ mô 7579: Hợp đồng LPG tương lai giao dịch nhiều nhất chạm mức tăng trần 9%, lên 6.105 nhân dân tệ/tấn",
@@ -2863,6 +2863,7 @@
   "04:39 Vĩ mô 7782: Morgan Stanley dự báo vay vốn đầu tư AI có thể đạt đỉnh vào năm 2027",
   "04:51 Năng lượng 7783: Theo Bộ trưởng Năng lượng Mỹ, nguyên tắc ALARA yêu cầu mức bức xạ phải được giữ ở mức thấp nhất có thể hợp lý",
   "06:30 Vĩ mô 7784: Lạm phát CPI tháng 11 ở Nhật Bản: CPI cốt lõi (YoY): 2,6% | dự báo 2,6% | trước 2,2%",
-  "06:31 Vĩ mô 7785: Lạm phát CPI lõi-lõi (loại trừ thực phẩm tươi sống và năng lượng) tháng 11 ở Nhật Bản tăng 2,2% so với cùng kỳ năm trước: chính phủ cho biết"
+  "06:31 Vĩ mô 7785: Lạm phát CPI lõi-lõi (loại trừ thực phẩm tươi sống và năng lượng) tháng 11 ở Nhật Bản tăng 2,2% so với cùng kỳ năm trước: chính phủ cho biết",
+  "06:57 Vĩ mô 7786: Bộ trưởng kinh tế Nhật Bản kiuchi: hy vọng BoJ sẽ tiếp tục hợp tác và liên lạc chặt chẽ với chính phủ, hướng tới mục tiêu lạm phát 2% ổn định và bền vững"
  ]
 }
