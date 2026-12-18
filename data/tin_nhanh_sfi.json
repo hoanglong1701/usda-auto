@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15152,
+  "SFI Thông tin FA": 15154,
   "SFI - Báo cáo hàng hóa": 460,
-  "SFI Thông tin Nông sản": 2057
+  "SFI Thông tin Nông sản": 2058
  },
  "hash": [
   "42fcba482763",
@@ -2784,13 +2784,13 @@
   "ba888df3a22d",
   "b78d6b6218f2",
   "2181ff7f6f30",
-  "aa8181fe33f5"
+  "aa8181fe33f5",
+  "dc9c5d4b5047",
+  "3eae8caa0ed7",
+  "60e20d5863af"
  ],
- "luot": "2026-12-18 14:55",
+ "luot": "2026-12-18 15:00",
  "bai": [
-  "20:58 Vĩ mô 7704: Goolsbee (Fed): Fed không nên cam kết về lộ trình lãi suất mà cần tập trung vào dữ liệu",
-  "20:59 Vĩ mô 7705: Lagarde (ECB): Dự báo kinh tế đã tính đến việc giá tăng do triển khai ETS2, hệ thống giao dịch phát thải thứ hai của EU",
-  "20:59 Vĩ mô 7706: Goolsbee (Fed): Fed không nên cam kết trước lộ trình lãi suất, lạm phát vẫn là mối lo hàng đầu",
   "20:59 Vĩ mô 7707: Lagarde (ECB): Hầu hết các thước đo kỳ vọng lạm phát dài hạn đang ở quanh mức 2%",
   "21:00 Vĩ mô 7708: Lagarde (ECB): Xung đột có thể khiến giá năng lượng duy trì ở mức cao trong thời gian dài hơn",
   "21:03 Năng lượng 7709: Các ngân hàng lớn nâng dự báo giá dầu Brent năm 1927 - khảo sát của WSJ",
@@ -2987,6 +2987,9 @@
   "14:37 Vĩ mô 7968: Ueda (Thống đốc BOJ): Năm 2026 sẽ là năm lạm phát cơ bản đạt mức 2%",
   "14:39 Vĩ mô 7969: Rehn (ECB): Sẽ biết vào đầu năm 2027 liệu các hiệu ứng vòng hai có đang xuất hiện hay không",
   "14:46 Nguyên liệu công nghiệp 7970: Theo video của YouTube, giá các hàng hóa tăng mạnh trong năm 2026: dầu Brent tăng 45%, kẽm tăng 12%, gạo tăng 88%, cao su tăng 44%",
-  "14:46 Nông sản 7971: Giá gạo tại Ấn Độ tăng nhẹ, ngày 18/12/2026 0,50 EUR/kg FOB"
+  "14:46 Nông sản 7971: Giá gạo tại Ấn Độ tăng nhẹ, ngày 18/12/2026 0,50 EUR/kg FOB",
+  "14:57 Nông sản 7972: Giá lúa mì giảm tại Biển Đen và EU, ngày 18/12/2026 0,14 EUR/kg FCA",
+  "14:57 Nông sản 7973: Giá ngô ổn định tại Biển Đen và EU, ngày 18/12/2026 0,16 EUR/kg FCA",
+  "14:58 Năng lượng 7974: Ngoại trưởng Iran cho biết Iran sẽ không mở lại eo biển Hormuz cho đến khi các yêu cầu được đáp ứng"
  ]
 }
