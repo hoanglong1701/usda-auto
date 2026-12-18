@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15186,
+  "SFI Thông tin FA": 15189,
   "SFI - Báo cáo hàng hóa": 460,
   "SFI Thông tin Nông sản": 2064
  },
@@ -2822,13 +2822,13 @@
   "6ed0c2b09d48",
   "9df51d6e3d73",
   "07ded0019f55",
-  "863b380410f9"
+  "863b380410f9",
+  "a25cb3156812",
+  "80a82976ea7e",
+  "20e82927f160"
  ],
- "luot": "2026-12-18 17:40",
+ "luot": "2026-12-18 17:45",
  "bai": [
-  "22:30 Năng lượng 7742: Theo EIA, tồn kho khí tự nhiên Mỹ trong tuần kết thúc ngày 11/12 giảm 55 tỷ feet khối, so với dự báo giảm 42 tỷ feet khối và mức giảm 23 tỷ feet khối của tuần…",
-  "22:30 Năng lượng 7743: Lượng dầu thô được chế biến tại Nga vẫn ở mức thấp nhất kể từ khi Liên Xô sụp đổ",
-  "22:31 Vĩ mô 7744: Bailey (BoE): Lạm phát dịch vụ mạnh, đang theo dõi sát sao",
   "22:36 Năng lượng 7745: Iran tấn công ít nhất tám tàu chở dầu trong một ngày",
   "22:43 Năng lượng 7746: Theo Fitch, nguồn cung dầu toàn cầu dư thừa sẽ sâu hơn trong năm 2027, gây sức ép lên giá",
   "22:44 Năng lượng 7747: Theo Fitch Ratings, giá dầu sẽ giảm trong năm 2027, nhưng phần bù rủi ro địa chính trị vẫn duy trì",
@@ -3025,6 +3025,9 @@
   "17:31 Vĩ mô 8023: Bundesbank nâng dự báo tăng trưởng 2027, cảnh báo lạm phát dai dẳng hơn",
   "17:31 Vĩ mô 8024: Ngân hàng Trung ương Nga cho biết kỳ vọng lạm phát vẫn ở mức cao và áp lực giá đã gia tăng. Nền kinh tế được kỳ vọng duy trì tăng trưởng vừa phải trong nửa…",
   "17:31 Vĩ mô 8025: Kazaks (ECB): Đồng euro yếu hơn làm gia tăng câu chuyện lạm phát trung hạn",
-  "17:33 Vĩ mô 8026: Kazimir (ECB): Chu kỳ tăng lãi suất có thể chưa kết thúc"
+  "17:33 Vĩ mô 8026: Kazimir (ECB): Chu kỳ tăng lãi suất có thể chưa kết thúc",
+  "17:41 Năng lượng 8027: Giám đốc điều hành Ryanair cho biết giá nhiên liệu không phòng hộ bình quân dự kiến ở mức 100-110 USD năm tới, đòi hỏi tăng 10% giá vé",
+  "17:41 Năng lượng 8028: Theo Điện Kremlin, các tuyến đường thay thế cung cấp nhiên liệu và lương thực cho Crimea vẫn hoạt động",
+  "17:45 Kim loại 8029: Fitch nhận định về nhu cầu thép toàn cầu năm 2027: Nhu cầu thép giảm tại Trung Quốc có thể được bù đắp bởi tăng trưởng ở các thị trường trọng điểm khác"
  ]
 }
