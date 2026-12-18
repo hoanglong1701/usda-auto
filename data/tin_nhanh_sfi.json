@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15063,
+  "SFI Thông tin FA": 15065,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2047
  },
@@ -2701,12 +2701,12 @@
   "3862fe712e44",
   "ce03838591a2",
   "ad06c0e3d32d",
-  "e45dc5c30177"
+  "e45dc5c30177",
+  "662039eca94f",
+  "4422fb853ef8"
  ],
- "luot": "2026-12-18 10:25",
+ "luot": "2026-12-18 10:30",
  "bai": [
-  "18:05 Nông sản 7621: Mưa lớn ở Trung Tây giúp đồng cỏ phục hồi nhưng gây khó khăn cho chăn nuôi bò",
-  "18:05 Nông sản 7622: RI đang nhắm tới 1 triệu hecta đất nông nghiệp để tự cung tự cấp đậu tương",
   "18:08 Năng lượng 7623: Tàu chở dầu bị vật thể không xác định đâm trúng ở eo biển Hormuz",
   "18:19 Vĩ mô 7624: Theo Commerzbank, quyết định lãi suất ECB có thể tác động hạn chế lên đồng euro",
   "18:59 Năng lượng 7625: Burnham (Thủ tướng Anh): Kế hoạch 10 năm nhằm đưa chi phí năng lượng của Anh ngang bằng các nước châu Âu",
@@ -2904,6 +2904,8 @@
   "10:16 Vĩ mô 7831: Nhà phân tích cho biết tuyên bố của BOJ loại bỏ cách diễn đạt mức tăng giá 'vừa phải' ở một số nơi, bỏ qua việc cắt giảm thuế thực phẩm",
   "10:18 Vĩ mô 7832: Kimura (BNP Paribas Asset Management): Tái khẳng định dự báo BoJ sẽ tăng lãi suất thêm hai lần vào năm tới, vào tháng 3 và tháng 7, đưa lãi suất chính sách lên…",
   "10:19 Vĩ mô 7833: Nhà phân tích cho biết boJ đã tăng lãi suất lần thứ bảy trong chu kỳ hiện tại, nhưng các quyết định chính sách hiếm khi gây bất ngờ",
-  "10:22 Vĩ mô 7834: Nhà phân tích cho biết phe thận trọng của BoJ không đổi lập luận, chưa đạt đồng thuận về các đợt tăng lãi suất tiếp theo"
+  "10:22 Vĩ mô 7834: Nhà phân tích cho biết phe thận trọng của BoJ không đổi lập luận, chưa đạt đồng thuận về các đợt tăng lãi suất tiếp theo",
+  "10:28 Kim loại 7835: Sở Giao dịch Vàng Thượng Hải phê duyệt Ngân hàng Xây dựng Trung Quốc (Châu Á) và chi nhánh Hồng Kông của Ngân hàng Dân sinh Trung Quốc làm thành viên quốc tế",
+  "10:28 Vĩ mô 7836: Sumitomo Mitsui: Đồng yên yếu hơn có thể đẩy lãi suất Nhật Bản lên trên 2%"
  ]
 }
