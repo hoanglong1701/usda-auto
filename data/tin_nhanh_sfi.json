@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15224,
+  "SFI Thông tin FA": 15226,
   "SFI - Báo cáo hàng hóa": 460,
   "SFI Thông tin Nông sản": 2070
  },
@@ -2856,12 +2856,12 @@
   "5f3d88034d61",
   "c57b2fd548f1",
   "95a7a151451b",
-  "9d8082760401"
+  "9d8082760401",
+  "f3fb8c4b6558",
+  "1c85cc9f8843"
  ],
- "luot": "2026-12-18 20:15",
+ "luot": "2026-12-18 20:20",
  "bai": [
-  "04:39 Vĩ mô 7782: Morgan Stanley dự báo vay vốn đầu tư AI có thể đạt đỉnh vào năm 2027",
-  "04:51 Năng lượng 7783: Theo Bộ trưởng Năng lượng Mỹ, nguyên tắc ALARA yêu cầu mức bức xạ phải được giữ ở mức thấp nhất có thể hợp lý",
   "06:30 Vĩ mô 7784: Lạm phát CPI tháng 11 ở Nhật Bản: CPI cốt lõi (YoY): 2,6% | dự báo 2,6% | trước 2,2%",
   "06:31 Vĩ mô 7785: Lạm phát CPI lõi-lõi (loại trừ thực phẩm tươi sống và năng lượng) tháng 11 ở Nhật Bản tăng 2,2% so với cùng kỳ năm trước: chính phủ cho biết",
   "06:57 Vĩ mô 7786: Bộ trưởng kinh tế Nhật Bản kiuchi: hy vọng BoJ sẽ tiếp tục hợp tác và liên lạc chặt chẽ với chính phủ, hướng tới mục tiêu lạm phát 2% ổn định và bền vững",
@@ -3059,6 +3059,8 @@
   "19:56 Vĩ mô 8067: Nabiullina chưa bàn về nhiệm kỳ thứ tư",
   "20:00 Kim loại 8068: Phần lớn các hợp đồng tương lai Trung Quốc được giao dịch sôi động nhất giảm điểm khi bắt đầu phiên đêm",
   "20:01 Kim loại 8069: Ngân hàng Trung ương Nga nắm giữ 72,4 triệu ounce dự trữ vàng tính đến ngày 1/12",
-  "20:03 Nguyên liệu công nghiệp 8070: Nhập khẩu đường khó có khả năng làm dịu giá khi sản lượng thiếu hụt khiến thị trường vẫn căng thẳng"
+  "20:03 Nguyên liệu công nghiệp 8070: Nhập khẩu đường khó có khả năng làm dịu giá khi sản lượng thiếu hụt khiến thị trường vẫn căng thẳng",
+  "20:15 Vĩ mô 8071: Hassett (Giám đốc Hội đồng Kinh tế Quốc gia Nhà Trắng): Có những lập luận ủng hộ việc Fed giữ nguyên, cắt giảm hoặc tăng lãi suất",
+  "20:17 Vĩ mô 8072: Hassett (Giám đốc Hội đồng Kinh tế Quốc gia Nhà Trắng): Các quyết định của Fed vẫn có thể dựa trên tư duy \"lỗi thời\""
  ]
 }
