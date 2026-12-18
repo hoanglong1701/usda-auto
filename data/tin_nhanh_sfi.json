@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15292,
+  "SFI Thông tin FA": 15296,
   "SFI - Báo cáo hàng hóa": 463,
-  "SFI Thông tin Nông sản": 2082
+  "SFI Thông tin Nông sản": 2083
  },
  "hash": [
   "42fcba482763",
@@ -2905,13 +2905,13 @@
   "cedd9a7b5048",
   "da33bf2cb764",
   "2f9bfd30fcf0",
-  "e363b77dc311"
+  "e363b77dc311",
+  "b3cdfb4d42da",
+  "b8a03b16abda",
+  "e746e9cb4fe0"
  ],
- "luot": "2026-12-19 01:30",
+ "luot": "2026-12-19 01:49",
  "bai": [
-  "10:33 Năng lượng 7864: Mỏ dầu đá phiến đầu tiên của lưu vực Tứ Xuyên có trữ lượng dầu đã xác minh hơn 100 triệu tấn",
-  "10:39 Năng lượng 7865: Theo Goldman, giá cước vận tải sẽ tiếp tục tăng cao cho đến khi xung đột ở Trung Đông kết thúc; Giá cước tàu chở dầu dự kiến ​​sẽ giảm vào năm 2027",
-  "10:40 Vĩ mô 7866: Bộ Tài chính Trung Quốc chào bán trái phiếu kỳ hạn 3 năm với lợi suất 1,0289%: các nhà giao dịch cho biết",
   "10:45 Vĩ mô 7867: Hội nghị Công tác Nông thôn Trung ương của Trung Quốc được tổ chức tại Bắc Kinh, trong đó Xi Jinping đưa ra chỉ thị về chương trình nghị sự nông nghiệp, nông…",
   "10:48 Nông sản 7868: Hội nghị Công tác Nông thôn Trung ương kêu gọi ổn định nguồn cung lương thực và nông sản chủ chốt",
   "10:58 Vĩ mô 7896: Goldman Sachs dự báo Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất 25 điểm cơ bản vào tháng 2/2027, điều chỉnh lại dự báo trước đó cho rằng lãi suất sẽ giữ…",
@@ -3108,6 +3108,9 @@
   "01:02 Năng lượng 8117: Theo Baker Hughes, số giàn khoan dầu Mỹ trong tuần kết thúc ngày 18/12 là 476 giàn, tăng từ 472 giàn trước đó",
   "01:02 Năng lượng 8118: Theo Baker Hughes, số giàn khoan khí tự nhiên Mỹ trong tuần kết thúc ngày 18/12 đạt 126 giàn, không đổi so với tuần trước",
   "01:05 Năng lượng 8119: Theo Baker Hughes, số giàn khoan dầu khí Mỹ trong tuần kết thúc ngày 18/12 tăng lên 612 giàn, từ mức 608 giàn trước đó, đánh dấu tuần tăng thứ hai liên tiếp",
-  "01:08 Vĩ mô 8120: CBO Mỹ chứng kiến ​​Fed tiếp tục tăng lãi suất vào năm 2027, đầu tư AI hỗ trợ tăng trưởng"
+  "01:08 Vĩ mô 8120: CBO Mỹ chứng kiến ​​Fed tiếp tục tăng lãi suất vào năm 2027, đầu tư AI hỗ trợ tăng trưởng",
+  "01:32 Kim loại 8121: Đóng cửa các hợp đồng giao dịch nhiều nhất phiên đêm",
+  "01:34 Năng lượng 8122: Theo ICE, trong tuần kết thúc ngày 15/12, nhà đầu cơ giảm vị thế mua ròng đối với dầu Brent 39.455 hợp đồng xuống 100.557 hợp đồng",
+  "01:34 Năng lượng 8123: Theo ICE, trong tuần kết thúc ngày 15/12, nhà đầu cơ giảm vị thế mua ròng đối với hợp đồng tương lai dầu diesel 9.485 hợp đồng xuống còn 32.116 hợp đồng"
  ]
 }
