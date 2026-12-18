@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15122,
+  "SFI Thông tin FA": 15124,
   "SFI - Báo cáo hàng hóa": 459,
-  "SFI Thông tin Nông sản": 2052
+  "SFI Thông tin Nông sản": 2053
  },
  "hash": [
   "42fcba482763",
@@ -2755,13 +2755,13 @@
   "d08d42ae9540",
   "db2509cc1d4f",
   "e6dc769205d8",
-  "6e01d18180af"
+  "6e01d18180af",
+  "c44bd22f88b3",
+  "c2543df19c3f",
+  "418b486ba0b5"
  ],
- "luot": "2026-12-18 14:04",
+ "luot": "2026-12-18 14:05",
  "bai": [
-  "20:17 Vĩ mô 7675: Theo ECB, nền kinh tế tiếp tục tăng trưởng, dù với tốc độ chậm hơn, được hỗ trợ bởi làn sóng đầu tư AI toàn cầu và chi tiêu chính phủ cho hạ tầng và quốc phòng",
-  "20:17 Vĩ mô 7676: EUR/USD tăng hơn 10 pips sau khi ECB công bố quyết định lãi suất, giao dịch ở mức 1.0720",
-  "20:17 Vĩ mô 7677: Theo ECB, danh mục APP và PEPP đang giảm dần với tốc độ có kiểm soát và có thể dự đoán, do Eurosystem không còn tái đầu tư các khoản thu hồi gốc từ chứng khoán…",
   "20:17 Vĩ mô 7678: Theo ECB, quyết định hôm nay sẽ giúp kiềm chế tác động lan tỏa từ giá năng lượng cao sang lạm phát rộng hơn, thông qua việc thắt chặt điều kiện tài chính và…",
   "20:17 Vĩ mô 7679: ECB dự báo lạm phát năm 2026 không tính thực phẩm và năng lượng ở mức 2,4%, so với 2,5% trước đó",
   "20:17 Vĩ mô 7680: ECB dự báo lạm phát lõi đạt 2,4% năm 2026, 2,8% năm 2027, 2,4% năm 2028 và 2,3% năm 2029",
@@ -2958,6 +2958,9 @@
   "14:02 Vĩ mô 7938: Ngân hàng Trung ương Pháp nâng dự báo lạm phát năm 2027 lên 2,9% từ mức 1,9% trước đó; dự báo lạm phát năm 2026 ở mức 2,5%",
   "14:02 Vĩ mô 7939: Ueda (Thống đốc BOJ): Tác động của tỷ giá lên giá cả có thể lớn hơn so với trước đây",
   "14:02 Vĩ mô 7940: Ngân hàng Trung ương Pháp hạ dự báo tăng trưởng GDP năm 2026 xuống 0,2% từ mức 0,4%, và hạ dự báo năm 2027 xuống 0,5% từ mức 0,9%",
-  "14:03 Vĩ mô 7941: Moulin (ECB): Lãi suất chính sách hiện vẫn ở mức \"rất vừa phải\""
+  "14:03 Vĩ mô 7941: Moulin (ECB): Lãi suất chính sách hiện vẫn ở mức \"rất vừa phải\"",
+  "14:04 Vĩ mô 7942: Chỉ số SCFI tăng 97,28 điểm lên 3.812,91; chỉ số CCFI giảm 1,5% xuống 1.889,1",
+  "14:04 Nông sản 7943: Giá lúa mì giảm do cạnh tranh xuất khẩu toàn cầu, 18/12/2026",
+  "14:04 Nông sản 7944: Giá ngô tăng với người mua thức ăn chăn nuôi EU, 18/12/2026"
  ]
 }
