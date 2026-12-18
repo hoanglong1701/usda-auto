@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15193,
+  "SFI Thông tin FA": 15194,
   "SFI - Báo cáo hàng hóa": 460,
   "SFI Thông tin Nông sản": 2065
  },
@@ -2829,11 +2829,11 @@
   "4056c4af3211",
   "8de1a751ed87",
   "910824d3786d",
-  "64342faf6c93"
+  "64342faf6c93",
+  "0fc42e7dd154"
  ],
- "luot": "2026-12-18 18:05",
+ "luot": "2026-12-18 18:10",
  "bai": [
-  "22:55 Vĩ mô 7749: Lutnick (Bộ trưởng Thương mại Mỹ): Sắp có quy định về việc nước ngoài lạm dụng các trung tâm dữ liệu đặt tại Mỹ",
   "23:00 Vĩ mô 7750: Chỉ số sản xuất Fed Kansas City tháng 12 ở Mỹ 20 | Kỳ trước: 23",
   "23:12 Năng lượng 7751: Wright (Bộ trưởng Năng lượng Mỹ): Mọi thỏa thuận cung cấp dầu thô cho Trung Quốc sẽ là giao dịch thương mại giữa các doanh nghiệp, chứ không phải giữa các…",
   "23:16 Nông sản 7752: Thị trường lúa mì có thể đang tìm đáy khi đồng USD mạnh và sự bất định về E15 gây áp lực lên nhóm ngũ cốc",
@@ -3032,6 +3032,7 @@
   "18:02 Nông sản 8030: Lúa mì Nga đang mất dần lợi thế về giá trên thị trường thế giới",
   "18:02 Nguyên liệu công nghiệp 8031: Indonesia cắt giảm gần 35% xuất khẩu dầu cọ trong tháng 10",
   "18:02 Nông sản 8032: Ukraine tăng xuất khẩu lúa mạch sang EU hơn gấp ba lần và tiếp tục là nhà cung cấp lớn nhất",
-  "18:03 Vĩ mô 8033: Khảo sát CBI: nhà sản xuất Anh kỳ vọng đơn hàng giảm, giá bán tăng mạnh"
+  "18:03 Vĩ mô 8033: Khảo sát CBI: nhà sản xuất Anh kỳ vọng đơn hàng giảm, giá bán tăng mạnh",
+  "18:06 Năng lượng 8034: Ủy ban lực lượng hải quân EU nghi ngờ tàu chở dầu của hạm đội bóng tối của Nga bên ngoài vùng biển châu Âu"
  ]
 }
