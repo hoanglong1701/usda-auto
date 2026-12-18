@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15036,
+  "SFI Thông tin FA": 15039,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2046
  },
@@ -2672,13 +2672,13 @@
   "b5d87e697847",
   "14a7aeab1afe",
   "be2500a0354b",
-  "035890f747c9"
+  "035890f747c9",
+  "0387b6013098",
+  "a715fc4656df",
+  "460bf7dc532a"
  ],
- "luot": "2026-12-18 08:20",
+ "luot": "2026-12-18 08:25",
  "bai": [
-  "14:53 Vĩ mô 7589: Lợi suất trái phiếu châu Âu tăng trước quyết định lãi suất của ECB",
-  "15:06 Nông sản 7590: Giá lúa mì giảm do Argentina đẩy mạnh xuất khẩu sang châu Á, 17/12/2026 argentina xuất khẩu khối lượng kỷ lục",
-  "15:12 Nông sản 7591: Giá ngô và lúa mì giảm xuống mức thấp mới, trong khi đậu tương đảo chiều giảm",
   "15:30 Nguyên liệu công nghiệp 7592: Giá dầu cọ tăng tại Malaysia, ngày 17/12/2026",
   "15:36 Năng lượng 7593: Iraq đã cách chức Chủ tịch Tổ chức Tiếp thị Dầu mỏ Nhà nước (SOMO) Ali al-Shatari, Cơ quan Thông tấn Iraq đưa tin",
   "15:36 Nông sản 7594: Giá lúa mì ở Biển Đen và EU giảm, ngày 17/12/2026 0,16 EUR/kg CPT",
@@ -2875,6 +2875,9 @@
   "08:01 Vĩ mô 7794: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 20 năm tăng 7,0 điểm cơ bản lên 3,600%",
   "08:01 Vĩ mô 7795: Hợp đồng tương lai giấy carton sóng có khối lượng giao dịch lớn nhất tăng hơn 5% lên 2.705 nhân dân tệ/tấn",
   "08:15 Vĩ mô 7796: Katagi (Mizuho Securities): Căng thẳng Trung Đông đã đẩy giá dầu tăng, nhưng tác động lên giá thực phẩm Nhật Bản lan rộng ít hơn dự kiến",
-  "08:16 Kim loại 7797: Vàng biến động khi thị trường cân nhắc quyết định của các ngân hàng trung ương"
+  "08:16 Kim loại 7797: Vàng biến động khi thị trường cân nhắc quyết định của các ngân hàng trung ương",
+  "08:21 Vĩ mô 7798: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 246,5 tỷ nhân dân tệ ở mức 1,25%, không thay đổi",
+  "08:22 Vĩ mô 7799: Ngân hàng trung ương Trung Quốc bơm 246,5 tỷ nhân dân tệ qua hợp đồng repo ngược qua đêm với lãi suất 1,25%: thông cáo",
+  "08:24 Vĩ mô 7800: Katagi (Mizuho Securities): Lạm phát lõi-lõi Nhật Bản có thể tiến gần 3% vào năm tới"
  ]
 }
