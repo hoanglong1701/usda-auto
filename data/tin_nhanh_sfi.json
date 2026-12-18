@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15243,
+  "SFI Thông tin FA": 15247,
   "SFI - Báo cáo hàng hóa": 463,
-  "SFI Thông tin Nông sản": 2072
+  "SFI Thông tin Nông sản": 2073
  },
  "hash": [
   "42fcba482763",
@@ -2874,11 +2874,11 @@
   "a58aec294196",
   "86832b620339",
   "82f58dfa3f3e",
-  "f65070fb14de"
+  "f65070fb14de",
+  "dc4ac70319a0"
  ],
- "luot": "2026-12-18 21:10",
+ "luot": "2026-12-18 21:19",
  "bai": [
-  "08:24 Vĩ mô 7800: Katagi (Mizuho Securities): Lạm phát lõi-lõi Nhật Bản có thể tiến gần 3% vào năm tới",
   "09:01 Nguyên liệu công nghiệp 7807: Theo hiệp hội ngành, xuất khẩu dầu cọ của Indonesia trong tháng 10 giảm xuống còn 2,56 triệu tấn",
   "09:01 Năng lượng 7808: Khủng hoảng khí đốt ở Iran buộc trường học phải đóng cửa và làm gián đoạn cấp điện",
   "09:08 Năng lượng 7809: Giá dầu giảm nhưng các vụ tấn công tàu chở dầu ở Trung Đông làm sống lại phần bù rủi ro",
@@ -3077,6 +3077,7 @@
   "20:58 Vĩ mô 8085: Williams (Fed): Lạm phát do cầu đòi hỏi chính sách tiền tệ thắt chặt hơn",
   "20:59 Nguyên liệu công nghiệp 8086: ĐƯỜNG BRAZIL – UNICA – KỲ NỬA CUỐI THÁNG 09/2026",
   "21:03 Nông sản 8087: Ngày 18/12/2026, USDA xác nhận các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 110.000 tấn ngô đến điểm đến chưa xác định",
-  "21:03 Nông sản 8088: Theo Interfax, Nga đang cân nhắc gia hạn mức thuế xuất khẩu ngũ cốc bằng 0 đến hết quý I"
+  "21:03 Nông sản 8088: Theo Interfax, Nga đang cân nhắc gia hạn mức thuế xuất khẩu ngũ cốc bằng 0 đến hết quý I",
+  "21:10 Nông sản 8089: Expana dự báo sản lượng lúa mì mềm EU đi ngang trong 2027/28, ngô phục hồi"
  ]
 }
