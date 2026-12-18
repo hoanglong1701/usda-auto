@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15211,
+  "SFI Thông tin FA": 15214,
   "SFI - Báo cáo hàng hóa": 460,
-  "SFI Thông tin Nông sản": 2067
+  "SFI Thông tin Nông sản": 2068
  },
  "hash": [
   "42fcba482763",
@@ -2847,13 +2847,13 @@
   "c99d8a12e5fb",
   "949622b93d08",
   "3f053d1fbfb1",
-  "3226ab2c08e0"
+  "3226ab2c08e0",
+  "906f96ebdf31",
+  "9fa27c24531c",
+  "1864a48366c4"
  ],
- "luot": "2026-12-18 19:25",
+ "luot": "2026-12-18 19:43",
  "bai": [
-  "02:42 Năng lượng 7772: Giá chốt phiên hợp đồng tương lai dầu Brent ở mức 89,66 USD/thùng, tăng 3,48 USD, tương đương 4,04%",
-  "02:47 Vĩ mô 7773: Chỉ số USD (DXY) giảm 0,50% trong phiên, xuống 106.06",
-  "02:57 Vĩ mô 7774: Trump: Nghĩ rằng Mỹ sẽ gia hạn thỏa thuận thương mại với Trung Quốc",
   "03:03 Năng lượng 7775: Wright (Bộ trưởng Năng lượng Mỹ): Tổng thống Trump sẽ rất muốn thấy nhiều dầu của Mỹ, Venezuela và Tây Bán cầu được xuất sang Trung Quốc hơn",
   "03:07 Vĩ mô 7776: Trump: Tổng thống sẽ phủ quyết đề xuất tăng thuế của đảng Dân chủ",
   "03:08 Vĩ mô 7777: Trump: Các thành viên Fed rất mang tính chính trị",
@@ -3050,6 +3050,9 @@
   "19:15 Vĩ mô 8058: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Lãi suất chính sách nhiều khả năng sẽ được duy trì ở mức cao trong năm tới",
   "19:16 Vĩ mô 8059: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Cắt giảm lãi suất vẫn không nằm trong kế hoạch tại cuộc họp tháng 2",
   "19:21 Nguyên liệu công nghiệp 8060: Ngành đường châu Âu suy giảm khi các nhà máy đóng cửa và nông dân bỏ trồng",
-  "19:22 Vĩ mô 8061: Wunsch (ECB): Có thể cần thắt chặt thêm để đưa lạm phát về mục tiêu 2% vào năm 2029"
+  "19:22 Vĩ mô 8061: Wunsch (ECB): Có thể cần thắt chặt thêm để đưa lạm phát về mục tiêu 2% vào năm 2029",
+  "19:27 Nông sản 8062: Các nhà sản xuất ethanol thúc đẩy Ấn Độ nhập khẩu ngô với kỷ lục khi nguy cơ thiếu hụt đang đến gần",
+  "19:30 Vĩ mô 8063: Các thành viên mới của hội đồng BOJ có thể khiến việc tăng lãi suất năm 2027 phức tạp hơn",
+  "19:36 Năng lượng 8064: Dung lượng lưu trữ năng lượng mới của Trung Quốc dự kiến vượt 180 GW vào cuối năm, đạt mục tiêu sớm một năm"
  ]
 }
