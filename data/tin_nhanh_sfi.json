@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15261,
+  "SFI Thông tin FA": 15262,
   "SFI - Báo cáo hàng hóa": 463,
-  "SFI Thông tin Nông sản": 2077
+  "SFI Thông tin Nông sản": 2078
  },
  "hash": [
   "42fcba482763",
@@ -2885,11 +2885,11 @@
   "078094810752",
   "6ef13f0fa3f9",
   "d35fa0d22b9a",
-  "a89f28b24261"
+  "a89f28b24261",
+  "a6a5848f4044"
  ],
- "luot": "2026-12-18 22:10",
+ "luot": "2026-12-18 22:15",
  "bai": [
-  "09:54 Vĩ mô 7819: USD/JPY tăng gần 30 pip ngay sau quyết định lãi suất của Ngân hàng Trung ương Nhật Bản (BoJ), giao dịch ở mức 161.25",
   "09:54 Vĩ mô 7820: Ngân hàng Trung ương Nhật Bản (BoJ): Lãi suất thực vẫn ở mức thấp, đặc biệt là ở kỳ hạn ngắn",
   "09:54 Vĩ mô 7821: Asada (BoJ): Tác động tích lũy của các đợt tăng lãi suất trước đó cần được xem xét thêm, vì chúng sẽ dần thể hiện rõ hơn trong hoạt động kinh tế và giá cả theo…",
   "09:56 Vĩ mô 7822: Theo BOJ, nguy cơ kỳ vọng lạm phát trung và dài hạn tăng cao và lạm phát CPI cơ bản vượt quá mục tiêu ổn định giá 2%",
@@ -3088,6 +3088,7 @@
   "22:00 Vĩ mô 8096: Kỳ vọng lạm phát 5-10 năm cuối cùng của Mỹ tháng 12: 3,2% | Dự báo: 3,20%; Kỳ trước: 3,20%",
   "22:05 Nông sản 8097: Theo Interfax, Nga cho biết đã tấn công hai tàu ở Biển Đen và gần Chornomorsk",
   "22:07 Năng lượng 8098: Nguồn cung tăng và nhu cầu yếu gây áp lực lên thị trường dầu hạt cải của Trung Quốc",
-  "22:07 Nông sản 8099: Ấn Độ có thể nhập khẩu 2 triệu tấn ngô trong bối cảnh nguồn nguyên liệu sản xuất ethanol thiếu hụt"
+  "22:07 Nông sản 8099: Ấn Độ có thể nhập khẩu 2 triệu tấn ngô trong bối cảnh nguồn nguyên liệu sản xuất ethanol thiếu hụt",
+  "22:13 Nông sản 8100: Cảng Constanta tăng cường vận chuyển ngũ cốc khi Ukraine chuyển hướng xuất khẩu"
  ]
 }
