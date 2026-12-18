@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15156,
+  "SFI Thông tin FA": 15159,
   "SFI - Báo cáo hàng hóa": 460,
-  "SFI Thông tin Nông sản": 2060
+  "SFI Thông tin Nông sản": 2061
  },
  "hash": [
   "42fcba482763",
@@ -2789,14 +2789,14 @@
   "3eae8caa0ed7",
   "60e20d5863af",
   "36d43189321f",
-  "5e68ca361395"
+  "5e68ca361395",
+  "618ab8129f62",
+  "f2cbdef02fef",
+  "e372a9ef7aed",
+  "434283b8761a"
  ],
- "luot": "2026-12-18 15:35",
+ "luot": "2026-12-18 15:40",
  "bai": [
-  "21:03 Năng lượng 7709: Các ngân hàng lớn nâng dự báo giá dầu Brent năm 1927 - khảo sát của WSJ",
-  "21:09 Vĩ mô 7710: Lagarde (ECB): Chưa thảo luận về yêu cầu dự trữ tối thiểu",
-  "21:11 Kim loại 7711: Citigroup dự báo giá đồng lên 13.000 USD/tấn trong năm 2027",
-  "21:12 Nông sản 7712: Interfax: Nga cho biết đã tấn công một tàu chở hàng ở Biển Đen",
   "21:13 Năng lượng 7713: Ấn Độ giảm thuế đánh vào lợi nhuận bất ngờ đối với xuất khẩu diesel xuống 0,5 rupee/lít từ mức 8 rupee",
   "21:13 Vĩ mô 7714: Lagarde (ECB): Sẽ có nhiều thông tin hơn trong quý I năm 2027",
   "21:14 Vĩ mô 7715: Lagarde (ECB): ECB không nhắm đến tỷ giá cụ thể nào",
@@ -2992,6 +2992,10 @@
   "14:57 Nông sản 7973: Giá ngô ổn định tại Biển Đen và EU, ngày 18/12/2026 0,16 EUR/kg FCA",
   "14:58 Năng lượng 7974: Ngoại trưởng Iran cho biết Iran sẽ không mở lại eo biển Hormuz cho đến khi các yêu cầu được đáp ứng",
   "15:03 Nông sản 7975: Trung Quốc ban hành phương pháp kiểm tra định lượng phát hiện thịt lợn, vịt, gà trong sản phẩm thịt bò và thịt cừu",
-  "15:28 Nông sản 7977: Giá ngô tại châu Âu tăng, tại Mỹ giảm, ngày 18/12/2026 0,16 EUR/kg FCA ngô ở mức 0,16 EUR/kg FCA đi ngang khi nguồn cung EU thắt chặt, trong khi hợp đồng tương…"
+  "15:28 Nông sản 7977: Giá ngô tại châu Âu tăng, tại Mỹ giảm, ngày 18/12/2026 0,16 EUR/kg FCA ngô ở mức 0,16 EUR/kg FCA đi ngang khi nguồn cung EU thắt chặt, trong khi hợp đồng tương…",
+  "15:35 Năng lượng 7978: Các nhà máy lọc dầu Trung Quốc và Ấn Độ tìm cách nới lỏng điều khoản trong các hợp đồng dầu mỏ vùng Vịnh, theo nguồn tin",
+  "15:36 Vĩ mô 7979: Kocher (ECB): Quyết định hôm qua giúp ECB có thể hành động trong những tháng tới nếu cần thiết và không ràng buộc ECB vào một lộ trình định sẵn",
+  "15:39 Nguyên liệu công nghiệp 7980: Giá đường tại Brazil nhích lên, ngày 18/12/2026 0,522 EUR/kg FOB hợp đồng đường thô ICE No",
+  "15:39 Nông sản 7981: Các nhà sản xuất ethanol Ấn Độ kêu gọi miễn thuế nhập khẩu ngô và hạn chế xuất khẩu gạo"
  ]
 }
