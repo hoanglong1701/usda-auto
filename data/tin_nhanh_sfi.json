@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15204,
+  "SFI Thông tin FA": 15207,
   "SFI - Báo cáo hàng hóa": 460,
   "SFI Thông tin Nông sản": 2066
  },
@@ -2840,13 +2840,13 @@
   "725aa53ebb5a",
   "fcb27723548e",
   "3ae6ce6d3c32",
-  "abd5ef353e3e"
+  "abd5ef353e3e",
+  "fef0e68175ca",
+  "0aa93f493699",
+  "4413d014126b"
  ],
- "luot": "2026-12-18 19:10",
+ "luot": "2026-12-18 19:15",
  "bai": [
-  "01:16 Nông sản 7765: Báo cáo Cattle on Feed ngày 1/12 của USDA: Lượng gia súc đưa vào trại vỗ béo tháng 11 có thể tăng",
-  "01:28 Nông sản 7766: Giá ngô tại Biển Đen ổn định, ngày 17/12/2026",
-  "01:32 Kim loại 7767: Vàng, bạc và dầu thô SC cùng tăng trong phiên đêm",
   "01:36 Năng lượng 7768: Chỉ huy giao thông eo biển Hormuz cho biết eo biển sẽ không mở cửa trong thời gian tới",
   "02:05 Năng lượng 7769: Araghchi (Ngoại trưởng Iran): Mỹ đã mất ưu thế trong cuộc chiến ở eo biển Hormuz và vị thế bất khả chiến bại của Mỹ đã bị phá vỡ",
   "02:09 Vĩ mô 7770: Banxico giữ lãi suất chuẩn ở mức 6,25%, đúng như dự báo",
@@ -3043,6 +3043,9 @@
   "19:01 Vĩ mô 8043: Wunsch (ECB): ECB tự tin hơn vào dự báo kinh tế khi đã phản ánh tốt hơn tiền lương thực tế",
   "19:06 Vĩ mô 8045: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Kỳ vọng tăng trưởng kinh tế Nga năm 2026 vẫn duy trì dưới 1%",
   "19:09 Nông sản 8048: Các nhà sản xuất ethanol đề nghị cấm xuất khẩu gạo tấm một năm và dành 4 triệu tấn cho nhà máy chưng cất",
-  "19:10 Năng lượng 8050: Thống đốc Nabiullina cho biết thị trường dầu mỏ toàn cầu đã trở lại cân bằng"
+  "19:10 Năng lượng 8050: Thống đốc Nabiullina cho biết thị trường dầu mỏ toàn cầu đã trở lại cân bằng",
+  "19:11 Vĩ mô 8055: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Rủi ro tăng lạm phát đã gia tăng kể từ cuộc họp trước",
+  "19:13 Vĩ mô 8056: Theo Barclays, lạm phát lõi khu vực euro thấp hơn kỳ vọng, tác động chi phí năng lượng chưa hiện rõ",
+  "19:14 Vĩ mô 8057: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Hai phương án đã được thảo luận hôm nay: giữ nguyên lãi suất chính sách hoặc tăng lãi suất"
  ]
 }
