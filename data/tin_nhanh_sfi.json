@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15059,
+  "SFI Thông tin FA": 15062,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2047
  },
@@ -2697,13 +2697,13 @@
   "8dbb4cf524c4",
   "3b42b8ee17af",
   "70266b902ee6",
-  "4c2b4adcb16e"
+  "4c2b4adcb16e",
+  "3862fe712e44",
+  "ce03838591a2",
+  "ad06c0e3d32d"
  ],
- "luot": "2026-12-18 10:15",
+ "luot": "2026-12-18 10:20",
  "bai": [
-  "17:27 Năng lượng 7617: Kazakhstan mất khoảng 5 triệu tấn sản lượng dầu trong năm 2026 do tấn công UAV",
-  "17:34 Nguyên liệu công nghiệp 7618: Một quan chức Ấn Độ dự kiến nhập khẩu đường miễn thuế của nước này trong niên vụ 2026/27 sẽ vượt 2-3 triệu tấn",
-  "17:46 Năng lượng 7619: Ukraine cho biết đã tấn công nhà máy lọc dầu Ryazan của Nga",
   "18:03 Năng lượng 7620: Bộ trưởng Năng lượng Kazakhstan cho biết hai mỏ dầu lớn sẽ cần bảo trì trong năm 2027",
   "18:05 Nông sản 7621: Mưa lớn ở Trung Tây giúp đồng cỏ phục hồi nhưng gây khó khăn cho chăn nuôi bò",
   "18:05 Nông sản 7622: RI đang nhắm tới 1 triệu hecta đất nông nghiệp để tự cung tự cấp đậu tương",
@@ -2900,6 +2900,9 @@
   "09:59 Vĩ mô 7827: Ngân hàng Trung ương Nhật Bản (BoJ) cho biết đồng yen suy yếu có thể đẩy giá cả tăng, chủ yếu thông qua việc làm tăng giá hàng hóa bền",
   "10:00 Vĩ mô 7828: Ngân hàng Trung ương Nhật Bản (BoJ) kỳ vọng điều kiện tài chính vẫn ở mức nới lỏng ngay cả sau các đợt tăng lãi suất",
   "10:03 Vĩ mô 7829: Theo BoJ, CPI tiếp tục tăng, phần nào do giá nhập khẩu cao hơn, và gần đây quanh mức 2,5%",
-  "10:09 Vĩ mô 7830: Yên giảm bớt đà tăng sau khi BoJ tăng lãi suất; thị trường chuyển sự chú ý sang họp báo của Ueda"
+  "10:09 Vĩ mô 7830: Yên giảm bớt đà tăng sau khi BoJ tăng lãi suất; thị trường chuyển sự chú ý sang họp báo của Ueda",
+  "10:16 Vĩ mô 7831: Nhà phân tích cho biết tuyên bố của BOJ loại bỏ cách diễn đạt mức tăng giá 'vừa phải' ở một số nơi, bỏ qua việc cắt giảm thuế thực phẩm",
+  "10:18 Vĩ mô 7832: Kimura (BNP Paribas Asset Management): Tái khẳng định dự báo BoJ sẽ tăng lãi suất thêm hai lần vào năm tới, vào tháng 3 và tháng 7, đưa lãi suất chính sách lên…",
+  "10:19 Vĩ mô 7833: Nhà phân tích cho biết boJ đã tăng lãi suất lần thứ bảy trong chu kỳ hiện tại, nhưng các quyết định chính sách hiếm khi gây bất ngờ"
  ]
 }
