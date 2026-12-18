@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15321,
+  "SFI Thông tin FA": 15322,
   "SFI - Báo cáo hàng hóa": 470,
   "SFI Thông tin Nông sản": 2085
  },
@@ -2923,11 +2923,11 @@
   "d379a5cc1950",
   "99e7f85252ef",
   "9e15825e254c",
-  "086055bfc866"
+  "086055bfc866",
+  "a98fa951bf36"
  ],
- "luot": "2026-12-19 04:09",
+ "luot": "2026-12-19 04:10",
  "bai": [
-  "13:28 Vĩ mô 7909: Theo Nomura, đồng yen có thể mạnh lên nếu Ueda gợi ý tăng lãi suất sớm hơn",
   "13:32 Vĩ mô 7911: Ueda (Thống đốc BOJ): Kinh tế Nhật Bản đang phục hồi vừa phải, dù một số lĩnh vực có dấu hiệu yếu đi do tình hình Trung Đông",
   "13:33 Vĩ mô 7912: Ueda (Thống đốc BOJ): Kinh tế Nhật Bản dự kiến tiếp tục tăng trưởng vừa phải",
   "13:34 Vĩ mô 7913: Kondo: Lãi suất BoJ vẫn thấp hơn lạm phát 1,1 điểm phần trăm, còn dư địa tăng thêm",
@@ -3126,6 +3126,7 @@
   "03:31 Kim loại 8136: Theo CFTC, trong tuần kết thúc ngày 16/12, nhà đầu cơ giảm vị thế mua ròng đối với vàng COMEX 993 hợp đồng xuống 108.566 hợp đồng",
   "03:31 Năng lượng 8137: Theo CFTC, trong tuần kết thúc ngày 16/12, nhà đầu cơ tăng vị thế bán ròng đối với khí tự nhiên tại bốn thị trường lớn NYMEX và ICE thêm 493 hợp đồng lên…",
   "03:31 Kim loại 8138: Theo CFTC, trong tuần kết thúc ngày 16/12, nhà đầu cơ giảm vị thế bán ròng đối với bạc COMEX 1.199 hợp đồng xuống 4.468 hợp đồng",
-  "03:35 Năng lượng 8139: Nguồn tin Bộ Năng lượng Saudi cho biết sự cố gián đoạn dịch vụ hạn chế tại trạm phân phối điện, hiện đã được khôi phục, theo truyền thông nhà nước"
+  "03:35 Năng lượng 8139: Nguồn tin Bộ Năng lượng Saudi cho biết sự cố gián đoạn dịch vụ hạn chế tại trạm phân phối điện, hiện đã được khôi phục, theo truyền thông nhà nước",
+  "04:10 Vĩ mô 8140: EUR/USD giảm hơn 0,50% trong phiên xuống 1.0670"
  ]
 }
