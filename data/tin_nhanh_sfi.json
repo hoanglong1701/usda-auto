@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15155,
+  "SFI Thông tin FA": 15156,
   "SFI - Báo cáo hàng hóa": 460,
-  "SFI Thông tin Nông sản": 2059
+  "SFI Thông tin Nông sản": 2060
  },
  "hash": [
   "42fcba482763",
@@ -2788,11 +2788,11 @@
   "dc9c5d4b5047",
   "3eae8caa0ed7",
   "60e20d5863af",
-  "36d43189321f"
+  "36d43189321f",
+  "5e68ca361395"
  ],
- "luot": "2026-12-18 15:25",
+ "luot": "2026-12-18 15:30",
  "bai": [
-  "21:00 Vĩ mô 7708: Lagarde (ECB): Xung đột có thể khiến giá năng lượng duy trì ở mức cao trong thời gian dài hơn",
   "21:03 Năng lượng 7709: Các ngân hàng lớn nâng dự báo giá dầu Brent năm 1927 - khảo sát của WSJ",
   "21:09 Vĩ mô 7710: Lagarde (ECB): Chưa thảo luận về yêu cầu dự trữ tối thiểu",
   "21:11 Kim loại 7711: Citigroup dự báo giá đồng lên 13.000 USD/tấn trong năm 2027",
@@ -2991,6 +2991,7 @@
   "14:57 Nông sản 7972: Giá lúa mì giảm tại Biển Đen và EU, ngày 18/12/2026 0,14 EUR/kg FCA",
   "14:57 Nông sản 7973: Giá ngô ổn định tại Biển Đen và EU, ngày 18/12/2026 0,16 EUR/kg FCA",
   "14:58 Năng lượng 7974: Ngoại trưởng Iran cho biết Iran sẽ không mở lại eo biển Hormuz cho đến khi các yêu cầu được đáp ứng",
-  "15:03 Nông sản 7975: Trung Quốc ban hành phương pháp kiểm tra định lượng phát hiện thịt lợn, vịt, gà trong sản phẩm thịt bò và thịt cừu"
+  "15:03 Nông sản 7975: Trung Quốc ban hành phương pháp kiểm tra định lượng phát hiện thịt lợn, vịt, gà trong sản phẩm thịt bò và thịt cừu",
+  "15:28 Nông sản 7977: Giá ngô tại châu Âu tăng, tại Mỹ giảm, ngày 18/12/2026 0,16 EUR/kg FCA ngô ở mức 0,16 EUR/kg FCA đi ngang khi nguồn cung EU thắt chặt, trong khi hợp đồng tương…"
  ]
 }
