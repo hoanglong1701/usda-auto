@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15298,
+  "SFI Thông tin FA": 15299,
   "SFI - Báo cáo hàng hóa": 463,
-  "SFI Thông tin Nông sản": 2083
+  "SFI Thông tin Nông sản": 2084
  },
  "hash": [
   "42fcba482763",
@@ -2909,11 +2909,11 @@
   "b3cdfb4d42da",
   "b8a03b16abda",
   "e746e9cb4fe0",
-  "1afb420917a9"
+  "1afb420917a9",
+  "a22cd76a1edd"
  ],
- "luot": "2026-12-19 02:10",
+ "luot": "2026-12-19 02:15",
  "bai": [
-  "10:48 Nông sản 7868: Hội nghị Công tác Nông thôn Trung ương kêu gọi ổn định nguồn cung lương thực và nông sản chủ chốt",
   "10:58 Vĩ mô 7896: Goldman Sachs dự báo Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất 25 điểm cơ bản vào tháng 2/2027, điều chỉnh lại dự báo trước đó cho rằng lãi suất sẽ giữ…",
   "11:01 Nông sản 7897: BÁO CÁO DOANH SỐ XUẤT KHẨU – TUẦN KẾT THÚC 10/12/2026",
   "11:01 Nông sản 7898: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 10/12/2026",
@@ -3112,6 +3112,7 @@
   "01:32 Kim loại 8121: Đóng cửa các hợp đồng giao dịch nhiều nhất phiên đêm",
   "01:34 Năng lượng 8122: Theo ICE, trong tuần kết thúc ngày 15/12, nhà đầu cơ giảm vị thế mua ròng đối với dầu Brent 39.455 hợp đồng xuống 100.557 hợp đồng",
   "01:34 Năng lượng 8123: Theo ICE, trong tuần kết thúc ngày 15/12, nhà đầu cơ giảm vị thế mua ròng đối với hợp đồng tương lai dầu diesel 9.485 hợp đồng xuống còn 32.116 hợp đồng",
-  "01:59 Vĩ mô 8124: Thống đốc ngân hàng trung ương Colombia cho biết colombia không nhất thiết phải đi theo lộ trình lãi suất của Fed"
+  "01:59 Vĩ mô 8124: Thống đốc ngân hàng trung ương Colombia cho biết colombia không nhất thiết phải đi theo lộ trình lãi suất của Fed",
+  "02:13 Nông sản 8125: Hàm lượng protein của lúa mì vùng Trung tâm tăng lên 10,2% trong niên vụ 2026/27"
  ]
 }
