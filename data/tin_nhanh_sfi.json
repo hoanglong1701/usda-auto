@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15252,
+  "SFI Thông tin FA": 15253,
   "SFI - Báo cáo hàng hóa": 463,
   "SFI Thông tin Nông sản": 2074
  },
@@ -2878,11 +2878,11 @@
   "dc4ac70319a0",
   "6fa3d238a9f0",
   "1aee69bd7755",
-  "fa0b6251650f"
+  "fa0b6251650f",
+  "8061602cf864"
  ],
  "luot": "2026-12-18 21:35",
  "bai": [
-  "09:14 Năng lượng 7810: Theo Goldman Sachs, mô hình chênh lệch Brent-WTI (Cushing) mới dự báo mức chênh lệch trung bình 7 USD/thùng trong năm 2027, cao hơn 2 USD/thùng so với giá kỳ…",
   "09:19 Năng lượng 7811: Cuba tăng cường quốc phòng giữa các đe dọa quân sự từ Mỹ",
   "09:41 Vĩ mô 7814: Chuyên gia kinh tế Kento Minami của Daiwa Securities cho biết: \"Daiwa Securities nhận thấy sự truyền giá rộng rãi ở Nhật Bản vẫn tiếp tục tăng\"",
   "09:45 Vĩ mô 7815: Nhật Bản lên kế hoạch tăng thuế doanh nghiệp theo từng giai đoạn đến năm tài khóa để tài trợ chi tiêu quốc phòng",
@@ -3081,6 +3081,7 @@
   "21:10 Nông sản 8089: Expana dự báo sản lượng lúa mì mềm EU đi ngang trong 2027/28, ngô phục hồi",
   "21:27 Vĩ mô 8090: Đầu tư AI thúc đẩy nhập khẩu khi thâm hụt tài khoản vãng lai của Mỹ tăng vọt 39%",
   "21:32 Năng lượng 8091: Houthi tuyên bố tấn công một nhà máy lọc dầu tại Riyadh",
-  "21:32 Nông sản 8092: Tin gạo hàng đầu: Lệnh cấm xuất khẩu và lạm phát đối với các hộ gia đình Ấn Độ"
+  "21:32 Nông sản 8092: Tin gạo hàng đầu: Lệnh cấm xuất khẩu và lạm phát đối với các hộ gia đình Ấn Độ",
+  "21:34 Năng lượng 8093: Theo các đại lý cảng và dữ liệu theo dõi, lượng dầu xuất khẩu qua đường ống Caspian (CPC) trong tuần này đạt 2,5 triệu thùng/ngày"
  ]
 }
