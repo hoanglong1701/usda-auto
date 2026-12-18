@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15181,
+  "SFI Thông tin FA": 15185,
   "SFI - Báo cáo hàng hóa": 460,
   "SFI Thông tin Nông sản": 2064
  },
@@ -2814,18 +2814,18 @@
   "09412cf2b196",
   "6eb4661207f3",
   "5d2e56c69add",
-  "1b74e6251407"
+  "1b74e6251407",
+  "22f415152bbe",
+  "b23c47bb47eb",
+  "f6bc9ce93f71",
+  "7baa989bf69d",
+  "6ed0c2b09d48",
+  "9df51d6e3d73",
+  "07ded0019f55",
+  "863b380410f9"
  ],
- "luot": "2026-12-18 17:30",
+ "luot": "2026-12-18 17:35",
  "bai": [
-  "21:58 Nông sản 7734: Xuất khẩu khô đậu tương của Mỹ đạt mức kỷ lục 18,1 triệu tấn",
-  "22:02 Vĩ mô 7735: Bailey (BoE): Tôi hiểu vì sao mọi người lo ngại về rủi ro an ninh mạng; Ngân hàng Trung ương Anh đang tăng cường phòng thủ",
-  "22:08 Vĩ mô 7736: Lợi suất trái phiếu chính phủ Đức kỳ hạn 2 năm tăng 10 điểm cơ bản lên 3,01%, mức tăng mạnh nhất trong một ngày trong năm tuần qua",
-  "22:15 Nông sản 7737: Ukraine có thể xuất khẩu tối đa 1 triệu tấn ngô sang Hungary trước vụ thu hoạch tiếp theo",
-  "22:15 Năng lượng 7738: Theo hai nguồn tin trong ngành, lượng dầu thô Nga đưa vào chế biến trong tháng 12 vẫn gần mức thấp nhất kể từ khi Liên Xô sụp đổ, chỉ bằng một nửa công suất…",
-  "22:16 Nguyên liệu công nghiệp 7739: Ấn Độ có khả năng nhập khẩu 2-3 triệu tấn đường thô để kiềm chế giá bán lẻ, theo Thứ trưởng Bộ Thực phẩm",
-  "22:27 Nguyên liệu công nghiệp 7740: Ấn Độ bãi bỏ thuế nhập khẩu đường thô và hạn ngạch đến tháng 7/2027",
-  "22:28 Vĩ mô 7741: Nguồn tin ECB cho biết khả năng tăng lãi suất vào tháng 2 là rất thấp",
   "22:30 Năng lượng 7742: Theo EIA, tồn kho khí tự nhiên Mỹ trong tuần kết thúc ngày 11/12 giảm 55 tỷ feet khối, so với dự báo giảm 42 tỷ feet khối và mức giảm 23 tỷ feet khối của tuần…",
   "22:30 Năng lượng 7743: Lượng dầu thô được chế biến tại Nga vẫn ở mức thấp nhất kể từ khi Liên Xô sụp đổ",
   "22:31 Vĩ mô 7744: Bailey (BoE): Lạm phát dịch vụ mạnh, đang theo dõi sát sao",
@@ -3017,6 +3017,14 @@
   "17:02 Vĩ mô 8011: Bundesbank nâng dự báo lạm phát Đức, dự kiến lạm phát tăng lên 3,2% năm 2027 từ mức 2,7% năm 2026",
   "17:13 Vĩ mô 8012: Mann (BoE): Ngân hàng Trung ương nên tăng lãi suất sớm để ngăn rủi ro lạm phát",
   "17:22 Nông sản 8017: Giá gạo Ấn Độ tăng khi lo ngại về khả năng hạn chế xuất khẩu",
-  "17:30 Vĩ mô 8018: Ngân hàng Trung ương Nga giữ nguyên lãi suất chính sách ở mức 14% vào ngày 18/12, phù hợp với kỳ vọng và không thay đổi so với lần trước"
+  "17:30 Vĩ mô 8018: Ngân hàng Trung ương Nga giữ nguyên lãi suất chính sách ở mức 14% vào ngày 18/12, phù hợp với kỳ vọng và không thay đổi so với lần trước",
+  "17:30 Vĩ mô 8019: Ngân hàng Trung ương Nga sẽ đánh giá tại cuộc họp sắp tới liệu có cần tăng lãi suất chính sách hay không, dựa trên lạm phát, kỳ vọng lạm phát và phân tích rủi…",
+  "17:30 Vĩ mô 8020: Ngân hàng Trung ương Nga dự báo lạm phát hàng năm sẽ giảm xuống 4,0% vào năm 2027 và duy trì ở mức mục tiêu sau đó, theo chính sách tiền tệ hiện tại",
+  "17:31 Vĩ mô 8021: Ngân hàng Trung ương Nga cho biết nhu cầu tổng cầu cần duy trì ở mức vừa phải để lạm phát cơ bản có thể tiếp tục giảm",
+  "17:31 Vĩ mô 8022: Ngân hàng Trung ương Nga ước tính tốc độ tăng giá cơ bản chưa giảm, vẫn ở mức 5%-7% hằng năm, chủ yếu do các ràng buộc về năng lực sản xuất ở một số ngành kéo…",
+  "17:31 Vĩ mô 8023: Bundesbank nâng dự báo tăng trưởng 2027, cảnh báo lạm phát dai dẳng hơn",
+  "17:31 Vĩ mô 8024: Ngân hàng Trung ương Nga cho biết kỳ vọng lạm phát vẫn ở mức cao và áp lực giá đã gia tăng. Nền kinh tế được kỳ vọng duy trì tăng trưởng vừa phải trong nửa…",
+  "17:31 Vĩ mô 8025: Kazaks (ECB): Đồng euro yếu hơn làm gia tăng câu chuyện lạm phát trung hạn",
+  "17:33 Vĩ mô 8026: Kazimir (ECB): Chu kỳ tăng lãi suất có thể chưa kết thúc"
  ]
 }
