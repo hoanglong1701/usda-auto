@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15239,
-  "SFI - Báo cáo hàng hóa": 462,
-  "SFI Thông tin Nông sản": 2071
+  "SFI Thông tin FA": 15242,
+  "SFI - Báo cáo hàng hóa": 463,
+  "SFI Thông tin Nông sản": 2072
  },
  "hash": [
   "42fcba482763",
@@ -2872,12 +2872,12 @@
   "846e75327da6",
   "9c5e50e1f325",
   "a58aec294196",
-  "86832b620339"
+  "86832b620339",
+  "82f58dfa3f3e",
+  "f65070fb14de"
  ],
- "luot": "2026-12-18 21:00",
+ "luot": "2026-12-18 21:05",
  "bai": [
-  "08:21 Vĩ mô 7798: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 246,5 tỷ nhân dân tệ ở mức 1,25%, không thay đổi",
-  "08:22 Vĩ mô 7799: Ngân hàng trung ương Trung Quốc bơm 246,5 tỷ nhân dân tệ qua hợp đồng repo ngược qua đêm với lãi suất 1,25%: thông cáo",
   "08:24 Vĩ mô 7800: Katagi (Mizuho Securities): Lạm phát lõi-lõi Nhật Bản có thể tiến gần 3% vào năm tới",
   "09:01 Nguyên liệu công nghiệp 7807: Theo hiệp hội ngành, xuất khẩu dầu cọ của Indonesia trong tháng 10 giảm xuống còn 2,56 triệu tấn",
   "09:01 Năng lượng 7808: Khủng hoảng khí đốt ở Iran buộc trường học phải đóng cửa và làm gián đoạn cấp điện",
@@ -3075,6 +3075,8 @@
   "20:50 Vĩ mô 8083: Hassett: Fed có thể hành động quá nhanh; Trump sẽ quyết định số phận của Thống đốc Cook",
   "20:56 Vĩ mô 8084: Trái phiếu Kho bạc Mỹ kéo dài giai đoạn kém hiệu quả tương đối so với tiền mặt tệ nhất nhiều năm, trong hơn 40 năm",
   "20:58 Vĩ mô 8085: Williams (Fed): Lạm phát do cầu đòi hỏi chính sách tiền tệ thắt chặt hơn",
-  "20:59 Nguyên liệu công nghiệp 8086: ĐƯỜNG BRAZIL – UNICA – KỲ NỬA CUỐI THÁNG 09/2026"
+  "20:59 Nguyên liệu công nghiệp 8086: ĐƯỜNG BRAZIL – UNICA – KỲ NỬA CUỐI THÁNG 09/2026",
+  "21:03 Nông sản 8087: Ngày 18/12/2026, USDA xác nhận các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 110.000 tấn ngô đến điểm đến chưa xác định",
+  "21:03 Nông sản 8088: Theo Interfax, Nga đang cân nhắc gia hạn mức thuế xuất khẩu ngũ cốc bằng 0 đến hết quý I"
  ]
 }
