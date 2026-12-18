@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15091,
+  "SFI Thông tin FA": 15092,
   "SFI - Báo cáo hàng hóa": 459,
   "SFI Thông tin Nông sản": 2051
  },
@@ -2722,11 +2722,11 @@
   "e8242994911b",
   "e32fee21030c",
   "28f75868c415",
-  "755d7186ee0a"
+  "755d7186ee0a",
+  "9edeeab9b88e"
  ],
- "luot": "2026-12-18 13:20",
+ "luot": "2026-12-18 13:25",
  "bai": [
-  "19:04 Vĩ mô 7642: Taylor (BoE): Theo số liệu hiện tại, không có cơ sở để tăng lãi suất thêm",
   "19:04 Vĩ mô 7643: Theo Ngân hàng Trung ương Anh, hoạt động kinh tế thể hiện sức chống chịu, phần nào nhờ AI, điều này có thể làm tăng khả năng hiệu ứng lan tỏa",
   "19:05 Vĩ mô 7644: Ủy ban Chính sách Tiền tệ (MPC) của Ngân hàng Trung ương Anh cho rằng có một số dư địa để chờ thêm bằng chứng về hiệu ứng lạm phát vòng hai, nhưng việc trì…",
   "19:08 Vĩ mô 7645: Ngân hàng Trung ương Anh cho biết có sự bất định đáng kể trong đánh giá về mức độ dư thừa năng lực kinh tế và sẽ đánh giá lại vào tháng 2 năm sau",
@@ -2925,6 +2925,7 @@
   "12:59 Vĩ mô 7904: Maruyama (SMBC Nikko): BoJ ngầm báo hiệu lãi suất trung lập trên 1,75%",
   "13:01 Nông sản 7905: Bộ Quốc phòng Nga cho biết một tàu chở hàng quân sự đã bị trúng đòn ở Biển Đen",
   "13:11 Nông sản 7906: Giá gạo tăng 88% do thời tiết gây gián đoạn nguồn cung toàn cầu",
-  "13:13 Vĩ mô 7907: Thủ tướng Anh Burnham không loại trừ khả năng tăng thuế vào năm tới khi kế hoạch 10 năm đối mặt với bài toán tài chính"
+  "13:13 Vĩ mô 7907: Thủ tướng Anh Burnham không loại trừ khả năng tăng thuế vào năm tới khi kế hoạch 10 năm đối mặt với bài toán tài chính",
+  "13:22 Vĩ mô 7908: Citigroup hiện dự báo Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất 25 điểm cơ bản vào tháng 2/2027, điều chỉnh dự báo trước đó cho rằng lãi suất sẽ giữ…"
  ]
 }
