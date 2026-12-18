@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15300,
+  "SFI Thông tin FA": 15302,
   "SFI - Báo cáo hàng hóa": 463,
   "SFI Thông tin Nông sản": 2084
  },
@@ -2911,11 +2911,11 @@
   "e746e9cb4fe0",
   "1afb420917a9",
   "a22cd76a1edd",
-  "5de69cee1403"
+  "5de69cee1403",
+  "054531800920"
  ],
- "luot": "2026-12-19 02:25",
+ "luot": "2026-12-19 02:30",
  "bai": [
-  "11:01 Nông sản 7897: BÁO CÁO DOANH SỐ XUẤT KHẨU – TUẦN KẾT THÚC 10/12/2026",
   "11:01 Nông sản 7898: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 10/12/2026",
   "11:17 Nông sản 7899: Giá lúa mì EU giảm do kế hoạch ngừng bắn ở Biển Đen và đồng euro phục hồi",
   "11:31 Vĩ mô 7900: EFG International kỳ vọng Ngân hàng Trung ương Nhật Bản sẽ tăng lãi suất hai lần trong nửa đầu năm tới",
@@ -3114,6 +3114,7 @@
   "01:34 Năng lượng 8123: Theo ICE, trong tuần kết thúc ngày 15/12, nhà đầu cơ giảm vị thế mua ròng đối với hợp đồng tương lai dầu diesel 9.485 hợp đồng xuống còn 32.116 hợp đồng",
   "01:59 Vĩ mô 8124: Thống đốc ngân hàng trung ương Colombia cho biết colombia không nhất thiết phải đi theo lộ trình lãi suất của Fed",
   "02:13 Nông sản 8125: Hàm lượng protein của lúa mì vùng Trung tâm tăng lên 10,2% trong niên vụ 2026/27",
-  "02:23 Kim loại 8126: Vàng và bạc chịu áp lực tuần thứ hai liên tiếp do USD và lợi suất trái phiếu tăng"
+  "02:23 Kim loại 8126: Vàng và bạc chịu áp lực tuần thứ hai liên tiếp do USD và lợi suất trái phiếu tăng",
+  "02:29 Năng lượng 8127: Lực lượng Vệ binh Cách mạng Iran cho biết một tàu chở dầu bị cáo buộc vi phạm quy định đã bốc cháy ở phía đông eo biển Hormuz"
  ]
 }
