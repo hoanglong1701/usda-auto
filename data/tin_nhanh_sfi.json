@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15339,
+  "SFI Thông tin FA": 15340,
   "SFI - Báo cáo hàng hóa": 470,
-  "SFI Thông tin Nông sản": 2088
+  "SFI Thông tin Nông sản": 2089
  },
  "hash": [
   "42fcba482763",
@@ -2930,11 +2930,11 @@
   "712f00c24ae8",
   "212755789713",
   "cc4b9b1f6cdb",
-  "149e959b8d53"
+  "149e959b8d53",
+  "12afee90593d"
  ],
- "luot": "2026-12-19 06:20",
+ "luot": "2026-12-19 06:38",
  "bai": [
-  "13:39 Vĩ mô 7917: Thống đốc BoJ Ueda: Cần lưu ý đến nhiều rủi ro tăng giá khác nhau",
   "13:39 Vĩ mô 7918: Ueda (Thống đốc BOJ): Các cuộc đàm phán tiền lương là yếu tố quan trọng trong quyết định tăng lãi suất trong tương lai",
   "13:41 Vĩ mô 7919: Ueda (Thống đốc BOJ): Không có ý định cụ thể về tốc độ tăng lãi suất",
   "13:43 Vĩ mô 7920: Theo Citigroup, trái phiếu Kho bạc Mỹ kỳ hạn 5–10 năm có thể có điểm vào hấp dẫn sau quý I năm sau",
@@ -3133,6 +3133,7 @@
   "04:28 Năng lượng 8143: Trump: Tôi muốn Tổng thống Hàn Quốc Lee và nhà lãnh đạo Triều Tiên Kim Jong Un có thể trò chuyện với nhau",
   "04:28 Nguyên liệu công nghiệp 8144: Theo Hiệp hội ngành, xuất khẩu cà phê của Brazil trong tháng 11 tăng 24%, được thúc đẩy bởi nhu cầu từ Mỹ",
   "04:39 Vĩ mô 8145: Trump: Thống đốc Fed Cook không đủ năng lực để tiếp tục giữ vị trí hiện tại",
-  "05:16 Nông sản 8146: Vụ thu hoạch 2025/26: sản lượng tăng 30,7 triệu tấn và xuất khẩu ngũ cốc tăng 36,2%"
+  "05:16 Nông sản 8146: Vụ thu hoạch 2025/26: sản lượng tăng 30,7 triệu tấn và xuất khẩu ngũ cốc tăng 36,2%",
+  "06:24 Nông sản 8147: Giá gia súc tăng trước báo cáo Cattle on Feed đầy triển vọng, bò giống tăng nhẹ"
  ]
 }
