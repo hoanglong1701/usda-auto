@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15056,
+  "SFI Thông tin FA": 15057,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2047
  },
@@ -2695,11 +2695,11 @@
   "5c2fafe3ee51",
   "f3fbebdf5f0d",
   "8dbb4cf524c4",
-  "3b42b8ee17af"
+  "3b42b8ee17af",
+  "70266b902ee6"
  ],
- "luot": "2026-12-18 10:00",
+ "luot": "2026-12-18 10:05",
  "bai": [
-  "17:21 Nguyên liệu công nghiệp 7615: Bộ trưởng Bộ Thực phẩm Ấn Độ cho biết kỳ vọng sản lượng đường niên vụ 2026-27 đạt 27 triệu tấn, thấp hơn mức tiêu thụ 29 triệu tấn",
   "17:23 Năng lượng 7616: Theo chương trình xuất khẩu dầu thô sơ bộ, Angola dự kiến xuất khẩu 989.000 thùng/ngày trong tháng 2",
   "17:27 Năng lượng 7617: Kazakhstan mất khoảng 5 triệu tấn sản lượng dầu trong năm 2026 do tấn công UAV",
   "17:34 Nguyên liệu công nghiệp 7618: Một quan chức Ấn Độ dự kiến nhập khẩu đường miễn thuế của nước này trong niên vụ 2026/27 sẽ vượt 2-3 triệu tấn",
@@ -2898,6 +2898,7 @@
   "09:56 Vĩ mô 7825: Theo BOJ, hành vi của các công ty ngày càng ủng hộ việc tăng lương và giá cả, với nhiều yếu tố có khả năng đẩy giá cao hơn",
   "09:56 Vĩ mô 7826: Theo BoJ, nhiều áp lực tăng giá đặt ra rủi ro để lạm phát cơ bản vượt mức 2%",
   "09:59 Vĩ mô 7827: Ngân hàng Trung ương Nhật Bản (BoJ) cho biết đồng yen suy yếu có thể đẩy giá cả tăng, chủ yếu thông qua việc làm tăng giá hàng hóa bền",
-  "10:00 Vĩ mô 7828: Ngân hàng Trung ương Nhật Bản (BoJ) kỳ vọng điều kiện tài chính vẫn ở mức nới lỏng ngay cả sau các đợt tăng lãi suất"
+  "10:00 Vĩ mô 7828: Ngân hàng Trung ương Nhật Bản (BoJ) kỳ vọng điều kiện tài chính vẫn ở mức nới lỏng ngay cả sau các đợt tăng lãi suất",
+  "10:03 Vĩ mô 7829: Theo BoJ, CPI tiếp tục tăng, phần nào do giá nhập khẩu cao hơn, và gần đây quanh mức 2,5%"
  ]
 }
