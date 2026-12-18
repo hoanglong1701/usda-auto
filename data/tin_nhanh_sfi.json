@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15270,
+  "SFI Thông tin FA": 15271,
   "SFI - Báo cáo hàng hóa": 463,
-  "SFI Thông tin Nông sản": 2080
+  "SFI Thông tin Nông sản": 2081
  },
  "hash": [
   "42fcba482763",
@@ -2892,11 +2892,11 @@
   "77766e914767",
   "574c526fff62",
   "b02b50fecf04",
-  "62964a5e474d"
+  "62964a5e474d",
+  "f54dfb082481"
  ],
- "luot": "2026-12-18 23:25",
+ "luot": "2026-12-18 23:30",
  "bai": [
-  "09:56 Vĩ mô 7826: Theo BoJ, nhiều áp lực tăng giá đặt ra rủi ro để lạm phát cơ bản vượt mức 2%",
   "09:59 Vĩ mô 7827: Ngân hàng Trung ương Nhật Bản (BoJ) cho biết đồng yen suy yếu có thể đẩy giá cả tăng, chủ yếu thông qua việc làm tăng giá hàng hóa bền",
   "10:00 Vĩ mô 7828: Ngân hàng Trung ương Nhật Bản (BoJ) kỳ vọng điều kiện tài chính vẫn ở mức nới lỏng ngay cả sau các đợt tăng lãi suất",
   "10:03 Vĩ mô 7829: Theo BoJ, CPI tiếp tục tăng, phần nào do giá nhập khẩu cao hơn, và gần đây quanh mức 2,5%",
@@ -3095,6 +3095,7 @@
   "22:51 Nông sản 8103: Nhập khẩu lúa mì tăng 18,4% bất chấp giá giảm",
   "23:15 Nông sản 8104: Xuất khẩu lúa mì của Ukraine niên vụ 2026/27 đã vượt 5 triệu tấn",
   "23:17 Năng lượng 8105: Edison: QatarEnergy gia hạn tình trạng bất khả kháng đến đầu tháng 5 năm 2027",
-  "23:19 Năng lượng 8106: Wadephul (Bộ trưởng Ngoại giao Đức): Iran không được đe dọa tự do hàng hải. Đức sẵn sàng hỗ trợ đảm bảo an toàn đi qua eo biển Hormuz"
+  "23:19 Năng lượng 8106: Wadephul (Bộ trưởng Ngoại giao Đức): Iran không được đe dọa tự do hàng hải. Đức sẵn sàng hỗ trợ đảm bảo an toàn đi qua eo biển Hormuz",
+  "23:27 Nông sản 8107: Nga sẽ bù đắp tới 71% chi phí mua ngũ cốc từ các vùng lãnh thổ Ukraine bị chiếm đóng nhằm thúc đẩy nhu cầu"
  ]
 }
