@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15052,
+  "SFI Thông tin FA": 15056,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2047
  },
@@ -2688,17 +2688,17 @@
   "68f02cb4f69b",
   "4fe28dd69885",
   "b17079a402b4",
-  "2924ff09b764"
+  "2924ff09b764",
+  "7f9e2801eadd",
+  "036b37f3c4bc",
+  "6acd34069e6e",
+  "5c2fafe3ee51",
+  "f3fbebdf5f0d",
+  "8dbb4cf524c4",
+  "3b42b8ee17af"
  ],
- "luot": "2026-12-18 09:55",
+ "luot": "2026-12-18 10:00",
  "bai": [
-  "16:48 Nông sản 7608: Điện Kremlin cho biết chưa có cuộc thảo luận cụ thể nào với EU hoặc Mỹ về an ninh vận tải biển ở Biển Đen",
-  "16:48 Nông sản 7609: Xuất khẩu lúa mì biển của Nga và Ukraine dự kiến giảm 16% vào năm tới",
-  "17:00 Vĩ mô 7610: Lạm phát CPI tháng 11 ở Eurozone: CPI, (MoM) (bản cuối): -0,6% | dự báo -0,6% | trước -0,6%",
-  "17:03 Năng lượng 7611: Hiệp hội Khí đốt Nhật Bản nhận định thị trường LNG toàn cầu có thể thắt chặt trong mùa đông này",
-  "17:12 Vĩ mô 7612: UBS dự báo BoE tăng lãi suất 25 điểm cơ bản với tỷ lệ bỏ phiếu sát nhau",
-  "17:15 Năng lượng 7613: Theo Iran, 2 tàu chở dầu tham gia chuyển tải dầu đã va phải thủy lôi tại eo biển Hormuz",
-  "17:20 Năng lượng 7614: Theo Bộ Năng lượng Kazakhstan, nước này sản xuất 86,2 triệu tấn dầu trong 11 tháng đầu năm (tháng 1–11), dự báo đạt 95 triệu tấn trong năm 2026",
   "17:21 Nguyên liệu công nghiệp 7615: Bộ trưởng Bộ Thực phẩm Ấn Độ cho biết kỳ vọng sản lượng đường niên vụ 2026-27 đạt 27 triệu tấn, thấp hơn mức tiêu thụ 29 triệu tấn",
   "17:23 Năng lượng 7616: Theo chương trình xuất khẩu dầu thô sơ bộ, Angola dự kiến xuất khẩu 989.000 thùng/ngày trong tháng 2",
   "17:27 Năng lượng 7617: Kazakhstan mất khoảng 5 triệu tấn sản lượng dầu trong năm 2026 do tấn công UAV",
@@ -2891,6 +2891,13 @@
   "09:53 Vĩ mô 7818: Ngân hàng Trung ương Nhật Bản (BoJ) dự kiến sẽ tiếp tục tăng lãi suất tùy thuộc vào diễn biến kinh tế, giá cả và điều kiện tài chính",
   "09:54 Vĩ mô 7819: USD/JPY tăng gần 30 pip ngay sau quyết định lãi suất của Ngân hàng Trung ương Nhật Bản (BoJ), giao dịch ở mức 161.25",
   "09:54 Vĩ mô 7820: Ngân hàng Trung ương Nhật Bản (BoJ): Lãi suất thực vẫn ở mức thấp, đặc biệt là ở kỳ hạn ngắn",
-  "09:54 Vĩ mô 7821: Asada (BoJ): Tác động tích lũy của các đợt tăng lãi suất trước đó cần được xem xét thêm, vì chúng sẽ dần thể hiện rõ hơn trong hoạt động kinh tế và giá cả theo…"
+  "09:54 Vĩ mô 7821: Asada (BoJ): Tác động tích lũy của các đợt tăng lãi suất trước đó cần được xem xét thêm, vì chúng sẽ dần thể hiện rõ hơn trong hoạt động kinh tế và giá cả theo…",
+  "09:56 Vĩ mô 7822: Theo BOJ, nguy cơ kỳ vọng lạm phát trung và dài hạn tăng cao và lạm phát CPI cơ bản vượt quá mục tiêu ổn định giá 2%",
+  "09:56 Vĩ mô 7823: Theo BoJ, cần cảnh giác trước các rủi ro như xung đột Trung Đông, tiến bộ AI, biến động tỷ giá và tác động đến kinh tế và giá cả Nhật Bản",
+  "09:56 Vĩ mô 7824: Sato (BoJ): Sato của BOJ cân nhắc cả những bất ổn tăng và giảm trong hoạt động kinh tế, giá cả tăng gần đây",
+  "09:56 Vĩ mô 7825: Theo BOJ, hành vi của các công ty ngày càng ủng hộ việc tăng lương và giá cả, với nhiều yếu tố có khả năng đẩy giá cao hơn",
+  "09:56 Vĩ mô 7826: Theo BoJ, nhiều áp lực tăng giá đặt ra rủi ro để lạm phát cơ bản vượt mức 2%",
+  "09:59 Vĩ mô 7827: Ngân hàng Trung ương Nhật Bản (BoJ) cho biết đồng yen suy yếu có thể đẩy giá cả tăng, chủ yếu thông qua việc làm tăng giá hàng hóa bền",
+  "10:00 Vĩ mô 7828: Ngân hàng Trung ương Nhật Bản (BoJ) kỳ vọng điều kiện tài chính vẫn ở mức nới lỏng ngay cả sau các đợt tăng lãi suất"
  ]
 }
