@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15207,
+  "SFI Thông tin FA": 15209,
   "SFI - Báo cáo hàng hóa": 460,
   "SFI Thông tin Nông sản": 2066
  },
@@ -2843,12 +2843,12 @@
   "abd5ef353e3e",
   "fef0e68175ca",
   "0aa93f493699",
-  "4413d014126b"
+  "4413d014126b",
+  "c99d8a12e5fb",
+  "949622b93d08"
  ],
- "luot": "2026-12-18 19:15",
+ "luot": "2026-12-18 19:17",
  "bai": [
-  "01:36 Năng lượng 7768: Chỉ huy giao thông eo biển Hormuz cho biết eo biển sẽ không mở cửa trong thời gian tới",
-  "02:05 Năng lượng 7769: Araghchi (Ngoại trưởng Iran): Mỹ đã mất ưu thế trong cuộc chiến ở eo biển Hormuz và vị thế bất khả chiến bại của Mỹ đã bị phá vỡ",
   "02:09 Vĩ mô 7770: Banxico giữ lãi suất chuẩn ở mức 6,25%, đúng như dự báo",
   "02:31 Năng lượng 7771: Giá chốt phiên hợp đồng tương lai dầu WTI ở mức 81,51 USD/thùng, tăng 3,17 USD, tương đương 4,05%",
   "02:42 Năng lượng 7772: Giá chốt phiên hợp đồng tương lai dầu Brent ở mức 89,66 USD/thùng, tăng 3,48 USD, tương đương 4,04%",
@@ -3046,6 +3046,8 @@
   "19:10 Năng lượng 8050: Thống đốc Nabiullina cho biết thị trường dầu mỏ toàn cầu đã trở lại cân bằng",
   "19:11 Vĩ mô 8055: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Rủi ro tăng lạm phát đã gia tăng kể từ cuộc họp trước",
   "19:13 Vĩ mô 8056: Theo Barclays, lạm phát lõi khu vực euro thấp hơn kỳ vọng, tác động chi phí năng lượng chưa hiện rõ",
-  "19:14 Vĩ mô 8057: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Hai phương án đã được thảo luận hôm nay: giữ nguyên lãi suất chính sách hoặc tăng lãi suất"
+  "19:14 Vĩ mô 8057: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Hai phương án đã được thảo luận hôm nay: giữ nguyên lãi suất chính sách hoặc tăng lãi suất",
+  "19:15 Vĩ mô 8058: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Lãi suất chính sách nhiều khả năng sẽ được duy trì ở mức cao trong năm tới",
+  "19:16 Vĩ mô 8059: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Cắt giảm lãi suất vẫn không nằm trong kế hoạch tại cuộc họp tháng 2"
  ]
 }
