@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15043,
+  "SFI Thông tin FA": 15044,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2047
  },
@@ -2679,11 +2679,11 @@
   "270645c16716",
   "c56c2434c2ba",
   "58fc610ece8d",
-  "8e9f07394f72"
+  "8e9f07394f72",
+  "1a6960c4ff84"
  ],
- "luot": "2026-12-18 09:18",
+ "luot": "2026-12-18 09:20",
  "bai": [
-  "15:36 Nông sản 7596: Giá lúa mạch ổn định ở Ukraine và EU, ngày 17/12/2026 0,13 EUR/kg FCA",
   "15:48 Nông sản 7597: Giá đậu tương tại Trung Quốc FOB tăng, ngày 17/12/2026 0,85 EUR/kg FOB",
   "16:00 Năng lượng 7599: Nguồn cung LNG cải thiện đưa giá khí châu Âu trên đà giảm 13% trong tuần",
   "16:02 Kim loại 7600: Theo LME, tồn kho nhôm giảm 375 tấn, đồng giảm 750 tấn, thiếc giảm 15 tấn, chì giảm 1.875 tấn và niken giảm 1.134 tấn; kẽm không đổi",
@@ -2882,6 +2882,7 @@
   "09:01 Nguyên liệu công nghiệp 7807: Theo hiệp hội ngành, xuất khẩu dầu cọ của Indonesia trong tháng 10 giảm xuống còn 2,56 triệu tấn",
   "09:01 Năng lượng 7808: Khủng hoảng khí đốt ở Iran buộc trường học phải đóng cửa và làm gián đoạn cấp điện",
   "09:08 Năng lượng 7809: Giá dầu giảm nhưng các vụ tấn công tàu chở dầu ở Trung Đông làm sống lại phần bù rủi ro",
-  "09:14 Năng lượng 7810: Theo Goldman Sachs, mô hình chênh lệch Brent-WTI (Cushing) mới dự báo mức chênh lệch trung bình 7 USD/thùng trong năm 2027, cao hơn 2 USD/thùng so với giá kỳ…"
+  "09:14 Năng lượng 7810: Theo Goldman Sachs, mô hình chênh lệch Brent-WTI (Cushing) mới dự báo mức chênh lệch trung bình 7 USD/thùng trong năm 2027, cao hơn 2 USD/thùng so với giá kỳ…",
+  "09:19 Năng lượng 7811: Cuba tăng cường quốc phòng giữa các đe dọa quân sự từ Mỹ"
  ]
 }
