@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15079,
+  "SFI Thông tin FA": 15080,
   "SFI - Báo cáo hàng hóa": 459,
-  "SFI Thông tin Nông sản": 2049
+  "SFI Thông tin Nông sản": 2050
  },
  "hash": [
   "42fcba482763",
@@ -2713,11 +2713,11 @@
   "551324b7e50a",
   "99f718882092",
   "4203a0f9c7f5",
-  "8a26d52a2671"
+  "8a26d52a2671",
+  "cc8000a2c6cb"
  ],
- "luot": "2026-12-18 11:15",
+ "luot": "2026-12-18 11:20",
  "bai": [
-  "19:02 Vĩ mô 7633: Breeden (BoE): Tôi đánh giá thị trường việc làm vẫn còn dư thừa lao động",
   "19:02 Vĩ mô 7634: Sau khi Ngân hàng Trung ương Anh giữ nguyên lãi suất, lợi suất trái phiếu chính phủ Anh kỳ hạn 2 năm giảm xuống mức thấp nhất trong phiên là 4,631%",
   "19:02 Vĩ mô 7635: Cặp EUR/GBP tăng hơn 0,50% trong ngày lên 0,8407 sau khi Ngân hàng Trung ương Anh công bố quyết định lãi suất",
   "19:03 Vĩ mô 7636: Ngân hàng Trung ương Anh cho biết tác động lan tỏa từ giá năng lượng cao hơn còn hạn chế",
@@ -2916,6 +2916,7 @@
   "10:48 Nông sản 7868: Hội nghị Công tác Nông thôn Trung ương kêu gọi ổn định nguồn cung lương thực và nông sản chủ chốt",
   "10:58 Vĩ mô 7896: Goldman Sachs dự báo Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất 25 điểm cơ bản vào tháng 2/2027, điều chỉnh lại dự báo trước đó cho rằng lãi suất sẽ giữ…",
   "11:01 Nông sản 7897: BÁO CÁO DOANH SỐ XUẤT KHẨU – TUẦN KẾT THÚC 10/12/2026",
-  "11:01 Nông sản 7898: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 10/12/2026"
+  "11:01 Nông sản 7898: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 10/12/2026",
+  "11:17 Nông sản 7899: Giá lúa mì EU giảm do kế hoạch ngừng bắn ở Biển Đen và đồng euro phục hồi"
  ]
 }
