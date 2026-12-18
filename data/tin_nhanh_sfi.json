@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15285,
+  "SFI Thông tin FA": 15287,
   "SFI - Báo cáo hàng hóa": 463,
   "SFI Thông tin Nông sản": 2082
  },
@@ -2900,14 +2900,14 @@
   "e71f1edb70d0",
   "21177c895bbb",
   "24d4cc45a3fa",
-  "3924a298d3a9"
+  "3924a298d3a9",
+  "cf24cc9a6d8e",
+  "cedd9a7b5048",
+  "da33bf2cb764",
+  "2f9bfd30fcf0"
  ],
- "luot": "2026-12-19 01:00",
+ "luot": "2026-12-19 01:05",
  "bai": [
-  "10:22 Vĩ mô 7834: Nhà phân tích cho biết phe thận trọng của BoJ không đổi lập luận, chưa đạt đồng thuận về các đợt tăng lãi suất tiếp theo",
-  "10:28 Kim loại 7835: Sở Giao dịch Vàng Thượng Hải phê duyệt Ngân hàng Xây dựng Trung Quốc (Châu Á) và chi nhánh Hồng Kông của Ngân hàng Dân sinh Trung Quốc làm thành viên quốc tế",
-  "10:28 Vĩ mô 7836: Sumitomo Mitsui: Đồng yên yếu hơn có thể đẩy lãi suất Nhật Bản lên trên 2%",
-  "10:30 Nguyên liệu công nghiệp 7862: Dầu cọ đang trên đà đạt tuần tăng mạnh nhất kể từ tháng 11/2024",
   "10:30 Năng lượng 7863: Giữa phiên, phần lớn các hợp đồng hàng hóa chuẩn của Trung Quốc tăng",
   "10:33 Năng lượng 7864: Mỏ dầu đá phiến đầu tiên của lưu vực Tứ Xuyên có trữ lượng dầu đã xác minh hơn 100 triệu tấn",
   "10:39 Năng lượng 7865: Theo Goldman, giá cước vận tải sẽ tiếp tục tăng cao cho đến khi xung đột ở Trung Đông kết thúc; Giá cước tàu chở dầu dự kiến ​​sẽ giảm vào năm 2027",
@@ -3103,6 +3103,10 @@
   "00:08 Nguyên liệu công nghiệp 8112: Giá cà phê toàn cầu giảm tháng thứ ba liên tiếp do nguồn cung tăng",
   "00:08 Nông sản 8113: Theo Abiove, xuất khẩu đậu tương của Brazil năm 2027 dự kiến thấp hơn, trong khi lượng nghiền tăng lên",
   "00:30 Năng lượng 8114: Fitch dự báo căng thẳng Trung Đông giảm bớt trong năm 2027, hỗ trợ phục hồi khu vực",
-  "00:34 Vĩ mô 8115: Lãnh đạo đảng Dân chủ tại Thượng viện Mỹ Schumer: Thuế quan sẽ nằm trong chương trình nghị sự của đảng Dân chủ trong 100 ngày đầu tiên"
+  "00:34 Vĩ mô 8115: Lãnh đạo đảng Dân chủ tại Thượng viện Mỹ Schumer: Thuế quan sẽ nằm trong chương trình nghị sự của đảng Dân chủ trong 100 ngày đầu tiên",
+  "01:02 Năng lượng 8116: Theo Baker Hughes, tổng số giàn khoan dầu khí Mỹ trong tuần kết thúc ngày 18/12 tăng lên 612 giàn, từ mức 608 giàn trước đó",
+  "01:02 Năng lượng 8117: Theo Baker Hughes, số giàn khoan dầu Mỹ trong tuần kết thúc ngày 18/12 là 476 giàn, tăng từ 472 giàn trước đó",
+  "01:02 Năng lượng 8118: Theo Baker Hughes, số giàn khoan khí tự nhiên Mỹ trong tuần kết thúc ngày 18/12 đạt 126 giàn, không đổi so với tuần trước",
+  "01:05 Năng lượng 8119: Theo Baker Hughes, số giàn khoan dầu khí Mỹ trong tuần kết thúc ngày 18/12 tăng lên 612 giàn, từ mức 608 giàn trước đó, đánh dấu tuần tăng thứ hai liên tiếp"
  ]
 }
