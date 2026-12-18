@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15201,
+  "SFI Thông tin FA": 15204,
   "SFI - Báo cáo hàng hóa": 460,
-  "SFI Thông tin Nông sản": 2065
+  "SFI Thông tin Nông sản": 2066
  },
  "hash": [
   "42fcba482763",
@@ -2837,13 +2837,13 @@
   "df4fd5539e50",
   "e89b85689d0f",
   "a48ac680781f",
-  "725aa53ebb5a"
+  "725aa53ebb5a",
+  "fcb27723548e",
+  "3ae6ce6d3c32",
+  "abd5ef353e3e"
  ],
- "luot": "2026-12-18 19:05",
+ "luot": "2026-12-18 19:10",
  "bai": [
-  "00:43 Năng lượng 7758: Fars News dẫn lời chỉ huy phụ trách giao thông tại eo biển Hormuz cho biết nhiều tàu trúng thủy lôi đã không được ghi nhận chính thức theo yêu cầu cứng rắn của…",
-  "00:55 Kim loại 7759: Giá vàng giao ngay vượt mốc 3.710 USD/ounce, tăng 1,43% trong phiên",
-  "01:08 Năng lượng 7764: Theo IRNA, Iran cho biết một tàu đã trúng thủy lôi và bốc cháy ở khu vực phía đông eo biển Hormuz. Thông tin chưa được xác nhận độc lập",
   "01:16 Nông sản 7765: Báo cáo Cattle on Feed ngày 1/12 của USDA: Lượng gia súc đưa vào trại vỗ béo tháng 11 có thể tăng",
   "01:28 Nông sản 7766: Giá ngô tại Biển Đen ổn định, ngày 17/12/2026",
   "01:32 Kim loại 7767: Vàng, bạc và dầu thô SC cùng tăng trong phiên đêm",
@@ -3040,6 +3040,9 @@
   "18:30 Vĩ mô 8040: Ziegmann (ECB): Giá năng lượng cần giảm nhanh hơn để tránh việc phải tăng lãi suất trong năm 2027",
   "18:46 Năng lượng 8041: Theo Trung Quốc, tổng sản lượng năng lượng đạt 5,2 tỷ tấn quy đổi than",
   "19:00 Kim loại 8042: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,85% xuống 788,58 nhân dân tệ/gram, còn bạc T+D giảm 1,0% xuống 10.165 nhân dân tệ/kg vào đầu phiên giao…",
-  "19:01 Vĩ mô 8043: Wunsch (ECB): ECB tự tin hơn vào dự báo kinh tế khi đã phản ánh tốt hơn tiền lương thực tế"
+  "19:01 Vĩ mô 8043: Wunsch (ECB): ECB tự tin hơn vào dự báo kinh tế khi đã phản ánh tốt hơn tiền lương thực tế",
+  "19:06 Vĩ mô 8045: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Kỳ vọng tăng trưởng kinh tế Nga năm 2026 vẫn duy trì dưới 1%",
+  "19:09 Nông sản 8048: Các nhà sản xuất ethanol đề nghị cấm xuất khẩu gạo tấm một năm và dành 4 triệu tấn cho nhà máy chưng cất",
+  "19:10 Năng lượng 8050: Thống đốc Nabiullina cho biết thị trường dầu mỏ toàn cầu đã trở lại cân bằng"
  ]
 }
