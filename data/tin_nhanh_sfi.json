@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15161,
+  "SFI Thông tin FA": 15164,
   "SFI - Báo cáo hàng hóa": 460,
   "SFI Thông tin Nông sản": 2062
  },
@@ -2795,12 +2795,12 @@
   "e372a9ef7aed",
   "434283b8761a",
   "3b994288ba2d",
-  "d57023371795"
+  "d57023371795",
+  "c56438e7e3b1",
+  "1e793cf6e6fa"
  ],
- "luot": "2026-12-18 16:00",
+ "luot": "2026-12-18 16:05",
  "bai": [
-  "21:14 Vĩ mô 7715: Lagarde (ECB): ECB không nhắm đến tỷ giá cụ thể nào",
-  "21:22 Vĩ mô 7716: Theo ING, ECB vẫn thấy rủi ro tác động lạm phát vòng hai",
   "21:22 Nguyên liệu công nghiệp 7717: Ấn Độ sẽ nhập khẩu tối đa 3 triệu tấn đường nhằm hạ nhiệt giá đang tăng",
   "21:22 Năng lượng 7718: Ấn Độ cắt mạnh thuế lợi nhuận bất ngờ đối với xuất khẩu diesel và nhiên liệu hàng không",
   "21:24 Vĩ mô 7719: §SP§ Global: Triển vọng ECB tăng lãi suất thêm vẫn còn bất định",
@@ -2998,6 +2998,8 @@
   "15:39 Nguyên liệu công nghiệp 7980: Giá đường tại Brazil nhích lên, ngày 18/12/2026 0,522 EUR/kg FOB hợp đồng đường thô ICE No",
   "15:39 Nông sản 7981: Các nhà sản xuất ethanol Ấn Độ kêu gọi miễn thuế nhập khẩu ngô và hạn chế xuất khẩu gạo",
   "15:45 Nguyên liệu công nghiệp 7983: Giá cao su tự nhiên tại châu Á (ngày 18/12) — Giá tính đến ngày 14/12",
-  "15:46 Vĩ mô 7984: Kocher (ECB): Theo các mô hình hiện tại, lãi suất cần được tăng thêm một lần nữa trong năm tới"
+  "15:46 Vĩ mô 7984: Kocher (ECB): Theo các mô hình hiện tại, lãi suất cần được tăng thêm một lần nữa trong năm tới",
+  "16:01 Kim loại 7985: Theo LME, tồn kho nhôm tăng 325 tấn, đồng tăng 4.200 tấn và thiếc tăng 45 tấn; kẽm giảm 850 tấn, chì giảm 1.025 tấn và niken giảm 2.814 tấn",
+  "16:02 Vĩ mô 7986: ECB dự báo tăng trưởng tiền lương ở mức 2,7% trong quý 3/2027 và 2,5% trong quý 4/2027"
  ]
 }
