@@ -1,7 +1,7 @@
 {
  "esr": {
   "ok": true,
-  "at": "2026-12-18T05:43:18Z",
+  "at": "2026-12-18T18:24:20Z",
   "msg": "khong co bao cao moi; tuan 2026-12-10; ok"
  },
  "insp": {
@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-18T17:55:24Z",
-  "msg": "48 trang, lan 1 tb 1482 ms, lan 2 tb 1352 ms, 48/48 trang co cache"
+  "at": "2026-12-18T18:25:05Z",
+  "msg": "48 trang, lan 1 tb 1200 ms, lan 2 tb 1027 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -206,7 +206,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-18T17:55:08Z",
+  "at": "2026-12-18T18:24:52Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
