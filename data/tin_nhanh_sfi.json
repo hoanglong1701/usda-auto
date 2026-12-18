@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15190,
+  "SFI Thông tin FA": 15193,
   "SFI - Báo cáo hàng hóa": 460,
-  "SFI Thông tin Nông sản": 2064
+  "SFI Thông tin Nông sản": 2065
  },
  "hash": [
   "42fcba482763",
@@ -2825,14 +2825,14 @@
   "863b380410f9",
   "a25cb3156812",
   "80a82976ea7e",
-  "20e82927f160"
+  "20e82927f160",
+  "4056c4af3211",
+  "8de1a751ed87",
+  "910824d3786d",
+  "64342faf6c93"
  ],
- "luot": "2026-12-18 18:00",
+ "luot": "2026-12-18 18:05",
  "bai": [
-  "22:36 Năng lượng 7745: Iran tấn công ít nhất tám tàu chở dầu trong một ngày",
-  "22:43 Năng lượng 7746: Theo Fitch, nguồn cung dầu toàn cầu dư thừa sẽ sâu hơn trong năm 2027, gây sức ép lên giá",
-  "22:44 Năng lượng 7747: Theo Fitch Ratings, giá dầu sẽ giảm trong năm 2027, nhưng phần bù rủi ro địa chính trị vẫn duy trì",
-  "22:44 Vĩ mô 7748: Lutnick (Bộ trưởng Thương mại Mỹ): Cho rằng Bộ trưởng Tài chính Bessent và Đại diện Thương mại Greer có liên quan đến danh sách thực thể và vấn đề Trung Quốc",
   "22:55 Vĩ mô 7749: Lutnick (Bộ trưởng Thương mại Mỹ): Sắp có quy định về việc nước ngoài lạm dụng các trung tâm dữ liệu đặt tại Mỹ",
   "23:00 Vĩ mô 7750: Chỉ số sản xuất Fed Kansas City tháng 12 ở Mỹ 20 | Kỳ trước: 23",
   "23:12 Năng lượng 7751: Wright (Bộ trưởng Năng lượng Mỹ): Mọi thỏa thuận cung cấp dầu thô cho Trung Quốc sẽ là giao dịch thương mại giữa các doanh nghiệp, chứ không phải giữa các…",
@@ -3028,6 +3028,10 @@
   "17:33 Vĩ mô 8026: Kazimir (ECB): Chu kỳ tăng lãi suất có thể chưa kết thúc",
   "17:41 Năng lượng 8027: Giám đốc điều hành Ryanair cho biết giá nhiên liệu không phòng hộ bình quân dự kiến ở mức 100-110 USD năm tới, đòi hỏi tăng 10% giá vé",
   "17:41 Năng lượng 8028: Theo Điện Kremlin, các tuyến đường thay thế cung cấp nhiên liệu và lương thực cho Crimea vẫn hoạt động",
-  "17:45 Kim loại 8029: Fitch nhận định về nhu cầu thép toàn cầu năm 2027: Nhu cầu thép giảm tại Trung Quốc có thể được bù đắp bởi tăng trưởng ở các thị trường trọng điểm khác"
+  "17:45 Kim loại 8029: Fitch nhận định về nhu cầu thép toàn cầu năm 2027: Nhu cầu thép giảm tại Trung Quốc có thể được bù đắp bởi tăng trưởng ở các thị trường trọng điểm khác",
+  "18:02 Nông sản 8030: Lúa mì Nga đang mất dần lợi thế về giá trên thị trường thế giới",
+  "18:02 Nguyên liệu công nghiệp 8031: Indonesia cắt giảm gần 35% xuất khẩu dầu cọ trong tháng 10",
+  "18:02 Nông sản 8032: Ukraine tăng xuất khẩu lúa mạch sang EU hơn gấp ba lần và tiếp tục là nhà cung cấp lớn nhất",
+  "18:03 Vĩ mô 8033: Khảo sát CBI: nhà sản xuất Anh kỳ vọng đơn hàng giảm, giá bán tăng mạnh"
  ]
 }
