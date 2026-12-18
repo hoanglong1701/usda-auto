@@ -3,7 +3,8 @@
 Nguon: tep lich su theo nam cua CFTC (cftc.gov/files/dea/history/fut_disagg_txt_<nam>.zip) + tep tuan moi nhat.
 Ghi vao trang du lieu an "du-lieu-cot" (tu tao neu chua co), 104 tuan gan nhat cho moi hop dong.
 Lan dau (va khi thieu) chen khoi bieu do COT vao trang hien thi cua tung nhom.
-CFTC cong bo chieu thu Sau (gio My), so lieu chot ngay thu Ba cung tuan.
+Tu 16/12/2026 CFTC cong bo 2 ky/tuan (15h30 gio My): thu Tu (so lieu chot thu Hai) va thu Sau (chot thu Tu).
+Truoc do 1 ky/tuan, chot thu Ba. Giu moi ky trong 2 nam gan nhat (NGAY_GIU) thay vi dem so tuan.
 Rieng robusta London khong co o CFTC: lay tep COT cua ICE Futures Europe (ice.com/publicdocs/futures/COTHist<nam>.csv),
 dong Combined (tuong lai + quyen chon), anh Long quyet dinh dung va chiu trach nhiem (02/11/2026); tren web ghi dung nguon ICE.
 ICE ngung cap nhat tep tu 06/11/2026: cac tuan sau lay vi the rong quy dau co tu I&M Smith (trang 1884, khoa im.cot).
@@ -17,7 +18,8 @@ import wp
 
 SLUG = "du-lieu-cot"
 UA = {"User-Agent": wp.UA}
-TUAN = 104
+TUAN = 104          # so ky toi thieu giu lai (nguon 1 ky/tuan)
+NGAY_GIU = 731      # giu moi ky trong 2 nam gan nhat (CFTC 2 ky/tuan tu 16/12/2026)
 # ma CFTC, khoa, ten, nhom
 SP = [
     ("002602", "ngo", "Ngô (CBOT)", "ns"), ("005602", "dau_tuong", "Đậu tương (CBOT)", "ns"),
@@ -233,7 +235,9 @@ def dung(raw):
         s = raw.get(c)
         if not s:
             continue
-        ds = sorted(s)[-TUAN:]
+        ds = sorted(s)
+        moc = (datetime.date.fromisoformat(ds[-1]) - datetime.timedelta(days=NGAY_GIU)).isoformat()
+        ds = ds[-TUAN:] if len(ds) > TUAN and ds[-TUAN] < moc else [d for d in ds if d >= moc]
         g = lambda f: [s[d].get(f) for d in ds]  # noqa
         obj["sp"].append([k, ten, nhom])
         obj["d"][k] = {"d": ds, "oi": g("oi"), "mml": g("mml"), "mms": g("mms"), "pml": g("pml"), "pms": g("pms"),
@@ -336,7 +340,7 @@ KHOI = r'''<!-- wp:heading -->
 .gdcot .c-note{font-size:13px;color:#666;margin:8px 0 0;line-height:1.55}
 </style>
 <div class="gdcot" id="gdcot-__NHOM__">
-<p class="c-sub" data-r="sub">Báo cáo Commitments of Traders của Ủy ban Giao dịch Hàng hóa Tương lai Mỹ (CFTC), số liệu chốt thứ Ba, công bố tối thứ Sáu (sáng thứ Bảy giờ Việt Nam). Vị thế ròng = mua trừ bán, đơn vị hợp đồng.</p>
+<p class="c-sub" data-r="sub">Báo cáo Commitments of Traders của Ủy ban Giao dịch Hàng hóa Tương lai Mỹ (CFTC). Từ 16/12/2026 CFTC công bố 2 kỳ mỗi tuần: số liệu chốt thứ Hai công bố tối thứ Tư, số liệu chốt thứ Tư công bố tối thứ Sáu (giờ Mỹ, tức sáng thứ Năm và sáng thứ Bảy giờ Việt Nam). Vị thế ròng = mua trừ bán, đơn vị hợp đồng.</p>
 <div class="c-box">
 <div class="c-row" data-r="btn"></div>
 <p class="c-sum" data-r="sum">Đang tải số liệu…</p>
@@ -379,7 +383,7 @@ var mm=x.mm||df(x.mml,x.mms),pm=df(x.pml,x.pms),sw=df(x.swl,x.sws);
 var j=i;while(j>0){if(x.oi[j]!=null){break}j--}
 var j0=j-1;while(j0>0){if(x.oi[j0]!=null){break}j0--}
 var mmn=nn(mm),mx=Math.max.apply(null,mmn),mn=Math.min.apply(null,mmn),pct=mx===mn?50:Math.round((mm[i]-mn)/(mx-mn)*100);
-var s="Tuần chốt "+dm(x.d[i])+": "+qd+" "+(mm[i]>=0?"mua ròng ":"bán ròng ")+nf(Math.abs(mm[i]))+" "+dv+" "+t+(i>0?" (tuần trước "+sg(mm[i]-mm[i-1])+")":"");
+var s="Số liệu chốt "+dm(x.d[i])+": "+qd+" "+(mm[i]>=0?"mua ròng ":"bán ròng ")+nf(Math.abs(mm[i]))+" "+dv+" "+t+(i>0?" (kỳ trước "+sg(mm[i]-mm[i-1])+")":"");
 s+=", nằm ở mức "+pct+"% trong biên độ "+(n>=100?"2 năm":n+" tuần có số liệu")+" (0% là thấp nhất, 100% là cao nhất).";
 if(IM.indexOf(x.d[i])>=0){s+=" Số tuần này theo "+IMS+", chỉ có vị thế ròng của quỹ đầu cơ; bảng chi tiết các nhóm bên dưới là tuần ICE gần nhất "+dm(x.d[j])+"."}
 else{s+=(lme?" Doanh nghiệp thương mại ròng ":" Nhà sản xuất, thương mại ròng ")+sg(pm[i])+". Tổng "+(lme?"vị thế mở ":"hợp đồng mở ")+nf(x.oi[i])+(i>0?" ("+sg(x.oi[i]-x.oi[i-1])+")":"")+"."}
@@ -398,7 +402,7 @@ Q("ch").innerHTML=o+"</svg>";
 var rows=lme?[["Quỹ đầu tư (Investment Funds)",x.mml,x.mms],["Doanh nghiệp thương mại",x.pml,x.pms],["Công ty đầu tư, ngân hàng",x.swl,x.sws],["Tổ chức tài chính khác",x.orl,x.ors]]:[["Quỹ đầu cơ (Managed Money)",x.mml,x.mms],["Nhà sản xuất, thương mại",x.pml,x.pms],["Swap dealer",x.swl,x.sws],["Tổ chức khác",x.orl,x.ors],["Nhỏ lẻ (không báo cáo)",x.nrl,x.nrs]];
 rows=rows.filter(function(r){return r[1][j]!=null});
 var h=j<i?'<p class="c-note" style="margin:4px 0 6px">Chi tiết theo nhóm, tuần ICE gần nhất '+dm(x.d[j])+':</p>':'';
-h+='<table><tr><th>Nhóm</th><th>Mua</th><th>Bán</th><th>Ròng</th><th>Thay đổi ròng 1 tuần</th><th>% hợp đồng mở</th></tr>';
+h+='<table><tr><th>Nhóm</th><th>Mua</th><th>Bán</th><th>Ròng</th><th>Thay đổi ròng so với kỳ trước</th><th>% hợp đồng mở</th></tr>';
 rows.forEach(function(r){var nt=r[1][j]-r[2][j],nt0=r[1][j0]-r[2][j0];h+="<tr><td>"+r[0]+"</td><td>"+nf(r[1][j])+"</td><td>"+nf(r[2][j])+'</td><td class="'+cl(nt)+'">'+sg(nt)+'</td><td class="'+cl(nt-nt0)+'">'+sg(nt-nt0)+"</td><td>"+(x.oi[j]?Math.round((r[1][j]+r[2][j])/2/x.oi[j]*100):0)+"%</td></tr>"});
 Q("tb").innerHTML=h+"</table>"}
 btn();ve();var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(ve,150)})

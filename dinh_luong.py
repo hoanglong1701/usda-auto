@@ -7,7 +7,7 @@ Thay tac vu Claude "Cap nhat cong cu dinh luong Vang Bac (Thu 3 12h)" - giu DUNG
  - FRED API: DGS10 -> Y10, DGS2 -> Y2, T10YIE -> BE, DTWEXBGS -> DXB (2), DFEDTARU -> FF (last.FT).
    Y10, Y2, BE lay cung mot ngay chung gan nhat; RY = Y10 - BE.
  - CFTC COT Disaggregated (file www.cftc.gov/dea/newcot/f_disagg.txt; API publicreporting chan 403): CG/CS = (Managed Money long - short) / OI x 100 (1 so le),
-   bao cao Thu Ba cung tuan. last.CG/CS = [ngay bao cao, MM rong, OI].
+   bao cao gan nhat truoc Thu Sau (truoc 12/2026: chot Thu Ba; tu 16/12/2026 CFTC 2 ky/tuan, dung ky chot Thu Tu). last.CG/CS = [ngay bao cao, MM rong, OI].
  - CPI (FRED CPIAUCNS, % so cung ky): dong Thu Sau tu ngay 16 tro di dung thang lien truoc, truoc ngay 16 dung thang truoc nua.
  - C_DXY_Y10, C_G_RY, C_S_RY: tuong quan 60 phien cua % ngay (DXY, vang, bac) va thay doi diem co ban (Y10, RY).
  - ev (FOMC): them ky hop trong lich FOMC, dien cot con trong. nf (NFP): them ky moi tu ALFRED, dien cot con trong.
@@ -121,9 +121,13 @@ def cot_file():
         f = lambda i: float(row[i].strip())
         d = D(row[2].strip())
         oi, lo, sh = f(7), f(13), f(14)
+        # cot thay doi so voi ky truoc: tu 16/12/2026 CFTC 2 ky/tuan (chot thu Hai va thu Tu),
+        # ky truoc cua ban chot thu Tu la thu Hai (-2 ngay), cua ban chot thu Hai la thu Tu tuan truoc (-5 ngay)
+        # ky dau tien 14/12/2026 so voi ban tuan cu chot thu Ba 08/12 (-6 ngay)
+        lui = 6 if d == datetime.date(2026, 12, 14) else ({2: 2, 0: 5}.get(d.weekday(), 7) if d > datetime.date(2026, 12, 14) else 7)
         out[code] = {
             d: (lo - sh, oi),
-            d - datetime.timedelta(days=7): ((lo - f(61)) - (sh - f(62)), oi - f(55)),
+            d - datetime.timedelta(days=lui): ((lo - f(61)) - (sh - f(62)), oi - f(55)),
         }
     for k, code in COT_CODES.items():
         if code not in out:

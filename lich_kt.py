@@ -169,9 +169,13 @@ def ff_rows(mon):
 def khung_tuan(mon):
     rows = ff_rows(mon) + co_dinh(mon)
     rows.sort(key=lambda r: (datetime.datetime.strptime(r[0] + "/%d" % mon.year, "%d/%m/%Y"), r[2]))
+    # COT: tu 16/12/2026 CFTC cong bo 2 ky/tuan, thu Tu va thu Sau 15h30 gio My
+    wed = et_to_vn(mon + datetime.timedelta(days=2), 15, 30)
     sat = et_to_vn(mon + datetime.timedelta(days=4), 15, 30)
-    n = ("Chữ đỏ là tin quan trọng. Báo cáo COT (CFTC) công bố lúc %s %s %s. "
-         "Nguồn: ForexFactory, USDA, EIA; số thực tế tự cập nhật từ FRED và EIA." % (sat.strftime("%Hh%M"), THU[sat.weekday()], sat.strftime("%d/%m")))
+    n = ("Chữ đỏ là tin quan trọng. Báo cáo COT (CFTC) công bố 2 kỳ mỗi tuần, lúc %s %s %s và %s %s %s. "
+         "Nguồn: ForexFactory, USDA, EIA; số thực tế tự cập nhật từ FRED và EIA."
+         % (wed.strftime("%Hh%M"), THU[wed.weekday()], wed.strftime("%d/%m"),
+            sat.strftime("%Hh%M"), THU[sat.weekday()], sat.strftime("%d/%m")))
     return {"w": nhan_tuan(mon), "n": n, "D": rows}
 
 
