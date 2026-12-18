@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15027,
+  "SFI Thông tin FA": 15032,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2046
  },
@@ -2665,15 +2665,15 @@
   "c0dc8f8410ef",
   "48503c0636f4",
   "aef8073a43d9",
-  "b54649d1a610"
+  "b54649d1a610",
+  "1ddbca7181f8",
+  "f3ca1a67c05c",
+  "eeb648bf5dcd",
+  "b5d87e697847",
+  "14a7aeab1afe"
  ],
- "luot": "2026-12-18 07:55",
+ "luot": "2026-12-18 08:04",
  "bai": [
-  "14:00 Vĩ mô 7581: Theo SEB, thị trường đang kỳ vọng ECB sẽ tăng lãi suất thêm hai lần nữa, một lần vào hôm nay và một lần vào tháng 3/2027",
-  "14:01 Vĩ mô 7582: Nhiều hợp đồng hàng hóa Trung Quốc tăng mạnh vào giữa phiên",
-  "14:06 Vĩ mô 7583: Lạm phát lõi Nhật Bản tháng 11 dự báo tăng lên 2,6%, có thể củng cố kỳ vọng tăng lãi suất",
-  "14:16 Vĩ mô 7584: Bộ Thương mại Trung Quốc (MOFCOM) cho biết Trung Quốc và Mỹ sẽ tiếp tục gia hạn việc thực hiện các thỏa thuận chung đạt được tại các cuộc đàm phán thương mại ở…",
-  "14:20 Vĩ mô 7585: Phát ngôn viên MOFCOM Hoàng Linh cho biết ngày 17/12 rằng Trung Quốc không chịu trách nhiệm cho các vấn đề kinh tế và thương mại của châu Âu, nhưng có thể giúp…",
   "14:29 Vĩ mô 7586: Jefferies nhận thấy cuộc bỏ phiếu của Ngân hàng Trung ương Anh có khả năng rất gần",
   "14:31 Kim loại 7587: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,1% lên 796,3 nhân dân tệ/gram khi đóng cửa ngày 17/12. Bạc T+D tăng 2,54% lên 10.360 nhân dân tệ/kg",
   "14:53 Vĩ mô 7589: Lợi suất trái phiếu châu Âu tăng trước quyết định lãi suất của ECB",
@@ -2868,6 +2868,11 @@
   "07:01 Năng lượng 7787: Miliband (Ngoại trưởng Anh): Sẽ theo đuổi giải pháp ngoại giao cho xung đột Iran và khôi phục hàng hải an toàn qua eo biển Hormuz",
   "07:27 Vĩ mô 7788: Lịch sử cho thấy BoJ có thể công bố quyết định lãi suất vào khoảng 12:12 chiều giờ Tokyo",
   "07:27 Vĩ mô 7789: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm tăng 6,0 điểm cơ bản lên 2,715%",
-  "07:31 Vĩ mô 7790: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 30 năm tăng 7 điểm cơ bản lên 3,950%"
+  "07:31 Vĩ mô 7790: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 30 năm tăng 7 điểm cơ bản lên 3,950%",
+  "08:00 Năng lượng 7791: Phần lớn hợp đồng tương lai chính trong nước tăng khi mở cửa",
+  "08:00 Vĩ mô 7792: Hợp đồng tương lai giấy carton sóng của Trung Quốc bắt đầu giao dịch hôm nay trên Sở Giao dịch Kỳ hạn Thượng Hải với giá tham chiếu niêm yết là 2.580 nhân dân…",
+  "08:01 Kim loại 7793: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,92% lên 799,24 nhân dân tệ/gram khi bắt đầu phiên giao dịch sáng thứ Sáu",
+  "08:01 Vĩ mô 7794: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 20 năm tăng 7,0 điểm cơ bản lên 3,600%",
+  "08:01 Vĩ mô 7795: Hợp đồng tương lai giấy carton sóng có khối lượng giao dịch lớn nhất tăng hơn 5% lên 2.705 nhân dân tệ/tấn"
  ]
 }
