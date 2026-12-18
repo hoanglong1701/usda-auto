@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15057,
+  "SFI Thông tin FA": 15058,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2047
  },
@@ -2696,11 +2696,11 @@
   "f3fbebdf5f0d",
   "8dbb4cf524c4",
   "3b42b8ee17af",
-  "70266b902ee6"
+  "70266b902ee6",
+  "4c2b4adcb16e"
  ],
- "luot": "2026-12-18 10:05",
+ "luot": "2026-12-18 10:10",
  "bai": [
-  "17:23 Năng lượng 7616: Theo chương trình xuất khẩu dầu thô sơ bộ, Angola dự kiến xuất khẩu 989.000 thùng/ngày trong tháng 2",
   "17:27 Năng lượng 7617: Kazakhstan mất khoảng 5 triệu tấn sản lượng dầu trong năm 2026 do tấn công UAV",
   "17:34 Nguyên liệu công nghiệp 7618: Một quan chức Ấn Độ dự kiến nhập khẩu đường miễn thuế của nước này trong niên vụ 2026/27 sẽ vượt 2-3 triệu tấn",
   "17:46 Năng lượng 7619: Ukraine cho biết đã tấn công nhà máy lọc dầu Ryazan của Nga",
@@ -2899,6 +2899,7 @@
   "09:56 Vĩ mô 7826: Theo BoJ, nhiều áp lực tăng giá đặt ra rủi ro để lạm phát cơ bản vượt mức 2%",
   "09:59 Vĩ mô 7827: Ngân hàng Trung ương Nhật Bản (BoJ) cho biết đồng yen suy yếu có thể đẩy giá cả tăng, chủ yếu thông qua việc làm tăng giá hàng hóa bền",
   "10:00 Vĩ mô 7828: Ngân hàng Trung ương Nhật Bản (BoJ) kỳ vọng điều kiện tài chính vẫn ở mức nới lỏng ngay cả sau các đợt tăng lãi suất",
-  "10:03 Vĩ mô 7829: Theo BoJ, CPI tiếp tục tăng, phần nào do giá nhập khẩu cao hơn, và gần đây quanh mức 2,5%"
+  "10:03 Vĩ mô 7829: Theo BoJ, CPI tiếp tục tăng, phần nào do giá nhập khẩu cao hơn, và gần đây quanh mức 2,5%",
+  "10:09 Vĩ mô 7830: Yên giảm bớt đà tăng sau khi BoJ tăng lãi suất; thị trường chuyển sự chú ý sang họp báo của Ueda"
  ]
 }
