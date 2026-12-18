@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15276,
+  "SFI Thông tin FA": 15278,
   "SFI - Báo cáo hàng hóa": 463,
-  "SFI Thông tin Nông sản": 2081
+  "SFI Thông tin Nông sản": 2082
  },
  "hash": [
   "42fcba482763",
@@ -2896,12 +2896,12 @@
   "f54dfb082481",
   "2dfb3ed43793",
   "12228189c9a0",
-  "c61f108a958e"
+  "c61f108a958e",
+  "e71f1edb70d0",
+  "21177c895bbb"
  ],
- "luot": "2026-12-19 00:05",
+ "luot": "2026-12-19 00:10",
  "bai": [
-  "10:09 Vĩ mô 7830: Yên giảm bớt đà tăng sau khi BoJ tăng lãi suất; thị trường chuyển sự chú ý sang họp báo của Ueda",
-  "10:16 Vĩ mô 7831: Nhà phân tích cho biết tuyên bố của BOJ loại bỏ cách diễn đạt mức tăng giá 'vừa phải' ở một số nơi, bỏ qua việc cắt giảm thuế thực phẩm",
   "10:18 Vĩ mô 7832: Kimura (BNP Paribas Asset Management): Tái khẳng định dự báo BoJ sẽ tăng lãi suất thêm hai lần vào năm tới, vào tháng 3 và tháng 7, đưa lãi suất chính sách lên…",
   "10:19 Vĩ mô 7833: Nhà phân tích cho biết boJ đã tăng lãi suất lần thứ bảy trong chu kỳ hiện tại, nhưng các quyết định chính sách hiếm khi gây bất ngờ",
   "10:22 Vĩ mô 7834: Nhà phân tích cho biết phe thận trọng của BoJ không đổi lập luận, chưa đạt đồng thuận về các đợt tăng lãi suất tiếp theo",
@@ -3099,6 +3099,8 @@
   "23:27 Nông sản 8107: Nga sẽ bù đắp tới 71% chi phí mua ngũ cốc từ các vùng lãnh thổ Ukraine bị chiếm đóng nhằm thúc đẩy nhu cầu",
   "23:40 Năng lượng 8108: Theo các nguồn tin, nhà máy lọc dầu Tipco của Thái Lan đang tìm kiếm thỏa thuận cung ứng để nhập khẩu dầu thô Venezuela",
   "23:40 Năng lượng 8109: Các cơ quan quản lý Bắc Dakota cho biết khoảng 2% -5% sản lượng dầu của bang, hay 20.000-50.000 thùng/ngày, vẫn bị ngừng hoạt động do ô nhiễm organochloride",
-  "23:55 Vĩ mô 8111: Thành viên Hội đồng Thống đốc ECB Moulin nhận thấy không có dấu hiệu của vòng xoáy lạm phát, nhưng cho biết cần cảnh giác"
+  "23:55 Vĩ mô 8111: Thành viên Hội đồng Thống đốc ECB Moulin nhận thấy không có dấu hiệu của vòng xoáy lạm phát, nhưng cho biết cần cảnh giác",
+  "00:08 Nguyên liệu công nghiệp 8112: Giá cà phê toàn cầu giảm tháng thứ ba liên tiếp do nguồn cung tăng",
+  "00:08 Nông sản 8113: Theo Abiove, xuất khẩu đậu tương của Brazil năm 2027 dự kiến thấp hơn, trong khi lượng nghiền tăng lên"
  ]
 }
