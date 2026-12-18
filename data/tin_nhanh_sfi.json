@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15199,
+  "SFI Thông tin FA": 15201,
   "SFI - Báo cáo hàng hóa": 460,
   "SFI Thông tin Nông sản": 2065
  },
@@ -2835,12 +2835,12 @@
   "e4ce86385a4b",
   "2a818fa02f31",
   "df4fd5539e50",
-  "e89b85689d0f"
+  "e89b85689d0f",
+  "a48ac680781f",
+  "725aa53ebb5a"
  ],
- "luot": "2026-12-18 19:00",
+ "luot": "2026-12-18 19:05",
  "bai": [
-  "00:22 Nông sản 7756: Giá đậu tương theo dõi thời tiết Nam Mỹ, cạnh tranh xuất khẩu và biên lợi nhuận nghiền",
-  "00:33 Kim loại 7757: Giá vàng giao ngay vượt 3.700 USD/ounce, tăng 1,15% trong phiên",
   "00:43 Năng lượng 7758: Fars News dẫn lời chỉ huy phụ trách giao thông tại eo biển Hormuz cho biết nhiều tàu trúng thủy lôi đã không được ghi nhận chính thức theo yêu cầu cứng rắn của…",
   "00:55 Kim loại 7759: Giá vàng giao ngay vượt mốc 3.710 USD/ounce, tăng 1,43% trong phiên",
   "01:08 Năng lượng 7764: Theo IRNA, Iran cho biết một tàu đã trúng thủy lôi và bốc cháy ở khu vực phía đông eo biển Hormuz. Thông tin chưa được xác nhận độc lập",
@@ -3038,6 +3038,8 @@
   "18:17 Vĩ mô 8038: Ebury: BoE có thể thực hiện đợt tăng lãi suất cuối cùng của chu kỳ hiện tại vào tháng 2",
   "18:17 Vĩ mô 8039: Makhlouf (ECB): Các cú sốc dai dẳng hơn sẽ làm tăng khả năng ECB tăng lãi suất trong năm 2027",
   "18:30 Vĩ mô 8040: Ziegmann (ECB): Giá năng lượng cần giảm nhanh hơn để tránh việc phải tăng lãi suất trong năm 2027",
-  "18:46 Năng lượng 8041: Theo Trung Quốc, tổng sản lượng năng lượng đạt 5,2 tỷ tấn quy đổi than"
+  "18:46 Năng lượng 8041: Theo Trung Quốc, tổng sản lượng năng lượng đạt 5,2 tỷ tấn quy đổi than",
+  "19:00 Kim loại 8042: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,85% xuống 788,58 nhân dân tệ/gram, còn bạc T+D giảm 1,0% xuống 10.165 nhân dân tệ/kg vào đầu phiên giao…",
+  "19:01 Vĩ mô 8043: Wunsch (ECB): ECB tự tin hơn vào dự báo kinh tế khi đã phản ánh tốt hơn tiền lương thực tế"
  ]
 }
