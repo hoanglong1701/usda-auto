@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15167,
+  "SFI Thông tin FA": 15169,
   "SFI - Báo cáo hàng hóa": 460,
   "SFI Thông tin Nông sản": 2063
  },
@@ -2801,12 +2801,12 @@
   "0cffff2f720d",
   "4196b658a4dc",
   "794603cb55e4",
-  "6cb10814d493"
+  "6cb10814d493",
+  "f1711191c40c",
+  "f1f3a84ccf62"
  ],
- "luot": "2026-12-18 16:25",
+ "luot": "2026-12-18 16:30",
  "bai": [
-  "21:35 Năng lượng 7721: Rủi ro vận tải tăng khiến các vị thế bán dầu thô chốt lời",
-  "21:42 Vĩ mô 7722: Standard Chartered kỳ vọng BoE sẽ tăng lãi suất 25 điểm cơ bản vào tháng 2 năm 2027",
   "21:42 Vĩ mô 7723: Lutnick (Bộ trưởng Thương mại Mỹ): Chip lậu hiện đang được bán với giá cao hơn ở Trung Quốc",
   "21:48 Vĩ mô 7724: Theo ECB, dự báo của ngân hàng giả định giá dầu đạt 96 USD/thùng năm 2026, 83 USD/thùng năm 2027 và 73,80 USD/thùng năm 2028",
   "21:48 Vĩ mô 7725: Theo ECB, dự báo giả định giá dầu đạt 71,2 USD/thùng năm 2029",
@@ -3004,6 +3004,8 @@
   "16:10 Nguyên liệu công nghiệp 7989: Xuất khẩu dầu cọ của Malaysia từ ngày 1–10/12 đạt tổng cộng 539.661 tấn",
   "16:10 Vĩ mô 7990: UBS dự báo Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất 25 điểm cơ bản vào tháng 2/2027, điều chỉnh so với dự báo trước đó là giữ nguyên",
   "16:19 Vĩ mô 7991: Hội đồng Tài chính Công Pháp cho rằng mục tiêu thâm hụt 5% GDP năm 2027 có thể đạt được",
-  "16:19 Kim loại 7992: Giá vàng giao ngay giảm xuống dưới 3.650 USD/oz, giảm 1,21% trong phiên"
+  "16:19 Kim loại 7992: Giá vàng giao ngay giảm xuống dưới 3.650 USD/oz, giảm 1,21% trong phiên",
+  "16:26 Vĩ mô 7997: Kazimir (ECB): Sẽ tiếp tục có hành động về lãi suất nếu cần thiết",
+  "16:29 Vĩ mô 7998: Kazimir (ECB): Sau cuộc họp hôm qua, ECB đã chuẩn bị tốt hơn, nhưng có thể chưa kết thúc"
  ]
 }
