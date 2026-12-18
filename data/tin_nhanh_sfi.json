@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15226,
+  "SFI Thông tin FA": 15227,
   "SFI - Báo cáo hàng hóa": 460,
   "SFI Thông tin Nông sản": 2070
  },
@@ -2858,11 +2858,11 @@
   "95a7a151451b",
   "9d8082760401",
   "f3fb8c4b6558",
-  "1c85cc9f8843"
+  "1c85cc9f8843",
+  "5af020ec2d7c"
  ],
- "luot": "2026-12-18 20:20",
+ "luot": "2026-12-18 20:25",
  "bai": [
-  "06:30 Vĩ mô 7784: Lạm phát CPI tháng 11 ở Nhật Bản: CPI cốt lõi (YoY): 2,6% | dự báo 2,6% | trước 2,2%",
   "06:31 Vĩ mô 7785: Lạm phát CPI lõi-lõi (loại trừ thực phẩm tươi sống và năng lượng) tháng 11 ở Nhật Bản tăng 2,2% so với cùng kỳ năm trước: chính phủ cho biết",
   "06:57 Vĩ mô 7786: Bộ trưởng kinh tế Nhật Bản kiuchi: hy vọng BoJ sẽ tiếp tục hợp tác và liên lạc chặt chẽ với chính phủ, hướng tới mục tiêu lạm phát 2% ổn định và bền vững",
   "07:01 Năng lượng 7787: Miliband (Ngoại trưởng Anh): Sẽ theo đuổi giải pháp ngoại giao cho xung đột Iran và khôi phục hàng hải an toàn qua eo biển Hormuz",
@@ -3061,6 +3061,7 @@
   "20:01 Kim loại 8069: Ngân hàng Trung ương Nga nắm giữ 72,4 triệu ounce dự trữ vàng tính đến ngày 1/12",
   "20:03 Nguyên liệu công nghiệp 8070: Nhập khẩu đường khó có khả năng làm dịu giá khi sản lượng thiếu hụt khiến thị trường vẫn căng thẳng",
   "20:15 Vĩ mô 8071: Hassett (Giám đốc Hội đồng Kinh tế Quốc gia Nhà Trắng): Có những lập luận ủng hộ việc Fed giữ nguyên, cắt giảm hoặc tăng lãi suất",
-  "20:17 Vĩ mô 8072: Hassett (Giám đốc Hội đồng Kinh tế Quốc gia Nhà Trắng): Các quyết định của Fed vẫn có thể dựa trên tư duy \"lỗi thời\""
+  "20:17 Vĩ mô 8072: Hassett (Giám đốc Hội đồng Kinh tế Quốc gia Nhà Trắng): Các quyết định của Fed vẫn có thể dựa trên tư duy \"lỗi thời\"",
+  "20:24 Năng lượng 8073: Bắt đầu nạp nhiên liệu cho Tổ máy 3 nhà máy điện hạt nhân Tam Môn"
  ]
 }
