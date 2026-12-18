@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15338,
+  "SFI Thông tin FA": 15339,
   "SFI - Báo cáo hàng hóa": 470,
-  "SFI Thông tin Nông sản": 2087
+  "SFI Thông tin Nông sản": 2088
  },
  "hash": [
   "42fcba482763",
@@ -2929,11 +2929,11 @@
   "0a56f455579d",
   "712f00c24ae8",
   "212755789713",
-  "cc4b9b1f6cdb"
+  "cc4b9b1f6cdb",
+  "149e959b8d53"
  ],
- "luot": "2026-12-19 05:15",
+ "luot": "2026-12-19 05:20",
  "bai": [
-  "13:37 Vĩ mô 7916: Thống đốc BOJ Kazuo Ueda: Ổn định lạm phát cơ bản quanh mức 2% là rất quan trọng",
   "13:39 Vĩ mô 7917: Thống đốc BoJ Ueda: Cần lưu ý đến nhiều rủi ro tăng giá khác nhau",
   "13:39 Vĩ mô 7918: Ueda (Thống đốc BOJ): Các cuộc đàm phán tiền lương là yếu tố quan trọng trong quyết định tăng lãi suất trong tương lai",
   "13:41 Vĩ mô 7919: Ueda (Thống đốc BOJ): Không có ý định cụ thể về tốc độ tăng lãi suất",
@@ -3132,6 +3132,7 @@
   "04:11 Vĩ mô 8142: Chỉ số USD tăng 0,23% trong ngày 18 lên 106,292 khi đóng cửa phiên New York",
   "04:28 Năng lượng 8143: Trump: Tôi muốn Tổng thống Hàn Quốc Lee và nhà lãnh đạo Triều Tiên Kim Jong Un có thể trò chuyện với nhau",
   "04:28 Nguyên liệu công nghiệp 8144: Theo Hiệp hội ngành, xuất khẩu cà phê của Brazil trong tháng 11 tăng 24%, được thúc đẩy bởi nhu cầu từ Mỹ",
-  "04:39 Vĩ mô 8145: Trump: Thống đốc Fed Cook không đủ năng lực để tiếp tục giữ vị trí hiện tại"
+  "04:39 Vĩ mô 8145: Trump: Thống đốc Fed Cook không đủ năng lực để tiếp tục giữ vị trí hiện tại",
+  "05:16 Nông sản 8146: Vụ thu hoạch 2025/26: sản lượng tăng 30,7 triệu tấn và xuất khẩu ngũ cốc tăng 36,2%"
  ]
 }
