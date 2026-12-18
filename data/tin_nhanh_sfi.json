@@ -5,8 +5,8 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15235,
-  "SFI - Báo cáo hàng hóa": 460,
+  "SFI Thông tin FA": 15239,
+  "SFI - Báo cáo hàng hóa": 462,
   "SFI Thông tin Nông sản": 2071
  },
  "hash": [
@@ -2869,13 +2869,13 @@
   "e4318aa15154",
   "a37b469fa88e",
   "2247d6c8e673",
-  "846e75327da6"
+  "846e75327da6",
+  "9c5e50e1f325",
+  "a58aec294196",
+  "86832b620339"
  ],
- "luot": "2026-12-18 20:55",
+ "luot": "2026-12-18 21:00",
  "bai": [
-  "08:01 Vĩ mô 7795: Hợp đồng tương lai giấy carton sóng có khối lượng giao dịch lớn nhất tăng hơn 5% lên 2.705 nhân dân tệ/tấn",
-  "08:15 Vĩ mô 7796: Katagi (Mizuho Securities): Căng thẳng Trung Đông đã đẩy giá dầu tăng, nhưng tác động lên giá thực phẩm Nhật Bản lan rộng ít hơn dự kiến",
-  "08:16 Kim loại 7797: Vàng biến động khi thị trường cân nhắc quyết định của các ngân hàng trung ương",
   "08:21 Vĩ mô 7798: PBOC đã tiến hành hoạt động repo ngược qua đêm trị giá 246,5 tỷ nhân dân tệ ở mức 1,25%, không thay đổi",
   "08:22 Vĩ mô 7799: Ngân hàng trung ương Trung Quốc bơm 246,5 tỷ nhân dân tệ qua hợp đồng repo ngược qua đêm với lãi suất 1,25%: thông cáo",
   "08:24 Vĩ mô 7800: Katagi (Mizuho Securities): Lạm phát lõi-lõi Nhật Bản có thể tiến gần 3% vào năm tới",
@@ -3072,6 +3072,9 @@
   "20:41 Vĩ mô 8080: Williams (Fed): Vẫn kỳ vọng đầu tư AI mạnh trong năm 2027",
   "20:50 Nông sản 8081: Giá đậu tương Ukraine tăng, nhưng nhu cầu xuất khẩu có thể suy yếu trong năm 2027",
   "20:50 Năng lượng 8082: Một tàu chở dầu bốc cháy cách bờ biển Biển Đen của Romania 6 hải lý",
-  "20:50 Vĩ mô 8083: Hassett: Fed có thể hành động quá nhanh; Trump sẽ quyết định số phận của Thống đốc Cook"
+  "20:50 Vĩ mô 8083: Hassett: Fed có thể hành động quá nhanh; Trump sẽ quyết định số phận của Thống đốc Cook",
+  "20:56 Vĩ mô 8084: Trái phiếu Kho bạc Mỹ kéo dài giai đoạn kém hiệu quả tương đối so với tiền mặt tệ nhất nhiều năm, trong hơn 40 năm",
+  "20:58 Vĩ mô 8085: Williams (Fed): Lạm phát do cầu đòi hỏi chính sách tiền tệ thắt chặt hơn",
+  "20:59 Nguyên liệu công nghiệp 8086: ĐƯỜNG BRAZIL – UNICA – KỲ NỬA CUỐI THÁNG 09/2026"
  ]
 }
