@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15305,
+  "SFI Thông tin FA": 15307,
   "SFI - Báo cáo hàng hóa": 463,
-  "SFI Thông tin Nông sản": 2084
+  "SFI Thông tin Nông sản": 2085
  },
  "hash": [
   "42fcba482763",
@@ -2915,11 +2915,11 @@
   "054531800920",
   "5a84c5252e99",
   "403676520497",
-  "3c39b0dd2359"
+  "3c39b0dd2359",
+  "0521b0c651e0"
  ],
- "luot": "2026-12-19 03:20",
+ "luot": "2026-12-19 03:25",
  "bai": [
-  "11:47 Năng lượng 7901: Siêu El Niño sắp đạt đỉnh, khối lượng giao dịch hợp đồng nhiệt độ mùa hè Australia tăng vọt 300%",
   "11:53 Vĩ mô 7902: Theo Capital Economics, BOJ có thể nâng lãi suất lên 2,5% vào quý III/2027",
   "12:06 Năng lượng 7903: Hàng trăm tàu rỗng neo ngoài khơi Bandar Abbas do phong tỏa hải quân Mỹ",
   "12:59 Vĩ mô 7904: Maruyama (SMBC Nikko): BoJ ngầm báo hiệu lãi suất trung lập trên 1,75%",
@@ -3118,6 +3118,7 @@
   "02:29 Năng lượng 8127: Lực lượng Vệ binh Cách mạng Iran cho biết một tàu chở dầu bị cáo buộc vi phạm quy định đã bốc cháy ở phía đông eo biển Hormuz",
   "02:41 Năng lượng 8128: Goldman Sachs dự báo giá dầu Brent sẽ giảm về mức cao nhất của khoảng 70 USD/thùng, khoảng 77-79 USD/thùng, vào cuối năm 2027",
   "02:41 Năng lượng 8129: Goldman Sachs vẫn thấy một số rủi ro tăng ròng đối với giá dầu Brent trong 1H 2027",
-  "03:03 Năng lượng 8130: Barclays cho rằng rủi ro đối với dự báo giá dầu Brent năm 2027 ở mức 88 USD/thùng vẫn nghiêng về phía tăng"
+  "03:03 Năng lượng 8130: Barclays cho rằng rủi ro đối với dự báo giá dầu Brent năm 2027 ở mức 88 USD/thùng vẫn nghiêng về phía tăng",
+  "03:24 Nông sản 8131: Đậu tương tăng giá trước cuối tuần"
  ]
 }
