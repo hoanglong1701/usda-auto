@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15209,
+  "SFI Thông tin FA": 15211,
   "SFI - Báo cáo hàng hóa": 460,
-  "SFI Thông tin Nông sản": 2066
+  "SFI Thông tin Nông sản": 2067
  },
  "hash": [
   "42fcba482763",
@@ -2845,12 +2845,12 @@
   "0aa93f493699",
   "4413d014126b",
   "c99d8a12e5fb",
-  "949622b93d08"
+  "949622b93d08",
+  "3f053d1fbfb1",
+  "3226ab2c08e0"
  ],
- "luot": "2026-12-18 19:20",
+ "luot": "2026-12-18 19:25",
  "bai": [
-  "02:09 Vĩ mô 7770: Banxico giữ lãi suất chuẩn ở mức 6,25%, đúng như dự báo",
-  "02:31 Năng lượng 7771: Giá chốt phiên hợp đồng tương lai dầu WTI ở mức 81,51 USD/thùng, tăng 3,17 USD, tương đương 4,05%",
   "02:42 Năng lượng 7772: Giá chốt phiên hợp đồng tương lai dầu Brent ở mức 89,66 USD/thùng, tăng 3,48 USD, tương đương 4,04%",
   "02:47 Vĩ mô 7773: Chỉ số USD (DXY) giảm 0,50% trong phiên, xuống 106.06",
   "02:57 Vĩ mô 7774: Trump: Nghĩ rằng Mỹ sẽ gia hạn thỏa thuận thương mại với Trung Quốc",
@@ -3048,6 +3048,8 @@
   "19:13 Vĩ mô 8056: Theo Barclays, lạm phát lõi khu vực euro thấp hơn kỳ vọng, tác động chi phí năng lượng chưa hiện rõ",
   "19:14 Vĩ mô 8057: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Hai phương án đã được thảo luận hôm nay: giữ nguyên lãi suất chính sách hoặc tăng lãi suất",
   "19:15 Vĩ mô 8058: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Lãi suất chính sách nhiều khả năng sẽ được duy trì ở mức cao trong năm tới",
-  "19:16 Vĩ mô 8059: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Cắt giảm lãi suất vẫn không nằm trong kế hoạch tại cuộc họp tháng 2"
+  "19:16 Vĩ mô 8059: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Cắt giảm lãi suất vẫn không nằm trong kế hoạch tại cuộc họp tháng 2",
+  "19:21 Nguyên liệu công nghiệp 8060: Ngành đường châu Âu suy giảm khi các nhà máy đóng cửa và nông dân bỏ trồng",
+  "19:22 Vĩ mô 8061: Wunsch (ECB): Có thể cần thắt chặt thêm để đưa lạm phát về mục tiêu 2% vào năm 2029"
  ]
 }
