@@ -71,13 +71,13 @@
  },
  "kl_nlcn": {
   "ok": true,
-  "at": "2026-12-17T02:50:26Z",
-  "msg": "da ghi trang 1519: LME 2026-12-16; USGS 2026; PSD ca phe 2026; bao cao 14 muc"
+  "at": "2026-12-18T01:47:52Z",
+  "msg": "da ghi trang 1519: LME 2026-12-17; USGS 2026; PSD ca phe 2026; bao cao 14 muc"
  },
  "ns_enso": {
   "ok": true,
-  "at": "2026-12-17T02:50:59Z",
-  "msg": "da ghi trang 1526: WB den 2026-11; KC ngay 6759 phien; ONI 2026-10=2.73; 34 dot ENSO; futures 2026-12-17; robusta 2026-12-16 2656.0 USD/tan"
+  "at": "2026-12-18T01:48:17Z",
+  "msg": "da ghi trang 1526: WB den 2026-11; KC ngay 6760 phien; ONI 2026-10=2.73; 34 dot ENSO; futures 2026-12-18; robusta 2026-12-17 2671.0 USD/tan"
  },
  "gia_vn_thu": {
   "ok": true,
@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-18T00:21:06Z",
-  "msg": "48 trang, lan 1 tb 1404 ms, lan 2 tb 1189 ms, 48/48 trang co cache"
+  "at": "2026-12-18T01:52:27Z",
+  "msg": "48 trang, lan 1 tb 1258 ms, lan 2 tb 1010 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -206,8 +206,8 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-18T00:20:53Z",
-  "msg": "khong thay doi"
+  "at": "2026-12-18T01:52:03Z",
+  "msg": "ghi tom tat trang 1519, 1526"
  },
  "ico_ton_kho_thu": {
   "ok": true,
@@ -251,12 +251,12 @@
  },
  "lai_suat_fed": {
   "ok": true,
-  "at": "2026-12-17T02:51:12Z",
-  "msg": "da ghi trang 6295: 365 ky, cuoi 2026-12-09 h+25 bp, muc tieu 4.25; EFFR 2026-12-15 4.14"
+  "at": "2026-12-18T01:48:26Z",
+  "msg": "da ghi trang 6295: 365 ky, cuoi 2026-12-09 h+25 bp, muc tieu 4.25; EFFR 2026-12-16 4.14"
  },
  "chi_so_kt": {
   "ok": true,
-  "at": "2026-12-17T02:51:20Z",
+  "at": "2026-12-18T01:48:32Z",
   "msg": "da ghi trang 6602: CPI 2026-11, PCE 2026-10, NFP 2026-11, 12 chuoi"
  },
  "noindex_tin_ngan_thu": {
@@ -266,7 +266,7 @@
  },
  "noindex_tin_ngan": {
   "ok": true,
-  "at": "2026-12-17T02:51:34Z",
-  "msg": "386 bai trong cua so 2026-12-07..2026-12-10, noindex 359, loi 0"
+  "at": "2026-12-18T01:48:49Z",
+  "msg": "338 bai trong cua so 2026-12-08..2026-12-11, noindex 300, loi 0"
  }
 }
