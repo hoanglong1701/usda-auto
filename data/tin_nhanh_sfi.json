@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15088,
+  "SFI Thông tin FA": 15089,
   "SFI - Báo cáo hàng hóa": 459,
   "SFI Thông tin Nông sản": 2050
  },
@@ -2719,11 +2719,11 @@
   "262b1f90496d",
   "9873c5349b9b",
   "a719211099a3",
-  "e8242994911b"
+  "e8242994911b",
+  "e32fee21030c"
  ],
- "luot": "2026-12-18 13:00",
+ "luot": "2026-12-18 13:05",
  "bai": [
-  "19:03 Vĩ mô 7639: Mann (BoE): Nghiên cứu về uy tín của ngân hàng trung ương cho thấy rủi ro cao vượt ngưỡng neo lạm phát",
   "19:04 Vĩ mô 7640: Theo Ngân hàng Trung ương Anh, GDP quý IV có thể tăng chậm lại, phù hợp với kỳ vọng",
   "19:04 Vĩ mô 7641: Theo Ngân hàng Trung ương Anh, còn quá sớm để kết luận rằng đà giảm gần đây của giá năng lượng sẽ tiếp diễn",
   "19:04 Vĩ mô 7642: Taylor (BoE): Theo số liệu hiện tại, không có cơ sở để tăng lãi suất thêm",
@@ -2922,6 +2922,7 @@
   "11:47 Năng lượng 7901: Siêu El Niño sắp đạt đỉnh, khối lượng giao dịch hợp đồng nhiệt độ mùa hè Australia tăng vọt 300%",
   "11:53 Vĩ mô 7902: Theo Capital Economics, BOJ có thể nâng lãi suất lên 2,5% vào quý III/2027",
   "12:06 Năng lượng 7903: Hàng trăm tàu rỗng neo ngoài khơi Bandar Abbas do phong tỏa hải quân Mỹ",
-  "12:59 Vĩ mô 7904: Maruyama (SMBC Nikko): BoJ ngầm báo hiệu lãi suất trung lập trên 1,75%"
+  "12:59 Vĩ mô 7904: Maruyama (SMBC Nikko): BoJ ngầm báo hiệu lãi suất trung lập trên 1,75%",
+  "13:01 Nông sản 7905: Bộ Quốc phòng Nga cho biết một tàu chở hàng quân sự đã bị trúng đòn ở Biển Đen"
  ]
 }
