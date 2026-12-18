@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15072,
+  "SFI Thông tin FA": 15073,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2049
  },
@@ -2710,11 +2710,11 @@
   "524de0bbdd41",
   "7391ceb7fd57",
   "ac5ef8aa3216",
-  "551324b7e50a"
+  "551324b7e50a",
+  "99f718882092"
  ],
- "luot": "2026-12-18 10:55",
+ "luot": "2026-12-18 11:00",
  "bai": [
-  "19:01 Vĩ mô 7630: Các thành viên MPC của BoE: Bằng chứng từ tháng 11 không đủ để biện minh cho việc tăng lãi suất liên tiếp trong tháng này",
   "19:01 Vĩ mô 7631: Cặp GBP/USD giảm hơn 60 pips xuống 1,2715 ngay sau khi Ngân hàng Trung ương Anh công bố quyết định lãi suất",
   "19:02 Vĩ mô 7632: Ngân hàng Trung ương Anh cho biết áp lực lạm phát sẽ tiếp tục gia tăng chừng nào giá năng lượng còn ở mức cao",
   "19:02 Vĩ mô 7633: Breeden (BoE): Tôi đánh giá thị trường việc làm vẫn còn dư thừa lao động",
@@ -2913,6 +2913,7 @@
   "10:39 Năng lượng 7865: Theo Goldman, giá cước vận tải sẽ tiếp tục tăng cao cho đến khi xung đột ở Trung Đông kết thúc; Giá cước tàu chở dầu dự kiến ​​sẽ giảm vào năm 2027",
   "10:40 Vĩ mô 7866: Bộ Tài chính Trung Quốc chào bán trái phiếu kỳ hạn 3 năm với lợi suất 1,0289%: các nhà giao dịch cho biết",
   "10:45 Vĩ mô 7867: Hội nghị Công tác Nông thôn Trung ương của Trung Quốc được tổ chức tại Bắc Kinh, trong đó Xi Jinping đưa ra chỉ thị về chương trình nghị sự nông nghiệp, nông…",
-  "10:48 Nông sản 7868: Hội nghị Công tác Nông thôn Trung ương kêu gọi ổn định nguồn cung lương thực và nông sản chủ chốt"
+  "10:48 Nông sản 7868: Hội nghị Công tác Nông thôn Trung ương kêu gọi ổn định nguồn cung lương thực và nông sản chủ chốt",
+  "10:58 Vĩ mô 7896: Goldman Sachs dự báo Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất 25 điểm cơ bản vào tháng 2/2027, điều chỉnh lại dự báo trước đó cho rằng lãi suất sẽ giữ…"
  ]
 }
