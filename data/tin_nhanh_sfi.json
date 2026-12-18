@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15233,
+  "SFI Thông tin FA": 15235,
   "SFI - Báo cáo hàng hóa": 460,
-  "SFI Thông tin Nông sản": 2070
+  "SFI Thông tin Nông sản": 2071
  },
  "hash": [
   "42fcba482763",
@@ -2866,13 +2866,13 @@
   "a2439a9c8392",
   "217d08299a96",
   "b3d4c3a6f1ac",
-  "e4318aa15154"
+  "e4318aa15154",
+  "a37b469fa88e",
+  "2247d6c8e673",
+  "846e75327da6"
  ],
- "luot": "2026-12-18 20:50",
+ "luot": "2026-12-18 20:55",
  "bai": [
-  "08:00 Vĩ mô 7792: Hợp đồng tương lai giấy carton sóng của Trung Quốc bắt đầu giao dịch hôm nay trên Sở Giao dịch Kỳ hạn Thượng Hải với giá tham chiếu niêm yết là 2.580 nhân dân…",
-  "08:01 Kim loại 7793: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,92% lên 799,24 nhân dân tệ/gram khi bắt đầu phiên giao dịch sáng thứ Sáu",
-  "08:01 Vĩ mô 7794: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 20 năm tăng 7,0 điểm cơ bản lên 3,600%",
   "08:01 Vĩ mô 7795: Hợp đồng tương lai giấy carton sóng có khối lượng giao dịch lớn nhất tăng hơn 5% lên 2.705 nhân dân tệ/tấn",
   "08:15 Vĩ mô 7796: Katagi (Mizuho Securities): Căng thẳng Trung Đông đã đẩy giá dầu tăng, nhưng tác động lên giá thực phẩm Nhật Bản lan rộng ít hơn dự kiến",
   "08:16 Kim loại 7797: Vàng biến động khi thị trường cân nhắc quyết định của các ngân hàng trung ương",
@@ -3069,6 +3069,9 @@
   "20:35 Kim loại 8077: Giá vàng giao ngay giảm hơn 10 USD trong thời gian ngắn, xuống dưới 3.640 USD/ounce, và trong ngày đã giảm 1,48%",
   "20:35 Vĩ mô 8078: Williams (Fed): Fed đang thấy nhiều yếu tố phía cầu hơn đẩy lạm phát cao hơn",
   "20:37 Vĩ mô 8079: Williams (Fed): Triển vọng hiện tại thực tế ngụ ý rằng lãi suất sẽ tăng",
-  "20:41 Vĩ mô 8080: Williams (Fed): Vẫn kỳ vọng đầu tư AI mạnh trong năm 2027"
+  "20:41 Vĩ mô 8080: Williams (Fed): Vẫn kỳ vọng đầu tư AI mạnh trong năm 2027",
+  "20:50 Nông sản 8081: Giá đậu tương Ukraine tăng, nhưng nhu cầu xuất khẩu có thể suy yếu trong năm 2027",
+  "20:50 Năng lượng 8082: Một tàu chở dầu bốc cháy cách bờ biển Biển Đen của Romania 6 hải lý",
+  "20:50 Vĩ mô 8083: Hassett: Fed có thể hành động quá nhanh; Trump sẽ quyết định số phận của Thống đốc Cook"
  ]
 }
