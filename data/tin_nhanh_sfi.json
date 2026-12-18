@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15216,
+  "SFI Thông tin FA": 15224,
   "SFI - Báo cáo hàng hóa": 460,
-  "SFI Thông tin Nông sản": 2069
+  "SFI Thông tin Nông sản": 2070
  },
  "hash": [
   "42fcba482763",
@@ -2852,14 +2852,14 @@
   "9fa27c24531c",
   "1864a48366c4",
   "25dd3e5ebc4a",
-  "a3e13ef47f5d"
+  "a3e13ef47f5d",
+  "5f3d88034d61",
+  "c57b2fd548f1",
+  "95a7a151451b",
+  "9d8082760401"
  ],
- "luot": "2026-12-18 19:55",
+ "luot": "2026-12-18 20:14",
  "bai": [
-  "03:08 Vĩ mô 7777: Trump: Các thành viên Fed rất mang tính chính trị",
-  "03:20 Năng lượng 7778: Lực lượng Vệ binh Cách mạng Iran cho biết tàu chở dầu thứ tư bị cáo buộc vi phạm quy định đã phát nổ tại eo biển Hormuz",
-  "03:36 Vĩ mô 7779: Chỉ số USD (DXY) giảm 0,54% trong phiên ngày 17, xuống 106.045",
-  "04:31 Vĩ mô 7781: Lượng trái phiếu Kho bạc Mỹ do ngân hàng trung ương nước ngoài nắm giữ tăng 28,767 tỷ USD trong tuần kết thúc ngày 11/12, sau khi giảm 5,647 tỷ USD trong tuần…",
   "04:39 Vĩ mô 7782: Morgan Stanley dự báo vay vốn đầu tư AI có thể đạt đỉnh vào năm 2027",
   "04:51 Năng lượng 7783: Theo Bộ trưởng Năng lượng Mỹ, nguyên tắc ALARA yêu cầu mức bức xạ phải được giữ ở mức thấp nhất có thể hợp lý",
   "06:30 Vĩ mô 7784: Lạm phát CPI tháng 11 ở Nhật Bản: CPI cốt lõi (YoY): 2,6% | dự báo 2,6% | trước 2,2%",
@@ -3055,6 +3055,10 @@
   "19:30 Vĩ mô 8063: Các thành viên mới của hội đồng BOJ có thể khiến việc tăng lãi suất năm 2027 phức tạp hơn",
   "19:36 Năng lượng 8064: Dung lượng lưu trữ năng lượng mới của Trung Quốc dự kiến vượt 180 GW vào cuối năm, đạt mục tiêu sớm một năm",
   "19:46 Vĩ mô 8065: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Thị trường lao động đang dần nới lỏng",
-  "19:50 Nông sản 8066: Sản lượng lúa mì và lúa mạch của Tây Australia dự kiến giảm trong khi sản lượng cải dầu tăng"
+  "19:50 Nông sản 8066: Sản lượng lúa mì và lúa mạch của Tây Australia dự kiến giảm trong khi sản lượng cải dầu tăng",
+  "19:56 Vĩ mô 8067: Nabiullina chưa bàn về nhiệm kỳ thứ tư",
+  "20:00 Kim loại 8068: Phần lớn các hợp đồng tương lai Trung Quốc được giao dịch sôi động nhất giảm điểm khi bắt đầu phiên đêm",
+  "20:01 Kim loại 8069: Ngân hàng Trung ương Nga nắm giữ 72,4 triệu ounce dự trữ vàng tính đến ngày 1/12",
+  "20:03 Nguyên liệu công nghiệp 8070: Nhập khẩu đường khó có khả năng làm dịu giá khi sản lượng thiếu hụt khiến thị trường vẫn căng thẳng"
  ]
 }
