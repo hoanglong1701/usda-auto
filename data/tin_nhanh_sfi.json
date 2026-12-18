@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15171,
+  "SFI Thông tin FA": 15177,
   "SFI - Báo cáo hàng hóa": 460,
   "SFI Thông tin Nông sản": 2063
  },
@@ -2805,16 +2805,16 @@
   "f1711191c40c",
   "f1f3a84ccf62",
   "5fdc7cc67244",
-  "fb2fe77588ba"
+  "fb2fe77588ba",
+  "21394691205a",
+  "302b5caf1e78",
+  "7a04d7009f11",
+  "9cda80d2be6b",
+  "8791913e3ac9",
+  "09412cf2b196"
  ],
- "luot": "2026-12-18 16:45",
+ "luot": "2026-12-18 17:04",
  "bai": [
-  "21:48 Vĩ mô 7725: Theo ECB, dự báo giả định giá dầu đạt 71,2 USD/thùng năm 2029",
-  "21:50 Vĩ mô 7726: Ngân hàng Trung ương Châu Âu giả định EUR/USD ở mức 1,15 vào năm 2026 và 1,10 vào các năm 2027, 2028 và 2029",
-  "21:50 Vĩ mô 7727: Kịch bản bất lợi của ECB dự báo lạm phát đạt 3,7% vào năm 2027",
-  "21:50 Năng lượng 7728: Dự báo của ECB giả định giá dầu năm 2027 ở mức 83 USD/thùng",
-  "21:50 Năng lượng 7729: Dự báo của ECB giả định giá dầu năm 2028 ở mức 73,8 USD/thùng",
-  "21:50 Năng lượng 7730: Dự báo của ECB giả định giá dầu năm 2029 ở mức 71,2 USD/thùng",
   "21:50 Vĩ mô 7731: Theo kịch bản nhẹ hơn của ECB, lạm phát năm 2027 được dự báo ở mức 2,5%",
   "21:51 Vĩ mô 7732: Dự báo của ECB cho thấy lạm phát có thể đạt đỉnh 3,9% trong quý I năm 2027",
   "21:52 Vĩ mô 7733: Dự báo của ECB cho thấy lạm phát sẽ quay về mức 2% trong quý II năm 2029",
@@ -3008,6 +3008,12 @@
   "16:26 Vĩ mô 7997: Kazimir (ECB): Sẽ tiếp tục có hành động về lãi suất nếu cần thiết",
   "16:29 Vĩ mô 7998: Kazimir (ECB): Sau cuộc họp hôm qua, ECB đã chuẩn bị tốt hơn, nhưng có thể chưa kết thúc",
   "16:35 Vĩ mô 7999: Một số thành viên ECB đặt câu hỏi về việc nâng mạnh dự báo lạm phát; nhất trí rằng triển vọng kinh tế bất định và rủi ro đã cân bằng hơn",
-  "16:42 Vĩ mô 8005: Takaichi (Thủ tướng Nhật Bản): Tiền lương thực tế đang tăng, nhưng CPI tháng 11 cũng tăng 2,5% và tiếp tục leo thang"
+  "16:42 Vĩ mô 8005: Takaichi (Thủ tướng Nhật Bản): Tiền lương thực tế đang tăng, nhưng CPI tháng 11 cũng tăng 2,5% và tiếp tục leo thang",
+  "16:48 Vĩ mô 8006: Các nhà hoạch định chính sách ECB bất đồng về dự báo lạm phát cao hơn",
+  "16:56 Vĩ mô 8007: Rehn (ECB): Chưa thấy dấu hiệu rõ ràng cho thấy giá năng lượng cao lan sang các loại giá khác, tiền lương",
+  "16:58 Năng lượng 8008: Sản lượng dầu thô Angola tháng 11 giảm 5,4% so với tháng trước, xuống dưới mục tiêu 1 triệu thùng/ngày",
+  "17:00 Vĩ mô 8009: Theo Bundesbank, lạm phát Đức sẽ hạ xuống 2,6% vào năm 2028 và 2,1% vào năm 2029",
+  "17:02 Vĩ mô 8010: Kazimir (ECB): Dự báo của ECB cho thấy lạm phát dai dẳng, nhưng dữ liệu thực tế chưa cho thấy giá cả và tiền lương tăng tốc trên diện rộng",
+  "17:02 Vĩ mô 8011: Bundesbank nâng dự báo lạm phát Đức, dự kiến lạm phát tăng lên 3,2% năm 2027 từ mức 2,7% năm 2026"
  ]
 }
