@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15087,
+  "SFI Thông tin FA": 15088,
   "SFI - Báo cáo hàng hóa": 459,
   "SFI Thông tin Nông sản": 2050
  },
@@ -2718,11 +2718,11 @@
   "9f48ba4b8f81",
   "262b1f90496d",
   "9873c5349b9b",
-  "a719211099a3"
+  "a719211099a3",
+  "e8242994911b"
  ],
- "luot": "2026-12-18 12:59",
+ "luot": "2026-12-18 13:00",
  "bai": [
-  "19:03 Vĩ mô 7638: Ramsden (BoE): Có thể cần ít nhất thêm một lần tăng lãi suất chính sách, có thể sớm nhất vào tháng 2",
   "19:03 Vĩ mô 7639: Mann (BoE): Nghiên cứu về uy tín của ngân hàng trung ương cho thấy rủi ro cao vượt ngưỡng neo lạm phát",
   "19:04 Vĩ mô 7640: Theo Ngân hàng Trung ương Anh, GDP quý IV có thể tăng chậm lại, phù hợp với kỳ vọng",
   "19:04 Vĩ mô 7641: Theo Ngân hàng Trung ương Anh, còn quá sớm để kết luận rằng đà giảm gần đây của giá năng lượng sẽ tiếp diễn",
@@ -2921,6 +2921,7 @@
   "11:31 Vĩ mô 7900: EFG International kỳ vọng Ngân hàng Trung ương Nhật Bản sẽ tăng lãi suất hai lần trong nửa đầu năm tới",
   "11:47 Năng lượng 7901: Siêu El Niño sắp đạt đỉnh, khối lượng giao dịch hợp đồng nhiệt độ mùa hè Australia tăng vọt 300%",
   "11:53 Vĩ mô 7902: Theo Capital Economics, BOJ có thể nâng lãi suất lên 2,5% vào quý III/2027",
-  "12:06 Năng lượng 7903: Hàng trăm tàu rỗng neo ngoài khơi Bandar Abbas do phong tỏa hải quân Mỹ"
+  "12:06 Năng lượng 7903: Hàng trăm tàu rỗng neo ngoài khơi Bandar Abbas do phong tỏa hải quân Mỹ",
+  "12:59 Vĩ mô 7904: Maruyama (SMBC Nikko): BoJ ngầm báo hiệu lãi suất trung lập trên 1,75%"
  ]
 }
