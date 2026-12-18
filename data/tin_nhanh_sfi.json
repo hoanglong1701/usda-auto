@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15026,
+  "SFI Thông tin FA": 15027,
   "SFI - Báo cáo hàng hóa": 453,
   "SFI Thông tin Nông sản": 2046
  },
@@ -2664,11 +2664,11 @@
   "632a80f8a8d5",
   "c0dc8f8410ef",
   "48503c0636f4",
-  "aef8073a43d9"
+  "aef8073a43d9",
+  "b54649d1a610"
  ],
- "luot": "2026-12-18 07:30",
+ "luot": "2026-12-18 07:48",
  "bai": [
-  "13:56 Năng lượng 7580: Hỏa hoạn tại nhà máy hóa chất ở Texas, một đơn vị sản xuất ethylene bị ngừng hoạt động",
   "14:00 Vĩ mô 7581: Theo SEB, thị trường đang kỳ vọng ECB sẽ tăng lãi suất thêm hai lần nữa, một lần vào hôm nay và một lần vào tháng 3/2027",
   "14:01 Vĩ mô 7582: Nhiều hợp đồng hàng hóa Trung Quốc tăng mạnh vào giữa phiên",
   "14:06 Vĩ mô 7583: Lạm phát lõi Nhật Bản tháng 11 dự báo tăng lên 2,6%, có thể củng cố kỳ vọng tăng lãi suất",
@@ -2867,6 +2867,7 @@
   "06:57 Vĩ mô 7786: Bộ trưởng kinh tế Nhật Bản kiuchi: hy vọng BoJ sẽ tiếp tục hợp tác và liên lạc chặt chẽ với chính phủ, hướng tới mục tiêu lạm phát 2% ổn định và bền vững",
   "07:01 Năng lượng 7787: Miliband (Ngoại trưởng Anh): Sẽ theo đuổi giải pháp ngoại giao cho xung đột Iran và khôi phục hàng hải an toàn qua eo biển Hormuz",
   "07:27 Vĩ mô 7788: Lịch sử cho thấy BoJ có thể công bố quyết định lãi suất vào khoảng 12:12 chiều giờ Tokyo",
-  "07:27 Vĩ mô 7789: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm tăng 6,0 điểm cơ bản lên 2,715%"
+  "07:27 Vĩ mô 7789: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm tăng 6,0 điểm cơ bản lên 2,715%",
+  "07:31 Vĩ mô 7790: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 30 năm tăng 7 điểm cơ bản lên 3,950%"
  ]
 }
