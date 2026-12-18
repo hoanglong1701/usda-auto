@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15166,
+  "SFI Thông tin FA": 15167,
   "SFI - Báo cáo hàng hóa": 460,
   "SFI Thông tin Nông sản": 2063
  },
@@ -2799,12 +2799,12 @@
   "c56438e7e3b1",
   "1e793cf6e6fa",
   "0cffff2f720d",
-  "4196b658a4dc"
+  "4196b658a4dc",
+  "794603cb55e4",
+  "6cb10814d493"
  ],
- "luot": "2026-12-18 16:19",
+ "luot": "2026-12-18 16:20",
  "bai": [
-  "21:24 Vĩ mô 7719: §SP§ Global: Triển vọng ECB tăng lãi suất thêm vẫn còn bất định",
-  "21:24 Vĩ mô 7720: Lagarde (ECB): Rất khó xác định mức lãi suất trung tính",
   "21:35 Năng lượng 7721: Rủi ro vận tải tăng khiến các vị thế bán dầu thô chốt lời",
   "21:42 Vĩ mô 7722: Standard Chartered kỳ vọng BoE sẽ tăng lãi suất 25 điểm cơ bản vào tháng 2 năm 2027",
   "21:42 Vĩ mô 7723: Lutnick (Bộ trưởng Thương mại Mỹ): Chip lậu hiện đang được bán với giá cao hơn ở Trung Quốc",
@@ -3002,6 +3002,8 @@
   "16:01 Kim loại 7985: Theo LME, tồn kho nhôm tăng 325 tấn, đồng tăng 4.200 tấn và thiếc tăng 45 tấn; kẽm giảm 850 tấn, chì giảm 1.025 tấn và niken giảm 2.814 tấn",
   "16:02 Vĩ mô 7986: ECB dự báo tăng trưởng tiền lương ở mức 2,7% trong quý 3/2027 và 2,5% trong quý 4/2027",
   "16:10 Nguyên liệu công nghiệp 7989: Xuất khẩu dầu cọ của Malaysia từ ngày 1–10/12 đạt tổng cộng 539.661 tấn",
-  "16:10 Vĩ mô 7990: UBS dự báo Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất 25 điểm cơ bản vào tháng 2/2027, điều chỉnh so với dự báo trước đó là giữ nguyên"
+  "16:10 Vĩ mô 7990: UBS dự báo Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất 25 điểm cơ bản vào tháng 2/2027, điều chỉnh so với dự báo trước đó là giữ nguyên",
+  "16:19 Vĩ mô 7991: Hội đồng Tài chính Công Pháp cho rằng mục tiêu thâm hụt 5% GDP năm 2027 có thể đạt được",
+  "16:19 Kim loại 7992: Giá vàng giao ngay giảm xuống dưới 3.650 USD/oz, giảm 1,21% trong phiên"
  ]
 }
