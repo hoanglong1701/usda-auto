@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15273,
+  "SFI Thông tin FA": 15275,
   "SFI - Báo cáo hàng hóa": 463,
   "SFI Thông tin Nông sản": 2081
  },
@@ -2893,12 +2893,12 @@
   "574c526fff62",
   "b02b50fecf04",
   "62964a5e474d",
-  "f54dfb082481"
+  "f54dfb082481",
+  "2dfb3ed43793",
+  "12228189c9a0"
  ],
- "luot": "2026-12-18 23:40",
+ "luot": "2026-12-18 23:45",
  "bai": [
-  "09:59 Vĩ mô 7827: Ngân hàng Trung ương Nhật Bản (BoJ) cho biết đồng yen suy yếu có thể đẩy giá cả tăng, chủ yếu thông qua việc làm tăng giá hàng hóa bền",
-  "10:00 Vĩ mô 7828: Ngân hàng Trung ương Nhật Bản (BoJ) kỳ vọng điều kiện tài chính vẫn ở mức nới lỏng ngay cả sau các đợt tăng lãi suất",
   "10:03 Vĩ mô 7829: Theo BoJ, CPI tiếp tục tăng, phần nào do giá nhập khẩu cao hơn, và gần đây quanh mức 2,5%",
   "10:09 Vĩ mô 7830: Yên giảm bớt đà tăng sau khi BoJ tăng lãi suất; thị trường chuyển sự chú ý sang họp báo của Ueda",
   "10:16 Vĩ mô 7831: Nhà phân tích cho biết tuyên bố của BOJ loại bỏ cách diễn đạt mức tăng giá 'vừa phải' ở một số nơi, bỏ qua việc cắt giảm thuế thực phẩm",
@@ -3096,6 +3096,8 @@
   "23:15 Nông sản 8104: Xuất khẩu lúa mì của Ukraine niên vụ 2026/27 đã vượt 5 triệu tấn",
   "23:17 Năng lượng 8105: Edison: QatarEnergy gia hạn tình trạng bất khả kháng đến đầu tháng 5 năm 2027",
   "23:19 Năng lượng 8106: Wadephul (Bộ trưởng Ngoại giao Đức): Iran không được đe dọa tự do hàng hải. Đức sẵn sàng hỗ trợ đảm bảo an toàn đi qua eo biển Hormuz",
-  "23:27 Nông sản 8107: Nga sẽ bù đắp tới 71% chi phí mua ngũ cốc từ các vùng lãnh thổ Ukraine bị chiếm đóng nhằm thúc đẩy nhu cầu"
+  "23:27 Nông sản 8107: Nga sẽ bù đắp tới 71% chi phí mua ngũ cốc từ các vùng lãnh thổ Ukraine bị chiếm đóng nhằm thúc đẩy nhu cầu",
+  "23:40 Năng lượng 8108: Theo các nguồn tin, nhà máy lọc dầu Tipco của Thái Lan đang tìm kiếm thỏa thuận cung ứng để nhập khẩu dầu thô Venezuela",
+  "23:40 Năng lượng 8109: Các cơ quan quản lý Bắc Dakota cho biết khoảng 2% -5% sản lượng dầu của bang, hay 20.000-50.000 thùng/ngày, vẫn bị ngừng hoạt động do ô nhiễm organochloride"
  ]
 }
