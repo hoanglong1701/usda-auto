@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15180,
+  "SFI Thông tin FA": 15181,
   "SFI - Báo cáo hàng hóa": 460,
   "SFI Thông tin Nông sản": 2064
  },
@@ -2813,11 +2813,11 @@
   "8791913e3ac9",
   "09412cf2b196",
   "6eb4661207f3",
-  "5d2e56c69add"
+  "5d2e56c69add",
+  "1b74e6251407"
  ],
- "luot": "2026-12-18 17:25",
+ "luot": "2026-12-18 17:30",
  "bai": [
-  "21:52 Vĩ mô 7733: Dự báo của ECB cho thấy lạm phát sẽ quay về mức 2% trong quý II năm 2029",
   "21:58 Nông sản 7734: Xuất khẩu khô đậu tương của Mỹ đạt mức kỷ lục 18,1 triệu tấn",
   "22:02 Vĩ mô 7735: Bailey (BoE): Tôi hiểu vì sao mọi người lo ngại về rủi ro an ninh mạng; Ngân hàng Trung ương Anh đang tăng cường phòng thủ",
   "22:08 Vĩ mô 7736: Lợi suất trái phiếu chính phủ Đức kỳ hạn 2 năm tăng 10 điểm cơ bản lên 3,01%, mức tăng mạnh nhất trong một ngày trong năm tuần qua",
@@ -3016,6 +3016,7 @@
   "17:02 Vĩ mô 8010: Kazimir (ECB): Dự báo của ECB cho thấy lạm phát dai dẳng, nhưng dữ liệu thực tế chưa cho thấy giá cả và tiền lương tăng tốc trên diện rộng",
   "17:02 Vĩ mô 8011: Bundesbank nâng dự báo lạm phát Đức, dự kiến lạm phát tăng lên 3,2% năm 2027 từ mức 2,7% năm 2026",
   "17:13 Vĩ mô 8012: Mann (BoE): Ngân hàng Trung ương nên tăng lãi suất sớm để ngăn rủi ro lạm phát",
-  "17:22 Nông sản 8017: Giá gạo Ấn Độ tăng khi lo ngại về khả năng hạn chế xuất khẩu"
+  "17:22 Nông sản 8017: Giá gạo Ấn Độ tăng khi lo ngại về khả năng hạn chế xuất khẩu",
+  "17:30 Vĩ mô 8018: Ngân hàng Trung ương Nga giữ nguyên lãi suất chính sách ở mức 14% vào ngày 18/12, phù hợp với kỳ vọng và không thay đổi so với lần trước"
  ]
 }
