@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15302,
+  "SFI Thông tin FA": 15304,
   "SFI - Báo cáo hàng hóa": 463,
   "SFI Thông tin Nông sản": 2084
  },
@@ -2912,12 +2912,12 @@
   "1afb420917a9",
   "a22cd76a1edd",
   "5de69cee1403",
-  "054531800920"
+  "054531800920",
+  "5a84c5252e99",
+  "403676520497"
  ],
- "luot": "2026-12-19 02:40",
+ "luot": "2026-12-19 02:45",
  "bai": [
-  "11:01 Nông sản 7898: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 10/12/2026",
-  "11:17 Nông sản 7899: Giá lúa mì EU giảm do kế hoạch ngừng bắn ở Biển Đen và đồng euro phục hồi",
   "11:31 Vĩ mô 7900: EFG International kỳ vọng Ngân hàng Trung ương Nhật Bản sẽ tăng lãi suất hai lần trong nửa đầu năm tới",
   "11:47 Năng lượng 7901: Siêu El Niño sắp đạt đỉnh, khối lượng giao dịch hợp đồng nhiệt độ mùa hè Australia tăng vọt 300%",
   "11:53 Vĩ mô 7902: Theo Capital Economics, BOJ có thể nâng lãi suất lên 2,5% vào quý III/2027",
@@ -3115,6 +3115,8 @@
   "01:59 Vĩ mô 8124: Thống đốc ngân hàng trung ương Colombia cho biết colombia không nhất thiết phải đi theo lộ trình lãi suất của Fed",
   "02:13 Nông sản 8125: Hàm lượng protein của lúa mì vùng Trung tâm tăng lên 10,2% trong niên vụ 2026/27",
   "02:23 Kim loại 8126: Vàng và bạc chịu áp lực tuần thứ hai liên tiếp do USD và lợi suất trái phiếu tăng",
-  "02:29 Năng lượng 8127: Lực lượng Vệ binh Cách mạng Iran cho biết một tàu chở dầu bị cáo buộc vi phạm quy định đã bốc cháy ở phía đông eo biển Hormuz"
+  "02:29 Năng lượng 8127: Lực lượng Vệ binh Cách mạng Iran cho biết một tàu chở dầu bị cáo buộc vi phạm quy định đã bốc cháy ở phía đông eo biển Hormuz",
+  "02:41 Năng lượng 8128: Goldman Sachs dự báo giá dầu Brent sẽ giảm về mức cao nhất của khoảng 70 USD/thùng, khoảng 77-79 USD/thùng, vào cuối năm 2027",
+  "02:41 Năng lượng 8129: Goldman Sachs vẫn thấy một số rủi ro tăng ròng đối với giá dầu Brent trong 1H 2027"
  ]
 }
