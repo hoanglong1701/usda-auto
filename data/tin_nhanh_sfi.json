@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15134,
+  "SFI Thông tin FA": 15140,
   "SFI - Báo cáo hàng hóa": 459,
-  "SFI Thông tin Nông sản": 2053
+  "SFI Thông tin Nông sản": 2055
  },
  "hash": [
   "42fcba482763",
@@ -2768,15 +2768,15 @@
   "469a24021d7a",
   "f4979b25edff",
   "e199bca3efa4",
-  "3effe9242032"
+  "3effe9242032",
+  "ed871fd7fd4c",
+  "f04afe2ed345",
+  "ae73d989bb3c",
+  "76232048c805",
+  "0b0eaa950db7"
  ],
- "luot": "2026-12-18 14:25",
+ "luot": "2026-12-18 14:30",
  "bai": [
-  "20:30 Vĩ mô 7688: Healey: Chính phủ Burnham trình đánh giá chi tiêu đầu tiên vào mùa thu 2027",
-  "20:30 Vĩ mô 7689: Chỉ số đơn đặt hàng mới của ngành sản xuất vùng Philadelphia (Fed) tháng 12 ở Mỹ 21,5 | Kỳ trước: -0,4",
-  "20:30 Vĩ mô 7690: Chỉ số giá đầu vào ngành sản xuất vùng Philadelphia (Fed) của Mỹ tháng 12 giảm xuống 51,3 từ 58.2",
-  "20:30 Vĩ mô 7691: Chỉ số việc làm ngành sản xuất vùng Philadelphia (Fed) của Mỹ tháng 12 giảm xuống 5,3 từ 11.6",
-  "20:30 Vĩ mô 7692: Chỉ số sản xuất vùng Philadelphia (Fed) của Mỹ tháng 12 giảm xuống 2,3 | Dự báo 12; Kỳ trước: 6,3",
   "20:31 Vĩ mô 7693: Chỉ số chỉ số giao hàng ngành sản xuất vùng Philadelphia (Fed) tháng 12 ở Mỹ 26,7 | Dự báo: -; Kỳ trước: 25,7",
   "20:31 Vĩ mô 7694: Chỉ số giá nhận được ngành sản xuất vùng Philadelphia (Fed) tháng 12 ở Mỹ giảm xuống 23,2 từ mức 47 trước đó",
   "20:34 Vĩ mô 7695: Euro nhích lên sau khi ECB tăng lãi suất 25 điểm cơ bản",
@@ -2971,6 +2971,11 @@
   "14:19 Vĩ mô 7952: Ueda (Thống đốc BOJ): Ngân hàng Trung ương không bình luận về diễn biến tỷ giá ngay sau khi điều chỉnh chính sách",
   "14:20 Vĩ mô 7953: Ueda (Thống đốc BOJ): Ngoài chính sách của nước ngoài, cần xem xét các yếu tố khác khi đánh giá đà suy yếu gần đây của đồng yen",
   "14:20 Vĩ mô 7954: Moulin (ECB): Lãi suất vẫn rất nới lỏng dù đã tăng ba lần trong năm nay",
-  "14:23 Vĩ mô 7955: Thống đốc BOJ Kazuo Ueda: Lạm phát cơ bản ở mức khoảng 2%, nhưng điều đó không có nghĩa là mục tiêu 2% đã đạt được một cách bền vững và ổn định"
+  "14:23 Vĩ mô 7955: Thống đốc BOJ Kazuo Ueda: Lạm phát cơ bản ở mức khoảng 2%, nhưng điều đó không có nghĩa là mục tiêu 2% đã đạt được một cách bền vững và ổn định",
+  "14:26 Nông sản 7956: Nga tiếp tục mua ngũ cốc cho cảng Taman sau gần năm tháng tạm ngừng",
+  "14:27 Năng lượng 7957: Trump cho biết Mỹ và Trung Quốc đang thảo luận thỏa thuận lọc dầu thô Mỹ tại Trung Quốc; Bắc Kinh cho rằng hợp tác cùng có lợi phục vụ lợi ích hai nước",
+  "14:28 Nguyên liệu công nghiệp 7958: Giá đường mía tại Ấn Độ nhích lên, ngày 18/12/2026 đường tinh luyện đạt 0,522 EUR/kg FOB",
+  "14:28 Nguyên liệu công nghiệp 7959: Giá đường đi ngang tại châu Âu, Ấn Độ thay đổi chính sách, ngày 18/12/2026 giá đường quanh mức 0,60 EUR/kg FCA giữ ổn định khi Ấn Độ mở tuyến nhập khẩu đường…",
+  "14:28 Nguyên liệu công nghiệp 7960: Theo Sở Giao dịch Kỳ hạn Thượng Hải, tồn kho đồng giảm 554 tấn, nhôm giảm 5.251 tấn, kẽm giảm 19.397 tấn, chì giảm 499 tấn, niken giảm 970 tấn và thiếc giảm…"
  ]
 }
