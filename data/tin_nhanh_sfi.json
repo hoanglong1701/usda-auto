@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15354,
+  "SFI Thông tin FA": 15355,
   "SFI - Báo cáo hàng hóa": 471,
-  "SFI Thông tin Nông sản": 2092
+  "SFI Thông tin Nông sản": 2093
  },
  "hash": [
   "42fcba482763",
@@ -2941,11 +2941,11 @@
   "828e60b63db7",
   "2339599b046a",
   "0d926573fecf",
-  "c0877cc9a7dc"
+  "c0877cc9a7dc",
+  "2c053d94e5c8"
  ],
- "luot": "2026-12-19 12:10",
+ "luot": "2026-12-19 12:15",
  "bai": [
-  "13:48 Vĩ mô 7928: Thống đốc BoJ Ueda: Khó khăn hơn từ bây giờ sẽ là kiềm chế lạm phát cơ bản ở mức 2%",
   "13:52 Vĩ mô 7929: Thống đốc Ngân hàng Trung ương Nhật Bản (BOJ) Kazuo Ueda: Khảo sát của BOJ cho thấy ngày càng nhiều doanh nghiệp vừa và nhỏ cảm nhận tác động từ chi phí vay…",
   "13:53 Vĩ mô 7930: Thống đốc BoJ Ueda: Các khảo sát của BoJ cho thấy ngày càng nhiều doanh nghiệp nhỏ và vừa đang cảm nhận tác động của chi phí vay tăng",
   "13:54 Vĩ mô 7931: Nhà phân tích cho biết Ueda vẫn né tránh câu hỏi về lãi suất trung lập của Nhật Bản",
@@ -3144,6 +3144,7 @@
   "10:20 Nông sản 8164: Giá lúa mì Ukraine và Pháp giảm, ngày 19/12/2026 0,105 EUR/kg FOB Ukraine, 0,23 EUR/kg FOB Pháp",
   "10:45 Nguyên liệu công nghiệp 8165: Giá dầu cọ Đông Nam Á tăng ngày 19/12/2026 khi Indonesia cắt giảm xuất khẩu và lô hàng xuất khẩu của Malaysia đầu tháng 12 cải thiện",
   "11:23 Năng lượng 8166: Tổ máy số 3 của Nhà máy điện hạt nhân Sanmen bắt đầu nạp nhiên liệu ban đầu",
-  "11:59 Kim loại 8167: Nhu cầu thép của Trung Quốc nhiều khả năng giảm xuống dưới 800 triệu tấn vào năm 2035, theo quan chức CISA"
+  "11:59 Kim loại 8167: Nhu cầu thép của Trung Quốc nhiều khả năng giảm xuống dưới 800 triệu tấn vào năm 2035, theo quan chức CISA",
+  "12:14 Nguyên liệu công nghiệp 8168: Các hàng hóa nông sản được dự báo sẽ vượt trội so với thị trường rộng lớn hơn trong năm 2027, dẫn đầu là đường, gạo và ca cao"
  ]
 }
