@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15390,
+  "SFI Thông tin FA": 15391,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2099
  },
@@ -2967,11 +2967,11 @@
   "50902ecbd5cb",
   "6f91fd5ac0a5",
   "edaf6fc623b4",
-  "69edefa2851e"
+  "69edefa2851e",
+  "f6fda9423247"
  ],
- "luot": "2026-12-19 23:05",
+ "luot": "2026-12-19 23:10",
  "bai": [
-  "14:23 Vĩ mô 7955: Thống đốc BOJ Kazuo Ueda: Lạm phát cơ bản ở mức khoảng 2%, nhưng điều đó không có nghĩa là mục tiêu 2% đã đạt được một cách bền vững và ổn định",
   "14:26 Nông sản 7956: Nga tiếp tục mua ngũ cốc cho cảng Taman sau gần năm tháng tạm ngừng",
   "14:27 Năng lượng 7957: Trump cho biết Mỹ và Trung Quốc đang thảo luận thỏa thuận lọc dầu thô Mỹ tại Trung Quốc; Bắc Kinh cho rằng hợp tác cùng có lợi phục vụ lợi ích hai nước",
   "14:28 Nguyên liệu công nghiệp 7958: Giá đường mía tại Ấn Độ nhích lên, ngày 18/12/2026 đường tinh luyện đạt 0,522 EUR/kg FOB",
@@ -3170,6 +3170,7 @@
   "21:55 Năng lượng 8196: Ukraine cho biết đã tấn công nhà máy lọc dầu ở miền Nam Nga, ba người bị thương trong các cuộc tấn công bằng UAV",
   "21:57 Nông sản 8197: Kallas (Ủy viên Chính sách đối ngoại EU): Các cuộc tấn công gần đây của Nga nhằm vào tàu thương mại trong vùng biển Romania cho thấy Nga không có ý định chấm…",
   "21:58 Nông sản 8198: Kallas (Ủy viên Chính sách đối ngoại EU)",
-  "22:53 Năng lượng 8201: Hải quân IRGC: bốn tàu chở dầu bốc cháy sau các vụ nổ ở eo biển Hormuz từ sáng thứ Bảy"
+  "22:53 Năng lượng 8201: Hải quân IRGC: bốn tàu chở dầu bốc cháy sau các vụ nổ ở eo biển Hormuz từ sáng thứ Bảy",
+  "23:08 Kim loại 8202: Một trong những mỏ đồng lớn nhất Chile tạm ngừng hoạt động sau sự cố rò rỉ ô nhiễm"
  ]
 }
