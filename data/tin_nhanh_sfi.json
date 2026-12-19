@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15371,
+  "SFI Thông tin FA": 15372,
   "SFI - Báo cáo hàng hóa": 471,
-  "SFI Thông tin Nông sản": 2095
+  "SFI Thông tin Nông sản": 2096
  },
  "hash": [
   "42fcba482763",
@@ -2953,11 +2953,11 @@
   "d787ac59e281",
   "9443c6a413cd",
   "c4066f37dd29",
-  "f488958be49d"
+  "f488958be49d",
+  "d37e1261006c"
  ],
- "luot": "2026-12-19 17:15",
+ "luot": "2026-12-19 17:20",
  "bai": [
-  "14:02 Vĩ mô 7940: Ngân hàng Trung ương Pháp hạ dự báo tăng trưởng GDP năm 2026 xuống 0,2% từ mức 0,4%, và hạ dự báo năm 2027 xuống 0,5% từ mức 0,9%",
   "14:03 Vĩ mô 7941: Moulin (ECB): Lãi suất chính sách hiện vẫn ở mức \"rất vừa phải\"",
   "14:04 Vĩ mô 7942: Chỉ số SCFI tăng 97,28 điểm lên 3.812,91; chỉ số CCFI giảm 1,5% xuống 1.889,1",
   "14:04 Nông sản 7943: Giá lúa mì giảm do cạnh tranh xuất khẩu toàn cầu, 18/12/2026",
@@ -3156,6 +3156,7 @@
   "15:00 Nông sản 8179: Ấn Độ sẽ không cho phép nhập khẩu các loại cây trồng biến đổi gen (GM) từ Mỹ theo thỏa thuận thương mại",
   "15:00 Năng lượng 8180: Canada cắt giảm xuất khẩu hạt cải dầu và tăng lượng xuất khẩu dầu cải dầu",
   "15:00 Nông sản 8181: Nga đang cân nhắc kéo dài việc miễn thuế xuất khẩu ngũ cốc bằng 0 đến hết tháng 3/2027",
-  "16:36 Năng lượng 8185: Bộ Tài chính Mỹ dỡ bỏ trừng phạt đối với sáu công ty và chín tàu chở dầu"
+  "16:36 Năng lượng 8185: Bộ Tài chính Mỹ dỡ bỏ trừng phạt đối với sáu công ty và chín tàu chở dầu",
+  "17:19 Nguyên liệu công nghiệp 8186: Indonesia đặt mục tiêu pha trộn 70% nhiên liệu sinh học diesel vào năm 2028, làm tăng triển vọng nhu cầu dầu cọ"
  ]
 }
