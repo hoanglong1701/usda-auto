@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15359,
+  "SFI Thông tin FA": 15361,
   "SFI - Báo cáo hàng hóa": 471,
-  "SFI Thông tin Nông sản": 2093
+  "SFI Thông tin Nông sản": 2094
  },
  "hash": [
   "42fcba482763",
@@ -2944,12 +2944,12 @@
   "c0877cc9a7dc",
   "2c053d94e5c8",
   "2b61839998f4",
-  "0d2d53ce85fe"
+  "0d2d53ce85fe",
+  "de800d4558b8",
+  "13064a30ae23"
  ],
- "luot": "2026-12-19 14:00",
+ "luot": "2026-12-19 14:05",
  "bai": [
-  "13:54 Vĩ mô 7931: Nhà phân tích cho biết Ueda vẫn né tránh câu hỏi về lãi suất trung lập của Nhật Bản",
-  "13:56 Vĩ mô 7932: Ueda (Thống đốc BOJ): BoJ sẽ điều chỉnh phạm vi ước tính của lãi suất trung lập khi có thêm một chút dữ liệu",
   "13:57 Vĩ mô 7933: Ueda (Thống đốc BOJ): Báo cáo Triển vọng tháng 1 sẽ đánh giá tác động tổng thể của kế hoạch giảm thuế bán hàng đối với thực phẩm",
   "14:00 Vĩ mô 7934: Ueda (Thống đốc BOJ): Các cuộc đàm phán tiền lương năm tài chính tới được kỳ vọng sẽ mang lại mức tăng lương xấp xỉ năm tài chính này",
   "14:01 Vĩ mô 7935: Ngân hàng Trung ương Pháp hạ dự báo tăng trưởng năm 2028 xuống 1,0% từ mức 1,2%, và kỳ vọng tăng trưởng đạt 1,2% vào năm 2029",
@@ -3147,6 +3147,8 @@
   "11:59 Kim loại 8167: Nhu cầu thép của Trung Quốc nhiều khả năng giảm xuống dưới 800 triệu tấn vào năm 2035, theo quan chức CISA",
   "12:14 Nguyên liệu công nghiệp 8168: Các hàng hóa nông sản được dự báo sẽ vượt trội so với thị trường rộng lớn hơn trong năm 2027, dẫn đầu là đường, gạo và ca cao",
   "12:46 Vĩ mô 8170: Trump: Quan hệ Mỹ-Trung có thể đang ở mức tốt nhất từ trước đến nay",
-  "13:29 Năng lượng 8173: Iran khám phá đầu tư dầu thô bằng nội tệ nhằm giảm áp lực nhu cầu ngoại tệ"
+  "13:29 Năng lượng 8173: Iran khám phá đầu tư dầu thô bằng nội tệ nhằm giảm áp lực nhu cầu ngoại tệ",
+  "14:02 Nguyên liệu công nghiệp 8174: Giá đường toàn cầu giảm khi đồng USD mạnh lên và sản lượng Brazil bù đắp các lo ngại về nhu cầu nhập khẩu của Ấn Độ",
+  "14:05 Vĩ mô 8175: Tổng lượng điện tiêu thụ của Trung Quốc tháng 11/2026 tăng 4,3% so với cùng kỳ"
  ]
 }
