@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15383,
+  "SFI Thông tin FA": 15384,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2098
  },
@@ -2962,11 +2962,11 @@
   "7f17a037f74c",
   "a678d72e81cf",
   "9639e651fb4b",
-  "cd001a3a4a13"
+  "cd001a3a4a13",
+  "f24d1f64658c"
  ],
- "luot": "2026-12-19 21:40",
+ "luot": "2026-12-19 21:45",
  "bai": [
-  "14:15 Vĩ mô 7950: Moulin (ECB): Việc tăng lãi suất khó có khả năng kìm hãm tăng trưởng kinh tế Pháp",
   "14:16 Vĩ mô 7951: Biến động ngầm định của đồng yen tiến gần mức thấp hơn trung bình G10 khi kỳ vọng về bất ngờ chính sách giảm bớt",
   "14:19 Vĩ mô 7952: Ueda (Thống đốc BOJ): Ngân hàng Trung ương không bình luận về diễn biến tỷ giá ngay sau khi điều chỉnh chính sách",
   "14:20 Vĩ mô 7953: Ueda (Thống đốc BOJ): Ngoài chính sách của nước ngoài, cần xem xét các yếu tố khác khi đánh giá đà suy yếu gần đây của đồng yen",
@@ -3165,6 +3165,7 @@
   "19:03 Năng lượng 8191: Nghi cháy nhà máy lọc dầu Ilsky ở miền Nam Nga sau tấn công bằng UAV",
   "19:07 Nguyên liệu công nghiệp 8192: Từ thực phẩm sang nhiên liệu: Chiến lược chuyển hướng dầu cọ của Indonesia và an ninh dầu ăn của Ấn Độ",
   "20:08 Nông sản 8193: Tổng thống Romania cho biết Nga đã thực hiện các cuộc tấn công bằng UAV nhằm vào các tàu thuyền ở Biển Đen",
-  "21:02 Năng lượng 8194: Houthi tuyên bố tấn công nhiều cơ sở dầu khí và điện tại Saudi Arabia"
+  "21:02 Năng lượng 8194: Houthi tuyên bố tấn công nhiều cơ sở dầu khí và điện tại Saudi Arabia",
+  "21:41 Năng lượng 8195: Truyền thông nhà nước Iran cho biết Iran chặn giao thông tàu thuyền qua eo biển Hormuz đến sáng Chủ nhật do gió lớn và biển động"
  ]
 }
