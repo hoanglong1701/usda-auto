@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15343,
+  "SFI Thông tin FA": 15344,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2089
  },
@@ -2933,11 +2933,11 @@
   "149e959b8d53",
   "12afee90593d",
   "21098314fca8",
-  "0fb10e738ff5"
+  "0fb10e738ff5",
+  "934310c3d17d"
  ],
- "luot": "2026-12-19 07:29",
+ "luot": "2026-12-19 07:38",
  "bai": [
-  "13:43 Vĩ mô 7920: Theo Citigroup, trái phiếu Kho bạc Mỹ kỳ hạn 5–10 năm có thể có điểm vào hấp dẫn sau quý I năm sau",
   "13:43 Vĩ mô 7921: Ueda (Thống đốc BOJ): Lạm phát vẫn còn nguy cơ vượt mục tiêu",
   "13:44 Vĩ mô 7922: Ueda (Thống đốc BOJ): Ngân hàng Trung ương sẽ tiếp tục theo dõi diễn biến giá cả khi chuẩn bị Báo cáo Triển vọng tháng 1",
   "13:45 Vĩ mô 7923: Thống đốc BoJ Ueda: Sẽ xem xét rủi ro tăng giá trong cuộc họp tháng 1",
@@ -3136,6 +3136,7 @@
   "05:16 Nông sản 8146: Vụ thu hoạch 2025/26: sản lượng tăng 30,7 triệu tấn và xuất khẩu ngũ cốc tăng 36,2%",
   "06:24 Nông sản 8147: Giá gia súc tăng trước báo cáo Cattle on Feed đầy triển vọng, bò giống tăng nhẹ",
   "06:55 Vĩ mô 8148: Trump: Muốn sa thải Thống đốc Fed Cook, Nhà Trắng sắp có quyết định",
-  "07:01 Kim loại 8149: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 18/12/2026"
+  "07:01 Kim loại 8149: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 18/12/2026",
+  "07:34 Kim loại 8151: Giá lithium carbonate pin cấp độ pin Trung Quốc phục hồi ngắn hạn"
  ]
 }
