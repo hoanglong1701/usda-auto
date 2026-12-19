@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15357,
+  "SFI Thông tin FA": 15358,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2093
  },
@@ -2943,11 +2943,11 @@
   "0d926573fecf",
   "c0877cc9a7dc",
   "2c053d94e5c8",
-  "2b61839998f4"
+  "2b61839998f4",
+  "0d2d53ce85fe"
  ],
- "luot": "2026-12-19 13:25",
+ "luot": "2026-12-19 13:30",
  "bai": [
-  "13:53 Vĩ mô 7930: Thống đốc BoJ Ueda: Các khảo sát của BoJ cho thấy ngày càng nhiều doanh nghiệp nhỏ và vừa đang cảm nhận tác động của chi phí vay tăng",
   "13:54 Vĩ mô 7931: Nhà phân tích cho biết Ueda vẫn né tránh câu hỏi về lãi suất trung lập của Nhật Bản",
   "13:56 Vĩ mô 7932: Ueda (Thống đốc BOJ): BoJ sẽ điều chỉnh phạm vi ước tính của lãi suất trung lập khi có thêm một chút dữ liệu",
   "13:57 Vĩ mô 7933: Ueda (Thống đốc BOJ): Báo cáo Triển vọng tháng 1 sẽ đánh giá tác động tổng thể của kế hoạch giảm thuế bán hàng đối với thực phẩm",
@@ -3146,6 +3146,7 @@
   "11:23 Năng lượng 8166: Tổ máy số 3 của Nhà máy điện hạt nhân Sanmen bắt đầu nạp nhiên liệu ban đầu",
   "11:59 Kim loại 8167: Nhu cầu thép của Trung Quốc nhiều khả năng giảm xuống dưới 800 triệu tấn vào năm 2035, theo quan chức CISA",
   "12:14 Nguyên liệu công nghiệp 8168: Các hàng hóa nông sản được dự báo sẽ vượt trội so với thị trường rộng lớn hơn trong năm 2027, dẫn đầu là đường, gạo và ca cao",
-  "12:46 Vĩ mô 8170: Trump: Quan hệ Mỹ-Trung có thể đang ở mức tốt nhất từ trước đến nay"
+  "12:46 Vĩ mô 8170: Trump: Quan hệ Mỹ-Trung có thể đang ở mức tốt nhất từ trước đến nay",
+  "13:29 Năng lượng 8173: Iran khám phá đầu tư dầu thô bằng nội tệ nhằm giảm áp lực nhu cầu ngoại tệ"
  ]
 }
