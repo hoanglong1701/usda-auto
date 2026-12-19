@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15363,
+  "SFI Thông tin FA": 15364,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2094
  },
@@ -2948,11 +2948,11 @@
   "de800d4558b8",
   "13064a30ae23",
   "0bfbf15dc57e",
-  "e6553aeab08c"
+  "e6553aeab08c",
+  "eb7105491592"
  ],
- "luot": "2026-12-19 14:25",
+ "luot": "2026-12-19 14:30",
  "bai": [
-  "14:01 Vĩ mô 7935: Ngân hàng Trung ương Pháp hạ dự báo tăng trưởng năm 2028 xuống 1,0% từ mức 1,2%, và kỳ vọng tăng trưởng đạt 1,2% vào năm 2029",
   "14:01 Vĩ mô 7936: Ngân hàng Trung ương Pháp nâng dự báo lạm phát năm 2027 lên 2,9% từ mức 1,9%",
   "14:01 Năng lượng 7937: Vào giữa phiên, các hợp đồng hàng hóa Trung Quốc được giao dịch nhiều nhất đa phần tăng",
   "14:02 Vĩ mô 7938: Ngân hàng Trung ương Pháp nâng dự báo lạm phát năm 2027 lên 2,9% từ mức 1,9% trước đó; dự báo lạm phát năm 2026 ở mức 2,5%",
@@ -3151,6 +3151,7 @@
   "14:02 Nguyên liệu công nghiệp 8174: Giá đường toàn cầu giảm khi đồng USD mạnh lên và sản lượng Brazil bù đắp các lo ngại về nhu cầu nhập khẩu của Ấn Độ",
   "14:05 Vĩ mô 8175: Tổng lượng điện tiêu thụ của Trung Quốc tháng 11/2026 tăng 4,3% so với cùng kỳ",
   "14:10 Vĩ mô 8176: Theo số liệu công bố, tổng lượng điện tiêu thụ của Trung Quốc trong tháng 11 đạt 872 tỷ kWh, so với 870,9 tỷ kWh của kỳ trước",
-  "14:13 Năng lượng 8177: Phát ngôn viên Bộ Nội vụ Iran cho biết việc tạm ngừng hoạt động của các cơ quan chính phủ và lớp học đại học có thể tiết kiệm 30 triệu mét khối khí tự nhiên"
+  "14:13 Năng lượng 8177: Phát ngôn viên Bộ Nội vụ Iran cho biết việc tạm ngừng hoạt động của các cơ quan chính phủ và lớp học đại học có thể tiết kiệm 30 triệu mét khối khí tự nhiên",
+  "14:28 Năng lượng 8178: Lực lượng Vệ binh Cách mạng Iran cho biết hai tàu chở dầu vi phạm hạn chế hàng hải tại eo biển Hormuz đã trúng thủy lôi"
  ]
 }
