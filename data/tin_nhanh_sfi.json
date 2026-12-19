@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15381,
+  "SFI Thông tin FA": 15382,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2098
  },
@@ -2961,11 +2961,11 @@
   "e9470ad553f0",
   "7f17a037f74c",
   "a678d72e81cf",
-  "9639e651fb4b"
+  "9639e651fb4b",
+  "cd001a3a4a13"
  ],
- "luot": "2026-12-19 21:00",
+ "luot": "2026-12-19 21:05",
  "bai": [
-  "14:14 Nông sản 7948: Các tuyên bố mâu thuẫn từ Điện Kremlin làm gia tăng bất định về khả năng ngừng bắn ở Biển Đen",
   "14:15 Vĩ mô 7950: Moulin (ECB): Việc tăng lãi suất khó có khả năng kìm hãm tăng trưởng kinh tế Pháp",
   "14:16 Vĩ mô 7951: Biến động ngầm định của đồng yen tiến gần mức thấp hơn trung bình G10 khi kỳ vọng về bất ngờ chính sách giảm bớt",
   "14:19 Vĩ mô 7952: Ueda (Thống đốc BOJ): Ngân hàng Trung ương không bình luận về diễn biến tỷ giá ngay sau khi điều chỉnh chính sách",
@@ -3164,6 +3164,7 @@
   "19:01 Kim loại 8190: Tờ The Wall Street Journal đưa tin một đối tác kinh doanh người UAE của gia đình Trump bị cáo buộc được ưu ái trong cuộc đua giành các mỏ vàng của Venezuela",
   "19:03 Năng lượng 8191: Nghi cháy nhà máy lọc dầu Ilsky ở miền Nam Nga sau tấn công bằng UAV",
   "19:07 Nguyên liệu công nghiệp 8192: Từ thực phẩm sang nhiên liệu: Chiến lược chuyển hướng dầu cọ của Indonesia và an ninh dầu ăn của Ấn Độ",
-  "20:08 Nông sản 8193: Tổng thống Romania cho biết Nga đã thực hiện các cuộc tấn công bằng UAV nhằm vào các tàu thuyền ở Biển Đen"
+  "20:08 Nông sản 8193: Tổng thống Romania cho biết Nga đã thực hiện các cuộc tấn công bằng UAV nhằm vào các tàu thuyền ở Biển Đen",
+  "21:02 Năng lượng 8194: Houthi tuyên bố tấn công nhiều cơ sở dầu khí và điện tại Saudi Arabia"
  ]
 }
