@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15350,
+  "SFI Thông tin FA": 15351,
   "SFI - Báo cáo hàng hóa": 471,
-  "SFI Thông tin Nông sản": 2090
+  "SFI Thông tin Nông sản": 2091
  },
  "hash": [
   "42fcba482763",
@@ -2937,11 +2937,11 @@
   "934310c3d17d",
   "a9ef8354ee47",
   "0fbf2ecbdaff",
-  "3dd728e27db4"
+  "3dd728e27db4",
+  "828e60b63db7"
  ],
- "luot": "2026-12-19 10:20",
+ "luot": "2026-12-19 10:25",
  "bai": [
-  "13:46 Nông sản 7924: Giá đậu tương tại Ấn Độ tăng, ngày 18/12/2026 0,82 EUR/kg FOB",
   "13:46 Nông sản 7925: Giá lúa mì ổn định tại Biển Đen, ngày 18/12/2026 0,16 EUR/kg CPT",
   "13:46 Nông sản 7926: Giá lúa mì ổn định tại Biển Đen và EU, ngày 18/12/2026",
   "13:48 Vĩ mô 7927: Ueda (Thống đốc BOJ): Ngân hàng Trung ương Nhật Bản đã tăng lãi suất với tốc độ phù hợp",
@@ -3140,6 +3140,7 @@
   "07:34 Kim loại 8151: Giá lithium carbonate pin cấp độ pin Trung Quốc phục hồi ngắn hạn",
   "09:02 Vĩ mô 8158: Khối lượng vận tải hàng hóa đường sắt Trung Quốc đạt kỷ lục trong tháng 11",
   "09:17 Năng lượng 8159: Trung Quốc xây dựng hệ thống dự trữ dầu lớn nhất thế giới",
-  "09:32 Nông sản 8162: Giá gạo bán buôn tại Ấn Độ về cơ bản đi ngang; đề xuất đánh thuế xuất khẩu 30% làm gia tăng bất định cho thị trường"
+  "09:32 Nông sản 8162: Giá gạo bán buôn tại Ấn Độ về cơ bản đi ngang; đề xuất đánh thuế xuất khẩu 30% làm gia tăng bất định cho thị trường",
+  "10:20 Nông sản 8164: Giá lúa mì Ukraine và Pháp giảm, ngày 19/12/2026 0,105 EUR/kg FOB Ukraine, 0,23 EUR/kg FOB Pháp"
  ]
 }
