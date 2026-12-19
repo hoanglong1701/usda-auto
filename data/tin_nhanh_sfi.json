@@ -5,8 +5,8 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15342,
-  "SFI - Báo cáo hàng hóa": 470,
+  "SFI Thông tin FA": 15343,
+  "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2089
  },
  "hash": [
@@ -2932,11 +2932,11 @@
   "cc4b9b1f6cdb",
   "149e959b8d53",
   "12afee90593d",
-  "21098314fca8"
+  "21098314fca8",
+  "0fb10e738ff5"
  ],
- "luot": "2026-12-19 07:00",
+ "luot": "2026-12-19 07:05",
  "bai": [
-  "13:41 Vĩ mô 7919: Ueda (Thống đốc BOJ): Không có ý định cụ thể về tốc độ tăng lãi suất",
   "13:43 Vĩ mô 7920: Theo Citigroup, trái phiếu Kho bạc Mỹ kỳ hạn 5–10 năm có thể có điểm vào hấp dẫn sau quý I năm sau",
   "13:43 Vĩ mô 7921: Ueda (Thống đốc BOJ): Lạm phát vẫn còn nguy cơ vượt mục tiêu",
   "13:44 Vĩ mô 7922: Ueda (Thống đốc BOJ): Ngân hàng Trung ương sẽ tiếp tục theo dõi diễn biến giá cả khi chuẩn bị Báo cáo Triển vọng tháng 1",
@@ -3135,6 +3135,7 @@
   "04:39 Vĩ mô 8145: Trump: Thống đốc Fed Cook không đủ năng lực để tiếp tục giữ vị trí hiện tại",
   "05:16 Nông sản 8146: Vụ thu hoạch 2025/26: sản lượng tăng 30,7 triệu tấn và xuất khẩu ngũ cốc tăng 36,2%",
   "06:24 Nông sản 8147: Giá gia súc tăng trước báo cáo Cattle on Feed đầy triển vọng, bò giống tăng nhẹ",
-  "06:55 Vĩ mô 8148: Trump: Muốn sa thải Thống đốc Fed Cook, Nhà Trắng sắp có quyết định"
+  "06:55 Vĩ mô 8148: Trump: Muốn sa thải Thống đốc Fed Cook, Nhà Trắng sắp có quyết định",
+  "07:01 Kim loại 8149: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 18/12/2026"
  ]
 }
