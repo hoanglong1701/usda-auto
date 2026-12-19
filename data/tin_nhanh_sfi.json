@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15344,
+  "SFI Thông tin FA": 15345,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2089
  },
@@ -2934,11 +2934,11 @@
   "12afee90593d",
   "21098314fca8",
   "0fb10e738ff5",
-  "934310c3d17d"
+  "934310c3d17d",
+  "a9ef8354ee47"
  ],
- "luot": "2026-12-19 08:54",
+ "luot": "2026-12-19 09:17",
  "bai": [
-  "13:43 Vĩ mô 7921: Ueda (Thống đốc BOJ): Lạm phát vẫn còn nguy cơ vượt mục tiêu",
   "13:44 Vĩ mô 7922: Ueda (Thống đốc BOJ): Ngân hàng Trung ương sẽ tiếp tục theo dõi diễn biến giá cả khi chuẩn bị Báo cáo Triển vọng tháng 1",
   "13:45 Vĩ mô 7923: Thống đốc BoJ Ueda: Sẽ xem xét rủi ro tăng giá trong cuộc họp tháng 1",
   "13:46 Nông sản 7924: Giá đậu tương tại Ấn Độ tăng, ngày 18/12/2026 0,82 EUR/kg FOB",
@@ -3137,6 +3137,7 @@
   "06:24 Nông sản 8147: Giá gia súc tăng trước báo cáo Cattle on Feed đầy triển vọng, bò giống tăng nhẹ",
   "06:55 Vĩ mô 8148: Trump: Muốn sa thải Thống đốc Fed Cook, Nhà Trắng sắp có quyết định",
   "07:01 Kim loại 8149: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 18/12/2026",
-  "07:34 Kim loại 8151: Giá lithium carbonate pin cấp độ pin Trung Quốc phục hồi ngắn hạn"
+  "07:34 Kim loại 8151: Giá lithium carbonate pin cấp độ pin Trung Quốc phục hồi ngắn hạn",
+  "09:02 Vĩ mô 8158: Khối lượng vận tải hàng hóa đường sắt Trung Quốc đạt kỷ lục trong tháng 11"
  ]
 }
