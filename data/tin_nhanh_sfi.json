@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15352,
+  "SFI Thông tin FA": 15353,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2092
  },
@@ -2939,11 +2939,11 @@
   "0fbf2ecbdaff",
   "3dd728e27db4",
   "828e60b63db7",
-  "2339599b046a"
+  "2339599b046a",
+  "0d926573fecf"
  ],
- "luot": "2026-12-19 11:20",
+ "luot": "2026-12-19 11:25",
  "bai": [
-  "13:46 Nông sản 7926: Giá lúa mì ổn định tại Biển Đen và EU, ngày 18/12/2026",
   "13:48 Vĩ mô 7927: Ueda (Thống đốc BOJ): Ngân hàng Trung ương Nhật Bản đã tăng lãi suất với tốc độ phù hợp",
   "13:48 Vĩ mô 7928: Thống đốc BoJ Ueda: Khó khăn hơn từ bây giờ sẽ là kiềm chế lạm phát cơ bản ở mức 2%",
   "13:52 Vĩ mô 7929: Thống đốc Ngân hàng Trung ương Nhật Bản (BOJ) Kazuo Ueda: Khảo sát của BOJ cho thấy ngày càng nhiều doanh nghiệp vừa và nhỏ cảm nhận tác động từ chi phí vay…",
@@ -3142,6 +3142,7 @@
   "09:17 Năng lượng 8159: Trung Quốc xây dựng hệ thống dự trữ dầu lớn nhất thế giới",
   "09:32 Nông sản 8162: Giá gạo bán buôn tại Ấn Độ về cơ bản đi ngang; đề xuất đánh thuế xuất khẩu 30% làm gia tăng bất định cho thị trường",
   "10:20 Nông sản 8164: Giá lúa mì Ukraine và Pháp giảm, ngày 19/12/2026 0,105 EUR/kg FOB Ukraine, 0,23 EUR/kg FOB Pháp",
-  "10:45 Nguyên liệu công nghiệp 8165: Giá dầu cọ Đông Nam Á tăng ngày 19/12/2026 khi Indonesia cắt giảm xuất khẩu và lô hàng xuất khẩu của Malaysia đầu tháng 12 cải thiện"
+  "10:45 Nguyên liệu công nghiệp 8165: Giá dầu cọ Đông Nam Á tăng ngày 19/12/2026 khi Indonesia cắt giảm xuất khẩu và lô hàng xuất khẩu của Malaysia đầu tháng 12 cải thiện",
+  "11:23 Năng lượng 8166: Tổ máy số 3 của Nhà máy điện hạt nhân Sanmen bắt đầu nạp nhiên liệu ban đầu"
  ]
 }
