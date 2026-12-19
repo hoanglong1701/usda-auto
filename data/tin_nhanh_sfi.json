@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15376,
+  "SFI Thông tin FA": 15378,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2097
  },
@@ -2957,12 +2957,12 @@
   "d37e1261006c",
   "0f7bc6fd527e",
   "53fd47cbbaae",
-  "d6dfee95ff3f"
+  "d6dfee95ff3f",
+  "e9470ad553f0",
+  "7f17a037f74c"
  ],
- "luot": "2026-12-19 18:55",
+ "luot": "2026-12-19 19:04",
  "bai": [
-  "14:04 Nông sản 7944: Giá ngô tăng với người mua thức ăn chăn nuôi EU, 18/12/2026",
-  "14:06 Vĩ mô 7945: Ueda (Thống đốc BOJ): Chi tiêu tiêu dùng tư nhân bị ảnh hưởng bởi thời tiết và các yếu tố nhất thời nhưng vẫn tương đối bền vững",
   "14:08 Vĩ mô 7946: Ueda (Thống đốc BOJ): Một số chỉ báo dẫn trước cho thấy tác động của các đợt tăng lãi suất trước đó đang bắt đầu xuất hiện",
   "14:13 Vĩ mô 7947: Ueda (Thống đốc BOJ): Các tổ chức tài chính sẽ được yêu cầu có tầm nhìn dài hạn hơn trong quản trị rủi ro khi lãi suất tăng",
   "14:14 Nông sản 7948: Các tuyên bố mâu thuẫn từ Điện Kremlin làm gia tăng bất định về khả năng ngừng bắn ở Biển Đen",
@@ -3160,6 +3160,8 @@
   "17:19 Nguyên liệu công nghiệp 8186: Indonesia đặt mục tiêu pha trộn 70% nhiên liệu sinh học diesel vào năm 2028, làm tăng triển vọng nhu cầu dầu cọ",
   "18:06 Nông sản 8187: Nông dân trồng đậu tương MP lo ngại trước hệ quả từ thỏa thuận thương mại Ấn Độ - Mỹ",
   "18:21 Năng lượng 8188: Coons: Sẽ rà soát kỹ việc Trump kéo Mỹ vào chiến tranh với Iran",
-  "18:29 Kim loại 8189: Chợ vàng Thủy Bối (Thâm Quyến) chứng kiến nhu cầu mua cuối năm tăng vọt; một chiếc lắc tay rẻ hơn gần 10.000 nhân dân tệ so với đỉnh đầu năm"
+  "18:29 Kim loại 8189: Chợ vàng Thủy Bối (Thâm Quyến) chứng kiến nhu cầu mua cuối năm tăng vọt; một chiếc lắc tay rẻ hơn gần 10.000 nhân dân tệ so với đỉnh đầu năm",
+  "19:01 Kim loại 8190: Tờ The Wall Street Journal đưa tin một đối tác kinh doanh người UAE của gia đình Trump bị cáo buộc được ưu ái trong cuộc đua giành các mỏ vàng của Venezuela",
+  "19:03 Năng lượng 8191: Nghi cháy nhà máy lọc dầu Ilsky ở miền Nam Nga sau tấn công bằng UAV"
  ]
 }
