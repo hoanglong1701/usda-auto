@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15374,
+  "SFI Thông tin FA": 15375,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2097
  },
@@ -2955,11 +2955,11 @@
   "c4066f37dd29",
   "f488958be49d",
   "d37e1261006c",
-  "0f7bc6fd527e"
+  "0f7bc6fd527e",
+  "53fd47cbbaae"
  ],
- "luot": "2026-12-19 18:15",
+ "luot": "2026-12-19 18:24",
  "bai": [
-  "14:04 Vĩ mô 7942: Chỉ số SCFI tăng 97,28 điểm lên 3.812,91; chỉ số CCFI giảm 1,5% xuống 1.889,1",
   "14:04 Nông sản 7943: Giá lúa mì giảm do cạnh tranh xuất khẩu toàn cầu, 18/12/2026",
   "14:04 Nông sản 7944: Giá ngô tăng với người mua thức ăn chăn nuôi EU, 18/12/2026",
   "14:06 Vĩ mô 7945: Ueda (Thống đốc BOJ): Chi tiêu tiêu dùng tư nhân bị ảnh hưởng bởi thời tiết và các yếu tố nhất thời nhưng vẫn tương đối bền vững",
@@ -3158,6 +3158,7 @@
   "15:00 Nông sản 8181: Nga đang cân nhắc kéo dài việc miễn thuế xuất khẩu ngũ cốc bằng 0 đến hết tháng 3/2027",
   "16:36 Năng lượng 8185: Bộ Tài chính Mỹ dỡ bỏ trừng phạt đối với sáu công ty và chín tàu chở dầu",
   "17:19 Nguyên liệu công nghiệp 8186: Indonesia đặt mục tiêu pha trộn 70% nhiên liệu sinh học diesel vào năm 2028, làm tăng triển vọng nhu cầu dầu cọ",
-  "18:06 Nông sản 8187: Nông dân trồng đậu tương MP lo ngại trước hệ quả từ thỏa thuận thương mại Ấn Độ - Mỹ"
+  "18:06 Nông sản 8187: Nông dân trồng đậu tương MP lo ngại trước hệ quả từ thỏa thuận thương mại Ấn Độ - Mỹ",
+  "18:21 Năng lượng 8188: Coons: Sẽ rà soát kỹ việc Trump kéo Mỹ vào chiến tranh với Iran"
  ]
 }
