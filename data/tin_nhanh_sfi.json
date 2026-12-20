@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15426,
+  "SFI Thông tin FA": 15427,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2104
  },
@@ -2984,11 +2984,11 @@
   "05157a167dd6",
   "36fb49cafbe8",
   "09143f9357a6",
-  "634bef3d5be8"
+  "634bef3d5be8",
+  "f982bc4e6d7f"
  ],
- "luot": "2026-12-20 12:40",
+ "luot": "2026-12-20 12:45",
  "bai": [
-  "14:57 Nông sản 7972: Giá lúa mì giảm tại Biển Đen và EU, ngày 18/12/2026 0,14 EUR/kg FCA",
   "14:57 Nông sản 7973: Giá ngô ổn định tại Biển Đen và EU, ngày 18/12/2026 0,16 EUR/kg FCA",
   "14:58 Năng lượng 7974: Ngoại trưởng Iran cho biết Iran sẽ không mở lại eo biển Hormuz cho đến khi các yêu cầu được đáp ứng",
   "15:03 Nông sản 7975: Trung Quốc ban hành phương pháp kiểm tra định lượng phát hiện thịt lợn, vịt, gà trong sản phẩm thịt bò và thịt cừu",
@@ -3187,6 +3187,7 @@
   "11:04 Năng lượng 8216: Thiết bị ngoài khơi loại 2.000 mét do Trung Quốc chế tạo được giao cho dự án Brazil",
   "11:38 Nguyên liệu công nghiệp 8217: Malaysia nhắm tới thị trường Kazakhstan nhằm thúc đẩy xuất khẩu linh kiện điện tử, dầu cọ và nông sản",
   "11:55 Nguyên liệu công nghiệp 8218: Giá nông sản hôm nay (19/12) cà phê tăng 600-800 đồng/kg, hồ tiêu đi ngang",
-  "12:36 Năng lượng 8219: Lực lượng Vệ binh Cách mạng Iran cho rằng tuyên bố của Rubio về việc hoạt động vận tải qua eo biển Hormuz đã phục hồi lên 80% mức bình thường là vô căn cứ"
+  "12:36 Năng lượng 8219: Lực lượng Vệ binh Cách mạng Iran cho rằng tuyên bố của Rubio về việc hoạt động vận tải qua eo biển Hormuz đã phục hồi lên 80% mức bình thường là vô căn cứ",
+  "12:42 Năng lượng 8220: Lực lượng Vệ binh Cách mạng Iran cho biết không quốc kỳ nào che chắn được hoạt động bất hợp pháp ở eo biển Hormuz"
  ]
 }
