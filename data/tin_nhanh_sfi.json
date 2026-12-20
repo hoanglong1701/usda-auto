@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15456,
+  "SFI Thông tin FA": 15457,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2108
  },
@@ -2998,11 +2998,11 @@
   "000917ecdf73",
   "90818a91576b",
   "04e80ac917e3",
-  "408087ce399f"
+  "408087ce399f",
+  "f62c449ebdd7"
  ],
- "luot": "2026-12-20 19:55",
+ "luot": "2026-12-20 20:04",
  "bai": [
-  "16:10 Vĩ mô 7990: UBS dự báo Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất 25 điểm cơ bản vào tháng 2/2027, điều chỉnh so với dự báo trước đó là giữ nguyên",
   "16:19 Vĩ mô 7991: Hội đồng Tài chính Công Pháp cho rằng mục tiêu thâm hụt 5% GDP năm 2027 có thể đạt được",
   "16:19 Kim loại 7992: Giá vàng giao ngay giảm xuống dưới 3.650 USD/oz, giảm 1,21% trong phiên",
   "16:26 Vĩ mô 7997: Kazimir (ECB): Sẽ tiếp tục có hành động về lãi suất nếu cần thiết",
@@ -3201,6 +3201,7 @@
   "16:07 Kim loại 8231: Trung Quốc tăng nhập khẩu tinh quặng đồng từ Nga, trong khi tổng lượng nhập khẩu giảm",
   "16:58 Vĩ mô 8232: Chỉ số giá tiêu dùng (CPI) của Oman tháng 11 giảm 0,32% so với tháng trước",
   "17:39 Năng lượng 8233: Rubio: Iran là quốc gia duy nhất ở Trung Đông không thể xuất khẩu dầu, trong khi dầu từ các nước khác vẫn lưu thông tự do",
-  "18:41 Nông sản 8234: Giá đậu tương tại EU đi ngang, ngày 20/12/2026"
+  "18:41 Nông sản 8234: Giá đậu tương tại EU đi ngang, ngày 20/12/2026",
+  "20:02 Năng lượng 8235: Hai tàu chở dầu bị UAV tấn công tại khu vực chuyển tải ship-to-ship ở cảng Basra, Iraq, theo nguồn tin an ninh và cảng"
  ]
 }
