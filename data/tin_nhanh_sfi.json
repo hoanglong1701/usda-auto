@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15473,
+  "SFI Thông tin FA": 15474,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2108
  },
@@ -3002,11 +3002,11 @@
   "f62c449ebdd7",
   "c8f3b785b2ba",
   "177755dfb14e",
-  "baa1fbfcd42c"
+  "baa1fbfcd42c",
+  "3d8690c4b26a"
  ],
- "luot": "2026-12-20 23:55",
+ "luot": "2026-12-21 00:00",
  "bai": [
-  "16:29 Vĩ mô 7998: Kazimir (ECB): Sau cuộc họp hôm qua, ECB đã chuẩn bị tốt hơn, nhưng có thể chưa kết thúc",
   "16:35 Vĩ mô 7999: Một số thành viên ECB đặt câu hỏi về việc nâng mạnh dự báo lạm phát; nhất trí rằng triển vọng kinh tế bất định và rủi ro đã cân bằng hơn",
   "16:42 Vĩ mô 8005: Takaichi (Thủ tướng Nhật Bản): Tiền lương thực tế đang tăng, nhưng CPI tháng 11 cũng tăng 2,5% và tiếp tục leo thang",
   "16:48 Vĩ mô 8006: Các nhà hoạch định chính sách ECB bất đồng về dự báo lạm phát cao hơn",
@@ -3205,6 +3205,7 @@
   "20:02 Năng lượng 8235: Hai tàu chở dầu bị UAV tấn công tại khu vực chuyển tải ship-to-ship ở cảng Basra, Iraq, theo nguồn tin an ninh và cảng",
   "20:46 Năng lượng 8236: Tàu chở dầu bị tấn công cách Al Faw, Iraq 22,5 hải lý về phía nam",
   "20:47 Năng lượng 8237: Tổng thống Iran cho biết tehran lên kế hoạch tuyến xuất khẩu dầu thay thế bất chấp trừng phạt và phong tỏa của Mỹ",
-  "20:57 Năng lượng 8238: Cơ quan an ninh truyền thông Iraq cho biết một tàu chở dầu đã bị UAV không xác định tấn công trong lãnh hải Iraq, không có thương vong hay thiệt hại vật chất"
+  "20:57 Năng lượng 8238: Cơ quan an ninh truyền thông Iraq cho biết một tàu chở dầu đã bị UAV không xác định tấn công trong lãnh hải Iraq, không có thương vong hay thiệt hại vật chất",
+  "23:55 Năng lượng 8239: Lực lượng Vệ binh Cách mạng Iran cho biết hai tàu chở dầu trúng thủy lôi và bốc cháy tại eo biển Hormuz"
  ]
 }
