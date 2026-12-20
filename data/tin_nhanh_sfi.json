@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15479,
+  "SFI Thông tin FA": 15480,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2108
  },
@@ -3004,11 +3004,11 @@
   "177755dfb14e",
   "baa1fbfcd42c",
   "3d8690c4b26a",
-  "d65bafe9ca66"
+  "d65bafe9ca66",
+  "49d82ad86887"
  ],
- "luot": "2026-12-21 02:05",
+ "luot": "2026-12-21 02:10",
  "bai": [
-  "16:42 Vĩ mô 8005: Takaichi (Thủ tướng Nhật Bản): Tiền lương thực tế đang tăng, nhưng CPI tháng 11 cũng tăng 2,5% và tiếp tục leo thang",
   "16:48 Vĩ mô 8006: Các nhà hoạch định chính sách ECB bất đồng về dự báo lạm phát cao hơn",
   "16:56 Vĩ mô 8007: Rehn (ECB): Chưa thấy dấu hiệu rõ ràng cho thấy giá năng lượng cao lan sang các loại giá khác, tiền lương",
   "16:58 Năng lượng 8008: Sản lượng dầu thô Angola tháng 11 giảm 5,4% so với tháng trước, xuống dưới mục tiêu 1 triệu thùng/ngày",
@@ -3207,6 +3207,7 @@
   "20:47 Năng lượng 8237: Tổng thống Iran cho biết tehran lên kế hoạch tuyến xuất khẩu dầu thay thế bất chấp trừng phạt và phong tỏa của Mỹ",
   "20:57 Năng lượng 8238: Cơ quan an ninh truyền thông Iraq cho biết một tàu chở dầu đã bị UAV không xác định tấn công trong lãnh hải Iraq, không có thương vong hay thiệt hại vật chất",
   "23:55 Năng lượng 8239: Lực lượng Vệ binh Cách mạng Iran cho biết hai tàu chở dầu trúng thủy lôi và bốc cháy tại eo biển Hormuz",
-  "00:56 Năng lượng 8240: Houthi tuyên bố tấn công một công ty khí đốt tại Jeddah, Saudi Arabia"
+  "00:56 Năng lượng 8240: Houthi tuyên bố tấn công một công ty khí đốt tại Jeddah, Saudi Arabia",
+  "02:09 Năng lượng 8241: Iran đóng cửa các cơ quan chính phủ một ngày để tiết kiệm năng lượng"
  ]
 }
