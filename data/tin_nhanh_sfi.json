@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15487,
+  "SFI Thông tin FA": 15488,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2108
  },
@@ -3007,11 +3007,11 @@
   "d65bafe9ca66",
   "49d82ad86887",
   "57f5f0861ece",
-  "2908f0928e21"
+  "2908f0928e21",
+  "f81da66fd223"
  ],
- "luot": "2026-12-21 05:15",
+ "luot": "2026-12-21 05:20",
  "bai": [
-  "16:58 Năng lượng 8008: Sản lượng dầu thô Angola tháng 11 giảm 5,4% so với tháng trước, xuống dưới mục tiêu 1 triệu thùng/ngày",
   "17:00 Vĩ mô 8009: Theo Bundesbank, lạm phát Đức sẽ hạ xuống 2,6% vào năm 2028 và 2,1% vào năm 2029",
   "17:02 Vĩ mô 8010: Kazimir (ECB): Dự báo của ECB cho thấy lạm phát dai dẳng, nhưng dữ liệu thực tế chưa cho thấy giá cả và tiền lương tăng tốc trên diện rộng",
   "17:02 Vĩ mô 8011: Bundesbank nâng dự báo lạm phát Đức, dự kiến lạm phát tăng lên 3,2% năm 2027 từ mức 2,7% năm 2026",
@@ -3210,6 +3210,7 @@
   "00:56 Năng lượng 8240: Houthi tuyên bố tấn công một công ty khí đốt tại Jeddah, Saudi Arabia",
   "02:09 Năng lượng 8241: Iran đóng cửa các cơ quan chính phủ một ngày để tiết kiệm năng lượng",
   "03:35 Vĩ mô 8243: Thị trường trái phiếu chờ số liệu lạm phát và việc làm tháng 1 để kiểm tra mức lợi suất 10 năm Mỹ",
-  "04:39 Vĩ mô 8244: Trump: Thuế quan đang khiến các doanh nghiệp trên toàn thế giới chuyển sản xuất trở lại Mỹ"
+  "04:39 Vĩ mô 8244: Trump: Thuế quan đang khiến các doanh nghiệp trên toàn thế giới chuyển sản xuất trở lại Mỹ",
+  "05:19 Năng lượng 8245: Tàu chở dầu bị UAV tấn công trong lãnh hải Iraq"
  ]
 }
