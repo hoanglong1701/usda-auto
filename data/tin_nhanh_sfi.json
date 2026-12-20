@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15439,
+  "SFI Thông tin FA": 15440,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2106
  },
@@ -2991,11 +2991,11 @@
   "ac0d8be07a7b",
   "256e01d72eab",
   "e75ce264519c",
-  "a9166baa57f2"
+  "a9166baa57f2",
+  "0d66fc7fabbc"
  ],
- "luot": "2026-12-20 14:55",
+ "luot": "2026-12-20 15:04",
  "bai": [
-  "15:39 Nguyên liệu công nghiệp 7980: Giá đường tại Brazil nhích lên, ngày 18/12/2026 0,522 EUR/kg FOB hợp đồng đường thô ICE No",
   "15:39 Nông sản 7981: Các nhà sản xuất ethanol Ấn Độ kêu gọi miễn thuế nhập khẩu ngô và hạn chế xuất khẩu gạo",
   "15:45 Nguyên liệu công nghiệp 7983: Giá cao su tự nhiên tại châu Á (ngày 18/12) — Giá tính đến ngày 14/12",
   "15:46 Vĩ mô 7984: Kocher (ECB): Theo các mô hình hiện tại, lãi suất cần được tăng thêm một lần nữa trong năm tới",
@@ -3194,6 +3194,7 @@
   "13:51 Năng lượng 8223: Liên minh do Saudi dẫn đầu cho biết lực lượng Houthi ở Yemen đã sử dụng một UAV tấn công một công ty khí đốt tại Jeddah",
   "14:06 Nông sản 8224: Giá cà phê tăng mạnh trở lại, xuất khẩu gạo giảm nhẹ",
   "14:16 Nông sản 8225: Nguồn cung đậu tương Ukraine sang EU giảm 43%",
-  "14:44 Vĩ mô 8226: CASS dự báo GDP Trung Quốc tăng khoảng 4,5%-4,6% vào năm tới trong kịch bản cơ sở"
+  "14:44 Vĩ mô 8226: CASS dự báo GDP Trung Quốc tăng khoảng 4,5%-4,6% vào năm tới trong kịch bản cơ sở",
+  "15:04 Năng lượng 8227: Sirte Oil cho biết thử nghiệm tại một giếng dầu khí mới cho thấy sản lượng khí đạt 1,97 triệu feet khối mỗi ngày"
  ]
 }
