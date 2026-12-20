@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15438,
+  "SFI Thông tin FA": 15439,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2106
  },
@@ -2990,11 +2990,11 @@
   "0742b7f96ffd",
   "ac0d8be07a7b",
   "256e01d72eab",
-  "e75ce264519c"
+  "e75ce264519c",
+  "a9166baa57f2"
  ],
- "luot": "2026-12-20 14:40",
+ "luot": "2026-12-20 14:45",
  "bai": [
-  "15:36 Vĩ mô 7979: Kocher (ECB): Quyết định hôm qua giúp ECB có thể hành động trong những tháng tới nếu cần thiết và không ràng buộc ECB vào một lộ trình định sẵn",
   "15:39 Nguyên liệu công nghiệp 7980: Giá đường tại Brazil nhích lên, ngày 18/12/2026 0,522 EUR/kg FOB hợp đồng đường thô ICE No",
   "15:39 Nông sản 7981: Các nhà sản xuất ethanol Ấn Độ kêu gọi miễn thuế nhập khẩu ngô và hạn chế xuất khẩu gạo",
   "15:45 Nguyên liệu công nghiệp 7983: Giá cao su tự nhiên tại châu Á (ngày 18/12) — Giá tính đến ngày 14/12",
@@ -3193,6 +3193,7 @@
   "13:02 Vĩ mô 8222: Thương mại nước ngoài vùng Châu thổ Trường Giang tăng 21 tháng liên tiếp",
   "13:51 Năng lượng 8223: Liên minh do Saudi dẫn đầu cho biết lực lượng Houthi ở Yemen đã sử dụng một UAV tấn công một công ty khí đốt tại Jeddah",
   "14:06 Nông sản 8224: Giá cà phê tăng mạnh trở lại, xuất khẩu gạo giảm nhẹ",
-  "14:16 Nông sản 8225: Nguồn cung đậu tương Ukraine sang EU giảm 43%"
+  "14:16 Nông sản 8225: Nguồn cung đậu tương Ukraine sang EU giảm 43%",
+  "14:44 Vĩ mô 8226: CASS dự báo GDP Trung Quốc tăng khoảng 4,5%-4,6% vào năm tới trong kịch bản cơ sở"
  ]
 }
