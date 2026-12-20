@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15450,
+  "SFI Thông tin FA": 15452,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2107
  },
@@ -2996,11 +2996,11 @@
   "83ee51ba6333",
   "8acdca0453a4",
   "000917ecdf73",
-  "90818a91576b"
+  "90818a91576b",
+  "04e80ac917e3"
  ],
- "luot": "2026-12-20 17:35",
+ "luot": "2026-12-20 17:40",
  "bai": [
-  "16:02 Vĩ mô 7986: ECB dự báo tăng trưởng tiền lương ở mức 2,7% trong quý 3/2027 và 2,5% trong quý 4/2027",
   "16:10 Nguyên liệu công nghiệp 7989: Xuất khẩu dầu cọ của Malaysia từ ngày 1–10/12 đạt tổng cộng 539.661 tấn",
   "16:10 Vĩ mô 7990: UBS dự báo Ngân hàng Trung ương Anh (BoE) sẽ tăng lãi suất 25 điểm cơ bản vào tháng 2/2027, điều chỉnh so với dự báo trước đó là giữ nguyên",
   "16:19 Vĩ mô 7991: Hội đồng Tài chính Công Pháp cho rằng mục tiêu thâm hụt 5% GDP năm 2027 có thể đạt được",
@@ -3199,6 +3199,7 @@
   "15:45 Năng lượng 8229: Quốc hội Iran phê chuẩn ông Hamid Bovard làm Bộ trưởng Dầu mỏ",
   "15:59 Nguyên liệu công nghiệp 8230: Giá nông sản hôm nay (20/12) giá cà phê và hồ tiêu đều tăng, thị trường có triển vọng tích cực",
   "16:07 Kim loại 8231: Trung Quốc tăng nhập khẩu tinh quặng đồng từ Nga, trong khi tổng lượng nhập khẩu giảm",
-  "16:58 Vĩ mô 8232: Chỉ số giá tiêu dùng (CPI) của Oman tháng 11 giảm 0,32% so với tháng trước"
+  "16:58 Vĩ mô 8232: Chỉ số giá tiêu dùng (CPI) của Oman tháng 11 giảm 0,32% so với tháng trước",
+  "17:39 Năng lượng 8233: Rubio: Iran là quốc gia duy nhất ở Trung Đông không thể xuất khẩu dầu, trong khi dầu từ các nước khác vẫn lưu thông tự do"
  ]
 }
