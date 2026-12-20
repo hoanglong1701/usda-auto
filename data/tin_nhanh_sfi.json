@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15460,
+  "SFI Thông tin FA": 15462,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2108
  },
@@ -2999,12 +2999,12 @@
   "90818a91576b",
   "04e80ac917e3",
   "408087ce399f",
-  "f62c449ebdd7"
+  "f62c449ebdd7",
+  "c8f3b785b2ba",
+  "177755dfb14e"
  ],
- "luot": "2026-12-20 20:45",
+ "luot": "2026-12-20 20:50",
  "bai": [
-  "16:19 Vĩ mô 7991: Hội đồng Tài chính Công Pháp cho rằng mục tiêu thâm hụt 5% GDP năm 2027 có thể đạt được",
-  "16:19 Kim loại 7992: Giá vàng giao ngay giảm xuống dưới 3.650 USD/oz, giảm 1,21% trong phiên",
   "16:26 Vĩ mô 7997: Kazimir (ECB): Sẽ tiếp tục có hành động về lãi suất nếu cần thiết",
   "16:29 Vĩ mô 7998: Kazimir (ECB): Sau cuộc họp hôm qua, ECB đã chuẩn bị tốt hơn, nhưng có thể chưa kết thúc",
   "16:35 Vĩ mô 7999: Một số thành viên ECB đặt câu hỏi về việc nâng mạnh dự báo lạm phát; nhất trí rằng triển vọng kinh tế bất định và rủi ro đã cân bằng hơn",
@@ -3202,6 +3202,8 @@
   "16:58 Vĩ mô 8232: Chỉ số giá tiêu dùng (CPI) của Oman tháng 11 giảm 0,32% so với tháng trước",
   "17:39 Năng lượng 8233: Rubio: Iran là quốc gia duy nhất ở Trung Đông không thể xuất khẩu dầu, trong khi dầu từ các nước khác vẫn lưu thông tự do",
   "18:41 Nông sản 8234: Giá đậu tương tại EU đi ngang, ngày 20/12/2026",
-  "20:02 Năng lượng 8235: Hai tàu chở dầu bị UAV tấn công tại khu vực chuyển tải ship-to-ship ở cảng Basra, Iraq, theo nguồn tin an ninh và cảng"
+  "20:02 Năng lượng 8235: Hai tàu chở dầu bị UAV tấn công tại khu vực chuyển tải ship-to-ship ở cảng Basra, Iraq, theo nguồn tin an ninh và cảng",
+  "20:46 Năng lượng 8236: Tàu chở dầu bị tấn công cách Al Faw, Iraq 22,5 hải lý về phía nam",
+  "20:47 Năng lượng 8237: Tổng thống Iran cho biết tehran lên kế hoạch tuyến xuất khẩu dầu thay thế bất chấp trừng phạt và phong tỏa của Mỹ"
  ]
 }
