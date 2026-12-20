@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15442,
+  "SFI Thông tin FA": 15445,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2106
  },
@@ -2992,11 +2992,11 @@
   "256e01d72eab",
   "e75ce264519c",
   "a9166baa57f2",
-  "0d66fc7fabbc"
+  "0d66fc7fabbc",
+  "83ee51ba6333"
  ],
- "luot": "2026-12-20 15:40",
+ "luot": "2026-12-20 15:45",
  "bai": [
-  "15:39 Nông sản 7981: Các nhà sản xuất ethanol Ấn Độ kêu gọi miễn thuế nhập khẩu ngô và hạn chế xuất khẩu gạo",
   "15:45 Nguyên liệu công nghiệp 7983: Giá cao su tự nhiên tại châu Á (ngày 18/12) — Giá tính đến ngày 14/12",
   "15:46 Vĩ mô 7984: Kocher (ECB): Theo các mô hình hiện tại, lãi suất cần được tăng thêm một lần nữa trong năm tới",
   "16:01 Kim loại 7985: Theo LME, tồn kho nhôm tăng 325 tấn, đồng tăng 4.200 tấn và thiếc tăng 45 tấn; kẽm giảm 850 tấn, chì giảm 1.025 tấn và niken giảm 2.814 tấn",
@@ -3195,6 +3195,7 @@
   "14:06 Nông sản 8224: Giá cà phê tăng mạnh trở lại, xuất khẩu gạo giảm nhẹ",
   "14:16 Nông sản 8225: Nguồn cung đậu tương Ukraine sang EU giảm 43%",
   "14:44 Vĩ mô 8226: CASS dự báo GDP Trung Quốc tăng khoảng 4,5%-4,6% vào năm tới trong kịch bản cơ sở",
-  "15:04 Năng lượng 8227: Sirte Oil cho biết thử nghiệm tại một giếng dầu khí mới cho thấy sản lượng khí đạt 1,97 triệu feet khối mỗi ngày"
+  "15:04 Năng lượng 8227: Sirte Oil cho biết thử nghiệm tại một giếng dầu khí mới cho thấy sản lượng khí đạt 1,97 triệu feet khối mỗi ngày",
+  "15:45 Năng lượng 8229: Quốc hội Iran phê chuẩn ông Hamid Bovard làm Bộ trưởng Dầu mỏ"
  ]
 }
