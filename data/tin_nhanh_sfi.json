@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15445,
+  "SFI Thông tin FA": 15447,
   "SFI - Báo cáo hàng hóa": 471,
-  "SFI Thông tin Nông sản": 2106
+  "SFI Thông tin Nông sản": 2107
  },
  "hash": [
   "42fcba482763",
@@ -2993,11 +2993,11 @@
   "e75ce264519c",
   "a9166baa57f2",
   "0d66fc7fabbc",
-  "83ee51ba6333"
+  "83ee51ba6333",
+  "8acdca0453a4"
  ],
- "luot": "2026-12-20 15:55",
+ "luot": "2026-12-20 16:00",
  "bai": [
-  "15:45 Nguyên liệu công nghiệp 7983: Giá cao su tự nhiên tại châu Á (ngày 18/12) — Giá tính đến ngày 14/12",
   "15:46 Vĩ mô 7984: Kocher (ECB): Theo các mô hình hiện tại, lãi suất cần được tăng thêm một lần nữa trong năm tới",
   "16:01 Kim loại 7985: Theo LME, tồn kho nhôm tăng 325 tấn, đồng tăng 4.200 tấn và thiếc tăng 45 tấn; kẽm giảm 850 tấn, chì giảm 1.025 tấn và niken giảm 2.814 tấn",
   "16:02 Vĩ mô 7986: ECB dự báo tăng trưởng tiền lương ở mức 2,7% trong quý 3/2027 và 2,5% trong quý 4/2027",
@@ -3196,6 +3196,7 @@
   "14:16 Nông sản 8225: Nguồn cung đậu tương Ukraine sang EU giảm 43%",
   "14:44 Vĩ mô 8226: CASS dự báo GDP Trung Quốc tăng khoảng 4,5%-4,6% vào năm tới trong kịch bản cơ sở",
   "15:04 Năng lượng 8227: Sirte Oil cho biết thử nghiệm tại một giếng dầu khí mới cho thấy sản lượng khí đạt 1,97 triệu feet khối mỗi ngày",
-  "15:45 Năng lượng 8229: Quốc hội Iran phê chuẩn ông Hamid Bovard làm Bộ trưởng Dầu mỏ"
+  "15:45 Năng lượng 8229: Quốc hội Iran phê chuẩn ông Hamid Bovard làm Bộ trưởng Dầu mỏ",
+  "15:59 Nguyên liệu công nghiệp 8230: Giá nông sản hôm nay (20/12) giá cà phê và hồ tiêu đều tăng, thị trường có triển vọng tích cực"
  ]
 }
