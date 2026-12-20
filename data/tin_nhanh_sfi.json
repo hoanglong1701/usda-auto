@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15423,
+  "SFI Thông tin FA": 15424,
   "SFI - Báo cáo hàng hóa": 471,
-  "SFI Thông tin Nông sản": 2102
+  "SFI Thông tin Nông sản": 2103
  },
  "hash": [
   "42fcba482763",
@@ -2981,11 +2981,11 @@
   "96e0bc29d17e",
   "683f5156ea05",
   "92378de02724",
-  "05157a167dd6"
+  "05157a167dd6",
+  "36fb49cafbe8"
  ],
- "luot": "2026-12-20 11:35",
+ "luot": "2026-12-20 11:40",
  "bai": [
-  "14:39 Vĩ mô 7969: Rehn (ECB): Sẽ biết vào đầu năm 2027 liệu các hiệu ứng vòng hai có đang xuất hiện hay không",
   "14:46 Nguyên liệu công nghiệp 7970: Theo video của YouTube, giá các hàng hóa tăng mạnh trong năm 2026: dầu Brent tăng 45%, kẽm tăng 12%, gạo tăng 88%, cao su tăng 44%",
   "14:46 Nông sản 7971: Giá gạo tại Ấn Độ tăng nhẹ, ngày 18/12/2026 0,50 EUR/kg FOB",
   "14:57 Nông sản 7972: Giá lúa mì giảm tại Biển Đen và EU, ngày 18/12/2026 0,14 EUR/kg FCA",
@@ -3184,6 +3184,7 @@
   "09:20 Năng lượng 8213: Rubio: Eo biển Hormuz đang hoạt động ở khoảng 80% công suất",
   "09:53 Năng lượng 8214: Rubio: Mọi dấu hiệu cho thấy mối quan hệ tích cực với tân Thủ tướng Israel",
   "10:55 Vĩ mô 8215: Trung Quốc sẽ xử lý trật tự rủi ro nợ chính quyền địa phương: xóa nợ ẩn trước cuối 2028, LGFV rút khỏi hoạt động trước tháng 6/2027",
-  "11:04 Năng lượng 8216: Thiết bị ngoài khơi loại 2.000 mét do Trung Quốc chế tạo được giao cho dự án Brazil"
+  "11:04 Năng lượng 8216: Thiết bị ngoài khơi loại 2.000 mét do Trung Quốc chế tạo được giao cho dự án Brazil",
+  "11:38 Nguyên liệu công nghiệp 8217: Malaysia nhắm tới thị trường Kazakhstan nhằm thúc đẩy xuất khẩu linh kiện điện tử, dầu cọ và nông sản"
  ]
 }
