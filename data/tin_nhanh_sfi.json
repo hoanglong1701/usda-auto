@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15421,
+  "SFI Thông tin FA": 15423,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2102
  },
@@ -2979,12 +2979,12 @@
   "8d42da15f9c7",
   "49307c487ce4",
   "96e0bc29d17e",
-  "683f5156ea05"
+  "683f5156ea05",
+  "92378de02724",
+  "05157a167dd6"
  ],
- "luot": "2026-12-20 10:55",
+ "luot": "2026-12-20 11:13",
  "bai": [
-  "14:37 Vĩ mô 7967: Ueda (Thống đốc BOJ): Sẽ tốt hơn nếu khoảng ước tính lãi suất trung lập được thu hẹp, nhưng không có gì đảm bảo điều đó sẽ xảy ra",
-  "14:37 Vĩ mô 7968: Ueda (Thống đốc BOJ): Năm 2026 sẽ là năm lạm phát cơ bản đạt mức 2%",
   "14:39 Vĩ mô 7969: Rehn (ECB): Sẽ biết vào đầu năm 2027 liệu các hiệu ứng vòng hai có đang xuất hiện hay không",
   "14:46 Nguyên liệu công nghiệp 7970: Theo video của YouTube, giá các hàng hóa tăng mạnh trong năm 2026: dầu Brent tăng 45%, kẽm tăng 12%, gạo tăng 88%, cao su tăng 44%",
   "14:46 Nông sản 7971: Giá gạo tại Ấn Độ tăng nhẹ, ngày 18/12/2026 0,50 EUR/kg FOB",
@@ -3182,6 +3182,8 @@
   "06:55 Năng lượng 8211: Nga tuyên bố tấn công hơn 148 địa điểm tại Ukraine, Kyiv cho biết đã đánh trúng nhà máy lọc dầu Nga",
   "08:27 Kim loại 8212: Chile yêu cầu mỏ đồng Los Bronces của Anglo American ngừng hoạt động 10 ngày sau nhiều lần rò rỉ",
   "09:20 Năng lượng 8213: Rubio: Eo biển Hormuz đang hoạt động ở khoảng 80% công suất",
-  "09:53 Năng lượng 8214: Rubio: Mọi dấu hiệu cho thấy mối quan hệ tích cực với tân Thủ tướng Israel"
+  "09:53 Năng lượng 8214: Rubio: Mọi dấu hiệu cho thấy mối quan hệ tích cực với tân Thủ tướng Israel",
+  "10:55 Vĩ mô 8215: Trung Quốc sẽ xử lý trật tự rủi ro nợ chính quyền địa phương: xóa nợ ẩn trước cuối 2028, LGFV rút khỏi hoạt động trước tháng 6/2027",
+  "11:04 Năng lượng 8216: Thiết bị ngoài khơi loại 2.000 mét do Trung Quốc chế tạo được giao cho dự án Brazil"
  ]
 }
