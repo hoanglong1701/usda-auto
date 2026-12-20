@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15413,
+  "SFI Thông tin FA": 15414,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2102
  },
@@ -2975,11 +2975,11 @@
   "ec12e4a519a3",
   "3c42aecd9b09",
   "48e5766f7cc4",
-  "4108d6f0750b"
+  "4108d6f0750b",
+  "8d42da15f9c7"
  ],
- "luot": "2026-12-20 06:55",
+ "luot": "2026-12-20 07:00",
  "bai": [
-  "14:32 Vĩ mô 7963: Ueda (Thống đốc BOJ): Sự phát triển của làn sóng AI có thể gây ra rủi ro giảm tốc đối với nền kinh tế",
   "14:34 Vĩ mô 7964: Ueda (Thống đốc BOJ): Mỗi cuộc họp đều tự nhiên bao gồm cuộc họp tiếp theo, và điều này không thay đổi",
   "14:35 Vĩ mô 7965: Trung Quốc sẽ tiếp tục gia hạn thỏa thuận đình chiến thuế quan với Mỹ, Bộ Ngoại giao chưa có thêm chi tiết",
   "14:37 Vĩ mô 7966: Nohara: Đồng yen dần thu hẹp đà tăng so với USD trong buổi họp báo của Thống đốc BOJ Ueda",
@@ -3178,6 +3178,7 @@
   "01:42 Nông sản 8206: Giá lúa mì ổn định ở Biển Đen, 19/12/2026",
   "03:00 Vĩ mô 8208: Trump đe dọa áp thuế 50% đối với ô tô, gây sức ép lên ngành công nghiệp Canada khi thời hạn đến gần",
   "03:52 Kim loại 8209: Anglo American tạm ngừng hoạt động mỏ đồng Los Bronces tại Chile trong 10 ngày do điều kiện vận hành khắc nghiệt từ tuyết rơi kỷ lục và mực nước tăng cao",
-  "05:28 Nông sản 8210: EU dự kiến vụ lúa mì mềm ổn định, sản lượng ngô phục hồi vào năm tới"
+  "05:28 Nông sản 8210: EU dự kiến vụ lúa mì mềm ổn định, sản lượng ngô phục hồi vào năm tới",
+  "06:55 Năng lượng 8211: Nga tuyên bố tấn công hơn 148 địa điểm tại Ukraine, Kyiv cho biết đã đánh trúng nhà máy lọc dầu Nga"
  ]
 }
