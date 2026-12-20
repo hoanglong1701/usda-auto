@@ -5,9 +5,9 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15437,
+  "SFI Thông tin FA": 15438,
   "SFI - Báo cáo hàng hóa": 471,
-  "SFI Thông tin Nông sản": 2105
+  "SFI Thông tin Nông sản": 2106
  },
  "hash": [
   "42fcba482763",
@@ -2989,11 +2989,11 @@
   "a8b6a79b8228",
   "0742b7f96ffd",
   "ac0d8be07a7b",
-  "256e01d72eab"
+  "256e01d72eab",
+  "e75ce264519c"
  ],
- "luot": "2026-12-20 14:15",
+ "luot": "2026-12-20 14:20",
  "bai": [
-  "15:35 Năng lượng 7978: Các nhà máy lọc dầu Trung Quốc và Ấn Độ tìm cách nới lỏng điều khoản trong các hợp đồng dầu mỏ vùng Vịnh, theo nguồn tin",
   "15:36 Vĩ mô 7979: Kocher (ECB): Quyết định hôm qua giúp ECB có thể hành động trong những tháng tới nếu cần thiết và không ràng buộc ECB vào một lộ trình định sẵn",
   "15:39 Nguyên liệu công nghiệp 7980: Giá đường tại Brazil nhích lên, ngày 18/12/2026 0,522 EUR/kg FOB hợp đồng đường thô ICE No",
   "15:39 Nông sản 7981: Các nhà sản xuất ethanol Ấn Độ kêu gọi miễn thuế nhập khẩu ngô và hạn chế xuất khẩu gạo",
@@ -3192,6 +3192,7 @@
   "12:49 Nông sản 8221: Bộ Quốc phòng Nga cho biết một tàu hàng khô chở vật tư quân sự cho lực lượng Ukraine tại cảng Odesa đã bị trúng đòn",
   "13:02 Vĩ mô 8222: Thương mại nước ngoài vùng Châu thổ Trường Giang tăng 21 tháng liên tiếp",
   "13:51 Năng lượng 8223: Liên minh do Saudi dẫn đầu cho biết lực lượng Houthi ở Yemen đã sử dụng một UAV tấn công một công ty khí đốt tại Jeddah",
-  "14:06 Nông sản 8224: Giá cà phê tăng mạnh trở lại, xuất khẩu gạo giảm nhẹ"
+  "14:06 Nông sản 8224: Giá cà phê tăng mạnh trở lại, xuất khẩu gạo giảm nhẹ",
+  "14:16 Nông sản 8225: Nguồn cung đậu tương Ukraine sang EU giảm 43%"
  ]
 }
