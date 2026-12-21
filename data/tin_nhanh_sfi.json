@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15517,
+  "SFI Thông tin FA": 15518,
   "SFI - Báo cáo hàng hóa": 475,
   "SFI Thông tin Nông sản": 2111
  },
  "hash": [
-  "00eec0d1eddf",
   "a2ade8c27ba2",
   "7fe154c107d9",
   "6309e32fdad9",
@@ -3009,11 +3008,11 @@
   "6bd9d0a0f7af",
   "45c215a41e25",
   "5d5e31d50fd7",
-  "bc1965886613"
+  "bc1965886613",
+  "2a7319a030f6"
  ],
- "luot": "2026-12-21 12:10",
+ "luot": "2026-12-21 12:18",
  "bai": [
-  "18:06 Năng lượng 8034: Ủy ban lực lượng hải quân EU nghi ngờ tàu chở dầu của hạm đội bóng tối của Nga bên ngoài vùng biển châu Âu",
   "18:15 Vĩ mô 8037: Makhlouf (ECB): Giá năng lượng ổn định có thể làm suy yếu lập luận về việc thắt chặt chính sách tiền tệ",
   "18:17 Vĩ mô 8038: Ebury: BoE có thể thực hiện đợt tăng lãi suất cuối cùng của chu kỳ hiện tại vào tháng 2",
   "18:17 Vĩ mô 8039: Makhlouf (ECB): Các cú sốc dai dẳng hơn sẽ làm tăng khả năng ECB tăng lãi suất trong năm 2027",
@@ -3212,6 +3211,7 @@
   "09:52 Kim loại 8267: Đồng phục hồi từ mức thấp nhất một năm nhờ đồng USD yếu và lo ngại nguồn cung từ Chile",
   "10:30 Vĩ mô 8269: Các hợp đồng hàng hóa Trung Quốc biến động trái chiều khi đóng cửa buổi sáng",
   "11:47 Nguyên liệu công nghiệp 8319: CONAB – TIẾN ĐỘ GIEO TRỒNG BRAZIL – TUẦN ĐẾN 11/12/2026",
-  "11:47 Nông sản 8320: ANEC – DỰ BÁO XUẤT KHẨU BRAZIL – TUẦN 49/2026"
+  "11:47 Nông sản 8320: ANEC – DỰ BÁO XUẤT KHẨU BRAZIL – TUẦN 49/2026",
+  "12:13 Nông sản 8321: Bộ Quốc phòng Nga cho biết đã tấn công một tàu chở hàng quân sự ở Biển Đen"
  ]
 }
