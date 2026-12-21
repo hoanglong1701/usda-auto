@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15530,
+  "SFI Thông tin FA": 15531,
   "SFI - Báo cáo hàng hóa": 475,
-  "SFI Thông tin Nông sản": 2116
+  "SFI Thông tin Nông sản": 2117
  },
  "hash": [
-  "3b64ab6994e6",
   "0cc75c8a16cf",
   "93c2d9d31fa0",
   "a4f483ee6c7d",
@@ -3009,11 +3008,11 @@
   "8809676496b9",
   "b0f55e60fb9d",
   "1d2981a78efd",
-  "5a1ded3f06c6"
+  "5a1ded3f06c6",
+  "8e71400dce4f"
  ],
- "luot": "2026-12-21 14:20",
+ "luot": "2026-12-21 14:25",
  "bai": [
-  "19:14 Vĩ mô 8057: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Hai phương án đã được thảo luận hôm nay: giữ nguyên lãi suất chính sách hoặc tăng lãi suất",
   "19:15 Vĩ mô 8058: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Lãi suất chính sách nhiều khả năng sẽ được duy trì ở mức cao trong năm tới",
   "19:16 Vĩ mô 8059: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Cắt giảm lãi suất vẫn không nằm trong kế hoạch tại cuộc họp tháng 2",
   "19:21 Nguyên liệu công nghiệp 8060: Ngành đường châu Âu suy giảm khi các nhà máy đóng cửa và nông dân bỏ trồng",
@@ -3212,6 +3211,7 @@
   "14:00 Vĩ mô 8330: Vào giữa phiên, hầu hết các hợp đồng hàng hóa Trung Quốc giao dịch sôi động đều giảm",
   "14:05 Nguyên liệu công nghiệp 8331: Dư cung dầu cọ Malaysia ép người trồng, nhà máy giảm mua",
   "14:05 Nguyên liệu công nghiệp 8332: Giá CPO sẽ giao dịch trong khoảng từ 4,350 RM đến 4,650 RM vào tháng 1 MPOC",
-  "14:06 Vĩ mô 8333: Sakurai (cựu thành viên BOJ): BOJ sẽ nâng lãi suất lên 2,0% năm sau rồi tạm dừng"
+  "14:06 Vĩ mô 8333: Sakurai (cựu thành viên BOJ): BOJ sẽ nâng lãi suất lên 2,0% năm sau rồi tạm dừng",
+  "14:21 Nông sản 8350: Pháp dự kiến tăng nhập khẩu ngô 84% trong niên vụ 2026/27"
  ]
 }
