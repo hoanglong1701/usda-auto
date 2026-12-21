@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15603,
+  "SFI Thông tin FA": 15604,
   "SFI - Báo cáo hàng hóa": 476,
   "SFI Thông tin Nông sản": 2134
  },
  "hash": [
-  "94e9c44a63aa",
   "032a62b3d3a0",
   "6f04d7de1d71",
   "d73074d65f3b",
@@ -3009,11 +3008,11 @@
   "3c2fd07821f7",
   "59c39d847c8f",
   "1c839bd7ebdb",
-  "7cf4fc50f8ac"
+  "7cf4fc50f8ac",
+  "9ddbb67eee78"
  ],
- "luot": "2026-12-21 22:50",
+ "luot": "2026-12-21 22:55",
  "bai": [
-  "00:30 Năng lượng 8114: Fitch dự báo căng thẳng Trung Đông giảm bớt trong năm 2027, hỗ trợ phục hồi khu vực",
   "00:34 Vĩ mô 8115: Lãnh đạo đảng Dân chủ tại Thượng viện Mỹ Schumer: Thuế quan sẽ nằm trong chương trình nghị sự của đảng Dân chủ trong 100 ngày đầu tiên",
   "01:02 Năng lượng 8116: Theo Baker Hughes, tổng số giàn khoan dầu khí Mỹ trong tuần kết thúc ngày 18/12 tăng lên 612 giàn, từ mức 608 giàn trước đó",
   "01:02 Năng lượng 8117: Theo Baker Hughes, số giàn khoan dầu Mỹ trong tuần kết thúc ngày 18/12 là 476 giàn, tăng từ 472 giàn trước đó",
@@ -3212,6 +3211,7 @@
   "22:07 Nông sản 8406: Đậu tương tiến sát mốc 13 USD khi thời tiết khô hạn tại Brazil đẩy giá ngô và lúa mì tương lai tại Chicago tăng",
   "22:21 Năng lượng 8407: Xuất khẩu dầu thô của Saudi Arabia trong tháng 10 đạt mức cao nhất trong tám tháng, theo số liệu công bố",
   "22:41 Năng lượng 8408: Theo DOE, tồn kho dầu thô trong Dự trữ Dầu mỏ Chiến lược (SPR) của Mỹ giảm xuống 259,4 triệu thùng trong tuần qua, mức thấp nhất từ trước đến nay",
-  "22:45 Nông sản 8409: Mở rộng E15 có thể thúc đẩy nhu cầu ngô của Mỹ"
+  "22:45 Nông sản 8409: Mở rộng E15 có thể thúc đẩy nhu cầu ngô của Mỹ",
+  "22:52 Năng lượng 8410: Prio, PetroChina, TotalEnergies và ExxonMobil giành quyền mua lô hàng dầu thô trong cuộc đấu giá tại Brazil"
  ]
 }
