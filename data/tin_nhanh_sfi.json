@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15584,
+  "SFI Thông tin FA": 15585,
   "SFI - Báo cáo hàng hóa": 475,
   "SFI Thông tin Nông sản": 2129
  },
  "hash": [
-  "7b14b7a56430",
   "eaca035a25af",
   "153d1b3c9777",
   "c99f38ea3553",
@@ -3009,11 +3008,11 @@
   "9a2ba4b88f68",
   "a861a7a399dd",
   "3ee9588fbd3f",
-  "c70ecd7e84a0"
+  "c70ecd7e84a0",
+  "9d2de5ae0845"
  ],
- "luot": "2026-12-21 20:20",
+ "luot": "2026-12-21 20:25",
  "bai": [
-  "22:07 Nông sản 8099: Ấn Độ có thể nhập khẩu 2 triệu tấn ngô trong bối cảnh nguồn nguyên liệu sản xuất ethanol thiếu hụt",
   "22:13 Nông sản 8100: Cảng Constanta tăng cường vận chuyển ngũ cốc khi Ukraine chuyển hướng xuất khẩu",
   "22:19 Vĩ mô 8101: Danske Bank: USD giữ sức hấp dẫn trú ẩn an toàn; euro có thể suy yếu thêm trong năm tới",
   "22:19 Vĩ mô 8102: Truyền thông nhà nước Cuba cho biết kế hoạch kinh tế 2027 của nước này dự kiến tăng trưởng GDP khoảng 2%",
@@ -3212,6 +3211,7 @@
   "20:03 Năng lượng 8392: Khối lượng giao dịch quyền chọn dầu Brent trên ICE đạt mức kỷ lục hằng năm trong năm 2026",
   "20:12 Kim loại 8393: Theo JP Morgan, việc tạm ngừng tại mỏ Los Bronces có thể đe dọa mục tiêu sản lượng đồng năm 2027 của Anglo American",
   "20:17 Năng lượng 8394: Bùng nổ AI đe dọa việc cắt giảm phát thải khí nhà kính của Mỹ",
-  "20:19 Năng lượng 8395: Giá dầu có thể giảm chậm trong năm 2027"
+  "20:19 Năng lượng 8395: Giá dầu có thể giảm chậm trong năm 2027",
+  "20:23 Năng lượng 8396: Lực lượng phòng không Iran đã bắn hạ và phá hủy một UAV MQM-170 của Mỹ trên khu vực phía tây eo biển Hormuz bằng hệ thống nội địa, theo IRNA đưa tin"
  ]
 }
