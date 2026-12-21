@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15610,
+  "SFI Thông tin FA": 15611,
   "SFI - Báo cáo hàng hóa": 480,
   "SFI Thông tin Nông sản": 2134
  },
  "hash": [
-  "d6ef0c63adc8",
   "4c45bfb2539b",
   "ff1a56fb67be",
   "2643cc1d479b",
@@ -3009,11 +3008,11 @@
   "9ddbb67eee78",
   "268b8276f886",
   "24e933cf82a2",
-  "e0f6fb412c05"
+  "e0f6fb412c05",
+  "6338acd6f8ae"
  ],
- "luot": "2026-12-21 23:10",
+ "luot": "2026-12-21 23:15",
  "bai": [
-  "01:02 Năng lượng 8118: Theo Baker Hughes, số giàn khoan khí tự nhiên Mỹ trong tuần kết thúc ngày 18/12 đạt 126 giàn, không đổi so với tuần trước",
   "01:05 Năng lượng 8119: Theo Baker Hughes, số giàn khoan dầu khí Mỹ trong tuần kết thúc ngày 18/12 tăng lên 612 giàn, từ mức 608 giàn trước đó, đánh dấu tuần tăng thứ hai liên tiếp",
   "01:08 Vĩ mô 8120: CBO Mỹ chứng kiến ​​Fed tiếp tục tăng lãi suất vào năm 2027, đầu tư AI hỗ trợ tăng trưởng",
   "01:32 Kim loại 8121: Đóng cửa các hợp đồng giao dịch nhiều nhất phiên đêm",
@@ -3212,6 +3211,7 @@
   "22:52 Năng lượng 8410: Prio, PetroChina, TotalEnergies và ExxonMobil giành quyền mua lô hàng dầu thô trong cuộc đấu giá tại Brazil",
   "22:55 Nông sản 8411: Nga cho biết đã tấn công hai tàu chở hàng ở Biển Đen",
   "22:59 Nông sản 8412: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 17/12/2026",
-  "23:00 Nông sản 8413: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 17/12/2026"
+  "23:00 Nông sản 8413: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 17/12/2026",
+  "23:14 Năng lượng 8414: Bộ trưởng Dầu mỏ Iran Hamid Bovard đã bổ nhiệm Farouk Alikhani làm quyền Giám đốc Công ty Dầu khí Quốc gia Iran (NIOC), theo trang tin của Bộ Dầu mỏ"
  ]
 }
