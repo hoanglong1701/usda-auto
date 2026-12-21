@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15523,
+  "SFI Thông tin FA": 15524,
   "SFI - Báo cáo hàng hóa": 475,
-  "SFI Thông tin Nông sản": 2112
+  "SFI Thông tin Nông sản": 2113
  },
  "hash": [
-  "ade1cb155b8b",
-  "110a1190f20e",
-  "b474afb9b408",
   "14d9d5d8bda3",
   "f2aab191d641",
   "9a9774a4d0eb",
@@ -3009,13 +3006,13 @@
   "2a7319a030f6",
   "3eea2d135ff2",
   "bba78dd1ec19",
-  "2184a45f5bc6"
+  "2184a45f5bc6",
+  "76e52005b3fc",
+  "f491414e6f75",
+  "3574966468b9"
  ],
- "luot": "2026-12-21 13:25",
+ "luot": "2026-12-21 13:30",
  "bai": [
-  "18:30 Vĩ mô 8040: Ziegmann (ECB): Giá năng lượng cần giảm nhanh hơn để tránh việc phải tăng lãi suất trong năm 2027",
-  "18:46 Năng lượng 8041: Theo Trung Quốc, tổng sản lượng năng lượng đạt 5,2 tỷ tấn quy đổi than",
-  "19:00 Kim loại 8042: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,85% xuống 788,58 nhân dân tệ/gram, còn bạc T+D giảm 1,0% xuống 10.165 nhân dân tệ/kg vào đầu phiên giao…",
   "19:01 Vĩ mô 8043: Wunsch (ECB): ECB tự tin hơn vào dự báo kinh tế khi đã phản ánh tốt hơn tiền lương thực tế",
   "19:06 Vĩ mô 8045: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Kỳ vọng tăng trưởng kinh tế Nga năm 2026 vẫn duy trì dưới 1%",
   "19:09 Nông sản 8048: Các nhà sản xuất ethanol đề nghị cấm xuất khẩu gạo tấm một năm và dành 4 triệu tấn cho nhà máy chưng cất",
@@ -3212,6 +3209,9 @@
   "12:13 Nông sản 8321: Bộ Quốc phòng Nga cho biết đã tấn công một tàu chở hàng quân sự ở Biển Đen",
   "12:58 Nông sản 8322: Giá lúa mì giảm khi gieo trồng vụ Rabi tại Ấn Độ chậm tiến độ, 21/12/2026",
   "13:18 Vĩ mô 8323: Theo UBS, thị trường trái phiếu đang tìm được trạng thái cân bằng mới",
-  "13:24 Vĩ mô 8324: UBS kỳ vọng lợi suất trái phiếu Kho bạc Mỹ 10 năm ổn định ở mức 4,50%-5%"
+  "13:24 Vĩ mô 8324: UBS kỳ vọng lợi suất trái phiếu Kho bạc Mỹ 10 năm ổn định ở mức 4,50%-5%",
+  "13:28 Nông sản 8325: Giá lúa mì Ấn Độ giảm nhẹ ngày 21/12/2026 0,105 EUR/kg FOB",
+  "13:28 Nông sản 8326: Giá gạo tẻ Ấn Độ đi ổn định ở mức 0,76 euro/kg FOB ngày 21/12/2026, do các nhà máy xay mua vào hỗ trợ giá trong bối cảnh sản lượng giảm và quy định xuất khẩu…",
+  "13:28 Nông sản 8327: Giá tinh bột ngô Ấn Độ ổn định ở mức 1,319 euro/kg FOB ngày 21/12/2026"
  ]
 }
