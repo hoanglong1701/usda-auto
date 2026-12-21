@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15574,
+  "SFI Thông tin FA": 15575,
   "SFI - Báo cáo hàng hóa": 475,
   "SFI Thông tin Nông sản": 2127
  },
  "hash": [
-  "1317129cfc22",
   "ef11cd9e12f8",
   "d95312737d36",
   "ba265624d81f",
@@ -3009,11 +3008,11 @@
   "90f8ef343300",
   "8d990e82f0ed",
   "bd29bb6a741a",
-  "aff1ee351ebd"
+  "aff1ee351ebd",
+  "ce7743943dfd"
  ],
- "luot": "2026-12-21 19:05",
+ "luot": "2026-12-21 19:10",
  "bai": [
-  "21:27 Vĩ mô 8090: Đầu tư AI thúc đẩy nhập khẩu khi thâm hụt tài khoản vãng lai của Mỹ tăng vọt 39%",
   "21:32 Năng lượng 8091: Houthi tuyên bố tấn công một nhà máy lọc dầu tại Riyadh",
   "21:32 Nông sản 8092: Tin gạo hàng đầu: Lệnh cấm xuất khẩu và lạm phát đối với các hộ gia đình Ấn Độ",
   "21:34 Năng lượng 8093: Theo các đại lý cảng và dữ liệu theo dõi, lượng dầu xuất khẩu qua đường ống Caspian (CPC) trong tuần này đạt 2,5 triệu thùng/ngày",
@@ -3212,6 +3211,7 @@
   "19:01 Năng lượng 8383: Theo JODI, xuất khẩu sản phẩm dầu của Saudi Arabia tăng 345.000 thùng/ngày trong tháng 10, lên 1,293 triệu thùng/ngày",
   "19:02 Năng lượng 8384: Theo JODI, sản lượng lọc dầu thô nội địa của Saudi Arabia tăng 151.000 thùng/ngày trong tháng 10, đạt 2,4361 triệu thùng/ngày",
   "19:02 Kim loại 8385: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,75% xuống 789,37 nhân dân tệ/gram, bạc T+D giảm 0,6% xuống 10.229 nhân dân tệ/kg trong phiên giao dịch…",
-  "19:04 Nông sản 8386: Thiệt hại trong ngành chăn nuôi hạn chế nhu cầu khô đậu tương tại Trung Quốc"
+  "19:04 Nông sản 8386: Thiệt hại trong ngành chăn nuôi hạn chế nhu cầu khô đậu tương tại Trung Quốc",
+  "19:06 Vĩ mô 8387: Maxwell (VT Markets): Dữ liệu PCE lạm phát Mỹ hôm thứ Tư có thể gây biến động mạnh cho lợi suất trái phiếu Kho bạc Mỹ và đồng USD"
  ]
 }
