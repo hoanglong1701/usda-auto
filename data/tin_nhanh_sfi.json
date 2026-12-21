@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15536,
+  "SFI Thông tin FA": 15537,
   "SFI - Báo cáo hàng hóa": 475,
-  "SFI Thông tin Nông sản": 2120
+  "SFI Thông tin Nông sản": 2121
  },
  "hash": [
-  "764c949942e7",
   "13cdab1c2d6c",
   "f6d16c70b7d4",
   "fe1061a0e905",
@@ -3009,11 +3008,11 @@
   "b791249b2b5f",
   "9745abcd55a7",
   "18aad11cbadc",
-  "9b0a2e9f2139"
+  "9b0a2e9f2139",
+  "27ddf9ebe859"
  ],
- "luot": "2026-12-21 14:45",
+ "luot": "2026-12-21 14:50",
  "bai": [
-  "19:30 Vĩ mô 8063: Các thành viên mới của hội đồng BOJ có thể khiến việc tăng lãi suất năm 2027 phức tạp hơn",
   "19:36 Năng lượng 8064: Dung lượng lưu trữ năng lượng mới của Trung Quốc dự kiến vượt 180 GW vào cuối năm, đạt mục tiêu sớm một năm",
   "19:46 Vĩ mô 8065: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Thị trường lao động đang dần nới lỏng",
   "19:50 Nông sản 8066: Sản lượng lúa mì và lúa mạch của Tây Australia dự kiến giảm trong khi sản lượng cải dầu tăng",
@@ -3212,6 +3211,7 @@
   "14:31 Kim loại 8352: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải giảm 0,75% xuống 789,37 nhân dân tệ/gram khi đóng cửa phiên thứ Hai; bạc T+D giảm 0,19% xuống 10.248 nhân dân…",
   "14:36 Nguyên liệu công nghiệp 8353: Giá dầu cọ tăng tại châu Âu, 21/12/2026",
   "14:41 Nông sản 8354: Giá ngô nội địa Trung Quốc đối mặt áp lực giảm",
-  "14:41 Nguyên liệu công nghiệp 8355: Liberia hướng tới xuất khẩu 200.000 tấn cao su"
+  "14:41 Nguyên liệu công nghiệp 8355: Liberia hướng tới xuất khẩu 200.000 tấn cao su",
+  "14:48 Nguyên liệu công nghiệp 8356: Chương trình nhiên liệu sinh học B50 của Indonesia có thể làm thắt chặt nguồn cung dầu cọ, hỗ trợ giá toàn cầu"
  ]
 }
