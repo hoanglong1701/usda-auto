@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15580,
+  "SFI Thông tin FA": 15581,
   "SFI - Báo cáo hàng hóa": 475,
   "SFI Thông tin Nông sản": 2129
  },
  "hash": [
-  "3babdc281d9e",
   "ac73f88e47f1",
   "cb731bb65d2a",
   "1f3ace8347cf",
@@ -3009,11 +3008,11 @@
   "ac63076d4e46",
   "263381c76f33",
   "6aaf62652aee",
-  "65aa22fcd526"
+  "65aa22fcd526",
+  "9a2ba4b88f68"
  ],
- "luot": "2026-12-21 20:00",
+ "luot": "2026-12-21 20:05",
  "bai": [
-  "22:00 Vĩ mô 8095: Kỳ vọng lạm phát 1 năm cuối cùng của Mỹ tháng 12: 3,5% | Dự báo: 3,4%; Kỳ trước: 3,5%",
   "22:00 Vĩ mô 8096: Kỳ vọng lạm phát 5-10 năm cuối cùng của Mỹ tháng 12: 3,2% | Dự báo: 3,20%; Kỳ trước: 3,20%",
   "22:05 Nông sản 8097: Theo Interfax, Nga cho biết đã tấn công hai tàu ở Biển Đen và gần Chornomorsk",
   "22:07 Năng lượng 8098: Nguồn cung tăng và nhu cầu yếu gây áp lực lên thị trường dầu hạt cải của Trung Quốc",
@@ -3212,6 +3211,7 @@
   "19:34 Nông sản 8388: Nhu cầu nhiên liệu sinh học tăng thúc đẩy sự phát triển của thị trường dầu ngô kỹ thuật tại Brazil",
   "19:55 Vĩ mô 8389: Lãi suất qua đêm liên ngân hàng Anh vượt lãi suất điều hành của BoE lần đầu tiên kể từ năm 2020",
   "19:58 Vĩ mô 8390: Semafor: Fed New York đã hoàn tất việc rà soát mức độ phơi nhiễm của các ngân hàng đối với tín dụng tư nhân",
-  "20:00 Nguyên liệu công nghiệp 8391: Phần lớn các hợp đồng tương lai nội địa được giao dịch tích cực giảm khi bắt đầu phiên đêm"
+  "20:00 Nguyên liệu công nghiệp 8391: Phần lớn các hợp đồng tương lai nội địa được giao dịch tích cực giảm khi bắt đầu phiên đêm",
+  "20:03 Năng lượng 8392: Khối lượng giao dịch quyền chọn dầu Brent trên ICE đạt mức kỷ lục hằng năm trong năm 2026"
  ]
 }
