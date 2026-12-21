@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15591,
+  "SFI Thông tin FA": 15593,
   "SFI - Báo cáo hàng hóa": 476,
   "SFI Thông tin Nông sản": 2130
  },
  "hash": [
-  "d0a906b039cd",
   "0531ab04d008",
   "b974ff77dbab",
   "4e93582c53fc",
@@ -3009,11 +3008,11 @@
   "f605ef81977b",
   "fa84d12573c0",
   "7009398507ef",
-  "f750b7ec66b0"
+  "f750b7ec66b0",
+  "3d751cfe8a6f"
  ],
- "luot": "2026-12-21 21:15",
+ "luot": "2026-12-21 21:20",
  "bai": [
-  "23:17 Năng lượng 8105: Edison: QatarEnergy gia hạn tình trạng bất khả kháng đến đầu tháng 5 năm 2027",
   "23:19 Năng lượng 8106: Wadephul (Bộ trưởng Ngoại giao Đức): Iran không được đe dọa tự do hàng hải. Đức sẵn sàng hỗ trợ đảm bảo an toàn đi qua eo biển Hormuz",
   "23:27 Nông sản 8107: Nga sẽ bù đắp tới 71% chi phí mua ngũ cốc từ các vùng lãnh thổ Ukraine bị chiếm đóng nhằm thúc đẩy nhu cầu",
   "23:40 Năng lượng 8108: Theo các nguồn tin, nhà máy lọc dầu Tipco của Thái Lan đang tìm kiếm thỏa thuận cung ứng để nhập khẩu dầu thô Venezuela",
@@ -3212,6 +3211,7 @@
   "20:30 Vĩ mô 8398: Chỉ số Hoạt động Kinh tế Quốc gia của Chicago Fed (CFNAI) tháng 11 giảm xuống -0,15; số liệu kỳ trước được điều chỉnh thành 0 từ mức -0.06",
   "20:34 Nông sản 8399: Ấn Độ có thể mất 38 triệu tấn ngũ cốc và đậu các loại do El Niño",
   "21:10 Năng lượng 8400: Novak (Phó Thủ tướng Nga): Xuất khẩu khí đốt của Nga dự kiến tăng lên 155 tỷ mét khối trong năm 2026",
-  "21:11 Nông sản 8401: Ngày 21/12/2026, USDA đính chính các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 105.000 tấn ngô đến điểm đến chưa xác định"
+  "21:11 Nông sản 8401: Ngày 21/12/2026, USDA đính chính các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 105.000 tấn ngô đến điểm đến chưa xác định",
+  "21:17 Kim loại 8402: Giá vàng giao ngay giảm hơn 1% trong phiên, xuống 3.621,11 USD/ounce"
  ]
 }
