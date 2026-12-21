@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15511,
+  "SFI Thông tin FA": 15512,
   "SFI - Báo cáo hàng hóa": 471,
-  "SFI Thông tin Nông sản": 2110
+  "SFI Thông tin Nông sản": 2111
  },
  "hash": [
-  "64e0a7aa94a2",
   "c80be9c825ba",
   "0bd2c91889fd",
   "00eec0d1eddf",
@@ -3009,11 +3008,11 @@
   "2ab193e9fa27",
   "8824944c8f17",
   "083fbb1c4f12",
-  "6bd9d0a0f7af"
+  "6bd9d0a0f7af",
+  "45c215a41e25"
  ],
- "luot": "2026-12-21 10:30",
+ "luot": "2026-12-21 10:35",
  "bai": [
-  "18:02 Nguyên liệu công nghiệp 8031: Indonesia cắt giảm gần 35% xuất khẩu dầu cọ trong tháng 10",
   "18:02 Nông sản 8032: Ukraine tăng xuất khẩu lúa mạch sang EU hơn gấp ba lần và tiếp tục là nhà cung cấp lớn nhất",
   "18:03 Vĩ mô 8033: Khảo sát CBI: nhà sản xuất Anh kỳ vọng đơn hàng giảm, giá bán tăng mạnh",
   "18:06 Năng lượng 8034: Ủy ban lực lượng hải quân EU nghi ngờ tàu chở dầu của hạm đội bóng tối của Nga bên ngoài vùng biển châu Âu",
@@ -3212,6 +3211,7 @@
   "09:12 Vĩ mô 8262: Goldman: BOJ có thể tăng lãi suất lần nữa vào tháng 3/2027",
   "09:26 Kim loại 8263: Vàng tăng nhờ đồng USD suy yếu trước các số liệu lạm phát quan trọng của Mỹ",
   "09:30 Năng lượng 8264: Hợp đồng than cốc luyện kim chính và tro soda tương lai đều tăng 2% trong phiên, lần lượt lên 1.406 nhân dân tệ/tấn và 1.025 nhân dân tệ/tấn",
-  "09:52 Kim loại 8267: Đồng phục hồi từ mức thấp nhất một năm nhờ đồng USD yếu và lo ngại nguồn cung từ Chile"
+  "09:52 Kim loại 8267: Đồng phục hồi từ mức thấp nhất một năm nhờ đồng USD yếu và lo ngại nguồn cung từ Chile",
+  "10:30 Vĩ mô 8269: Các hợp đồng hàng hóa Trung Quốc biến động trái chiều khi đóng cửa buổi sáng"
  ]
 }
