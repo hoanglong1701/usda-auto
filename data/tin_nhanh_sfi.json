@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15509,
+  "SFI Thông tin FA": 15510,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2110
  },
  "hash": [
-  "70aa502942f3",
   "71cf04097f9f",
   "64e0a7aa94a2",
   "c80be9c825ba",
@@ -3009,11 +3008,11 @@
   "4650161bb44b",
   "609aa38a9e4e",
   "2ab193e9fa27",
-  "8824944c8f17"
+  "8824944c8f17",
+  "083fbb1c4f12"
  ],
- "luot": "2026-12-21 09:30",
+ "luot": "2026-12-21 09:35",
  "bai": [
-  "17:45 Kim loại 8029: Fitch nhận định về nhu cầu thép toàn cầu năm 2027: Nhu cầu thép giảm tại Trung Quốc có thể được bù đắp bởi tăng trưởng ở các thị trường trọng điểm khác",
   "18:02 Nông sản 8030: Lúa mì Nga đang mất dần lợi thế về giá trên thị trường thế giới",
   "18:02 Nguyên liệu công nghiệp 8031: Indonesia cắt giảm gần 35% xuất khẩu dầu cọ trong tháng 10",
   "18:02 Nông sản 8032: Ukraine tăng xuất khẩu lúa mạch sang EU hơn gấp ba lần và tiếp tục là nhà cung cấp lớn nhất",
@@ -3212,6 +3211,7 @@
   "08:33 Vĩ mô 8260: PBOC phát hành 60 tỷ nhân dân tệ tín phiếu ngân hàng trung ương",
   "08:36 Nông sản 8261: Đậu tương tăng phiên thứ 4 liên tiếp nhờ thời tiết Brazil và nhu cầu",
   "09:12 Vĩ mô 8262: Goldman: BOJ có thể tăng lãi suất lần nữa vào tháng 3/2027",
-  "09:26 Kim loại 8263: Vàng tăng nhờ đồng USD suy yếu trước các số liệu lạm phát quan trọng của Mỹ"
+  "09:26 Kim loại 8263: Vàng tăng nhờ đồng USD suy yếu trước các số liệu lạm phát quan trọng của Mỹ",
+  "09:30 Năng lượng 8264: Hợp đồng than cốc luyện kim chính và tro soda tương lai đều tăng 2% trong phiên, lần lượt lên 1.406 nhân dân tệ/tấn và 1.025 nhân dân tệ/tấn"
  ]
 }
