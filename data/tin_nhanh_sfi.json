@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15501,
+  "SFI Thông tin FA": 15502,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2109
  },
  "hash": [
-  "84f7709c61f5",
   "31cc179f64a8",
   "04ee8d95441c",
   "e35501a844a0",
@@ -3009,11 +3008,11 @@
   "050ce9296cbc",
   "ef1e0a96ac8c",
   "1ce08197b03b",
-  "3a2dd2e7a470"
+  "3a2dd2e7a470",
+  "47cbd9b1ddf7"
  ],
- "luot": "2026-12-21 08:05",
+ "luot": "2026-12-21 08:10",
  "bai": [
-  "17:31 Vĩ mô 8021: Ngân hàng Trung ương Nga cho biết nhu cầu tổng cầu cần duy trì ở mức vừa phải để lạm phát cơ bản có thể tiếp tục giảm",
   "17:31 Vĩ mô 8022: Ngân hàng Trung ương Nga ước tính tốc độ tăng giá cơ bản chưa giảm, vẫn ở mức 5%-7% hằng năm, chủ yếu do các ràng buộc về năng lực sản xuất ở một số ngành kéo…",
   "17:31 Vĩ mô 8023: Bundesbank nâng dự báo tăng trưởng 2027, cảnh báo lạm phát dai dẳng hơn",
   "17:31 Vĩ mô 8024: Ngân hàng Trung ương Nga cho biết kỳ vọng lạm phát vẫn ở mức cao và áp lực giá đã gia tăng. Nền kinh tế được kỳ vọng duy trì tăng trưởng vừa phải trong nửa…",
@@ -3212,6 +3211,7 @@
   "07:39 Năng lượng 8250: Sự cố tại eo biển Hormuz: tàu chở dầu bị vật thể không rõ tấn công",
   "08:00 Vĩ mô 8253: Các hợp đồng tương lai tại Trung Quốc đại lục biến động trái chiều khi mở cửa",
   "08:00 Vĩ mô 8254: Số liệu kinh tế tháng 12 ở Trung Quốc: Lãi suất cho vay cơ bản 5 năm: 3,5% | dự báo 3,5% | trước 3,5%",
-  "08:01 Kim loại 8255: Giá vàng giao dịch kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,07% lên 795,83 nhân dân tệ/gram trong giao dịch đầu phiên thứ Hai ngày 21/12"
+  "08:01 Kim loại 8255: Giá vàng giao dịch kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,07% lên 795,83 nhân dân tệ/gram trong giao dịch đầu phiên thứ Hai ngày 21/12",
+  "08:10 Kim loại 8256: Hợp đồng lithium carbonate kỳ hạn gần nhất tại Trung Quốc giảm 2% trong phiên xuống 89.940 nhân dân tệ/tấn"
  ]
 }
