@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15499,
+  "SFI Thông tin FA": 15501,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2109
  },
  "hash": [
-  "c3004dc48e52",
-  "9614109ec9f1",
   "84f7709c61f5",
   "31cc179f64a8",
   "04ee8d95441c",
@@ -3009,12 +3007,12 @@
   "7ee60281e83c",
   "fcf0aaab03aa",
   "050ce9296cbc",
-  "ef1e0a96ac8c"
+  "ef1e0a96ac8c",
+  "1ce08197b03b",
+  "3a2dd2e7a470"
  ],
- "luot": "2026-12-21 08:00",
+ "luot": "2026-12-21 08:05",
  "bai": [
-  "17:30 Vĩ mô 8019: Ngân hàng Trung ương Nga sẽ đánh giá tại cuộc họp sắp tới liệu có cần tăng lãi suất chính sách hay không, dựa trên lạm phát, kỳ vọng lạm phát và phân tích rủi…",
-  "17:30 Vĩ mô 8020: Ngân hàng Trung ương Nga dự báo lạm phát hàng năm sẽ giảm xuống 4,0% vào năm 2027 và duy trì ở mức mục tiêu sau đó, theo chính sách tiền tệ hiện tại",
   "17:31 Vĩ mô 8021: Ngân hàng Trung ương Nga cho biết nhu cầu tổng cầu cần duy trì ở mức vừa phải để lạm phát cơ bản có thể tiếp tục giảm",
   "17:31 Vĩ mô 8022: Ngân hàng Trung ương Nga ước tính tốc độ tăng giá cơ bản chưa giảm, vẫn ở mức 5%-7% hằng năm, chủ yếu do các ràng buộc về năng lực sản xuất ở một số ngành kéo…",
   "17:31 Vĩ mô 8023: Bundesbank nâng dự báo tăng trưởng 2027, cảnh báo lạm phát dai dẳng hơn",
@@ -3212,6 +3210,8 @@
   "06:25 Năng lượng 8248: Cơ quan Thương mại Hàng hải Anh (UKMTO) đã nhận được báo cáo về một sự cố tại eo biển Hormuz",
   "07:17 Vĩ mô 8249: Theo ước tính, PBOC có khả năng đặt tỷ giá trung tâm nhân dân tệ ở mức 6,7104 CNY/USD",
   "07:39 Năng lượng 8250: Sự cố tại eo biển Hormuz: tàu chở dầu bị vật thể không rõ tấn công",
-  "08:00 Vĩ mô 8253: Các hợp đồng tương lai tại Trung Quốc đại lục biến động trái chiều khi mở cửa"
+  "08:00 Vĩ mô 8253: Các hợp đồng tương lai tại Trung Quốc đại lục biến động trái chiều khi mở cửa",
+  "08:00 Vĩ mô 8254: Số liệu kinh tế tháng 12 ở Trung Quốc: Lãi suất cho vay cơ bản 5 năm: 3,5% | dự báo 3,5% | trước 3,5%",
+  "08:01 Kim loại 8255: Giá vàng giao dịch kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,07% lên 795,83 nhân dân tệ/gram trong giao dịch đầu phiên thứ Hai ngày 21/12"
  ]
 }
