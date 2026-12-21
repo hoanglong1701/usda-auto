@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15611,
+  "SFI Thông tin FA": 15613,
   "SFI - Báo cáo hàng hóa": 480,
   "SFI Thông tin Nông sản": 2134
  },
  "hash": [
-  "4c45bfb2539b",
   "ff1a56fb67be",
   "2643cc1d479b",
   "fa49d71f2a1c",
@@ -3009,11 +3008,11 @@
   "268b8276f886",
   "24e933cf82a2",
   "e0f6fb412c05",
-  "6338acd6f8ae"
+  "6338acd6f8ae",
+  "ff5a9289d594"
  ],
- "luot": "2026-12-21 23:20",
+ "luot": "2026-12-21 23:25",
  "bai": [
-  "01:05 Năng lượng 8119: Theo Baker Hughes, số giàn khoan dầu khí Mỹ trong tuần kết thúc ngày 18/12 tăng lên 612 giàn, từ mức 608 giàn trước đó, đánh dấu tuần tăng thứ hai liên tiếp",
   "01:08 Vĩ mô 8120: CBO Mỹ chứng kiến ​​Fed tiếp tục tăng lãi suất vào năm 2027, đầu tư AI hỗ trợ tăng trưởng",
   "01:32 Kim loại 8121: Đóng cửa các hợp đồng giao dịch nhiều nhất phiên đêm",
   "01:34 Năng lượng 8122: Theo ICE, trong tuần kết thúc ngày 15/12, nhà đầu cơ giảm vị thế mua ròng đối với dầu Brent 39.455 hợp đồng xuống 100.557 hợp đồng",
@@ -3212,6 +3211,7 @@
   "22:55 Nông sản 8411: Nga cho biết đã tấn công hai tàu chở hàng ở Biển Đen",
   "22:59 Nông sản 8412: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 17/12/2026",
   "23:00 Nông sản 8413: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 17/12/2026",
-  "23:14 Năng lượng 8414: Bộ trưởng Dầu mỏ Iran Hamid Bovard đã bổ nhiệm Farouk Alikhani làm quyền Giám đốc Công ty Dầu khí Quốc gia Iran (NIOC), theo trang tin của Bộ Dầu mỏ"
+  "23:14 Năng lượng 8414: Bộ trưởng Dầu mỏ Iran Hamid Bovard đã bổ nhiệm Farouk Alikhani làm quyền Giám đốc Công ty Dầu khí Quốc gia Iran (NIOC), theo trang tin của Bộ Dầu mỏ",
+  "23:21 Vĩ mô 8415: Kho bạc Tây Ban Nha dự kiến phát hành ròng nợ 60 tỷ euro trong năm 2027"
  ]
 }
