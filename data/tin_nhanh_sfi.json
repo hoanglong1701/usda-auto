@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15641,
+  "SFI Thông tin FA": 15644,
   "SFI - Báo cáo hàng hóa": 482,
-  "SFI Thông tin Nông sản": 2138
+  "SFI Thông tin Nông sản": 2139
  },
  "hash": [
-  "bfbd1b3c62f8",
-  "2d82ad179514",
   "27e96fd2460a",
   "ffec58ef8164",
   "e5f908bd4616",
@@ -3009,12 +3007,12 @@
   "8d6b3c114ca2",
   "b434a6e262d5",
   "97bd00ae8ac6",
-  "12b8b8290b1e"
+  "12b8b8290b1e",
+  "b32dbf6f2d6a",
+  "63a6d30b8d77"
  ],
- "luot": "2026-12-22 02:25",
+ "luot": "2026-12-22 02:30",
  "bai": [
-  "03:30 Nông sản 8133: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 16/12/2026",
-  "03:30 Năng lượng 8134: Theo CFTC, trong tuần kết thúc ngày 16/12, nhà đầu cơ giảm vị thế mua ròng đối với dầu WTI 1.318 hợp đồng xuống 39.173 hợp đồng",
   "03:31 Kim loại 8135: Theo CFTC, trong tuần kết thúc ngày 16/12, nhà đầu cơ giảm vị thế mua ròng đối với đồng COMEX 1.241 hợp đồng xuống 22.703 hợp đồng",
   "03:31 Kim loại 8136: Theo CFTC, trong tuần kết thúc ngày 16/12, nhà đầu cơ giảm vị thế mua ròng đối với vàng COMEX 993 hợp đồng xuống 108.566 hợp đồng",
   "03:31 Năng lượng 8137: Theo CFTC, trong tuần kết thúc ngày 16/12, nhà đầu cơ tăng vị thế bán ròng đối với khí tự nhiên tại bốn thị trường lớn NYMEX và ICE thêm 493 hợp đồng lên…",
@@ -3212,6 +3210,8 @@
   "01:28 Nông sản 8424: Thị trường ngũ cốc CBOT: Ngô và đậu tương cùng tăng giá vào thứ Hai nhờ thời tiết Brazil hỗ trợ",
   "01:30 Kim loại 8425: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,84% xuống 783 nhân dân tệ/gram khi đóng cửa phiên giao dịch buổi tối thứ Hai ngày 21/12, trong khi bạc…",
   "01:56 Nguyên liệu công nghiệp 8426: Căng thẳng mùa vụ ca cao tại Tây Phi đẩy giá tăng mạnh",
-  "02:14 Nông sản 8427: Brazil hướng tới vụ đậu tương và ngô kỷ lục trong năm 2027: tác động đối với nông dân Mỹ"
+  "02:14 Nông sản 8427: Brazil hướng tới vụ đậu tương và ngô kỷ lục trong năm 2027: tác động đối với nông dân Mỹ",
+  "02:26 Nguyên liệu công nghiệp 8428: Giá đường giảm do sản lượng đường Brazil mạnh",
+  "02:27 Vĩ mô 8429: Thủ tướng Ukraine cho biết Ban Điều hành IMF dự kiến phê duyệt khoản giải ngân gần 1,6 tỷ USD vào ngày mai"
  ]
 }
