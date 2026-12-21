@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15600,
+  "SFI Thông tin FA": 15601,
   "SFI - Báo cáo hàng hóa": 476,
   "SFI Thông tin Nông sản": 2133
  },
  "hash": [
-  "d7607f415b54",
   "b83e45b2eea4",
   "72350f8fe9f5",
   "94e9c44a63aa",
@@ -3009,11 +3008,11 @@
   "685b65f3961f",
   "fcac52de7e57",
   "e3dafe62ca2f",
-  "3c2fd07821f7"
+  "3c2fd07821f7",
+  "59c39d847c8f"
  ],
- "luot": "2026-12-21 22:20",
+ "luot": "2026-12-21 22:25",
  "bai": [
-  "23:55 Vĩ mô 8111: Thành viên Hội đồng Thống đốc ECB Moulin nhận thấy không có dấu hiệu của vòng xoáy lạm phát, nhưng cho biết cần cảnh giác",
   "00:08 Nguyên liệu công nghiệp 8112: Giá cà phê toàn cầu giảm tháng thứ ba liên tiếp do nguồn cung tăng",
   "00:08 Nông sản 8113: Theo Abiove, xuất khẩu đậu tương của Brazil năm 2027 dự kiến thấp hơn, trong khi lượng nghiền tăng lên",
   "00:30 Năng lượng 8114: Fitch dự báo căng thẳng Trung Đông giảm bớt trong năm 2027, hỗ trợ phục hồi khu vực",
@@ -3212,6 +3211,7 @@
   "21:29 Vĩ mô 8403: Lợi suất trái phiếu Kho bạc Mỹ tiếp tục tăng, kỳ hạn 10 năm tăng gần 5 điểm cơ bản trong phiên lên mức 5,025%",
   "21:37 Nông sản 8404: Giá gạo bán buôn tại Ấn Độ duy trì ổn định; đề xuất thuế xuất khẩu 30% làm gia tăng bất định trên thị trường",
   "22:01 Nông sản 8405: Vào thời điểm đóng cửa lúc 23:00, phần lớn các hợp đồng tương lai nội địa được giao dịch tích cực đều giảm",
-  "22:07 Nông sản 8406: Đậu tương tiến sát mốc 13 USD khi thời tiết khô hạn tại Brazil đẩy giá ngô và lúa mì tương lai tại Chicago tăng"
+  "22:07 Nông sản 8406: Đậu tương tiến sát mốc 13 USD khi thời tiết khô hạn tại Brazil đẩy giá ngô và lúa mì tương lai tại Chicago tăng",
+  "22:21 Năng lượng 8407: Xuất khẩu dầu thô của Saudi Arabia trong tháng 10 đạt mức cao nhất trong tám tháng, theo số liệu công bố"
  ]
 }
