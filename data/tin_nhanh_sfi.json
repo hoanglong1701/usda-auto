@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15507,
+  "SFI Thông tin FA": 15508,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2110
  },
  "hash": [
-  "04d3a4e82d3d",
   "68bd5feb3c4d",
   "70aa502942f3",
   "71cf04097f9f",
@@ -3009,11 +3008,11 @@
   "00dfd0d719f3",
   "96118d80e13f",
   "4650161bb44b",
-  "609aa38a9e4e"
+  "609aa38a9e4e",
+  "2ab193e9fa27"
  ],
- "luot": "2026-12-21 09:10",
+ "luot": "2026-12-21 09:15",
  "bai": [
-  "17:41 Năng lượng 8027: Giám đốc điều hành Ryanair cho biết giá nhiên liệu không phòng hộ bình quân dự kiến ở mức 100-110 USD năm tới, đòi hỏi tăng 10% giá vé",
   "17:41 Năng lượng 8028: Theo Điện Kremlin, các tuyến đường thay thế cung cấp nhiên liệu và lương thực cho Crimea vẫn hoạt động",
   "17:45 Kim loại 8029: Fitch nhận định về nhu cầu thép toàn cầu năm 2027: Nhu cầu thép giảm tại Trung Quốc có thể được bù đắp bởi tăng trưởng ở các thị trường trọng điểm khác",
   "18:02 Nông sản 8030: Lúa mì Nga đang mất dần lợi thế về giá trên thị trường thế giới",
@@ -3212,6 +3211,7 @@
   "08:31 Vĩ mô 8258: WBG nâng dự báo tăng trưởng kinh tế Trung Quốc năm 2026 lên 4,5%",
   "08:32 Năng lượng 8259: Giá dầu tăng do lo ngại nguồn cung bị ảnh hưởng bởi các cuộc tấn công tại Trung Đông",
   "08:33 Vĩ mô 8260: PBOC phát hành 60 tỷ nhân dân tệ tín phiếu ngân hàng trung ương",
-  "08:36 Nông sản 8261: Đậu tương tăng phiên thứ 4 liên tiếp nhờ thời tiết Brazil và nhu cầu"
+  "08:36 Nông sản 8261: Đậu tương tăng phiên thứ 4 liên tiếp nhờ thời tiết Brazil và nhu cầu",
+  "09:12 Vĩ mô 8262: Goldman: BOJ có thể tăng lãi suất lần nữa vào tháng 3/2027"
  ]
 }
