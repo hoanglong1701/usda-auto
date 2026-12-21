@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15531,
+  "SFI Thông tin FA": 15533,
   "SFI - Báo cáo hàng hóa": 475,
-  "SFI Thông tin Nông sản": 2117
+  "SFI Thông tin Nông sản": 2118
  },
  "hash": [
-  "0cc75c8a16cf",
   "93c2d9d31fa0",
   "a4f483ee6c7d",
   "893fb67e4924",
@@ -3009,11 +3008,11 @@
   "b0f55e60fb9d",
   "1d2981a78efd",
   "5a1ded3f06c6",
-  "8e71400dce4f"
+  "8e71400dce4f",
+  "b8e8084baa29"
  ],
- "luot": "2026-12-21 14:25",
+ "luot": "2026-12-21 14:30",
  "bai": [
-  "19:15 Vĩ mô 8058: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Lãi suất chính sách nhiều khả năng sẽ được duy trì ở mức cao trong năm tới",
   "19:16 Vĩ mô 8059: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Cắt giảm lãi suất vẫn không nằm trong kế hoạch tại cuộc họp tháng 2",
   "19:21 Nguyên liệu công nghiệp 8060: Ngành đường châu Âu suy giảm khi các nhà máy đóng cửa và nông dân bỏ trồng",
   "19:22 Vĩ mô 8061: Wunsch (ECB): Có thể cần thắt chặt thêm để đưa lạm phát về mục tiêu 2% vào năm 2029",
@@ -3212,6 +3211,7 @@
   "14:05 Nguyên liệu công nghiệp 8331: Dư cung dầu cọ Malaysia ép người trồng, nhà máy giảm mua",
   "14:05 Nguyên liệu công nghiệp 8332: Giá CPO sẽ giao dịch trong khoảng từ 4,350 RM đến 4,650 RM vào tháng 1 MPOC",
   "14:06 Vĩ mô 8333: Sakurai (cựu thành viên BOJ): BOJ sẽ nâng lãi suất lên 2,0% năm sau rồi tạm dừng",
-  "14:21 Nông sản 8350: Pháp dự kiến tăng nhập khẩu ngô 84% trong niên vụ 2026/27"
+  "14:21 Nông sản 8350: Pháp dự kiến tăng nhập khẩu ngô 84% trong niên vụ 2026/27",
+  "14:27 Nguyên liệu công nghiệp 8351: Giá dầu cọ cho thị trường EU có thể tăng 100 euro/tấn do yêu cầu của quy định EUDR"
  ]
 }
