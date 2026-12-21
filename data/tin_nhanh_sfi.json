@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15551,
+  "SFI Thông tin FA": 15554,
   "SFI - Báo cáo hàng hóa": 475,
-  "SFI Thông tin Nông sản": 2124
+  "SFI Thông tin Nông sản": 2125
  },
  "hash": [
-  "58638828d359",
-  "bb5f88960c6c",
   "f7449c92e25a",
   "3e192bd53e75",
   "42236190ee2d",
@@ -3009,12 +3007,12 @@
   "2c1f5659d544",
   "23fff488eab3",
   "badd0f7954fb",
-  "6a3111ac5eb2"
+  "6a3111ac5eb2",
+  "a269089d3993",
+  "bd5cd9b4c9da"
  ],
- "luot": "2026-12-21 17:15",
+ "luot": "2026-12-21 17:33",
  "bai": [
-  "20:26 Vĩ mô 8075: Hassett (Giám đốc Hội đồng Kinh tế Quốc gia Nhà Trắng): Bộ Tư pháp Mỹ đã cung cấp \"bằng chứng\" liên quan đến Thống đốc Fed Cook",
-  "20:30 Vĩ mô 8076: Thâm hụt tài khoản vãng lai Mỹ quý 3 mở rộng lên 361,4 tỷ USD | Dự báo: 320 tỷ USD; Kỳ trước: 260 tỷ USD (điều chỉnh từ 246 tỷ USD)",
   "20:35 Kim loại 8077: Giá vàng giao ngay giảm hơn 10 USD trong thời gian ngắn, xuống dưới 3.640 USD/ounce, và trong ngày đã giảm 1,48%",
   "20:35 Vĩ mô 8078: Williams (Fed): Fed đang thấy nhiều yếu tố phía cầu hơn đẩy lạm phát cao hơn",
   "20:37 Vĩ mô 8079: Williams (Fed): Triển vọng hiện tại thực tế ngụ ý rằng lãi suất sẽ tăng",
@@ -3212,6 +3210,8 @@
   "15:58 Vĩ mô 8365: Theo ngân hàng trung ương Hy Lạp, doanh thu du lịch tháng 10 đạt 2,43 tỷ euro, so với 2,264 tỷ euro của tháng 10/2025",
   "16:03 Kim loại 8366: Theo LME, tồn kho nhôm tăng 350 tấn, đồng tăng 4.375 tấn, kẽm giảm 375 tấn, thiếc giảm 50 tấn, chì giảm 2.075 tấn và niken giảm 6.192 tấn",
   "16:11 Nông sản 8367: Giá đậu tương lên mức cao nhất 2 tháng nhờ rủi ro thời tiết tại Brazil và nhu cầu mua hàng Mỹ",
-  "16:14 Năng lượng 8368: Houthi tấn công cảng Jizan của Saudi Arabia, làm một người thiệt mạng; hoạt động cảng không bị ảnh hưởng"
+  "16:14 Năng lượng 8368: Houthi tấn công cảng Jizan của Saudi Arabia, làm một người thiệt mạng; hoạt động cảng không bị ảnh hưởng",
+  "17:18 Nguyên liệu công nghiệp 8372: Theo Hiệp hội Dầu cọ Malaysia (MPOC), việc giảm thuế xuất khẩu dầu cọ thô (CPO) sẽ nâng cao tính cạnh tranh về giá của Malaysia trên thị trường toàn cầu",
+  "17:24 Nguyên liệu công nghiệp 8373: Phúc Sinh đầu tư 46 triệu USD xây dựng nhà máy cà phê hòa tan tại miền Nam Việt Nam"
  ]
 }
