@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15566,
+  "SFI Thông tin FA": 15568,
   "SFI - Báo cáo hàng hóa": 475,
-  "SFI Thông tin Nông sản": 2125
+  "SFI Thông tin Nông sản": 2126
  },
  "hash": [
-  "524dd38c88b9",
   "81d8ad46d8e4",
   "e212efa376ce",
   "22d950c64aed",
@@ -3009,11 +3008,11 @@
   "028346d40a95",
   "3bc5915e6207",
   "10bea82a74c5",
-  "cb76d39da851"
+  "cb76d39da851",
+  "f6f447db283b"
  ],
- "luot": "2026-12-21 18:40",
+ "luot": "2026-12-21 18:45",
  "bai": [
-  "20:50 Năng lượng 8082: Một tàu chở dầu bốc cháy cách bờ biển Biển Đen của Romania 6 hải lý",
   "20:50 Vĩ mô 8083: Hassett: Fed có thể hành động quá nhanh; Trump sẽ quyết định số phận của Thống đốc Cook",
   "20:56 Vĩ mô 8084: Trái phiếu Kho bạc Mỹ kéo dài giai đoạn kém hiệu quả tương đối so với tiền mặt tệ nhất nhiều năm, trong hơn 40 năm",
   "20:58 Vĩ mô 8085: Williams (Fed): Lạm phát do cầu đòi hỏi chính sách tiền tệ thắt chặt hơn",
@@ -3212,6 +3211,7 @@
   "18:07 Vĩ mô 8375: Các cơ quan quản lý Mỹ được cho là đã gác lại kế hoạch cải cách quy định thanh khoản ngân hàng trong bối cảnh bất đồng nội bộ",
   "18:19 Năng lượng 8376: Các nhà sản xuất dầu của Venezuela đối mặt nhiệm vụ lớn trong năm 2027 là sửa chữa hạ tầng để tăng sản lượng",
   "18:31 Năng lượng 8377: Sản lượng dầu thô Nga giảm xuống mức thấp nhất 23 năm do Ukraine tấn công nhà máy lọc dầu",
-  "18:35 Vĩ mô 8378: Mitsubishi UFJ Financial Group dự báo đồng đô la Mỹ đạt đỉnh vào đầu năm 2027"
+  "18:35 Vĩ mô 8378: Mitsubishi UFJ Financial Group dự báo đồng đô la Mỹ đạt đỉnh vào đầu năm 2027",
+  "18:42 Nông sản 8379: Giá gạo kỳ hạn của Mỹ lên mức cao nhất 18 năm khi nguồn cung toàn cầu thắt chặt"
  ]
 }
