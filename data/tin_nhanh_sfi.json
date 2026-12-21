@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15568,
+  "SFI Thông tin FA": 15569,
   "SFI - Báo cáo hàng hóa": 475,
   "SFI Thông tin Nông sản": 2126
  },
  "hash": [
-  "81d8ad46d8e4",
-  "e212efa376ce",
   "22d950c64aed",
   "d7962f6bdd83",
   "b76c10b8977a",
@@ -3009,12 +3007,12 @@
   "3bc5915e6207",
   "10bea82a74c5",
   "cb76d39da851",
-  "f6f447db283b"
+  "f6f447db283b",
+  "22bd4bd0de38",
+  "9dd8657a38ba"
  ],
- "luot": "2026-12-21 18:45",
+ "luot": "2026-12-21 18:50",
  "bai": [
-  "20:50 Vĩ mô 8083: Hassett: Fed có thể hành động quá nhanh; Trump sẽ quyết định số phận của Thống đốc Cook",
-  "20:56 Vĩ mô 8084: Trái phiếu Kho bạc Mỹ kéo dài giai đoạn kém hiệu quả tương đối so với tiền mặt tệ nhất nhiều năm, trong hơn 40 năm",
   "20:58 Vĩ mô 8085: Williams (Fed): Lạm phát do cầu đòi hỏi chính sách tiền tệ thắt chặt hơn",
   "20:59 Nguyên liệu công nghiệp 8086: ĐƯỜNG BRAZIL – UNICA – KỲ NỬA CUỐI THÁNG 09/2026",
   "21:03 Nông sản 8087: Ngày 18/12/2026, USDA xác nhận các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 110.000 tấn ngô đến điểm đến chưa xác định",
@@ -3212,6 +3210,8 @@
   "18:19 Năng lượng 8376: Các nhà sản xuất dầu của Venezuela đối mặt nhiệm vụ lớn trong năm 2027 là sửa chữa hạ tầng để tăng sản lượng",
   "18:31 Năng lượng 8377: Sản lượng dầu thô Nga giảm xuống mức thấp nhất 23 năm do Ukraine tấn công nhà máy lọc dầu",
   "18:35 Vĩ mô 8378: Mitsubishi UFJ Financial Group dự báo đồng đô la Mỹ đạt đỉnh vào đầu năm 2027",
-  "18:42 Nông sản 8379: Giá gạo kỳ hạn của Mỹ lên mức cao nhất 18 năm khi nguồn cung toàn cầu thắt chặt"
+  "18:42 Nông sản 8379: Giá gạo kỳ hạn của Mỹ lên mức cao nhất 18 năm khi nguồn cung toàn cầu thắt chặt",
+  "18:49 Năng lượng 8380: Tàu chở dầu bị đạn pháo không xác định đánh trúng cách Sohar 8 hải lý về phía bắc, Oman",
+  "18:49 Vĩ mô 8381: Pereira (ECB): Lạm phát tăng nhiều hơn dự kiến, nhưng các hiệu ứng vòng hai vẫn được kiểm soát"
  ]
 }
