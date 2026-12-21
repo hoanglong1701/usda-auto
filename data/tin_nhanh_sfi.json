@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15538,
+  "SFI Thông tin FA": 15539,
   "SFI - Báo cáo hàng hóa": 475,
   "SFI Thông tin Nông sản": 2122
  },
  "hash": [
-  "fe1061a0e905",
   "5865e84faa9a",
   "e614b20255c0",
   "9fc35a6d365a",
@@ -3009,11 +3008,11 @@
   "9b0a2e9f2139",
   "27ddf9ebe859",
   "5667a511ff3e",
-  "3439b5fdb6f7"
+  "3439b5fdb6f7",
+  "e3bbad714152"
  ],
- "luot": "2026-12-21 15:25",
+ "luot": "2026-12-21 15:30",
  "bai": [
-  "19:50 Nông sản 8066: Sản lượng lúa mì và lúa mạch của Tây Australia dự kiến giảm trong khi sản lượng cải dầu tăng",
   "19:56 Vĩ mô 8067: Nabiullina chưa bàn về nhiệm kỳ thứ tư",
   "20:00 Kim loại 8068: Phần lớn các hợp đồng tương lai Trung Quốc được giao dịch sôi động nhất giảm điểm khi bắt đầu phiên đêm",
   "20:01 Kim loại 8069: Ngân hàng Trung ương Nga nắm giữ 72,4 triệu ounce dự trữ vàng tính đến ngày 1/12",
@@ -3212,6 +3211,7 @@
   "14:41 Nguyên liệu công nghiệp 8355: Liberia hướng tới xuất khẩu 200.000 tấn cao su",
   "14:48 Nguyên liệu công nghiệp 8356: Chương trình nhiên liệu sinh học B50 của Indonesia có thể làm thắt chặt nguồn cung dầu cọ, hỗ trợ giá toàn cầu",
   "14:53 Nông sản 8357: Giá gạo (lúa) kỳ hạn tăng vọt lên mức cao nhất từ năm 2008 do rủi ro lạm phát mới",
-  "14:53 Nông sản 8358: Giá đậu tương tăng nhờ rủi ro thời tiết tại Brazil, 21/12/2026"
+  "14:53 Nông sản 8358: Giá đậu tương tăng nhờ rủi ro thời tiết tại Brazil, 21/12/2026",
+  "15:28 Năng lượng 8359: Nga dự kiến sản lượng LNG năm 2026 đi ngang ở mức 32,9 triệu tấn"
  ]
 }
