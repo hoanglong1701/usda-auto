@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15502,
+  "SFI Thông tin FA": 15503,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2109
  },
  "hash": [
-  "31cc179f64a8",
   "04ee8d95441c",
   "e35501a844a0",
   "a7aa10b8c09b",
@@ -3009,11 +3008,11 @@
   "ef1e0a96ac8c",
   "1ce08197b03b",
   "3a2dd2e7a470",
-  "47cbd9b1ddf7"
+  "47cbd9b1ddf7",
+  "e5c85d693d2e"
  ],
- "luot": "2026-12-21 08:20",
+ "luot": "2026-12-21 08:25",
  "bai": [
-  "17:31 Vĩ mô 8022: Ngân hàng Trung ương Nga ước tính tốc độ tăng giá cơ bản chưa giảm, vẫn ở mức 5%-7% hằng năm, chủ yếu do các ràng buộc về năng lực sản xuất ở một số ngành kéo…",
   "17:31 Vĩ mô 8023: Bundesbank nâng dự báo tăng trưởng 2027, cảnh báo lạm phát dai dẳng hơn",
   "17:31 Vĩ mô 8024: Ngân hàng Trung ương Nga cho biết kỳ vọng lạm phát vẫn ở mức cao và áp lực giá đã gia tăng. Nền kinh tế được kỳ vọng duy trì tăng trưởng vừa phải trong nửa…",
   "17:31 Vĩ mô 8025: Kazaks (ECB): Đồng euro yếu hơn làm gia tăng câu chuyện lạm phát trung hạn",
@@ -3212,6 +3211,7 @@
   "08:00 Vĩ mô 8253: Các hợp đồng tương lai tại Trung Quốc đại lục biến động trái chiều khi mở cửa",
   "08:00 Vĩ mô 8254: Số liệu kinh tế tháng 12 ở Trung Quốc: Lãi suất cho vay cơ bản 5 năm: 3,5% | dự báo 3,5% | trước 3,5%",
   "08:01 Kim loại 8255: Giá vàng giao dịch kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,07% lên 795,83 nhân dân tệ/gram trong giao dịch đầu phiên thứ Hai ngày 21/12",
-  "08:10 Kim loại 8256: Hợp đồng lithium carbonate kỳ hạn gần nhất tại Trung Quốc giảm 2% trong phiên xuống 89.940 nhân dân tệ/tấn"
+  "08:10 Kim loại 8256: Hợp đồng lithium carbonate kỳ hạn gần nhất tại Trung Quốc giảm 2% trong phiên xuống 89.940 nhân dân tệ/tấn",
+  "08:21 Vĩ mô 8257: PBOC đã thực hiện 396 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm ở mức 1,25%, không thay đổi"
  ]
 }
