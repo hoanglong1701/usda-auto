@@ -45,7 +45,10 @@ jobs:
         run: |
           git config user.name "gd-bot"
           git config user.email "gd-bot@users.noreply.github.com"
-          git add data/tin_nhanh_trang_thai.json data/tin_nhanh_nhap 2>/dev/null || true
+          # Them tung duong dan rieng: gop chung ma thu muc nhap chua co thi git add hong ca lenh (loi dang trung 4/12, 10/12/2026)
+          if [ -f data/tin_nhanh_trang_thai.json ]; then git add data/tin_nhanh_trang_thai.json; fi
+          if [ -d data/tin_nhanh_nhap ]; then git add data/tin_nhanh_nhap; fi
+          git status --short data/
           if ! git diff --cached --quiet; then
             git commit -m "tin nhanh: $(date -u +%FT%TZ)"
             for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
