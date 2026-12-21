@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15506,
+  "SFI Thông tin FA": 15507,
   "SFI - Báo cáo hàng hóa": 471,
-  "SFI Thông tin Nông sản": 2109
+  "SFI Thông tin Nông sản": 2110
  },
  "hash": [
-  "e492e31f7616",
   "04d3a4e82d3d",
   "68bd5feb3c4d",
   "70aa502942f3",
@@ -3009,11 +3008,11 @@
   "e5c85d693d2e",
   "00dfd0d719f3",
   "96118d80e13f",
-  "4650161bb44b"
+  "4650161bb44b",
+  "609aa38a9e4e"
  ],
- "luot": "2026-12-21 08:35",
+ "luot": "2026-12-21 08:40",
  "bai": [
-  "17:33 Vĩ mô 8026: Kazimir (ECB): Chu kỳ tăng lãi suất có thể chưa kết thúc",
   "17:41 Năng lượng 8027: Giám đốc điều hành Ryanair cho biết giá nhiên liệu không phòng hộ bình quân dự kiến ở mức 100-110 USD năm tới, đòi hỏi tăng 10% giá vé",
   "17:41 Năng lượng 8028: Theo Điện Kremlin, các tuyến đường thay thế cung cấp nhiên liệu và lương thực cho Crimea vẫn hoạt động",
   "17:45 Kim loại 8029: Fitch nhận định về nhu cầu thép toàn cầu năm 2027: Nhu cầu thép giảm tại Trung Quốc có thể được bù đắp bởi tăng trưởng ở các thị trường trọng điểm khác",
@@ -3212,6 +3211,7 @@
   "08:21 Vĩ mô 8257: PBOC đã thực hiện 396 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm ở mức 1,25%, không thay đổi",
   "08:31 Vĩ mô 8258: WBG nâng dự báo tăng trưởng kinh tế Trung Quốc năm 2026 lên 4,5%",
   "08:32 Năng lượng 8259: Giá dầu tăng do lo ngại nguồn cung bị ảnh hưởng bởi các cuộc tấn công tại Trung Đông",
-  "08:33 Vĩ mô 8260: PBOC phát hành 60 tỷ nhân dân tệ tín phiếu ngân hàng trung ương"
+  "08:33 Vĩ mô 8260: PBOC phát hành 60 tỷ nhân dân tệ tín phiếu ngân hàng trung ương",
+  "08:36 Nông sản 8261: Đậu tương tăng phiên thứ 4 liên tiếp nhờ thời tiết Brazil và nhu cầu"
  ]
 }
