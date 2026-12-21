@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15525,
+  "SFI Thông tin FA": 15526,
   "SFI - Báo cáo hàng hóa": 475,
   "SFI Thông tin Nông sản": 2114
  },
  "hash": [
-  "f2aab191d641",
   "9a9774a4d0eb",
   "596da492e4e2",
   "bbfec3b95de3",
@@ -3009,11 +3008,11 @@
   "76e52005b3fc",
   "f491414e6f75",
   "3574966468b9",
-  "6cdf98b8be12"
+  "6cdf98b8be12",
+  "123ec235ae15"
  ],
- "luot": "2026-12-21 13:50",
+ "luot": "2026-12-21 13:55",
  "bai": [
-  "19:06 Vĩ mô 8045: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Kỳ vọng tăng trưởng kinh tế Nga năm 2026 vẫn duy trì dưới 1%",
   "19:09 Nông sản 8048: Các nhà sản xuất ethanol đề nghị cấm xuất khẩu gạo tấm một năm và dành 4 triệu tấn cho nhà máy chưng cất",
   "19:10 Năng lượng 8050: Thống đốc Nabiullina cho biết thị trường dầu mỏ toàn cầu đã trở lại cân bằng",
   "19:11 Vĩ mô 8055: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Rủi ro tăng lạm phát đã gia tăng kể từ cuộc họp trước",
@@ -3212,6 +3211,7 @@
   "13:28 Nông sản 8325: Giá lúa mì Ấn Độ giảm nhẹ ngày 21/12/2026 0,105 EUR/kg FOB",
   "13:28 Nông sản 8326: Giá gạo tẻ Ấn Độ đi ổn định ở mức 0,76 euro/kg FOB ngày 21/12/2026, do các nhà máy xay mua vào hỗ trợ giá trong bối cảnh sản lượng giảm và quy định xuất khẩu…",
   "13:28 Nông sản 8327: Giá tinh bột ngô Ấn Độ ổn định ở mức 1,319 euro/kg FOB ngày 21/12/2026",
-  "13:35 Nguyên liệu công nghiệp 8328: Giá dầu cọ tăng mạnh do dầu thô và các loại dầu thực vật khác đều tăng giá"
+  "13:35 Nguyên liệu công nghiệp 8328: Giá dầu cọ tăng mạnh do dầu thô và các loại dầu thực vật khác đều tăng giá",
+  "13:52 Kim loại 8329: Theo FITCH, nhu cầu thép toàn cầu có khả năng được hỗ trợ"
  ]
 }
