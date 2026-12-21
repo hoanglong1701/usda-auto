@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15622,
+  "SFI Thông tin FA": 15623,
   "SFI - Báo cáo hàng hóa": 480,
   "SFI Thông tin Nông sản": 2134
  },
  "hash": [
-  "9fb3b040bd59",
   "7ca37b06278a",
   "7c660aefafdb",
   "239bb5e5f6f2",
@@ -3009,11 +3008,11 @@
   "2a42da6d9d92",
   "10769a56c281",
   "c6d2039fe35a",
-  "96d8a224ec88"
+  "96d8a224ec88",
+  "dcd61d630ebd"
  ],
- "luot": "2026-12-22 00:25",
+ "luot": "2026-12-22 00:30",
  "bai": [
-  "02:13 Nông sản 8125: Hàm lượng protein của lúa mì vùng Trung tâm tăng lên 10,2% trong niên vụ 2026/27",
   "02:23 Kim loại 8126: Vàng và bạc chịu áp lực tuần thứ hai liên tiếp do USD và lợi suất trái phiếu tăng",
   "02:29 Năng lượng 8127: Lực lượng Vệ binh Cách mạng Iran cho biết một tàu chở dầu bị cáo buộc vi phạm quy định đã bốc cháy ở phía đông eo biển Hormuz",
   "02:41 Năng lượng 8128: Goldman Sachs dự báo giá dầu Brent sẽ giảm về mức cao nhất của khoảng 70 USD/thùng, khoảng 77-79 USD/thùng, vào cuối năm 2027",
@@ -3212,6 +3211,7 @@
   "23:32 Vĩ mô 8417: Tỷ lệ bid-cover kỳ đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng đến ngày 21/12 đạt 2,82, so với 2,72 kỳ trước",
   "23:32 Vĩ mô 8418: Lãi suất cao nhất đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 6 tháng ở mức 4,50%, tăng từ 4,44%",
   "23:32 Vĩ mô 8419: Tỷ lệ bid-cover đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 6 tháng đạt 2,69, thấp hơn 2,76 trước đó",
-  "00:16 Vĩ mô 8420: Bessent (Bộ trưởng Tài chính Mỹ): GDP thực của Mỹ tăng trưởng 3% hàng năm trong ba quý đầu năm 2026, nhờ đà kinh tế mạnh, đầu tư doanh nghiệp kỷ lục, năng suất…"
+  "00:16 Vĩ mô 8420: Bessent (Bộ trưởng Tài chính Mỹ): GDP thực của Mỹ tăng trưởng 3% hàng năm trong ba quý đầu năm 2026, nhờ đà kinh tế mạnh, đầu tư doanh nghiệp kỷ lục, năng suất…",
+  "00:26 Kim loại 8421: Codelco của Chile đã cắt giảm và tạm dừng hoạt động tại nhà máy tuyển nổi Andina"
  ]
 }
