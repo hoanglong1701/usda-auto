@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15539,
+  "SFI Thông tin FA": 15542,
   "SFI - Báo cáo hàng hóa": 475,
   "SFI Thông tin Nông sản": 2122
  },
  "hash": [
-  "5865e84faa9a",
-  "e614b20255c0",
   "9fc35a6d365a",
   "7fbc67fc6ff2",
   "2e5fba8ca5a9",
@@ -3009,12 +3007,12 @@
   "27ddf9ebe859",
   "5667a511ff3e",
   "3439b5fdb6f7",
-  "e3bbad714152"
+  "e3bbad714152",
+  "2ecdbd540a97",
+  "25b36bf9bbed"
  ],
- "luot": "2026-12-21 15:30",
+ "luot": "2026-12-21 15:35",
  "bai": [
-  "19:56 Vĩ mô 8067: Nabiullina chưa bàn về nhiệm kỳ thứ tư",
-  "20:00 Kim loại 8068: Phần lớn các hợp đồng tương lai Trung Quốc được giao dịch sôi động nhất giảm điểm khi bắt đầu phiên đêm",
   "20:01 Kim loại 8069: Ngân hàng Trung ương Nga nắm giữ 72,4 triệu ounce dự trữ vàng tính đến ngày 1/12",
   "20:03 Nguyên liệu công nghiệp 8070: Nhập khẩu đường khó có khả năng làm dịu giá khi sản lượng thiếu hụt khiến thị trường vẫn căng thẳng",
   "20:15 Vĩ mô 8071: Hassett (Giám đốc Hội đồng Kinh tế Quốc gia Nhà Trắng): Có những lập luận ủng hộ việc Fed giữ nguyên, cắt giảm hoặc tăng lãi suất",
@@ -3212,6 +3210,8 @@
   "14:48 Nguyên liệu công nghiệp 8356: Chương trình nhiên liệu sinh học B50 của Indonesia có thể làm thắt chặt nguồn cung dầu cọ, hỗ trợ giá toàn cầu",
   "14:53 Nông sản 8357: Giá gạo (lúa) kỳ hạn tăng vọt lên mức cao nhất từ năm 2008 do rủi ro lạm phát mới",
   "14:53 Nông sản 8358: Giá đậu tương tăng nhờ rủi ro thời tiết tại Brazil, 21/12/2026",
-  "15:28 Năng lượng 8359: Nga dự kiến sản lượng LNG năm 2026 đi ngang ở mức 32,9 triệu tấn"
+  "15:28 Năng lượng 8359: Nga dự kiến sản lượng LNG năm 2026 đi ngang ở mức 32,9 triệu tấn",
+  "15:31 Vĩ mô 8360: Chỉ số CPI tổng hợp tháng 11 ở Hong Kong tăng 2,2% so với cùng kỳ năm trước | Dự báo: 2%; Kỳ trước: 2,2%",
+  "15:33 Vĩ mô 8361: Đồng nhân dân tệ trong nước đóng cửa ngày 21/12 ở mức 6,71009 CNY/USD lúc 16:30, giảm 74 pips so với phiên giao dịch trước đó"
  ]
 }
