@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15543,
+  "SFI Thông tin FA": 15545,
   "SFI - Báo cáo hàng hóa": 475,
   "SFI Thông tin Nông sản": 2123
  },
  "hash": [
-  "7fbc67fc6ff2",
-  "2e5fba8ca5a9",
   "80b03b9ec056",
   "a16c195e9228",
   "7d6fcaad1a85",
@@ -3009,12 +3007,12 @@
   "e3bbad714152",
   "2ecdbd540a97",
   "25b36bf9bbed",
-  "a6c8a0a9dc31"
+  "a6c8a0a9dc31",
+  "bd9438ba1c2a",
+  "2c1f5659d544"
  ],
- "luot": "2026-12-21 15:55",
+ "luot": "2026-12-21 16:00",
  "bai": [
-  "20:03 Nguyên liệu công nghiệp 8070: Nhập khẩu đường khó có khả năng làm dịu giá khi sản lượng thiếu hụt khiến thị trường vẫn căng thẳng",
-  "20:15 Vĩ mô 8071: Hassett (Giám đốc Hội đồng Kinh tế Quốc gia Nhà Trắng): Có những lập luận ủng hộ việc Fed giữ nguyên, cắt giảm hoặc tăng lãi suất",
   "20:17 Vĩ mô 8072: Hassett (Giám đốc Hội đồng Kinh tế Quốc gia Nhà Trắng): Các quyết định của Fed vẫn có thể dựa trên tư duy \"lỗi thời\"",
   "20:24 Năng lượng 8073: Bắt đầu nạp nhiên liệu cho Tổ máy 3 nhà máy điện hạt nhân Tam Môn",
   "20:25 Vĩ mô 8074: Hassett (Giám đốc Hội đồng Kinh tế Quốc gia Nhà Trắng): Tổng thống Trump sẽ đưa ra quyết định về Thống đốc Fed Cook",
@@ -3212,6 +3210,8 @@
   "15:28 Năng lượng 8359: Nga dự kiến sản lượng LNG năm 2026 đi ngang ở mức 32,9 triệu tấn",
   "15:31 Vĩ mô 8360: Chỉ số CPI tổng hợp tháng 11 ở Hong Kong tăng 2,2% so với cùng kỳ năm trước | Dự báo: 2%; Kỳ trước: 2,2%",
   "15:33 Vĩ mô 8361: Đồng nhân dân tệ trong nước đóng cửa ngày 21/12 ở mức 6,71009 CNY/USD lúc 16:30, giảm 74 pips so với phiên giao dịch trước đó",
-  "15:43 Nông sản 8363: Giá lợn hơi Trung Quốc được dự báo dao động nhẹ trong tuần này"
+  "15:43 Nông sản 8363: Giá lợn hơi Trung Quốc được dự báo dao động nhẹ trong tuần này",
+  "15:57 Vĩ mô 8364: Ngân hàng Trung ương Ukraine bổ nhiệm Oliinyk làm quyền Thống đốc sau khi người tiền nhiệm từ chức",
+  "15:58 Vĩ mô 8365: Theo ngân hàng trung ương Hy Lạp, doanh thu du lịch tháng 10 đạt 2,43 tỷ euro, so với 2,264 tỷ euro của tháng 10/2025"
  ]
 }
