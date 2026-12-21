@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15659,
+  "SFI Thông tin FA": 15660,
   "SFI - Báo cáo hàng hóa": 482,
   "SFI Thông tin Nông sản": 2143
  },
  "hash": [
-  "09257f5033e1",
   "4a5f89ce24ef",
   "f304ee3337d6",
   "0984058c3c1a",
@@ -3009,11 +3008,11 @@
   "a0857d3de741",
   "af2fdede1677",
   "08af366db3ef",
-  "754450e5f201"
+  "754450e5f201",
+  "eeb22c57b07d"
  ],
- "luot": "2026-12-22 04:00",
+ "luot": "2026-12-22 04:05",
  "bai": [
-  "04:11 Vĩ mô 8142: Chỉ số USD tăng 0,23% trong ngày 18 lên 106,292 khi đóng cửa phiên New York",
   "04:28 Năng lượng 8143: Trump: Tôi muốn Tổng thống Hàn Quốc Lee và nhà lãnh đạo Triều Tiên Kim Jong Un có thể trò chuyện với nhau",
   "04:28 Nguyên liệu công nghiệp 8144: Theo Hiệp hội ngành, xuất khẩu cà phê của Brazil trong tháng 11 tăng 24%, được thúc đẩy bởi nhu cầu từ Mỹ",
   "04:39 Vĩ mô 8145: Trump: Thống đốc Fed Cook không đủ năng lực để tiếp tục giữ vị trí hiện tại",
@@ -3212,6 +3211,7 @@
   "02:49 Nông sản 8433: Giá hợp đồng tương lai đậu tương tăng nhờ lo ngại thời tiết Nam Mỹ (After the Bell)",
   "02:56 Nông sản 8434: Theo dữ liệu xuất khẩu, Mỹ xuất khẩu 4,07 triệu tấn ngô trong tháng 10",
   "03:12 Vĩ mô 8435: Chỉ số đô la Mỹ giảm 0,13%",
-  "03:25 Nguyên liệu công nghiệp 8437: Giá bông giảm trong phiên thứ Hai"
+  "03:25 Nguyên liệu công nghiệp 8437: Giá bông giảm trong phiên thứ Hai",
+  "04:04 Năng lượng 8438: Theo tuyên bố, Bộ Năng lượng Mỹ sẽ sử dụng nguồn vốn từ Đạo luật Sản xuất Quốc phòng (DPA) để mở rộng công suất tại bảy nhà máy lọc dầu ở năm bang"
  ]
 }
