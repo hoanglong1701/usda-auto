@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15577,
+  "SFI Thông tin FA": 15580,
   "SFI - Báo cáo hàng hóa": 475,
-  "SFI Thông tin Nông sản": 2128
+  "SFI Thông tin Nông sản": 2129
  },
  "hash": [
-  "d95312737d36",
-  "ba265624d81f",
-  "ea7a4e5bdd36",
   "3babdc281d9e",
   "ac73f88e47f1",
   "cb731bb65d2a",
@@ -3009,13 +3006,13 @@
   "bd29bb6a741a",
   "aff1ee351ebd",
   "ce7743943dfd",
-  "ac63076d4e46"
+  "ac63076d4e46",
+  "263381c76f33",
+  "6aaf62652aee",
+  "65aa22fcd526"
  ],
- "luot": "2026-12-21 19:55",
+ "luot": "2026-12-21 20:00",
  "bai": [
-  "21:32 Nông sản 8092: Tin gạo hàng đầu: Lệnh cấm xuất khẩu và lạm phát đối với các hộ gia đình Ấn Độ",
-  "21:34 Năng lượng 8093: Theo các đại lý cảng và dữ liệu theo dõi, lượng dầu xuất khẩu qua đường ống Caspian (CPC) trong tuần này đạt 2,5 triệu thùng/ngày",
-  "21:44 Nông sản 8094: SovEcon cắt giảm dự báo xuất khẩu ngũ cốc của Ukraine do xung đột kéo dài",
   "22:00 Vĩ mô 8095: Kỳ vọng lạm phát 1 năm cuối cùng của Mỹ tháng 12: 3,5% | Dự báo: 3,4%; Kỳ trước: 3,5%",
   "22:00 Vĩ mô 8096: Kỳ vọng lạm phát 5-10 năm cuối cùng của Mỹ tháng 12: 3,2% | Dự báo: 3,20%; Kỳ trước: 3,20%",
   "22:05 Nông sản 8097: Theo Interfax, Nga cho biết đã tấn công hai tàu ở Biển Đen và gần Chornomorsk",
@@ -3212,6 +3209,9 @@
   "19:02 Kim loại 8385: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,75% xuống 789,37 nhân dân tệ/gram, bạc T+D giảm 0,6% xuống 10.229 nhân dân tệ/kg trong phiên giao dịch…",
   "19:04 Nông sản 8386: Thiệt hại trong ngành chăn nuôi hạn chế nhu cầu khô đậu tương tại Trung Quốc",
   "19:06 Vĩ mô 8387: Maxwell (VT Markets): Dữ liệu PCE lạm phát Mỹ hôm thứ Tư có thể gây biến động mạnh cho lợi suất trái phiếu Kho bạc Mỹ và đồng USD",
-  "19:34 Nông sản 8388: Nhu cầu nhiên liệu sinh học tăng thúc đẩy sự phát triển của thị trường dầu ngô kỹ thuật tại Brazil"
+  "19:34 Nông sản 8388: Nhu cầu nhiên liệu sinh học tăng thúc đẩy sự phát triển của thị trường dầu ngô kỹ thuật tại Brazil",
+  "19:55 Vĩ mô 8389: Lãi suất qua đêm liên ngân hàng Anh vượt lãi suất điều hành của BoE lần đầu tiên kể từ năm 2020",
+  "19:58 Vĩ mô 8390: Semafor: Fed New York đã hoàn tất việc rà soát mức độ phơi nhiễm của các ngân hàng đối với tín dụng tư nhân",
+  "20:00 Nguyên liệu công nghiệp 8391: Phần lớn các hợp đồng tương lai nội địa được giao dịch tích cực giảm khi bắt đầu phiên đêm"
  ]
 }
