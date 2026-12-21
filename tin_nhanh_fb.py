@@ -30,20 +30,17 @@ TRANG_THAI = os.path.join(GOC, "data", "tin_nhanh_trang_thai.json")
 THU_MUC_NHAP = os.path.join(GOC, "data", "tin_nhanh_nhap")
 VN = dt.timezone(dt.timedelta(hours=7))
 UA = {"User-Agent": "Mozilla/5.0 (gdhh247 tin-nhanh)"}
-TEN_PAGE = "Đầu tư hàng hóa 24/7"
+TEN_PAGE = "Kim Loại Quý"   # từ 18/12/2026 đăng lên Page "GDHH247 Kim Loại Quý" (Page cũ "Đầu tư hàng hóa 24/7" ngừng)
 GRAPH = "https://graph.facebook.com/v21.0"
 CUA_SO_PHUT = 150          # chỉ đăng trong 2,5 giờ sau giờ công bố
 GIO_CHOT = 23              # tối: quá 23h thì thôi; bài Fed buổi sáng: quá 10h thì thôi
 RAO = chr(96) * 3          # rào khối code markdown cho Job summary
 
-CHU_KY = """------------------------
-Hoàng Long - Chuyên viên tư vấn cao cấp về hàng hóa CTCP Saigon Futures
-Nhóm đi lệnh (no chat): https://zalo.me/g/kyqzog937
-Cộng đồng GDHH247: https://zalo.me/g/ljowni188
-Cộng đồng tư vấn vàng bạc vật chất: https://zalo.me/g/f6gdflp8jljt70qwkeon
-Trang web về vàng bạc vật chất: https://giaodichhanghoa247.vn/kim-loai-quy/"""
-DISCLAIMER = ("Nội dung chỉ nhằm cung cấp thông tin và giải thích thị trường, không phải lời mời mua bán "
-              "hay cam kết lợi nhuận. Giao dịch hàng hóa có rủi ro, đặc biệt khi dùng ký quỹ/đòn bẩy.")
+# Chữ ký Page Kim Loại Quý, anh Long chốt 14/12/2026: chỉ nhóm Zalo + website + tên, không disclaimer
+CHU_KY = """👉 Nhóm Zalo cập nhật mỗi ngày (miễn phí): https://zalo.me/g/ljowni188
+🌐 Website: https://giaodichhanghoa247.vn/kim-loai-quy/
+
+Hoàng Long - Chuyên viên tư vấn cao cấp về hàng hóa CTCP Saigon Futures"""
 TU_CAM = ["vùng giá", "cắt lỗ", "chốt lời", "điểm vào", "nên mua", "nên bán", "cơ hội mua", "cơ hội bán",
           "chắc chắn tăng", "chắc chắn giảm", "cam kết lãi", "mình ", "tôi "]
 
@@ -269,8 +266,10 @@ def bai_fed(ngay_my, thu):
             d = dt.datetime.strptime(mngay.group(1), "%B %d, %Y").date().isoformat()
             if d != ngay_my:
                 return None, "Thông cáo Fed mới nhất chưa phải hôm nay"
-        txt = re.sub(r"<[^>]+>", " ", html)
+        txt = re.sub(r"<[^>]+>", " ", html).replace("&nbsp;", " ").replace("&#8239;", " ")
+        # Ví dụ 9/12/2026: "raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent"
         m = re.search(r"(raise|lower|maintain)\s+the\s+target\s+range\s+for\s+the\s+federal\s+funds\s+rate\s+"
+                      r"(?:by\s+[\d\-/]+\s+percentage\s+points?\s+)?"
                       r"(?:at|to)\s+([\d\-/]+)\s+to\s+([\d\-/]+)\s+percent", txt)
         if not m:
             return None, "Không đọc được mức lãi suất trong thông cáo Fed"
@@ -279,7 +278,7 @@ def bai_fed(ngay_my, thu):
         muc = f"{so(lo, 2)}–{so(hi, 2)}%"
         tieu_bai = f"⚡ Tin nhanh: Fed {hd} lãi suất" + (f", về {muc}" if hd != "giữ nguyên" else f" ở {muc}")
         if hd == "tăng":
-            y = "Lãi suất cao hơn làm việc giữ vàng bạc kém hấp dẫn và thường hỗ trợ USD, thường bất lợi cho vàng bạc."
+            y = "Lãi suất cao hơn khiến giữ vàng bạc kém hấp dẫn, USD cũng hay mạnh lên. Hai điều này thường bất lợi cho vàng bạc."
         elif hd == "giảm":
             y = "Lãi suất thấp hơn làm giảm chi phí cơ hội khi giữ vàng bạc, thường hỗ trợ giá."
         else:
@@ -300,7 +299,7 @@ def rap_bai(phan, gia, luc, ngay_vn):
     nguon = f"Nguồn: {phan['nguon']}, công bố ngày {ngay_vn.strftime('%d/%m/%Y')} (giờ Việt Nam)"
     if gia:
         nguon += f"; giá vàng bạc COMEX (Yahoo Finance) lúc {luc}"
-    body += "\n\n" + CHU_KY + "\n\n" + nguon + ". " + DISCLAIMER + "\n\n#GDHH247 #tinnhanh #giavang #giabac"
+    body += "\n\n" + CHU_KY + "\n\n" + nguon + ".\n\n#GDHH247 #tinnhanh #giavang #giabac"
     return body
 
 
@@ -312,8 +311,8 @@ def kiem_tra(bai):
             loi.append("có từ cấm: " + t.strip())
     if "[" in bai or re.search(r"\b(nan|none|null)\b", thap):
         loi.append("còn chỗ trống hoặc số lỗi")
-    if DISCLAIMER not in bai:
-        loi.append("thiếu disclaimer")
+    if "kyqzog937" in bai or "Nhóm đi lệnh" in bai:
+        loi.append("có link nhóm đi lệnh (Page Kim Loại Quý không dẫn sang phái sinh)")
     if "Nguồn:" not in bai:
         loi.append("thiếu nguồn")
     for dong in bai.split("\n"):
@@ -370,6 +369,15 @@ def dang_fb(bai):
         if not trang:
             raise RuntimeError("Token không quản lý Page %s (token của: %s)" % (TEN_PAGE, me.get("name")))
         me, tok = {"id": trang[0]["id"], "name": trang[0]["name"]}, trang[0]["access_token"]
+    # Chống đăng trùng (lỗi 4/12 và 10/12/2026): nếu 15 bài gần nhất đã có bài cùng tiêu đề thì không đăng nữa
+    tieu = bai.split("\n", 1)[0].strip()
+    gan = json.loads(lay(GRAPH + "/%s/posts?fields=id,message&limit=15&access_token=%s"
+                         % (me["id"], urllib.parse.quote(tok))))
+    for p in gan.get("data", []):
+        if (p.get("message") or "").split("\n", 1)[0].strip() == tieu:
+            pid = p.get("id", "")
+            ghi("Bài cùng tiêu đề đã có trên Page, không đăng lại.")
+            return pid, "https://www.facebook.com/" + pid.replace("_", "/posts/")
     data = urllib.parse.urlencode({"message": bai, "access_token": tok}).encode()
     req = urllib.request.Request(GRAPH + "/%s/feed" % me["id"], data=data, headers=UA)
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -470,7 +478,11 @@ def main():
     tu_dang = os.environ.get("FB_TU_DANG") == "1" and bool(os.environ.get("FB_PAGE_TOKEN")) and not thu
     ket = {"su_kien": sk, "luc": bay_gio.isoformat(timespec="minutes")}
     if tu_dang and not loi:
-        pid, link = dang_fb(bai)
+        try:
+            pid, link = dang_fb(bai)
+        except Exception as e:  # noqa  (ví dụ token còn của Page cũ): lưu nháp, không đăng
+            loi = ["không đăng được: %s" % e]
+    if tu_dang and not loi:
         ket.update({"trang_thai": "da_dang", "id": pid, "link": link})
         ghi("ĐÃ ĐĂNG: " + link)
         tom_tat_job("**Đã đăng tin nhanh %s:** %s\n\n%s\n%s\n%s" % (sk, link, RAO, bai, RAO))
