@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15653,
+  "SFI Thông tin FA": 15654,
   "SFI - Báo cáo hàng hóa": 482,
-  "SFI Thông tin Nông sản": 2142
+  "SFI Thông tin Nông sản": 2143
  },
  "hash": [
-  "0180b32d53bb",
   "09257f5033e1",
   "4a5f89ce24ef",
   "f304ee3337d6",
@@ -3009,11 +3008,11 @@
   "425be717e9bf",
   "a0857d3de741",
   "af2fdede1677",
-  "08af366db3ef"
+  "08af366db3ef",
+  "754450e5f201"
  ],
- "luot": "2026-12-22 03:25",
+ "luot": "2026-12-22 03:30",
  "bai": [
-  "04:11 Nguyên liệu công nghiệp 8141: Đồng real Brazil mạnh lên đẩy giá cà phê tăng",
   "04:11 Vĩ mô 8142: Chỉ số USD tăng 0,23% trong ngày 18 lên 106,292 khi đóng cửa phiên New York",
   "04:28 Năng lượng 8143: Trump: Tôi muốn Tổng thống Hàn Quốc Lee và nhà lãnh đạo Triều Tiên Kim Jong Un có thể trò chuyện với nhau",
   "04:28 Nguyên liệu công nghiệp 8144: Theo Hiệp hội ngành, xuất khẩu cà phê của Brazil trong tháng 11 tăng 24%, được thúc đẩy bởi nhu cầu từ Mỹ",
@@ -3212,6 +3211,7 @@
   "02:46 Kim loại 8432: Xung đột nổ ra trong cuộc biểu tình phản đối sự cố tràn chất thải từ mỏ đồng ở Chile",
   "02:49 Nông sản 8433: Giá hợp đồng tương lai đậu tương tăng nhờ lo ngại thời tiết Nam Mỹ (After the Bell)",
   "02:56 Nông sản 8434: Theo dữ liệu xuất khẩu, Mỹ xuất khẩu 4,07 triệu tấn ngô trong tháng 10",
-  "03:12 Vĩ mô 8435: Chỉ số đô la Mỹ giảm 0,13%"
+  "03:12 Vĩ mô 8435: Chỉ số đô la Mỹ giảm 0,13%",
+  "03:25 Nguyên liệu công nghiệp 8437: Giá bông giảm trong phiên thứ Hai"
  ]
 }
