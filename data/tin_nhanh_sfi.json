@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15604,
-  "SFI - Báo cáo hàng hóa": 476,
+  "SFI Thông tin FA": 15609,
+  "SFI - Báo cáo hàng hóa": 480,
   "SFI Thông tin Nông sản": 2134
  },
  "hash": [
-  "032a62b3d3a0",
-  "6f04d7de1d71",
-  "d73074d65f3b",
   "d6ef0c63adc8",
   "4c45bfb2539b",
   "ff1a56fb67be",
@@ -3009,13 +3006,13 @@
   "59c39d847c8f",
   "1c839bd7ebdb",
   "7cf4fc50f8ac",
-  "9ddbb67eee78"
+  "9ddbb67eee78",
+  "268b8276f886",
+  "24e933cf82a2",
+  "e0f6fb412c05"
  ],
- "luot": "2026-12-21 22:55",
+ "luot": "2026-12-21 23:00",
  "bai": [
-  "00:34 Vĩ mô 8115: Lãnh đạo đảng Dân chủ tại Thượng viện Mỹ Schumer: Thuế quan sẽ nằm trong chương trình nghị sự của đảng Dân chủ trong 100 ngày đầu tiên",
-  "01:02 Năng lượng 8116: Theo Baker Hughes, tổng số giàn khoan dầu khí Mỹ trong tuần kết thúc ngày 18/12 tăng lên 612 giàn, từ mức 608 giàn trước đó",
-  "01:02 Năng lượng 8117: Theo Baker Hughes, số giàn khoan dầu Mỹ trong tuần kết thúc ngày 18/12 là 476 giàn, tăng từ 472 giàn trước đó",
   "01:02 Năng lượng 8118: Theo Baker Hughes, số giàn khoan khí tự nhiên Mỹ trong tuần kết thúc ngày 18/12 đạt 126 giàn, không đổi so với tuần trước",
   "01:05 Năng lượng 8119: Theo Baker Hughes, số giàn khoan dầu khí Mỹ trong tuần kết thúc ngày 18/12 tăng lên 612 giàn, từ mức 608 giàn trước đó, đánh dấu tuần tăng thứ hai liên tiếp",
   "01:08 Vĩ mô 8120: CBO Mỹ chứng kiến ​​Fed tiếp tục tăng lãi suất vào năm 2027, đầu tư AI hỗ trợ tăng trưởng",
@@ -3212,6 +3209,9 @@
   "22:21 Năng lượng 8407: Xuất khẩu dầu thô của Saudi Arabia trong tháng 10 đạt mức cao nhất trong tám tháng, theo số liệu công bố",
   "22:41 Năng lượng 8408: Theo DOE, tồn kho dầu thô trong Dự trữ Dầu mỏ Chiến lược (SPR) của Mỹ giảm xuống 259,4 triệu thùng trong tuần qua, mức thấp nhất từ trước đến nay",
   "22:45 Nông sản 8409: Mở rộng E15 có thể thúc đẩy nhu cầu ngô của Mỹ",
-  "22:52 Năng lượng 8410: Prio, PetroChina, TotalEnergies và ExxonMobil giành quyền mua lô hàng dầu thô trong cuộc đấu giá tại Brazil"
+  "22:52 Năng lượng 8410: Prio, PetroChina, TotalEnergies và ExxonMobil giành quyền mua lô hàng dầu thô trong cuộc đấu giá tại Brazil",
+  "22:55 Nông sản 8411: Nga cho biết đã tấn công hai tàu chở hàng ở Biển Đen",
+  "22:59 Nông sản 8412: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 17/12/2026",
+  "23:00 Nông sản 8413: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 17/12/2026"
  ]
 }
