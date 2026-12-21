@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15624,
+  "SFI Thông tin FA": 15626,
   "SFI - Báo cáo hàng hóa": 480,
-  "SFI Thông tin Nông sản": 2134
+  "SFI Thông tin Nông sản": 2135
  },
  "hash": [
-  "7ca37b06278a",
   "7c660aefafdb",
   "239bb5e5f6f2",
   "a63714b619d5",
@@ -3009,11 +3008,11 @@
   "10769a56c281",
   "c6d2039fe35a",
   "96d8a224ec88",
-  "dcd61d630ebd"
+  "dcd61d630ebd",
+  "768deb1a6ef2"
  ],
- "luot": "2026-12-22 00:35",
+ "luot": "2026-12-22 00:44",
  "bai": [
-  "02:23 Kim loại 8126: Vàng và bạc chịu áp lực tuần thứ hai liên tiếp do USD và lợi suất trái phiếu tăng",
   "02:29 Năng lượng 8127: Lực lượng Vệ binh Cách mạng Iran cho biết một tàu chở dầu bị cáo buộc vi phạm quy định đã bốc cháy ở phía đông eo biển Hormuz",
   "02:41 Năng lượng 8128: Goldman Sachs dự báo giá dầu Brent sẽ giảm về mức cao nhất của khoảng 70 USD/thùng, khoảng 77-79 USD/thùng, vào cuối năm 2027",
   "02:41 Năng lượng 8129: Goldman Sachs vẫn thấy một số rủi ro tăng ròng đối với giá dầu Brent trong 1H 2027",
@@ -3212,6 +3211,7 @@
   "23:32 Vĩ mô 8418: Lãi suất cao nhất đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 6 tháng ở mức 4,50%, tăng từ 4,44%",
   "23:32 Vĩ mô 8419: Tỷ lệ bid-cover đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 6 tháng đạt 2,69, thấp hơn 2,76 trước đó",
   "00:16 Vĩ mô 8420: Bessent (Bộ trưởng Tài chính Mỹ): GDP thực của Mỹ tăng trưởng 3% hàng năm trong ba quý đầu năm 2026, nhờ đà kinh tế mạnh, đầu tư doanh nghiệp kỷ lục, năng suất…",
-  "00:26 Kim loại 8421: Codelco của Chile đã cắt giảm và tạm dừng hoạt động tại nhà máy tuyển nổi Andina"
+  "00:26 Kim loại 8421: Codelco của Chile đã cắt giảm và tạm dừng hoạt động tại nhà máy tuyển nổi Andina",
+  "00:38 Nông sản 8422: Giá ngô tăng nhẹ sau khi Quốc hội Mỹ thông qua luật nông nghiệp cho phép bán E15 quanh năm"
  ]
 }
