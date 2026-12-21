@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15528,
+  "SFI Thông tin FA": 15530,
   "SFI - Báo cáo hàng hóa": 475,
-  "SFI Thông tin Nông sản": 2115
+  "SFI Thông tin Nông sản": 2116
  },
  "hash": [
-  "596da492e4e2",
-  "bbfec3b95de3",
-  "23f87b1a8987",
   "3b64ab6994e6",
   "0cc75c8a16cf",
   "93c2d9d31fa0",
@@ -3009,13 +3006,13 @@
   "3574966468b9",
   "6cdf98b8be12",
   "123ec235ae15",
-  "8809676496b9"
+  "8809676496b9",
+  "b0f55e60fb9d",
+  "1d2981a78efd",
+  "5a1ded3f06c6"
  ],
- "luot": "2026-12-21 14:05",
+ "luot": "2026-12-21 14:09",
  "bai": [
-  "19:10 Năng lượng 8050: Thống đốc Nabiullina cho biết thị trường dầu mỏ toàn cầu đã trở lại cân bằng",
-  "19:11 Vĩ mô 8055: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Rủi ro tăng lạm phát đã gia tăng kể từ cuộc họp trước",
-  "19:13 Vĩ mô 8056: Theo Barclays, lạm phát lõi khu vực euro thấp hơn kỳ vọng, tác động chi phí năng lượng chưa hiện rõ",
   "19:14 Vĩ mô 8057: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Hai phương án đã được thảo luận hôm nay: giữ nguyên lãi suất chính sách hoặc tăng lãi suất",
   "19:15 Vĩ mô 8058: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Lãi suất chính sách nhiều khả năng sẽ được duy trì ở mức cao trong năm tới",
   "19:16 Vĩ mô 8059: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Cắt giảm lãi suất vẫn không nằm trong kế hoạch tại cuộc họp tháng 2",
@@ -3212,6 +3209,9 @@
   "13:28 Nông sản 8327: Giá tinh bột ngô Ấn Độ ổn định ở mức 1,319 euro/kg FOB ngày 21/12/2026",
   "13:35 Nguyên liệu công nghiệp 8328: Giá dầu cọ tăng mạnh do dầu thô và các loại dầu thực vật khác đều tăng giá",
   "13:52 Kim loại 8329: Theo FITCH, nhu cầu thép toàn cầu có khả năng được hỗ trợ",
-  "14:00 Vĩ mô 8330: Vào giữa phiên, hầu hết các hợp đồng hàng hóa Trung Quốc giao dịch sôi động đều giảm"
+  "14:00 Vĩ mô 8330: Vào giữa phiên, hầu hết các hợp đồng hàng hóa Trung Quốc giao dịch sôi động đều giảm",
+  "14:05 Nguyên liệu công nghiệp 8331: Dư cung dầu cọ Malaysia ép người trồng, nhà máy giảm mua",
+  "14:05 Nguyên liệu công nghiệp 8332: Giá CPO sẽ giao dịch trong khoảng từ 4,350 RM đến 4,650 RM vào tháng 1 MPOC",
+  "14:06 Vĩ mô 8333: Sakurai (cựu thành viên BOJ): BOJ sẽ nâng lãi suất lên 2,0% năm sau rồi tạm dừng"
  ]
 }
