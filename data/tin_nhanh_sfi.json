@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15508,
+  "SFI Thông tin FA": 15509,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2110
  },
  "hash": [
-  "68bd5feb3c4d",
   "70aa502942f3",
   "71cf04097f9f",
   "64e0a7aa94a2",
@@ -3009,11 +3008,11 @@
   "96118d80e13f",
   "4650161bb44b",
   "609aa38a9e4e",
-  "2ab193e9fa27"
+  "2ab193e9fa27",
+  "8824944c8f17"
  ],
- "luot": "2026-12-21 09:20",
+ "luot": "2026-12-21 09:29",
  "bai": [
-  "17:41 Năng lượng 8028: Theo Điện Kremlin, các tuyến đường thay thế cung cấp nhiên liệu và lương thực cho Crimea vẫn hoạt động",
   "17:45 Kim loại 8029: Fitch nhận định về nhu cầu thép toàn cầu năm 2027: Nhu cầu thép giảm tại Trung Quốc có thể được bù đắp bởi tăng trưởng ở các thị trường trọng điểm khác",
   "18:02 Nông sản 8030: Lúa mì Nga đang mất dần lợi thế về giá trên thị trường thế giới",
   "18:02 Nguyên liệu công nghiệp 8031: Indonesia cắt giảm gần 35% xuất khẩu dầu cọ trong tháng 10",
@@ -3212,6 +3211,7 @@
   "08:32 Năng lượng 8259: Giá dầu tăng do lo ngại nguồn cung bị ảnh hưởng bởi các cuộc tấn công tại Trung Đông",
   "08:33 Vĩ mô 8260: PBOC phát hành 60 tỷ nhân dân tệ tín phiếu ngân hàng trung ương",
   "08:36 Nông sản 8261: Đậu tương tăng phiên thứ 4 liên tiếp nhờ thời tiết Brazil và nhu cầu",
-  "09:12 Vĩ mô 8262: Goldman: BOJ có thể tăng lãi suất lần nữa vào tháng 3/2027"
+  "09:12 Vĩ mô 8262: Goldman: BOJ có thể tăng lãi suất lần nữa vào tháng 3/2027",
+  "09:26 Kim loại 8263: Vàng tăng nhờ đồng USD suy yếu trước các số liệu lạm phát quan trọng của Mỹ"
  ]
 }
