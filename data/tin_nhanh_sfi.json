@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15633,
+  "SFI Thông tin FA": 15634,
   "SFI - Báo cáo hàng hóa": 482,
   "SFI Thông tin Nông sản": 2136
  },
  "hash": [
-  "a63714b619d5",
   "24378663f1cf",
   "97b3df5d0906",
   "bfbd1b3c62f8",
@@ -3009,11 +3008,11 @@
   "dcd61d630ebd",
   "768deb1a6ef2",
   "93e8ee635b06",
-  "8d6b3c114ca2"
+  "8d6b3c114ca2",
+  "b434a6e262d5"
  ],
- "luot": "2026-12-22 01:30",
+ "luot": "2026-12-22 01:35",
  "bai": [
-  "02:41 Năng lượng 8129: Goldman Sachs vẫn thấy một số rủi ro tăng ròng đối với giá dầu Brent trong 1H 2027",
   "03:03 Năng lượng 8130: Barclays cho rằng rủi ro đối với dự báo giá dầu Brent năm 2027 ở mức 88 USD/thùng vẫn nghiêng về phía tăng",
   "03:24 Nông sản 8131: Đậu tương tăng giá trước cuối tuần",
   "03:30 Nông sản 8133: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 16/12/2026",
@@ -3212,6 +3211,7 @@
   "00:26 Kim loại 8421: Codelco của Chile đã cắt giảm và tạm dừng hoạt động tại nhà máy tuyển nổi Andina",
   "00:38 Nông sản 8422: Giá ngô tăng nhẹ sau khi Quốc hội Mỹ thông qua luật nông nghiệp cho phép bán E15 quanh năm",
   "01:00 Nông sản 8423: XUẤT KHẨU BRAZIL – TUẦN 3 THÁNG 12/2026",
-  "01:28 Nông sản 8424: Thị trường ngũ cốc CBOT: Ngô và đậu tương cùng tăng giá vào thứ Hai nhờ thời tiết Brazil hỗ trợ"
+  "01:28 Nông sản 8424: Thị trường ngũ cốc CBOT: Ngô và đậu tương cùng tăng giá vào thứ Hai nhờ thời tiết Brazil hỗ trợ",
+  "01:30 Kim loại 8425: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,84% xuống 783 nhân dân tệ/gram khi đóng cửa phiên giao dịch buổi tối thứ Hai ngày 21/12, trong khi bạc…"
  ]
 }
