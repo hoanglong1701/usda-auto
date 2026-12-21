@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15671,
+  "SFI Thông tin FA": 15675,
   "SFI - Báo cáo hàng hóa": 484,
   "SFI Thông tin Nông sản": 2144
  },
  "hash": [
-  "ecb62f632d63",
   "e8038e4aa96d",
   "e0f4accaebd0",
   "bcd976ee2e77",
@@ -3009,11 +3008,11 @@
   "50605b6f207b",
   "52b4067c2e2f",
   "62e40ca325ea",
-  "0763d3646f45"
+  "0763d3646f45",
+  "9e4f61778897"
  ],
- "luot": "2026-12-22 05:30",
+ "luot": "2026-12-22 05:35",
  "bai": [
-  "06:24 Nông sản 8147: Giá gia súc tăng trước báo cáo Cattle on Feed đầy triển vọng, bò giống tăng nhẹ",
   "06:55 Vĩ mô 8148: Trump: Muốn sa thải Thống đốc Fed Cook, Nhà Trắng sắp có quyết định",
   "07:01 Kim loại 8149: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 18/12/2026",
   "07:34 Kim loại 8151: Giá lithium carbonate pin cấp độ pin Trung Quốc phục hồi ngắn hạn",
@@ -3212,6 +3211,7 @@
   "04:20 Vĩ mô 8439: EU sẽ cắt hoặc bỏ thuế nhập khẩu đối với hàng phi dầu của Venezuela, bao gồm ca cao, cà phê rang và tôm, theo các quan chức hai bên cho biết hôm thứ Hai",
   "04:34 Vĩ mô 8440: Nhà Trắng cho biết Tổng thống Trump đã xác định cần thiết và phù hợp để điều chỉnh nhập khẩu bằng cách áp thuế 100% theo giá trị đối với than antraxit nhập khẩu",
   "05:11 Nguyên liệu công nghiệp 8441: CONAB – TIẾN ĐỘ GIEO TRỒNG BRAZIL – TUẦN ĐẾN 18/12/2026",
-  "05:14 Năng lượng 8442: Lực lượng Vệ binh Cách mạng Hồi giáo Iran (IRGC) cho biết hai tàu chở dầu đã va phải thủy lôi tại eo biển Hormuz"
+  "05:14 Năng lượng 8442: Lực lượng Vệ binh Cách mạng Hồi giáo Iran (IRGC) cho biết hai tàu chở dầu đã va phải thủy lôi tại eo biển Hormuz",
+  "05:31 Năng lượng 8443: Barclays cho rằng rủi ro đối với dự báo giá dầu Brent năm 2027 ở mức 88 USD/thùng nghiêng về phía tăng"
  ]
 }
