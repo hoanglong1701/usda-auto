@@ -1,0 +1,90 @@
+Ảnh nền tin nhanh: tải từ Wikimedia Commons, chỉ lấy giấy phép Public domain / CC0.
+
+chinh_sach/chinh_sach_1.jpg | Public domain | File:2023 United States Capitol 118th Congress, sunrise.jpg | https://commons.wikimedia.org/wiki/File:2023_United_States_Capitol_118th_Congress,_sunrise.jpg
+chinh_sach/chinh_sach_10.jpg | Public domain | File:Capitol Dome Restoration - March 2016 (25404546074).jpg | https://commons.wikimedia.org/wiki/File:Capitol_Dome_Restoration_-_March_2016_(25404546074).jpg
+chinh_sach/chinh_sach_11.jpg | Public domain | File:Capitol Dome Restoration - March 2016 (25529862544).jpg | https://commons.wikimedia.org/wiki/File:Capitol_Dome_Restoration_-_March_2016_(25529862544).jpg
+chinh_sach/chinh_sach_12.jpg | Public domain | File:Capitol Dome Restoration - March 2016 (25536850590).jpg | https://commons.wikimedia.org/wiki/File:Capitol_Dome_Restoration_-_March_2016_(25536850590).jpg
+chinh_sach/chinh_sach_2.jpg | Public domain | File:California State Capitol (top), NW view up.jpg | https://commons.wikimedia.org/wiki/File:California_State_Capitol_(top),_NW_view_up.jpg
+chinh_sach/chinh_sach_3.jpg | Public domain | File:Capitol Building Full View.jpg | https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg
+chinh_sach/chinh_sach_9.jpg | Public domain | File:Capitol Dome Restoration - April 2016 (26233107435).jpg | https://commons.wikimedia.org/wiki/File:Capitol_Dome_Restoration_-_April_2016_(26233107435).jpg
+fed/fed_1.jpg | Public domain | File:EA 033105 AT 1191 (26114334815).jpg | https://commons.wikimedia.org/wiki/File:EA_033105_AT_1191_(26114334815).jpg
+fed/fed_11.jpg | Public domain | File:Federal Reserve Salt Lake City branch - Salt Lake City, Utah - 28 April 1927.jpg | https://commons.wikimedia.org/wiki/File:Federal_Reserve_Salt_Lake_City_branch_-_Salt_Lake_City,_Utah_-_28_April_1927.jpg
+fed/fed_12.jpg | Public domain | File:Ec 11 (26088280186).jpg | https://commons.wikimedia.org/wiki/File:Ec_11_(26088280186).jpg
+fed/fed_2.jpg | Public domain | File:EA AT 042011 EC 5730 (25511720803).jpg | https://commons.wikimedia.org/wiki/File:EA_AT_042011_EC_5730_(25511720803).jpg
+fed/fed_3.jpg | Public domain | File:Ec 05 (26114196145).jpg | https://commons.wikimedia.org/wiki/File:Ec_05_(26114196145).jpg
+fed/fed_4.jpg | Public domain | File:Ec 05 (26114196145) (cropped).jpg | https://commons.wikimedia.org/wiki/File:Ec_05_(26114196145)_(cropped).jpg
+fed/fed_5.jpg | Public domain | File:Ec 10 (25511519513).jpg | https://commons.wikimedia.org/wiki/File:Ec_10_(25511519513).jpg
+fed/fed_6.jpg | Public domain | File:EA 092110 EC 0122 (26114201185).jpg | https://commons.wikimedia.org/wiki/File:EA_092110_EC_0122_(26114201185).jpg
+fed/fed_7.jpg | Public domain | File:CY FOMC 031814-3066 (13272861314).jpg | https://commons.wikimedia.org/wiki/File:CY_FOMC_031814-3066_(13272861314).jpg
+fed/fed_8.jpg | Public domain | File:Ea 06 (26021684772).jpg | https://commons.wikimedia.org/wiki/File:Ea_06_(26021684772).jpg
+gdp/gdp_1.jpg | Public domain | File:Ship-to-shore cranes at the Davao International Container Terminal.jpg | https://commons.wikimedia.org/wiki/File:Ship-to-shore_cranes_at_the_Davao_International_Container_Terminal.jpg
+gdp/gdp_10.jpg | CC0 | File:Adaline, IMO 9246920, Callsign TCSP7, Leopolddok, Port of Antwerp.JPG | https://commons.wikimedia.org/wiki/File:Adaline,_IMO_9246920,_Callsign_TCSP7,_Leopolddok,_Port_of_Antwerp.JPG
+gdp/gdp_11.jpg | Public domain | File:Aerial photograph of the Port of Miami Container Port.jpg | https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Port_of_Miami_Container_Port.jpg
+gdp/gdp_16.jpg | Public domain | File:ELIZABETH, NEW JERSEY, PORT AUTHORITY. THE NEW YORK, NEW JERSEY METROPOLITAN REGION IS ONE OF THE MOST CONGESTED... - NARA - 555759.jpg | https://commons.wikimedia.org/wiki/File:ELIZABETH,_NEW_JERSEY,_PORT_AUTHORITY._THE_NEW_YORK,_NEW_JERSEY_METROPOLITAN_REGION_IS_ONE_OF_THE_MOST_CONGESTED..._-_NARA_-_555759.jpg
+gdp/gdp_17.jpg | Public domain | File:NEWARK BAY AND PORT NEWARK, NEW JERSEY. THE NEW YORK, NEW JERSEY METROPOLITAN REGION IS ONE OF THE MOST CONGESTED... - NARA - 555766.jpg | https://commons.wikimedia.org/wiki/File:NEWARK_BAY_AND_PORT_NEWARK,_NEW_JERSEY._THE_NEW_YORK,_NEW_JERSEY_METROPOLITAN_REGION_IS_ONE_OF_THE_MOST_CONGESTED..._-_NARA_-_555766.jpg
+gdp/gdp_19.jpg | CC0 | File:Highway 395, Indio, United States (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Highway_395,_Indio,_United_States_(Unsplash).jpg
+gdp/gdp_2.jpg | Public domain | File:CBP Port of Savannah Cocaine Seizure - 49055015648.jpg | https://commons.wikimedia.org/wiki/File:CBP_Port_of_Savannah_Cocaine_Seizure_-_49055015648.jpg
+gdp/gdp_3.jpg | Public domain | File:CBP Port of Savannah Cocaine Seizure - 49055531421.jpg | https://commons.wikimedia.org/wiki/File:CBP_Port_of_Savannah_Cocaine_Seizure_-_49055531421.jpg
+gdp/gdp_4.jpg | Public domain | File:The Sea Land Container ship SS "Raphael Semmes" arrives at Newport.jpg | https://commons.wikimedia.org/wiki/File:The_Sea_Land_Container_ship_SS_%22Raphael_Semmes%22_arrives_at_Newport.jpg
+gdp/gdp_5.jpg | Public domain | File:CBP Port of Savannah Cocaine Seizure - 49055745427.jpg | https://commons.wikimedia.org/wiki/File:CBP_Port_of_Savannah_Cocaine_Seizure_-_49055745427.jpg
+gdp/gdp_6.jpg | CC0 | File:Container ships on Saigon River 2.jpg | https://commons.wikimedia.org/wiki/File:Container_ships_on_Saigon_River_2.jpg
+gdp/gdp_7.jpg | CC0 | File:Container ships on Saigon River 3.jpg | https://commons.wikimedia.org/wiki/File:Container_ships_on_Saigon_River_3.jpg
+gdp/gdp_8.jpg | Public domain | File:Port of Long Beach, California -4.jpg | https://commons.wikimedia.org/wiki/File:Port_of_Long_Beach,_California_-4.jpg
+lam_phat/lam_phat_1.jpg | Public domain | File:20250219-USDA-FNS-UNK-0006 (54498997849).jpg | https://commons.wikimedia.org/wiki/File:20250219-USDA-FNS-UNK-0006_(54498997849).jpg
+lam_phat/lam_phat_10.jpg | CC0 | File:Shopping Cart Supermarket.jpg | https://commons.wikimedia.org/wiki/File:Shopping_Cart_Supermarket.jpg
+lam_phat/lam_phat_11.jpg | Public domain | File:Shopping cart of Prisma shop.JPG | https://commons.wikimedia.org/wiki/File:Shopping_cart_of_Prisma_shop.JPG
+lam_phat/lam_phat_13.jpg | CC0 | File:Farmer's Market Produce (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Farmer%27s_Market_Produce_(Unsplash).jpg
+lam_phat/lam_phat_14.jpg | CC0 | File:Alexandru Tugui 2017 (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Alexandru_Tugui_2017_(Unsplash).jpg
+lam_phat/lam_phat_15.jpg | Public domain | File:Fresh produce is sold at Jack London Square Farmers' Market.jpg | https://commons.wikimedia.org/wiki/File:Fresh_produce_is_sold_at_Jack_London_Square_Farmers%27_Market.jpg
+lam_phat/lam_phat_16.jpg | CC0 | File:Gas Pump Panel.jpg | https://commons.wikimedia.org/wiki/File:Gas_Pump_Panel.jpg
+lam_phat/lam_phat_17.jpg | CC0 | File:Fresh From the Market (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Fresh_From_the_Market_(Unsplash).jpg
+lam_phat/lam_phat_18.jpg | CC0 | File:Clark Young 2016-09-30 (Unsplash ueZXMrZFFKQ).jpg | https://commons.wikimedia.org/wiki/File:Clark_Young_2016-09-30_(Unsplash_ueZXMrZFFKQ).jpg
+lam_phat/lam_phat_19.jpg | CC0 | File:Kai Oberhäuser 2017-03-19 (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Kai_Oberh%C3%A4user_2017-03-19_(Unsplash).jpg
+lam_phat/lam_phat_4.jpg | CC0 | File:Healthy Grocery Shopping (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Healthy_Grocery_Shopping_(Unsplash).jpg
+lam_phat/lam_phat_5.jpg | Public domain | File:WIC, Seattle, Washington (20241113-USDA-FNS-UNK-0037).jpg | https://commons.wikimedia.org/wiki/File:WIC,_Seattle,_Washington_(20241113-USDA-FNS-UNK-0037).jpg
+lam_phat/lam_phat_6.jpg | CC0 | File:Outside Old Spitalfields Market (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Outside_Old_Spitalfields_Market_(Unsplash).jpg
+lam_phat/lam_phat_7.jpg | CC0 | File:Rimi supermarket at Kaunas Mega mall, 2025 aisle.jpg | https://commons.wikimedia.org/wiki/File:Rimi_supermarket_at_Kaunas_Mega_mall,_2025_aisle.jpg
+lam_phat/lam_phat_8.jpg | CC0 | File:Supermarket aisle sign in Calgary, Alberta, Canada.jpg | https://commons.wikimedia.org/wiki/File:Supermarket_aisle_sign_in_Calgary,_Alberta,_Canada.jpg
+lam_phat/lam_phat_9.jpg | Public domain | File:Mini grocery toy pushcart.jpg | https://commons.wikimedia.org/wiki/File:Mini_grocery_toy_pushcart.jpg
+nang_luong/nang_luong_1.jpg | CC0 | File:LNG tanker seen from Sellin Südstrand 2023-05-28 01.jpg | https://commons.wikimedia.org/wiki/File:LNG_tanker_seen_from_Sellin_S%C3%BCdstrand_2023-05-28_01.jpg
+nang_luong/nang_luong_10.jpg | CC0 | File:Stormy Night At The Dam (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Stormy_Night_At_The_Dam_(Unsplash).jpg
+nang_luong/nang_luong_11.jpg | CC0 | File:Sunset above power plant (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Sunset_above_power_plant_(Unsplash).jpg
+nang_luong/nang_luong_2.jpg | CC0 | File:Brooke Cagle 2015-10-16 (Unsplash P8kVtyU32I0).jpg | https://commons.wikimedia.org/wiki/File:Brooke_Cagle_2015-10-16_(Unsplash_P8kVtyU32I0).jpg
+nang_luong/nang_luong_3.jpg | CC0 | File:Need some gas? (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Need_some_gas%3F_(Unsplash).jpg
+nang_luong/nang_luong_4.jpg | CC0 | File:Pumped (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Pumped_(Unsplash).jpg
+nang_luong/nang_luong_5.jpg | CC0 | File:Vintage Gas Pump (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Vintage_Gas_Pump_(Unsplash).jpg
+nang_luong/nang_luong_6.jpg | Public domain | File:Pumpjacks in Texas.JPG | https://commons.wikimedia.org/wiki/File:Pumpjacks_in_Texas.JPG
+nang_luong/nang_luong_9.jpg | CC0 | File:Power Plant (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Power_Plant_(Unsplash).jpg
+usd/usd_1.jpg | Public domain | File:Director Petraeus rings opening bell at NY Stock Exchange - Flickr - The Central Intelligence Agency.jpg | https://commons.wikimedia.org/wiki/File:Director_Petraeus_rings_opening_bell_at_NY_Stock_Exchange_-_Flickr_-_The_Central_Intelligence_Agency.jpg
+usd/usd_11.jpg | Public domain | File:Wall Street by Paul Strand, 1915.jpg | https://commons.wikimedia.org/wiki/File:Wall_Street_by_Paul_Strand,_1915.jpg
+usd/usd_13.jpg | Public domain | File:US Treasury Building.jpg | https://commons.wikimedia.org/wiki/File:US_Treasury_Building.jpg
+usd/usd_2.jpg | CC0 | File:A foggy day (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:A_foggy_day_(Unsplash).jpg
+usd/usd_3.jpg | Public domain | File:NY stock exchange traders floor LC-U9-10548-6.jpg | https://commons.wikimedia.org/wiki/File:NY_stock_exchange_traders_floor_LC-U9-10548-6.jpg
+usd/usd_4.jpg | Public domain | File:President Ronald Reagan During a Trip to New York and a Visit to The New York Stock Exchange Nyse and Addressing The New York Stock Exchange Employees, Including Brokers, Clerks, an - DPLA - 151b56214071912e19b10a868af8851c.jpg | https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_During_a_Trip_to_New_York_and_a_Visit_to_The_New_York_Stock_Exchange_Nyse_and_Addressing_The_New_York_Stock_Exchange_Employees,_Including_Brokers,_Clerks,_an_-_DPLA_-_151b56214071912e19b10a868af8851c.jpg
+usd/usd_5.jpg | Public domain | File:1957 one United States dollar star note.jpg | https://commons.wikimedia.org/wiki/File:1957_one_United_States_dollar_star_note.jpg
+usd/usd_7.jpg | Public domain | File:1 United States dollar banknotes (348734).jpg | https://commons.wikimedia.org/wiki/File:1_United_States_dollar_banknotes_(348734).jpg
+usd/usd_9.jpg | Public domain | File:Manhattan 1931.jpg | https://commons.wikimedia.org/wiki/File:Manhattan_1931.jpg
+vang_bac/vang_bac_1.jpg | Public domain | File:Gold Ingots on white background.jpg | https://commons.wikimedia.org/wiki/File:Gold_Ingots_on_white_background.jpg
+vang_bac/vang_bac_11.jpg | Public domain | File:Various types of American silver coinage, 15 February 2020.jpg | https://commons.wikimedia.org/wiki/File:Various_types_of_American_silver_coinage,_15_February_2020.jpg
+vang_bac/vang_bac_12.jpg | Public domain | File:An UH-1 Iroquois helicopter flies over the US Gold Bullion Depository.jpg | https://commons.wikimedia.org/wiki/File:An_UH-1_Iroquois_helicopter_flies_over_the_US_Gold_Bullion_Depository.jpg
+vang_bac/vang_bac_13.jpg | Public domain | File:An exterior view of the United States Gold Bullion Depository at the United States Army Armor Center.jpg | https://commons.wikimedia.org/wiki/File:An_exterior_view_of_the_United_States_Gold_Bullion_Depository_at_the_United_States_Army_Armor_Center.jpg
+vang_bac/vang_bac_17.jpg | Public domain | File:Gold Ingot on white background.jpg | https://commons.wikimedia.org/wiki/File:Gold_Ingot_on_white_background.jpg
+vang_bac/vang_bac_18.jpg | CC0 | File:Laying your hand on '12.5Kg' Gold Ingot..JPG | https://commons.wikimedia.org/wiki/File:Laying_your_hand_on_%2712.5Kg%27_Gold_Ingot..JPG
+vang_bac/vang_bac_19.jpg | CC0 | File:Lingote de oro - Feldioara.jpg | https://commons.wikimedia.org/wiki/File:Lingote_de_oro_-_Feldioara.jpg
+vang_bac/vang_bac_2.jpg | CC0 | File:Gold bullion bars.jpg | https://commons.wikimedia.org/wiki/File:Gold_bullion_bars.jpg
+vang_bac/vang_bac_4.jpg | Public domain | File:Photograph of a vault with gold bars - NARA - 296609.jpg | https://commons.wikimedia.org/wiki/File:Photograph_of_a_vault_with_gold_bars_-_NARA_-_296609.jpg
+vang_bac/vang_bac_6.jpg | Public domain | File:Gold bullion 1.jpg | https://commons.wikimedia.org/wiki/File:Gold_bullion_1.jpg
+vang_bac/vang_bac_8.jpg | CC0 | File:Pyu silver coins displaying in the musium of Beikthano.jpg | https://commons.wikimedia.org/wiki/File:Pyu_silver_coins_displaying_in_the_musium_of_Beikthano.jpg
+viec_lam/viec_lam_1.jpg | CC0 | File:At a Building site (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:At_a_Building_site_(Unsplash).jpg
+viec_lam/viec_lam_10.jpg | Public domain | File:220328-F-EM877-1068M.JPG | https://commons.wikimedia.org/wiki/File:220328-F-EM877-1068M.JPG
+viec_lam/viec_lam_11.jpg | Public domain | File:FEMA - 3884 - Photograph by Andrea Booher taken on 09-13-2001 in New York.jpg | https://commons.wikimedia.org/wiki/File:FEMA_-_3884_-_Photograph_by_Andrea_Booher_taken_on_09-13-2001_in_New_York.jpg
+viec_lam/viec_lam_12.jpg | Public domain | File:Let the sparks fly (13313009905).jpg | https://commons.wikimedia.org/wiki/File:Let_the_sparks_fly_(13313009905).jpg
+viec_lam/viec_lam_13.jpg | CC0 | File:Focus point (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Focus_point_(Unsplash).jpg
+viec_lam/viec_lam_14.jpg | CC0 | File:Heavy industry (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Heavy_industry_(Unsplash).jpg
+viec_lam/viec_lam_19.jpg | Public domain | File:Dept of Labor Building 2008.jpg | https://commons.wikimedia.org/wiki/File:Dept_of_Labor_Building_2008.jpg
+viec_lam/viec_lam_2.jpg | CC0 | File:Moscow, Zhukov Lane, Dubinin-Sky construction site, May 2025 19.jpg | https://commons.wikimedia.org/wiki/File:Moscow,_Zhukov_Lane,_Dubinin-Sky_construction_site,_May_2025_19.jpg
+viec_lam/viec_lam_21.jpg | Public domain | File:WomanFactory1940s.jpg | https://commons.wikimedia.org/wiki/File:WomanFactory1940s.jpg
+viec_lam/viec_lam_4.jpg | CC0 | File:Construction worker and ad (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Construction_worker_and_ad_(Unsplash).jpg
+viec_lam/viec_lam_5.jpg | CC0 | File:Worker at the old Othon palace hotel (Unsplash).jpg | https://commons.wikimedia.org/wiki/File:Worker_at_the_old_Othon_palace_hotel_(Unsplash).jpg
+viec_lam/viec_lam_6.jpg | Public domain | File:FEMA - 37890 - Workers get water ready for distribution at a Texas warehouse.jpg | https://commons.wikimedia.org/wiki/File:FEMA_-_37890_-_Workers_get_water_ready_for_distribution_at_a_Texas_warehouse.jpg
+viec_lam/viec_lam_9.jpg | Public domain | File:130514-D-NI589-015 (8738153623).jpg | https://commons.wikimedia.org/wiki/File:130514-D-NI589-015_(8738153623).jpg
