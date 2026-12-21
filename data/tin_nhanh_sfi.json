@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15561,
+  "SFI Thông tin FA": 15562,
   "SFI - Báo cáo hàng hóa": 475,
   "SFI Thông tin Nông sản": 2125
  },
  "hash": [
-  "42236190ee2d",
   "dc1d191ecf66",
   "73a3998c27ce",
   "524dd38c88b9",
@@ -3009,11 +3008,11 @@
   "a269089d3993",
   "bd5cd9b4c9da",
   "4071528d576f",
-  "028346d40a95"
+  "028346d40a95",
+  "3bc5915e6207"
  ],
- "luot": "2026-12-21 18:15",
+ "luot": "2026-12-21 18:20",
  "bai": [
-  "20:37 Vĩ mô 8079: Williams (Fed): Triển vọng hiện tại thực tế ngụ ý rằng lãi suất sẽ tăng",
   "20:41 Vĩ mô 8080: Williams (Fed): Vẫn kỳ vọng đầu tư AI mạnh trong năm 2027",
   "20:50 Nông sản 8081: Giá đậu tương Ukraine tăng, nhưng nhu cầu xuất khẩu có thể suy yếu trong năm 2027",
   "20:50 Năng lượng 8082: Một tàu chở dầu bốc cháy cách bờ biển Biển Đen của Romania 6 hải lý",
@@ -3212,6 +3211,7 @@
   "17:18 Nguyên liệu công nghiệp 8372: Theo Hiệp hội Dầu cọ Malaysia (MPOC), việc giảm thuế xuất khẩu dầu cọ thô (CPO) sẽ nâng cao tính cạnh tranh về giá của Malaysia trên thị trường toàn cầu",
   "17:24 Nguyên liệu công nghiệp 8373: Phúc Sinh đầu tư 46 triệu USD xây dựng nhà máy cà phê hòa tan tại miền Nam Việt Nam",
   "17:53 Nguyên liệu công nghiệp 8374: Việc Ấn Độ điều chỉnh giá trị tính thuế hải quan có thể thúc đẩy nhập khẩu dầu cọ thô",
-  "18:07 Vĩ mô 8375: Các cơ quan quản lý Mỹ được cho là đã gác lại kế hoạch cải cách quy định thanh khoản ngân hàng trong bối cảnh bất đồng nội bộ"
+  "18:07 Vĩ mô 8375: Các cơ quan quản lý Mỹ được cho là đã gác lại kế hoạch cải cách quy định thanh khoản ngân hàng trong bối cảnh bất đồng nội bộ",
+  "18:19 Năng lượng 8376: Các nhà sản xuất dầu của Venezuela đối mặt nhiệm vụ lớn trong năm 2027 là sửa chữa hạ tầng để tăng sản lượng"
  ]
 }
