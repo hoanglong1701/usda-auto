@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15526,
+  "SFI Thông tin FA": 15528,
   "SFI - Báo cáo hàng hóa": 475,
-  "SFI Thông tin Nông sản": 2114
+  "SFI Thông tin Nông sản": 2115
  },
  "hash": [
-  "9a9774a4d0eb",
   "596da492e4e2",
   "bbfec3b95de3",
   "23f87b1a8987",
@@ -3009,11 +3008,11 @@
   "f491414e6f75",
   "3574966468b9",
   "6cdf98b8be12",
-  "123ec235ae15"
+  "123ec235ae15",
+  "8809676496b9"
  ],
- "luot": "2026-12-21 14:00",
+ "luot": "2026-12-21 14:05",
  "bai": [
-  "19:09 Nông sản 8048: Các nhà sản xuất ethanol đề nghị cấm xuất khẩu gạo tấm một năm và dành 4 triệu tấn cho nhà máy chưng cất",
   "19:10 Năng lượng 8050: Thống đốc Nabiullina cho biết thị trường dầu mỏ toàn cầu đã trở lại cân bằng",
   "19:11 Vĩ mô 8055: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Rủi ro tăng lạm phát đã gia tăng kể từ cuộc họp trước",
   "19:13 Vĩ mô 8056: Theo Barclays, lạm phát lõi khu vực euro thấp hơn kỳ vọng, tác động chi phí năng lượng chưa hiện rõ",
@@ -3212,6 +3211,7 @@
   "13:28 Nông sản 8326: Giá gạo tẻ Ấn Độ đi ổn định ở mức 0,76 euro/kg FOB ngày 21/12/2026, do các nhà máy xay mua vào hỗ trợ giá trong bối cảnh sản lượng giảm và quy định xuất khẩu…",
   "13:28 Nông sản 8327: Giá tinh bột ngô Ấn Độ ổn định ở mức 1,319 euro/kg FOB ngày 21/12/2026",
   "13:35 Nguyên liệu công nghiệp 8328: Giá dầu cọ tăng mạnh do dầu thô và các loại dầu thực vật khác đều tăng giá",
-  "13:52 Kim loại 8329: Theo FITCH, nhu cầu thép toàn cầu có khả năng được hỗ trợ"
+  "13:52 Kim loại 8329: Theo FITCH, nhu cầu thép toàn cầu có khả năng được hỗ trợ",
+  "14:00 Vĩ mô 8330: Vào giữa phiên, hầu hết các hợp đồng hàng hóa Trung Quốc giao dịch sôi động đều giảm"
  ]
 }
