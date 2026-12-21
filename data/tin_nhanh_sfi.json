@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15521,
+  "SFI Thông tin FA": 15523,
   "SFI - Báo cáo hàng hóa": 475,
   "SFI Thông tin Nông sản": 2112
  },
  "hash": [
-  "6309e32fdad9",
   "ade1cb155b8b",
   "110a1190f20e",
   "b474afb9b408",
@@ -3009,11 +3008,11 @@
   "bc1965886613",
   "2a7319a030f6",
   "3eea2d135ff2",
-  "bba78dd1ec19"
+  "bba78dd1ec19",
+  "2184a45f5bc6"
  ],
- "luot": "2026-12-21 13:20",
+ "luot": "2026-12-21 13:25",
  "bai": [
-  "18:17 Vĩ mô 8039: Makhlouf (ECB): Các cú sốc dai dẳng hơn sẽ làm tăng khả năng ECB tăng lãi suất trong năm 2027",
   "18:30 Vĩ mô 8040: Ziegmann (ECB): Giá năng lượng cần giảm nhanh hơn để tránh việc phải tăng lãi suất trong năm 2027",
   "18:46 Năng lượng 8041: Theo Trung Quốc, tổng sản lượng năng lượng đạt 5,2 tỷ tấn quy đổi than",
   "19:00 Kim loại 8042: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,85% xuống 788,58 nhân dân tệ/gram, còn bạc T+D giảm 1,0% xuống 10.165 nhân dân tệ/kg vào đầu phiên giao…",
@@ -3212,6 +3211,7 @@
   "11:47 Nông sản 8320: ANEC – DỰ BÁO XUẤT KHẨU BRAZIL – TUẦN 49/2026",
   "12:13 Nông sản 8321: Bộ Quốc phòng Nga cho biết đã tấn công một tàu chở hàng quân sự ở Biển Đen",
   "12:58 Nông sản 8322: Giá lúa mì giảm khi gieo trồng vụ Rabi tại Ấn Độ chậm tiến độ, 21/12/2026",
-  "13:18 Vĩ mô 8323: Theo UBS, thị trường trái phiếu đang tìm được trạng thái cân bằng mới"
+  "13:18 Vĩ mô 8323: Theo UBS, thị trường trái phiếu đang tìm được trạng thái cân bằng mới",
+  "13:24 Vĩ mô 8324: UBS kỳ vọng lợi suất trái phiếu Kho bạc Mỹ 10 năm ổn định ở mức 4,50%-5%"
  ]
 }
