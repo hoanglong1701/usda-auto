@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15663,
+  "SFI Thông tin FA": 15665,
   "SFI - Báo cáo hàng hóa": 482,
   "SFI Thông tin Nông sản": 2144
  },
  "hash": [
-  "f304ee3337d6",
   "0984058c3c1a",
   "8cf5f258e0d9",
   "ecb62f632d63",
@@ -3009,11 +3008,11 @@
   "08af366db3ef",
   "754450e5f201",
   "eeb22c57b07d",
-  "50605b6f207b"
+  "50605b6f207b",
+  "52b4067c2e2f"
  ],
- "luot": "2026-12-22 04:30",
+ "luot": "2026-12-22 04:35",
  "bai": [
-  "04:28 Nguyên liệu công nghiệp 8144: Theo Hiệp hội ngành, xuất khẩu cà phê của Brazil trong tháng 11 tăng 24%, được thúc đẩy bởi nhu cầu từ Mỹ",
   "04:39 Vĩ mô 8145: Trump: Thống đốc Fed Cook không đủ năng lực để tiếp tục giữ vị trí hiện tại",
   "05:16 Nông sản 8146: Vụ thu hoạch 2025/26: sản lượng tăng 30,7 triệu tấn và xuất khẩu ngũ cốc tăng 36,2%",
   "06:24 Nông sản 8147: Giá gia súc tăng trước báo cáo Cattle on Feed đầy triển vọng, bò giống tăng nhẹ",
@@ -3212,6 +3211,7 @@
   "03:12 Vĩ mô 8435: Chỉ số đô la Mỹ giảm 0,13%",
   "03:25 Nguyên liệu công nghiệp 8437: Giá bông giảm trong phiên thứ Hai",
   "04:04 Năng lượng 8438: Theo tuyên bố, Bộ Năng lượng Mỹ sẽ sử dụng nguồn vốn từ Đạo luật Sản xuất Quốc phòng (DPA) để mở rộng công suất tại bảy nhà máy lọc dầu ở năm bang",
-  "04:20 Vĩ mô 8439: EU sẽ cắt hoặc bỏ thuế nhập khẩu đối với hàng phi dầu của Venezuela, bao gồm ca cao, cà phê rang và tôm, theo các quan chức hai bên cho biết hôm thứ Hai"
+  "04:20 Vĩ mô 8439: EU sẽ cắt hoặc bỏ thuế nhập khẩu đối với hàng phi dầu của Venezuela, bao gồm ca cao, cà phê rang và tôm, theo các quan chức hai bên cho biết hôm thứ Hai",
+  "04:34 Vĩ mô 8440: Nhà Trắng cho biết Tổng thống Trump đã xác định cần thiết và phù hợp để điều chỉnh nhập khẩu bằng cách áp thuế 100% theo giá trị đối với than antraxit nhập khẩu"
  ]
 }
