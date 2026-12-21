@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15503,
+  "SFI Thông tin FA": 15506,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2109
  },
  "hash": [
-  "04ee8d95441c",
-  "e35501a844a0",
-  "a7aa10b8c09b",
   "e492e31f7616",
   "04d3a4e82d3d",
   "68bd5feb3c4d",
@@ -3009,13 +3006,13 @@
   "1ce08197b03b",
   "3a2dd2e7a470",
   "47cbd9b1ddf7",
-  "e5c85d693d2e"
+  "e5c85d693d2e",
+  "00dfd0d719f3",
+  "96118d80e13f",
+  "4650161bb44b"
  ],
- "luot": "2026-12-21 08:30",
+ "luot": "2026-12-21 08:35",
  "bai": [
-  "17:31 Vĩ mô 8023: Bundesbank nâng dự báo tăng trưởng 2027, cảnh báo lạm phát dai dẳng hơn",
-  "17:31 Vĩ mô 8024: Ngân hàng Trung ương Nga cho biết kỳ vọng lạm phát vẫn ở mức cao và áp lực giá đã gia tăng. Nền kinh tế được kỳ vọng duy trì tăng trưởng vừa phải trong nửa…",
-  "17:31 Vĩ mô 8025: Kazaks (ECB): Đồng euro yếu hơn làm gia tăng câu chuyện lạm phát trung hạn",
   "17:33 Vĩ mô 8026: Kazimir (ECB): Chu kỳ tăng lãi suất có thể chưa kết thúc",
   "17:41 Năng lượng 8027: Giám đốc điều hành Ryanair cho biết giá nhiên liệu không phòng hộ bình quân dự kiến ở mức 100-110 USD năm tới, đòi hỏi tăng 10% giá vé",
   "17:41 Năng lượng 8028: Theo Điện Kremlin, các tuyến đường thay thế cung cấp nhiên liệu và lương thực cho Crimea vẫn hoạt động",
@@ -3212,6 +3209,9 @@
   "08:00 Vĩ mô 8254: Số liệu kinh tế tháng 12 ở Trung Quốc: Lãi suất cho vay cơ bản 5 năm: 3,5% | dự báo 3,5% | trước 3,5%",
   "08:01 Kim loại 8255: Giá vàng giao dịch kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,07% lên 795,83 nhân dân tệ/gram trong giao dịch đầu phiên thứ Hai ngày 21/12",
   "08:10 Kim loại 8256: Hợp đồng lithium carbonate kỳ hạn gần nhất tại Trung Quốc giảm 2% trong phiên xuống 89.940 nhân dân tệ/tấn",
-  "08:21 Vĩ mô 8257: PBOC đã thực hiện 396 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm ở mức 1,25%, không thay đổi"
+  "08:21 Vĩ mô 8257: PBOC đã thực hiện 396 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm ở mức 1,25%, không thay đổi",
+  "08:31 Vĩ mô 8258: WBG nâng dự báo tăng trưởng kinh tế Trung Quốc năm 2026 lên 4,5%",
+  "08:32 Năng lượng 8259: Giá dầu tăng do lo ngại nguồn cung bị ảnh hưởng bởi các cuộc tấn công tại Trung Đông",
+  "08:33 Vĩ mô 8260: PBOC phát hành 60 tỷ nhân dân tệ tín phiếu ngân hàng trung ương"
  ]
 }
