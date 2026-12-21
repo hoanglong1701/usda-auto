@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15564,
+  "SFI Thông tin FA": 15566,
   "SFI - Báo cáo hàng hóa": 475,
   "SFI Thông tin Nông sản": 2125
  },
  "hash": [
-  "73a3998c27ce",
   "524dd38c88b9",
   "81d8ad46d8e4",
   "e212efa376ce",
@@ -3009,11 +3008,11 @@
   "4071528d576f",
   "028346d40a95",
   "3bc5915e6207",
-  "10bea82a74c5"
+  "10bea82a74c5",
+  "cb76d39da851"
  ],
- "luot": "2026-12-21 18:35",
+ "luot": "2026-12-21 18:40",
  "bai": [
-  "20:50 Nông sản 8081: Giá đậu tương Ukraine tăng, nhưng nhu cầu xuất khẩu có thể suy yếu trong năm 2027",
   "20:50 Năng lượng 8082: Một tàu chở dầu bốc cháy cách bờ biển Biển Đen của Romania 6 hải lý",
   "20:50 Vĩ mô 8083: Hassett: Fed có thể hành động quá nhanh; Trump sẽ quyết định số phận của Thống đốc Cook",
   "20:56 Vĩ mô 8084: Trái phiếu Kho bạc Mỹ kéo dài giai đoạn kém hiệu quả tương đối so với tiền mặt tệ nhất nhiều năm, trong hơn 40 năm",
@@ -3212,6 +3211,7 @@
   "17:53 Nguyên liệu công nghiệp 8374: Việc Ấn Độ điều chỉnh giá trị tính thuế hải quan có thể thúc đẩy nhập khẩu dầu cọ thô",
   "18:07 Vĩ mô 8375: Các cơ quan quản lý Mỹ được cho là đã gác lại kế hoạch cải cách quy định thanh khoản ngân hàng trong bối cảnh bất đồng nội bộ",
   "18:19 Năng lượng 8376: Các nhà sản xuất dầu của Venezuela đối mặt nhiệm vụ lớn trong năm 2027 là sửa chữa hạ tầng để tăng sản lượng",
-  "18:31 Năng lượng 8377: Sản lượng dầu thô Nga giảm xuống mức thấp nhất 23 năm do Ukraine tấn công nhà máy lọc dầu"
+  "18:31 Năng lượng 8377: Sản lượng dầu thô Nga giảm xuống mức thấp nhất 23 năm do Ukraine tấn công nhà máy lọc dầu",
+  "18:35 Vĩ mô 8378: Mitsubishi UFJ Financial Group dự báo đồng đô la Mỹ đạt đỉnh vào đầu năm 2027"
  ]
 }
