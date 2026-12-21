@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15645,
+  "SFI Thông tin FA": 15647,
   "SFI - Báo cáo hàng hóa": 482,
-  "SFI Thông tin Nông sản": 2139
+  "SFI Thông tin Nông sản": 2140
  },
  "hash": [
-  "27e96fd2460a",
-  "ffec58ef8164",
   "e5f908bd4616",
   "fd73a4c50359",
   "098b4a9fb0fb",
@@ -3009,12 +3007,12 @@
   "97bd00ae8ac6",
   "12b8b8290b1e",
   "b32dbf6f2d6a",
-  "63a6d30b8d77"
+  "63a6d30b8d77",
+  "03d97225239c",
+  "0a72d23e46c3"
  ],
- "luot": "2026-12-22 02:40",
+ "luot": "2026-12-22 02:45",
  "bai": [
-  "03:31 Kim loại 8135: Theo CFTC, trong tuần kết thúc ngày 16/12, nhà đầu cơ giảm vị thế mua ròng đối với đồng COMEX 1.241 hợp đồng xuống 22.703 hợp đồng",
-  "03:31 Kim loại 8136: Theo CFTC, trong tuần kết thúc ngày 16/12, nhà đầu cơ giảm vị thế mua ròng đối với vàng COMEX 993 hợp đồng xuống 108.566 hợp đồng",
   "03:31 Năng lượng 8137: Theo CFTC, trong tuần kết thúc ngày 16/12, nhà đầu cơ tăng vị thế bán ròng đối với khí tự nhiên tại bốn thị trường lớn NYMEX và ICE thêm 493 hợp đồng lên…",
   "03:31 Kim loại 8138: Theo CFTC, trong tuần kết thúc ngày 16/12, nhà đầu cơ giảm vị thế bán ròng đối với bạc COMEX 1.199 hợp đồng xuống 4.468 hợp đồng",
   "03:35 Năng lượng 8139: Nguồn tin Bộ Năng lượng Saudi cho biết sự cố gián đoạn dịch vụ hạn chế tại trạm phân phối điện, hiện đã được khôi phục, theo truyền thông nhà nước",
@@ -3212,6 +3210,8 @@
   "01:56 Nguyên liệu công nghiệp 8426: Căng thẳng mùa vụ ca cao tại Tây Phi đẩy giá tăng mạnh",
   "02:14 Nông sản 8427: Brazil hướng tới vụ đậu tương và ngô kỷ lục trong năm 2027: tác động đối với nông dân Mỹ",
   "02:26 Nguyên liệu công nghiệp 8428: Giá đường giảm do sản lượng đường Brazil mạnh",
-  "02:27 Vĩ mô 8429: Thủ tướng Ukraine cho biết Ban Điều hành IMF dự kiến phê duyệt khoản giải ngân gần 1,6 tỷ USD vào ngày mai"
+  "02:27 Vĩ mô 8429: Thủ tướng Ukraine cho biết Ban Điều hành IMF dự kiến phê duyệt khoản giải ngân gần 1,6 tỷ USD vào ngày mai",
+  "02:43 Năng lượng 8430: Quan chức Mỹ cho biết Mỹ tiến hành các biện pháp nhằm tăng công suất lọc dầu thêm 40.000 thùng/ngày",
+  "02:43 Nông sản 8431: Theo nguồn tin, lượng đậu tương Trung Quốc nhập khẩu từ Brazil trong tháng 11 giảm do nhu cầu yếu"
  ]
 }
