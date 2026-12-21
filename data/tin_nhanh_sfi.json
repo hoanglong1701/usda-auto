@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15667,
-  "SFI - Báo cáo hàng hóa": 482,
+  "SFI Thông tin FA": 15671,
+  "SFI - Báo cáo hàng hóa": 484,
   "SFI Thông tin Nông sản": 2144
  },
  "hash": [
-  "0984058c3c1a",
-  "8cf5f258e0d9",
   "ecb62f632d63",
   "e8038e4aa96d",
   "e0f4accaebd0",
@@ -3009,12 +3007,12 @@
   "754450e5f201",
   "eeb22c57b07d",
   "50605b6f207b",
-  "52b4067c2e2f"
+  "52b4067c2e2f",
+  "62e40ca325ea",
+  "0763d3646f45"
  ],
- "luot": "2026-12-22 05:10",
+ "luot": "2026-12-22 05:19",
  "bai": [
-  "04:39 Vĩ mô 8145: Trump: Thống đốc Fed Cook không đủ năng lực để tiếp tục giữ vị trí hiện tại",
-  "05:16 Nông sản 8146: Vụ thu hoạch 2025/26: sản lượng tăng 30,7 triệu tấn và xuất khẩu ngũ cốc tăng 36,2%",
   "06:24 Nông sản 8147: Giá gia súc tăng trước báo cáo Cattle on Feed đầy triển vọng, bò giống tăng nhẹ",
   "06:55 Vĩ mô 8148: Trump: Muốn sa thải Thống đốc Fed Cook, Nhà Trắng sắp có quyết định",
   "07:01 Kim loại 8149: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 18/12/2026",
@@ -3212,6 +3210,8 @@
   "03:25 Nguyên liệu công nghiệp 8437: Giá bông giảm trong phiên thứ Hai",
   "04:04 Năng lượng 8438: Theo tuyên bố, Bộ Năng lượng Mỹ sẽ sử dụng nguồn vốn từ Đạo luật Sản xuất Quốc phòng (DPA) để mở rộng công suất tại bảy nhà máy lọc dầu ở năm bang",
   "04:20 Vĩ mô 8439: EU sẽ cắt hoặc bỏ thuế nhập khẩu đối với hàng phi dầu của Venezuela, bao gồm ca cao, cà phê rang và tôm, theo các quan chức hai bên cho biết hôm thứ Hai",
-  "04:34 Vĩ mô 8440: Nhà Trắng cho biết Tổng thống Trump đã xác định cần thiết và phù hợp để điều chỉnh nhập khẩu bằng cách áp thuế 100% theo giá trị đối với than antraxit nhập khẩu"
+  "04:34 Vĩ mô 8440: Nhà Trắng cho biết Tổng thống Trump đã xác định cần thiết và phù hợp để điều chỉnh nhập khẩu bằng cách áp thuế 100% theo giá trị đối với than antraxit nhập khẩu",
+  "05:11 Nguyên liệu công nghiệp 8441: CONAB – TIẾN ĐỘ GIEO TRỒNG BRAZIL – TUẦN ĐẾN 18/12/2026",
+  "05:14 Năng lượng 8442: Lực lượng Vệ binh Cách mạng Hồi giáo Iran (IRGC) cho biết hai tàu chở dầu đã va phải thủy lôi tại eo biển Hormuz"
  ]
 }
