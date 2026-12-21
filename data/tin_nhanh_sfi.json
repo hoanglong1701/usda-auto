@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15497,
+  "SFI Thông tin FA": 15498,
   "SFI - Báo cáo hàng hóa": 471,
   "SFI Thông tin Nông sản": 2108
  },
  "hash": [
-  "6129ea864f42",
   "ad71f202f201",
   "c3004dc48e52",
   "9614109ec9f1",
@@ -3009,11 +3008,11 @@
   "ca7773bf2b21",
   "530a22a2e5a6",
   "7ee60281e83c",
-  "fcf0aaab03aa"
+  "fcf0aaab03aa",
+  "050ce9296cbc"
  ],
- "luot": "2026-12-21 07:35",
+ "luot": "2026-12-21 07:40",
  "bai": [
-  "17:22 Nông sản 8017: Giá gạo Ấn Độ tăng khi lo ngại về khả năng hạn chế xuất khẩu",
   "17:30 Vĩ mô 8018: Ngân hàng Trung ương Nga giữ nguyên lãi suất chính sách ở mức 14% vào ngày 18/12, phù hợp với kỳ vọng và không thay đổi so với lần trước",
   "17:30 Vĩ mô 8019: Ngân hàng Trung ương Nga sẽ đánh giá tại cuộc họp sắp tới liệu có cần tăng lãi suất chính sách hay không, dựa trên lạm phát, kỳ vọng lạm phát và phân tích rủi…",
   "17:30 Vĩ mô 8020: Ngân hàng Trung ương Nga dự báo lạm phát hàng năm sẽ giảm xuống 4,0% vào năm 2027 và duy trì ở mức mục tiêu sau đó, theo chính sách tiền tệ hiện tại",
@@ -3212,6 +3211,7 @@
   "05:21 Vĩ mô 8246: Chỉ số USD (DXY) giảm nhẹ 0,04% xuống 106,39 trong giao dịch đầu phiên",
   "05:32 Kim loại 8247: Cantera Copper: Sản lượng đồng quý đến nay khoảng 2.620 tấn; nếu máy nghiền hỏng chưa hoạt động trở lại đến cuối năm, sản lượng 2026 dự kiến khoảng 12.329 tấn",
   "06:25 Năng lượng 8248: Cơ quan Thương mại Hàng hải Anh (UKMTO) đã nhận được báo cáo về một sự cố tại eo biển Hormuz",
-  "07:17 Vĩ mô 8249: Theo ước tính, PBOC có khả năng đặt tỷ giá trung tâm nhân dân tệ ở mức 6,7104 CNY/USD"
+  "07:17 Vĩ mô 8249: Theo ước tính, PBOC có khả năng đặt tỷ giá trung tâm nhân dân tệ ở mức 6,7104 CNY/USD",
+  "07:39 Năng lượng 8250: Sự cố tại eo biển Hormuz: tàu chở dầu bị vật thể không rõ tấn công"
  ]
 }
