@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15535,
+  "SFI Thông tin FA": 15536,
   "SFI - Báo cáo hàng hóa": 475,
-  "SFI Thông tin Nông sản": 2119
+  "SFI Thông tin Nông sản": 2120
  },
  "hash": [
-  "893fb67e4924",
-  "83899e3dc100",
   "764c949942e7",
   "13cdab1c2d6c",
   "f6d16c70b7d4",
@@ -3009,12 +3007,12 @@
   "8e71400dce4f",
   "b8e8084baa29",
   "b791249b2b5f",
-  "9745abcd55a7"
+  "9745abcd55a7",
+  "18aad11cbadc",
+  "9b0a2e9f2139"
  ],
- "luot": "2026-12-21 14:40",
+ "luot": "2026-12-21 14:45",
  "bai": [
-  "19:22 Vĩ mô 8061: Wunsch (ECB): Có thể cần thắt chặt thêm để đưa lạm phát về mục tiêu 2% vào năm 2029",
-  "19:27 Nông sản 8062: Các nhà sản xuất ethanol thúc đẩy Ấn Độ nhập khẩu ngô với kỷ lục khi nguy cơ thiếu hụt đang đến gần",
   "19:30 Vĩ mô 8063: Các thành viên mới của hội đồng BOJ có thể khiến việc tăng lãi suất năm 2027 phức tạp hơn",
   "19:36 Năng lượng 8064: Dung lượng lưu trữ năng lượng mới của Trung Quốc dự kiến vượt 180 GW vào cuối năm, đạt mục tiêu sớm một năm",
   "19:46 Vĩ mô 8065: Nabiullina (Thống đốc Ngân hàng Trung ương Nga): Thị trường lao động đang dần nới lỏng",
@@ -3212,6 +3210,8 @@
   "14:21 Nông sản 8350: Pháp dự kiến tăng nhập khẩu ngô 84% trong niên vụ 2026/27",
   "14:27 Nguyên liệu công nghiệp 8351: Giá dầu cọ cho thị trường EU có thể tăng 100 euro/tấn do yêu cầu của quy định EUDR",
   "14:31 Kim loại 8352: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải giảm 0,75% xuống 789,37 nhân dân tệ/gram khi đóng cửa phiên thứ Hai; bạc T+D giảm 0,19% xuống 10.248 nhân dân…",
-  "14:36 Nguyên liệu công nghiệp 8353: Giá dầu cọ tăng tại châu Âu, 21/12/2026"
+  "14:36 Nguyên liệu công nghiệp 8353: Giá dầu cọ tăng tại châu Âu, 21/12/2026",
+  "14:41 Nông sản 8354: Giá ngô nội địa Trung Quốc đối mặt áp lực giảm",
+  "14:41 Nguyên liệu công nghiệp 8355: Liberia hướng tới xuất khẩu 200.000 tấn cao su"
  ]
 }
