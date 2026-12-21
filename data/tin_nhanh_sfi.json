@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15588,
-  "SFI - Báo cáo hàng hóa": 475,
+  "SFI Thông tin FA": 15591,
+  "SFI - Báo cáo hàng hóa": 476,
   "SFI Thông tin Nông sản": 2130
  },
  "hash": [
-  "c11c4feba403",
-  "cbf49e6f5aac",
   "d0a906b039cd",
   "0531ab04d008",
   "b974ff77dbab",
@@ -3009,12 +3007,12 @@
   "9d2de5ae0845",
   "879090b3d230",
   "f605ef81977b",
-  "fa84d12573c0"
+  "fa84d12573c0",
+  "7009398507ef",
+  "f750b7ec66b0"
  ],
- "luot": "2026-12-21 21:10",
+ "luot": "2026-12-21 21:15",
  "bai": [
-  "22:51 Nông sản 8103: Nhập khẩu lúa mì tăng 18,4% bất chấp giá giảm",
-  "23:15 Nông sản 8104: Xuất khẩu lúa mì của Ukraine niên vụ 2026/27 đã vượt 5 triệu tấn",
   "23:17 Năng lượng 8105: Edison: QatarEnergy gia hạn tình trạng bất khả kháng đến đầu tháng 5 năm 2027",
   "23:19 Năng lượng 8106: Wadephul (Bộ trưởng Ngoại giao Đức): Iran không được đe dọa tự do hàng hải. Đức sẵn sàng hỗ trợ đảm bảo an toàn đi qua eo biển Hormuz",
   "23:27 Nông sản 8107: Nga sẽ bù đắp tới 71% chi phí mua ngũ cốc từ các vùng lãnh thổ Ukraine bị chiếm đóng nhằm thúc đẩy nhu cầu",
@@ -3212,6 +3210,8 @@
   "20:23 Năng lượng 8396: Lực lượng phòng không Iran đã bắn hạ và phá hủy một UAV MQM-170 của Mỹ trên khu vực phía tây eo biển Hormuz bằng hệ thống nội địa, theo IRNA đưa tin",
   "20:26 Vĩ mô 8397: Theo Goldman, các thỏa thuận lương tại Đức cho thấy áp lực lạm phát tăng trong năm 2027 là hạn chế",
   "20:30 Vĩ mô 8398: Chỉ số Hoạt động Kinh tế Quốc gia của Chicago Fed (CFNAI) tháng 11 giảm xuống -0,15; số liệu kỳ trước được điều chỉnh thành 0 từ mức -0.06",
-  "20:34 Nông sản 8399: Ấn Độ có thể mất 38 triệu tấn ngũ cốc và đậu các loại do El Niño"
+  "20:34 Nông sản 8399: Ấn Độ có thể mất 38 triệu tấn ngũ cốc và đậu các loại do El Niño",
+  "21:10 Năng lượng 8400: Novak (Phó Thủ tướng Nga): Xuất khẩu khí đốt của Nga dự kiến tăng lên 155 tỷ mét khối trong năm 2026",
+  "21:11 Nông sản 8401: Ngày 21/12/2026, USDA đính chính các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 105.000 tấn ngô đến điểm đến chưa xác định"
  ]
 }
