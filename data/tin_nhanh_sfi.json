@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15732,
+  "SFI Thông tin FA": 15734,
   "SFI - Báo cáo hàng hóa": 484,
   "SFI Thông tin Nông sản": 2158
  },
  "hash": [
-  "e49c5c1bf920",
-  "6c605f0e69b8",
   "0c43eb932724",
   "5ac676b9bda7",
   "efcbfc16482b",
@@ -3009,12 +3007,12 @@
   "897d1cf3f1db",
   "f5e2d15efe7d",
   "17061b6dc548",
-  "b477959a81ee"
+  "b477959a81ee",
+  "b8fde9c9987b",
+  "e135ce2bba64"
  ],
- "luot": "2026-12-22 14:30",
+ "luot": "2026-12-22 14:35",
  "bai": [
-  "09:53 Năng lượng 8214: Rubio: Mọi dấu hiệu cho thấy mối quan hệ tích cực với tân Thủ tướng Israel",
-  "10:55 Vĩ mô 8215: Trung Quốc sẽ xử lý trật tự rủi ro nợ chính quyền địa phương: xóa nợ ẩn trước cuối 2028, LGFV rút khỏi hoạt động trước tháng 6/2027",
   "11:04 Năng lượng 8216: Thiết bị ngoài khơi loại 2.000 mét do Trung Quốc chế tạo được giao cho dự án Brazil",
   "11:38 Nguyên liệu công nghiệp 8217: Malaysia nhắm tới thị trường Kazakhstan nhằm thúc đẩy xuất khẩu linh kiện điện tử, dầu cọ và nông sản",
   "11:55 Nguyên liệu công nghiệp 8218: Giá nông sản hôm nay (19/12) cà phê tăng 600-800 đồng/kg, hồ tiêu đi ngang",
@@ -3212,6 +3210,8 @@
   "14:00 Vĩ mô 8547: Tăng trưởng GDP quý 3 ở Anh: GDP thực (QoQ) (bản cuối): 0,6% | dự báo 0,7% | trước 0,7%",
   "14:00 Vĩ mô 8548: Giá giao dịch chiều trên sàn tương lai nội địa Trung Quốc hỗn hợp bạc và palladium Thượng Hải giảm hơn 3%, polysilicon và bạch kim giảm gần 2%, vàng Thượng Hải…",
   "14:20 Vĩ mô 8549: Vay ròng khu vực công Anh tháng 11 thấp hơn dự báo, nhưng dư địa tài khóa dài hạn vẫn hạn chế",
-  "14:27 Nguyên liệu công nghiệp 8550: Indonesia áp thêm phí 0,5% đối với xuất khẩu than đá, dầu cọ thô (CPO) và niken"
+  "14:27 Nguyên liệu công nghiệp 8550: Indonesia áp thêm phí 0,5% đối với xuất khẩu than đá, dầu cọ thô (CPO) và niken",
+  "14:31 Vĩ mô 8552: Trung Quốc được hỏi liệu các biện pháp kiểm soát xuất khẩu chip của Mỹ có đe dọa thỏa thuận đình chiến thương mại hay không",
+  "14:31 Kim loại 8553: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 1,44% xuống 778,25 nhân dân tệ/gram trong phiên đóng cửa thứ Ba ngày 22/12"
  ]
 }
