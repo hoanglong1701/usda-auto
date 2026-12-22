@@ -5,17 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15864,
+  "SFI Thông tin FA": 15870,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2181
  },
  "hash": [
-  "27353828694d",
-  "1b0c93e8ac1c",
-  "0fc914e8bb37",
-  "ee5284131dac",
-  "e745df86d987",
-  "57ee9c1ed70a",
   "f868e292c7ac",
   "600627fba1b4",
   "27761d5cfa99",
@@ -3009,16 +3003,16 @@
   "f11ba22ca5c2",
   "a2de36c97999",
   "0f033045122f",
-  "75e484bb0c90"
+  "75e484bb0c90",
+  "b33a592e7be6",
+  "b3a3e7ef08f2",
+  "aa20a56fe35d",
+  "5e88ee7830c8",
+  "f51cd888c2cd",
+  "6df7d0055169"
  ],
- "luot": "2026-12-23 04:40",
+ "luot": "2026-12-23 04:45",
  "bai": [
-  "15:58 Vĩ mô 8365: Theo ngân hàng trung ương Hy Lạp, doanh thu du lịch tháng 10 đạt 2,43 tỷ euro, so với 2,264 tỷ euro của tháng 10/2025",
-  "16:03 Kim loại 8366: Theo LME, tồn kho nhôm tăng 350 tấn, đồng tăng 4.375 tấn, kẽm giảm 375 tấn, thiếc giảm 50 tấn, chì giảm 2.075 tấn và niken giảm 6.192 tấn",
-  "16:11 Nông sản 8367: Giá đậu tương lên mức cao nhất 2 tháng nhờ rủi ro thời tiết tại Brazil và nhu cầu mua hàng Mỹ",
-  "16:14 Năng lượng 8368: Houthi tấn công cảng Jizan của Saudi Arabia, làm một người thiệt mạng; hoạt động cảng không bị ảnh hưởng",
-  "17:18 Nguyên liệu công nghiệp 8372: Theo Hiệp hội Dầu cọ Malaysia (MPOC), việc giảm thuế xuất khẩu dầu cọ thô (CPO) sẽ nâng cao tính cạnh tranh về giá của Malaysia trên thị trường toàn cầu",
-  "17:24 Nguyên liệu công nghiệp 8373: Phúc Sinh đầu tư 46 triệu USD xây dựng nhà máy cà phê hòa tan tại miền Nam Việt Nam",
   "17:53 Nguyên liệu công nghiệp 8374: Việc Ấn Độ điều chỉnh giá trị tính thuế hải quan có thể thúc đẩy nhập khẩu dầu cọ thô",
   "18:07 Vĩ mô 8375: Các cơ quan quản lý Mỹ được cho là đã gác lại kế hoạch cải cách quy định thanh khoản ngân hàng trong bối cảnh bất đồng nội bộ",
   "18:19 Năng lượng 8376: Các nhà sản xuất dầu của Venezuela đối mặt nhiệm vụ lớn trong năm 2027 là sửa chữa hạ tầng để tăng sản lượng",
@@ -3212,6 +3206,12 @@
   "02:52 Nguyên liệu công nghiệp 8631: Giá đường giảm khi sản lượng đường của Brazil tăng mạnh",
   "02:55 Năng lượng 8632: Truyền hình nhà nước Venezuela đưa tin công ty dầu khí nhà nước PDVSA và Shell đã ký thỏa thuận thăm dò khí tự nhiên tại khu vực Deltana phía đông",
   "03:03 Năng lượng 8633: Thứ trưởng Ngoại giao Iran cho biết tuyến vận tải mới qua eo biển Hormuz theo thỏa thuận với Oman chỉ được thực hiện nếu Mỹ thực hiện đúng cam kết",
-  "03:36 Năng lượng 8634: Hai tàu chở dầu va mìn hải quân ở đông eo biển Hormuz, mất khả năng đi lại"
+  "03:36 Năng lượng 8634: Hai tàu chở dầu va mìn hải quân ở đông eo biển Hormuz, mất khả năng đi lại",
+  "04:42 Năng lượng 8636: Theo API, tồn kho dầu thô Mỹ trong tuần kết thúc 18/12 tăng 2,484 triệu thùng (dự báo: giảm 260.000 thùng; kỳ trước: giảm 1,432 triệu thùng)",
+  "04:43 Năng lượng 8637: Theo API, tồn kho xăng Mỹ trong tuần kết thúc 18/12 tăng 4,056 triệu thùng (dự báo: tăng 1,81 triệu thùng; kỳ trước: tăng 495.000 thùng)",
+  "04:43 Năng lượng 8638: Theo API, tồn kho dầu sưởi Mỹ trong tuần kết thúc 18/12 tăng 223.000 thùng (kỳ trước: tăng 398.000 thùng)",
+  "04:43 Năng lượng 8639: Số liệu API tuần kết thúc 18/12 ở Mỹ: API nhập khẩu dầu thô: 0,556M | trước -0,980M",
+  "04:43 Năng lượng 8640: Sản lượng dầu thô Mỹ trong tuần kết thúc 18/12 giảm 60.000 thùng/ngày, so với mức giảm 67.000 thùng/ngày của tuần trước",
+  "04:44 Năng lượng 8641: Theo API, tồn kho dầu thô tại Cushing (Mỹ) trong tuần kết thúc 18/12 tăng 1,734 triệu thùng, sau khi giảm 695.000 thùng trong tuần trước"
  ]
 }
