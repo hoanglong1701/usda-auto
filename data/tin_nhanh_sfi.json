@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15785,
+  "SFI Thông tin FA": 15787,
   "SFI - Báo cáo hàng hóa": 486,
-  "SFI Thông tin Nông sản": 2168
+  "SFI Thông tin Nông sản": 2169
  },
  "hash": [
-  "9652623f763e",
-  "c9a2a51abee4",
   "893368c3e2c6",
   "0b2f084707b2",
   "06a4e95e9e30",
@@ -3009,12 +3007,12 @@
   "6cb6cc2f139b",
   "1c38ef34d2c8",
   "6b1885c3d419",
-  "c4d5c9014e24"
+  "c4d5c9014e24",
+  "6196c16d84de",
+  "44ef413cf6eb"
  ],
- "luot": "2026-12-22 20:05",
+ "luot": "2026-12-22 20:10",
  "bai": [
-  "08:33 Vĩ mô 8260: PBOC phát hành 60 tỷ nhân dân tệ tín phiếu ngân hàng trung ương",
-  "08:36 Nông sản 8261: Đậu tương tăng phiên thứ 4 liên tiếp nhờ thời tiết Brazil và nhu cầu",
   "09:12 Vĩ mô 8262: Goldman: BOJ có thể tăng lãi suất lần nữa vào tháng 3/2027",
   "09:26 Kim loại 8263: Vàng tăng nhờ đồng USD suy yếu trước các số liệu lạm phát quan trọng của Mỹ",
   "09:30 Năng lượng 8264: Hợp đồng than cốc luyện kim chính và tro soda tương lai đều tăng 2% trong phiên, lần lượt lên 1.406 nhân dân tệ/tấn và 1.025 nhân dân tệ/tấn",
@@ -3212,6 +3210,8 @@
   "20:00 Năng lượng 8594: IRGC Iran cho biết 4 tàu chở dầu bốc cháy tại Hormuz hôm nay",
   "20:00 Năng lượng 8595: Vào đầu phiên đêm, đa số hợp đồng chính của hàng hóa phái sinh Trung Quốc tăng giá",
   "20:03 Năng lượng 8596: Giá dầu tăng hơn 2% khi tấn công tàu biển tại eo biển Hormuz làm sống lại lo ngại nguồn cung",
-  "20:04 Vĩ mô 8597: Chênh lệch lợi suất trái phiếu 10 năm Pháp–Đức mở rộng 5 điểm cơ bản lên 142 điểm cơ bản"
+  "20:04 Vĩ mô 8597: Chênh lệch lợi suất trái phiếu 10 năm Pháp–Đức mở rộng 5 điểm cơ bản lên 142 điểm cơ bản",
+  "20:06 Năng lượng 8598: Hợp đồng tương lai dầu thô Thượng Hải của Trung Quốc (hợp đồng chính) tăng 4% trong phiên, lên 604,10 nhân dân tệ/thùng",
+  "20:09 Nông sản 8599: Dự báo sản lượng đậu tương Brazil giảm 8 triệu tấn so với USDA do thời tiết xấu đi"
  ]
 }
