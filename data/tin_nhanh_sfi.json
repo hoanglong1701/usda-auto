@@ -5,17 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15894,
+  "SFI Thông tin FA": 15899,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2182
  },
  "hash": [
-  "a0c7272cff45",
-  "f59938050479",
-  "473ffd44fe9c",
-  "55b6deaf34f6",
-  "989a578fc9d7",
-  "f2ac97794835",
   "68c1b52a86d8",
   "e2337e0265a3",
   "33c32dc8cd1b",
@@ -3009,16 +3003,16 @@
   "b1acf0d4fab3",
   "e90565b0fef4",
   "502a544c3741",
-  "d02ab67bdd1d"
+  "d02ab67bdd1d",
+  "dc137065f10c",
+  "7a52a25bff4c",
+  "1185746791f0",
+  "23c7375e4d80",
+  "a508231b569b",
+  "a11ba07a783e"
  ],
- "luot": "2026-12-23 06:50",
+ "luot": "2026-12-23 06:55",
  "bai": [
-  "18:50 Năng lượng 8382: Goldman Sachs cho biết chưa rõ thị trường dầu toàn cầu có thực sự dư cung hay không",
-  "19:01 Năng lượng 8383: Theo JODI, xuất khẩu sản phẩm dầu của Saudi Arabia tăng 345.000 thùng/ngày trong tháng 10, lên 1,293 triệu thùng/ngày",
-  "19:02 Năng lượng 8384: Theo JODI, sản lượng lọc dầu thô nội địa của Saudi Arabia tăng 151.000 thùng/ngày trong tháng 10, đạt 2,4361 triệu thùng/ngày",
-  "19:02 Kim loại 8385: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,75% xuống 789,37 nhân dân tệ/gram, bạc T+D giảm 0,6% xuống 10.229 nhân dân tệ/kg trong phiên giao dịch…",
-  "19:04 Nông sản 8386: Thiệt hại trong ngành chăn nuôi hạn chế nhu cầu khô đậu tương tại Trung Quốc",
-  "19:06 Vĩ mô 8387: Maxwell (VT Markets): Dữ liệu PCE lạm phát Mỹ hôm thứ Tư có thể gây biến động mạnh cho lợi suất trái phiếu Kho bạc Mỹ và đồng USD",
   "19:34 Nông sản 8388: Nhu cầu nhiên liệu sinh học tăng thúc đẩy sự phát triển của thị trường dầu ngô kỹ thuật tại Brazil",
   "19:55 Vĩ mô 8389: Lãi suất qua đêm liên ngân hàng Anh vượt lãi suất điều hành của BoE lần đầu tiên kể từ năm 2020",
   "19:58 Vĩ mô 8390: Semafor: Fed New York đã hoàn tất việc rà soát mức độ phơi nhiễm của các ngân hàng đối với tín dụng tư nhân",
@@ -3212,6 +3206,12 @@
   "05:24 Năng lượng 8646: Thủ tướng Iraq cho biết Iraq sẽ không dung thứ các cuộc tấn công nhằm vào an ninh và tài nguyên",
   "05:27 Năng lượng 8647: Fujimori: Chính phủ Peru sẽ tuyên bố tình trạng khẩn cấp hệ thống điện quốc gia do nhu cầu năng lượng tăng vọt từ nhiệt độ leo thang",
   "05:31 Năng lượng 8648: Iraq thành lập ủy ban do Hadi al-Amiri thân Iran đứng đầu để giám sát các vụ tấn công tàu chở dầu Iraq",
-  "06:18 Nông sản 8649: Theo IMF, Ukraine đã đảm bảo cam kết tài trợ cho 12 tháng tới; khoảng trống tài chính 2026-29 nới rộng"
+  "06:18 Nông sản 8649: Theo IMF, Ukraine đã đảm bảo cam kết tài trợ cho 12 tháng tới; khoảng trống tài chính 2026-29 nới rộng",
+  "06:52 Vĩ mô 8650: Biên bản họp Ngân hàng Trung ương Nhật Bản: một số thành viên cho rằng cần thêm thời gian để đánh giá rủi ro đối với nền kinh tế và giá cả, cũng như điều kiện…",
+  "06:52 Vĩ mô 8651: Biên bản họp Ngân hàng Trung ương Nhật Bản (BOJ)",
+  "06:53 Vĩ mô 8652: Biên bản BOJ: các thành viên đồng ý ngân hàng trung ương nên tiếp tục tăng lãi suất",
+  "06:54 Vĩ mô 8653: Biên bản BOJ: một thành viên cho biết lãi suất chính sách hiện nằm trong phạm vi trung lập ước tính, phải xem xét rủi ro việc tăng vọt trong tương lai có thể…",
+  "06:55 Vĩ mô 8654: Biên bản BOJ: các thành viên chia sẻ quan điểm về thời điểm trong tương lai, tốc độ tăng lãi suất phải dựa trên việc đánh giá khả năng xảy ra kịch bản cơ sở và…",
+  "06:55 Vĩ mô 8655: Biên bản BOJ: các thành viên đồng ý ngân hàng trung ương phải tập trung vào việc ổn định lạm phát cơ bản xung quanh mục tiêu"
  ]
 }
