@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15840,
+  "SFI Thông tin FA": 15842,
   "SFI - Báo cáo hàng hóa": 487,
-  "SFI Thông tin Nông sản": 2178
+  "SFI Thông tin Nông sản": 2179
  },
  "hash": [
-  "e81e5064b66c",
   "1b1b810d5587",
   "9d6b12244085",
   "dbb4fb268950",
@@ -3009,11 +3008,11 @@
   "3f7ac6b146dd",
   "32ce683fc8a7",
   "177a87bb554e",
-  "becc60eac4b5"
+  "becc60eac4b5",
+  "e61727356ad2"
  ],
- "luot": "2026-12-23 01:36",
+ "luot": "2026-12-23 01:40",
  "bai": [
-  "14:53 Nông sản 8357: Giá gạo (lúa) kỳ hạn tăng vọt lên mức cao nhất từ năm 2008 do rủi ro lạm phát mới",
   "14:53 Nông sản 8358: Giá đậu tương tăng nhờ rủi ro thời tiết tại Brazil, 21/12/2026",
   "15:28 Năng lượng 8359: Nga dự kiến sản lượng LNG năm 2026 đi ngang ở mức 32,9 triệu tấn",
   "15:31 Vĩ mô 8360: Chỉ số CPI tổng hợp tháng 11 ở Hong Kong tăng 2,2% so với cùng kỳ năm trước | Dự báo: 2%; Kỳ trước: 2,2%",
@@ -3212,6 +3211,7 @@
   "01:03 Vĩ mô 8623: Tại phiên đấu giá trái phiếu Kho bạc Mỹ kỳ hạn 20 năm ngày 22/12, 19,58% khối lượng được phân bổ ở mức lợi suất cao nhất, giảm từ 70,87% trước đó",
   "01:07 Năng lượng 8624: Tàu chở LNG của Nakilat bị vật thể va trúng ở Vịnh Ả Rập",
   "01:29 Năng lượng 8626: UBS dự báo tăng trưởng ngành năng lượng sẽ chậm lại trong năm 2027 khi nhà đầu tư kỳ vọng giá dầu thấp hơn",
-  "01:31 Kim loại 8627: Giá vàng giao dịch T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,65% xuống 775,5 nhân dân tệ/gram trong phiên tối thứ Ba. Bạc T+D giảm 0,61% xuống 9.949 nhân…"
+  "01:31 Kim loại 8627: Giá vàng giao dịch T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,65% xuống 775,5 nhân dân tệ/gram trong phiên tối thứ Ba. Bạc T+D giảm 0,61% xuống 9.949 nhân…",
+  "01:39 Nông sản 8628: Giá ngô tại Brazil giảm, ngày 22/12/2026 rủi ro vụ thu hoạch kỷ lục"
  ]
 }
