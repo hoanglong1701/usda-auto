@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15817,
+  "SFI Thông tin FA": 15820,
   "SFI - Báo cáo hàng hóa": 487,
-  "SFI Thông tin Nông sản": 2176
+  "SFI Thông tin Nông sản": 2177
  },
  "hash": [
-  "fca26596df64",
   "156e87a5e074",
   "a2bd5813608f",
   "eaa9c92c99b2",
@@ -3009,11 +3008,11 @@
   "043012cbb7e8",
   "fcb497b319be",
   "931346240459",
-  "a00a4072b7ce"
+  "a00a4072b7ce",
+  "52c32337a54f"
  ],
- "luot": "2026-12-22 23:45",
+ "luot": "2026-12-22 23:55",
  "bai": [
-  "14:05 Nguyên liệu công nghiệp 8332: Giá CPO sẽ giao dịch trong khoảng từ 4,350 RM đến 4,650 RM vào tháng 1 MPOC",
   "14:06 Vĩ mô 8333: Sakurai (cựu thành viên BOJ): BOJ sẽ nâng lãi suất lên 2,0% năm sau rồi tạm dừng",
   "14:21 Nông sản 8350: Pháp dự kiến tăng nhập khẩu ngô 84% trong niên vụ 2026/27",
   "14:27 Nguyên liệu công nghiệp 8351: Giá dầu cọ cho thị trường EU có thể tăng 100 euro/tấn do yêu cầu của quy định EUDR",
@@ -3212,6 +3211,7 @@
   "22:45 Nông sản 8614: Xuất khẩu lúa mì mềm của EU niên vụ 2026/27 đến ngày 20/12 tăng 7%",
   "23:32 Vĩ mô 8615: Theo đấu giá trái phiếu Kho bạc Mỹ kỳ hạn 1 năm, lợi suất cao nhất được chấp nhận là 4,515%, tăng từ mức 4,37% trước đó",
   "23:32 Vĩ mô 8616: Tỷ lệ cầu/cung trong phiên đấu giá trái phiếu Mỹ kỳ hạn 1 năm ngày 22/12 đạt 3,25, tăng từ 3.04",
-  "23:32 Vĩ mô 8617: Theo đấu giá trái phiếu Kho bạc Mỹ kỳ hạn 6 tuần đến ngày 22/12, lợi suất cao nhất là 4,22%, so với 4,14% trước đó"
+  "23:32 Vĩ mô 8617: Theo đấu giá trái phiếu Kho bạc Mỹ kỳ hạn 6 tuần đến ngày 22/12, lợi suất cao nhất là 4,22%, so với 4,14% trước đó",
+  "23:54 Nguyên liệu công nghiệp 8618: Giá cà phê Arabica giảm do tồn kho dồi dào"
  ]
 }
