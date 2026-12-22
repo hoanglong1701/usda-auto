@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15775,
+  "SFI Thông tin FA": 15776,
   "SFI - Báo cáo hàng hóa": 486,
   "SFI Thông tin Nông sản": 2167
  },
  "hash": [
-  "667a884fdc2f",
   "6fc0309f4ce9",
   "356a5244867c",
   "9607543b26ec",
@@ -3009,11 +3008,11 @@
   "c2810e753cce",
   "a81290159c67",
   "769212fd16e9",
-  "34cb97fca4ce"
+  "34cb97fca4ce",
+  "c4efa047ba20"
  ],
- "luot": "2026-12-22 19:30",
+ "luot": "2026-12-22 19:35",
  "bai": [
-  "07:17 Vĩ mô 8249: Theo ước tính, PBOC có khả năng đặt tỷ giá trung tâm nhân dân tệ ở mức 6,7104 CNY/USD",
   "07:39 Năng lượng 8250: Sự cố tại eo biển Hormuz: tàu chở dầu bị vật thể không rõ tấn công",
   "08:00 Vĩ mô 8253: Các hợp đồng tương lai tại Trung Quốc đại lục biến động trái chiều khi mở cửa",
   "08:00 Vĩ mô 8254: Số liệu kinh tế tháng 12 ở Trung Quốc: Lãi suất cho vay cơ bản 5 năm: 3,5% | dự báo 3,5% | trước 3,5%",
@@ -3212,6 +3211,7 @@
   "19:10 Năng lượng 8585: Theo truyền thông an ninh Iraq, tàu chở dầu MT Trident 9 bị UAV tấn công trong vùng biển Iraq",
   "19:11 Năng lượng 8586: Xuất khẩu dầu thô biển của Nga giảm xuống mức thấp nhất sáu tuần",
   "19:25 Nguyên liệu công nghiệp 8587: Conab hạ dự báo sản lượng mía và đường của Brazil",
-  "19:27 Vĩ mô 8588: Kinh tế gia kỳ vọng niềm tin tiêu dùng Mỹ phục hồi mạnh hơn dự kiến"
+  "19:27 Vĩ mô 8588: Kinh tế gia kỳ vọng niềm tin tiêu dùng Mỹ phục hồi mạnh hơn dự kiến",
+  "19:33 Vĩ mô 8589: Đồng yen và franc Thụy Sĩ vượt trội so với các đồng tiền lớn khác khi tâm lý né tránh rủi ro thúc đẩy nhu cầu trú ẩn"
  ]
 }
