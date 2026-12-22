@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15723,
+  "SFI Thông tin FA": 15726,
   "SFI - Báo cáo hàng hóa": 484,
-  "SFI Thông tin Nông sản": 2155
+  "SFI Thông tin Nông sản": 2156
  },
  "hash": [
-  "68b498dc4ccf",
-  "62f7c4ace699",
   "4656b1026d6e",
   "124dbc4dd5c3",
   "7a3ebd8458de",
@@ -3009,12 +3007,12 @@
   "014f8407aed9",
   "70c984271420",
   "8d2070bc8180",
-  "78c6574dd004"
+  "78c6574dd004",
+  "734c2d019bd0",
+  "4149977002bc"
  ],
- "luot": "2026-12-22 13:55",
+ "luot": "2026-12-22 14:00",
  "bai": [
-  "03:00 Vĩ mô 8208: Trump đe dọa áp thuế 50% đối với ô tô, gây sức ép lên ngành công nghiệp Canada khi thời hạn đến gần",
-  "03:52 Kim loại 8209: Anglo American tạm ngừng hoạt động mỏ đồng Los Bronces tại Chile trong 10 ngày do điều kiện vận hành khắc nghiệt từ tuyết rơi kỷ lục và mực nước tăng cao",
   "05:28 Nông sản 8210: EU dự kiến vụ lúa mì mềm ổn định, sản lượng ngô phục hồi vào năm tới",
   "06:55 Năng lượng 8211: Nga tuyên bố tấn công hơn 148 địa điểm tại Ukraine, Kyiv cho biết đã đánh trúng nhà máy lọc dầu Nga",
   "08:27 Kim loại 8212: Chile yêu cầu mỏ đồng Los Bronces của Anglo American ngừng hoạt động 10 ngày sau nhiều lần rò rỉ",
@@ -3212,6 +3210,8 @@
   "13:37 Vĩ mô 8541: Franklin Templeton: Lợi suất trái phiếu có thể duy trì ở mức cao",
   "13:38 Vĩ mô 8542: Kazaks (ECB): Có thể cần tăng lãi suất thêm",
   "13:40 Năng lượng 8543: QatarEnergy đã ký thỏa thuận cung cấp ba năm với Korea Gas Corporation, theo đó cung cấp tối đa 2 triệu tấn LNG mỗi năm",
-  "13:47 Kim loại 8544: Cổ phiếu khai khoáng châu Âu kém hiệu quả; nhà đầu tư nhìn thấy tiềm năng phục hồi định giá ở các công ty khai khoáng đa dạng"
+  "13:47 Kim loại 8544: Cổ phiếu khai khoáng châu Âu kém hiệu quả; nhà đầu tư nhìn thấy tiềm năng phục hồi định giá ở các công ty khai khoáng đa dạng",
+  "13:56 Nguyên liệu công nghiệp 8545: Indonesia sẽ yêu cầu báo cáo giám định xuất khẩu dầu cọ bắt đầu từ tháng 3",
+  "13:57 Kim loại 8546: Allianz GI: USD mạnh gây áp lực ngắn hạn lên vàng, nhưng nhu cầu dài hạn được hỗ trợ"
  ]
 }
