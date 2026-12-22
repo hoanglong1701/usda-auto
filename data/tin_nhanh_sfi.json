@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15721,
+  "SFI Thông tin FA": 15723,
   "SFI - Báo cáo hàng hóa": 484,
   "SFI Thông tin Nông sản": 2155
  },
  "hash": [
-  "a6f057f6ebbc",
   "68b498dc4ccf",
   "62f7c4ace699",
   "4656b1026d6e",
@@ -3009,11 +3008,11 @@
   "2627b7d03dbb",
   "014f8407aed9",
   "70c984271420",
-  "8d2070bc8180"
+  "8d2070bc8180",
+  "78c6574dd004"
  ],
- "luot": "2026-12-22 13:45",
+ "luot": "2026-12-22 13:50",
  "bai": [
-  "01:42 Nông sản 8206: Giá lúa mì ổn định ở Biển Đen, 19/12/2026",
   "03:00 Vĩ mô 8208: Trump đe dọa áp thuế 50% đối với ô tô, gây sức ép lên ngành công nghiệp Canada khi thời hạn đến gần",
   "03:52 Kim loại 8209: Anglo American tạm ngừng hoạt động mỏ đồng Los Bronces tại Chile trong 10 ngày do điều kiện vận hành khắc nghiệt từ tuyết rơi kỷ lục và mực nước tăng cao",
   "05:28 Nông sản 8210: EU dự kiến vụ lúa mì mềm ổn định, sản lượng ngô phục hồi vào năm tới",
@@ -3212,6 +3211,7 @@
   "13:37 Nông sản 8540: Các cuộc tấn công của Nga vào tàu thuyền làm gia tăng nỗ lực bảo đảm an ninh hàng hải của EU tại Biển Đen",
   "13:37 Vĩ mô 8541: Franklin Templeton: Lợi suất trái phiếu có thể duy trì ở mức cao",
   "13:38 Vĩ mô 8542: Kazaks (ECB): Có thể cần tăng lãi suất thêm",
-  "13:40 Năng lượng 8543: QatarEnergy đã ký thỏa thuận cung cấp ba năm với Korea Gas Corporation, theo đó cung cấp tối đa 2 triệu tấn LNG mỗi năm"
+  "13:40 Năng lượng 8543: QatarEnergy đã ký thỏa thuận cung cấp ba năm với Korea Gas Corporation, theo đó cung cấp tối đa 2 triệu tấn LNG mỗi năm",
+  "13:47 Kim loại 8544: Cổ phiếu khai khoáng châu Âu kém hiệu quả; nhà đầu tư nhìn thấy tiềm năng phục hồi định giá ở các công ty khai khoáng đa dạng"
  ]
 }
