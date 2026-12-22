@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15825,
+  "SFI Thông tin FA": 15827,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2177
  },
  "hash": [
-  "a2bd5813608f",
   "eaa9c92c99b2",
   "86283dee1910",
   "718d0516d00f",
@@ -3009,11 +3008,11 @@
   "931346240459",
   "a00a4072b7ce",
   "52c32337a54f",
-  "fe595abb560e"
+  "fe595abb560e",
+  "9a0dfdf06527"
  ],
- "luot": "2026-12-23 00:30",
+ "luot": "2026-12-23 00:36",
  "bai": [
-  "14:21 Nông sản 8350: Pháp dự kiến tăng nhập khẩu ngô 84% trong niên vụ 2026/27",
   "14:27 Nguyên liệu công nghiệp 8351: Giá dầu cọ cho thị trường EU có thể tăng 100 euro/tấn do yêu cầu của quy định EUDR",
   "14:31 Kim loại 8352: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải giảm 0,75% xuống 789,37 nhân dân tệ/gram khi đóng cửa phiên thứ Hai; bạc T+D giảm 0,19% xuống 10.248 nhân dân…",
   "14:36 Nguyên liệu công nghiệp 8353: Giá dầu cọ tăng tại châu Âu, 21/12/2026",
@@ -3212,6 +3211,7 @@
   "23:32 Vĩ mô 8616: Tỷ lệ cầu/cung trong phiên đấu giá trái phiếu Mỹ kỳ hạn 1 năm ngày 22/12 đạt 3,25, tăng từ 3.04",
   "23:32 Vĩ mô 8617: Theo đấu giá trái phiếu Kho bạc Mỹ kỳ hạn 6 tuần đến ngày 22/12, lợi suất cao nhất là 4,22%, so với 4,14% trước đó",
   "23:54 Nguyên liệu công nghiệp 8618: Giá cà phê Arabica giảm do tồn kho dồi dào",
-  "00:13 Kim loại 8619: Bộ trưởng Khai khoáng Chile cho biết thông tin hiện có không cho thấy nguy cơ sập đập chứa chất thải tại mỏ đồng Los Bronces của Anglo American sắp xảy ra"
+  "00:13 Kim loại 8619: Bộ trưởng Khai khoáng Chile cho biết thông tin hiện có không cho thấy nguy cơ sập đập chứa chất thải tại mỏ đồng Los Bronces của Anglo American sắp xảy ra",
+  "00:31 Kim loại 8620: Giá palladium giao ngay giảm xuống dưới 900 USD/ounce, giảm 1,93% trong phiên"
  ]
 }
