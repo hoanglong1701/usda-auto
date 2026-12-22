@@ -5,15 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15828,
+  "SFI Thông tin FA": 15836,
   "SFI - Báo cáo hàng hóa": 487,
-  "SFI Thông tin Nông sản": 2177
+  "SFI Thông tin Nông sản": 2178
  },
  "hash": [
-  "eaa9c92c99b2",
-  "86283dee1910",
-  "718d0516d00f",
-  "abdae7547c30",
   "f6ac29d31a4b",
   "138d56208ce2",
   "e81e5064b66c",
@@ -3009,14 +3005,14 @@
   "a00a4072b7ce",
   "52c32337a54f",
   "fe595abb560e",
-  "9a0dfdf06527"
+  "9a0dfdf06527",
+  "431b7ee1c438",
+  "04e193988efa",
+  "3f7ac6b146dd",
+  "32ce683fc8a7"
  ],
- "luot": "2026-12-23 00:50",
+ "luot": "2026-12-23 01:09",
  "bai": [
-  "14:27 Nguyên liệu công nghiệp 8351: Giá dầu cọ cho thị trường EU có thể tăng 100 euro/tấn do yêu cầu của quy định EUDR",
-  "14:31 Kim loại 8352: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải giảm 0,75% xuống 789,37 nhân dân tệ/gram khi đóng cửa phiên thứ Hai; bạc T+D giảm 0,19% xuống 10.248 nhân dân…",
-  "14:36 Nguyên liệu công nghiệp 8353: Giá dầu cọ tăng tại châu Âu, 21/12/2026",
-  "14:41 Nông sản 8354: Giá ngô nội địa Trung Quốc đối mặt áp lực giảm",
   "14:41 Nguyên liệu công nghiệp 8355: Liberia hướng tới xuất khẩu 200.000 tấn cao su",
   "14:48 Nguyên liệu công nghiệp 8356: Chương trình nhiên liệu sinh học B50 của Indonesia có thể làm thắt chặt nguồn cung dầu cọ, hỗ trợ giá toàn cầu",
   "14:53 Nông sản 8357: Giá gạo (lúa) kỳ hạn tăng vọt lên mức cao nhất từ năm 2008 do rủi ro lạm phát mới",
@@ -3212,6 +3208,10 @@
   "23:32 Vĩ mô 8617: Theo đấu giá trái phiếu Kho bạc Mỹ kỳ hạn 6 tuần đến ngày 22/12, lợi suất cao nhất là 4,22%, so với 4,14% trước đó",
   "23:54 Nguyên liệu công nghiệp 8618: Giá cà phê Arabica giảm do tồn kho dồi dào",
   "00:13 Kim loại 8619: Bộ trưởng Khai khoáng Chile cho biết thông tin hiện có không cho thấy nguy cơ sập đập chứa chất thải tại mỏ đồng Los Bronces của Anglo American sắp xảy ra",
-  "00:31 Kim loại 8620: Giá palladium giao ngay giảm xuống dưới 900 USD/ounce, giảm 1,93% trong phiên"
+  "00:31 Kim loại 8620: Giá palladium giao ngay giảm xuống dưới 900 USD/ounce, giảm 1,93% trong phiên",
+  "00:52 Nông sản 8621: Giá đậu tương giảm khi các tín hiệu mua quá mức xuất hiện và thị trường thử thách vùng hỗ trợ đường Kijun trong Ichimoku",
+  "01:02 Vĩ mô 8622: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 20 năm ở mức 5,439% trước phiên đấu giá 13 tỷ USD",
+  "01:03 Vĩ mô 8623: Tại phiên đấu giá trái phiếu Kho bạc Mỹ kỳ hạn 20 năm ngày 22/12, 19,58% khối lượng được phân bổ ở mức lợi suất cao nhất, giảm từ 70,87% trước đó",
+  "01:07 Năng lượng 8624: Tàu chở LNG của Nakilat bị vật thể va trúng ở Vịnh Ả Rập"
  ]
 }
