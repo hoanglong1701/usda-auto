@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15731,
+  "SFI Thông tin FA": 15732,
   "SFI - Báo cáo hàng hóa": 484,
-  "SFI Thông tin Nông sản": 2157
+  "SFI Thông tin Nông sản": 2158
  },
  "hash": [
-  "386dcb195164",
   "e49c5c1bf920",
   "6c605f0e69b8",
   "0c43eb932724",
@@ -3009,11 +3008,11 @@
   "4149977002bc",
   "897d1cf3f1db",
   "f5e2d15efe7d",
-  "17061b6dc548"
+  "17061b6dc548",
+  "b477959a81ee"
  ],
- "luot": "2026-12-22 14:25",
+ "luot": "2026-12-22 14:30",
  "bai": [
-  "09:20 Năng lượng 8213: Rubio: Eo biển Hormuz đang hoạt động ở khoảng 80% công suất",
   "09:53 Năng lượng 8214: Rubio: Mọi dấu hiệu cho thấy mối quan hệ tích cực với tân Thủ tướng Israel",
   "10:55 Vĩ mô 8215: Trung Quốc sẽ xử lý trật tự rủi ro nợ chính quyền địa phương: xóa nợ ẩn trước cuối 2028, LGFV rút khỏi hoạt động trước tháng 6/2027",
   "11:04 Năng lượng 8216: Thiết bị ngoài khơi loại 2.000 mét do Trung Quốc chế tạo được giao cho dự án Brazil",
@@ -3212,6 +3211,7 @@
   "13:57 Kim loại 8546: Allianz GI: USD mạnh gây áp lực ngắn hạn lên vàng, nhưng nhu cầu dài hạn được hỗ trợ",
   "14:00 Vĩ mô 8547: Tăng trưởng GDP quý 3 ở Anh: GDP thực (QoQ) (bản cuối): 0,6% | dự báo 0,7% | trước 0,7%",
   "14:00 Vĩ mô 8548: Giá giao dịch chiều trên sàn tương lai nội địa Trung Quốc hỗn hợp bạc và palladium Thượng Hải giảm hơn 3%, polysilicon và bạch kim giảm gần 2%, vàng Thượng Hải…",
-  "14:20 Vĩ mô 8549: Vay ròng khu vực công Anh tháng 11 thấp hơn dự báo, nhưng dư địa tài khóa dài hạn vẫn hạn chế"
+  "14:20 Vĩ mô 8549: Vay ròng khu vực công Anh tháng 11 thấp hơn dự báo, nhưng dư địa tài khóa dài hạn vẫn hạn chế",
+  "14:27 Nguyên liệu công nghiệp 8550: Indonesia áp thêm phí 0,5% đối với xuất khẩu than đá, dầu cọ thô (CPO) và niken"
  ]
 }
