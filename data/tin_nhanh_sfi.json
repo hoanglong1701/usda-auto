@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15763,
+  "SFI Thông tin FA": 15764,
   "SFI - Báo cáo hàng hóa": 484,
   "SFI Thông tin Nông sản": 2166
  },
  "hash": [
-  "c64ba8cd4a7c",
   "c794a181c850",
   "a25803d87383",
   "09e4f56e4383",
@@ -3009,11 +3008,11 @@
   "b56fbc249a98",
   "7a793305c7b4",
   "e4daf9363517",
-  "cb03e03f386a"
+  "cb03e03f386a",
+  "b03fcc4131c1"
  ],
- "luot": "2026-12-22 18:05",
+ "luot": "2026-12-22 18:10",
  "bai": [
-  "23:55 Năng lượng 8239: Lực lượng Vệ binh Cách mạng Iran cho biết hai tàu chở dầu trúng thủy lôi và bốc cháy tại eo biển Hormuz",
   "00:56 Năng lượng 8240: Houthi tuyên bố tấn công một công ty khí đốt tại Jeddah, Saudi Arabia",
   "02:09 Năng lượng 8241: Iran đóng cửa các cơ quan chính phủ một ngày để tiết kiệm năng lượng",
   "03:35 Vĩ mô 8243: Thị trường trái phiếu chờ số liệu lạm phát và việc làm tháng 1 để kiểm tra mức lợi suất 10 năm Mỹ",
@@ -3212,6 +3211,7 @@
   "16:48 Kim loại 8574: Theo các nguồn tin thị trường, Cộng hòa Dân chủ Congo dỡ bỏ tạm thời các hạn chế xuất khẩu đối với một số công ty đồng",
   "17:03 Nông sản 8577: Giá ngô ổn định trên thị trường toàn cầu, 22/12/2026 0,25 EUR/kg FOB",
   "17:17 Kim loại 8578: Giá vàng futures New York giảm xuống dưới 3.600 USD/oz, giảm 0,99% trong phiên. Chỉ số USD DXY giảm xuống dưới 106, giảm 0,16%",
-  "18:01 Vĩ mô 8579: Tài liệu của ECB cho thấy bà Lagarde đã được phép rời ngân hàng trung ương sớm vào đầu năm sau và đảm nhiệm vị trí chủ tịch Diễn đàn Kinh tế Thế giới mà không…"
+  "18:01 Vĩ mô 8579: Tài liệu của ECB cho thấy bà Lagarde đã được phép rời ngân hàng trung ương sớm vào đầu năm sau và đảm nhiệm vị trí chủ tịch Diễn đàn Kinh tế Thế giới mà không…",
+  "18:06 Vĩ mô 8580: Lagarde được phép rời ECB sớm để đảm nhiệm chủ tịch WEF"
  ]
 }
