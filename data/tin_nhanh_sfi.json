@@ -5,15 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15750,
+  "SFI Thông tin FA": 15756,
   "SFI - Báo cáo hàng hóa": 484,
-  "SFI Thông tin Nông sản": 2161
+  "SFI Thông tin Nông sản": 2164
  },
  "hash": [
-  "ba058b5b62e2",
-  "536fea0c47e7",
-  "e0a62d421788",
-  "675ac75c2613",
   "02717eaa589b",
   "dd24bef4c721",
   "f0a203c7745d",
@@ -3009,14 +3005,14 @@
   "f9f916dd69a9",
   "e12a54982c0d",
   "86f54bd745d5",
-  "429b4f055e73"
+  "429b4f055e73",
+  "1647e1be7316",
+  "bb620ceb1da1",
+  "babb790465bb",
+  "b54836f62778"
  ],
- "luot": "2026-12-22 16:05",
+ "luot": "2026-12-22 16:37",
  "bai": [
-  "16:07 Kim loại 8231: Trung Quốc tăng nhập khẩu tinh quặng đồng từ Nga, trong khi tổng lượng nhập khẩu giảm",
-  "16:58 Vĩ mô 8232: Chỉ số giá tiêu dùng (CPI) của Oman tháng 11 giảm 0,32% so với tháng trước",
-  "17:39 Năng lượng 8233: Rubio: Iran là quốc gia duy nhất ở Trung Đông không thể xuất khẩu dầu, trong khi dầu từ các nước khác vẫn lưu thông tự do",
-  "18:41 Nông sản 8234: Giá đậu tương tại EU đi ngang, ngày 20/12/2026",
   "20:02 Năng lượng 8235: Hai tàu chở dầu bị UAV tấn công tại khu vực chuyển tải ship-to-ship ở cảng Basra, Iraq, theo nguồn tin an ninh và cảng",
   "20:46 Năng lượng 8236: Tàu chở dầu bị tấn công cách Al Faw, Iraq 22,5 hải lý về phía nam",
   "20:47 Năng lượng 8237: Tổng thống Iran cho biết tehran lên kế hoạch tuyến xuất khẩu dầu thay thế bất chấp trừng phạt và phong tỏa của Mỹ",
@@ -3212,6 +3208,10 @@
   "15:38 Nông sản 8565: Thương mại lúa mì toàn cầu điều chỉnh trước tình trạng gián đoạn kéo dài ở Biển Đen",
   "15:58 Kim loại 8566: Sở Giao dịch Vàng Thượng Hải sẽ miễn phí giao dịch đối với hợp đồng định giá tập trung vàng Thượng Hải và bạc Thượng Hải, hợp đồng đồng xu vàng Panda cùng hợp…",
   "16:03 Kim loại 8567: Theo LME, tồn kho nhôm giảm 375 tấn, đồng tăng 300 tấn, kẽm giảm 2.250 tấn, thiếc giảm 140 tấn, chì giảm 1.875 tấn và niken giảm 2.976 tấn",
-  "16:03 Năng lượng 8568: Cơ quan Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo về một sự cố cách Khor Fakkan (UAE) khoảng 7 hải lý về phía đông nam"
+  "16:03 Năng lượng 8568: Cơ quan Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo về một sự cố cách Khor Fakkan (UAE) khoảng 7 hải lý về phía đông nam",
+  "16:08 Nông sản 8570: Theo dữ liệu, nhập khẩu ngô của EU trong niên vụ mới tăng 24% so với cùng kỳ năm trước",
+  "16:20 Nông sản 8571: Giá gạo xuất khẩu châu Á đi ngang, 22/12/2026 0,33 EUR/kg FOB",
+  "16:26 Nông sản 8572: Giá lúa mì thế giới đã ngừng giảm, nhưng nhu cầu xuất khẩu tại Ukraine vẫn ở mức thấp",
+  "16:34 Kim loại 8573: Theo Hiệp hội Thép Thế giới, sản lượng thép thô toàn cầu tháng 11/2026 giảm 2,4% so với cùng kỳ năm trước, xuống còn 137,6 triệu tấn"
  ]
 }
