@@ -5,17 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15734,
+  "SFI Thông tin FA": 15740,
   "SFI - Báo cáo hàng hóa": 484,
-  "SFI Thông tin Nông sản": 2158
+  "SFI Thông tin Nông sản": 2160
  },
  "hash": [
-  "0c43eb932724",
-  "5ac676b9bda7",
-  "efcbfc16482b",
-  "477d8644ec02",
-  "215a09133326",
-  "bbb1beff08f4",
   "0e5d1296111e",
   "7b028ceedf3e",
   "c1f3de53c255",
@@ -3009,16 +3003,16 @@
   "17061b6dc548",
   "b477959a81ee",
   "b8fde9c9987b",
-  "e135ce2bba64"
+  "e135ce2bba64",
+  "4c015355844e",
+  "c8edfe64ba55",
+  "aa3e2431f534",
+  "1c3ab629dc02",
+  "105fe17ecb43",
+  "b1132575dc1f"
  ],
- "luot": "2026-12-22 14:40",
+ "luot": "2026-12-22 14:59",
  "bai": [
-  "11:04 Năng lượng 8216: Thiết bị ngoài khơi loại 2.000 mét do Trung Quốc chế tạo được giao cho dự án Brazil",
-  "11:38 Nguyên liệu công nghiệp 8217: Malaysia nhắm tới thị trường Kazakhstan nhằm thúc đẩy xuất khẩu linh kiện điện tử, dầu cọ và nông sản",
-  "11:55 Nguyên liệu công nghiệp 8218: Giá nông sản hôm nay (19/12) cà phê tăng 600-800 đồng/kg, hồ tiêu đi ngang",
-  "12:36 Năng lượng 8219: Lực lượng Vệ binh Cách mạng Iran cho rằng tuyên bố của Rubio về việc hoạt động vận tải qua eo biển Hormuz đã phục hồi lên 80% mức bình thường là vô căn cứ",
-  "12:42 Năng lượng 8220: Lực lượng Vệ binh Cách mạng Iran cho biết không quốc kỳ nào che chắn được hoạt động bất hợp pháp ở eo biển Hormuz",
-  "12:49 Nông sản 8221: Bộ Quốc phòng Nga cho biết một tàu hàng khô chở vật tư quân sự cho lực lượng Ukraine tại cảng Odesa đã bị trúng đòn",
   "13:02 Vĩ mô 8222: Thương mại nước ngoài vùng Châu thổ Trường Giang tăng 21 tháng liên tiếp",
   "13:51 Năng lượng 8223: Liên minh do Saudi dẫn đầu cho biết lực lượng Houthi ở Yemen đã sử dụng một UAV tấn công một công ty khí đốt tại Jeddah",
   "14:06 Nông sản 8224: Giá cà phê tăng mạnh trở lại, xuất khẩu gạo giảm nhẹ",
@@ -3212,6 +3206,12 @@
   "14:20 Vĩ mô 8549: Vay ròng khu vực công Anh tháng 11 thấp hơn dự báo, nhưng dư địa tài khóa dài hạn vẫn hạn chế",
   "14:27 Nguyên liệu công nghiệp 8550: Indonesia áp thêm phí 0,5% đối với xuất khẩu than đá, dầu cọ thô (CPO) và niken",
   "14:31 Vĩ mô 8552: Trung Quốc được hỏi liệu các biện pháp kiểm soát xuất khẩu chip của Mỹ có đe dọa thỏa thuận đình chiến thương mại hay không",
-  "14:31 Kim loại 8553: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 1,44% xuống 778,25 nhân dân tệ/gram trong phiên đóng cửa thứ Ba ngày 22/12"
+  "14:31 Kim loại 8553: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 1,44% xuống 778,25 nhân dân tệ/gram trong phiên đóng cửa thứ Ba ngày 22/12",
+  "14:44 Nông sản 8554: Giá lúa mì giảm nhẹ ở khu vực Biển Đen, 22/12/2026 0,107 EUR/kg FOB",
+  "14:44 Nguyên liệu công nghiệp 8555: Hiện tượng El Niño có thể gây hạn chế nguồn cung khiến giá dầu cọ tăng trong năm 2027, trong bối cảnh lo ngại về quy định",
+  "14:56 Vĩ mô 8556: Theo Deutsche Bank, đợt tăng lãi suất thứ ba năm nay chưa phải là kết thúc, dự báo lãi suất cuối cùng của BOJ ở 1,75%",
+  "14:57 Năng lượng 8557: Tàu chở dầu bị đạn pháo không rõ nguồn gốc tấn công khi đang neo đậu tại cảng dầu Jizan",
+  "14:57 Năng lượng 8558: Theo NPD, sản lượng khí tự nhiên sơ bộ của Na Uy trong tháng 11 đạt 10,5 tỷ mét khối",
+  "14:58 Năng lượng 8559: Theo NPD, sản lượng dầu sơ bộ của Na Uy trong tháng 11 đạt 1,713 triệu thùng/ngày"
  ]
 }
