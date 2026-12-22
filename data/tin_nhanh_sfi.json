@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15813,
+  "SFI Thông tin FA": 15814,
   "SFI - Báo cáo hàng hóa": 487,
-  "SFI Thông tin Nông sản": 2174
+  "SFI Thông tin Nông sản": 2175
  },
  "hash": [
-  "b5d767a75c85",
-  "a98e8d2995ed",
   "526fc7aa360e",
   "863ae2a43dd5",
   "7b8f2d13b8f1",
@@ -3009,12 +3007,12 @@
   "ec9458f9725f",
   "108a3bf7cb36",
   "cd07fb45ca9a",
-  "a30875ace061"
+  "a30875ace061",
+  "f3542b049e85",
+  "4fb6f3de20c2"
  ],
- "luot": "2026-12-22 22:25",
+ "luot": "2026-12-22 22:30",
  "bai": [
-  "13:28 Nông sản 8326: Giá gạo tẻ Ấn Độ đi ổn định ở mức 0,76 euro/kg FOB ngày 21/12/2026, do các nhà máy xay mua vào hỗ trợ giá trong bối cảnh sản lượng giảm và quy định xuất khẩu…",
-  "13:28 Nông sản 8327: Giá tinh bột ngô Ấn Độ ổn định ở mức 1,319 euro/kg FOB ngày 21/12/2026",
   "13:35 Nguyên liệu công nghiệp 8328: Giá dầu cọ tăng mạnh do dầu thô và các loại dầu thực vật khác đều tăng giá",
   "13:52 Kim loại 8329: Theo FITCH, nhu cầu thép toàn cầu có khả năng được hỗ trợ",
   "14:00 Vĩ mô 8330: Vào giữa phiên, hầu hết các hợp đồng hàng hóa Trung Quốc giao dịch sôi động đều giảm",
@@ -3212,6 +3210,8 @@
   "22:00 Vĩ mô 8608: Chỉ số doanh thu dịch vụ của Fed Richmond tháng 12 của Mỹ -8, so với -7 trước đó",
   "22:00 Nguyên liệu công nghiệp 8609: Vào cuối phiên 23:00, đa số hợp đồng chính của hàng hóa phái sinh Trung Quốc tăng giá",
   "22:07 Năng lượng 8610: Cơ quan vận hành lưới điện Anh thiếu hụt 500 triệu bảng Anh vốn tài trợ",
-  "22:08 Nông sản 8611: Sản lượng ngô của Brazil có thể vượt dự báo của USDA 6 triệu tấn"
+  "22:08 Nông sản 8611: Sản lượng ngô của Brazil có thể vượt dự báo của USDA 6 triệu tấn",
+  "22:27 Nông sản 8612: Sitharaman (Bộ trưởng Tài chính Ấn Độ): Nguồn cung phân bón không thiếu hụt, và sản lượng urê trong nước đang tăng, dù sản xuất phân bón vẫn phụ thuộc vào…",
+  "22:27 Năng lượng 8613: UAE tìm mua tàu chở LNG cũ để bảo đảm xuất khẩu khí đốt trong bối cảnh chiến sự Iran"
  ]
 }
