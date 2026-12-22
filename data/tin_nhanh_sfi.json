@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15714,
+  "SFI Thông tin FA": 15715,
   "SFI - Báo cáo hàng hóa": 484,
-  "SFI Thông tin Nông sản": 2153
+  "SFI Thông tin Nông sản": 2154
  },
  "hash": [
-  "ace765565ff6",
-  "27c2fb28ad68",
-  "177cf12f526a",
   "53343420deaf",
   "4cb586a488a5",
   "b272efc902a7",
@@ -3009,13 +3006,13 @@
   "e728e6ab5703",
   "a74f02799bd1",
   "648d49354074",
-  "38edb41c658f"
+  "38edb41c658f",
+  "a4f0d4ac6730",
+  "b55837c8cc78",
+  "5f4970f1bfdf"
  ],
- "luot": "2026-12-22 13:10",
+ "luot": "2026-12-22 13:15",
  "bai": [
-  "21:41 Năng lượng 8195: Truyền thông nhà nước Iran cho biết Iran chặn giao thông tàu thuyền qua eo biển Hormuz đến sáng Chủ nhật do gió lớn và biển động",
-  "21:55 Năng lượng 8196: Ukraine cho biết đã tấn công nhà máy lọc dầu ở miền Nam Nga, ba người bị thương trong các cuộc tấn công bằng UAV",
-  "21:57 Nông sản 8197: Kallas (Ủy viên Chính sách đối ngoại EU): Các cuộc tấn công gần đây của Nga nhằm vào tàu thương mại trong vùng biển Romania cho thấy Nga không có ý định chấm…",
   "21:58 Nông sản 8198: Kallas (Ủy viên Chính sách đối ngoại EU)",
   "22:53 Năng lượng 8201: Hải quân IRGC: bốn tàu chở dầu bốc cháy sau các vụ nổ ở eo biển Hormuz từ sáng thứ Bảy",
   "23:08 Kim loại 8202: Một trong những mỏ đồng lớn nhất Chile tạm ngừng hoạt động sau sự cố rò rỉ ô nhiễm",
@@ -3212,6 +3209,9 @@
   "12:55 Nguyên liệu công nghiệp 8531: Giá đường toàn cầu đóng cửa hỗn hợp khi sản lượng Brazil mạnh và lo ngại El Nino gia tăng",
   "13:02 Năng lượng 8532: Trung Quốc sẽ xây dựng 25.000 km hành lang vận tải đường bộ không phát thải carbon vào năm sau, mở rộng hỗ trợ sử dụng xe tải hạng nặng năng lượng mới quy mô…",
   "13:08 Nguyên liệu công nghiệp 8533: Robusta phục hồi khỏi mức thấp nhất ba năm khi triển vọng vụ thu hoạch Việt Nam thay đổi",
-  "13:08 Vĩ mô 8534: Kazaks (Ngân hàng Trung ương châu Âu): Có thể cần thêm các đợt tăng lãi suất trong tương lai"
+  "13:08 Vĩ mô 8534: Kazaks (Ngân hàng Trung ương châu Âu): Có thể cần thêm các đợt tăng lãi suất trong tương lai",
+  "13:12 Nông sản 8535: Nhu cầu ethanol sinh học tăng thúc đẩy mở rộng diện tích trồng ngô tại Brazil",
+  "13:12 Nông sản 8536: Bulgaria duy trì tiềm năng xuất khẩu lúa mì đáng kể trong niên vụ 2026/27",
+  "13:12 Năng lượng 8537: Ukraine tăng 83% lượng khô hạt cải dầu xuất khẩu sang EU"
  ]
 }
