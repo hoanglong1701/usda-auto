@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15852,
+  "SFI Thông tin FA": 15855,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2181
  },
  "hash": [
-  "83de95ec050a",
   "935d149545a6",
   "27353828694d",
   "1b0c93e8ac1c",
@@ -3009,11 +3008,11 @@
   "742c0f562ef0",
   "dc46c87b34ac",
   "f11ba22ca5c2",
-  "a2de36c97999"
+  "a2de36c97999",
+  "0f033045122f"
  ],
- "luot": "2026-12-23 03:00",
+ "luot": "2026-12-23 03:05",
  "bai": [
-  "15:43 Nông sản 8363: Giá lợn hơi Trung Quốc được dự báo dao động nhẹ trong tuần này",
   "15:57 Vĩ mô 8364: Ngân hàng Trung ương Ukraine bổ nhiệm Oliinyk làm quyền Thống đốc sau khi người tiền nhiệm từ chức",
   "15:58 Vĩ mô 8365: Theo ngân hàng trung ương Hy Lạp, doanh thu du lịch tháng 10 đạt 2,43 tỷ euro, so với 2,264 tỷ euro của tháng 10/2025",
   "16:03 Kim loại 8366: Theo LME, tồn kho nhôm tăng 350 tấn, đồng tăng 4.375 tấn, kẽm giảm 375 tấn, thiếc giảm 50 tấn, chì giảm 2.075 tấn và niken giảm 6.192 tấn",
@@ -3212,6 +3211,7 @@
   "02:09 Vĩ mô 8629: IMF đã giải ngân khoảng 3,9 tỷ USD cho Ukraine theo thỏa thuận hỗ trợ",
   "02:49 Nguyên liệu công nghiệp 8630: Lo ngại thời tiết Tây Phi đẩy giá ca cao tăng",
   "02:52 Nguyên liệu công nghiệp 8631: Giá đường giảm khi sản lượng đường của Brazil tăng mạnh",
-  "02:55 Năng lượng 8632: Truyền hình nhà nước Venezuela đưa tin công ty dầu khí nhà nước PDVSA và Shell đã ký thỏa thuận thăm dò khí tự nhiên tại khu vực Deltana phía đông"
+  "02:55 Năng lượng 8632: Truyền hình nhà nước Venezuela đưa tin công ty dầu khí nhà nước PDVSA và Shell đã ký thỏa thuận thăm dò khí tự nhiên tại khu vực Deltana phía đông",
+  "03:03 Năng lượng 8633: Thứ trưởng Ngoại giao Iran cho biết tuyến vận tải mới qua eo biển Hormuz theo thỏa thuận với Oman chỉ được thực hiện nếu Mỹ thực hiện đúng cam kết"
  ]
 }
