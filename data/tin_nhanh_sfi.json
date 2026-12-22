@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15715,
+  "SFI Thông tin FA": 15716,
   "SFI - Báo cáo hàng hóa": 484,
-  "SFI Thông tin Nông sản": 2154
+  "SFI Thông tin Nông sản": 2155
  },
  "hash": [
-  "53343420deaf",
   "4cb586a488a5",
   "b272efc902a7",
   "e2ac82cf0232",
@@ -3009,11 +3008,11 @@
   "38edb41c658f",
   "a4f0d4ac6730",
   "b55837c8cc78",
-  "5f4970f1bfdf"
+  "5f4970f1bfdf",
+  "295a21edb636"
  ],
- "luot": "2026-12-22 13:15",
+ "luot": "2026-12-22 13:20",
  "bai": [
-  "21:58 Nông sản 8198: Kallas (Ủy viên Chính sách đối ngoại EU)",
   "22:53 Năng lượng 8201: Hải quân IRGC: bốn tàu chở dầu bốc cháy sau các vụ nổ ở eo biển Hormuz từ sáng thứ Bảy",
   "23:08 Kim loại 8202: Một trong những mỏ đồng lớn nhất Chile tạm ngừng hoạt động sau sự cố rò rỉ ô nhiễm",
   "23:49 Kim loại 8203: Chile ra lệnh đóng cửa mỏ đồng Los Bronces của Anglo American trong 10 ngày",
@@ -3212,6 +3211,7 @@
   "13:08 Vĩ mô 8534: Kazaks (Ngân hàng Trung ương châu Âu): Có thể cần thêm các đợt tăng lãi suất trong tương lai",
   "13:12 Nông sản 8535: Nhu cầu ethanol sinh học tăng thúc đẩy mở rộng diện tích trồng ngô tại Brazil",
   "13:12 Nông sản 8536: Bulgaria duy trì tiềm năng xuất khẩu lúa mì đáng kể trong niên vụ 2026/27",
-  "13:12 Năng lượng 8537: Ukraine tăng 83% lượng khô hạt cải dầu xuất khẩu sang EU"
+  "13:12 Năng lượng 8537: Ukraine tăng 83% lượng khô hạt cải dầu xuất khẩu sang EU",
+  "13:19 Nông sản 8538: Theo Bộ Thương mại Trung Quốc, Trung Quốc thận trọng sử dụng biện pháp phòng vệ thương mại đối với sữa EU"
  ]
 }
