@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15700,
+  "SFI Thông tin FA": 15701,
   "SFI - Báo cáo hàng hóa": 484,
   "SFI Thông tin Nông sản": 2148
  },
  "hash": [
-  "d03eeaf42dd0",
   "c237531610ab",
   "9c77d932d6f2",
   "68bda7bf9b74",
@@ -3009,11 +3008,11 @@
   "e25286080c75",
   "5fcff81c764b",
   "b226ee0bc4d7",
-  "bbb85ab1b4ee"
+  "bbb85ab1b4ee",
+  "09472f6fd8ca"
  ],
- "luot": "2026-12-22 11:30",
+ "luot": "2026-12-22 11:35",
  "bai": [
-  "15:00 Nông sản 8179: Ấn Độ sẽ không cho phép nhập khẩu các loại cây trồng biến đổi gen (GM) từ Mỹ theo thỏa thuận thương mại",
   "15:00 Năng lượng 8180: Canada cắt giảm xuất khẩu hạt cải dầu và tăng lượng xuất khẩu dầu cải dầu",
   "15:00 Nông sản 8181: Nga đang cân nhắc kéo dài việc miễn thuế xuất khẩu ngũ cốc bằng 0 đến hết tháng 3/2027",
   "16:36 Năng lượng 8185: Bộ Tài chính Mỹ dỡ bỏ trừng phạt đối với sáu công ty và chín tàu chở dầu",
@@ -3212,6 +3211,7 @@
   "11:11 Vĩ mô 8518: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 30 năm tăng 5 điểm cơ bản lên 3,980%",
   "11:12 Vĩ mô 8519: Phân tích khả năng bền vững nợ của IMF và Ngân hàng Thế giới đối với Senegal: nợ khu vực công đạt 112,4% GDP vào cuối năm 2025",
   "11:13 Kim loại 8520: Đồng giữ trên 12.000 USD/tấn khi gián đoạn nguồn cung tại Chile và Congo gia tăng lo ngại",
-  "11:18 Vĩ mô 8521: Phân tích khả năng bền vững nợ của IMF và Ngân hàng Thế giới đối với Senegal"
+  "11:18 Vĩ mô 8521: Phân tích khả năng bền vững nợ của IMF và Ngân hàng Thế giới đối với Senegal",
+  "11:33 Kim loại 8522: Vàng giao ngay giảm xuống dưới 3.600 USD"
  ]
 }
