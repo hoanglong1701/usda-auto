@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15692,
+  "SFI Thông tin FA": 15693,
   "SFI - Báo cáo hàng hóa": 484,
   "SFI Thông tin Nông sản": 2146
  },
  "hash": [
-  "8274c1c120fc",
   "8220e38c7af4",
   "4128529e1d17",
   "59781013215f",
@@ -3009,11 +3008,11 @@
   "4b0d43ab1f34",
   "caf42faeb4bd",
   "d4ec8ab59cd5",
-  "d7a7cc86becb"
+  "d7a7cc86becb",
+  "f687ba6147f0"
  ],
- "luot": "2026-12-22 10:10",
+ "luot": "2026-12-22 10:15",
  "bai": [
-  "12:46 Vĩ mô 8170: Trump: Quan hệ Mỹ-Trung có thể đang ở mức tốt nhất từ trước đến nay",
   "13:29 Năng lượng 8173: Iran khám phá đầu tư dầu thô bằng nội tệ nhằm giảm áp lực nhu cầu ngoại tệ",
   "14:02 Nguyên liệu công nghiệp 8174: Giá đường toàn cầu giảm khi đồng USD mạnh lên và sản lượng Brazil bù đắp các lo ngại về nhu cầu nhập khẩu của Ấn Độ",
   "14:05 Vĩ mô 8175: Tổng lượng điện tiêu thụ của Trung Quốc tháng 11/2026 tăng 4,3% so với cùng kỳ",
@@ -3212,6 +3211,7 @@
   "08:19 Vĩ mô 8454: Katayama (Bộ trưởng Tài chính Nhật Bản): Ngân sách năm tài chính phải hỗ trợ tăng trưởng kinh tế và tạo tác động vĩ mô vững chắc",
   "08:21 Vĩ mô 8455: PBOC đã thực hiện 247 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm hôm nay ở mức 1,25%, không thay đổi",
   "08:22 Vĩ mô 8456: Theo IMF, số liệu cho thấy nợ công và nợ của chính phủ trung ương Senegal cuối năm 2023 lần lượt đạt 120,6% và 111,6% GDP",
-  "10:03 Năng lượng 8469: Hạ tầng sạc xe điện của Trung Quốc đạt 26,07 triệu cổng sạc vào cuối tháng 11"
+  "10:03 Năng lượng 8469: Hạ tầng sạc xe điện của Trung Quốc đạt 26,07 triệu cổng sạc vào cuối tháng 11",
+  "10:12 Vĩ mô 8482: Nhật Bản dự kiến dùng 3,5 nghìn tỷ yen thặng dư quỹ ngoại hối để tài trợ chi tiêu ngân sách"
  ]
 }
