@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15870,
+  "SFI Thông tin FA": 15871,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2181
  },
  "hash": [
-  "f868e292c7ac",
   "600627fba1b4",
   "27761d5cfa99",
   "e3c2a90f960e",
@@ -3009,11 +3008,11 @@
   "aa20a56fe35d",
   "5e88ee7830c8",
   "f51cd888c2cd",
-  "6df7d0055169"
+  "6df7d0055169",
+  "ca0d434c5289"
  ],
- "luot": "2026-12-23 04:45",
+ "luot": "2026-12-23 04:50",
  "bai": [
-  "17:53 Nguyên liệu công nghiệp 8374: Việc Ấn Độ điều chỉnh giá trị tính thuế hải quan có thể thúc đẩy nhập khẩu dầu cọ thô",
   "18:07 Vĩ mô 8375: Các cơ quan quản lý Mỹ được cho là đã gác lại kế hoạch cải cách quy định thanh khoản ngân hàng trong bối cảnh bất đồng nội bộ",
   "18:19 Năng lượng 8376: Các nhà sản xuất dầu của Venezuela đối mặt nhiệm vụ lớn trong năm 2027 là sửa chữa hạ tầng để tăng sản lượng",
   "18:31 Năng lượng 8377: Sản lượng dầu thô Nga giảm xuống mức thấp nhất 23 năm do Ukraine tấn công nhà máy lọc dầu",
@@ -3212,6 +3211,7 @@
   "04:43 Năng lượng 8638: Theo API, tồn kho dầu sưởi Mỹ trong tuần kết thúc 18/12 tăng 223.000 thùng (kỳ trước: tăng 398.000 thùng)",
   "04:43 Năng lượng 8639: Số liệu API tuần kết thúc 18/12 ở Mỹ: API nhập khẩu dầu thô: 0,556M | trước -0,980M",
   "04:43 Năng lượng 8640: Sản lượng dầu thô Mỹ trong tuần kết thúc 18/12 giảm 60.000 thùng/ngày, so với mức giảm 67.000 thùng/ngày của tuần trước",
-  "04:44 Năng lượng 8641: Theo API, tồn kho dầu thô tại Cushing (Mỹ) trong tuần kết thúc 18/12 tăng 1,734 triệu thùng, sau khi giảm 695.000 thùng trong tuần trước"
+  "04:44 Năng lượng 8641: Theo API, tồn kho dầu thô tại Cushing (Mỹ) trong tuần kết thúc 18/12 tăng 1,734 triệu thùng, sau khi giảm 695.000 thùng trong tuần trước",
+  "04:49 Năng lượng 8642: Theo UKMTO, một tàu chở dầu bị một vật thể không xác định bắn trúng gần Cảng dầu Basra của Iraq, báo cáo được nhận với độ trễ về thời gian. Chưa rõ thương vong"
  ]
 }
