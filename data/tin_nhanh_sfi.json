@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15759,
+  "SFI Thông tin FA": 15760,
   "SFI - Báo cáo hàng hóa": 484,
   "SFI Thông tin Nông sản": 2166
  },
  "hash": [
-  "f0a203c7745d",
   "2d81d36e317e",
   "c64ba8cd4a7c",
   "c794a181c850",
@@ -3009,11 +3008,11 @@
   "babb790465bb",
   "b54836f62778",
   "b56fbc249a98",
-  "7a793305c7b4"
+  "7a793305c7b4",
+  "e4daf9363517"
  ],
- "luot": "2026-12-22 17:15",
+ "luot": "2026-12-22 17:20",
  "bai": [
-  "20:47 Năng lượng 8237: Tổng thống Iran cho biết tehran lên kế hoạch tuyến xuất khẩu dầu thay thế bất chấp trừng phạt và phong tỏa của Mỹ",
   "20:57 Năng lượng 8238: Cơ quan an ninh truyền thông Iraq cho biết một tàu chở dầu đã bị UAV không xác định tấn công trong lãnh hải Iraq, không có thương vong hay thiệt hại vật chất",
   "23:55 Năng lượng 8239: Lực lượng Vệ binh Cách mạng Iran cho biết hai tàu chở dầu trúng thủy lôi và bốc cháy tại eo biển Hormuz",
   "00:56 Năng lượng 8240: Houthi tuyên bố tấn công một công ty khí đốt tại Jeddah, Saudi Arabia",
@@ -3212,6 +3211,7 @@
   "16:26 Nông sản 8572: Giá lúa mì thế giới đã ngừng giảm, nhưng nhu cầu xuất khẩu tại Ukraine vẫn ở mức thấp",
   "16:34 Kim loại 8573: Theo Hiệp hội Thép Thế giới, sản lượng thép thô toàn cầu tháng 11/2026 giảm 2,4% so với cùng kỳ năm trước, xuống còn 137,6 triệu tấn",
   "16:48 Kim loại 8574: Theo các nguồn tin thị trường, Cộng hòa Dân chủ Congo dỡ bỏ tạm thời các hạn chế xuất khẩu đối với một số công ty đồng",
-  "17:03 Nông sản 8577: Giá ngô ổn định trên thị trường toàn cầu, 22/12/2026 0,25 EUR/kg FOB"
+  "17:03 Nông sản 8577: Giá ngô ổn định trên thị trường toàn cầu, 22/12/2026 0,25 EUR/kg FOB",
+  "17:17 Kim loại 8578: Giá vàng futures New York giảm xuống dưới 3.600 USD/oz, giảm 0,99% trong phiên. Chỉ số USD DXY giảm xuống dưới 106, giảm 0,16%"
  ]
 }
