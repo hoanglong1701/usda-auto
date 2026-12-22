@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15740,
+  "SFI Thông tin FA": 15742,
   "SFI - Báo cáo hàng hóa": 484,
   "SFI Thông tin Nông sản": 2160
  },
  "hash": [
-  "0e5d1296111e",
-  "7b028ceedf3e",
   "c1f3de53c255",
   "d93bf6c4952d",
   "d99c14fe55b0",
@@ -3009,12 +3007,12 @@
   "aa3e2431f534",
   "1c3ab629dc02",
   "105fe17ecb43",
-  "b1132575dc1f"
+  "b1132575dc1f",
+  "3c10b3cef465",
+  "4e92fd1c55ed"
  ],
- "luot": "2026-12-22 15:10",
+ "luot": "2026-12-22 15:28",
  "bai": [
-  "13:02 Vĩ mô 8222: Thương mại nước ngoài vùng Châu thổ Trường Giang tăng 21 tháng liên tiếp",
-  "13:51 Năng lượng 8223: Liên minh do Saudi dẫn đầu cho biết lực lượng Houthi ở Yemen đã sử dụng một UAV tấn công một công ty khí đốt tại Jeddah",
   "14:06 Nông sản 8224: Giá cà phê tăng mạnh trở lại, xuất khẩu gạo giảm nhẹ",
   "14:16 Nông sản 8225: Nguồn cung đậu tương Ukraine sang EU giảm 43%",
   "14:44 Vĩ mô 8226: CASS dự báo GDP Trung Quốc tăng khoảng 4,5%-4,6% vào năm tới trong kịch bản cơ sở",
@@ -3212,6 +3210,8 @@
   "14:56 Vĩ mô 8556: Theo Deutsche Bank, đợt tăng lãi suất thứ ba năm nay chưa phải là kết thúc, dự báo lãi suất cuối cùng của BOJ ở 1,75%",
   "14:57 Năng lượng 8557: Tàu chở dầu bị đạn pháo không rõ nguồn gốc tấn công khi đang neo đậu tại cảng dầu Jizan",
   "14:57 Năng lượng 8558: Theo NPD, sản lượng khí tự nhiên sơ bộ của Na Uy trong tháng 11 đạt 10,5 tỷ mét khối",
-  "14:58 Năng lượng 8559: Theo NPD, sản lượng dầu sơ bộ của Na Uy trong tháng 11 đạt 1,713 triệu thùng/ngày"
+  "14:58 Năng lượng 8559: Theo NPD, sản lượng dầu sơ bộ của Na Uy trong tháng 11 đạt 1,713 triệu thùng/ngày",
+  "15:14 Năng lượng 8561: Thủ tướng Pakistan cho biết pakistan đang nỗ lực đảm bảo các lệnh ngừng bắn tại eo biển Hormuz và eo biển Bab el-Mandeb",
+  "15:15 Năng lượng 8562: Tàu chở dầu bị tấn công bởi vật thể không rõ nguồn gốc tại cảng Basra"
  ]
 }
