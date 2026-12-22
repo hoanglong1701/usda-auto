@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15686,
+  "SFI Thông tin FA": 15687,
   "SFI - Báo cáo hàng hóa": 484,
   "SFI Thông tin Nông sản": 2146
  },
  "hash": [
-  "b3a05513c423",
   "6ce82050f25a",
   "a83eb6dec62a",
   "bccc3cd8965f",
@@ -3009,11 +3008,11 @@
   "82009b4ad4f7",
   "d341402c27ac",
   "98eee7885d59",
-  "3f27e649c928"
+  "3f27e649c928",
+  "4b0d43ab1f34"
  ],
- "luot": "2026-12-22 08:15",
+ "luot": "2026-12-22 08:20",
  "bai": [
-  "10:45 Nguyên liệu công nghiệp 8165: Giá dầu cọ Đông Nam Á tăng ngày 19/12/2026 khi Indonesia cắt giảm xuất khẩu và lô hàng xuất khẩu của Malaysia đầu tháng 12 cải thiện",
   "11:23 Năng lượng 8166: Tổ máy số 3 của Nhà máy điện hạt nhân Sanmen bắt đầu nạp nhiên liệu ban đầu",
   "11:59 Kim loại 8167: Nhu cầu thép của Trung Quốc nhiều khả năng giảm xuống dưới 800 triệu tấn vào năm 2035, theo quan chức CISA",
   "12:14 Nguyên liệu công nghiệp 8168: Các hàng hóa nông sản được dự báo sẽ vượt trội so với thị trường rộng lớn hơn trong năm 2027, dẫn đầu là đường, gạo và ca cao",
@@ -3212,6 +3211,7 @@
   "07:18 Vĩ mô 8450: Ngân hàng Nhân dân Trung Quốc (PBOC) có khả năng đặt tỷ giá trung tâm nhân dân tệ ở mức 6,7026 CNY/USD, theo ước tính",
   "07:26 Vĩ mô 8451: CITIC Securities dự báo Fed sẽ tăng lãi suất thêm 25 điểm cơ bản vào tháng 1/2027",
   "08:00 Vĩ mô 8452: Giao dịch hàng hóa Trung Quốc ban đầu giảm",
-  "08:00 Kim loại 8453: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải giảm 1,09% xuống 781 nhân dân tệ/gram trong phiên giao dịch đầu ngày thứ Ba, 22/12"
+  "08:00 Kim loại 8453: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải giảm 1,09% xuống 781 nhân dân tệ/gram trong phiên giao dịch đầu ngày thứ Ba, 22/12",
+  "08:19 Vĩ mô 8454: Katayama (Bộ trưởng Tài chính Nhật Bản): Ngân sách năm tài chính phải hỗ trợ tăng trưởng kinh tế và tạo tác động vĩ mô vững chắc"
  ]
 }
