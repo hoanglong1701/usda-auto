@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15720,
+  "SFI Thông tin FA": 15721,
   "SFI - Báo cáo hàng hóa": 484,
   "SFI Thông tin Nông sản": 2155
  },
  "hash": [
-  "27e8b1c4e5dc",
   "a6f057f6ebbc",
   "68b498dc4ccf",
   "62f7c4ace699",
@@ -3009,11 +3008,11 @@
   "3450db5945d3",
   "2627b7d03dbb",
   "014f8407aed9",
-  "70c984271420"
+  "70c984271420",
+  "8d2070bc8180"
  ],
- "luot": "2026-12-22 13:40",
+ "luot": "2026-12-22 13:45",
  "bai": [
-  "01:17 Năng lượng 8205: Người phát ngôn liên minh do Saudi dẫn đầu cho biết mọi tàu cố gắng vi phạm Cơ chế Xác minh và Thanh sát của Liên Hợp Quốc hoặc cố ý vào cảng Yemen mà không…",
   "01:42 Nông sản 8206: Giá lúa mì ổn định ở Biển Đen, 19/12/2026",
   "03:00 Vĩ mô 8208: Trump đe dọa áp thuế 50% đối với ô tô, gây sức ép lên ngành công nghiệp Canada khi thời hạn đến gần",
   "03:52 Kim loại 8209: Anglo American tạm ngừng hoạt động mỏ đồng Los Bronces tại Chile trong 10 ngày do điều kiện vận hành khắc nghiệt từ tuyết rơi kỷ lục và mực nước tăng cao",
@@ -3212,6 +3211,7 @@
   "13:23 Vĩ mô 8539: Chỉ số lạm phát cơ bản của Ngân hàng Trung ương Nhật Bản (BOJ) tăng lên mức cao nhất hơn ba năm",
   "13:37 Nông sản 8540: Các cuộc tấn công của Nga vào tàu thuyền làm gia tăng nỗ lực bảo đảm an ninh hàng hải của EU tại Biển Đen",
   "13:37 Vĩ mô 8541: Franklin Templeton: Lợi suất trái phiếu có thể duy trì ở mức cao",
-  "13:38 Vĩ mô 8542: Kazaks (ECB): Có thể cần tăng lãi suất thêm"
+  "13:38 Vĩ mô 8542: Kazaks (ECB): Có thể cần tăng lãi suất thêm",
+  "13:40 Năng lượng 8543: QatarEnergy đã ký thỏa thuận cung cấp ba năm với Korea Gas Corporation, theo đó cung cấp tối đa 2 triệu tấn LNG mỗi năm"
  ]
 }
