@@ -5,15 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15779,
+  "SFI Thông tin FA": 15783,
   "SFI - Báo cáo hàng hóa": 486,
-  "SFI Thông tin Nông sản": 2167
+  "SFI Thông tin Nông sản": 2168
  },
  "hash": [
-  "9607543b26ec",
-  "303f81968b2a",
-  "705b9969762a",
-  "190bc1a3f312",
   "5b8755e72a4a",
   "8b4bee6fc546",
   "9652623f763e",
@@ -3009,14 +3005,14 @@
   "34cb97fca4ce",
   "c4efa047ba20",
   "d9d4903ca05d",
-  "54b847a54f70"
+  "54b847a54f70",
+  "e4fa90ed2418",
+  "922f40fa9b04",
+  "6cb6cc2f139b",
+  "1c38ef34d2c8"
  ],
- "luot": "2026-12-22 19:55",
+ "luot": "2026-12-22 20:00",
  "bai": [
-  "08:00 Vĩ mô 8254: Số liệu kinh tế tháng 12 ở Trung Quốc: Lãi suất cho vay cơ bản 5 năm: 3,5% | dự báo 3,5% | trước 3,5%",
-  "08:01 Kim loại 8255: Giá vàng giao dịch kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,07% lên 795,83 nhân dân tệ/gram trong giao dịch đầu phiên thứ Hai ngày 21/12",
-  "08:10 Kim loại 8256: Hợp đồng lithium carbonate kỳ hạn gần nhất tại Trung Quốc giảm 2% trong phiên xuống 89.940 nhân dân tệ/tấn",
-  "08:21 Vĩ mô 8257: PBOC đã thực hiện 396 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm ở mức 1,25%, không thay đổi",
   "08:31 Vĩ mô 8258: WBG nâng dự báo tăng trưởng kinh tế Trung Quốc năm 2026 lên 4,5%",
   "08:32 Năng lượng 8259: Giá dầu tăng do lo ngại nguồn cung bị ảnh hưởng bởi các cuộc tấn công tại Trung Đông",
   "08:33 Vĩ mô 8260: PBOC phát hành 60 tỷ nhân dân tệ tín phiếu ngân hàng trung ương",
@@ -3212,6 +3208,10 @@
   "19:27 Vĩ mô 8588: Kinh tế gia kỳ vọng niềm tin tiêu dùng Mỹ phục hồi mạnh hơn dự kiến",
   "19:33 Vĩ mô 8589: Đồng yen và franc Thụy Sĩ vượt trội so với các đồng tiền lớn khác khi tâm lý né tránh rủi ro thúc đẩy nhu cầu trú ẩn",
   "19:44 Vĩ mô 8590: David Morrison (Trade Nation): Dữ liệu PCE của Mỹ có thể làm thay đổi kỳ vọng lãi suất và phá vỡ sự yên ắng trên thị trường ngoại hối",
-  "19:44 Kim loại 8591: Giá vàng giao ngay giảm hơn 1% trong phiên, xuống 3.582,51 USD/oz"
+  "19:44 Kim loại 8591: Giá vàng giao ngay giảm hơn 1% trong phiên, xuống 3.582,51 USD/oz",
+  "19:57 Nguyên liệu công nghiệp 8592: Giá dầu cọ Malaysia tiếp tục tăng do kỳ vọng tồn kho giảm",
+  "20:00 Vĩ mô 8593: Các nhà phân tích Guillaume Derrien và Thomas Humblot của BNP Paribas SA cho biết trong một báo cáo rằng",
+  "20:00 Năng lượng 8594: IRGC Iran cho biết 4 tàu chở dầu bốc cháy tại Hormuz hôm nay",
+  "20:00 Năng lượng 8595: Vào đầu phiên đêm, đa số hợp đồng chính của hàng hóa phái sinh Trung Quốc tăng giá"
  ]
 }
