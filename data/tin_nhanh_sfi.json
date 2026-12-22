@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15683,
+  "SFI Thông tin FA": 15684,
   "SFI - Báo cáo hàng hóa": 484,
   "SFI Thông tin Nông sản": 2145
  },
  "hash": [
-  "a981ff7b5b6b",
   "1f844c3d3d9e",
   "8578ab152784",
   "36c269d4e5ae",
@@ -3009,11 +3008,11 @@
   "9e4f61778897",
   "30f478776fb2",
   "f26812b192d5",
-  "510ffdcbfdea"
+  "510ffdcbfdea",
+  "82009b4ad4f7"
  ],
- "luot": "2026-12-22 07:15",
+ "luot": "2026-12-22 07:20",
  "bai": [
-  "09:02 Vĩ mô 8158: Khối lượng vận tải hàng hóa đường sắt Trung Quốc đạt kỷ lục trong tháng 11",
   "09:17 Năng lượng 8159: Trung Quốc xây dựng hệ thống dự trữ dầu lớn nhất thế giới",
   "09:32 Nông sản 8162: Giá gạo bán buôn tại Ấn Độ về cơ bản đi ngang; đề xuất đánh thuế xuất khẩu 30% làm gia tăng bất định cho thị trường",
   "10:20 Nông sản 8164: Giá lúa mì Ukraine và Pháp giảm, ngày 19/12/2026 0,105 EUR/kg FOB Ukraine, 0,23 EUR/kg FOB Pháp",
@@ -3212,6 +3211,7 @@
   "05:31 Năng lượng 8443: Barclays cho rằng rủi ro đối với dự báo giá dầu Brent năm 2027 ở mức 88 USD/thùng nghiêng về phía tăng",
   "06:22 Nông sản 8445: Giá đậu tương tăng tại Brazil và Mỹ, 21/12/2026",
   "06:33 Năng lượng 8446: Phát ngôn viên Bộ Ngoại giao Iran cho biết căng thẳng eo biển Hormuz sẽ leo thang thêm",
-  "06:50 Vĩ mô 8449: China International Capital Co: Hướng dẫn diều hâu của Fed đáng tin cậy hơn có thể đồng nghĩa với việc ít tăng lãi suất thực tế hơn"
+  "06:50 Vĩ mô 8449: China International Capital Co: Hướng dẫn diều hâu của Fed đáng tin cậy hơn có thể đồng nghĩa với việc ít tăng lãi suất thực tế hơn",
+  "07:18 Vĩ mô 8450: Ngân hàng Nhân dân Trung Quốc (PBOC) có khả năng đặt tỷ giá trung tâm nhân dân tệ ở mức 6,7026 CNY/USD, theo ước tính"
  ]
 }
