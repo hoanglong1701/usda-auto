@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15878,
+  "SFI Thông tin FA": 15879,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2182
  },
  "hash": [
-  "f23a325c36c9",
   "3e0bd332eeb2",
   "121290a37365",
   "a0c7272cff45",
@@ -3009,11 +3008,11 @@
   "fe075a774b94",
   "7d3eaa2454f4",
   "d174b6558c9d",
-  "b1acf0d4fab3"
+  "b1acf0d4fab3",
+  "e90565b0fef4"
  ],
- "luot": "2026-12-23 05:25",
+ "luot": "2026-12-23 05:30",
  "bai": [
-  "18:42 Nông sản 8379: Giá gạo kỳ hạn của Mỹ lên mức cao nhất 18 năm khi nguồn cung toàn cầu thắt chặt",
   "18:49 Năng lượng 8380: Tàu chở dầu bị đạn pháo không xác định đánh trúng cách Sohar 8 hải lý về phía bắc, Oman",
   "18:49 Vĩ mô 8381: Pereira (ECB): Lạm phát tăng nhiều hơn dự kiến, nhưng các hiệu ứng vòng hai vẫn được kiểm soát",
   "18:50 Năng lượng 8382: Goldman Sachs cho biết chưa rõ thị trường dầu toàn cầu có thực sự dư cung hay không",
@@ -3212,6 +3211,7 @@
   "04:57 Vĩ mô 8643: Theo tài liệu của IMF, Ukraine đã đảm bảo được 50,8 tỷ USD cam kết tài trợ cho năm 2027, bên cạnh nguồn vốn từ IMF",
   "04:57 Vĩ mô 8644: IMF đã nâng ước tính thâm hụt tài chính của Ukraine giai đoạn 2026-29 lên 165,5 tỷ USD, từ mức 140,3 tỷ USD hồi tháng 7",
   "05:05 Nông sản 8645: Theo IMF, tuyến xuất khẩu Biển Đen của Ukraine nhiều khả năng đóng cửa đến tháng 6/2027 theo kịch bản cơ sở",
-  "05:24 Năng lượng 8646: Thủ tướng Iraq cho biết Iraq sẽ không dung thứ các cuộc tấn công nhằm vào an ninh và tài nguyên"
+  "05:24 Năng lượng 8646: Thủ tướng Iraq cho biết Iraq sẽ không dung thứ các cuộc tấn công nhằm vào an ninh và tài nguyên",
+  "05:27 Năng lượng 8647: Fujimori: Chính phủ Peru sẽ tuyên bố tình trạng khẩn cấp hệ thống điện quốc gia do nhu cầu năng lượng tăng vọt từ nhiệt độ leo thang"
  ]
 }
