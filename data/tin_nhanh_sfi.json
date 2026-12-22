@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15711,
+  "SFI Thông tin FA": 15712,
   "SFI - Báo cáo hàng hóa": 484,
-  "SFI Thông tin Nông sản": 2152
+  "SFI Thông tin Nông sản": 2153
  },
  "hash": [
-  "034ef713c726",
   "ebe9f15d294e",
   "f99989c43074",
   "a3a457e43423",
@@ -3009,11 +3008,11 @@
   "10d74cd2903d",
   "1dfd818287cf",
   "06b9d8c35b94",
-  "6e2a8029ddcf"
+  "6e2a8029ddcf",
+  "e728e6ab5703"
  ],
- "luot": "2026-12-22 12:55",
+ "luot": "2026-12-22 13:00",
  "bai": [
-  "19:03 Năng lượng 8191: Nghi cháy nhà máy lọc dầu Ilsky ở miền Nam Nga sau tấn công bằng UAV",
   "19:07 Nguyên liệu công nghiệp 8192: Từ thực phẩm sang nhiên liệu: Chiến lược chuyển hướng dầu cọ của Indonesia và an ninh dầu ăn của Ấn Độ",
   "20:08 Nông sản 8193: Tổng thống Romania cho biết Nga đã thực hiện các cuộc tấn công bằng UAV nhằm vào các tàu thuyền ở Biển Đen",
   "21:02 Năng lượng 8194: Houthi tuyên bố tấn công nhiều cơ sở dầu khí và điện tại Saudi Arabia",
@@ -3212,6 +3211,7 @@
   "12:23 Nông sản 8527: Iran tăng nhập khẩu ngũ cốc và thức ăn chăn nuôi từ Nga qua các cảng Caspi để bù đắp tác động của phong tỏa hải quân Mỹ",
   "12:36 Nông sản 8528: Xuất khẩu ngô của Ukraine có thể đạt mức cao theo mùa vào tháng 12",
   "12:36 Nông sản 8529: Ấn Độ mở cửa thị trường cho dầu đậu tương Mỹ theo hạn ngạch thuế quan",
-  "12:43 Nông sản 8530: Ngô giảm khi xuất khẩu yếu của Mỹ lấn át rủi ro thời tiết ở Brazil"
+  "12:43 Nông sản 8530: Ngô giảm khi xuất khẩu yếu của Mỹ lấn át rủi ro thời tiết ở Brazil",
+  "12:55 Nguyên liệu công nghiệp 8531: Giá đường toàn cầu đóng cửa hỗn hợp khi sản lượng Brazil mạnh và lo ngại El Nino gia tăng"
  ]
 }
