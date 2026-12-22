@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15879,
+  "SFI Thông tin FA": 15880,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2182
  },
  "hash": [
-  "3e0bd332eeb2",
   "121290a37365",
   "a0c7272cff45",
   "f59938050479",
@@ -3009,11 +3008,11 @@
   "7d3eaa2454f4",
   "d174b6558c9d",
   "b1acf0d4fab3",
-  "e90565b0fef4"
+  "e90565b0fef4",
+  "502a544c3741"
  ],
- "luot": "2026-12-23 05:30",
+ "luot": "2026-12-23 05:35",
  "bai": [
-  "18:49 Năng lượng 8380: Tàu chở dầu bị đạn pháo không xác định đánh trúng cách Sohar 8 hải lý về phía bắc, Oman",
   "18:49 Vĩ mô 8381: Pereira (ECB): Lạm phát tăng nhiều hơn dự kiến, nhưng các hiệu ứng vòng hai vẫn được kiểm soát",
   "18:50 Năng lượng 8382: Goldman Sachs cho biết chưa rõ thị trường dầu toàn cầu có thực sự dư cung hay không",
   "19:01 Năng lượng 8383: Theo JODI, xuất khẩu sản phẩm dầu của Saudi Arabia tăng 345.000 thùng/ngày trong tháng 10, lên 1,293 triệu thùng/ngày",
@@ -3212,6 +3211,7 @@
   "04:57 Vĩ mô 8644: IMF đã nâng ước tính thâm hụt tài chính của Ukraine giai đoạn 2026-29 lên 165,5 tỷ USD, từ mức 140,3 tỷ USD hồi tháng 7",
   "05:05 Nông sản 8645: Theo IMF, tuyến xuất khẩu Biển Đen của Ukraine nhiều khả năng đóng cửa đến tháng 6/2027 theo kịch bản cơ sở",
   "05:24 Năng lượng 8646: Thủ tướng Iraq cho biết Iraq sẽ không dung thứ các cuộc tấn công nhằm vào an ninh và tài nguyên",
-  "05:27 Năng lượng 8647: Fujimori: Chính phủ Peru sẽ tuyên bố tình trạng khẩn cấp hệ thống điện quốc gia do nhu cầu năng lượng tăng vọt từ nhiệt độ leo thang"
+  "05:27 Năng lượng 8647: Fujimori: Chính phủ Peru sẽ tuyên bố tình trạng khẩn cấp hệ thống điện quốc gia do nhu cầu năng lượng tăng vọt từ nhiệt độ leo thang",
+  "05:31 Năng lượng 8648: Iraq thành lập ủy ban do Hadi al-Amiri thân Iran đứng đầu để giám sát các vụ tấn công tàu chở dầu Iraq"
  ]
 }
