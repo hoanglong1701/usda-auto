@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15838,
+  "SFI Thông tin FA": 15839,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2178
  },
  "hash": [
-  "f6ac29d31a4b",
   "138d56208ce2",
   "e81e5064b66c",
   "1b1b810d5587",
@@ -3009,11 +3008,11 @@
   "431b7ee1c438",
   "04e193988efa",
   "3f7ac6b146dd",
-  "32ce683fc8a7"
+  "32ce683fc8a7",
+  "177a87bb554e"
  ],
- "luot": "2026-12-23 01:29",
+ "luot": "2026-12-23 01:30",
  "bai": [
-  "14:41 Nguyên liệu công nghiệp 8355: Liberia hướng tới xuất khẩu 200.000 tấn cao su",
   "14:48 Nguyên liệu công nghiệp 8356: Chương trình nhiên liệu sinh học B50 của Indonesia có thể làm thắt chặt nguồn cung dầu cọ, hỗ trợ giá toàn cầu",
   "14:53 Nông sản 8357: Giá gạo (lúa) kỳ hạn tăng vọt lên mức cao nhất từ năm 2008 do rủi ro lạm phát mới",
   "14:53 Nông sản 8358: Giá đậu tương tăng nhờ rủi ro thời tiết tại Brazil, 21/12/2026",
@@ -3212,6 +3211,7 @@
   "00:52 Nông sản 8621: Giá đậu tương giảm khi các tín hiệu mua quá mức xuất hiện và thị trường thử thách vùng hỗ trợ đường Kijun trong Ichimoku",
   "01:02 Vĩ mô 8622: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 20 năm ở mức 5,439% trước phiên đấu giá 13 tỷ USD",
   "01:03 Vĩ mô 8623: Tại phiên đấu giá trái phiếu Kho bạc Mỹ kỳ hạn 20 năm ngày 22/12, 19,58% khối lượng được phân bổ ở mức lợi suất cao nhất, giảm từ 70,87% trước đó",
-  "01:07 Năng lượng 8624: Tàu chở LNG của Nakilat bị vật thể va trúng ở Vịnh Ả Rập"
+  "01:07 Năng lượng 8624: Tàu chở LNG của Nakilat bị vật thể va trúng ở Vịnh Ả Rập",
+  "01:29 Năng lượng 8626: UBS dự báo tăng trưởng ngành năng lượng sẽ chậm lại trong năm 2027 khi nhà đầu tư kỳ vọng giá dầu thấp hơn"
  ]
 }
