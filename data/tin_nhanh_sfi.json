@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15701,
+  "SFI Thông tin FA": 15706,
   "SFI - Báo cáo hàng hóa": 484,
-  "SFI Thông tin Nông sản": 2148
+  "SFI Thông tin Nông sản": 2149
  },
  "hash": [
-  "c237531610ab",
-  "9c77d932d6f2",
-  "68bda7bf9b74",
   "45733315dc71",
   "6a2abbb5ff14",
   "e8074fa2adab",
@@ -3009,13 +3006,13 @@
   "5fcff81c764b",
   "b226ee0bc4d7",
   "bbb85ab1b4ee",
-  "09472f6fd8ca"
+  "09472f6fd8ca",
+  "8616ce725b21",
+  "a2b384bd3466",
+  "dfac24476104"
  ],
- "luot": "2026-12-22 11:35",
+ "luot": "2026-12-22 11:53",
  "bai": [
-  "15:00 Năng lượng 8180: Canada cắt giảm xuất khẩu hạt cải dầu và tăng lượng xuất khẩu dầu cải dầu",
-  "15:00 Nông sản 8181: Nga đang cân nhắc kéo dài việc miễn thuế xuất khẩu ngũ cốc bằng 0 đến hết tháng 3/2027",
-  "16:36 Năng lượng 8185: Bộ Tài chính Mỹ dỡ bỏ trừng phạt đối với sáu công ty và chín tàu chở dầu",
   "17:19 Nguyên liệu công nghiệp 8186: Indonesia đặt mục tiêu pha trộn 70% nhiên liệu sinh học diesel vào năm 2028, làm tăng triển vọng nhu cầu dầu cọ",
   "18:06 Nông sản 8187: Nông dân trồng đậu tương MP lo ngại trước hệ quả từ thỏa thuận thương mại Ấn Độ - Mỹ",
   "18:21 Năng lượng 8188: Coons: Sẽ rà soát kỹ việc Trump kéo Mỹ vào chiến tranh với Iran",
@@ -3212,6 +3209,9 @@
   "11:12 Vĩ mô 8519: Phân tích khả năng bền vững nợ của IMF và Ngân hàng Thế giới đối với Senegal: nợ khu vực công đạt 112,4% GDP vào cuối năm 2025",
   "11:13 Kim loại 8520: Đồng giữ trên 12.000 USD/tấn khi gián đoạn nguồn cung tại Chile và Congo gia tăng lo ngại",
   "11:18 Vĩ mô 8521: Phân tích khả năng bền vững nợ của IMF và Ngân hàng Thế giới đối với Senegal",
-  "11:33 Kim loại 8522: Vàng giao ngay giảm xuống dưới 3.600 USD"
+  "11:33 Kim loại 8522: Vàng giao ngay giảm xuống dưới 3.600 USD",
+  "11:35 Vĩ mô 8523: MUFG: Giao dịch có thể trầm lắng mạnh trong tuần này, PCE là chất xúc tác tiềm năng duy nhất",
+  "11:43 Năng lượng 8524: Theo nguồn tin thị trường, Pertamina của Indonesia đã mua 9 triệu thùng dầu thô qua đấu thầu để giao vào tháng 2-3 năm sau, trong đó có một lô condensate Saudi…",
+  "11:50 Nông sản 8525: Nga tấn công tàu chở hàng quân sự ở Biển Đen"
  ]
 }
