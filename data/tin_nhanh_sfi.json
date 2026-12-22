@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15687,
+  "SFI Thông tin FA": 15689,
   "SFI - Báo cáo hàng hóa": 484,
   "SFI Thông tin Nông sản": 2146
  },
  "hash": [
-  "6ce82050f25a",
-  "a83eb6dec62a",
   "bccc3cd8965f",
   "8274c1c120fc",
   "8220e38c7af4",
@@ -3009,12 +3007,12 @@
   "d341402c27ac",
   "98eee7885d59",
   "3f27e649c928",
-  "4b0d43ab1f34"
+  "4b0d43ab1f34",
+  "caf42faeb4bd",
+  "d4ec8ab59cd5"
  ],
- "luot": "2026-12-22 08:20",
+ "luot": "2026-12-22 08:25",
  "bai": [
-  "11:23 Năng lượng 8166: Tổ máy số 3 của Nhà máy điện hạt nhân Sanmen bắt đầu nạp nhiên liệu ban đầu",
-  "11:59 Kim loại 8167: Nhu cầu thép của Trung Quốc nhiều khả năng giảm xuống dưới 800 triệu tấn vào năm 2035, theo quan chức CISA",
   "12:14 Nguyên liệu công nghiệp 8168: Các hàng hóa nông sản được dự báo sẽ vượt trội so với thị trường rộng lớn hơn trong năm 2027, dẫn đầu là đường, gạo và ca cao",
   "12:46 Vĩ mô 8170: Trump: Quan hệ Mỹ-Trung có thể đang ở mức tốt nhất từ trước đến nay",
   "13:29 Năng lượng 8173: Iran khám phá đầu tư dầu thô bằng nội tệ nhằm giảm áp lực nhu cầu ngoại tệ",
@@ -3212,6 +3210,8 @@
   "07:26 Vĩ mô 8451: CITIC Securities dự báo Fed sẽ tăng lãi suất thêm 25 điểm cơ bản vào tháng 1/2027",
   "08:00 Vĩ mô 8452: Giao dịch hàng hóa Trung Quốc ban đầu giảm",
   "08:00 Kim loại 8453: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải giảm 1,09% xuống 781 nhân dân tệ/gram trong phiên giao dịch đầu ngày thứ Ba, 22/12",
-  "08:19 Vĩ mô 8454: Katayama (Bộ trưởng Tài chính Nhật Bản): Ngân sách năm tài chính phải hỗ trợ tăng trưởng kinh tế và tạo tác động vĩ mô vững chắc"
+  "08:19 Vĩ mô 8454: Katayama (Bộ trưởng Tài chính Nhật Bản): Ngân sách năm tài chính phải hỗ trợ tăng trưởng kinh tế và tạo tác động vĩ mô vững chắc",
+  "08:21 Vĩ mô 8455: PBOC đã thực hiện 247 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm hôm nay ở mức 1,25%, không thay đổi",
+  "08:22 Vĩ mô 8456: Theo IMF, số liệu cho thấy nợ công và nợ của chính phủ trung ương Senegal cuối năm 2023 lần lượt đạt 120,6% và 111,6% GDP"
  ]
 }
