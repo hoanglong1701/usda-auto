@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15746,
+  "SFI Thông tin FA": 15748,
   "SFI - Báo cáo hàng hóa": 484,
   "SFI Thông tin Nông sản": 2161
  },
  "hash": [
-  "14abe93f2de3",
   "3a37fe6466ed",
   "fd5885ada73d",
   "ba058b5b62e2",
@@ -3009,11 +3008,11 @@
   "4e92fd1c55ed",
   "259c025e50b2",
   "2e238dc35ec5",
-  "f9f916dd69a9"
+  "f9f916dd69a9",
+  "e12a54982c0d"
  ],
- "luot": "2026-12-22 15:55",
+ "luot": "2026-12-22 16:00",
  "bai": [
-  "15:04 Năng lượng 8227: Sirte Oil cho biết thử nghiệm tại một giếng dầu khí mới cho thấy sản lượng khí đạt 1,97 triệu feet khối mỗi ngày",
   "15:45 Năng lượng 8229: Quốc hội Iran phê chuẩn ông Hamid Bovard làm Bộ trưởng Dầu mỏ",
   "15:59 Nguyên liệu công nghiệp 8230: Giá nông sản hôm nay (20/12) giá cà phê và hồ tiêu đều tăng, thị trường có triển vọng tích cực",
   "16:07 Kim loại 8231: Trung Quốc tăng nhập khẩu tinh quặng đồng từ Nga, trong khi tổng lượng nhập khẩu giảm",
@@ -3212,6 +3211,7 @@
   "15:15 Năng lượng 8562: Tàu chở dầu bị tấn công bởi vật thể không rõ nguồn gốc tại cảng Basra",
   "15:34 Vĩ mô 8563: Thedéen: Đánh giá tổng thể của tôi là rủi ro lạm phát cao đã giảm đủ để hỗ trợ điều chỉnh nhẹ giảm dự báo lãi suất chính sách",
   "15:38 Vĩ mô 8564: Kazaks (Ngân hàng Trung ương châu Âu): Lãi suất hiện đang bắt đầu gây sức ép lên nền kinh tế; có thể tiến hành bình thường hóa chính sách một cách cân bằng",
-  "15:38 Nông sản 8565: Thương mại lúa mì toàn cầu điều chỉnh trước tình trạng gián đoạn kéo dài ở Biển Đen"
+  "15:38 Nông sản 8565: Thương mại lúa mì toàn cầu điều chỉnh trước tình trạng gián đoạn kéo dài ở Biển Đen",
+  "15:58 Kim loại 8566: Sở Giao dịch Vàng Thượng Hải sẽ miễn phí giao dịch đối với hợp đồng định giá tập trung vàng Thượng Hải và bạc Thượng Hải, hợp đồng đồng xu vàng Panda cùng hợp…"
  ]
 }
