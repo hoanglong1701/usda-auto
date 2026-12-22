@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15696,
+  "SFI Thông tin FA": 15699,
   "SFI - Báo cáo hàng hóa": 484,
   "SFI Thông tin Nông sản": 2148
  },
  "hash": [
-  "59781013215f",
-  "e60ac0c45e89",
-  "c82ee13b62a7",
   "74278411789c",
   "d03eeaf42dd0",
   "c237531610ab",
@@ -3009,13 +3006,13 @@
   "d7a7cc86becb",
   "f687ba6147f0",
   "ef86c0e0d50a",
-  "812749ddcb89"
+  "812749ddcb89",
+  "e25286080c75",
+  "5fcff81c764b",
+  "b226ee0bc4d7"
  ],
- "luot": "2026-12-22 11:10",
+ "luot": "2026-12-22 11:15",
  "bai": [
-  "14:05 Vĩ mô 8175: Tổng lượng điện tiêu thụ của Trung Quốc tháng 11/2026 tăng 4,3% so với cùng kỳ",
-  "14:10 Vĩ mô 8176: Theo số liệu công bố, tổng lượng điện tiêu thụ của Trung Quốc trong tháng 11 đạt 872 tỷ kWh, so với 870,9 tỷ kWh của kỳ trước",
-  "14:13 Năng lượng 8177: Phát ngôn viên Bộ Nội vụ Iran cho biết việc tạm ngừng hoạt động của các cơ quan chính phủ và lớp học đại học có thể tiết kiệm 30 triệu mét khối khí tự nhiên",
   "14:28 Năng lượng 8178: Lực lượng Vệ binh Cách mạng Iran cho biết hai tàu chở dầu vi phạm hạn chế hàng hải tại eo biển Hormuz đã trúng thủy lôi",
   "15:00 Nông sản 8179: Ấn Độ sẽ không cho phép nhập khẩu các loại cây trồng biến đổi gen (GM) từ Mỹ theo thỏa thuận thương mại",
   "15:00 Năng lượng 8180: Canada cắt giảm xuất khẩu hạt cải dầu và tăng lượng xuất khẩu dầu cải dầu",
@@ -3212,6 +3209,9 @@
   "10:03 Năng lượng 8469: Hạ tầng sạc xe điện của Trung Quốc đạt 26,07 triệu cổng sạc vào cuối tháng 11",
   "10:12 Vĩ mô 8482: Nhật Bản dự kiến dùng 3,5 nghìn tỷ yen thặng dư quỹ ngoại hối để tài trợ chi tiêu ngân sách",
   "10:30 Nguyên liệu công nghiệp 8512: Khi kết thúc phiên sáng, hầu hết các hợp đồng tương lai hàng hóa nội địa Trung Quốc có giá tăng",
-  "10:32 Nguyên liệu công nghiệp 8513: Hong Leong Investment Bank Bhd (HLIB) cho biết HLIB lạc quan về triển vọng dầu cọ năm 2027 bất chấp giá yếu gần đây"
+  "10:32 Nguyên liệu công nghiệp 8513: Hong Leong Investment Bank Bhd (HLIB) cho biết HLIB lạc quan về triển vọng dầu cọ năm 2027 bất chấp giá yếu gần đây",
+  "11:11 Vĩ mô 8518: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 30 năm tăng 5 điểm cơ bản lên 3,980%",
+  "11:12 Vĩ mô 8519: Phân tích khả năng bền vững nợ của IMF và Ngân hàng Thế giới đối với Senegal: nợ khu vực công đạt 112,4% GDP vào cuối năm 2025",
+  "11:13 Kim loại 8520: Đồng giữ trên 12.000 USD/tấn khi gián đoạn nguồn cung tại Chile và Congo gia tăng lo ngại"
  ]
 }
