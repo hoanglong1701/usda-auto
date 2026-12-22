@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15881,
+  "SFI Thông tin FA": 15882,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2182
  },
  "hash": [
-  "121290a37365",
   "a0c7272cff45",
   "f59938050479",
   "473ffd44fe9c",
@@ -3009,11 +3008,11 @@
   "d174b6558c9d",
   "b1acf0d4fab3",
   "e90565b0fef4",
-  "502a544c3741"
+  "502a544c3741",
+  "d02ab67bdd1d"
  ],
- "luot": "2026-12-23 06:15",
+ "luot": "2026-12-23 06:20",
  "bai": [
-  "18:49 Vĩ mô 8381: Pereira (ECB): Lạm phát tăng nhiều hơn dự kiến, nhưng các hiệu ứng vòng hai vẫn được kiểm soát",
   "18:50 Năng lượng 8382: Goldman Sachs cho biết chưa rõ thị trường dầu toàn cầu có thực sự dư cung hay không",
   "19:01 Năng lượng 8383: Theo JODI, xuất khẩu sản phẩm dầu của Saudi Arabia tăng 345.000 thùng/ngày trong tháng 10, lên 1,293 triệu thùng/ngày",
   "19:02 Năng lượng 8384: Theo JODI, sản lượng lọc dầu thô nội địa của Saudi Arabia tăng 151.000 thùng/ngày trong tháng 10, đạt 2,4361 triệu thùng/ngày",
@@ -3212,6 +3211,7 @@
   "05:05 Nông sản 8645: Theo IMF, tuyến xuất khẩu Biển Đen của Ukraine nhiều khả năng đóng cửa đến tháng 6/2027 theo kịch bản cơ sở",
   "05:24 Năng lượng 8646: Thủ tướng Iraq cho biết Iraq sẽ không dung thứ các cuộc tấn công nhằm vào an ninh và tài nguyên",
   "05:27 Năng lượng 8647: Fujimori: Chính phủ Peru sẽ tuyên bố tình trạng khẩn cấp hệ thống điện quốc gia do nhu cầu năng lượng tăng vọt từ nhiệt độ leo thang",
-  "05:31 Năng lượng 8648: Iraq thành lập ủy ban do Hadi al-Amiri thân Iran đứng đầu để giám sát các vụ tấn công tàu chở dầu Iraq"
+  "05:31 Năng lượng 8648: Iraq thành lập ủy ban do Hadi al-Amiri thân Iran đứng đầu để giám sát các vụ tấn công tàu chở dầu Iraq",
+  "06:18 Nông sản 8649: Theo IMF, Ukraine đã đảm bảo cam kết tài trợ cho 12 tháng tới; khoảng trống tài chính 2026-29 nới rộng"
  ]
 }
