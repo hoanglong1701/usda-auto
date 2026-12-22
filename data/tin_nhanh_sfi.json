@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15685,
+  "SFI Thông tin FA": 15686,
   "SFI - Báo cáo hàng hóa": 484,
-  "SFI Thông tin Nông sản": 2145
+  "SFI Thông tin Nông sản": 2146
  },
  "hash": [
-  "8578ab152784",
-  "36c269d4e5ae",
   "b3a05513c423",
   "6ce82050f25a",
   "a83eb6dec62a",
@@ -3009,12 +3007,12 @@
   "f26812b192d5",
   "510ffdcbfdea",
   "82009b4ad4f7",
-  "d341402c27ac"
+  "d341402c27ac",
+  "98eee7885d59",
+  "3f27e649c928"
  ],
- "luot": "2026-12-22 08:00",
+ "luot": "2026-12-22 08:05",
  "bai": [
-  "09:32 Nông sản 8162: Giá gạo bán buôn tại Ấn Độ về cơ bản đi ngang; đề xuất đánh thuế xuất khẩu 30% làm gia tăng bất định cho thị trường",
-  "10:20 Nông sản 8164: Giá lúa mì Ukraine và Pháp giảm, ngày 19/12/2026 0,105 EUR/kg FOB Ukraine, 0,23 EUR/kg FOB Pháp",
   "10:45 Nguyên liệu công nghiệp 8165: Giá dầu cọ Đông Nam Á tăng ngày 19/12/2026 khi Indonesia cắt giảm xuất khẩu và lô hàng xuất khẩu của Malaysia đầu tháng 12 cải thiện",
   "11:23 Năng lượng 8166: Tổ máy số 3 của Nhà máy điện hạt nhân Sanmen bắt đầu nạp nhiên liệu ban đầu",
   "11:59 Kim loại 8167: Nhu cầu thép của Trung Quốc nhiều khả năng giảm xuống dưới 800 triệu tấn vào năm 2035, theo quan chức CISA",
@@ -3212,6 +3210,8 @@
   "06:33 Năng lượng 8446: Phát ngôn viên Bộ Ngoại giao Iran cho biết căng thẳng eo biển Hormuz sẽ leo thang thêm",
   "06:50 Vĩ mô 8449: China International Capital Co: Hướng dẫn diều hâu của Fed đáng tin cậy hơn có thể đồng nghĩa với việc ít tăng lãi suất thực tế hơn",
   "07:18 Vĩ mô 8450: Ngân hàng Nhân dân Trung Quốc (PBOC) có khả năng đặt tỷ giá trung tâm nhân dân tệ ở mức 6,7026 CNY/USD, theo ước tính",
-  "07:26 Vĩ mô 8451: CITIC Securities dự báo Fed sẽ tăng lãi suất thêm 25 điểm cơ bản vào tháng 1/2027"
+  "07:26 Vĩ mô 8451: CITIC Securities dự báo Fed sẽ tăng lãi suất thêm 25 điểm cơ bản vào tháng 1/2027",
+  "08:00 Vĩ mô 8452: Giao dịch hàng hóa Trung Quốc ban đầu giảm",
+  "08:00 Kim loại 8453: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải giảm 1,09% xuống 781 nhân dân tệ/gram trong phiên giao dịch đầu ngày thứ Ba, 22/12"
  ]
 }
