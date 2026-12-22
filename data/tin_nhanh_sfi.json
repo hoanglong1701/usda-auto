@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15777,
+  "SFI Thông tin FA": 15779,
   "SFI - Báo cáo hàng hóa": 486,
   "SFI Thông tin Nông sản": 2167
  },
  "hash": [
-  "6fc0309f4ce9",
-  "356a5244867c",
   "9607543b26ec",
   "303f81968b2a",
   "705b9969762a",
@@ -3009,12 +3007,12 @@
   "a81290159c67",
   "769212fd16e9",
   "34cb97fca4ce",
-  "c4efa047ba20"
+  "c4efa047ba20",
+  "d9d4903ca05d",
+  "54b847a54f70"
  ],
- "luot": "2026-12-22 19:40",
+ "luot": "2026-12-22 19:45",
  "bai": [
-  "07:39 Năng lượng 8250: Sự cố tại eo biển Hormuz: tàu chở dầu bị vật thể không rõ tấn công",
-  "08:00 Vĩ mô 8253: Các hợp đồng tương lai tại Trung Quốc đại lục biến động trái chiều khi mở cửa",
   "08:00 Vĩ mô 8254: Số liệu kinh tế tháng 12 ở Trung Quốc: Lãi suất cho vay cơ bản 5 năm: 3,5% | dự báo 3,5% | trước 3,5%",
   "08:01 Kim loại 8255: Giá vàng giao dịch kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,07% lên 795,83 nhân dân tệ/gram trong giao dịch đầu phiên thứ Hai ngày 21/12",
   "08:10 Kim loại 8256: Hợp đồng lithium carbonate kỳ hạn gần nhất tại Trung Quốc giảm 2% trong phiên xuống 89.940 nhân dân tệ/tấn",
@@ -3212,6 +3210,8 @@
   "19:11 Năng lượng 8586: Xuất khẩu dầu thô biển của Nga giảm xuống mức thấp nhất sáu tuần",
   "19:25 Nguyên liệu công nghiệp 8587: Conab hạ dự báo sản lượng mía và đường của Brazil",
   "19:27 Vĩ mô 8588: Kinh tế gia kỳ vọng niềm tin tiêu dùng Mỹ phục hồi mạnh hơn dự kiến",
-  "19:33 Vĩ mô 8589: Đồng yen và franc Thụy Sĩ vượt trội so với các đồng tiền lớn khác khi tâm lý né tránh rủi ro thúc đẩy nhu cầu trú ẩn"
+  "19:33 Vĩ mô 8589: Đồng yen và franc Thụy Sĩ vượt trội so với các đồng tiền lớn khác khi tâm lý né tránh rủi ro thúc đẩy nhu cầu trú ẩn",
+  "19:44 Vĩ mô 8590: David Morrison (Trade Nation): Dữ liệu PCE của Mỹ có thể làm thay đổi kỳ vọng lãi suất và phá vỡ sự yên ắng trên thị trường ngoại hối",
+  "19:44 Kim loại 8591: Giá vàng giao ngay giảm hơn 1% trong phiên, xuống 3.582,51 USD/oz"
  ]
 }
