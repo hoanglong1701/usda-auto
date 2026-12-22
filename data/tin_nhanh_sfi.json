@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15814,
+  "SFI Thông tin FA": 15815,
   "SFI - Báo cáo hàng hóa": 487,
-  "SFI Thông tin Nông sản": 2175
+  "SFI Thông tin Nông sản": 2176
  },
  "hash": [
-  "526fc7aa360e",
   "863ae2a43dd5",
   "7b8f2d13b8f1",
   "c3624072712e",
@@ -3009,11 +3008,11 @@
   "cd07fb45ca9a",
   "a30875ace061",
   "f3542b049e85",
-  "4fb6f3de20c2"
+  "4fb6f3de20c2",
+  "043012cbb7e8"
  ],
- "luot": "2026-12-22 22:45",
+ "luot": "2026-12-22 22:50",
  "bai": [
-  "13:35 Nguyên liệu công nghiệp 8328: Giá dầu cọ tăng mạnh do dầu thô và các loại dầu thực vật khác đều tăng giá",
   "13:52 Kim loại 8329: Theo FITCH, nhu cầu thép toàn cầu có khả năng được hỗ trợ",
   "14:00 Vĩ mô 8330: Vào giữa phiên, hầu hết các hợp đồng hàng hóa Trung Quốc giao dịch sôi động đều giảm",
   "14:05 Nguyên liệu công nghiệp 8331: Dư cung dầu cọ Malaysia ép người trồng, nhà máy giảm mua",
@@ -3212,6 +3211,7 @@
   "22:07 Năng lượng 8610: Cơ quan vận hành lưới điện Anh thiếu hụt 500 triệu bảng Anh vốn tài trợ",
   "22:08 Nông sản 8611: Sản lượng ngô của Brazil có thể vượt dự báo của USDA 6 triệu tấn",
   "22:27 Nông sản 8612: Sitharaman (Bộ trưởng Tài chính Ấn Độ): Nguồn cung phân bón không thiếu hụt, và sản lượng urê trong nước đang tăng, dù sản xuất phân bón vẫn phụ thuộc vào…",
-  "22:27 Năng lượng 8613: UAE tìm mua tàu chở LNG cũ để bảo đảm xuất khẩu khí đốt trong bối cảnh chiến sự Iran"
+  "22:27 Năng lượng 8613: UAE tìm mua tàu chở LNG cũ để bảo đảm xuất khẩu khí đốt trong bối cảnh chiến sự Iran",
+  "22:45 Nông sản 8614: Xuất khẩu lúa mì mềm của EU niên vụ 2026/27 đến ngày 20/12 tăng 7%"
  ]
 }
