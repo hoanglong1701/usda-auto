@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15789,
+  "SFI Thông tin FA": 15790,
   "SFI - Báo cáo hàng hóa": 486,
   "SFI Thông tin Nông sản": 2170
  },
  "hash": [
-  "06a4e95e9e30",
   "47d2f51f4b92",
   "7e5fab6145c0",
   "8f85a4365911",
@@ -3009,11 +3008,11 @@
   "6196c16d84de",
   "44ef413cf6eb",
   "3c70f20e0b0b",
-  "1cd097c3d3da"
+  "1cd097c3d3da",
+  "9325b523b890"
  ],
- "luot": "2026-12-22 20:45",
+ "luot": "2026-12-22 20:50",
  "bai": [
-  "09:30 Năng lượng 8264: Hợp đồng than cốc luyện kim chính và tro soda tương lai đều tăng 2% trong phiên, lần lượt lên 1.406 nhân dân tệ/tấn và 1.025 nhân dân tệ/tấn",
   "09:52 Kim loại 8267: Đồng phục hồi từ mức thấp nhất một năm nhờ đồng USD yếu và lo ngại nguồn cung từ Chile",
   "10:30 Vĩ mô 8269: Các hợp đồng hàng hóa Trung Quốc biến động trái chiều khi đóng cửa buổi sáng",
   "11:47 Nguyên liệu công nghiệp 8319: CONAB – TIẾN ĐỘ GIEO TRỒNG BRAZIL – TUẦN ĐẾN 11/12/2026",
@@ -3212,6 +3211,7 @@
   "20:06 Năng lượng 8598: Hợp đồng tương lai dầu thô Thượng Hải của Trung Quốc (hợp đồng chính) tăng 4% trong phiên, lên 604,10 nhân dân tệ/thùng",
   "20:09 Nông sản 8599: Dự báo sản lượng đậu tương Brazil giảm 8 triệu tấn so với USDA do thời tiết xấu đi",
   "20:15 Vĩ mô 8600: Thay đổi việc làm hàng tuần của ADP ở Mỹ: 4,75K | Dự báo: - ; Kỳ trước: 1,25K",
-  "20:42 Nông sản 8601: Giá đậu tương bắt đầu phiên thứ Ba với đà giảm một phần so với mức tăng của thứ Hai"
+  "20:42 Nông sản 8601: Giá đậu tương bắt đầu phiên thứ Ba với đà giảm một phần so với mức tăng của thứ Hai",
+  "20:46 Vĩ mô 8602: BNP Paribas dự báo tăng trưởng Anh chậm lại xuống 1,3% năm 2027"
  ]
 }
