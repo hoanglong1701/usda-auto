@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15950,
+  "SFI Thông tin FA": 15952,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2191
  },
  "hash": [
-  "7e46eaf4ad5f",
-  "f60980095452",
   "363c67edcc6e",
   "eb1ad622fefa",
   "a057f69a5427",
@@ -3009,12 +3007,12 @@
   "dba1f9d468d4",
   "4856be3f50e2",
   "94c68e98f9a6",
-  "785c5ab5561a"
+  "785c5ab5561a",
+  "1c9a0fe78c40",
+  "91c7716263d5"
  ],
- "luot": "2026-12-23 14:45",
+ "luot": "2026-12-23 14:50",
  "bai": [
-  "00:26 Kim loại 8421: Codelco của Chile đã cắt giảm và tạm dừng hoạt động tại nhà máy tuyển nổi Andina",
-  "00:38 Nông sản 8422: Giá ngô tăng nhẹ sau khi Quốc hội Mỹ thông qua luật nông nghiệp cho phép bán E15 quanh năm",
   "01:00 Nông sản 8423: XUẤT KHẨU BRAZIL – TUẦN 3 THÁNG 12/2026",
   "01:28 Nông sản 8424: Thị trường ngũ cốc CBOT: Ngô và đậu tương cùng tăng giá vào thứ Hai nhờ thời tiết Brazil hỗ trợ",
   "01:30 Kim loại 8425: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,84% xuống 783 nhân dân tệ/gram khi đóng cửa phiên giao dịch buổi tối thứ Hai ngày 21/12, trong khi bạc…",
@@ -3212,6 +3210,8 @@
   "14:14 Nông sản 8694: Giá ngô ổn định ở châu Âu và Biển Đen, 23/12/2026 ngô thức ăn chăn nuôi giữ ở mức 0,272 EUR/kg EXW tại Đức, không đổi so với báo giá trước",
   "14:14 Nông sản 8695: Giá ngô giảm ảnh hưởng nguồn cung Nam Mỹ, 23/12/2026 ngô giao dịch yếu hơn với giá EXW tại Đức ở mức 0,272 EUR/kg, do triển vọng vụ mùa Brazil và Argentina khả…",
   "14:16 Nông sản 8696: Trung Quốc ủng hộ đàm phán hòa bình Ukraine, sẵn sàng bảo vệ chuỗi cung ứng toàn cầu",
-  "14:31 Kim loại 8697: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,32% xuống 778,1 nhân dân tệ/gram khi đóng cửa phiên thứ Tư ngày 23/12, trong khi bạc T+D giảm 1,45% xuống…"
+  "14:31 Kim loại 8697: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,32% xuống 778,1 nhân dân tệ/gram khi đóng cửa phiên thứ Tư ngày 23/12, trong khi bạc T+D giảm 1,45% xuống…",
+  "14:46 Vĩ mô 8698: Doanh số bán lẻ xe NEV Trung Quốc giảm 4% so với cùng kỳ trong 20 ngày đầu tháng 12",
+  "14:48 Năng lượng 8699: Theo Press TV, Iran cho biết hai tàu chở dầu đã trúng mìn gần Hormuz"
  ]
 }
