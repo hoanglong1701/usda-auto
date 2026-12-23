@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16031,
+  "SFI Thông tin FA": 16034,
   "SFI - Báo cáo hàng hóa": 494,
-  "SFI Thông tin Nông sản": 2204
+  "SFI Thông tin Nông sản": 2205
  },
  "hash": [
-  "db4c31c1cc40",
-  "37fccf9bc072",
   "d62d0398b559",
   "ed10753fab10",
   "ab9bace63b1e",
@@ -3009,12 +3007,12 @@
   "38a0539a4e43",
   "8aea9b7fde48",
   "7f01a3460244",
-  "eec42745e23a"
+  "eec42745e23a",
+  "a61886588b59",
+  "726c613e5ec1"
  ],
- "luot": "2026-12-23 22:00",
+ "luot": "2026-12-23 22:10",
  "bai": [
-  "13:37 Vĩ mô 8541: Franklin Templeton: Lợi suất trái phiếu có thể duy trì ở mức cao",
-  "13:38 Vĩ mô 8542: Kazaks (ECB): Có thể cần tăng lãi suất thêm",
   "13:40 Năng lượng 8543: QatarEnergy đã ký thỏa thuận cung cấp ba năm với Korea Gas Corporation, theo đó cung cấp tối đa 2 triệu tấn LNG mỗi năm",
   "13:47 Kim loại 8544: Cổ phiếu khai khoáng châu Âu kém hiệu quả; nhà đầu tư nhìn thấy tiềm năng phục hồi định giá ở các công ty khai khoáng đa dạng",
   "13:56 Nguyên liệu công nghiệp 8545: Indonesia sẽ yêu cầu báo cáo giám định xuất khẩu dầu cọ bắt đầu từ tháng 3",
@@ -3212,6 +3210,8 @@
   "21:23 Năng lượng 8812: Ukraine tăng xuất khẩu hướng dương sang EU nhưng mất thị phần trên thị trường dầu và khô dầu",
   "21:27 Năng lượng 8813: Hợp đồng tương lai dầu thô SC Trung Quốc tháng gần nhất giảm 4,55% xuống 571,5 nhân dân tệ/thùng, khối lượng giao dịch vượt 15,9 tỷ nhân dân tệ",
   "21:35 Năng lượng 8814: Giá dầu WTI giảm 4% trong phiên, hiện ở mức 81,14 USD/thùng",
-  "21:41 Năng lượng 8815: Trump: Mỹ và Israel chưa có kế hoạch tấn công Iran ngay lập tức, giá dầu thu hẹp đà tăng"
+  "21:41 Năng lượng 8815: Trump: Mỹ và Israel chưa có kế hoạch tấn công Iran ngay lập tức, giá dầu thu hẹp đà tăng",
+  "22:00 Năng lượng 8816: Các hợp đồng tương lai giao dịch sôi động nhất trên thị trường Trung Quốc đại lục đa số giảm vào lúc đóng cửa lúc 11 giờ tối",
+  "22:06 Nông sản 8817: Doanh số xuất khẩu ngô của Mỹ tăng vọt trên 2 triệu tấn (MMT), trong khi đậu tương chạm mức thấp nhất niên vụ tiếp thị"
  ]
 }
