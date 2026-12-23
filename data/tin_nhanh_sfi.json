@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15974,
+  "SFI Thông tin FA": 15976,
   "SFI - Báo cáo hàng hóa": 487,
-  "SFI Thông tin Nông sản": 2194
+  "SFI Thông tin Nông sản": 2195
  },
  "hash": [
-  "15cdcee67b3d",
-  "06c12e2963de",
   "10d528a42b9d",
   "ef77e1102566",
   "01523b8b9156",
@@ -3009,12 +3007,12 @@
   "44e1f34aab3a",
   "87dd5a06d21a",
   "73966aa4cdcd",
-  "39a5aa2ea7dd"
+  "39a5aa2ea7dd",
+  "d71b6728d9b6",
+  "a1fe622537cc"
  ],
- "luot": "2026-12-23 17:40",
+ "luot": "2026-12-23 17:45",
  "bai": [
-  "04:20 Vĩ mô 8439: EU sẽ cắt hoặc bỏ thuế nhập khẩu đối với hàng phi dầu của Venezuela, bao gồm ca cao, cà phê rang và tôm, theo các quan chức hai bên cho biết hôm thứ Hai",
-  "04:34 Vĩ mô 8440: Nhà Trắng cho biết Tổng thống Trump đã xác định cần thiết và phù hợp để điều chỉnh nhập khẩu bằng cách áp thuế 100% theo giá trị đối với than antraxit nhập khẩu",
   "05:11 Nguyên liệu công nghiệp 8441: CONAB – TIẾN ĐỘ GIEO TRỒNG BRAZIL – TUẦN ĐẾN 18/12/2026",
   "05:14 Năng lượng 8442: Lực lượng Vệ binh Cách mạng Hồi giáo Iran (IRGC) cho biết hai tàu chở dầu đã va phải thủy lôi tại eo biển Hormuz",
   "05:31 Năng lượng 8443: Barclays cho rằng rủi ro đối với dự báo giá dầu Brent năm 2027 ở mức 88 USD/thùng nghiêng về phía tăng",
@@ -3212,6 +3210,8 @@
   "16:50 Nông sản 8718: Xuất khẩu ngô yếu của Mỹ làm gia tăng kỳ vọng nguồn cung toàn cầu sẽ dồi dào hơn",
   "17:00 Năng lượng 8725: Novak (Phó Thủ tướng Nga): Nga giữ nguyên dự báo sản lượng dầu năm 2026 ở mức 494 triệu tấn, dù sản lượng thực tế có thể khác biệt phần nào so với kỳ vọng",
   "17:01 Năng lượng 8726: Novak (Phó Thủ tướng Nga): Sản lượng khí tự nhiên dự kiến đạt 686 tỷ mét khối trong năm 2026, sản lượng LNG dự báo đạt 42-43 tỷ mét khối",
-  "17:02 Vĩ mô 8727: Theo PBOC, lãi suất repo thế chấp qua đêm liên ngân hàng (R001) tháng 11 trung bình 1,35%, tăng 3 điểm cơ bản so với tháng 10"
+  "17:02 Vĩ mô 8727: Theo PBOC, lãi suất repo thế chấp qua đêm liên ngân hàng (R001) tháng 11 trung bình 1,35%, tăng 3 điểm cơ bản so với tháng 10",
+  "17:40 Vĩ mô 8774: Cục Quản lý Ngoại hối Trung Quốc (SAFE) ban hành quy định đơn giản hóa quản lý ngoại hối tài khoản vãng lai nhằm hỗ trợ mở cửa",
+  "17:42 Nông sản 8775: Vấn đề chất lượng lúa mì góp phần khiến xuất khẩu của Argentina chuyển hướng sang các thị trường châu Á"
  ]
 }
