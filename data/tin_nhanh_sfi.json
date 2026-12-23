@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15926,
+  "SFI Thông tin FA": 15927,
   "SFI - Báo cáo hàng hóa": 487,
-  "SFI Thông tin Nông sản": 2185
+  "SFI Thông tin Nông sản": 2186
  },
  "hash": [
-  "221660156b37",
   "845b74be8673",
   "e6828ef7d052",
   "656e427ce308",
@@ -3009,11 +3008,11 @@
   "3c6620f4e506",
   "6608d8159e39",
   "ba59f569e149",
-  "8114faadfbdc"
+  "8114faadfbdc",
+  "6eb205dd447d"
  ],
- "luot": "2026-12-23 12:25",
+ "luot": "2026-12-23 12:30",
  "bai": [
-  "21:29 Vĩ mô 8403: Lợi suất trái phiếu Kho bạc Mỹ tiếp tục tăng, kỳ hạn 10 năm tăng gần 5 điểm cơ bản trong phiên lên mức 5,025%",
   "21:37 Nông sản 8404: Giá gạo bán buôn tại Ấn Độ duy trì ổn định; đề xuất thuế xuất khẩu 30% làm gia tăng bất định trên thị trường",
   "22:01 Nông sản 8405: Vào thời điểm đóng cửa lúc 23:00, phần lớn các hợp đồng tương lai nội địa được giao dịch tích cực đều giảm",
   "22:07 Nông sản 8406: Đậu tương tiến sát mốc 13 USD khi thời tiết khô hạn tại Brazil đẩy giá ngô và lúa mì tương lai tại Chicago tăng",
@@ -3212,6 +3211,7 @@
   "11:19 Nông sản 8676: Phúc Kiến ban hành 10 biện pháp ổn định sản xuất lương thực",
   "12:04 Vĩ mô 8677: Bộ Thương mại Trung Quốc (MOFCOM) xử phạt hai doanh nghiệp vi phạm kiểm soát xuất khẩu gallium",
   "12:05 Năng lượng 8678: Giám đốc IEA Birol cho biết cho biết xung đột Mỹ-Iran định hình lại bối cảnh năng lượng toàn cầu, với các hiệu ứng chuyển đổi kéo dài 25 năm",
-  "12:19 Vĩ mô 8679: Các tổ chức dự báo lạm phát lõi PCE Mỹ tháng 11 (MoM)"
+  "12:19 Vĩ mô 8679: Các tổ chức dự báo lạm phát lõi PCE Mỹ tháng 11 (MoM)",
+  "12:26 Nguyên liệu công nghiệp 8680: Giá đường toàn cầu giảm do sản lượng Brazil tăng; nhập khẩu của Ấn Độ và rủi ro thời tiết hạn chế mức giảm"
  ]
 }
