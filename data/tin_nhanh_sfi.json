@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15907,
+  "SFI Thông tin FA": 15908,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2183
  },
  "hash": [
-  "e9b6e99a1af1",
   "75d165e7e99e",
   "bdccc09cb074",
   "9524fc1155cc",
@@ -3009,11 +3008,11 @@
   "69a387d70d41",
   "05b5dc5eaf70",
   "20c5c172cd3f",
-  "881df94d4a0d"
+  "881df94d4a0d",
+  "bfbcbff34d75"
  ],
- "luot": "2026-12-23 08:55",
+ "luot": "2026-12-23 09:00",
  "bai": [
-  "20:23 Năng lượng 8396: Lực lượng phòng không Iran đã bắn hạ và phá hủy một UAV MQM-170 của Mỹ trên khu vực phía tây eo biển Hormuz bằng hệ thống nội địa, theo IRNA đưa tin",
   "20:26 Vĩ mô 8397: Theo Goldman, các thỏa thuận lương tại Đức cho thấy áp lực lạm phát tăng trong năm 2027 là hạn chế",
   "20:30 Vĩ mô 8398: Chỉ số Hoạt động Kinh tế Quốc gia của Chicago Fed (CFNAI) tháng 11 giảm xuống -0,15; số liệu kỳ trước được điều chỉnh thành 0 từ mức -0.06",
   "20:34 Nông sản 8399: Ấn Độ có thể mất 38 triệu tấn ngũ cốc và đậu các loại do El Niño",
@@ -3212,6 +3211,7 @@
   "08:00 Vĩ mô 8660: Giá các hợp đồng tương lai Trung Quốc biến động trái chiều khi mở cửa LPG tăng hơn 3%, dầu thô SC tăng gần 3%, dầu nhiên liệu lưu huỳnh thấp, cao su tổng hợp…",
   "08:01 Kim loại 8661: Giá vàng kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,22% xuống 778,85 nhân dân tệ/gram khi mở cửa phiên ngày 23/12; bạc T+D giảm 0,7% xuống 9.940 nhân…",
   "08:21 Vĩ mô 8663: PBOC đã thực hiện 117 tỷ nhân dân tệ các hợp đồng mua lại đảo ngược qua đêm hôm nay ở mức 1,25%, không thay đổi so với hoạt động trước đó",
-  "08:24 Vĩ mô 8664: Theo Bộ Thương mại Trung Quốc, chương trình trợ cấp tiêu dùng đã thúc đẩy hơn 2,2 nghìn tỷ nhân dân tệ doanh số trong 11 tháng đầu năm"
+  "08:24 Vĩ mô 8664: Theo Bộ Thương mại Trung Quốc, chương trình trợ cấp tiêu dùng đã thúc đẩy hơn 2,2 nghìn tỷ nhân dân tệ doanh số trong 11 tháng đầu năm",
+  "08:55 Năng lượng 8665: Xuất khẩu dầu Saudi đạt mức cao nhất 8 tháng; giá dầu giảm gây áp lực lên CAD"
  ]
 }
