@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15929,
+  "SFI Thông tin FA": 15930,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2187
  },
  "hash": [
-  "e6828ef7d052",
   "656e427ce308",
   "ccae7c8bc93c",
   "7433fc038967",
@@ -3009,11 +3008,11 @@
   "ba59f569e149",
   "8114faadfbdc",
   "6eb205dd447d",
-  "885d011c95f5"
+  "885d011c95f5",
+  "60de6bb6a6a8"
  ],
- "luot": "2026-12-23 12:35",
+ "luot": "2026-12-23 12:40",
  "bai": [
-  "22:01 Nông sản 8405: Vào thời điểm đóng cửa lúc 23:00, phần lớn các hợp đồng tương lai nội địa được giao dịch tích cực đều giảm",
   "22:07 Nông sản 8406: Đậu tương tiến sát mốc 13 USD khi thời tiết khô hạn tại Brazil đẩy giá ngô và lúa mì tương lai tại Chicago tăng",
   "22:21 Năng lượng 8407: Xuất khẩu dầu thô của Saudi Arabia trong tháng 10 đạt mức cao nhất trong tám tháng, theo số liệu công bố",
   "22:41 Năng lượng 8408: Theo DOE, tồn kho dầu thô trong Dự trữ Dầu mỏ Chiến lược (SPR) của Mỹ giảm xuống 259,4 triệu thùng trong tuần qua, mức thấp nhất từ trước đến nay",
@@ -3212,6 +3211,7 @@
   "12:05 Năng lượng 8678: Giám đốc IEA Birol cho biết cho biết xung đột Mỹ-Iran định hình lại bối cảnh năng lượng toàn cầu, với các hiệu ứng chuyển đổi kéo dài 25 năm",
   "12:19 Vĩ mô 8679: Các tổ chức dự báo lạm phát lõi PCE Mỹ tháng 11 (MoM)",
   "12:26 Nguyên liệu công nghiệp 8680: Giá đường toàn cầu giảm do sản lượng Brazil tăng; nhập khẩu của Ấn Độ và rủi ro thời tiết hạn chế mức giảm",
-  "12:31 Nông sản 8681: Argentina và Australia có thể được hưởng lợi nhiều nhất nếu xuất khẩu ngũ cốc từ Biển Đen bị gián đoạn"
+  "12:31 Nông sản 8681: Argentina và Australia có thể được hưởng lợi nhiều nhất nếu xuất khẩu ngũ cốc từ Biển Đen bị gián đoạn",
+  "12:35 Vĩ mô 8682: Goldman, Morgan Stanley và nhiều ngân hàng dự báo Fed tăng lãi suất trở lại từ tháng 1 năm 2027"
  ]
 }
