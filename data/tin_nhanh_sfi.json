@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16055,
+  "SFI Thông tin FA": 16056,
   "SFI - Báo cáo hàng hóa": 494,
   "SFI Thông tin Nông sản": 2207
  },
  "hash": [
-  "c0a59e8ca4c3",
-  "71fe22ca873d",
   "cf70a27b5486",
   "aa7384d7c000",
   "8b623fd42f2e",
@@ -3009,12 +3007,12 @@
   "2468a64825ad",
   "363b33dd055a",
   "cb581486d5d5",
-  "15f6e61a8f39"
+  "15f6e61a8f39",
+  "63b93ba34455",
+  "8c9d45a3d534"
  ],
- "luot": "2026-12-23 23:30",
+ "luot": "2026-12-23 23:35",
  "bai": [
-  "16:03 Kim loại 8567: Theo LME, tồn kho nhôm giảm 375 tấn, đồng tăng 300 tấn, kẽm giảm 2.250 tấn, thiếc giảm 140 tấn, chì giảm 1.875 tấn và niken giảm 2.976 tấn",
-  "16:03 Năng lượng 8568: Cơ quan Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo về một sự cố cách Khor Fakkan (UAE) khoảng 7 hải lý về phía đông nam",
   "16:08 Nông sản 8570: Theo dữ liệu, nhập khẩu ngô của EU trong niên vụ mới tăng 24% so với cùng kỳ năm trước",
   "16:20 Nông sản 8571: Giá gạo xuất khẩu châu Á đi ngang, 22/12/2026 0,33 EUR/kg FOB",
   "16:26 Nông sản 8572: Giá lúa mì thế giới đã ngừng giảm, nhưng nhu cầu xuất khẩu tại Ukraine vẫn ở mức thấp",
@@ -3212,6 +3210,8 @@
   "23:20 Vĩ mô 8836: Schnabel (ECB): Các ngân hàng đã nhận ra áp lực lạm phát quá muộn",
   "23:26 Năng lượng 8837: Theo EIA, lượng dầu thô đưa vào chế biến tại các nhà máy lọc dầu Mỹ đạt mức cao nhất kể từ tháng 12/2019 trong tuần gần nhất",
   "23:26 Năng lượng 8838: Một tàu chở dầu thứ ba bị tấn công gần cảng Basra của Iraq, theo các nguồn tin an ninh và cảng",
-  "23:28 Năng lượng 8839: Theo EIA, tỷ lệ sử dụng công suất nhà máy lọc dầu vùng Bờ Vịnh Mỹ đạt mức cao kỷ lục trong tuần gần nhất"
+  "23:28 Năng lượng 8839: Theo EIA, tỷ lệ sử dụng công suất nhà máy lọc dầu vùng Bờ Vịnh Mỹ đạt mức cao kỷ lục trong tuần gần nhất",
+  "23:33 Vĩ mô 8840: Đấu thầu tín phiếu kho bạc Mỹ kỳ hạn 4 tháng: lợi suất trúng thầu cao nhất 4,435%, tăng so với 4,37% trước đó",
+  "23:33 Vĩ mô 8841: Đấu thầu tín phiếu kho bạc Mỹ kỳ hạn 4 tháng: tỷ lệ bid-cover đạt 2,96, giảm so với 3,14 trước đó"
  ]
 }
