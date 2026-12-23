@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15978,
+  "SFI Thông tin FA": 15980,
   "SFI - Báo cáo hàng hóa": 487,
-  "SFI Thông tin Nông sản": 2195
+  "SFI Thông tin Nông sản": 2196
  },
  "hash": [
-  "ef77e1102566",
   "01523b8b9156",
   "176dc13eb3dd",
   "6ff8d48b64a4",
@@ -3009,11 +3008,11 @@
   "39a5aa2ea7dd",
   "d71b6728d9b6",
   "a1fe622537cc",
-  "7332cf6be25a"
+  "7332cf6be25a",
+  "cdd3f66f8851"
  ],
- "luot": "2026-12-23 18:10",
+ "luot": "2026-12-23 18:15",
  "bai": [
-  "05:14 Năng lượng 8442: Lực lượng Vệ binh Cách mạng Hồi giáo Iran (IRGC) cho biết hai tàu chở dầu đã va phải thủy lôi tại eo biển Hormuz",
   "05:31 Năng lượng 8443: Barclays cho rằng rủi ro đối với dự báo giá dầu Brent năm 2027 ở mức 88 USD/thùng nghiêng về phía tăng",
   "06:22 Nông sản 8445: Giá đậu tương tăng tại Brazil và Mỹ, 21/12/2026",
   "06:33 Năng lượng 8446: Phát ngôn viên Bộ Ngoại giao Iran cho biết căng thẳng eo biển Hormuz sẽ leo thang thêm",
@@ -3212,6 +3211,7 @@
   "17:02 Vĩ mô 8727: Theo PBOC, lãi suất repo thế chấp qua đêm liên ngân hàng (R001) tháng 11 trung bình 1,35%, tăng 3 điểm cơ bản so với tháng 10",
   "17:40 Vĩ mô 8774: Cục Quản lý Ngoại hối Trung Quốc (SAFE) ban hành quy định đơn giản hóa quản lý ngoại hối tài khoản vãng lai nhằm hỗ trợ mở cửa",
   "17:42 Nông sản 8775: Vấn đề chất lượng lúa mì góp phần khiến xuất khẩu của Argentina chuyển hướng sang các thị trường châu Á",
-  "17:59 Năng lượng 8776: Cơ quan Năng lượng Quốc gia Trung Quốc tiếp Phó Chủ tịch cấp cao Aramco"
+  "17:59 Năng lượng 8776: Cơ quan Năng lượng Quốc gia Trung Quốc tiếp Phó Chủ tịch cấp cao Aramco",
+  "18:13 Nông sản 8777: Bộ Nông nghiệp Mỹ cân bằng giữa hiện đại hóa dữ liệu và niềm tin của nông dân"
  ]
 }
