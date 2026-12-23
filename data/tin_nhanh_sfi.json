@@ -5,15 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16107,
+  "SFI Thông tin FA": 16111,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2212
  },
  "hash": [
-  "98540d7833f1",
-  "a4551306c20f",
-  "9fdf11e7b252",
-  "71305f52d43f",
   "e49651fc8681",
   "2d1b4b17594c",
   "66c575c8c055",
@@ -3009,14 +3005,14 @@
   "a108f5398a17",
   "4f0a29172e78",
   "cecc449261e9",
-  "08a9303664a7"
+  "08a9303664a7",
+  "e440ca4cca52",
+  "97187d4aea60",
+  "dc6459dfae3d",
+  "92ef709c8d35"
  ],
- "luot": "2026-12-24 03:30",
+ "luot": "2026-12-24 03:35",
  "bai": [
-  "20:00 Vĩ mô 8593: Các nhà phân tích Guillaume Derrien và Thomas Humblot của BNP Paribas SA cho biết trong một báo cáo rằng",
-  "20:00 Năng lượng 8594: IRGC Iran cho biết 4 tàu chở dầu bốc cháy tại Hormuz hôm nay",
-  "20:00 Năng lượng 8595: Vào đầu phiên đêm, đa số hợp đồng chính của hàng hóa phái sinh Trung Quốc tăng giá",
-  "20:03 Năng lượng 8596: Giá dầu tăng hơn 2% khi tấn công tàu biển tại eo biển Hormuz làm sống lại lo ngại nguồn cung",
   "20:04 Vĩ mô 8597: Chênh lệch lợi suất trái phiếu 10 năm Pháp–Đức mở rộng 5 điểm cơ bản lên 142 điểm cơ bản",
   "20:06 Năng lượng 8598: Hợp đồng tương lai dầu thô Thượng Hải của Trung Quốc (hợp đồng chính) tăng 4% trong phiên, lên 604,10 nhân dân tệ/thùng",
   "20:09 Nông sản 8599: Dự báo sản lượng đậu tương Brazil giảm 8 triệu tấn so với USDA do thời tiết xấu đi",
@@ -3212,6 +3208,10 @@
   "01:37 Vĩ mô 8860: Theo giá đóng cửa phiên đêm Trung Quốc lúc 2:30 sáng, hợp đồng vàng Thượng Hải giao dịch sôi động nhất tăng 0,22% lên 781 nhân dân tệ/gram, bạc tăng 1,30% lên…",
   "03:24 Kim loại 8863: LBMA điều tra hoạt động đáng ngờ trên website, tạm ngừng truy cập dữ liệu giá kim loại quý lịch sử",
   "03:30 Nông sản 8864: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 21/12/2026",
-  "03:30 Kim loại 8865: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ giảm vị thế mua ròng đối với vàng COMEX 1.867 hợp đồng xuống còn 106.699 hợp đồng"
+  "03:30 Kim loại 8865: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ giảm vị thế mua ròng đối với vàng COMEX 1.867 hợp đồng xuống còn 106.699 hợp đồng",
+  "03:31 Kim loại 8866: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ giảm vị thế bán ròng đối với bạc COMEX 125 hợp đồng xuống 4.343 hợp đồng",
+  "03:31 Kim loại 8867: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ tăng vị thế mua ròng đối với đồng COMEX 1.844 hợp đồng lên 24.546 hợp đồng",
+  "03:31 Năng lượng 8868: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ tăng vị thế mua ròng đối với dầu WTI 14.900 hợp đồng lên 54.072 hợp đồng",
+  "03:31 Năng lượng 8869: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ giảm vị thế bán ròng đối với khí tự nhiên tại bốn thị trường lớn NYMEX và ICE 19.813 hợp đồng xuống còn…"
  ]
 }
