@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16029,
+  "SFI Thông tin FA": 16030,
   "SFI - Báo cáo hàng hóa": 494,
   "SFI Thông tin Nông sản": 2204
  },
  "hash": [
-  "aad600ba426e",
   "16ec8e6d87dd",
   "db4c31c1cc40",
   "37fccf9bc072",
@@ -3009,11 +3008,11 @@
   "fcd71c0afad3",
   "9b2b5cb25e70",
   "38a0539a4e43",
-  "8aea9b7fde48"
+  "8aea9b7fde48",
+  "7f01a3460244"
  ],
- "luot": "2026-12-23 21:35",
+ "luot": "2026-12-23 21:40",
  "bai": [
-  "13:23 Vĩ mô 8539: Chỉ số lạm phát cơ bản của Ngân hàng Trung ương Nhật Bản (BOJ) tăng lên mức cao nhất hơn ba năm",
   "13:37 Nông sản 8540: Các cuộc tấn công của Nga vào tàu thuyền làm gia tăng nỗ lực bảo đảm an ninh hàng hải của EU tại Biển Đen",
   "13:37 Vĩ mô 8541: Franklin Templeton: Lợi suất trái phiếu có thể duy trì ở mức cao",
   "13:38 Vĩ mô 8542: Kazaks (ECB): Có thể cần tăng lãi suất thêm",
@@ -3212,6 +3211,7 @@
   "21:18 Năng lượng 8810: Theo Tasnim, quân đội Iran cho rằng một tàu chở khí đã trúng mìn tại eo biển Hormuz. Thông tin này chưa được xác nhận độc lập",
   "21:21 Kim loại 8811: ICSG: Thị trường đồng tinh luyện toàn cầu thặng dư 26.000 tấn trong tháng 10",
   "21:23 Năng lượng 8812: Ukraine tăng xuất khẩu hướng dương sang EU nhưng mất thị phần trên thị trường dầu và khô dầu",
-  "21:27 Năng lượng 8813: Hợp đồng tương lai dầu thô SC Trung Quốc tháng gần nhất giảm 4,55% xuống 571,5 nhân dân tệ/thùng, khối lượng giao dịch vượt 15,9 tỷ nhân dân tệ"
+  "21:27 Năng lượng 8813: Hợp đồng tương lai dầu thô SC Trung Quốc tháng gần nhất giảm 4,55% xuống 571,5 nhân dân tệ/thùng, khối lượng giao dịch vượt 15,9 tỷ nhân dân tệ",
+  "21:35 Năng lượng 8814: Giá dầu WTI giảm 4% trong phiên, hiện ở mức 81,14 USD/thùng"
  ]
 }
