@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15942,
+  "SFI Thông tin FA": 15943,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2189
  },
  "hash": [
-  "7b0869d974d2",
   "d89825a00227",
   "44c34375a7d7",
   "c0d1709c709f",
@@ -3009,11 +3008,11 @@
   "1ccaaff28f19",
   "18e77e890cf0",
   "7ebac79802f8",
-  "4fd9c3a5d1a7"
+  "4fd9c3a5d1a7",
+  "4fb19e587364"
  ],
- "luot": "2026-12-23 13:55",
+ "luot": "2026-12-23 14:00",
  "bai": [
-  "23:14 Năng lượng 8414: Bộ trưởng Dầu mỏ Iran Hamid Bovard đã bổ nhiệm Farouk Alikhani làm quyền Giám đốc Công ty Dầu khí Quốc gia Iran (NIOC), theo trang tin của Bộ Dầu mỏ",
   "23:21 Vĩ mô 8415: Kho bạc Tây Ban Nha dự kiến phát hành ròng nợ 60 tỷ euro trong năm 2027",
   "23:32 Vĩ mô 8416: Lãi suất đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng ngày 21/12 ở mức cao nhất 4,345%, tăng từ 4,28%",
   "23:32 Vĩ mô 8417: Tỷ lệ bid-cover kỳ đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng đến ngày 21/12 đạt 2,82, so với 2,72 kỳ trước",
@@ -3212,6 +3211,7 @@
   "13:30 Vĩ mô 8687: Khảo sát cho thấy dự báo về đồng yên năm 2027 phân hóa mạnh, dao động từ 145 đến 170 yên/USD",
   "13:34 Vĩ mô 8688: Xác suất lãi suất của Ngân hàng Anh (BoE): theo dữ liệu thị trường về các kịch bản lãi suất chính sách của BoE",
   "13:37 Năng lượng 8689: Ifo: Ngành hóa chất Đức đối mặt thách thức nghiêm trọng trong năm 2027 khi chi phí năng lượng cao làm sâu thêm áp lực cơ cấu",
-  "13:47 Nông sản 8690: Bộ Quốc phòng Nga cho biết lực lượng nước này đã tấn công một cây cầu ở vùng Odesa, Ukraine. Thông tin chưa được xác nhận độc lập"
+  "13:47 Nông sản 8690: Bộ Quốc phòng Nga cho biết lực lượng nước này đã tấn công một cây cầu ở vùng Odesa, Ukraine. Thông tin chưa được xác nhận độc lập",
+  "14:00 Vĩ mô 8691: Theo nguồn tin thị trường, Nhật Bản sẽ giới hạn phát hành trái phiếu kỳ hạn dài và siêu dài trong năm tài chính 2027 ở mức hiện tại"
  ]
 }
