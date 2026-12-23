@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16046,
+  "SFI Thông tin FA": 16048,
   "SFI - Báo cáo hàng hóa": 494,
-  "SFI Thông tin Nông sản": 2206
+  "SFI Thông tin Nông sản": 2207
  },
  "hash": [
-  "10d49ff5ba80",
   "81ee1d1ea164",
   "2ff8fbdf0b12",
   "db373ed08770",
@@ -3009,11 +3008,11 @@
   "9c4539c43805",
   "7406e6191b73",
   "47d205be3625",
-  "b6186af27a6b"
+  "b6186af27a6b",
+  "e84e368cfbee"
  ],
- "luot": "2026-12-23 23:05",
+ "luot": "2026-12-23 23:10",
  "bai": [
-  "15:15 Năng lượng 8562: Tàu chở dầu bị tấn công bởi vật thể không rõ nguồn gốc tại cảng Basra",
   "15:34 Vĩ mô 8563: Thedéen: Đánh giá tổng thể của tôi là rủi ro lạm phát cao đã giảm đủ để hỗ trợ điều chỉnh nhẹ giảm dự báo lãi suất chính sách",
   "15:38 Vĩ mô 8564: Kazaks (Ngân hàng Trung ương châu Âu): Lãi suất hiện đang bắt đầu gây sức ép lên nền kinh tế; có thể tiến hành bình thường hóa chính sách một cách cân bằng",
   "15:38 Nông sản 8565: Thương mại lúa mì toàn cầu điều chỉnh trước tình trạng gián đoạn kéo dài ở Biển Đen",
@@ -3212,6 +3211,7 @@
   "22:31 Năng lượng 8831: Theo EIA, nhu cầu xăng ngầm định của Mỹ trong tuần kết thúc 18/12 đạt 9,5744 triệu thùng/ngày, tăng từ mức 9,3849 triệu thùng/ngày",
   "22:31 Năng lượng 8832: Theo EIA, nhu cầu nhiên liệu chưng cất (distillate) ngầm định của Mỹ trong tuần kết thúc 18/12 đạt 5,393 triệu thùng/ngày, giảm so với mức 5,56 triệu…",
   "22:31 Năng lượng 8833: Theo EIA, dự trữ dầu chiến lược (SPR) của Mỹ trong tuần kết thúc 18/12 đạt mức thấp kỷ lục",
-  "23:02 Vĩ mô 8834: Bộ Tài chính Mỹ sẽ bán 70 tỷ USD trái phiếu Kho bạc kỳ hạn 5 năm vào ngày 28/12, thanh toán vào ngày 31/12"
+  "23:02 Vĩ mô 8834: Bộ Tài chính Mỹ sẽ bán 70 tỷ USD trái phiếu Kho bạc kỳ hạn 5 năm vào ngày 28/12, thanh toán vào ngày 31/12",
+  "23:07 Nông sản 8835: Giá ngô futures giữ trên vùng hỗ trợ 438,06 trong bối cảnh áp lực bán dai dẳng"
  ]
 }
