@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16060,
+  "SFI Thông tin FA": 16061,
   "SFI - Báo cáo hàng hóa": 494,
   "SFI Thông tin Nông sản": 2207
  },
  "hash": [
-  "9987a222cb47",
   "0b46a15e593a",
   "27cfd5a87fe0",
   "367d945f08ef",
@@ -3009,11 +3008,11 @@
   "8c9d45a3d534",
   "05a5225aa2bf",
   "c8f8ceb371f3",
-  "71d895251d62"
+  "71d895251d62",
+  "2160a85e213c"
  ],
- "luot": "2026-12-23 23:55",
+ "luot": "2026-12-24 00:00",
  "bai": [
-  "16:34 Kim loại 8573: Theo Hiệp hội Thép Thế giới, sản lượng thép thô toàn cầu tháng 11/2026 giảm 2,4% so với cùng kỳ năm trước, xuống còn 137,6 triệu tấn",
   "16:48 Kim loại 8574: Theo các nguồn tin thị trường, Cộng hòa Dân chủ Congo dỡ bỏ tạm thời các hạn chế xuất khẩu đối với một số công ty đồng",
   "17:03 Nông sản 8577: Giá ngô ổn định trên thị trường toàn cầu, 22/12/2026 0,25 EUR/kg FOB",
   "17:17 Kim loại 8578: Giá vàng futures New York giảm xuống dưới 3.600 USD/oz, giảm 0,99% trong phiên. Chỉ số USD DXY giảm xuống dưới 106, giảm 0,16%",
@@ -3212,6 +3211,7 @@
   "23:33 Vĩ mô 8841: Đấu thầu tín phiếu kho bạc Mỹ kỳ hạn 4 tháng: tỷ lệ bid-cover đạt 2,96, giảm so với 3,14 trước đó",
   "23:38 Năng lượng 8842: Theo EIA, xuất khẩu xăng động cơ thành phẩm của Mỹ trong tuần gần nhất giảm xuống mức thấp nhất kể từ tháng 8/2025",
   "23:53 Năng lượng 8843: Lực lượng Vệ binh Cách mạng Hồi giáo (IRGC) cho biết hai tàu chở dầu đã phát nổ và bốc cháy sau khi trúng thủy lôi, trong lúc thực hiện chuyển dầu thô từ tàu…",
-  "23:54 Năng lượng 8844: Theo EIA, tỷ lệ sử dụng công suất nhà máy lọc dầu Mỹ tuần gần nhất đạt mức cao nhất kể từ tháng 9/1998"
+  "23:54 Năng lượng 8844: Theo EIA, tỷ lệ sử dụng công suất nhà máy lọc dầu Mỹ tuần gần nhất đạt mức cao nhất kể từ tháng 9/1998",
+  "00:00 Năng lượng 8845: Theo EIA, tồn kho khí tự nhiên Mỹ trong tuần kết thúc 18/12 giảm 101 bcf (dự báo: giảm 102 bcf; kỳ trước: giảm 55 bcf)"
  ]
 }
