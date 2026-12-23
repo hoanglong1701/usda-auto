@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16098,
-  "SFI - Báo cáo hàng hóa": 496,
+  "SFI Thông tin FA": 16107,
+  "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2212
  },
  "hash": [
-  "55dc4b2f01d0",
-  "64c75814977d",
   "98540d7833f1",
   "a4551306c20f",
   "9fdf11e7b252",
@@ -3009,12 +3007,12 @@
   "88e68b9a552e",
   "32f3b50fa853",
   "a108f5398a17",
-  "4f0a29172e78"
+  "4f0a29172e78",
+  "cecc449261e9",
+  "08a9303664a7"
  ],
- "luot": "2026-12-24 03:25",
+ "luot": "2026-12-24 03:30",
  "bai": [
-  "19:44 Kim loại 8591: Giá vàng giao ngay giảm hơn 1% trong phiên, xuống 3.582,51 USD/oz",
-  "19:57 Nguyên liệu công nghiệp 8592: Giá dầu cọ Malaysia tiếp tục tăng do kỳ vọng tồn kho giảm",
   "20:00 Vĩ mô 8593: Các nhà phân tích Guillaume Derrien và Thomas Humblot của BNP Paribas SA cho biết trong một báo cáo rằng",
   "20:00 Năng lượng 8594: IRGC Iran cho biết 4 tàu chở dầu bốc cháy tại Hormuz hôm nay",
   "20:00 Năng lượng 8595: Vào đầu phiên đêm, đa số hợp đồng chính của hàng hóa phái sinh Trung Quốc tăng giá",
@@ -3212,6 +3210,8 @@
   "01:36 Nông sản 8858: USDA lên kế hoạch xây cơ sở nuôi ruồi đực vô sinh tại Arizona khi số ca sâu New World screwworm tăng ở Texas",
   "01:37 Kim loại 8859: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 0,23% lên 778,99 nhân dân tệ/gram khi đóng cửa phiên tối thứ Tư. Bạc T+D tăng 1,19% lên 9.976 nhân dân tệ/kg",
   "01:37 Vĩ mô 8860: Theo giá đóng cửa phiên đêm Trung Quốc lúc 2:30 sáng, hợp đồng vàng Thượng Hải giao dịch sôi động nhất tăng 0,22% lên 781 nhân dân tệ/gram, bạc tăng 1,30% lên…",
-  "03:24 Kim loại 8863: LBMA điều tra hoạt động đáng ngờ trên website, tạm ngừng truy cập dữ liệu giá kim loại quý lịch sử"
+  "03:24 Kim loại 8863: LBMA điều tra hoạt động đáng ngờ trên website, tạm ngừng truy cập dữ liệu giá kim loại quý lịch sử",
+  "03:30 Nông sản 8864: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 21/12/2026",
+  "03:30 Kim loại 8865: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ giảm vị thế mua ròng đối với vàng COMEX 1.867 hợp đồng xuống còn 106.699 hợp đồng"
  ]
 }
