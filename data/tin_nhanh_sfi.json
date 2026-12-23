@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15966,
+  "SFI Thông tin FA": 15968,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2193
  },
  "hash": [
-  "906cd15fe470",
-  "1e135acd44cf",
   "9966875c0a84",
   "a4db8e73aa5f",
   "732ed1fd3066",
@@ -3009,12 +3007,12 @@
   "bcd41c008659",
   "a5d276a1be10",
   "9468d8a07910",
-  "f8c298c8b92c"
+  "f8c298c8b92c",
+  "cfc8fd5cce74",
+  "3dc56bd72cbf"
  ],
- "luot": "2026-12-23 16:30",
+ "luot": "2026-12-23 16:35",
  "bai": [
-  "02:43 Nông sản 8431: Theo nguồn tin, lượng đậu tương Trung Quốc nhập khẩu từ Brazil trong tháng 11 giảm do nhu cầu yếu",
-  "02:46 Kim loại 8432: Xung đột nổ ra trong cuộc biểu tình phản đối sự cố tràn chất thải từ mỏ đồng ở Chile",
   "02:49 Nông sản 8433: Giá hợp đồng tương lai đậu tương tăng nhờ lo ngại thời tiết Nam Mỹ (After the Bell)",
   "02:56 Nông sản 8434: Theo dữ liệu xuất khẩu, Mỹ xuất khẩu 4,07 triệu tấn ngô trong tháng 10",
   "03:12 Vĩ mô 8435: Chỉ số đô la Mỹ giảm 0,13%",
@@ -3212,6 +3210,8 @@
   "15:44 Nguyên liệu công nghiệp 8705: Giá cao su kỳ hạn đạt mức cao nhất nhiều năm khi nguồn cung thắt chặt",
   "15:46 Năng lượng 8706: Chứng khoán châu Âu tăng phiên thứ năm liên tiếp khi giá dầu giảm và căng thẳng địa chính trị hạ nhiệt",
   "15:58 Năng lượng 8707: Dầu nhiên liệu châu Á có thể đối mặt rủi ro giảm giá trong đầu năm 2027 khi nguồn cung cải thiện",
-  "16:02 Kim loại 8708: Theo LME, tồn kho nhôm tăng 5.600 tấn; đồng giảm 25 tấn, kẽm giảm 1.425 tấn, thiếc giảm 30 tấn, chì giảm 1.950 tấn và niken giảm 2.274 tấn"
+  "16:02 Kim loại 8708: Theo LME, tồn kho nhôm tăng 5.600 tấn; đồng giảm 25 tấn, kẽm giảm 1.425 tấn, thiếc giảm 30 tấn, chì giảm 1.950 tấn và niken giảm 2.274 tấn",
+  "16:30 Vĩ mô 8709: Chuyên gia phân tích cho biết euro đối mặt nhiều trở ngại từ USD mạnh lên và kỳ vọng Fed tăng lãi suất",
+  "16:32 Kim loại 8710: Quỹ HuAn: Fed gần kết thúc chu kỳ tăng lãi suất; cơ hội phân bổ vàng được chú ý"
  ]
 }
