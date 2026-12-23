@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16058,
+  "SFI Thông tin FA": 16060,
   "SFI - Báo cáo hàng hóa": 494,
   "SFI Thông tin Nông sản": 2207
  },
  "hash": [
-  "aa7384d7c000",
-  "8b623fd42f2e",
   "9987a222cb47",
   "0b46a15e593a",
   "27cfd5a87fe0",
@@ -3009,12 +3007,12 @@
   "15f6e61a8f39",
   "63b93ba34455",
   "8c9d45a3d534",
-  "05a5225aa2bf"
+  "05a5225aa2bf",
+  "c8f8ceb371f3",
+  "71d895251d62"
  ],
- "luot": "2026-12-23 23:50",
+ "luot": "2026-12-23 23:55",
  "bai": [
-  "16:20 Nông sản 8571: Giá gạo xuất khẩu châu Á đi ngang, 22/12/2026 0,33 EUR/kg FOB",
-  "16:26 Nông sản 8572: Giá lúa mì thế giới đã ngừng giảm, nhưng nhu cầu xuất khẩu tại Ukraine vẫn ở mức thấp",
   "16:34 Kim loại 8573: Theo Hiệp hội Thép Thế giới, sản lượng thép thô toàn cầu tháng 11/2026 giảm 2,4% so với cùng kỳ năm trước, xuống còn 137,6 triệu tấn",
   "16:48 Kim loại 8574: Theo các nguồn tin thị trường, Cộng hòa Dân chủ Congo dỡ bỏ tạm thời các hạn chế xuất khẩu đối với một số công ty đồng",
   "17:03 Nông sản 8577: Giá ngô ổn định trên thị trường toàn cầu, 22/12/2026 0,25 EUR/kg FOB",
@@ -3212,6 +3210,8 @@
   "23:28 Năng lượng 8839: Theo EIA, tỷ lệ sử dụng công suất nhà máy lọc dầu vùng Bờ Vịnh Mỹ đạt mức cao kỷ lục trong tuần gần nhất",
   "23:33 Vĩ mô 8840: Đấu thầu tín phiếu kho bạc Mỹ kỳ hạn 4 tháng: lợi suất trúng thầu cao nhất 4,435%, tăng so với 4,37% trước đó",
   "23:33 Vĩ mô 8841: Đấu thầu tín phiếu kho bạc Mỹ kỳ hạn 4 tháng: tỷ lệ bid-cover đạt 2,96, giảm so với 3,14 trước đó",
-  "23:38 Năng lượng 8842: Theo EIA, xuất khẩu xăng động cơ thành phẩm của Mỹ trong tuần gần nhất giảm xuống mức thấp nhất kể từ tháng 8/2025"
+  "23:38 Năng lượng 8842: Theo EIA, xuất khẩu xăng động cơ thành phẩm của Mỹ trong tuần gần nhất giảm xuống mức thấp nhất kể từ tháng 8/2025",
+  "23:53 Năng lượng 8843: Lực lượng Vệ binh Cách mạng Hồi giáo (IRGC) cho biết hai tàu chở dầu đã phát nổ và bốc cháy sau khi trúng thủy lôi, trong lúc thực hiện chuyển dầu thô từ tàu…",
+  "23:54 Năng lượng 8844: Theo EIA, tỷ lệ sử dụng công suất nhà máy lọc dầu Mỹ tuần gần nhất đạt mức cao nhất kể từ tháng 9/1998"
  ]
 }
