@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16123,
+  "SFI Thông tin FA": 16125,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2214
+  "SFI Thông tin Nông sản": 2215
  },
  "hash": [
-  "486c9e6c22e6",
   "706f48668b1c",
   "4fef7d93d997",
   "f3ea39b52eb0",
@@ -3009,11 +3008,11 @@
   "984000ed95c8",
   "cc97d4583c55",
   "8d7437137bbe",
-  "2fe7fdaab901"
+  "2fe7fdaab901",
+  "12dab3edb234"
  ],
- "luot": "2026-12-24 05:05",
+ "luot": "2026-12-24 05:15",
  "bai": [
-  "20:42 Nông sản 8601: Giá đậu tương bắt đầu phiên thứ Ba với đà giảm một phần so với mức tăng của thứ Hai",
   "20:46 Vĩ mô 8602: BNP Paribas dự báo tăng trưởng Anh chậm lại xuống 1,3% năm 2027",
   "20:56 Năng lượng 8603: Giá dầu WTI vượt 85 USD/thùng, cao nhất kể từ ngày 3/12, tăng 3,94% trong phiên",
   "21:02 Nông sản 8604: Ngày 22/12/2026, USDA xác nhận hợp đồng xuất khẩu 204.000 tấn đậu tương của Mỹ đến Trung Quốc, giao trong niên vụ 2026/27",
@@ -3212,6 +3211,7 @@
   "03:36 Nguyên liệu công nghiệp 8870: Giá cà phê Arabica tăng mạnh khi dự báo thời tiết khô và nóng tại Brazil",
   "03:52 Vĩ mô 8871: Bessent (Bộ trưởng Tài chính Mỹ): Mỹ và Trung Quốc đã đồng ý gia hạn thỏa thuận Busan thêm sáu tháng, đến ngày 10/7/2027",
   "04:44 Nông sản 8873: Trump: Mỹ đang mở rộng tín dụng cho nông dân bằng cách nâng hạn mức bảo lãnh khoản vay nông nghiệp lên 100% và thành lập vĩnh viễn một văn phòng thủy sản trong…",
-  "04:50 Năng lượng 8874: Trump: Mỹ đã vận chuyển nhiều dầu ra khỏi eo biển Hormuz tuần trước hơn so với trước chiến tranh"
+  "04:50 Năng lượng 8874: Trump: Mỹ đã vận chuyển nhiều dầu ra khỏi eo biển Hormuz tuần trước hơn so với trước chiến tranh",
+  "05:10 Nông sản 8875: Xuất khẩu gạo sang Trung Quốc tăng gấp ba lên 147 triệu USD"
  ]
 }
