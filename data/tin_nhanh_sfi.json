@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15983,
+  "SFI Thông tin FA": 15986,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2196
  },
  "hash": [
-  "176dc13eb3dd",
   "6ff8d48b64a4",
   "735bb6959941",
   "ddbdd1a10840",
@@ -3009,11 +3008,11 @@
   "a1fe622537cc",
   "7332cf6be25a",
   "cdd3f66f8851",
-  "f4559ee53a6d"
+  "f4559ee53a6d",
+  "01efa08faf33"
  ],
- "luot": "2026-12-23 18:25",
+ "luot": "2026-12-23 18:30",
  "bai": [
-  "06:22 Nông sản 8445: Giá đậu tương tăng tại Brazil và Mỹ, 21/12/2026",
   "06:33 Năng lượng 8446: Phát ngôn viên Bộ Ngoại giao Iran cho biết căng thẳng eo biển Hormuz sẽ leo thang thêm",
   "06:50 Vĩ mô 8449: China International Capital Co: Hướng dẫn diều hâu của Fed đáng tin cậy hơn có thể đồng nghĩa với việc ít tăng lãi suất thực tế hơn",
   "07:18 Vĩ mô 8450: Ngân hàng Nhân dân Trung Quốc (PBOC) có khả năng đặt tỷ giá trung tâm nhân dân tệ ở mức 6,7026 CNY/USD, theo ước tính",
@@ -3212,6 +3211,7 @@
   "17:42 Nông sản 8775: Vấn đề chất lượng lúa mì góp phần khiến xuất khẩu của Argentina chuyển hướng sang các thị trường châu Á",
   "17:59 Năng lượng 8776: Cơ quan Năng lượng Quốc gia Trung Quốc tiếp Phó Chủ tịch cấp cao Aramco",
   "18:13 Nông sản 8777: Bộ Nông nghiệp Mỹ cân bằng giữa hiện đại hóa dữ liệu và niềm tin của nông dân",
-  "18:17 Năng lượng 8778: Iran cho biết ba tàu chở dầu nữa trúng thủy lôi tại eo biển Hormuz"
+  "18:17 Năng lượng 8778: Iran cho biết ba tàu chở dầu nữa trúng thủy lôi tại eo biển Hormuz",
+  "18:26 Vĩ mô 8779: Theo Ngân hàng Trung ương Nga, tốc độ tăng giá sẽ hạ nhiệt xuống 4% trong 1H 2027"
  ]
 }
