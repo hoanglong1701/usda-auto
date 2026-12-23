@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15989,
+  "SFI Thông tin FA": 15990,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2196
  },
  "hash": [
-  "ddbdd1a10840",
   "aa40dbce0a5c",
   "4440cdcc4ffd",
   "4e447bc40971",
@@ -3009,11 +3008,11 @@
   "f4559ee53a6d",
   "01efa08faf33",
   "a371fd3c9bfa",
-  "b9efccb2e484"
+  "b9efccb2e484",
+  "5ea150af44d7"
  ],
- "luot": "2026-12-23 19:15",
+ "luot": "2026-12-23 19:20",
  "bai": [
-  "07:18 Vĩ mô 8450: Ngân hàng Nhân dân Trung Quốc (PBOC) có khả năng đặt tỷ giá trung tâm nhân dân tệ ở mức 6,7026 CNY/USD, theo ước tính",
   "07:26 Vĩ mô 8451: CITIC Securities dự báo Fed sẽ tăng lãi suất thêm 25 điểm cơ bản vào tháng 1/2027",
   "08:00 Vĩ mô 8452: Giao dịch hàng hóa Trung Quốc ban đầu giảm",
   "08:00 Kim loại 8453: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải giảm 1,09% xuống 781 nhân dân tệ/gram trong phiên giao dịch đầu ngày thứ Ba, 22/12",
@@ -3212,6 +3211,7 @@
   "18:17 Năng lượng 8778: Iran cho biết ba tàu chở dầu nữa trúng thủy lôi tại eo biển Hormuz",
   "18:26 Vĩ mô 8779: Theo Ngân hàng Trung ương Nga, tốc độ tăng giá sẽ hạ nhiệt xuống 4% trong 1H 2027",
   "18:50 Kim loại 8780: Hội nghị Thị trường Vàng Quốc tế 2026 và Hội nghị Phát triển Ngành Vàng FTP Hải Nam tổ chức tại Haikou",
-  "19:10 Vĩ mô 8781: Nhu cầu vay từ ECB đạt mức cao nhất 10 năm khi thị trường tiền tệ euro trở lại bình thường như trước đại dịch"
+  "19:10 Vĩ mô 8781: Nhu cầu vay từ ECB đạt mức cao nhất 10 năm khi thị trường tiền tệ euro trở lại bình thường như trước đại dịch",
+  "19:16 Năng lượng 8782: Tàu chở LNG bị vật thể không xác định tấn công tại Vịnh Ả Rập"
  ]
 }
