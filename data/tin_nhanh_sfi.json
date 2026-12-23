@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15998,
+  "SFI Thông tin FA": 16001,
   "SFI - Báo cáo hàng hóa": 487,
-  "SFI Thông tin Nông sản": 2199
+  "SFI Thông tin Nông sản": 2200
  },
  "hash": [
-  "7ae87c5f5e8f",
-  "a72a2f4523ee",
   "ab39217ce406",
   "27c193e6c57e",
   "b687f428fc65",
@@ -3009,12 +3007,12 @@
   "718e15414337",
   "84a1c832613f",
   "59878354a9a0",
-  "150468fd3e76"
+  "150468fd3e76",
+  "62ff695719cb",
+  "b2911dc57070"
  ],
- "luot": "2026-12-23 20:25",
+ "luot": "2026-12-23 20:30",
  "bai": [
-  "10:12 Vĩ mô 8482: Nhật Bản dự kiến dùng 3,5 nghìn tỷ yen thặng dư quỹ ngoại hối để tài trợ chi tiêu ngân sách",
-  "10:30 Nguyên liệu công nghiệp 8512: Khi kết thúc phiên sáng, hầu hết các hợp đồng tương lai hàng hóa nội địa Trung Quốc có giá tăng",
   "10:32 Nguyên liệu công nghiệp 8513: Hong Leong Investment Bank Bhd (HLIB) cho biết HLIB lạc quan về triển vọng dầu cọ năm 2027 bất chấp giá yếu gần đây",
   "11:11 Vĩ mô 8518: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 30 năm tăng 5 điểm cơ bản lên 3,980%",
   "11:12 Vĩ mô 8519: Phân tích khả năng bền vững nợ của IMF và Ngân hàng Thế giới đối với Senegal: nợ khu vực công đạt 112,4% GDP vào cuối năm 2025",
@@ -3212,6 +3210,8 @@
   "20:00 Năng lượng 8786: Các hợp đồng tương lai hàng hóa trong nước Trung Quốc phần lớn giảm khi phiên đêm bắt đầu",
   "20:02 Vĩ mô 8787: Khảo sát Reuters: Lãi suất Nga dự kiến giảm xuống 13% vào cuối 2027",
   "20:21 Năng lượng 8788: Theo Refinitiv, doanh thu dầu khí của Nga được dự báo giảm 6% so với cùng kỳ trong năm 2026, xuống còn 7,9 nghìn tỷ rúp",
-  "20:23 Nông sản 8789: Giá thịt gà, thịt lợn và trứng tại Brazil có thể tăng 10–20% trong năm 2027"
+  "20:23 Nông sản 8789: Giá thịt gà, thịt lợn và trứng tại Brazil có thể tăng 10–20% trong năm 2027",
+  "20:25 Năng lượng 8790: Hai tàu chở dầu bị tấn công tại vùng biển gần cảng Basra của Iraq, Cơ quan Thông tấn Iraq đưa tin, dẫn nguồn từ một nguồn tin an ninh",
+  "20:30 Nông sản 8791: USDA nâng dự báo sản lượng lúa mì Argentina lên 24 triệu tấn"
  ]
 }
