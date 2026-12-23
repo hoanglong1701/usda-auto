@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15934,
+  "SFI Thông tin FA": 15935,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2188
  },
  "hash": [
-  "7433fc038967",
   "b2062961f089",
   "4d1fd36a536b",
   "f13dd556e96e",
@@ -3009,11 +3008,11 @@
   "885d011c95f5",
   "60de6bb6a6a8",
   "faedacb1a471",
-  "c71244c14b9d"
+  "c71244c14b9d",
+  "443cacc3eb3b"
  ],
- "luot": "2026-12-23 13:20",
+ "luot": "2026-12-23 13:25",
  "bai": [
-  "22:41 Năng lượng 8408: Theo DOE, tồn kho dầu thô trong Dự trữ Dầu mỏ Chiến lược (SPR) của Mỹ giảm xuống 259,4 triệu thùng trong tuần qua, mức thấp nhất từ trước đến nay",
   "22:45 Nông sản 8409: Mở rộng E15 có thể thúc đẩy nhu cầu ngô của Mỹ",
   "22:52 Năng lượng 8410: Prio, PetroChina, TotalEnergies và ExxonMobil giành quyền mua lô hàng dầu thô trong cuộc đấu giá tại Brazil",
   "22:55 Nông sản 8411: Nga cho biết đã tấn công hai tàu chở hàng ở Biển Đen",
@@ -3212,6 +3211,7 @@
   "12:31 Nông sản 8681: Argentina và Australia có thể được hưởng lợi nhiều nhất nếu xuất khẩu ngũ cốc từ Biển Đen bị gián đoạn",
   "12:35 Vĩ mô 8682: Goldman, Morgan Stanley và nhiều ngân hàng dự báo Fed tăng lãi suất trở lại từ tháng 1 năm 2027",
   "12:55 Nông sản 8683: Argentina bắt đầu thu hoạch vụ hướng dương 2026/27",
-  "13:19 Vĩ mô 8684: Chính phủ Nhật Bản kỳ vọng việc giảm thuế tiêu thụ đối với thực phẩm sẽ làm giảm lạm phát tiêu dùng 1,5 điểm phần trăm trong năm tài chính 2027"
+  "13:19 Vĩ mô 8684: Chính phủ Nhật Bản kỳ vọng việc giảm thuế tiêu thụ đối với thực phẩm sẽ làm giảm lạm phát tiêu dùng 1,5 điểm phần trăm trong năm tài chính 2027",
+  "13:21 Vĩ mô 8685: Nhật Bản nâng dự báo tăng trưởng GDP thực tế năm tài khóa 2027 lên 1,4% từ mức 1,1%"
  ]
 }
