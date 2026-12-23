@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15947,
+  "SFI Thông tin FA": 15948,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2191
  },
  "hash": [
-  "2f9e8b85ee8e",
   "1f2f8252763d",
   "7e46eaf4ad5f",
   "f60980095452",
@@ -3009,11 +3008,11 @@
   "c1ea3024218a",
   "10ed43905b9a",
   "dba1f9d468d4",
-  "4856be3f50e2"
+  "4856be3f50e2",
+  "94c68e98f9a6"
  ],
- "luot": "2026-12-23 14:15",
+ "luot": "2026-12-23 14:20",
  "bai": [
-  "23:32 Vĩ mô 8419: Tỷ lệ bid-cover đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 6 tháng đạt 2,69, thấp hơn 2,76 trước đó",
   "00:16 Vĩ mô 8420: Bessent (Bộ trưởng Tài chính Mỹ): GDP thực của Mỹ tăng trưởng 3% hàng năm trong ba quý đầu năm 2026, nhờ đà kinh tế mạnh, đầu tư doanh nghiệp kỷ lục, năng suất…",
   "00:26 Kim loại 8421: Codelco của Chile đã cắt giảm và tạm dừng hoạt động tại nhà máy tuyển nổi Andina",
   "00:38 Nông sản 8422: Giá ngô tăng nhẹ sau khi Quốc hội Mỹ thông qua luật nông nghiệp cho phép bán E15 quanh năm",
@@ -3212,6 +3211,7 @@
   "14:01 Vĩ mô 8692: Phần lớn hợp đồng hàng hóa Trung Quốc giảm giữa phiên",
   "14:03 Vĩ mô 8693: Ngân hàng Trung ương Thái Lan (BOT) dự báo tăng trưởng GDP năm 2026 đạt 2,5%, cao hơn mức 2,4% đưa ra hồi tháng 10",
   "14:14 Nông sản 8694: Giá ngô ổn định ở châu Âu và Biển Đen, 23/12/2026 ngô thức ăn chăn nuôi giữ ở mức 0,272 EUR/kg EXW tại Đức, không đổi so với báo giá trước",
-  "14:14 Nông sản 8695: Giá ngô giảm ảnh hưởng nguồn cung Nam Mỹ, 23/12/2026 ngô giao dịch yếu hơn với giá EXW tại Đức ở mức 0,272 EUR/kg, do triển vọng vụ mùa Brazil và Argentina khả…"
+  "14:14 Nông sản 8695: Giá ngô giảm ảnh hưởng nguồn cung Nam Mỹ, 23/12/2026 ngô giao dịch yếu hơn với giá EXW tại Đức ở mức 0,272 EUR/kg, do triển vọng vụ mùa Brazil và Argentina khả…",
+  "14:16 Nông sản 8696: Trung Quốc ủng hộ đàm phán hòa bình Ukraine, sẵn sàng bảo vệ chuỗi cung ứng toàn cầu"
  ]
 }
