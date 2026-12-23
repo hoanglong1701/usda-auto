@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16034,
+  "SFI Thông tin FA": 16035,
   "SFI - Báo cáo hàng hóa": 494,
-  "SFI Thông tin Nông sản": 2205
+  "SFI Thông tin Nông sản": 2206
  },
  "hash": [
-  "d62d0398b559",
   "ed10753fab10",
   "ab9bace63b1e",
   "60c6cac61cc9",
@@ -3009,11 +3008,11 @@
   "7f01a3460244",
   "eec42745e23a",
   "a61886588b59",
-  "726c613e5ec1"
+  "726c613e5ec1",
+  "54eed451f1ed"
  ],
- "luot": "2026-12-23 22:15",
+ "luot": "2026-12-23 22:20",
  "bai": [
-  "13:40 Năng lượng 8543: QatarEnergy đã ký thỏa thuận cung cấp ba năm với Korea Gas Corporation, theo đó cung cấp tối đa 2 triệu tấn LNG mỗi năm",
   "13:47 Kim loại 8544: Cổ phiếu khai khoáng châu Âu kém hiệu quả; nhà đầu tư nhìn thấy tiềm năng phục hồi định giá ở các công ty khai khoáng đa dạng",
   "13:56 Nguyên liệu công nghiệp 8545: Indonesia sẽ yêu cầu báo cáo giám định xuất khẩu dầu cọ bắt đầu từ tháng 3",
   "13:57 Kim loại 8546: Allianz GI: USD mạnh gây áp lực ngắn hạn lên vàng, nhưng nhu cầu dài hạn được hỗ trợ",
@@ -3212,6 +3211,7 @@
   "21:35 Năng lượng 8814: Giá dầu WTI giảm 4% trong phiên, hiện ở mức 81,14 USD/thùng",
   "21:41 Năng lượng 8815: Trump: Mỹ và Israel chưa có kế hoạch tấn công Iran ngay lập tức, giá dầu thu hẹp đà tăng",
   "22:00 Năng lượng 8816: Các hợp đồng tương lai giao dịch sôi động nhất trên thị trường Trung Quốc đại lục đa số giảm vào lúc đóng cửa lúc 11 giờ tối",
-  "22:06 Nông sản 8817: Doanh số xuất khẩu ngô của Mỹ tăng vọt trên 2 triệu tấn (MMT), trong khi đậu tương chạm mức thấp nhất niên vụ tiếp thị"
+  "22:06 Nông sản 8817: Doanh số xuất khẩu ngô của Mỹ tăng vọt trên 2 triệu tấn (MMT), trong khi đậu tương chạm mức thấp nhất niên vụ tiếp thị",
+  "22:17 Nguyên liệu công nghiệp 8818: Ấn Độ có thể đối mặt tình trạng thiếu đường do diện tích trồng mía giảm"
  ]
 }
