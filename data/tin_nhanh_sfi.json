@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16067,
+  "SFI Thông tin FA": 16068,
   "SFI - Báo cáo hàng hóa": 494,
   "SFI Thông tin Nông sản": 2208
  },
  "hash": [
-  "367d945f08ef",
   "be09a34c4ab5",
   "f80ab2c0ce0c",
   "243fa4ea52da",
@@ -3009,11 +3008,11 @@
   "71d895251d62",
   "2160a85e213c",
   "4827c5b4255e",
-  "f7259e594281"
+  "f7259e594281",
+  "96f944c55a80"
  ],
- "luot": "2026-12-24 00:26",
+ "luot": "2026-12-24 00:30",
  "bai": [
-  "17:17 Kim loại 8578: Giá vàng futures New York giảm xuống dưới 3.600 USD/oz, giảm 0,99% trong phiên. Chỉ số USD DXY giảm xuống dưới 106, giảm 0,16%",
   "18:01 Vĩ mô 8579: Tài liệu của ECB cho thấy bà Lagarde đã được phép rời ngân hàng trung ương sớm vào đầu năm sau và đảm nhiệm vị trí chủ tịch Diễn đàn Kinh tế Thế giới mà không…",
   "18:06 Vĩ mô 8580: Lagarde được phép rời ECB sớm để đảm nhiệm chủ tịch WEF",
   "18:27 Năng lượng 8581: Dầu mỏ vẫn là yếu tố bất định lớn nhất đối với triển vọng vĩ mô châu Á",
@@ -3212,6 +3211,7 @@
   "23:54 Năng lượng 8844: Theo EIA, tỷ lệ sử dụng công suất nhà máy lọc dầu Mỹ tuần gần nhất đạt mức cao nhất kể từ tháng 9/1998",
   "00:00 Năng lượng 8845: Theo EIA, tồn kho khí tự nhiên Mỹ trong tuần kết thúc 18/12 giảm 101 bcf (dự báo: giảm 102 bcf; kỳ trước: giảm 55 bcf)",
   "00:14 Năng lượng 8846: Phó Bộ trưởng Dầu khí Iraq phụ trách khí cho biết iraq xuất khẩu 3,8 triệu thùng/ngày dầu thô trong tháng 11",
-  "00:24 Nông sản 8847: Giá đậu tương futures phục hồi do lo ngại thời tiết tại Brazil"
+  "00:24 Nông sản 8847: Giá đậu tương futures phục hồi do lo ngại thời tiết tại Brazil",
+  "00:28 Năng lượng 8848: Theo Cơ quan Thông tấn Saudi, một ủy ban điều tra của Iraq cho biết đã xác định vụ tấn công tàu chở dầu không được phát động từ lãnh thổ Iraq"
  ]
 }
