@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15970,
+  "SFI Thông tin FA": 15973,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2194
  },
  "hash": [
-  "732ed1fd3066",
-  "9cb9405bf164",
-  "f0c030be09cd",
   "15cdcee67b3d",
   "06c12e2963de",
   "10d528a42b9d",
@@ -3009,13 +3006,13 @@
   "cfc8fd5cce74",
   "3dc56bd72cbf",
   "33d1a22d9fa4",
-  "44e1f34aab3a"
+  "44e1f34aab3a",
+  "87dd5a06d21a",
+  "73966aa4cdcd",
+  "39a5aa2ea7dd"
  ],
- "luot": "2026-12-23 17:00",
+ "luot": "2026-12-23 17:05",
  "bai": [
-  "03:12 Vĩ mô 8435: Chỉ số đô la Mỹ giảm 0,13%",
-  "03:25 Nguyên liệu công nghiệp 8437: Giá bông giảm trong phiên thứ Hai",
-  "04:04 Năng lượng 8438: Theo tuyên bố, Bộ Năng lượng Mỹ sẽ sử dụng nguồn vốn từ Đạo luật Sản xuất Quốc phòng (DPA) để mở rộng công suất tại bảy nhà máy lọc dầu ở năm bang",
   "04:20 Vĩ mô 8439: EU sẽ cắt hoặc bỏ thuế nhập khẩu đối với hàng phi dầu của Venezuela, bao gồm ca cao, cà phê rang và tôm, theo các quan chức hai bên cho biết hôm thứ Hai",
   "04:34 Vĩ mô 8440: Nhà Trắng cho biết Tổng thống Trump đã xác định cần thiết và phù hợp để điều chỉnh nhập khẩu bằng cách áp thuế 100% theo giá trị đối với than antraxit nhập khẩu",
   "05:11 Nguyên liệu công nghiệp 8441: CONAB – TIẾN ĐỘ GIEO TRỒNG BRAZIL – TUẦN ĐẾN 18/12/2026",
@@ -3212,6 +3209,9 @@
   "16:30 Vĩ mô 8709: Chuyên gia phân tích cho biết euro đối mặt nhiều trở ngại từ USD mạnh lên và kỳ vọng Fed tăng lãi suất",
   "16:32 Kim loại 8710: Quỹ HuAn: Fed gần kết thúc chu kỳ tăng lãi suất; cơ hội phân bổ vàng được chú ý",
   "16:49 Năng lượng 8713: Theo dữ liệu được dẫn lại, xuất khẩu bốn loại dầu thô chính của Nigeria dự kiến trung bình 818.000 thùng/ngày trong tháng 2, giảm từ 911.000 thùng/ngày của…",
-  "16:50 Nông sản 8718: Xuất khẩu ngô yếu của Mỹ làm gia tăng kỳ vọng nguồn cung toàn cầu sẽ dồi dào hơn"
+  "16:50 Nông sản 8718: Xuất khẩu ngô yếu của Mỹ làm gia tăng kỳ vọng nguồn cung toàn cầu sẽ dồi dào hơn",
+  "17:00 Năng lượng 8725: Novak (Phó Thủ tướng Nga): Nga giữ nguyên dự báo sản lượng dầu năm 2026 ở mức 494 triệu tấn, dù sản lượng thực tế có thể khác biệt phần nào so với kỳ vọng",
+  "17:01 Năng lượng 8726: Novak (Phó Thủ tướng Nga): Sản lượng khí tự nhiên dự kiến đạt 686 tỷ mét khối trong năm 2026, sản lượng LNG dự báo đạt 42-43 tỷ mét khối",
+  "17:02 Vĩ mô 8727: Theo PBOC, lãi suất repo thế chấp qua đêm liên ngân hàng (R001) tháng 11 trung bình 1,35%, tăng 3 điểm cơ bản so với tháng 10"
  ]
 }
