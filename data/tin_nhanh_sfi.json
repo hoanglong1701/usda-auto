@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15903,
+  "SFI Thông tin FA": 15904,
   "SFI - Báo cáo hàng hóa": 487,
-  "SFI Thông tin Nông sản": 2182
+  "SFI Thông tin Nông sản": 2183
  },
  "hash": [
-  "8f2206da3bb8",
   "145c3bdddc46",
   "55b6e86cd78f",
   "69181a301f6b",
@@ -3009,11 +3008,11 @@
   "9b00324edf15",
   "55675129d779",
   "84abc9eca665",
-  "69710037c7e9"
+  "69710037c7e9",
+  "69a387d70d41"
  ],
- "luot": "2026-12-23 07:55",
+ "luot": "2026-12-23 08:00",
  "bai": [
-  "20:03 Năng lượng 8392: Khối lượng giao dịch quyền chọn dầu Brent trên ICE đạt mức kỷ lục hằng năm trong năm 2026",
   "20:12 Kim loại 8393: Theo JP Morgan, việc tạm ngừng tại mỏ Los Bronces có thể đe dọa mục tiêu sản lượng đồng năm 2027 của Anglo American",
   "20:17 Năng lượng 8394: Bùng nổ AI đe dọa việc cắt giảm phát thải khí nhà kính của Mỹ",
   "20:19 Năng lượng 8395: Giá dầu có thể giảm chậm trong năm 2027",
@@ -3212,6 +3211,7 @@
   "06:56 Vĩ mô 8656: Biên bản BOJ: một thành viên cho rằng khoảng lãi suất trung lập ước tính của Ngân hàng Trung ương Nhật Bản có thể nghiêng về phía giảm",
   "06:56 Vĩ mô 8657: Biên bản họp BOJ: một thành viên cho rằng lãi suất trung lập ước tính có thể lớn hơn đáng kể 1%",
   "07:00 Vĩ mô 8658: Biên bản BOJ: nhiều thành viên cho biết ngân hàng trung ương phải liên lạc với thị trường để tránh làm dấy lên lo lắng rằng họ có thể sớm xem xét lại tốc độ…",
-  "07:24 Vĩ mô 8659: PBOC dự kiến đặt tỷ giá trung tâm CNY ở mức 6,7071 CNY/USD: ước tính"
+  "07:24 Vĩ mô 8659: PBOC dự kiến đặt tỷ giá trung tâm CNY ở mức 6,7071 CNY/USD: ước tính",
+  "08:00 Vĩ mô 8660: Giá các hợp đồng tương lai Trung Quốc biến động trái chiều khi mở cửa LPG tăng hơn 3%, dầu thô SC tăng gần 3%, dầu nhiên liệu lưu huỳnh thấp, cao su tổng hợp…"
  ]
 }
