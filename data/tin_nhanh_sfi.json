@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15912,
+  "SFI Thông tin FA": 15913,
   "SFI - Báo cáo hàng hóa": 487,
-  "SFI Thông tin Nông sản": 2184
+  "SFI Thông tin Nông sản": 2185
  },
  "hash": [
-  "9524fc1155cc",
   "96a8a8b69eca",
   "3718c3e01e86",
   "e421794f4e9b",
@@ -3009,11 +3008,11 @@
   "881df94d4a0d",
   "bfbcbff34d75",
   "df39b31bf908",
-  "4d46149cbf50"
+  "4d46149cbf50",
+  "3c6620f4e506"
  ],
- "luot": "2026-12-23 11:15",
+ "luot": "2026-12-23 11:20",
  "bai": [
-  "20:34 Nông sản 8399: Ấn Độ có thể mất 38 triệu tấn ngũ cốc và đậu các loại do El Niño",
   "21:10 Năng lượng 8400: Novak (Phó Thủ tướng Nga): Xuất khẩu khí đốt của Nga dự kiến tăng lên 155 tỷ mét khối trong năm 2026",
   "21:11 Nông sản 8401: Ngày 21/12/2026, USDA đính chính các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 105.000 tấn ngô đến điểm đến chưa xác định",
   "21:17 Kim loại 8402: Giá vàng giao ngay giảm hơn 1% trong phiên, xuống 3.621,11 USD/ounce",
@@ -3212,6 +3211,7 @@
   "08:24 Vĩ mô 8664: Theo Bộ Thương mại Trung Quốc, chương trình trợ cấp tiêu dùng đã thúc đẩy hơn 2,2 nghìn tỷ nhân dân tệ doanh số trong 11 tháng đầu năm",
   "08:55 Năng lượng 8665: Xuất khẩu dầu Saudi đạt mức cao nhất 8 tháng; giá dầu giảm gây áp lực lên CAD",
   "09:05 Năng lượng 8666: Giá dầu giảm nhẹ sau khi Trump nói không có kế hoạch tấn công Iran",
-  "10:30 Vĩ mô 8675: Giá các hợp đồng tương lai Trung Quốc biến động trái chiều khi mở cửa"
+  "10:30 Vĩ mô 8675: Giá các hợp đồng tương lai Trung Quốc biến động trái chiều khi mở cửa",
+  "11:19 Nông sản 8676: Phúc Kiến ban hành 10 biện pháp ổn định sản xuất lương thực"
  ]
 }
