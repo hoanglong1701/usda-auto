@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15994,
+  "SFI Thông tin FA": 15996,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2198
  },
  "hash": [
-  "820c5ecbd100",
-  "bc917c2b0393",
   "37452be6b080",
   "fe150e4f68c9",
   "7ae87c5f5e8f",
@@ -3009,12 +3007,12 @@
   "5ea150af44d7",
   "188b364f529e",
   "6d0db17df1f2",
-  "ab2ad54a72a0"
+  "ab2ad54a72a0",
+  "718e15414337",
+  "84a1c832613f"
  ],
- "luot": "2026-12-23 20:00",
+ "luot": "2026-12-23 20:05",
  "bai": [
-  "08:19 Vĩ mô 8454: Katayama (Bộ trưởng Tài chính Nhật Bản): Ngân sách năm tài chính phải hỗ trợ tăng trưởng kinh tế và tạo tác động vĩ mô vững chắc",
-  "08:21 Vĩ mô 8455: PBOC đã thực hiện 247 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm hôm nay ở mức 1,25%, không thay đổi",
   "08:22 Vĩ mô 8456: Theo IMF, số liệu cho thấy nợ công và nợ của chính phủ trung ương Senegal cuối năm 2023 lần lượt đạt 120,6% và 111,6% GDP",
   "10:03 Năng lượng 8469: Hạ tầng sạc xe điện của Trung Quốc đạt 26,07 triệu cổng sạc vào cuối tháng 11",
   "10:12 Vĩ mô 8482: Nhật Bản dự kiến dùng 3,5 nghìn tỷ yen thặng dư quỹ ngoại hối để tài trợ chi tiêu ngân sách",
@@ -3212,6 +3210,8 @@
   "19:16 Năng lượng 8782: Tàu chở LNG bị vật thể không xác định tấn công tại Vịnh Ả Rập",
   "19:41 Nông sản 8783: Nga có nguy cơ mất dần vị thế trên thị trường ngũ cốc toàn cầu khi các nước nhập khẩu đa dạng hóa nguồn cung",
   "19:41 Nông sản 8784: Giá dầu cọ và dầu đậu tương tăng nhưng chưa hỗ trợ được giá dầu hướng dương",
-  "19:43 Nông sản 8785: Giá gạo IR-64 5% đồ tại Ấn Độ tăng lên 418 USD/tấn, được hỗ trợ bởi nhu cầu xuất khẩu ổn định"
+  "19:43 Nông sản 8785: Giá gạo IR-64 5% đồ tại Ấn Độ tăng lên 418 USD/tấn, được hỗ trợ bởi nhu cầu xuất khẩu ổn định",
+  "20:00 Năng lượng 8786: Các hợp đồng tương lai hàng hóa trong nước Trung Quốc phần lớn giảm khi phiên đêm bắt đầu",
+  "20:02 Vĩ mô 8787: Khảo sát Reuters: Lãi suất Nga dự kiến giảm xuống 13% vào cuối 2027"
  ]
 }
