@@ -5,16 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16025,
+  "SFI Thông tin FA": 16029,
   "SFI - Báo cáo hàng hóa": 494,
-  "SFI Thông tin Nông sản": 2203
+  "SFI Thông tin Nông sản": 2204
  },
  "hash": [
-  "b782aca693d2",
-  "a426fc11ce03",
-  "f0557a8f6d43",
-  "52f44032c8a6",
-  "3f4733f35df0",
   "aad600ba426e",
   "16ec8e6d87dd",
   "db4c31c1cc40",
@@ -3009,15 +3004,15 @@
   "5dea788c72eb",
   "70ac65147d33",
   "95882bc1646d",
-  "818911f4917f"
+  "818911f4917f",
+  "b0010b822268",
+  "fcd71c0afad3",
+  "9b2b5cb25e70",
+  "38a0539a4e43",
+  "8aea9b7fde48"
  ],
- "luot": "2026-12-23 21:15",
+ "luot": "2026-12-23 21:34",
  "bai": [
-  "13:08 Vĩ mô 8534: Kazaks (Ngân hàng Trung ương châu Âu): Có thể cần thêm các đợt tăng lãi suất trong tương lai",
-  "13:12 Nông sản 8535: Nhu cầu ethanol sinh học tăng thúc đẩy mở rộng diện tích trồng ngô tại Brazil",
-  "13:12 Nông sản 8536: Bulgaria duy trì tiềm năng xuất khẩu lúa mì đáng kể trong niên vụ 2026/27",
-  "13:12 Năng lượng 8537: Ukraine tăng 83% lượng khô hạt cải dầu xuất khẩu sang EU",
-  "13:19 Nông sản 8538: Theo Bộ Thương mại Trung Quốc, Trung Quốc thận trọng sử dụng biện pháp phòng vệ thương mại đối với sữa EU",
   "13:23 Vĩ mô 8539: Chỉ số lạm phát cơ bản của Ngân hàng Trung ương Nhật Bản (BOJ) tăng lên mức cao nhất hơn ba năm",
   "13:37 Nông sản 8540: Các cuộc tấn công của Nga vào tàu thuyền làm gia tăng nỗ lực bảo đảm an ninh hàng hải của EU tại Biển Đen",
   "13:37 Vĩ mô 8541: Franklin Templeton: Lợi suất trái phiếu có thể duy trì ở mức cao",
@@ -3212,6 +3207,11 @@
   "21:00 Năng lượng 8805: Doanh thu dầu khí của Nga năm 2026 dự báo giảm 6% xuống mức thấp nhất từ năm 2020",
   "21:02 Nông sản 8806: Ngày 23/12/2026, USDA xác nhận hợp đồng xuất khẩu 120.000 tấn đậu tương của Mỹ đến điểm đến chưa xác định, giao trong niên vụ 2026/27",
   "21:05 Vĩ mô 8807: Đơn đặt hàng hàng hóa vốn lõi của Mỹ tháng 11 giảm bất ngờ 1,5%, cho thấy đầu tư thiết bị doanh nghiệp có thể chậm lại",
-  "21:07 Nguyên liệu công nghiệp 8808: Sản lượng dầu cọ toàn cầu có thể giảm tới 5% trong năm 2027"
+  "21:07 Nguyên liệu công nghiệp 8808: Sản lượng dầu cọ toàn cầu có thể giảm tới 5% trong năm 2027",
+  "21:18 Nông sản 8809: Giá lúa mì châu Âu giảm 0,95%, lúa mì Mỹ giảm 1,9% trong bối cảnh thị trường tập trung vào hoạt động tại cảng",
+  "21:18 Năng lượng 8810: Theo Tasnim, quân đội Iran cho rằng một tàu chở khí đã trúng mìn tại eo biển Hormuz. Thông tin này chưa được xác nhận độc lập",
+  "21:21 Kim loại 8811: ICSG: Thị trường đồng tinh luyện toàn cầu thặng dư 26.000 tấn trong tháng 10",
+  "21:23 Năng lượng 8812: Ukraine tăng xuất khẩu hướng dương sang EU nhưng mất thị phần trên thị trường dầu và khô dầu",
+  "21:27 Năng lượng 8813: Hợp đồng tương lai dầu thô SC Trung Quốc tháng gần nhất giảm 4,55% xuống 571,5 nhân dân tệ/thùng, khối lượng giao dịch vượt 15,9 tỷ nhân dân tệ"
  ]
 }
