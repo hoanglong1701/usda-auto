@@ -5,16 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15956,
+  "SFI Thông tin FA": 15963,
   "SFI - Báo cáo hàng hóa": 487,
-  "SFI Thông tin Nông sản": 2192
+  "SFI Thông tin Nông sản": 2193
  },
  "hash": [
-  "9b46e83acc7f",
-  "0e2b4305b835",
-  "2bf9d14f7962",
-  "fada178ae966",
-  "6e24abb87f91",
   "906cd15fe470",
   "1e135acd44cf",
   "9966875c0a84",
@@ -3009,15 +3004,15 @@
   "91c7716263d5",
   "fd27c45bd448",
   "a74329a6be18",
-  "ddadba7936ff"
+  "ddadba7936ff",
+  "5065e3d2f505",
+  "bcd41c008659",
+  "a5d276a1be10",
+  "9468d8a07910",
+  "f8c298c8b92c"
  ],
- "luot": "2026-12-23 15:35",
+ "luot": "2026-12-23 16:07",
  "bai": [
-  "01:56 Nguyên liệu công nghiệp 8426: Căng thẳng mùa vụ ca cao tại Tây Phi đẩy giá tăng mạnh",
-  "02:14 Nông sản 8427: Brazil hướng tới vụ đậu tương và ngô kỷ lục trong năm 2027: tác động đối với nông dân Mỹ",
-  "02:26 Nguyên liệu công nghiệp 8428: Giá đường giảm do sản lượng đường Brazil mạnh",
-  "02:27 Vĩ mô 8429: Thủ tướng Ukraine cho biết Ban Điều hành IMF dự kiến phê duyệt khoản giải ngân gần 1,6 tỷ USD vào ngày mai",
-  "02:43 Năng lượng 8430: Quan chức Mỹ cho biết Mỹ tiến hành các biện pháp nhằm tăng công suất lọc dầu thêm 40.000 thùng/ngày",
   "02:43 Nông sản 8431: Theo nguồn tin, lượng đậu tương Trung Quốc nhập khẩu từ Brazil trong tháng 11 giảm do nhu cầu yếu",
   "02:46 Kim loại 8432: Xung đột nổ ra trong cuộc biểu tình phản đối sự cố tràn chất thải từ mỏ đồng ở Chile",
   "02:49 Nông sản 8433: Giá hợp đồng tương lai đậu tương tăng nhờ lo ngại thời tiết Nam Mỹ (After the Bell)",
@@ -3212,6 +3207,11 @@
   "14:48 Năng lượng 8699: Theo Press TV, Iran cho biết hai tàu chở dầu đã trúng mìn gần Hormuz",
   "15:24 Nguyên liệu công nghiệp 8700: Các yêu cầu môi trường khắt khe hơn có thể định hình lại dòng chảy thương mại dầu cọ toàn cầu",
   "15:29 Vĩ mô 8701: Bộ Tài chính Nhật Bản sẽ áp dụng lãi suất 3,9% khi tính toán chi phí trả nợ cho năm tài khóa tới",
-  "15:34 Vĩ mô 8702: Simkus (ECB): Đây là hồi kết của đợt tăng lãi suất"
+  "15:34 Vĩ mô 8702: Simkus (ECB): Đây là hồi kết của đợt tăng lãi suất",
+  "15:37 Vĩ mô 8704: Nhật Bản dùng lãi suất giả định 3,9% để tính chi phí trả nợ",
+  "15:44 Nguyên liệu công nghiệp 8705: Giá cao su kỳ hạn đạt mức cao nhất nhiều năm khi nguồn cung thắt chặt",
+  "15:46 Năng lượng 8706: Chứng khoán châu Âu tăng phiên thứ năm liên tiếp khi giá dầu giảm và căng thẳng địa chính trị hạ nhiệt",
+  "15:58 Năng lượng 8707: Dầu nhiên liệu châu Á có thể đối mặt rủi ro giảm giá trong đầu năm 2027 khi nguồn cung cải thiện",
+  "16:02 Kim loại 8708: Theo LME, tồn kho nhôm tăng 5.600 tấn; đồng giảm 25 tấn, kẽm giảm 1.425 tấn, thiếc giảm 30 tấn, chì giảm 1.950 tấn và niken giảm 2.274 tấn"
  ]
 }
