@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16021,
-  "SFI - Báo cáo hàng hóa": 493,
+  "SFI Thông tin FA": 16022,
+  "SFI - Báo cáo hàng hóa": 494,
   "SFI Thông tin Nông sản": 2202
  },
  "hash": [
-  "291fd3d60876",
   "915069fa9e2e",
   "d94996178690",
   "b782aca693d2",
@@ -3009,11 +3008,11 @@
   "28a0b140a050",
   "85e92b78f2dd",
   "fecc2bc7e163",
-  "5dea788c72eb"
+  "5dea788c72eb",
+  "70ac65147d33"
  ],
- "luot": "2026-12-23 21:00",
+ "luot": "2026-12-23 21:05",
  "bai": [
-  "12:55 Nguyên liệu công nghiệp 8531: Giá đường toàn cầu đóng cửa hỗn hợp khi sản lượng Brazil mạnh và lo ngại El Nino gia tăng",
   "13:02 Năng lượng 8532: Trung Quốc sẽ xây dựng 25.000 km hành lang vận tải đường bộ không phát thải carbon vào năm sau, mở rộng hỗ trợ sử dụng xe tải hạng nặng năng lượng mới quy mô…",
   "13:08 Nguyên liệu công nghiệp 8533: Robusta phục hồi khỏi mức thấp nhất ba năm khi triển vọng vụ thu hoạch Việt Nam thay đổi",
   "13:08 Vĩ mô 8534: Kazaks (Ngân hàng Trung ương châu Âu): Có thể cần thêm các đợt tăng lãi suất trong tương lai",
@@ -3212,6 +3211,7 @@
   "20:54 Năng lượng 8802: Theo ICE, giá khí tự nhiên giao tháng gần nhất tại Hà Lan giảm 5% xuống 66,58 euro/MWh",
   "20:58 Vĩ mô 8803: Khảo sát Refinitiv: Lạm phát Nga năm 2027 dự kiến ở mức 5,7%, cao hơn mục tiêu 1,7 điểm phần trăm của ngân hàng trung ương",
   "20:58 Kim loại 8804: Giá vàng và bạc tiếp tục giảm sau khi có số liệu PCE",
-  "21:00 Năng lượng 8805: Doanh thu dầu khí của Nga năm 2026 dự báo giảm 6% xuống mức thấp nhất từ năm 2020"
+  "21:00 Năng lượng 8805: Doanh thu dầu khí của Nga năm 2026 dự báo giảm 6% xuống mức thấp nhất từ năm 2020",
+  "21:02 Nông sản 8806: Ngày 23/12/2026, USDA xác nhận hợp đồng xuất khẩu 120.000 tấn đậu tương của Mỹ đến điểm đến chưa xác định, giao trong niên vụ 2026/27"
  ]
 }
