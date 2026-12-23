@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16097,
+  "SFI Thông tin FA": 16098,
   "SFI - Báo cáo hàng hóa": 496,
   "SFI Thông tin Nông sản": 2212
  },
  "hash": [
-  "280b38a91c48",
   "55dc4b2f01d0",
   "64c75814977d",
   "98540d7833f1",
@@ -3009,11 +3008,11 @@
   "45483f44e6e2",
   "88e68b9a552e",
   "32f3b50fa853",
-  "a108f5398a17"
+  "a108f5398a17",
+  "4f0a29172e78"
  ],
- "luot": "2026-12-24 03:20",
+ "luot": "2026-12-24 03:25",
  "bai": [
-  "19:44 Vĩ mô 8590: David Morrison (Trade Nation): Dữ liệu PCE của Mỹ có thể làm thay đổi kỳ vọng lãi suất và phá vỡ sự yên ắng trên thị trường ngoại hối",
   "19:44 Kim loại 8591: Giá vàng giao ngay giảm hơn 1% trong phiên, xuống 3.582,51 USD/oz",
   "19:57 Nguyên liệu công nghiệp 8592: Giá dầu cọ Malaysia tiếp tục tăng do kỳ vọng tồn kho giảm",
   "20:00 Vĩ mô 8593: Các nhà phân tích Guillaume Derrien và Thomas Humblot của BNP Paribas SA cho biết trong một báo cáo rằng",
@@ -3212,6 +3211,7 @@
   "01:20 Năng lượng 8857: Xuất khẩu dầu từ các cảng miền nam Iraq vẫn tiếp diễn dù tàu chở dầu bị tấn công, theo các nguồn tin dầu khí và cảng",
   "01:36 Nông sản 8858: USDA lên kế hoạch xây cơ sở nuôi ruồi đực vô sinh tại Arizona khi số ca sâu New World screwworm tăng ở Texas",
   "01:37 Kim loại 8859: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 0,23% lên 778,99 nhân dân tệ/gram khi đóng cửa phiên tối thứ Tư. Bạc T+D tăng 1,19% lên 9.976 nhân dân tệ/kg",
-  "01:37 Vĩ mô 8860: Theo giá đóng cửa phiên đêm Trung Quốc lúc 2:30 sáng, hợp đồng vàng Thượng Hải giao dịch sôi động nhất tăng 0,22% lên 781 nhân dân tệ/gram, bạc tăng 1,30% lên…"
+  "01:37 Vĩ mô 8860: Theo giá đóng cửa phiên đêm Trung Quốc lúc 2:30 sáng, hợp đồng vàng Thượng Hải giao dịch sôi động nhất tăng 0,22% lên 781 nhân dân tệ/gram, bạc tăng 1,30% lên…",
+  "03:24 Kim loại 8863: LBMA điều tra hoạt động đáng ngờ trên website, tạm ngừng truy cập dữ liệu giá kim loại quý lịch sử"
  ]
 }
