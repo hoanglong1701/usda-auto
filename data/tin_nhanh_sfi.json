@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15936,
+  "SFI Thông tin FA": 15939,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2189
  },
  "hash": [
-  "4d1fd36a536b",
-  "f13dd556e96e",
   "0cae83e0fbbd",
   "60ea801f5fa6",
   "7b0869d974d2",
@@ -3009,12 +3007,12 @@
   "faedacb1a471",
   "c71244c14b9d",
   "443cacc3eb3b",
-  "5e11b72e5d0e"
+  "5e11b72e5d0e",
+  "1ccaaff28f19",
+  "18e77e890cf0"
  ],
- "luot": "2026-12-23 13:31",
+ "luot": "2026-12-23 13:36",
  "bai": [
-  "22:52 Năng lượng 8410: Prio, PetroChina, TotalEnergies và ExxonMobil giành quyền mua lô hàng dầu thô trong cuộc đấu giá tại Brazil",
-  "22:55 Nông sản 8411: Nga cho biết đã tấn công hai tàu chở hàng ở Biển Đen",
   "22:59 Nông sản 8412: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 17/12/2026",
   "23:00 Nông sản 8413: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 17/12/2026",
   "23:14 Năng lượng 8414: Bộ trưởng Dầu mỏ Iran Hamid Bovard đã bổ nhiệm Farouk Alikhani làm quyền Giám đốc Công ty Dầu khí Quốc gia Iran (NIOC), theo trang tin của Bộ Dầu mỏ",
@@ -3212,6 +3210,8 @@
   "12:55 Nông sản 8683: Argentina bắt đầu thu hoạch vụ hướng dương 2026/27",
   "13:19 Vĩ mô 8684: Chính phủ Nhật Bản kỳ vọng việc giảm thuế tiêu thụ đối với thực phẩm sẽ làm giảm lạm phát tiêu dùng 1,5 điểm phần trăm trong năm tài chính 2027",
   "13:21 Vĩ mô 8685: Nhật Bản nâng dự báo tăng trưởng GDP thực tế năm tài khóa 2027 lên 1,4% từ mức 1,1%",
-  "13:29 Nông sản 8686: Nga phát động tấn công quy mô lớn vào Ukraine trước khi lệnh ngừng bắn dịp lễ có hiệu lực"
+  "13:29 Nông sản 8686: Nga phát động tấn công quy mô lớn vào Ukraine trước khi lệnh ngừng bắn dịp lễ có hiệu lực",
+  "13:30 Vĩ mô 8687: Khảo sát cho thấy dự báo về đồng yên năm 2027 phân hóa mạnh, dao động từ 145 đến 170 yên/USD",
+  "13:34 Vĩ mô 8688: Xác suất lãi suất của Ngân hàng Anh (BoE): theo dữ liệu thị trường về các kịch bản lãi suất chính sách của BoE"
  ]
 }
