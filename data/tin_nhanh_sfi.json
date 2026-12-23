@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15899,
+  "SFI Thông tin FA": 15902,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2182
  },
  "hash": [
-  "68c1b52a86d8",
-  "e2337e0265a3",
-  "33c32dc8cd1b",
   "27db546b34ec",
   "8f2206da3bb8",
   "145c3bdddc46",
@@ -3009,13 +3006,13 @@
   "1185746791f0",
   "23c7375e4d80",
   "a508231b569b",
-  "a11ba07a783e"
+  "a11ba07a783e",
+  "9b00324edf15",
+  "55675129d779",
+  "84abc9eca665"
  ],
- "luot": "2026-12-23 06:55",
+ "luot": "2026-12-23 07:00",
  "bai": [
-  "19:34 Nông sản 8388: Nhu cầu nhiên liệu sinh học tăng thúc đẩy sự phát triển của thị trường dầu ngô kỹ thuật tại Brazil",
-  "19:55 Vĩ mô 8389: Lãi suất qua đêm liên ngân hàng Anh vượt lãi suất điều hành của BoE lần đầu tiên kể từ năm 2020",
-  "19:58 Vĩ mô 8390: Semafor: Fed New York đã hoàn tất việc rà soát mức độ phơi nhiễm của các ngân hàng đối với tín dụng tư nhân",
   "20:00 Nguyên liệu công nghiệp 8391: Phần lớn các hợp đồng tương lai nội địa được giao dịch tích cực giảm khi bắt đầu phiên đêm",
   "20:03 Năng lượng 8392: Khối lượng giao dịch quyền chọn dầu Brent trên ICE đạt mức kỷ lục hằng năm trong năm 2026",
   "20:12 Kim loại 8393: Theo JP Morgan, việc tạm ngừng tại mỏ Los Bronces có thể đe dọa mục tiêu sản lượng đồng năm 2027 của Anglo American",
@@ -3212,6 +3209,9 @@
   "06:53 Vĩ mô 8652: Biên bản BOJ: các thành viên đồng ý ngân hàng trung ương nên tiếp tục tăng lãi suất",
   "06:54 Vĩ mô 8653: Biên bản BOJ: một thành viên cho biết lãi suất chính sách hiện nằm trong phạm vi trung lập ước tính, phải xem xét rủi ro việc tăng vọt trong tương lai có thể…",
   "06:55 Vĩ mô 8654: Biên bản BOJ: các thành viên chia sẻ quan điểm về thời điểm trong tương lai, tốc độ tăng lãi suất phải dựa trên việc đánh giá khả năng xảy ra kịch bản cơ sở và…",
-  "06:55 Vĩ mô 8655: Biên bản BOJ: các thành viên đồng ý ngân hàng trung ương phải tập trung vào việc ổn định lạm phát cơ bản xung quanh mục tiêu"
+  "06:55 Vĩ mô 8655: Biên bản BOJ: các thành viên đồng ý ngân hàng trung ương phải tập trung vào việc ổn định lạm phát cơ bản xung quanh mục tiêu",
+  "06:56 Vĩ mô 8656: Biên bản BOJ: một thành viên cho rằng khoảng lãi suất trung lập ước tính của Ngân hàng Trung ương Nhật Bản có thể nghiêng về phía giảm",
+  "06:56 Vĩ mô 8657: Biên bản họp BOJ: một thành viên cho rằng lãi suất trung lập ước tính có thể lớn hơn đáng kể 1%",
+  "07:00 Vĩ mô 8658: Biên bản BOJ: nhiều thành viên cho biết ngân hàng trung ương phải liên lạc với thị trường để tránh làm dấy lên lo lắng rằng họ có thể sớm xem xét lại tốc độ…"
  ]
 }
