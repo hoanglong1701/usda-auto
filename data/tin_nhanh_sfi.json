@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16071,
+  "SFI Thông tin FA": 16073,
   "SFI - Báo cáo hàng hóa": 494,
-  "SFI Thông tin Nông sản": 2209
+  "SFI Thông tin Nông sản": 2210
  },
  "hash": [
-  "243fa4ea52da",
-  "995acf086c26",
   "393ee13bceb4",
   "e708053ae9bc",
   "026d8131f58f",
@@ -3009,12 +3007,12 @@
   "f7259e594281",
   "96f944c55a80",
   "ed6c37cfcb68",
-  "33de5e8baac0"
+  "33de5e8baac0",
+  "2a73947570ae",
+  "83ed636998e5"
  ],
- "luot": "2026-12-24 00:36",
+ "luot": "2026-12-24 00:40",
  "bai": [
-  "18:27 Năng lượng 8581: Dầu mỏ vẫn là yếu tố bất định lớn nhất đối với triển vọng vĩ mô châu Á",
-  "18:30 Vĩ mô 8582: Theo BofA, BOJ có thể tăng lãi suất vào tháng 3 năm sau",
   "19:01 Kim loại 8583: Tại Sàn Vàng Thượng Hải (Trung Quốc), vàng T+D giảm 1,44% xuống 778,25 nhân dân tệ/gram và bạc T+D giảm 2,1% xuống 9.800 nhân dân tệ/kg vào đầu phiên giao dịch…",
   "19:02 Nguyên liệu công nghiệp 8584: CONAB – MÍA ĐƯỜNG BRAZIL – THÁNG 12/2026",
   "19:10 Năng lượng 8585: Theo truyền thông an ninh Iraq, tàu chở dầu MT Trident 9 bị UAV tấn công trong vùng biển Iraq",
@@ -3212,6 +3210,8 @@
   "00:24 Nông sản 8847: Giá đậu tương futures phục hồi do lo ngại thời tiết tại Brazil",
   "00:28 Năng lượng 8848: Theo Cơ quan Thông tấn Saudi, một ủy ban điều tra của Iraq cho biết đã xác định vụ tấn công tàu chở dầu không được phát động từ lãnh thổ Iraq",
   "00:33 Năng lượng 8849: Chủ tịch Công ty Dầu khí Quốc gia Libya (National Oil Corp.) cho biết đường ống dẫn dầu Az Zawiyah-Hamada đã mở lại và nối lại hoạt động",
-  "00:33 Nguyên liệu công nghiệp 8850: Đồng real Brazil mạnh lên thúc đẩy lực mua bù bán trên thị trường hợp đồng tương lai đường"
+  "00:33 Nguyên liệu công nghiệp 8850: Đồng real Brazil mạnh lên thúc đẩy lực mua bù bán trên thị trường hợp đồng tương lai đường",
+  "00:36 Nông sản 8851: Bộ Tư pháp Mỹ yêu cầu tòa bác bỏ biện hộ của Bayer trong vụ kiện độc quyền hạt giống ngô",
+  "00:37 Năng lượng 8852: Ukraine giảm tấn công giúp các nhà máy lọc dầu Nga phục hồi; đà tăng giá xăng chậm lại, thấp nhất trong 5 tuần"
  ]
 }
