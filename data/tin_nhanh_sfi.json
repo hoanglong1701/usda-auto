@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15910,
+  "SFI Thông tin FA": 15911,
   "SFI - Báo cáo hàng hóa": 487,
-  "SFI Thông tin Nông sản": 2183
+  "SFI Thông tin Nông sản": 2184
  },
  "hash": [
-  "bdccc09cb074",
   "9524fc1155cc",
   "96a8a8b69eca",
   "3718c3e01e86",
@@ -3009,11 +3008,11 @@
   "20c5c172cd3f",
   "881df94d4a0d",
   "bfbcbff34d75",
-  "df39b31bf908"
+  "df39b31bf908",
+  "4d46149cbf50"
  ],
- "luot": "2026-12-23 10:30",
+ "luot": "2026-12-23 10:35",
  "bai": [
-  "20:30 Vĩ mô 8398: Chỉ số Hoạt động Kinh tế Quốc gia của Chicago Fed (CFNAI) tháng 11 giảm xuống -0,15; số liệu kỳ trước được điều chỉnh thành 0 từ mức -0.06",
   "20:34 Nông sản 8399: Ấn Độ có thể mất 38 triệu tấn ngũ cốc và đậu các loại do El Niño",
   "21:10 Năng lượng 8400: Novak (Phó Thủ tướng Nga): Xuất khẩu khí đốt của Nga dự kiến tăng lên 155 tỷ mét khối trong năm 2026",
   "21:11 Nông sản 8401: Ngày 21/12/2026, USDA đính chính các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 105.000 tấn ngô đến điểm đến chưa xác định",
@@ -3212,6 +3211,7 @@
   "08:21 Vĩ mô 8663: PBOC đã thực hiện 117 tỷ nhân dân tệ các hợp đồng mua lại đảo ngược qua đêm hôm nay ở mức 1,25%, không thay đổi so với hoạt động trước đó",
   "08:24 Vĩ mô 8664: Theo Bộ Thương mại Trung Quốc, chương trình trợ cấp tiêu dùng đã thúc đẩy hơn 2,2 nghìn tỷ nhân dân tệ doanh số trong 11 tháng đầu năm",
   "08:55 Năng lượng 8665: Xuất khẩu dầu Saudi đạt mức cao nhất 8 tháng; giá dầu giảm gây áp lực lên CAD",
-  "09:05 Năng lượng 8666: Giá dầu giảm nhẹ sau khi Trump nói không có kế hoạch tấn công Iran"
+  "09:05 Năng lượng 8666: Giá dầu giảm nhẹ sau khi Trump nói không có kế hoạch tấn công Iran",
+  "10:30 Vĩ mô 8675: Giá các hợp đồng tương lai Trung Quốc biến động trái chiều khi mở cửa"
  ]
 }
