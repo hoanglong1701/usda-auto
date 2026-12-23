@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15968,
+  "SFI Thông tin FA": 15969,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2193
  },
  "hash": [
-  "9966875c0a84",
   "a4db8e73aa5f",
   "732ed1fd3066",
   "9cb9405bf164",
@@ -3009,11 +3008,11 @@
   "9468d8a07910",
   "f8c298c8b92c",
   "cfc8fd5cce74",
-  "3dc56bd72cbf"
+  "3dc56bd72cbf",
+  "33d1a22d9fa4"
  ],
- "luot": "2026-12-23 16:45",
+ "luot": "2026-12-23 16:50",
  "bai": [
-  "02:49 Nông sản 8433: Giá hợp đồng tương lai đậu tương tăng nhờ lo ngại thời tiết Nam Mỹ (After the Bell)",
   "02:56 Nông sản 8434: Theo dữ liệu xuất khẩu, Mỹ xuất khẩu 4,07 triệu tấn ngô trong tháng 10",
   "03:12 Vĩ mô 8435: Chỉ số đô la Mỹ giảm 0,13%",
   "03:25 Nguyên liệu công nghiệp 8437: Giá bông giảm trong phiên thứ Hai",
@@ -3212,6 +3211,7 @@
   "15:58 Năng lượng 8707: Dầu nhiên liệu châu Á có thể đối mặt rủi ro giảm giá trong đầu năm 2027 khi nguồn cung cải thiện",
   "16:02 Kim loại 8708: Theo LME, tồn kho nhôm tăng 5.600 tấn; đồng giảm 25 tấn, kẽm giảm 1.425 tấn, thiếc giảm 30 tấn, chì giảm 1.950 tấn và niken giảm 2.274 tấn",
   "16:30 Vĩ mô 8709: Chuyên gia phân tích cho biết euro đối mặt nhiều trở ngại từ USD mạnh lên và kỳ vọng Fed tăng lãi suất",
-  "16:32 Kim loại 8710: Quỹ HuAn: Fed gần kết thúc chu kỳ tăng lãi suất; cơ hội phân bổ vàng được chú ý"
+  "16:32 Kim loại 8710: Quỹ HuAn: Fed gần kết thúc chu kỳ tăng lãi suất; cơ hội phân bổ vàng được chú ý",
+  "16:49 Năng lượng 8713: Theo dữ liệu được dẫn lại, xuất khẩu bốn loại dầu thô chính của Nigeria dự kiến trung bình 818.000 thùng/ngày trong tháng 2, giảm từ 911.000 thùng/ngày của…"
  ]
 }
