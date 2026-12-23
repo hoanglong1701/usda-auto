@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16022,
+  "SFI Thông tin FA": 16024,
   "SFI - Báo cáo hàng hóa": 494,
-  "SFI Thông tin Nông sản": 2202
+  "SFI Thông tin Nông sản": 2203
  },
  "hash": [
-  "915069fa9e2e",
-  "d94996178690",
   "b782aca693d2",
   "a426fc11ce03",
   "f0557a8f6d43",
@@ -3009,12 +3007,12 @@
   "85e92b78f2dd",
   "fecc2bc7e163",
   "5dea788c72eb",
-  "70ac65147d33"
+  "70ac65147d33",
+  "95882bc1646d",
+  "818911f4917f"
  ],
- "luot": "2026-12-23 21:05",
+ "luot": "2026-12-23 21:10",
  "bai": [
-  "13:02 Năng lượng 8532: Trung Quốc sẽ xây dựng 25.000 km hành lang vận tải đường bộ không phát thải carbon vào năm sau, mở rộng hỗ trợ sử dụng xe tải hạng nặng năng lượng mới quy mô…",
-  "13:08 Nguyên liệu công nghiệp 8533: Robusta phục hồi khỏi mức thấp nhất ba năm khi triển vọng vụ thu hoạch Việt Nam thay đổi",
   "13:08 Vĩ mô 8534: Kazaks (Ngân hàng Trung ương châu Âu): Có thể cần thêm các đợt tăng lãi suất trong tương lai",
   "13:12 Nông sản 8535: Nhu cầu ethanol sinh học tăng thúc đẩy mở rộng diện tích trồng ngô tại Brazil",
   "13:12 Nông sản 8536: Bulgaria duy trì tiềm năng xuất khẩu lúa mì đáng kể trong niên vụ 2026/27",
@@ -3212,6 +3210,8 @@
   "20:58 Vĩ mô 8803: Khảo sát Refinitiv: Lạm phát Nga năm 2027 dự kiến ở mức 5,7%, cao hơn mục tiêu 1,7 điểm phần trăm của ngân hàng trung ương",
   "20:58 Kim loại 8804: Giá vàng và bạc tiếp tục giảm sau khi có số liệu PCE",
   "21:00 Năng lượng 8805: Doanh thu dầu khí của Nga năm 2026 dự báo giảm 6% xuống mức thấp nhất từ năm 2020",
-  "21:02 Nông sản 8806: Ngày 23/12/2026, USDA xác nhận hợp đồng xuất khẩu 120.000 tấn đậu tương của Mỹ đến điểm đến chưa xác định, giao trong niên vụ 2026/27"
+  "21:02 Nông sản 8806: Ngày 23/12/2026, USDA xác nhận hợp đồng xuất khẩu 120.000 tấn đậu tương của Mỹ đến điểm đến chưa xác định, giao trong niên vụ 2026/27",
+  "21:05 Vĩ mô 8807: Đơn đặt hàng hàng hóa vốn lõi của Mỹ tháng 11 giảm bất ngờ 1,5%, cho thấy đầu tư thiết bị doanh nghiệp có thể chậm lại",
+  "21:07 Nguyên liệu công nghiệp 8808: Sản lượng dầu cọ toàn cầu có thể giảm tới 5% trong năm 2027"
  ]
 }
