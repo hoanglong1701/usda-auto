@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15904,
+  "SFI Thông tin FA": 15905,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2183
  },
  "hash": [
-  "145c3bdddc46",
   "55b6e86cd78f",
   "69181a301f6b",
   "e9b6e99a1af1",
@@ -3009,11 +3008,11 @@
   "55675129d779",
   "84abc9eca665",
   "69710037c7e9",
-  "69a387d70d41"
+  "69a387d70d41",
+  "05b5dc5eaf70"
  ],
- "luot": "2026-12-23 08:00",
+ "luot": "2026-12-23 08:06",
  "bai": [
-  "20:12 Kim loại 8393: Theo JP Morgan, việc tạm ngừng tại mỏ Los Bronces có thể đe dọa mục tiêu sản lượng đồng năm 2027 của Anglo American",
   "20:17 Năng lượng 8394: Bùng nổ AI đe dọa việc cắt giảm phát thải khí nhà kính của Mỹ",
   "20:19 Năng lượng 8395: Giá dầu có thể giảm chậm trong năm 2027",
   "20:23 Năng lượng 8396: Lực lượng phòng không Iran đã bắn hạ và phá hủy một UAV MQM-170 của Mỹ trên khu vực phía tây eo biển Hormuz bằng hệ thống nội địa, theo IRNA đưa tin",
@@ -3212,6 +3211,7 @@
   "06:56 Vĩ mô 8657: Biên bản họp BOJ: một thành viên cho rằng lãi suất trung lập ước tính có thể lớn hơn đáng kể 1%",
   "07:00 Vĩ mô 8658: Biên bản BOJ: nhiều thành viên cho biết ngân hàng trung ương phải liên lạc với thị trường để tránh làm dấy lên lo lắng rằng họ có thể sớm xem xét lại tốc độ…",
   "07:24 Vĩ mô 8659: PBOC dự kiến đặt tỷ giá trung tâm CNY ở mức 6,7071 CNY/USD: ước tính",
-  "08:00 Vĩ mô 8660: Giá các hợp đồng tương lai Trung Quốc biến động trái chiều khi mở cửa LPG tăng hơn 3%, dầu thô SC tăng gần 3%, dầu nhiên liệu lưu huỳnh thấp, cao su tổng hợp…"
+  "08:00 Vĩ mô 8660: Giá các hợp đồng tương lai Trung Quốc biến động trái chiều khi mở cửa LPG tăng hơn 3%, dầu thô SC tăng gần 3%, dầu nhiên liệu lưu huỳnh thấp, cao su tổng hợp…",
+  "08:01 Kim loại 8661: Giá vàng kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,22% xuống 778,85 nhân dân tệ/gram khi mở cửa phiên ngày 23/12; bạc T+D giảm 0,7% xuống 9.940 nhân…"
  ]
 }
