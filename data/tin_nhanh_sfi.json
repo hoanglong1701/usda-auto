@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16079,
+  "SFI Thông tin FA": 16081,
   "SFI - Báo cáo hàng hóa": 494,
-  "SFI Thông tin Nông sản": 2210
+  "SFI Thông tin Nông sản": 2212
  },
  "hash": [
-  "a78bf218b1fc",
-  "e94b477a5fe1",
-  "3b99a8d0e4d5",
   "280b38a91c48",
   "55dc4b2f01d0",
   "64c75814977d",
@@ -3009,13 +3006,13 @@
   "427eaf7afbfe",
   "99d3578fc9a4",
   "e74d3636c05f",
-  "45483f44e6e2"
+  "45483f44e6e2",
+  "88e68b9a552e",
+  "32f3b50fa853",
+  "a108f5398a17"
  ],
- "luot": "2026-12-24 01:35",
+ "luot": "2026-12-24 01:40",
  "bai": [
-  "19:25 Nguyên liệu công nghiệp 8587: Conab hạ dự báo sản lượng mía và đường của Brazil",
-  "19:27 Vĩ mô 8588: Kinh tế gia kỳ vọng niềm tin tiêu dùng Mỹ phục hồi mạnh hơn dự kiến",
-  "19:33 Vĩ mô 8589: Đồng yen và franc Thụy Sĩ vượt trội so với các đồng tiền lớn khác khi tâm lý né tránh rủi ro thúc đẩy nhu cầu trú ẩn",
   "19:44 Vĩ mô 8590: David Morrison (Trade Nation): Dữ liệu PCE của Mỹ có thể làm thay đổi kỳ vọng lãi suất và phá vỡ sự yên ắng trên thị trường ngoại hối",
   "19:44 Kim loại 8591: Giá vàng giao ngay giảm hơn 1% trong phiên, xuống 3.582,51 USD/oz",
   "19:57 Nguyên liệu công nghiệp 8592: Giá dầu cọ Malaysia tiếp tục tăng do kỳ vọng tồn kho giảm",
@@ -3212,6 +3209,9 @@
   "01:01 Vĩ mô 8853: Lợi suất TIPS kỳ hạn 5 năm khi phát hành (when-issued) trước đợt đấu thầu 24 tỷ USD khoảng 2,725%",
   "01:03 Năng lượng 8854: Theo Baker Hughes, số giàn khoan dầu đang hoạt động tại Mỹ tăng lên 477 giàn trong tuần kết thúc 25/12, so với 476 giàn của tuần trước",
   "01:03 Năng lượng 8855: Theo Baker Hughes, số giàn khoan khí tự nhiên Mỹ trong tuần kết thúc 25/12 đạt 127 giàn, tăng từ 126 giàn của tuần trước",
-  "01:20 Năng lượng 8857: Xuất khẩu dầu từ các cảng miền nam Iraq vẫn tiếp diễn dù tàu chở dầu bị tấn công, theo các nguồn tin dầu khí và cảng"
+  "01:20 Năng lượng 8857: Xuất khẩu dầu từ các cảng miền nam Iraq vẫn tiếp diễn dù tàu chở dầu bị tấn công, theo các nguồn tin dầu khí và cảng",
+  "01:36 Nông sản 8858: USDA lên kế hoạch xây cơ sở nuôi ruồi đực vô sinh tại Arizona khi số ca sâu New World screwworm tăng ở Texas",
+  "01:37 Kim loại 8859: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 0,23% lên 778,99 nhân dân tệ/gram khi đóng cửa phiên tối thứ Tư. Bạc T+D tăng 1,19% lên 9.976 nhân dân tệ/kg",
+  "01:37 Vĩ mô 8860: Theo giá đóng cửa phiên đêm Trung Quốc lúc 2:30 sáng, hợp đồng vàng Thượng Hải giao dịch sôi động nhất tăng 0,22% lên 781 nhân dân tệ/gram, bạc tăng 1,30% lên…"
  ]
 }
