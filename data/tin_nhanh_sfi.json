@@ -5,18 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16001,
-  "SFI - Báo cáo hàng hóa": 487,
+  "SFI Thông tin FA": 16014,
+  "SFI - Báo cáo hàng hóa": 493,
   "SFI Thông tin Nông sản": 2200
  },
  "hash": [
-  "ab39217ce406",
-  "27c193e6c57e",
-  "b687f428fc65",
-  "d00b5086ed37",
-  "480e99243a87",
-  "098b7289f102",
-  "826db3c86a8f",
   "37eb56b3a0a3",
   "bc69050a91a9",
   "a89768df14a0",
@@ -3009,17 +3002,17 @@
   "59878354a9a0",
   "150468fd3e76",
   "62ff695719cb",
-  "b2911dc57070"
+  "b2911dc57070",
+  "6ae5d8c3c79b",
+  "d885177c2fbe",
+  "23f701a457ac",
+  "fdbd515fb315",
+  "4a898c36cedf",
+  "4780444d0373",
+  "4265dda92eb3"
  ],
- "luot": "2026-12-23 20:30",
+ "luot": "2026-12-23 20:36",
  "bai": [
-  "10:32 Nguyên liệu công nghiệp 8513: Hong Leong Investment Bank Bhd (HLIB) cho biết HLIB lạc quan về triển vọng dầu cọ năm 2027 bất chấp giá yếu gần đây",
-  "11:11 Vĩ mô 8518: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 30 năm tăng 5 điểm cơ bản lên 3,980%",
-  "11:12 Vĩ mô 8519: Phân tích khả năng bền vững nợ của IMF và Ngân hàng Thế giới đối với Senegal: nợ khu vực công đạt 112,4% GDP vào cuối năm 2025",
-  "11:13 Kim loại 8520: Đồng giữ trên 12.000 USD/tấn khi gián đoạn nguồn cung tại Chile và Congo gia tăng lo ngại",
-  "11:18 Vĩ mô 8521: Phân tích khả năng bền vững nợ của IMF và Ngân hàng Thế giới đối với Senegal",
-  "11:33 Kim loại 8522: Vàng giao ngay giảm xuống dưới 3.600 USD",
-  "11:35 Vĩ mô 8523: MUFG: Giao dịch có thể trầm lắng mạnh trong tuần này, PCE là chất xúc tác tiềm năng duy nhất",
   "11:43 Năng lượng 8524: Theo nguồn tin thị trường, Pertamina của Indonesia đã mua 9 triệu thùng dầu thô qua đấu thầu để giao vào tháng 2-3 năm sau, trong đó có một lô condensate Saudi…",
   "11:50 Nông sản 8525: Nga tấn công tàu chở hàng quân sự ở Biển Đen",
   "12:02 Nguyên liệu công nghiệp 8526: Indonesia sửa đổi quy định xuất khẩu than đá, dầu cọ và hợp kim sắt",
@@ -3212,6 +3205,13 @@
   "20:21 Năng lượng 8788: Theo Refinitiv, doanh thu dầu khí của Nga được dự báo giảm 6% so với cùng kỳ trong năm 2026, xuống còn 7,9 nghìn tỷ rúp",
   "20:23 Nông sản 8789: Giá thịt gà, thịt lợn và trứng tại Brazil có thể tăng 10–20% trong năm 2027",
   "20:25 Năng lượng 8790: Hai tàu chở dầu bị tấn công tại vùng biển gần cảng Basra của Iraq, Cơ quan Thông tấn Iraq đưa tin, dẫn nguồn từ một nguồn tin an ninh",
-  "20:30 Nông sản 8791: USDA nâng dự báo sản lượng lúa mì Argentina lên 24 triệu tấn"
+  "20:30 Nông sản 8791: USDA nâng dự báo sản lượng lúa mì Argentina lên 24 triệu tấn",
+  "20:30 Nông sản 8792: BÁO CÁO DOANH SỐ XUẤT KHẨU – TUẦN KẾT THÚC 17/12/2026",
+  "20:30 Nông sản 8793: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 17/12/2026",
+  "20:30 Vĩ mô 8794: Số liệu kinh tế tháng 11 ở Mỹ: GDP thực (QoQ) (bản cuối): 4,3% | dự báo 4,3% | trước 4,3%",
+  "20:31 Kim loại 8795: Giá vàng giao ngay giảm nhẹ sau khi có số liệu, hiện ở mức 3.599,37 USD/ounce",
+  "20:31 Vĩ mô 8796: Chỉ số giá PCE tháng 11 ở Mỹ: PCE toàn phần (YoY): 3,8% | dự báo 3,7% | trước 3,8%",
+  "20:32 Vĩ mô 8797: Chỉ số giá GDP SAAR (bản cuối) quý 3 ở Mỹ: 2,1% | Dự báo: 1,9% ; Kỳ trước: 1,9%",
+  "20:34 Vĩ mô 8798: Lợi suất hợp đồng tương lai lãi suất ngắn hạn của Mỹ hầu như không đổi sau số liệu PCE, thị trường vẫn định giá khả năng Fed tăng lãi suất vào tháng 1"
  ]
 }
