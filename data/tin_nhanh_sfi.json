@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16120,
+  "SFI Thông tin FA": 16121,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2214
  },
  "hash": [
-  "dcc8f818515f",
   "486c9e6c22e6",
   "706f48668b1c",
   "4fef7d93d997",
@@ -3009,11 +3008,11 @@
   "92ef709c8d35",
   "984000ed95c8",
   "cc97d4583c55",
-  "8d7437137bbe"
+  "8d7437137bbe",
+  "2fe7fdaab901"
  ],
- "luot": "2026-12-24 04:49",
+ "luot": "2026-12-24 04:50",
  "bai": [
-  "20:15 Vĩ mô 8600: Thay đổi việc làm hàng tuần của ADP ở Mỹ: 4,75K | Dự báo: - ; Kỳ trước: 1,25K",
   "20:42 Nông sản 8601: Giá đậu tương bắt đầu phiên thứ Ba với đà giảm một phần so với mức tăng của thứ Hai",
   "20:46 Vĩ mô 8602: BNP Paribas dự báo tăng trưởng Anh chậm lại xuống 1,3% năm 2027",
   "20:56 Năng lượng 8603: Giá dầu WTI vượt 85 USD/thùng, cao nhất kể từ ngày 3/12, tăng 3,94% trong phiên",
@@ -3212,6 +3211,7 @@
   "03:31 Năng lượng 8869: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ giảm vị thế bán ròng đối với khí tự nhiên tại bốn thị trường lớn NYMEX và ICE 19.813 hợp đồng xuống còn…",
   "03:36 Nguyên liệu công nghiệp 8870: Giá cà phê Arabica tăng mạnh khi dự báo thời tiết khô và nóng tại Brazil",
   "03:52 Vĩ mô 8871: Bessent (Bộ trưởng Tài chính Mỹ): Mỹ và Trung Quốc đã đồng ý gia hạn thỏa thuận Busan thêm sáu tháng, đến ngày 10/7/2027",
-  "04:44 Nông sản 8873: Trump: Mỹ đang mở rộng tín dụng cho nông dân bằng cách nâng hạn mức bảo lãnh khoản vay nông nghiệp lên 100% và thành lập vĩnh viễn một văn phòng thủy sản trong…"
+  "04:44 Nông sản 8873: Trump: Mỹ đang mở rộng tín dụng cho nông dân bằng cách nâng hạn mức bảo lãnh khoản vay nông nghiệp lên 100% và thành lập vĩnh viễn một văn phòng thủy sản trong…",
+  "04:50 Năng lượng 8874: Trump: Mỹ đã vận chuyển nhiều dầu ra khỏi eo biển Hormuz tuần trước hơn so với trước chiến tranh"
  ]
 }
