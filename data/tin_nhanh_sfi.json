@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15943,
+  "SFI Thông tin FA": 15946,
   "SFI - Báo cáo hàng hóa": 487,
-  "SFI Thông tin Nông sản": 2189
+  "SFI Thông tin Nông sản": 2190
  },
  "hash": [
-  "d89825a00227",
-  "44c34375a7d7",
   "c0d1709c709f",
   "37fe35b44b2d",
   "2f9e8b85ee8e",
@@ -3009,12 +3007,12 @@
   "18e77e890cf0",
   "7ebac79802f8",
   "4fd9c3a5d1a7",
-  "4fb19e587364"
+  "4fb19e587364",
+  "c1ea3024218a",
+  "10ed43905b9a"
  ],
- "luot": "2026-12-23 14:00",
+ "luot": "2026-12-23 14:05",
  "bai": [
-  "23:21 Vĩ mô 8415: Kho bạc Tây Ban Nha dự kiến phát hành ròng nợ 60 tỷ euro trong năm 2027",
-  "23:32 Vĩ mô 8416: Lãi suất đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng ngày 21/12 ở mức cao nhất 4,345%, tăng từ 4,28%",
   "23:32 Vĩ mô 8417: Tỷ lệ bid-cover kỳ đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng đến ngày 21/12 đạt 2,82, so với 2,72 kỳ trước",
   "23:32 Vĩ mô 8418: Lãi suất cao nhất đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 6 tháng ở mức 4,50%, tăng từ 4,44%",
   "23:32 Vĩ mô 8419: Tỷ lệ bid-cover đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 6 tháng đạt 2,69, thấp hơn 2,76 trước đó",
@@ -3212,6 +3210,8 @@
   "13:34 Vĩ mô 8688: Xác suất lãi suất của Ngân hàng Anh (BoE): theo dữ liệu thị trường về các kịch bản lãi suất chính sách của BoE",
   "13:37 Năng lượng 8689: Ifo: Ngành hóa chất Đức đối mặt thách thức nghiêm trọng trong năm 2027 khi chi phí năng lượng cao làm sâu thêm áp lực cơ cấu",
   "13:47 Nông sản 8690: Bộ Quốc phòng Nga cho biết lực lượng nước này đã tấn công một cây cầu ở vùng Odesa, Ukraine. Thông tin chưa được xác nhận độc lập",
-  "14:00 Vĩ mô 8691: Theo nguồn tin thị trường, Nhật Bản sẽ giới hạn phát hành trái phiếu kỳ hạn dài và siêu dài trong năm tài chính 2027 ở mức hiện tại"
+  "14:00 Vĩ mô 8691: Theo nguồn tin thị trường, Nhật Bản sẽ giới hạn phát hành trái phiếu kỳ hạn dài và siêu dài trong năm tài chính 2027 ở mức hiện tại",
+  "14:01 Vĩ mô 8692: Phần lớn hợp đồng hàng hóa Trung Quốc giảm giữa phiên",
+  "14:03 Vĩ mô 8693: Ngân hàng Trung ương Thái Lan (BOT) dự báo tăng trưởng GDP năm 2026 đạt 2,5%, cao hơn mức 2,4% đưa ra hồi tháng 10"
  ]
 }
