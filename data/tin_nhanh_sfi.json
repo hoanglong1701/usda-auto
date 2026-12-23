@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15955,
+  "SFI Thông tin FA": 15956,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2192
  },
  "hash": [
-  "a057f69a5427",
   "9b46e83acc7f",
   "0e2b4305b835",
   "2bf9d14f7962",
@@ -3009,11 +3008,11 @@
   "1c9a0fe78c40",
   "91c7716263d5",
   "fd27c45bd448",
-  "a74329a6be18"
+  "a74329a6be18",
+  "ddadba7936ff"
  ],
- "luot": "2026-12-23 15:30",
+ "luot": "2026-12-23 15:35",
  "bai": [
-  "01:30 Kim loại 8425: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,84% xuống 783 nhân dân tệ/gram khi đóng cửa phiên giao dịch buổi tối thứ Hai ngày 21/12, trong khi bạc…",
   "01:56 Nguyên liệu công nghiệp 8426: Căng thẳng mùa vụ ca cao tại Tây Phi đẩy giá tăng mạnh",
   "02:14 Nông sản 8427: Brazil hướng tới vụ đậu tương và ngô kỷ lục trong năm 2027: tác động đối với nông dân Mỹ",
   "02:26 Nguyên liệu công nghiệp 8428: Giá đường giảm do sản lượng đường Brazil mạnh",
@@ -3212,6 +3211,7 @@
   "14:46 Vĩ mô 8698: Doanh số bán lẻ xe NEV Trung Quốc giảm 4% so với cùng kỳ trong 20 ngày đầu tháng 12",
   "14:48 Năng lượng 8699: Theo Press TV, Iran cho biết hai tàu chở dầu đã trúng mìn gần Hormuz",
   "15:24 Nguyên liệu công nghiệp 8700: Các yêu cầu môi trường khắt khe hơn có thể định hình lại dòng chảy thương mại dầu cọ toàn cầu",
-  "15:29 Vĩ mô 8701: Bộ Tài chính Nhật Bản sẽ áp dụng lãi suất 3,9% khi tính toán chi phí trả nợ cho năm tài khóa tới"
+  "15:29 Vĩ mô 8701: Bộ Tài chính Nhật Bản sẽ áp dụng lãi suất 3,9% khi tính toán chi phí trả nợ cho năm tài khóa tới",
+  "15:34 Vĩ mô 8702: Simkus (ECB): Đây là hồi kết của đợt tăng lãi suất"
  ]
 }
