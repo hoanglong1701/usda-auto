@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16014,
+  "SFI Thông tin FA": 16015,
   "SFI - Báo cáo hàng hóa": 493,
-  "SFI Thông tin Nông sản": 2200
+  "SFI Thông tin Nông sản": 2201
  },
  "hash": [
-  "37eb56b3a0a3",
   "bc69050a91a9",
   "a89768df14a0",
   "0a106846c0bc",
@@ -3009,11 +3008,11 @@
   "fdbd515fb315",
   "4a898c36cedf",
   "4780444d0373",
-  "4265dda92eb3"
+  "4265dda92eb3",
+  "a615c6727f36"
  ],
- "luot": "2026-12-23 20:40",
+ "luot": "2026-12-23 20:45",
  "bai": [
-  "11:43 Năng lượng 8524: Theo nguồn tin thị trường, Pertamina của Indonesia đã mua 9 triệu thùng dầu thô qua đấu thầu để giao vào tháng 2-3 năm sau, trong đó có một lô condensate Saudi…",
   "11:50 Nông sản 8525: Nga tấn công tàu chở hàng quân sự ở Biển Đen",
   "12:02 Nguyên liệu công nghiệp 8526: Indonesia sửa đổi quy định xuất khẩu than đá, dầu cọ và hợp kim sắt",
   "12:23 Nông sản 8527: Iran tăng nhập khẩu ngũ cốc và thức ăn chăn nuôi từ Nga qua các cảng Caspi để bù đắp tác động của phong tỏa hải quân Mỹ",
@@ -3212,6 +3211,7 @@
   "20:31 Kim loại 8795: Giá vàng giao ngay giảm nhẹ sau khi có số liệu, hiện ở mức 3.599,37 USD/ounce",
   "20:31 Vĩ mô 8796: Chỉ số giá PCE tháng 11 ở Mỹ: PCE toàn phần (YoY): 3,8% | dự báo 3,7% | trước 3,8%",
   "20:32 Vĩ mô 8797: Chỉ số giá GDP SAAR (bản cuối) quý 3 ở Mỹ: 2,1% | Dự báo: 1,9% ; Kỳ trước: 1,9%",
-  "20:34 Vĩ mô 8798: Lợi suất hợp đồng tương lai lãi suất ngắn hạn của Mỹ hầu như không đổi sau số liệu PCE, thị trường vẫn định giá khả năng Fed tăng lãi suất vào tháng 1"
+  "20:34 Vĩ mô 8798: Lợi suất hợp đồng tương lai lãi suất ngắn hạn của Mỹ hầu như không đổi sau số liệu PCE, thị trường vẫn định giá khả năng Fed tăng lãi suất vào tháng 1",
+  "20:41 Nông sản 8799: Ấn Độ sẽ mở cửa thị trường cho dầu đậu tương Mỹ theo hạn ngạch thuế quan"
  ]
 }
