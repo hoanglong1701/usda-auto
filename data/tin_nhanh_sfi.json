@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15988,
+  "SFI Thông tin FA": 15989,
   "SFI - Báo cáo hàng hóa": 487,
   "SFI Thông tin Nông sản": 2196
  },
  "hash": [
-  "735bb6959941",
   "ddbdd1a10840",
   "aa40dbce0a5c",
   "4440cdcc4ffd",
@@ -3009,11 +3008,11 @@
   "cdd3f66f8851",
   "f4559ee53a6d",
   "01efa08faf33",
-  "a371fd3c9bfa"
+  "a371fd3c9bfa",
+  "b9efccb2e484"
  ],
- "luot": "2026-12-23 19:10",
+ "luot": "2026-12-23 19:15",
  "bai": [
-  "06:50 Vĩ mô 8449: China International Capital Co: Hướng dẫn diều hâu của Fed đáng tin cậy hơn có thể đồng nghĩa với việc ít tăng lãi suất thực tế hơn",
   "07:18 Vĩ mô 8450: Ngân hàng Nhân dân Trung Quốc (PBOC) có khả năng đặt tỷ giá trung tâm nhân dân tệ ở mức 6,7026 CNY/USD, theo ước tính",
   "07:26 Vĩ mô 8451: CITIC Securities dự báo Fed sẽ tăng lãi suất thêm 25 điểm cơ bản vào tháng 1/2027",
   "08:00 Vĩ mô 8452: Giao dịch hàng hóa Trung Quốc ban đầu giảm",
@@ -3212,6 +3211,7 @@
   "18:13 Nông sản 8777: Bộ Nông nghiệp Mỹ cân bằng giữa hiện đại hóa dữ liệu và niềm tin của nông dân",
   "18:17 Năng lượng 8778: Iran cho biết ba tàu chở dầu nữa trúng thủy lôi tại eo biển Hormuz",
   "18:26 Vĩ mô 8779: Theo Ngân hàng Trung ương Nga, tốc độ tăng giá sẽ hạ nhiệt xuống 4% trong 1H 2027",
-  "18:50 Kim loại 8780: Hội nghị Thị trường Vàng Quốc tế 2026 và Hội nghị Phát triển Ngành Vàng FTP Hải Nam tổ chức tại Haikou"
+  "18:50 Kim loại 8780: Hội nghị Thị trường Vàng Quốc tế 2026 và Hội nghị Phát triển Ngành Vàng FTP Hải Nam tổ chức tại Haikou",
+  "19:10 Vĩ mô 8781: Nhu cầu vay từ ECB đạt mức cao nhất 10 năm khi thị trường tiền tệ euro trở lại bình thường như trước đại dịch"
  ]
 }
