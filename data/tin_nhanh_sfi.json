@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 15996,
+  "SFI Thông tin FA": 15998,
   "SFI - Báo cáo hàng hóa": 487,
-  "SFI Thông tin Nông sản": 2198
+  "SFI Thông tin Nông sản": 2199
  },
  "hash": [
-  "37452be6b080",
-  "fe150e4f68c9",
   "7ae87c5f5e8f",
   "a72a2f4523ee",
   "ab39217ce406",
@@ -3009,12 +3007,12 @@
   "6d0db17df1f2",
   "ab2ad54a72a0",
   "718e15414337",
-  "84a1c832613f"
+  "84a1c832613f",
+  "59878354a9a0",
+  "150468fd3e76"
  ],
- "luot": "2026-12-23 20:20",
+ "luot": "2026-12-23 20:25",
  "bai": [
-  "08:22 Vĩ mô 8456: Theo IMF, số liệu cho thấy nợ công và nợ của chính phủ trung ương Senegal cuối năm 2023 lần lượt đạt 120,6% và 111,6% GDP",
-  "10:03 Năng lượng 8469: Hạ tầng sạc xe điện của Trung Quốc đạt 26,07 triệu cổng sạc vào cuối tháng 11",
   "10:12 Vĩ mô 8482: Nhật Bản dự kiến dùng 3,5 nghìn tỷ yen thặng dư quỹ ngoại hối để tài trợ chi tiêu ngân sách",
   "10:30 Nguyên liệu công nghiệp 8512: Khi kết thúc phiên sáng, hầu hết các hợp đồng tương lai hàng hóa nội địa Trung Quốc có giá tăng",
   "10:32 Nguyên liệu công nghiệp 8513: Hong Leong Investment Bank Bhd (HLIB) cho biết HLIB lạc quan về triển vọng dầu cọ năm 2027 bất chấp giá yếu gần đây",
@@ -3212,6 +3210,8 @@
   "19:41 Nông sản 8784: Giá dầu cọ và dầu đậu tương tăng nhưng chưa hỗ trợ được giá dầu hướng dương",
   "19:43 Nông sản 8785: Giá gạo IR-64 5% đồ tại Ấn Độ tăng lên 418 USD/tấn, được hỗ trợ bởi nhu cầu xuất khẩu ổn định",
   "20:00 Năng lượng 8786: Các hợp đồng tương lai hàng hóa trong nước Trung Quốc phần lớn giảm khi phiên đêm bắt đầu",
-  "20:02 Vĩ mô 8787: Khảo sát Reuters: Lãi suất Nga dự kiến giảm xuống 13% vào cuối 2027"
+  "20:02 Vĩ mô 8787: Khảo sát Reuters: Lãi suất Nga dự kiến giảm xuống 13% vào cuối 2027",
+  "20:21 Năng lượng 8788: Theo Refinitiv, doanh thu dầu khí của Nga được dự báo giảm 6% so với cùng kỳ trong năm 2026, xuống còn 7,9 nghìn tỷ rúp",
+  "20:23 Nông sản 8789: Giá thịt gà, thịt lợn và trứng tại Brazil có thể tăng 10–20% trong năm 2027"
  ]
 }
