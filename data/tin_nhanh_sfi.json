@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16256,
+  "SFI Thông tin FA": 16257,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2242
  },
  "hash": [
-  "007ce2d50f57",
   "5ffd4b9815c5",
   "74e15f7388ed",
   "ce303d91aff2",
@@ -3009,11 +3008,11 @@
   "2b75fef22d1d",
   "4d12093bdcbc",
   "27a0db6fa272",
-  "1ccbc20a92ed"
+  "1ccbc20a92ed",
+  "f8a3797b7a53"
  ],
- "luot": "2026-12-24 23:15",
+ "luot": "2026-12-24 23:20",
  "bai": [
-  "16:02 Kim loại 8708: Theo LME, tồn kho nhôm tăng 5.600 tấn; đồng giảm 25 tấn, kẽm giảm 1.425 tấn, thiếc giảm 30 tấn, chì giảm 1.950 tấn và niken giảm 2.274 tấn",
   "16:30 Vĩ mô 8709: Chuyên gia phân tích cho biết euro đối mặt nhiều trở ngại từ USD mạnh lên và kỳ vọng Fed tăng lãi suất",
   "16:32 Kim loại 8710: Quỹ HuAn: Fed gần kết thúc chu kỳ tăng lãi suất; cơ hội phân bổ vàng được chú ý",
   "16:49 Năng lượng 8713: Theo dữ liệu được dẫn lại, xuất khẩu bốn loại dầu thô chính của Nigeria dự kiến trung bình 818.000 thùng/ngày trong tháng 2, giảm từ 911.000 thùng/ngày của…",
@@ -3212,6 +3211,7 @@
   "22:08 Kim loại 9113: LME tiếp tục theo dõi sát thị trường nhôm. Ủy ban đặc biệt có thể thực hiện thêm biện pháp nếu cần thiết",
   "22:13 Năng lượng 9114: Bessent (Bộ trưởng Tài chính Mỹ): Nếu Iran không có dầu thô dự trữ trên biển và thường xuyên phải cắt điện luân phiên, vậy tại sao nước này vẫn còn bộ trưởng…",
   "22:13 Nông sản 9115: Armenia gia hạn lệnh cấm xuất khẩu lúa mì ra ngoài Liên minh Kinh tế Á-Âu (EAEU) đến tháng 7/2027",
-  "22:51 Nông sản 9116: Hiệp hội năng lượng mặt trời cho rằng Luật Nông nghiệp 2026 sẽ giúp nông dân giảm chi phí năng lượng"
+  "22:51 Nông sản 9116: Hiệp hội năng lượng mặt trời cho rằng Luật Nông nghiệp 2026 sẽ giúp nông dân giảm chi phí năng lượng",
+  "23:19 Vĩ mô 9117: Tỷ giá USD/JPY tăng trên mức 162, tăng 0,12% trong phiên"
  ]
 }
