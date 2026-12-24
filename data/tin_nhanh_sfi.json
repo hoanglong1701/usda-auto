@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16155,
+  "SFI Thông tin FA": 16156,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2219
  },
  "hash": [
-  "1aabdabc81d1",
   "b93b28f97d61",
   "117012db4c1b",
   "2b83b9af7c0c",
@@ -3009,11 +3008,11 @@
   "e5e9b778201e",
   "a268d6c21a19",
   "f75706847d3e",
-  "c624394bc0f2"
+  "c624394bc0f2",
+  "5215566ef4b3"
  ],
- "luot": "2026-12-24 10:45",
+ "luot": "2026-12-24 10:50",
  "bai": [
-  "00:52 Nông sản 8621: Giá đậu tương giảm khi các tín hiệu mua quá mức xuất hiện và thị trường thử thách vùng hỗ trợ đường Kijun trong Ichimoku",
   "01:02 Vĩ mô 8622: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 20 năm ở mức 5,439% trước phiên đấu giá 13 tỷ USD",
   "01:03 Vĩ mô 8623: Tại phiên đấu giá trái phiếu Kho bạc Mỹ kỳ hạn 20 năm ngày 22/12, 19,58% khối lượng được phân bổ ở mức lợi suất cao nhất, giảm từ 70,87% trước đó",
   "01:07 Năng lượng 8624: Tàu chở LNG của Nakilat bị vật thể va trúng ở Vịnh Ả Rập",
@@ -3212,6 +3211,7 @@
   "09:41 Kim loại 8892: Hợp đồng bạch kim giao dịch sôi nhất tăng 4% trong phiên, lên 336,45 nhân dân tệ/gram",
   "10:00 Năng lượng 8893: Hợp đồng dầu nhiên liệu giao dịch sôi nhất giảm 4% xuống còn 3.606 nhân dân tệ/tấn",
   "10:05 Vĩ mô 8894: Công suất lắp đặt phát điện của Trung Quốc tăng 10,8% so với cùng kỳ trong tháng 1–11, so với mức 10,9% trước đó",
-  "10:44 Vĩ mô 8898: Ueda (Thống đốc BoJ): Kinh tế Nhật Bản đã phục hồi ở mức vừa phải"
+  "10:44 Vĩ mô 8898: Ueda (Thống đốc BoJ): Kinh tế Nhật Bản đã phục hồi ở mức vừa phải",
+  "10:47 Vĩ mô 8899: Nhà đầu tư Nhật Bản giảm nắm giữ trái phiếu nước ngoài mạnh nhất trong ba tháng khi triển vọng lãi suất Mỹ thay đổi"
  ]
 }
