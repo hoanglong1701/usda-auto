@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16246,
+  "SFI Thông tin FA": 16248,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2240
  },
  "hash": [
-  "23adbc26ea30",
-  "a486a60fbb93",
-  "83abc8b1af50",
   "894eea4d1c59",
   "df149a5399be",
   "aabcfa7b7171",
@@ -3009,13 +3006,13 @@
   "3acdaa4fdca0",
   "c0c4b07dac47",
   "b1ba3c26a358",
-  "7d56482f0d02"
+  "7d56482f0d02",
+  "936f976dd304",
+  "1c5a21850f51",
+  "2b75fef22d1d"
  ],
- "luot": "2026-12-24 22:05",
+ "luot": "2026-12-24 22:10",
  "bai": [
-  "15:29 Vĩ mô 8701: Bộ Tài chính Nhật Bản sẽ áp dụng lãi suất 3,9% khi tính toán chi phí trả nợ cho năm tài khóa tới",
-  "15:34 Vĩ mô 8702: Simkus (ECB): Đây là hồi kết của đợt tăng lãi suất",
-  "15:37 Vĩ mô 8704: Nhật Bản dùng lãi suất giả định 3,9% để tính chi phí trả nợ",
   "15:44 Nguyên liệu công nghiệp 8705: Giá cao su kỳ hạn đạt mức cao nhất nhiều năm khi nguồn cung thắt chặt",
   "15:46 Năng lượng 8706: Chứng khoán châu Âu tăng phiên thứ năm liên tiếp khi giá dầu giảm và căng thẳng địa chính trị hạ nhiệt",
   "15:58 Năng lượng 8707: Dầu nhiên liệu châu Á có thể đối mặt rủi ro giảm giá trong đầu năm 2027 khi nguồn cung cải thiện",
@@ -3212,6 +3209,9 @@
   "21:20 Nông sản 9107: Lúa mì Euronext nhích lên khi Nga kéo dài miễn thuế xuất khẩu ngũ cốc",
   "21:26 Nguyên liệu công nghiệp 9108: Giá đường thô kỳ hạn đi ngang, được hỗ trợ bởi lực mua và điều kiện kỹ thuật quá bán",
   "21:30 Kim loại 9109: Vàng giữ trên 3.600 USD/oz trong phiên giao dịch mỏng trước Giáng sinh",
-  "22:02 Kim loại 9110: LME cắt giảm thêm 50% mức trần phí bảo hiểm tiền mặt nhôm và cơ chế trì hoãn giao hàng"
+  "22:02 Kim loại 9110: LME cắt giảm thêm 50% mức trần phí bảo hiểm tiền mặt nhôm và cơ chế trì hoãn giao hàng",
+  "22:07 Vĩ mô 9111: Tỷ lệ bid-cover của phiên đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 8 tuần đạt 3,07, tăng so với mức 2,81 trước đó",
+  "22:07 Vĩ mô 9112: Theo kết quả đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 8 tuần đến ngày 24/12, tỷ lệ phân bổ ở mức lãi suất cao nhất là 0,1%, so với 55,45% trước đó",
+  "22:08 Kim loại 9113: LME tiếp tục theo dõi sát thị trường nhôm. Ủy ban đặc biệt có thể thực hiện thêm biện pháp nếu cần thiết"
  ]
 }
