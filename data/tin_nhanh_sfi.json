@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16195,
+  "SFI Thông tin FA": 16196,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2229
  },
  "hash": [
-  "f6a5f7c5781f",
   "31c3e45c9385",
   "786fabc9b951",
   "2ae5a89820d0",
@@ -3009,11 +3008,11 @@
   "0b5e9a7ae572",
   "2e77fef569a1",
   "c583148fa632",
-  "afc22ff91ca2"
+  "afc22ff91ca2",
+  "a2d597a52377"
  ],
- "luot": "2026-12-24 15:45",
+ "luot": "2026-12-24 15:50",
  "bai": [
-  "06:55 Vĩ mô 8654: Biên bản BOJ: các thành viên chia sẻ quan điểm về thời điểm trong tương lai, tốc độ tăng lãi suất phải dựa trên việc đánh giá khả năng xảy ra kịch bản cơ sở và…",
   "06:55 Vĩ mô 8655: Biên bản BOJ: các thành viên đồng ý ngân hàng trung ương phải tập trung vào việc ổn định lạm phát cơ bản xung quanh mục tiêu",
   "06:56 Vĩ mô 8656: Biên bản BOJ: một thành viên cho rằng khoảng lãi suất trung lập ước tính của Ngân hàng Trung ương Nhật Bản có thể nghiêng về phía giảm",
   "06:56 Vĩ mô 8657: Biên bản họp BOJ: một thành viên cho rằng lãi suất trung lập ước tính có thể lớn hơn đáng kể 1%",
@@ -3212,6 +3211,7 @@
   "14:56 Năng lượng 8974: Giá khí tự nhiên châu Âu giảm tuần thứ sáu liên tiếp, mức giảm dài nhất từ tháng 6/2023",
   "15:18 Nông sản 8975: Dự báo vụ đậu tương Brazil bị cắt giảm 4 triệu tấn trong ba tuần do hạn hán",
   "15:35 Nông sản 8976: Theo Bộ Nông nghiệp và Phát triển nông thôn Trung Quốc, giá thu mua lợn trung bình tại các lò mổ chỉ định trong tuần 14–20/12/2026 đạt 11,26 nhân dân tệ/kg…",
-  "15:43 Năng lượng 8977: Theo AAA, giá bán lẻ dầu diesel trung bình tại Mỹ giảm xuống dưới 5 USD/gallon lần đầu tiên kể từ tháng 7"
+  "15:43 Năng lượng 8977: Theo AAA, giá bán lẻ dầu diesel trung bình tại Mỹ giảm xuống dưới 5 USD/gallon lần đầu tiên kể từ tháng 7",
+  "15:47 Năng lượng 8978: Giá diesel bán lẻ Mỹ giảm xuống dưới 5 USD/gallon lần đầu tiên kể từ tháng 7"
  ]
 }
