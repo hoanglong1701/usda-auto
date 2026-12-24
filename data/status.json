@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-24T07:55:23Z",
-  "msg": "48 trang, lan 1 tb 1704 ms, lan 2 tb 1354 ms, 48/48 trang co cache"
+  "at": "2026-12-24T09:21:52Z",
+  "msg": "48 trang, lan 1 tb 1897 ms, lan 2 tb 1573 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -146,8 +146,8 @@
  },
  "gia_ca_phe": {
   "ok": true,
-  "at": "2026-12-23T18:13:01Z",
-  "msg": "Gia ca phe 2026-12-23 (Bao Ha Tinh): 4 vung, TB 73,400 d/kg, 4 dong the gioi"
+  "at": "2026-12-24T09:21:26Z",
+  "msg": "Gia ca phe 2026-12-24 (Bao Ha Tinh): 4 vung, TB 73,400 d/kg, 4 dong the gioi"
  },
  "gia_fob_thu": {
   "ok": true,
@@ -206,7 +206,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-24T07:54:59Z",
+  "at": "2026-12-24T09:21:36Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
