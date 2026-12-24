@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16218,
+  "SFI Thông tin FA": 16219,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2231
  },
  "hash": [
-  "c692293250eb",
   "2446ed0cff27",
   "9e1b2ce44c6a",
   "7b3ca2f1b26c",
@@ -3009,11 +3008,11 @@
   "05e63d7ed30a",
   "3dedebad767c",
   "d3e28d9e1c42",
-  "edb8e50aefd4"
+  "edb8e50aefd4",
+  "f5963d657c7f"
  ],
- "luot": "2026-12-24 18:35",
+ "luot": "2026-12-24 18:40",
  "bai": [
-  "12:26 Nguyên liệu công nghiệp 8680: Giá đường toàn cầu giảm do sản lượng Brazil tăng; nhập khẩu của Ấn Độ và rủi ro thời tiết hạn chế mức giảm",
   "12:31 Nông sản 8681: Argentina và Australia có thể được hưởng lợi nhiều nhất nếu xuất khẩu ngũ cốc từ Biển Đen bị gián đoạn",
   "12:35 Vĩ mô 8682: Goldman, Morgan Stanley và nhiều ngân hàng dự báo Fed tăng lãi suất trở lại từ tháng 1 năm 2027",
   "12:55 Nông sản 8683: Argentina bắt đầu thu hoạch vụ hướng dương 2026/27",
@@ -3212,6 +3211,7 @@
   "18:00 Nguyên liệu công nghiệp 9086: El Niño đang mạnh lên, đe dọa vụ cà phê Colombia năm 2027",
   "18:00 Nông sản 9087: Giá ngô tại Ukraine giảm do nhu cầu xuất khẩu suy yếu",
   "18:12 Vĩ mô 9088: Xuất khẩu nông sản phục hồi giữa các cuộc chiến thương mại năm 2026 của Trump",
-  "18:31 Nông sản 9089: Giá gạo xuất khẩu Ấn Độ đi ngang, giao dịch chậm lại trước kỳ nghỉ lễ"
+  "18:31 Nông sản 9089: Giá gạo xuất khẩu Ấn Độ đi ngang, giao dịch chậm lại trước kỳ nghỉ lễ",
+  "18:40 Vĩ mô 9090: Schnabel (ECB): Quyết định tăng lãi suất tháng 3 sẽ phụ thuộc vào dữ liệu lạm phát"
  ]
 }
