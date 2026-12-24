@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16206,
+  "SFI Thông tin FA": 16209,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2229
  },
  "hash": [
-  "8a696498f1ea",
-  "b111c3ac30ef",
   "a9b6bd58c50d",
   "91eb357d2bd9",
   "2803b72adcb6",
@@ -3009,12 +3007,12 @@
   "57000576192c",
   "cdabe11b7474",
   "3f6947fa227c",
-  "ab13b7f02d12"
+  "ab13b7f02d12",
+  "70e45bcbe8fd",
+  "4d7fc181bf11"
  ],
- "luot": "2026-12-24 17:00",
+ "luot": "2026-12-24 17:18",
  "bai": [
-  "08:01 Kim loại 8661: Giá vàng kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,22% xuống 778,85 nhân dân tệ/gram khi mở cửa phiên ngày 23/12; bạc T+D giảm 0,7% xuống 9.940 nhân…",
-  "08:21 Vĩ mô 8663: PBOC đã thực hiện 117 tỷ nhân dân tệ các hợp đồng mua lại đảo ngược qua đêm hôm nay ở mức 1,25%, không thay đổi so với hoạt động trước đó",
   "08:24 Vĩ mô 8664: Theo Bộ Thương mại Trung Quốc, chương trình trợ cấp tiêu dùng đã thúc đẩy hơn 2,2 nghìn tỷ nhân dân tệ doanh số trong 11 tháng đầu năm",
   "08:55 Năng lượng 8665: Xuất khẩu dầu Saudi đạt mức cao nhất 8 tháng; giá dầu giảm gây áp lực lên CAD",
   "09:05 Năng lượng 8666: Giá dầu giảm nhẹ sau khi Trump nói không có kế hoạch tấn công Iran",
@@ -3212,6 +3210,8 @@
   "16:17 Vĩ mô 8981: Stournaras (ECB): Không cần ECB phản ứng mạnh hơn trước đà tăng lạm phát đang diễn ra",
   "16:22 Vĩ mô 8983: Stournaras (ECB): ECB có khả năng tạm dừng tăng lãi suất tại cuộc họp tới",
   "16:26 Vĩ mô 8984: PBOC sẽ tiến hành hoạt động MLF một năm trị giá 200 tỷ nhân dân tệ vào ngày 25 tháng 12 năm 2026, sử dụng hình thức đấu thầu có lãi suất, số tiền cố định với…",
-  "16:37 Vĩ mô 9045: Trưởng nhóm PBOC Pan gặp Tổng Giám đốc HKMA Yue Mon, thảo luận phát triển thị trường nhân dân tệ ngoài khơi và kết nối tài chính Hong Kong – Trung Quốc đại lục"
+  "16:37 Vĩ mô 9045: Trưởng nhóm PBOC Pan gặp Tổng Giám đốc HKMA Yue Mon, thảo luận phát triển thị trường nhân dân tệ ngoài khơi và kết nối tài chính Hong Kong – Trung Quốc đại lục",
+  "17:01 Vĩ mô 9078: Thống đốc PBOC Pan Gongsheng gặp Wu Qing",
+  "17:01 Vĩ mô 9079: PBOC Pan Gongsheng và Chủ tịch CSRC Wu Qing gặp nhau"
  ]
 }
