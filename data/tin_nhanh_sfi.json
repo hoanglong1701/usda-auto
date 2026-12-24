@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16201,
+  "SFI Thông tin FA": 16202,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2229
  },
  "hash": [
-  "2ae5a89820d0",
   "790987a94198",
   "85bee1eaf941",
   "87ad8be74137",
@@ -3009,11 +3008,11 @@
   "afc22ff91ca2",
   "a2d597a52377",
   "7a74b2eac30f",
-  "c1fd72f76273"
+  "c1fd72f76273",
+  "57000576192c"
  ],
- "luot": "2026-12-24 16:15",
+ "luot": "2026-12-24 16:20",
  "bai": [
-  "06:56 Vĩ mô 8657: Biên bản họp BOJ: một thành viên cho rằng lãi suất trung lập ước tính có thể lớn hơn đáng kể 1%",
   "07:00 Vĩ mô 8658: Biên bản BOJ: nhiều thành viên cho biết ngân hàng trung ương phải liên lạc với thị trường để tránh làm dấy lên lo lắng rằng họ có thể sớm xem xét lại tốc độ…",
   "07:24 Vĩ mô 8659: PBOC dự kiến đặt tỷ giá trung tâm CNY ở mức 6,7071 CNY/USD: ước tính",
   "08:00 Vĩ mô 8660: Giá các hợp đồng tương lai Trung Quốc biến động trái chiều khi mở cửa LPG tăng hơn 3%, dầu thô SC tăng gần 3%, dầu nhiên liệu lưu huỳnh thấp, cao su tổng hợp…",
@@ -3212,6 +3211,7 @@
   "15:43 Năng lượng 8977: Theo AAA, giá bán lẻ dầu diesel trung bình tại Mỹ giảm xuống dưới 5 USD/gallon lần đầu tiên kể từ tháng 7",
   "15:47 Năng lượng 8978: Giá diesel bán lẻ Mỹ giảm xuống dưới 5 USD/gallon lần đầu tiên kể từ tháng 7",
   "16:02 Kim loại 8979: Theo LME, tồn kho nhôm giảm 100 tấn, đồng tăng 1.400 tấn, kẽm giảm 1.425 tấn, thiếc giảm 25 tấn, chì giảm 1.650 tấn và niken giảm 2.082 tấn",
-  "16:06 Nông sản 8980: Giá lúa mạch tại Ukraine được dự báo sẽ tăng trong đầu năm 2027"
+  "16:06 Nông sản 8980: Giá lúa mạch tại Ukraine được dự báo sẽ tăng trong đầu năm 2027",
+  "16:17 Vĩ mô 8981: Stournaras (ECB): Không cần ECB phản ứng mạnh hơn trước đà tăng lạm phát đang diễn ra"
  ]
 }
