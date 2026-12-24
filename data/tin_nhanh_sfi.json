@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16212,
+  "SFI Thông tin FA": 16214,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2229
+  "SFI Thông tin Nông sản": 2230
  },
  "hash": [
-  "5066100eb0e9",
-  "b51d89d54079",
-  "3097fad25370",
   "47ca81079d43",
   "9df1888cda25",
   "c692293250eb",
@@ -3009,13 +3006,13 @@
   "4d7fc181bf11",
   "8614be3b3b1d",
   "4d2066662fa1",
-  "b8b77b2e839a"
+  "b8b77b2e839a",
+  "c9962ee86748",
+  "05e63d7ed30a",
+  "3dedebad767c"
  ],
- "luot": "2026-12-24 17:55",
+ "luot": "2026-12-24 18:00",
  "bai": [
-  "10:30 Vĩ mô 8675: Giá các hợp đồng tương lai Trung Quốc biến động trái chiều khi mở cửa",
-  "11:19 Nông sản 8676: Phúc Kiến ban hành 10 biện pháp ổn định sản xuất lương thực",
-  "12:04 Vĩ mô 8677: Bộ Thương mại Trung Quốc (MOFCOM) xử phạt hai doanh nghiệp vi phạm kiểm soát xuất khẩu gallium",
   "12:05 Năng lượng 8678: Giám đốc IEA Birol cho biết cho biết xung đột Mỹ-Iran định hình lại bối cảnh năng lượng toàn cầu, với các hiệu ứng chuyển đổi kéo dài 25 năm",
   "12:19 Vĩ mô 8679: Các tổ chức dự báo lạm phát lõi PCE Mỹ tháng 11 (MoM)",
   "12:26 Nguyên liệu công nghiệp 8680: Giá đường toàn cầu giảm do sản lượng Brazil tăng; nhập khẩu của Ấn Độ và rủi ro thời tiết hạn chế mức giảm",
@@ -3212,6 +3209,9 @@
   "17:01 Vĩ mô 9079: PBOC Pan Gongsheng và Chủ tịch CSRC Wu Qing gặp nhau",
   "17:20 Năng lượng 9080: Theo dự báo, nhập khẩu nhiên liệu ô tô bằng đường biển của Nga trong tháng 12 dự kiến tăng 13% so với tháng trước, lên 440.000 tấn, theo số liệu và tính toán",
   "17:31 Năng lượng 9083: Nhập khẩu nhiên liệu tinh chế đường biển của Nga được dự báo tăng 13% so với tháng trước trong tháng 12",
-  "17:35 Năng lượng 9084: Bộ Năng lượng Nga cho biết thị trường nhiên liệu trong nước ổn định, các cơ quan chức năng theo dõi nguồn cung tới các khu vực"
+  "17:35 Năng lượng 9084: Bộ Năng lượng Nga cho biết thị trường nhiên liệu trong nước ổn định, các cơ quan chức năng theo dõi nguồn cung tới các khu vực",
+  "17:57 Năng lượng 9085: Thị trường dầu bước vào cuối năm 2026 với tâm lý giảm giá, khi căng thẳng Trung Đông hạ nhiệt",
+  "18:00 Nguyên liệu công nghiệp 9086: El Niño đang mạnh lên, đe dọa vụ cà phê Colombia năm 2027",
+  "18:00 Nông sản 9087: Giá ngô tại Ukraine giảm do nhu cầu xuất khẩu suy yếu"
  ]
 }
