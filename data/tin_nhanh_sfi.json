@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16219,
+  "SFI Thông tin FA": 16221,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2231
  },
  "hash": [
-  "2446ed0cff27",
-  "9e1b2ce44c6a",
   "7b3ca2f1b26c",
   "4768e36d5be3",
   "0896695f799c",
@@ -3009,12 +3007,12 @@
   "3dedebad767c",
   "d3e28d9e1c42",
   "edb8e50aefd4",
-  "f5963d657c7f"
+  "f5963d657c7f",
+  "30cf53e8286b",
+  "4258ee2df4e1"
  ],
- "luot": "2026-12-24 19:00",
+ "luot": "2026-12-24 19:10",
  "bai": [
-  "12:31 Nông sản 8681: Argentina và Australia có thể được hưởng lợi nhiều nhất nếu xuất khẩu ngũ cốc từ Biển Đen bị gián đoạn",
-  "12:35 Vĩ mô 8682: Goldman, Morgan Stanley và nhiều ngân hàng dự báo Fed tăng lãi suất trở lại từ tháng 1 năm 2027",
   "12:55 Nông sản 8683: Argentina bắt đầu thu hoạch vụ hướng dương 2026/27",
   "13:19 Vĩ mô 8684: Chính phủ Nhật Bản kỳ vọng việc giảm thuế tiêu thụ đối với thực phẩm sẽ làm giảm lạm phát tiêu dùng 1,5 điểm phần trăm trong năm tài chính 2027",
   "13:21 Vĩ mô 8685: Nhật Bản nâng dự báo tăng trưởng GDP thực tế năm tài khóa 2027 lên 1,4% từ mức 1,1%",
@@ -3212,6 +3210,8 @@
   "18:00 Nông sản 9087: Giá ngô tại Ukraine giảm do nhu cầu xuất khẩu suy yếu",
   "18:12 Vĩ mô 9088: Xuất khẩu nông sản phục hồi giữa các cuộc chiến thương mại năm 2026 của Trump",
   "18:31 Nông sản 9089: Giá gạo xuất khẩu Ấn Độ đi ngang, giao dịch chậm lại trước kỳ nghỉ lễ",
-  "18:40 Vĩ mô 9090: Schnabel (ECB): Quyết định tăng lãi suất tháng 3 sẽ phụ thuộc vào dữ liệu lạm phát"
+  "18:40 Vĩ mô 9090: Schnabel (ECB): Quyết định tăng lãi suất tháng 3 sẽ phụ thuộc vào dữ liệu lạm phát",
+  "19:02 Kim loại 9091: Giá vàng kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,04% lên 785,3 nhân dân tệ/gram khi bắt đầu phiên tối ngày 24/12",
+  "19:07 Năng lượng 9092: Giá khí tự nhiên châu Âu giảm tới 5%, xuống còn 63,12 euro/MWh"
  ]
 }
