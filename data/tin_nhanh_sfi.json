@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16209,
+  "SFI Thông tin FA": 16210,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2229
  },
  "hash": [
-  "a9b6bd58c50d",
   "91eb357d2bd9",
   "2803b72adcb6",
   "5066100eb0e9",
@@ -3009,11 +3008,11 @@
   "3f6947fa227c",
   "ab13b7f02d12",
   "70e45bcbe8fd",
-  "4d7fc181bf11"
+  "4d7fc181bf11",
+  "8614be3b3b1d"
  ],
- "luot": "2026-12-24 17:18",
+ "luot": "2026-12-24 17:20",
  "bai": [
-  "08:24 Vĩ mô 8664: Theo Bộ Thương mại Trung Quốc, chương trình trợ cấp tiêu dùng đã thúc đẩy hơn 2,2 nghìn tỷ nhân dân tệ doanh số trong 11 tháng đầu năm",
   "08:55 Năng lượng 8665: Xuất khẩu dầu Saudi đạt mức cao nhất 8 tháng; giá dầu giảm gây áp lực lên CAD",
   "09:05 Năng lượng 8666: Giá dầu giảm nhẹ sau khi Trump nói không có kế hoạch tấn công Iran",
   "10:30 Vĩ mô 8675: Giá các hợp đồng tương lai Trung Quốc biến động trái chiều khi mở cửa",
@@ -3212,6 +3211,7 @@
   "16:26 Vĩ mô 8984: PBOC sẽ tiến hành hoạt động MLF một năm trị giá 200 tỷ nhân dân tệ vào ngày 25 tháng 12 năm 2026, sử dụng hình thức đấu thầu có lãi suất, số tiền cố định với…",
   "16:37 Vĩ mô 9045: Trưởng nhóm PBOC Pan gặp Tổng Giám đốc HKMA Yue Mon, thảo luận phát triển thị trường nhân dân tệ ngoài khơi và kết nối tài chính Hong Kong – Trung Quốc đại lục",
   "17:01 Vĩ mô 9078: Thống đốc PBOC Pan Gongsheng gặp Wu Qing",
-  "17:01 Vĩ mô 9079: PBOC Pan Gongsheng và Chủ tịch CSRC Wu Qing gặp nhau"
+  "17:01 Vĩ mô 9079: PBOC Pan Gongsheng và Chủ tịch CSRC Wu Qing gặp nhau",
+  "17:20 Năng lượng 9080: Theo dự báo, nhập khẩu nhiên liệu ô tô bằng đường biển của Nga trong tháng 12 dự kiến tăng 13% so với tháng trước, lên 440.000 tấn, theo số liệu và tính toán"
  ]
 }
