@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16151,
+  "SFI Thông tin FA": 16152,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2219
  },
  "hash": [
-  "183ea99dc1ad",
   "8e2ba677d1ce",
   "3f91cd4aaa4c",
   "06cc97dde627",
@@ -3009,11 +3008,11 @@
   "3e4ae21e1290",
   "1385165c11f6",
   "c7699858e8fe",
-  "d6f5b603a3b4"
+  "d6f5b603a3b4",
+  "e5e9b778201e"
  ],
- "luot": "2026-12-24 09:40",
+ "luot": "2026-12-24 09:45",
  "bai": [
-  "23:32 Vĩ mô 8617: Theo đấu giá trái phiếu Kho bạc Mỹ kỳ hạn 6 tuần đến ngày 22/12, lợi suất cao nhất là 4,22%, so với 4,14% trước đó",
   "23:54 Nguyên liệu công nghiệp 8618: Giá cà phê Arabica giảm do tồn kho dồi dào",
   "00:13 Kim loại 8619: Bộ trưởng Khai khoáng Chile cho biết thông tin hiện có không cho thấy nguy cơ sập đập chứa chất thải tại mỏ đồng Los Bronces của Anglo American sắp xảy ra",
   "00:31 Kim loại 8620: Giá palladium giao ngay giảm xuống dưới 900 USD/ounce, giảm 1,93% trong phiên",
@@ -3212,6 +3211,7 @@
   "08:57 Năng lượng 8888: Giá dầu giảm khi lo ngại nguồn cung hạ nhiệt sau khi Trump loại trừ khả năng hành động ngay lập tức nhằm vào Iran",
   "09:00 Năng lượng 8889: Houthi tuyên bố tấn công tháp chưng cất tại nhà máy lọc dầu Yanbu, Saudi Arabia",
   "09:02 Năng lượng 8890: Lực lượng Houthi cho biết đã tấn công một nhà máy lọc dầu tại Riyadh, Saudi Arabia. Thông tin này chưa được xác nhận độc lập",
-  "09:02 Nguyên liệu công nghiệp 8891: MSPO tập trung phát triển tiêu chuẩn chứng nhận mới nhằm nâng cao năng lực cạnh tranh của ngành dầu cọ"
+  "09:02 Nguyên liệu công nghiệp 8891: MSPO tập trung phát triển tiêu chuẩn chứng nhận mới nhằm nâng cao năng lực cạnh tranh của ngành dầu cọ",
+  "09:41 Kim loại 8892: Hợp đồng bạch kim giao dịch sôi nhất tăng 4% trong phiên, lên 336,45 nhân dân tệ/gram"
  ]
 }
