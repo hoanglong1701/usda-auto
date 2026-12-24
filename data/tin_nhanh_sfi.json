@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16225,
+  "SFI Thông tin FA": 16226,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2231
+  "SFI Thông tin Nông sản": 2232
  },
  "hash": [
-  "4768e36d5be3",
-  "0896695f799c",
   "9917b40078f2",
   "d89c3bb71c78",
   "58cc82f9365f",
@@ -3009,12 +3007,12 @@
   "f5963d657c7f",
   "30cf53e8286b",
   "4258ee2df4e1",
-  "1b5dee472c3b"
+  "1b5dee472c3b",
+  "406d66a62dd8",
+  "8df5cb52d294"
  ],
- "luot": "2026-12-24 19:35",
+ "luot": "2026-12-24 19:40",
  "bai": [
-  "13:19 Vĩ mô 8684: Chính phủ Nhật Bản kỳ vọng việc giảm thuế tiêu thụ đối với thực phẩm sẽ làm giảm lạm phát tiêu dùng 1,5 điểm phần trăm trong năm tài chính 2027",
-  "13:21 Vĩ mô 8685: Nhật Bản nâng dự báo tăng trưởng GDP thực tế năm tài khóa 2027 lên 1,4% từ mức 1,1%",
   "13:29 Nông sản 8686: Nga phát động tấn công quy mô lớn vào Ukraine trước khi lệnh ngừng bắn dịp lễ có hiệu lực",
   "13:30 Vĩ mô 8687: Khảo sát cho thấy dự báo về đồng yên năm 2027 phân hóa mạnh, dao động từ 145 đến 170 yên/USD",
   "13:34 Vĩ mô 8688: Xác suất lãi suất của Ngân hàng Anh (BoE): theo dữ liệu thị trường về các kịch bản lãi suất chính sách của BoE",
@@ -3212,6 +3210,8 @@
   "18:40 Vĩ mô 9090: Schnabel (ECB): Quyết định tăng lãi suất tháng 3 sẽ phụ thuộc vào dữ liệu lạm phát",
   "19:02 Kim loại 9091: Giá vàng kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,04% lên 785,3 nhân dân tệ/gram khi bắt đầu phiên tối ngày 24/12",
   "19:07 Năng lượng 9092: Giá khí tự nhiên châu Âu giảm tới 5%, xuống còn 63,12 euro/MWh",
-  "19:29 Vĩ mô 9093: Swissquote: Lộ trình chính sách của Fed là yếu tố then chốt quyết định USD có duy trì đà mạnh trong năm 2027"
+  "19:29 Vĩ mô 9093: Swissquote: Lộ trình chính sách của Fed là yếu tố then chốt quyết định USD có duy trì đà mạnh trong năm 2027",
+  "19:38 Nguyên liệu công nghiệp 9094: Giá dầu cọ Malaysia tiếp tục tăng nhờ nhu cầu xuất khẩu mạnh",
+  "19:38 Vĩ mô 9095: Thủ tướng Ukraine cho biết 1,2 tỷ USD tài trợ của WBG, được Anh bảo lãnh, phân bổ cho ngân sách nhà nước"
  ]
 }
