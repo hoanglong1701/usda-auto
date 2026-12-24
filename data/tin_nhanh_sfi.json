@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16161,
+  "SFI Thông tin FA": 16163,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2221
  },
  "hash": [
-  "388d301ca589",
-  "04bd7beab122",
   "ec3cea7e6752",
   "4e8ca9585437",
   "9c1667a2dafa",
@@ -3009,12 +3007,12 @@
   "bd3a655aada1",
   "091e53dc4cdc",
   "74607ab35b17",
-  "670a1830e6b5"
+  "670a1830e6b5",
+  "091cd2826784",
+  "5b6fde64f64c"
  ],
- "luot": "2026-12-24 11:30",
+ "luot": "2026-12-24 11:35",
  "bai": [
-  "01:39 Nông sản 8628: Giá ngô tại Brazil giảm, ngày 22/12/2026 rủi ro vụ thu hoạch kỷ lục",
-  "02:09 Vĩ mô 8629: IMF đã giải ngân khoảng 3,9 tỷ USD cho Ukraine theo thỏa thuận hỗ trợ",
   "02:49 Nguyên liệu công nghiệp 8630: Lo ngại thời tiết Tây Phi đẩy giá ca cao tăng",
   "02:52 Nguyên liệu công nghiệp 8631: Giá đường giảm khi sản lượng đường của Brazil tăng mạnh",
   "02:55 Năng lượng 8632: Truyền hình nhà nước Venezuela đưa tin công ty dầu khí nhà nước PDVSA và Shell đã ký thỏa thuận thăm dò khí tự nhiên tại khu vực Deltana phía đông",
@@ -3212,6 +3210,8 @@
   "10:53 Vĩ mô 8901: Ueda (Thống đốc BoJ): AI có thể tác động đáng kể đến thị trường lao động",
   "10:57 Vĩ mô 8902: Ueda (Thống đốc BoJ): Lập trường cơ bản của ngân hàng trung ương là tăng lãi suất dựa trên điều kiện kinh tế, giá cả và tài chính",
   "11:01 Năng lượng 8903: Giá dầu Brent giảm xuống dưới 90 USD/thùng, giảm 0,37% trong phiên",
-  "11:27 Nguyên liệu công nghiệp 8922: Phát triển MSPO 3,0 sẽ là trọng tâm nhằm nâng cao năng lực cạnh tranh của ngành dầu cọ"
+  "11:27 Nguyên liệu công nghiệp 8922: Phát triển MSPO 3,0 sẽ là trọng tâm nhằm nâng cao năng lực cạnh tranh của ngành dầu cọ",
+  "11:33 Vĩ mô 8929: Theo Bộ Thương mại Trung Quốc (MOFCOM), Trung Quốc và Mỹ đã đồng ý gia hạn thỏa thuận chung về tham vấn thương mại và kinh tế song phương tại Kuala Lumpur…",
+  "11:33 Vĩ mô 8930: Theo Bộ Thương mại Trung Quốc (MOFCOM), Trung Quốc và Mỹ đã đồng ý gia hạn thỏa thuận thương mại tạm thời đến ngày 10/7"
  ]
 }
