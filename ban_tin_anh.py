@@ -7,10 +7,10 @@ Bai trong chuyen muc ban-tin chua thong so anh dang chu thich HTML o dau noi dun
   - sp: san pham chinh cua tin de chon anh nen (vd ngo, dau-tuong, lua-mi, kho-dau, dau-dau, ca-phe, duong, bong,
         vang, bac, dong, nhom, kim-loai-khac, dau-tho, khi); khong co thi lay anh chung cua nhom
   - o: toi da 5 o % thay doi [ten, %] (dang cu [ten, gia, %] van doc duoc)
-  - pa (tuy chon): ep phuong an 1..4; mac dinh xoay vong theo ngay va nhom (anh Long 23/11/2026: linh dong 1-4)
+  - pa (tuy chon): ep phuong an 1..22; mac dinh chon ngau nhien (anh Long 24/12/2026)
 Anh nen: danh sach anh Pexels da duyet trong data/anh_nen.json (tai tu images.pexels.com khi ve; giay phep Pexels).
 Phuong an: 1 nen mo + khung trang; 2 chia doi khoi do sam + anh cat cheo; 3 anh toan khung toi dan, chu trang;
-4 kieu tap chi anh tren chu duoi. Anh tai len ten bt2-<slug>; bai da co anh bt2- thi bo qua.
+4 kieu tap chi anh tren chu duoi; 5-22 nam trong ban_tin_khung.py. Anh tai len ten bt2-<slug>; bai da co anh bt2- thi bo qua.
 """
 import io
 import os
@@ -216,17 +216,23 @@ def pa4(c, nen, lg):
 
 
 PA = {1: pa1, 2: pa2, 3: pa3, 4: pa4}
+SO_MAU = 22
 
 
 def chon_phuong_an(c):
-    if c.get("pa") in (1, 2, 3, 4):
+    """Ngau nhien trong 22 mau: moi 3 ngay tron lai mot lan, moi ngay lay 6 mau cho 6 nhom,
+    nen trong ngay va trong 3 ngay do khong mau nao lap lai. Cung ngay, cung nhom thi ket qua khong doi."""
+    if c.get("pa") in range(1, SO_MAU + 1):
         return c["pa"]
     try:
         ng = datetime.datetime.strptime(c.get("ngay", ""), "%d/%m/%Y").date()
     except ValueError:
         ng = datetime.date.today()
     k = NHOM_THU_TU.index(c["nhom_key"]) if c.get("nhom_key") in NHOM_THU_TU else 0
-    return (ng.toordinal() + k) % 4 + 1
+    dot, buoi = divmod(ng.toordinal(), 3)
+    ds = list(range(1, SO_MAU + 1))
+    random.Random("khung-%d" % dot).shuffle(ds)
+    return ds[buoi * len(NHOM_THU_TU) + k]
 
 
 def chon_nen(c, ds, pid):
@@ -245,9 +251,16 @@ def chon_nen(c, ds, pid):
 
 
 def ve(c, nen, lg):
+    from ban_tin_khung import PA_MOI
     pa = chon_phuong_an(c)
+    try:
+        img = {**PA, **PA_MOI}[pa](c, nen, lg)
+    except Exception as e:  # mau loi thi ve mau 4, khong de bai thieu anh
+        print("mau %d loi (%s), dung mau 4" % (pa, e))
+        pa = 4
+        img = PA[pa](c, nen, lg)
     buf = io.BytesIO()
-    PA[pa](c, nen, lg).save(buf, "JPEG", quality=86, optimize=True, progressive=True)
+    img.save(buf, "JPEG", quality=86, optimize=True, progressive=True)
     return buf.getvalue(), pa
 
 
