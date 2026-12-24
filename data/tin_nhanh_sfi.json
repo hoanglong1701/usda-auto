@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16278,
+  "SFI Thông tin FA": 16279,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2244
+  "SFI Thông tin Nông sản": 2245
  },
  "hash": [
-  "4059dee56ad6",
   "19d9aa9b52d5",
   "64fcf166e4da",
   "763bbb693c8f",
@@ -3009,11 +3008,11 @@
   "1ace6d138cff",
   "31ea695bf608",
   "eb54cd62a25a",
-  "764f628890e6"
+  "764f628890e6",
+  "6d99f8668715"
  ],
- "luot": "2026-12-25 02:45",
+ "luot": "2026-12-25 02:54",
  "bai": [
-  "18:13 Nông sản 8777: Bộ Nông nghiệp Mỹ cân bằng giữa hiện đại hóa dữ liệu và niềm tin của nông dân",
   "18:17 Năng lượng 8778: Iran cho biết ba tàu chở dầu nữa trúng thủy lôi tại eo biển Hormuz",
   "18:26 Vĩ mô 8779: Theo Ngân hàng Trung ương Nga, tốc độ tăng giá sẽ hạ nhiệt xuống 4% trong 1H 2027",
   "18:50 Kim loại 8780: Hội nghị Thị trường Vàng Quốc tế 2026 và Hội nghị Phát triển Ngành Vàng FTP Hải Nam tổ chức tại Haikou",
@@ -3212,6 +3211,7 @@
   "01:30 Kim loại 9125: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,06% lên 783 nhân dân tệ/gram trong phiên chiều thứ Năm ngày 24/12. Bạc T+D tăng 1,11% lên 10.151 nhân dân…",
   "02:13 Nông sản 9128: Giá lúa mì CBOT giảm do kỳ vọng xuất khẩu từ Biển Đen tăng lên",
   "02:30 Năng lượng 9131: Bessent (Bộ trưởng Tài chính Mỹ): Iran đang nói dối về việc các tàu chở dầu trúng thủy lôi ở Hormuz",
-  "02:31 Năng lượng 9132: Bessent (Bộ trưởng Tài chính Mỹ): Eo biển Hormuz mở cho tất cả trừ Iran"
+  "02:31 Năng lượng 9132: Bessent (Bộ trưởng Tài chính Mỹ): Eo biển Hormuz mở cho tất cả trừ Iran",
+  "02:49 Nguyên liệu công nghiệp 9133: Giá cà phê Arabica đóng cửa giảm sau khi chạm mức cao nhất trong tám tuần"
  ]
 }
