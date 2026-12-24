@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16175,
+  "SFI Thông tin FA": 16177,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2224
+  "SFI Thông tin Nông sản": 2225
  },
  "hash": [
-  "588b1e515850",
   "fb50b7892b78",
   "e8842cfa9203",
   "63ccfb4af2ce",
@@ -3009,11 +3008,11 @@
   "feb5986b6c74",
   "0f7e0dde6dc7",
   "4457b1903269",
-  "bfef15a39821"
+  "bfef15a39821",
+  "e7073c0b268c"
  ],
- "luot": "2026-12-24 13:35",
+ "luot": "2026-12-24 13:40",
  "bai": [
-  "04:57 Vĩ mô 8643: Theo tài liệu của IMF, Ukraine đã đảm bảo được 50,8 tỷ USD cam kết tài trợ cho năm 2027, bên cạnh nguồn vốn từ IMF",
   "04:57 Vĩ mô 8644: IMF đã nâng ước tính thâm hụt tài chính của Ukraine giai đoạn 2026-29 lên 165,5 tỷ USD, từ mức 140,3 tỷ USD hồi tháng 7",
   "05:05 Nông sản 8645: Theo IMF, tuyến xuất khẩu Biển Đen của Ukraine nhiều khả năng đóng cửa đến tháng 6/2027 theo kịch bản cơ sở",
   "05:24 Năng lượng 8646: Thủ tướng Iraq cho biết Iraq sẽ không dung thứ các cuộc tấn công nhằm vào an ninh và tài nguyên",
@@ -3212,6 +3211,7 @@
   "13:12 Kim loại 8962: Hợp đồng tương lai bạc SHFE kỳ hạn tháng 2/2027 tăng 3,01% trong phiên lên 10.150 nhân dân tệ/kg",
   "13:23 Kim loại 8963: Giá vàng giao ngay tăng hơn 1% trong phiên, lên 3.660,53 USD/ounce",
   "13:25 Kim loại 8964: Hợp đồng bạch kim tương lai được giao dịch nhiều nhất tại Trung Quốc tăng 6% trong phiên, lên 342,95 nhân dân tệ/gram",
-  "13:31 Năng lượng 8965: Truyền thông nhà nước Iran cho biết Lực lượng Vệ binh Cách mạng Hồi giáo (IRGC) Hải quân đã phá hủy một tàu mặt nước không người lái của Mỹ tại eo biển Hormuz"
+  "13:31 Năng lượng 8965: Truyền thông nhà nước Iran cho biết Lực lượng Vệ binh Cách mạng Hồi giáo (IRGC) Hải quân đã phá hủy một tàu mặt nước không người lái của Mỹ tại eo biển Hormuz",
+  "13:38 Nguyên liệu công nghiệp 8966: Ngân hàng Thế giới dự báo giá ca cao sẽ tăng 10% trong năm 2027 sau khi giảm 37% trong năm 2026, trong khi giá cà phê và trà giảm bớt"
  ]
 }
