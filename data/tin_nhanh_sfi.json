@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16137,
+  "SFI Thông tin FA": 16138,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2216
  },
  "hash": [
-  "8e480410b843",
   "13103a7fa5e4",
   "49caf56b90a0",
   "e50e1707a230",
@@ -3009,11 +3008,11 @@
   "919b7f7ac9c5",
   "c4fe494a0f63",
   "fdb7a40a4437",
-  "400a30b1bc12"
+  "400a30b1bc12",
+  "9a626d2b70df"
  ],
- "luot": "2026-12-24 07:40",
+ "luot": "2026-12-24 07:45",
  "bai": [
-  "21:44 Nông sản 8606: Nông dân Ấn Độ mở rộng diện tích trồng cải dầu trong khi diện tích gieo trồng lúa mì giảm",
   "22:00 Vĩ mô 8607: Chỉ số sản xuất Richmond Fed tháng 12 ở Mỹ tăng lên 4, từ mức 3 của kỳ trước",
   "22:00 Vĩ mô 8608: Chỉ số doanh thu dịch vụ của Fed Richmond tháng 12 của Mỹ -8, so với -7 trước đó",
   "22:00 Nguyên liệu công nghiệp 8609: Vào cuối phiên 23:00, đa số hợp đồng chính của hàng hóa phái sinh Trung Quốc tăng giá",
@@ -3212,6 +3211,7 @@
   "05:20 Năng lượng 8876: Trump ký ban hành Đạo luật Nông nghiệp cho phép bán xăng E15 quanh năm",
   "05:54 Năng lượng 8877: Libya mở lại đường ống dẫn dầu Al-Hamada–AZ Zawiya và tiếp tục vận hành",
   "06:50 Vĩ mô 8878: Theo Bộ Tài chính Nhật Bản, trong tuần kết thúc ngày 18/12, Nhật Bản bán ròng 1,362 nghìn tỷ yên trái phiếu nước ngoài, so với mức mua ròng đã điều chỉnh 621,7…",
-  "06:51 Nông sản 8879: Giá đậu tương phục hồi sau thông tin Trung Quốc mua 204.000 tấn"
+  "06:51 Nông sản 8879: Giá đậu tương phục hồi sau thông tin Trung Quốc mua 204.000 tấn",
+  "07:44 Năng lượng 8880: Giá xăng và dầu diesel tại Mỹ đạt mức cao nhất trước Giáng sinh kể từ năm 2000"
  ]
 }
