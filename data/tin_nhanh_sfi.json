@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16170,
+  "SFI Thông tin FA": 16172,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2223
+  "SFI Thông tin Nông sản": 2224
  },
  "hash": [
-  "d1a05f03fab7",
-  "f3bae16f54d7",
   "471092623f02",
   "c12a02679a82",
   "1b39fb0e943f",
@@ -3009,12 +3007,12 @@
   "f44ecbe99882",
   "d1f2cc5a01ce",
   "098ffdf4aa48",
-  "5073305e178b"
+  "5073305e178b",
+  "7543e10ee225",
+  "feb5986b6c74"
  ],
- "luot": "2026-12-24 13:10",
+ "luot": "2026-12-24 13:16",
  "bai": [
-  "04:43 Năng lượng 8638: Theo API, tồn kho dầu sưởi Mỹ trong tuần kết thúc 18/12 tăng 223.000 thùng (kỳ trước: tăng 398.000 thùng)",
-  "04:43 Năng lượng 8639: Số liệu API tuần kết thúc 18/12 ở Mỹ: API nhập khẩu dầu thô: 0,556M | trước -0,980M",
   "04:43 Năng lượng 8640: Sản lượng dầu thô Mỹ trong tuần kết thúc 18/12 giảm 60.000 thùng/ngày, so với mức giảm 67.000 thùng/ngày của tuần trước",
   "04:44 Năng lượng 8641: Theo API, tồn kho dầu thô tại Cushing (Mỹ) trong tuần kết thúc 18/12 tăng 1,734 triệu thùng, sau khi giảm 695.000 thùng trong tuần trước",
   "04:49 Năng lượng 8642: Theo UKMTO, một tàu chở dầu bị một vật thể không xác định bắn trúng gần Cảng dầu Basra của Iraq, báo cáo được nhận với độ trễ về thời gian. Chưa rõ thương vong",
@@ -3212,6 +3210,8 @@
   "12:33 Nguyên liệu công nghiệp 8957: Dầu cọ Malaysia hướng tới tuần tăng thứ hai liên tiếp",
   "12:41 Năng lượng 8958: Theo dữ liệu chính phủ Saudi Arabia, xuất khẩu dầu mỏ của nước này trong tháng 10 tăng 48,9%",
   "12:42 Năng lượng 8959: Theo chính phủ Saudi Arabia, xuất khẩu dầu mỏ tháng 10 tăng 48,9%, xuất khẩu hàng hóa tăng 28,9%",
-  "13:09 Kim loại 8960: Hợp đồng tương lai cacbonat liti tháng 5/2027 tại Trung Quốc giảm 3,79% xuống 87.200 nhân dân tệ/tấn, giá trị giao dịch vượt 15,8 tỷ nhân dân tệ và khối lượng…"
+  "13:09 Kim loại 8960: Hợp đồng tương lai cacbonat liti tháng 5/2027 tại Trung Quốc giảm 3,79% xuống 87.200 nhân dân tệ/tấn, giá trị giao dịch vượt 15,8 tỷ nhân dân tệ và khối lượng…",
+  "13:12 Nông sản 8961: Theo nguồn tin thị trường, Nga kéo dài việc đình chỉ thuế xuất khẩu ngũ cốc đến hết tháng 3 năm sau",
+  "13:12 Kim loại 8962: Hợp đồng tương lai bạc SHFE kỳ hạn tháng 2/2027 tăng 3,01% trong phiên lên 10.150 nhân dân tệ/kg"
  ]
 }
