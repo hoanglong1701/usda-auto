@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16285,
+  "SFI Thông tin FA": 16286,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2245
+  "SFI Thông tin Nông sản": 2246
  },
  "hash": [
-  "763bbb693c8f",
   "e144c43cefcf",
   "94c6c961bae8",
   "5e9f29a3c12f",
@@ -3009,11 +3008,11 @@
   "764f628890e6",
   "6d99f8668715",
   "0151e2b894ff",
-  "07d473fd57b4"
+  "07d473fd57b4",
+  "fc85a5529ea6"
  ],
- "luot": "2026-12-25 04:15",
+ "luot": "2026-12-25 04:20",
  "bai": [
-  "18:50 Kim loại 8780: Hội nghị Thị trường Vàng Quốc tế 2026 và Hội nghị Phát triển Ngành Vàng FTP Hải Nam tổ chức tại Haikou",
   "19:10 Vĩ mô 8781: Nhu cầu vay từ ECB đạt mức cao nhất 10 năm khi thị trường tiền tệ euro trở lại bình thường như trước đại dịch",
   "19:16 Năng lượng 8782: Tàu chở LNG bị vật thể không xác định tấn công tại Vịnh Ả Rập",
   "19:41 Nông sản 8783: Nga có nguy cơ mất dần vị thế trên thị trường ngũ cốc toàn cầu khi các nước nhập khẩu đa dạng hóa nguồn cung",
@@ -3212,6 +3211,7 @@
   "02:31 Năng lượng 9132: Bessent (Bộ trưởng Tài chính Mỹ): Eo biển Hormuz mở cho tất cả trừ Iran",
   "02:49 Nguyên liệu công nghiệp 9133: Giá cà phê Arabica đóng cửa giảm sau khi chạm mức cao nhất trong tám tuần",
   "03:25 Năng lượng 9134: Các vụ tấn công gần đây nhắm vào tàu chở dầu khiến Iraq thiệt hại hơn 700 triệu USD, theo phát ngôn viên chính phủ Iraq",
-  "04:14 Năng lượng 9135: Lực lượng IRGC cho biết hai tàu chở dầu trúng thủy lôi tại eo biển Hormuz"
+  "04:14 Năng lượng 9135: Lực lượng IRGC cho biết hai tàu chở dầu trúng thủy lôi tại eo biển Hormuz",
+  "04:20 Nguyên liệu công nghiệp 9136: Giá cà phê tăng 5% khi dự báo khô hạn ở Brazil lấn át vụ mùa kỷ lục"
  ]
 }
