@@ -1,0 +1,60 @@
+{
+ "ten": "thu-2026-12-24",
+ "thu": true,
+ "luc": "2026-12-24T09:39:56Z",
+ "loi": 0,
+ "viec": [
+  {
+   "slug": "thu-nghiem-khong-dang-kim-loai-cn",
+   "kq": "thu: hop le, tao bai moi"
+  },
+  {
+   "slug": "thu-nghiem-khong-dang-kim-loai-quy",
+   "kq": "thu: hop le, tao bai moi"
+  },
+  {
+   "slug": "thu-nghiem-khong-dang-nang-luong",
+   "kq": "thu: hop le, tao bai moi"
+  },
+  {
+   "slug": "thu-nghiem-khong-dang-nguyen-lieu-cn",
+   "kq": "thu: hop le, tao bai moi"
+  },
+  {
+   "slug": "thu-nghiem-khong-dang-nong-san",
+   "kq": "thu: hop le, tao bai moi"
+  },
+  {
+   "slug": "thu-nghiem-khong-dang-vi-mo-chinh-tri",
+   "kq": "thu: hop le, tao bai moi"
+  },
+  {
+   "id": 299,
+   "kq": "thu: hop le, 247618 -> 242564 ky tu"
+  },
+  {
+   "id": 300,
+   "kq": "thu: hop le, 29923 -> 25746 ky tu"
+  },
+  {
+   "id": 301,
+   "kq": "thu: hop le, 142789 -> 137873 ky tu"
+  },
+  {
+   "id": 1666,
+   "kq": "thu: hop le, 79640 -> 75461 ky tu"
+  },
+  {
+   "id": 302,
+   "kq": "thu: hop le, 27644 -> 23611 ky tu"
+  },
+  {
+   "id": 111,
+   "kq": "thu: hop le, 84068 -> 78665 ky tu"
+  },
+  {
+   "id": 111,
+   "kq": "thu: hop le, 84068 -> 73299 ky tu"
+  }
+ ]
+}
