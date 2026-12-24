@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16248,
+  "SFI Thông tin FA": 16250,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2240
+  "SFI Thông tin Nông sản": 2241
  },
  "hash": [
-  "894eea4d1c59",
-  "df149a5399be",
   "aabcfa7b7171",
   "007ce2d50f57",
   "5ffd4b9815c5",
@@ -3009,12 +3007,12 @@
   "7d56482f0d02",
   "936f976dd304",
   "1c5a21850f51",
-  "2b75fef22d1d"
+  "2b75fef22d1d",
+  "4d12093bdcbc",
+  "27a0db6fa272"
  ],
- "luot": "2026-12-24 22:10",
+ "luot": "2026-12-24 22:28",
  "bai": [
-  "15:44 Nguyên liệu công nghiệp 8705: Giá cao su kỳ hạn đạt mức cao nhất nhiều năm khi nguồn cung thắt chặt",
-  "15:46 Năng lượng 8706: Chứng khoán châu Âu tăng phiên thứ năm liên tiếp khi giá dầu giảm và căng thẳng địa chính trị hạ nhiệt",
   "15:58 Năng lượng 8707: Dầu nhiên liệu châu Á có thể đối mặt rủi ro giảm giá trong đầu năm 2027 khi nguồn cung cải thiện",
   "16:02 Kim loại 8708: Theo LME, tồn kho nhôm tăng 5.600 tấn; đồng giảm 25 tấn, kẽm giảm 1.425 tấn, thiếc giảm 30 tấn, chì giảm 1.950 tấn và niken giảm 2.274 tấn",
   "16:30 Vĩ mô 8709: Chuyên gia phân tích cho biết euro đối mặt nhiều trở ngại từ USD mạnh lên và kỳ vọng Fed tăng lãi suất",
@@ -3212,6 +3210,8 @@
   "22:02 Kim loại 9110: LME cắt giảm thêm 50% mức trần phí bảo hiểm tiền mặt nhôm và cơ chế trì hoãn giao hàng",
   "22:07 Vĩ mô 9111: Tỷ lệ bid-cover của phiên đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 8 tuần đạt 3,07, tăng so với mức 2,81 trước đó",
   "22:07 Vĩ mô 9112: Theo kết quả đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 8 tuần đến ngày 24/12, tỷ lệ phân bổ ở mức lãi suất cao nhất là 0,1%, so với 55,45% trước đó",
-  "22:08 Kim loại 9113: LME tiếp tục theo dõi sát thị trường nhôm. Ủy ban đặc biệt có thể thực hiện thêm biện pháp nếu cần thiết"
+  "22:08 Kim loại 9113: LME tiếp tục theo dõi sát thị trường nhôm. Ủy ban đặc biệt có thể thực hiện thêm biện pháp nếu cần thiết",
+  "22:13 Năng lượng 9114: Bessent (Bộ trưởng Tài chính Mỹ): Nếu Iran không có dầu thô dự trữ trên biển và thường xuyên phải cắt điện luân phiên, vậy tại sao nước này vẫn còn bộ trưởng…",
+  "22:13 Nông sản 9115: Armenia gia hạn lệnh cấm xuất khẩu lúa mì ra ngoài Liên minh Kinh tế Á-Âu (EAEU) đến tháng 7/2027"
  ]
 }
