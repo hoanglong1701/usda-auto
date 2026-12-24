@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16191,
+  "SFI Thông tin FA": 16192,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2227
+  "SFI Thông tin Nông sản": 2228
  },
  "hash": [
-  "bb035be464d8",
   "5ce9f2876248",
   "a0abc0a5a16c",
   "f6a5f7c5781f",
@@ -3009,11 +3008,11 @@
   "0eebad449ff6",
   "ab4925f6dfb9",
   "77b3331ae548",
-  "0b5e9a7ae572"
+  "0b5e9a7ae572",
+  "2e77fef569a1"
  ],
- "luot": "2026-12-24 15:15",
+ "luot": "2026-12-24 15:20",
  "bai": [
-  "06:52 Vĩ mô 8651: Biên bản họp Ngân hàng Trung ương Nhật Bản (BOJ)",
   "06:53 Vĩ mô 8652: Biên bản BOJ: các thành viên đồng ý ngân hàng trung ương nên tiếp tục tăng lãi suất",
   "06:54 Vĩ mô 8653: Biên bản BOJ: một thành viên cho biết lãi suất chính sách hiện nằm trong phạm vi trung lập ước tính, phải xem xét rủi ro việc tăng vọt trong tương lai có thể…",
   "06:55 Vĩ mô 8654: Biên bản BOJ: các thành viên chia sẻ quan điểm về thời điểm trong tương lai, tốc độ tăng lãi suất phải dựa trên việc đánh giá khả năng xảy ra kịch bản cơ sở và…",
@@ -3212,6 +3211,7 @@
   "14:15 Vĩ mô 8970: MOFCOM: Trung Quốc không phải là nguồn gốc các vấn đề của châu Âu, mà là đối tác trong việc giải quyết chúng",
   "14:30 Kim loại 8971: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,04% lên 785,3 nhân dân tệ/gram khi đóng cửa thứ Năm. Bạc T+D tăng 2,75% lên 10.130 nhân dân tệ/kg",
   "14:54 Kim loại 8973: Anglo American kéo dài đóng cửa mỏ đồng Los Bronces ở Chile thêm 15 ngày làm việc",
-  "14:56 Năng lượng 8974: Giá khí tự nhiên châu Âu giảm tuần thứ sáu liên tiếp, mức giảm dài nhất từ tháng 6/2023"
+  "14:56 Năng lượng 8974: Giá khí tự nhiên châu Âu giảm tuần thứ sáu liên tiếp, mức giảm dài nhất từ tháng 6/2023",
+  "15:18 Nông sản 8975: Dự báo vụ đậu tương Brazil bị cắt giảm 4 triệu tấn trong ba tuần do hạn hán"
  ]
 }
