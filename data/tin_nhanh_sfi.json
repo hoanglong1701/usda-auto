@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16263,
+  "SFI Thông tin FA": 16264,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2242
  },
  "hash": [
-  "ce303d91aff2",
   "6c94aaa89c4b",
   "51844b704df8",
   "20e890329885",
@@ -3009,11 +3008,11 @@
   "1ccbc20a92ed",
   "f8a3797b7a53",
   "ed3c21134b4c",
-  "da5393841337"
+  "da5393841337",
+  "ff1da53de910"
  ],
- "luot": "2026-12-25 00:45",
+ "luot": "2026-12-25 00:50",
  "bai": [
-  "16:49 Năng lượng 8713: Theo dữ liệu được dẫn lại, xuất khẩu bốn loại dầu thô chính của Nigeria dự kiến trung bình 818.000 thùng/ngày trong tháng 2, giảm từ 911.000 thùng/ngày của…",
   "16:50 Nông sản 8718: Xuất khẩu ngô yếu của Mỹ làm gia tăng kỳ vọng nguồn cung toàn cầu sẽ dồi dào hơn",
   "17:00 Năng lượng 8725: Novak (Phó Thủ tướng Nga): Nga giữ nguyên dự báo sản lượng dầu năm 2026 ở mức 494 triệu tấn, dù sản lượng thực tế có thể khác biệt phần nào so với kỳ vọng",
   "17:01 Năng lượng 8726: Novak (Phó Thủ tướng Nga): Sản lượng khí tự nhiên dự kiến đạt 686 tỷ mét khối trong năm 2026, sản lượng LNG dự báo đạt 42-43 tỷ mét khối",
@@ -3212,6 +3211,7 @@
   "22:51 Nông sản 9116: Hiệp hội năng lượng mặt trời cho rằng Luật Nông nghiệp 2026 sẽ giúp nông dân giảm chi phí năng lượng",
   "23:19 Vĩ mô 9117: Tỷ giá USD/JPY tăng trên mức 162, tăng 0,12% trong phiên",
   "23:40 Vĩ mô 9118: Theo kết quả đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tuần ngày 24/12, lãi suất cao nhất ở mức 4,165%",
-  "00:31 Vĩ mô 9119: Nhà Trắng cho biết Tổng thống Trump đã ký bản ghi nhớ chỉ đạo chính quyền rà soát các quyền hạn tổng thống hiện có nhằm bảo vệ việc làm cổ cồn trắng của Mỹ…"
+  "00:31 Vĩ mô 9119: Nhà Trắng cho biết Tổng thống Trump đã ký bản ghi nhớ chỉ đạo chính quyền rà soát các quyền hạn tổng thống hiện có nhằm bảo vệ việc làm cổ cồn trắng của Mỹ…",
+  "00:46 Năng lượng 9120: Theo Cơ quan Thương mại Hàng hải Anh (UKMTO), thuyền trưởng một tàu chở dầu báo cáo tàu gặp sự cố an ninh hàng hải khi đang hoàn tất hành trình rời eo biển…"
  ]
 }
