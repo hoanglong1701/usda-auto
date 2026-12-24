@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16210,
+  "SFI Thông tin FA": 16212,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2229
  },
  "hash": [
-  "91eb357d2bd9",
-  "2803b72adcb6",
   "5066100eb0e9",
   "b51d89d54079",
   "3097fad25370",
@@ -3009,12 +3007,12 @@
   "ab13b7f02d12",
   "70e45bcbe8fd",
   "4d7fc181bf11",
-  "8614be3b3b1d"
+  "8614be3b3b1d",
+  "4d2066662fa1",
+  "b8b77b2e839a"
  ],
- "luot": "2026-12-24 17:30",
+ "luot": "2026-12-24 17:35",
  "bai": [
-  "08:55 Năng lượng 8665: Xuất khẩu dầu Saudi đạt mức cao nhất 8 tháng; giá dầu giảm gây áp lực lên CAD",
-  "09:05 Năng lượng 8666: Giá dầu giảm nhẹ sau khi Trump nói không có kế hoạch tấn công Iran",
   "10:30 Vĩ mô 8675: Giá các hợp đồng tương lai Trung Quốc biến động trái chiều khi mở cửa",
   "11:19 Nông sản 8676: Phúc Kiến ban hành 10 biện pháp ổn định sản xuất lương thực",
   "12:04 Vĩ mô 8677: Bộ Thương mại Trung Quốc (MOFCOM) xử phạt hai doanh nghiệp vi phạm kiểm soát xuất khẩu gallium",
@@ -3212,6 +3210,8 @@
   "16:37 Vĩ mô 9045: Trưởng nhóm PBOC Pan gặp Tổng Giám đốc HKMA Yue Mon, thảo luận phát triển thị trường nhân dân tệ ngoài khơi và kết nối tài chính Hong Kong – Trung Quốc đại lục",
   "17:01 Vĩ mô 9078: Thống đốc PBOC Pan Gongsheng gặp Wu Qing",
   "17:01 Vĩ mô 9079: PBOC Pan Gongsheng và Chủ tịch CSRC Wu Qing gặp nhau",
-  "17:20 Năng lượng 9080: Theo dự báo, nhập khẩu nhiên liệu ô tô bằng đường biển của Nga trong tháng 12 dự kiến tăng 13% so với tháng trước, lên 440.000 tấn, theo số liệu và tính toán"
+  "17:20 Năng lượng 9080: Theo dự báo, nhập khẩu nhiên liệu ô tô bằng đường biển của Nga trong tháng 12 dự kiến tăng 13% so với tháng trước, lên 440.000 tấn, theo số liệu và tính toán",
+  "17:31 Năng lượng 9083: Nhập khẩu nhiên liệu tinh chế đường biển của Nga được dự báo tăng 13% so với tháng trước trong tháng 12",
+  "17:35 Năng lượng 9084: Bộ Năng lượng Nga cho biết thị trường nhiên liệu trong nước ổn định, các cơ quan chức năng theo dõi nguồn cung tới các khu vực"
  ]
 }
