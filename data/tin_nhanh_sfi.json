@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16156,
+  "SFI Thông tin FA": 16158,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2219
+  "SFI Thông tin Nông sản": 2220
  },
  "hash": [
-  "b93b28f97d61",
-  "117012db4c1b",
   "2b83b9af7c0c",
   "4d16e0ac8d31",
   "677dee1b5454",
@@ -3009,12 +3007,12 @@
   "a268d6c21a19",
   "f75706847d3e",
   "c624394bc0f2",
-  "5215566ef4b3"
+  "5215566ef4b3",
+  "cd0d66f9cea0",
+  "bd3a655aada1"
  ],
- "luot": "2026-12-24 10:50",
+ "luot": "2026-12-24 10:55",
  "bai": [
-  "01:02 Vĩ mô 8622: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 20 năm ở mức 5,439% trước phiên đấu giá 13 tỷ USD",
-  "01:03 Vĩ mô 8623: Tại phiên đấu giá trái phiếu Kho bạc Mỹ kỳ hạn 20 năm ngày 22/12, 19,58% khối lượng được phân bổ ở mức lợi suất cao nhất, giảm từ 70,87% trước đó",
   "01:07 Năng lượng 8624: Tàu chở LNG của Nakilat bị vật thể va trúng ở Vịnh Ả Rập",
   "01:29 Năng lượng 8626: UBS dự báo tăng trưởng ngành năng lượng sẽ chậm lại trong năm 2027 khi nhà đầu tư kỳ vọng giá dầu thấp hơn",
   "01:31 Kim loại 8627: Giá vàng giao dịch T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,65% xuống 775,5 nhân dân tệ/gram trong phiên tối thứ Ba. Bạc T+D giảm 0,61% xuống 9.949 nhân…",
@@ -3212,6 +3210,8 @@
   "10:00 Năng lượng 8893: Hợp đồng dầu nhiên liệu giao dịch sôi nhất giảm 4% xuống còn 3.606 nhân dân tệ/tấn",
   "10:05 Vĩ mô 8894: Công suất lắp đặt phát điện của Trung Quốc tăng 10,8% so với cùng kỳ trong tháng 1–11, so với mức 10,9% trước đó",
   "10:44 Vĩ mô 8898: Ueda (Thống đốc BoJ): Kinh tế Nhật Bản đã phục hồi ở mức vừa phải",
-  "10:47 Vĩ mô 8899: Nhà đầu tư Nhật Bản giảm nắm giữ trái phiếu nước ngoài mạnh nhất trong ba tháng khi triển vọng lãi suất Mỹ thay đổi"
+  "10:47 Vĩ mô 8899: Nhà đầu tư Nhật Bản giảm nắm giữ trái phiếu nước ngoài mạnh nhất trong ba tháng khi triển vọng lãi suất Mỹ thay đổi",
+  "10:50 Nông sản 8900: Trung Quốc mua vào 400 triệu tấn lương thực trong năm 2026",
+  "10:53 Vĩ mô 8901: Ueda (Thống đốc BoJ): AI có thể tác động đáng kể đến thị trường lao động"
  ]
 }
