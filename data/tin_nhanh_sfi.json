@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16165,
+  "SFI Thông tin FA": 16166,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2222
  },
  "hash": [
-  "9c1667a2dafa",
   "f9d4e7cc65db",
   "d1115fc44929",
   "ccffb3a8922c",
@@ -3009,11 +3008,11 @@
   "091cd2826784",
   "5b6fde64f64c",
   "f7b1bf00a593",
-  "01abe662129c"
+  "01abe662129c",
+  "198c58ed4070"
  ],
- "luot": "2026-12-24 12:10",
+ "luot": "2026-12-24 12:15",
  "bai": [
-  "02:55 Năng lượng 8632: Truyền hình nhà nước Venezuela đưa tin công ty dầu khí nhà nước PDVSA và Shell đã ký thỏa thuận thăm dò khí tự nhiên tại khu vực Deltana phía đông",
   "03:03 Năng lượng 8633: Thứ trưởng Ngoại giao Iran cho biết tuyến vận tải mới qua eo biển Hormuz theo thỏa thuận với Oman chỉ được thực hiện nếu Mỹ thực hiện đúng cam kết",
   "03:36 Năng lượng 8634: Hai tàu chở dầu va mìn hải quân ở đông eo biển Hormuz, mất khả năng đi lại",
   "04:42 Năng lượng 8636: Theo API, tồn kho dầu thô Mỹ trong tuần kết thúc 18/12 tăng 2,484 triệu thùng (dự báo: giảm 260.000 thùng; kỳ trước: giảm 1,432 triệu thùng)",
@@ -3212,6 +3211,7 @@
   "11:33 Vĩ mô 8929: Theo Bộ Thương mại Trung Quốc (MOFCOM), Trung Quốc và Mỹ đã đồng ý gia hạn thỏa thuận chung về tham vấn thương mại và kinh tế song phương tại Kuala Lumpur…",
   "11:33 Vĩ mô 8930: Theo Bộ Thương mại Trung Quốc (MOFCOM), Trung Quốc và Mỹ đã đồng ý gia hạn thỏa thuận thương mại tạm thời đến ngày 10/7",
   "11:50 Nông sản 8931: Giá gạo tăng mạnh nhưng nông dân Thái Lan đối mặt áp lực cắt giảm diện tích gieo trồng",
-  "12:07 Năng lượng 8932: Theo Financial Times, Mỹ có kế hoạch bán khí tự nhiên hóa lỏng (LNG) trị giá 45 tỷ USD cho châu Âu"
+  "12:07 Năng lượng 8932: Theo Financial Times, Mỹ có kế hoạch bán khí tự nhiên hóa lỏng (LNG) trị giá 45 tỷ USD cho châu Âu",
+  "12:11 Năng lượng 8956: Mỹ lên kế hoạch bán LNG trị giá 45 tỷ USD cho châu Âu trong 13 năm khi lệnh cấm đối với Nga có hiệu lực"
  ]
 }
