@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16244,
+  "SFI Thông tin FA": 16246,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2240
  },
  "hash": [
-  "16e279f62156",
   "23adbc26ea30",
   "a486a60fbb93",
   "83abc8b1af50",
@@ -3009,11 +3008,11 @@
   "64cafb1261c2",
   "3acdaa4fdca0",
   "c0c4b07dac47",
-  "b1ba3c26a358"
+  "b1ba3c26a358",
+  "7d56482f0d02"
  ],
- "luot": "2026-12-24 22:00",
+ "luot": "2026-12-24 22:05",
  "bai": [
-  "15:24 Nguyên liệu công nghiệp 8700: Các yêu cầu môi trường khắt khe hơn có thể định hình lại dòng chảy thương mại dầu cọ toàn cầu",
   "15:29 Vĩ mô 8701: Bộ Tài chính Nhật Bản sẽ áp dụng lãi suất 3,9% khi tính toán chi phí trả nợ cho năm tài khóa tới",
   "15:34 Vĩ mô 8702: Simkus (ECB): Đây là hồi kết của đợt tăng lãi suất",
   "15:37 Vĩ mô 8704: Nhật Bản dùng lãi suất giả định 3,9% để tính chi phí trả nợ",
@@ -3212,6 +3211,7 @@
   "21:18 Nông sản 9106: Các hạn chế nhập khẩu thịt bò Brazil của EU đang thúc đẩy lượng xuất khẩu từ Uruguay và Argentina tăng lên",
   "21:20 Nông sản 9107: Lúa mì Euronext nhích lên khi Nga kéo dài miễn thuế xuất khẩu ngũ cốc",
   "21:26 Nguyên liệu công nghiệp 9108: Giá đường thô kỳ hạn đi ngang, được hỗ trợ bởi lực mua và điều kiện kỹ thuật quá bán",
-  "21:30 Kim loại 9109: Vàng giữ trên 3.600 USD/oz trong phiên giao dịch mỏng trước Giáng sinh"
+  "21:30 Kim loại 9109: Vàng giữ trên 3.600 USD/oz trong phiên giao dịch mỏng trước Giáng sinh",
+  "22:02 Kim loại 9110: LME cắt giảm thêm 50% mức trần phí bảo hiểm tiền mặt nhôm và cơ chế trì hoãn giao hàng"
  ]
 }
