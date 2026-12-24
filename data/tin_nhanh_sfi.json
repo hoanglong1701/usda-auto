@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16273,
+  "SFI Thông tin FA": 16274,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2243
+  "SFI Thông tin Nông sản": 2244
  },
  "hash": [
-  "b299c3081556",
   "ead0960c9f9b",
   "9d0811b9b4a7",
   "4059dee56ad6",
@@ -3009,11 +3008,11 @@
   "42539792dd1c",
   "0558308a970f",
   "f797eafd3019",
-  "1ace6d138cff"
+  "1ace6d138cff",
+  "31ea695bf608"
  ],
- "luot": "2026-12-25 02:10",
+ "luot": "2026-12-25 02:15",
  "bai": [
-  "17:40 Vĩ mô 8774: Cục Quản lý Ngoại hối Trung Quốc (SAFE) ban hành quy định đơn giản hóa quản lý ngoại hối tài khoản vãng lai nhằm hỗ trợ mở cửa",
   "17:42 Nông sản 8775: Vấn đề chất lượng lúa mì góp phần khiến xuất khẩu của Argentina chuyển hướng sang các thị trường châu Á",
   "17:59 Năng lượng 8776: Cơ quan Năng lượng Quốc gia Trung Quốc tiếp Phó Chủ tịch cấp cao Aramco",
   "18:13 Nông sản 8777: Bộ Nông nghiệp Mỹ cân bằng giữa hiện đại hóa dữ liệu và niềm tin của nông dân",
@@ -3212,6 +3211,7 @@
   "00:56 Năng lượng 9122: Tàu chở dầu thứ 12 không tuân thủ bị trúng thủy lôi và bốc cháy tại eo biển Hormuz",
   "01:26 Nông sản 9123: Giá ngô tăng khi Luật Nông nghiệp Mỹ hợp pháp hóa E15 quanh năm",
   "01:28 Năng lượng 9124: Hochul (Thống đốc bang New York): Dự luật yêu cầu các trung tâm dữ liệu có công suất điện từ 20MW trở lên phải mua ít nhất 70% năng lượng từ nguồn tái tạo",
-  "01:30 Kim loại 9125: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,06% lên 783 nhân dân tệ/gram trong phiên chiều thứ Năm ngày 24/12. Bạc T+D tăng 1,11% lên 10.151 nhân dân…"
+  "01:30 Kim loại 9125: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,06% lên 783 nhân dân tệ/gram trong phiên chiều thứ Năm ngày 24/12. Bạc T+D tăng 1,11% lên 10.151 nhân dân…",
+  "02:13 Nông sản 9128: Giá lúa mì CBOT giảm do kỳ vọng xuất khẩu từ Biển Đen tăng lên"
  ]
 }
