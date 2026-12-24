@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16241,
+  "SFI Thông tin FA": 16244,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2239
+  "SFI Thông tin Nông sản": 2240
  },
  "hash": [
-  "8fa1abde3848",
-  "2a5c27db9e53",
   "16e279f62156",
   "23adbc26ea30",
   "a486a60fbb93",
@@ -3009,12 +3007,12 @@
   "93caaf4e57f5",
   "876427b08806",
   "64cafb1261c2",
-  "3acdaa4fdca0"
+  "3acdaa4fdca0",
+  "c0c4b07dac47",
+  "b1ba3c26a358"
  ],
- "luot": "2026-12-24 21:25",
+ "luot": "2026-12-24 21:30",
  "bai": [
-  "14:46 Vĩ mô 8698: Doanh số bán lẻ xe NEV Trung Quốc giảm 4% so với cùng kỳ trong 20 ngày đầu tháng 12",
-  "14:48 Năng lượng 8699: Theo Press TV, Iran cho biết hai tàu chở dầu đã trúng mìn gần Hormuz",
   "15:24 Nguyên liệu công nghiệp 8700: Các yêu cầu môi trường khắt khe hơn có thể định hình lại dòng chảy thương mại dầu cọ toàn cầu",
   "15:29 Vĩ mô 8701: Bộ Tài chính Nhật Bản sẽ áp dụng lãi suất 3,9% khi tính toán chi phí trả nợ cho năm tài khóa tới",
   "15:34 Vĩ mô 8702: Simkus (ECB): Đây là hồi kết của đợt tăng lãi suất",
@@ -3212,6 +3210,8 @@
   "20:37 Năng lượng 9104: Gazprom của Nga: Đã cung cấp 39,5 tỷ mét khối khí đốt cho Trung Quốc qua đường ống Sức mạnh Siberia trong năm 2026",
   "20:54 Nông sản 9105: Romania chiếm hơn một phần ba lượng lúa mì xuất khẩu của EU trong niên vụ 2026/27",
   "21:18 Nông sản 9106: Các hạn chế nhập khẩu thịt bò Brazil của EU đang thúc đẩy lượng xuất khẩu từ Uruguay và Argentina tăng lên",
-  "21:20 Nông sản 9107: Lúa mì Euronext nhích lên khi Nga kéo dài miễn thuế xuất khẩu ngũ cốc"
+  "21:20 Nông sản 9107: Lúa mì Euronext nhích lên khi Nga kéo dài miễn thuế xuất khẩu ngũ cốc",
+  "21:26 Nguyên liệu công nghiệp 9108: Giá đường thô kỳ hạn đi ngang, được hỗ trợ bởi lực mua và điều kiện kỹ thuật quá bán",
+  "21:30 Kim loại 9109: Vàng giữ trên 3.600 USD/oz trong phiên giao dịch mỏng trước Giáng sinh"
  ]
 }
