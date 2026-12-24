@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16235,
+  "SFI Thông tin FA": 16237,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2236
  },
  "hash": [
-  "2d597f0694d5",
-  "07d0691918ea",
   "ad14c2cd0b1d",
   "194cf359d546",
   "4304f462e0fd",
@@ -3009,12 +3007,12 @@
   "c11a8c14f288",
   "dabe4fde7d28",
   "be134c169467",
-  "d71e08e1f615"
+  "d71e08e1f615",
+  "5b906872503c",
+  "50bd454ef6bb"
  ],
- "luot": "2026-12-24 20:30",
+ "luot": "2026-12-24 20:35",
  "bai": [
-  "14:01 Vĩ mô 8692: Phần lớn hợp đồng hàng hóa Trung Quốc giảm giữa phiên",
-  "14:03 Vĩ mô 8693: Ngân hàng Trung ương Thái Lan (BOT) dự báo tăng trưởng GDP năm 2026 đạt 2,5%, cao hơn mức 2,4% đưa ra hồi tháng 10",
   "14:14 Nông sản 8694: Giá ngô ổn định ở châu Âu và Biển Đen, 23/12/2026 ngô thức ăn chăn nuôi giữ ở mức 0,272 EUR/kg EXW tại Đức, không đổi so với báo giá trước",
   "14:14 Nông sản 8695: Giá ngô giảm ảnh hưởng nguồn cung Nam Mỹ, 23/12/2026 ngô giao dịch yếu hơn với giá EXW tại Đức ở mức 0,272 EUR/kg, do triển vọng vụ mùa Brazil và Argentina khả…",
   "14:16 Nông sản 8696: Trung Quốc ủng hộ đàm phán hòa bình Ukraine, sẵn sàng bảo vệ chuỗi cung ứng toàn cầu",
@@ -3212,6 +3210,8 @@
   "19:56 Nguyên liệu công nghiệp 9098: Giá dầu cọ Malaysia tăng gần 4% trong tuần, đóng cửa cao nhất trong chín tuần",
   "19:59 Vĩ mô 9099: Theo Deutsche Bank, đường cong lợi suất trái phiếu Kho bạc Mỹ có thể dốc lên trong nửa cuối 2027",
   "20:00 Vĩ mô 9100: Giao dịch phái sinh Trung Quốc đại lục hỗn hợp khi mở phiên đêm",
-  "20:25 Vĩ mô 9101: Chênh lệch lợi suất trái phiếu hạng CCC đạt mức tương đương thời kỳ suy thoái"
+  "20:25 Vĩ mô 9101: Chênh lệch lợi suất trái phiếu hạng CCC đạt mức tương đương thời kỳ suy thoái",
+  "20:31 Kim loại 9102: Thiếc tại London tăng thêm 2% trong phiên, giao dịch ở mức 42.050 USD/tấn",
+  "20:34 Năng lượng 9103: Macron (Tổng thống Pháp): Tái khẳng định cam kết đảm bảo tự do hàng hải hoàn toàn qua eo biển Hormuz và bảo đảm thanh tra viên IAEA được tiến hành kiểm tra tại…"
  ]
 }
