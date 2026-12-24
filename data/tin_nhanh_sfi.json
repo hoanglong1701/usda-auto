@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16167,
+  "SFI Thông tin FA": 16169,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2223
  },
  "hash": [
-  "d1115fc44929",
-  "ccffb3a8922c",
   "fe2584085b6e",
   "d1a05f03fab7",
   "f3bae16f54d7",
@@ -3009,12 +3007,12 @@
   "f7b1bf00a593",
   "01abe662129c",
   "198c58ed4070",
-  "f44ecbe99882"
+  "f44ecbe99882",
+  "d1f2cc5a01ce",
+  "098ffdf4aa48"
  ],
- "luot": "2026-12-24 12:40",
+ "luot": "2026-12-24 12:45",
  "bai": [
-  "03:36 Năng lượng 8634: Hai tàu chở dầu va mìn hải quân ở đông eo biển Hormuz, mất khả năng đi lại",
-  "04:42 Năng lượng 8636: Theo API, tồn kho dầu thô Mỹ trong tuần kết thúc 18/12 tăng 2,484 triệu thùng (dự báo: giảm 260.000 thùng; kỳ trước: giảm 1,432 triệu thùng)",
   "04:43 Năng lượng 8637: Theo API, tồn kho xăng Mỹ trong tuần kết thúc 18/12 tăng 4,056 triệu thùng (dự báo: tăng 1,81 triệu thùng; kỳ trước: tăng 495.000 thùng)",
   "04:43 Năng lượng 8638: Theo API, tồn kho dầu sưởi Mỹ trong tuần kết thúc 18/12 tăng 223.000 thùng (kỳ trước: tăng 398.000 thùng)",
   "04:43 Năng lượng 8639: Số liệu API tuần kết thúc 18/12 ở Mỹ: API nhập khẩu dầu thô: 0,556M | trước -0,980M",
@@ -3212,6 +3210,8 @@
   "11:50 Nông sản 8931: Giá gạo tăng mạnh nhưng nông dân Thái Lan đối mặt áp lực cắt giảm diện tích gieo trồng",
   "12:07 Năng lượng 8932: Theo Financial Times, Mỹ có kế hoạch bán khí tự nhiên hóa lỏng (LNG) trị giá 45 tỷ USD cho châu Âu",
   "12:11 Năng lượng 8956: Mỹ lên kế hoạch bán LNG trị giá 45 tỷ USD cho châu Âu trong 13 năm khi lệnh cấm đối với Nga có hiệu lực",
-  "12:33 Nguyên liệu công nghiệp 8957: Dầu cọ Malaysia hướng tới tuần tăng thứ hai liên tiếp"
+  "12:33 Nguyên liệu công nghiệp 8957: Dầu cọ Malaysia hướng tới tuần tăng thứ hai liên tiếp",
+  "12:41 Năng lượng 8958: Theo dữ liệu chính phủ Saudi Arabia, xuất khẩu dầu mỏ của nước này trong tháng 10 tăng 48,9%",
+  "12:42 Năng lượng 8959: Theo chính phủ Saudi Arabia, xuất khẩu dầu mỏ tháng 10 tăng 48,9%, xuất khẩu hàng hóa tăng 28,9%"
  ]
 }
