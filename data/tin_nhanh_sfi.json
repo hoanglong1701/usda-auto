@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16180,
+  "SFI Thông tin FA": 16182,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2226
+  "SFI Thông tin Nông sản": 2227
  },
  "hash": [
-  "63ccfb4af2ce",
-  "c7738b2ba8bb",
   "9388f33dc6f9",
   "2d7411cc9aac",
   "534e5520119e",
@@ -3009,12 +3007,12 @@
   "bfef15a39821",
   "e7073c0b268c",
   "9e7d5b5892b2",
-  "343a938f85b4"
+  "343a938f85b4",
+  "429cef2ddef5",
+  "0eebad449ff6"
  ],
- "luot": "2026-12-24 14:10",
+ "luot": "2026-12-24 14:15",
  "bai": [
-  "05:24 Năng lượng 8646: Thủ tướng Iraq cho biết Iraq sẽ không dung thứ các cuộc tấn công nhằm vào an ninh và tài nguyên",
-  "05:27 Năng lượng 8647: Fujimori: Chính phủ Peru sẽ tuyên bố tình trạng khẩn cấp hệ thống điện quốc gia do nhu cầu năng lượng tăng vọt từ nhiệt độ leo thang",
   "05:31 Năng lượng 8648: Iraq thành lập ủy ban do Hadi al-Amiri thân Iran đứng đầu để giám sát các vụ tấn công tàu chở dầu Iraq",
   "06:18 Nông sản 8649: Theo IMF, Ukraine đã đảm bảo cam kết tài trợ cho 12 tháng tới; khoảng trống tài chính 2026-29 nới rộng",
   "06:52 Vĩ mô 8650: Biên bản họp Ngân hàng Trung ương Nhật Bản: một số thành viên cho rằng cần thêm thời gian để đánh giá rủi ro đối với nền kinh tế và giá cả, cũng như điều kiện…",
@@ -3212,6 +3210,8 @@
   "13:31 Năng lượng 8965: Truyền thông nhà nước Iran cho biết Lực lượng Vệ binh Cách mạng Hồi giáo (IRGC) Hải quân đã phá hủy một tàu mặt nước không người lái của Mỹ tại eo biển Hormuz",
   "13:38 Nguyên liệu công nghiệp 8966: Ngân hàng Thế giới dự báo giá ca cao sẽ tăng 10% trong năm 2027 sau khi giảm 37% trong năm 2026, trong khi giá cà phê và trà giảm bớt",
   "14:01 Vĩ mô 8967: Hợp đồng tương lai Trung Quốc chủ yếu giảm vào giữa phiên dầu nhiên liệu lưu huỳnh thấp (LU) và dầu thô SC giảm hơn 5%",
-  "14:05 Năng lượng 8968: Trung Quốc giảm giá xăng dầu bán lẻ từ nửa đêm 24/12"
+  "14:05 Năng lượng 8968: Trung Quốc giảm giá xăng dầu bán lẻ từ nửa đêm 24/12",
+  "14:12 Nông sản 8969: Mandate B16 của Brazil có thể gây áp lực giảm thêm lên giá khô đậu tương toàn cầu",
+  "14:15 Vĩ mô 8970: MOFCOM: Trung Quốc không phải là nguồn gốc các vấn đề của châu Âu, mà là đối tác trong việc giải quyết chúng"
  ]
 }
