@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16239,
+  "SFI Thông tin FA": 16241,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2237
+  "SFI Thông tin Nông sản": 2239
  },
  "hash": [
-  "4304f462e0fd",
-  "75d22a42345b",
   "8fa1abde3848",
   "2a5c27db9e53",
   "16e279f62156",
@@ -3009,12 +3007,12 @@
   "5b906872503c",
   "50bd454ef6bb",
   "93caaf4e57f5",
-  "876427b08806"
+  "876427b08806",
+  "64cafb1261c2",
+  "3acdaa4fdca0"
  ],
- "luot": "2026-12-24 21:15",
+ "luot": "2026-12-24 21:20",
  "bai": [
-  "14:16 Nông sản 8696: Trung Quốc ủng hộ đàm phán hòa bình Ukraine, sẵn sàng bảo vệ chuỗi cung ứng toàn cầu",
-  "14:31 Kim loại 8697: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,32% xuống 778,1 nhân dân tệ/gram khi đóng cửa phiên thứ Tư ngày 23/12, trong khi bạc T+D giảm 1,45% xuống…",
   "14:46 Vĩ mô 8698: Doanh số bán lẻ xe NEV Trung Quốc giảm 4% so với cùng kỳ trong 20 ngày đầu tháng 12",
   "14:48 Năng lượng 8699: Theo Press TV, Iran cho biết hai tàu chở dầu đã trúng mìn gần Hormuz",
   "15:24 Nguyên liệu công nghiệp 8700: Các yêu cầu môi trường khắt khe hơn có thể định hình lại dòng chảy thương mại dầu cọ toàn cầu",
@@ -3212,6 +3210,8 @@
   "20:31 Kim loại 9102: Thiếc tại London tăng thêm 2% trong phiên, giao dịch ở mức 42.050 USD/tấn",
   "20:34 Năng lượng 9103: Macron (Tổng thống Pháp): Tái khẳng định cam kết đảm bảo tự do hàng hải hoàn toàn qua eo biển Hormuz và bảo đảm thanh tra viên IAEA được tiến hành kiểm tra tại…",
   "20:37 Năng lượng 9104: Gazprom của Nga: Đã cung cấp 39,5 tỷ mét khối khí đốt cho Trung Quốc qua đường ống Sức mạnh Siberia trong năm 2026",
-  "20:54 Nông sản 9105: Romania chiếm hơn một phần ba lượng lúa mì xuất khẩu của EU trong niên vụ 2026/27"
+  "20:54 Nông sản 9105: Romania chiếm hơn một phần ba lượng lúa mì xuất khẩu của EU trong niên vụ 2026/27",
+  "21:18 Nông sản 9106: Các hạn chế nhập khẩu thịt bò Brazil của EU đang thúc đẩy lượng xuất khẩu từ Uruguay và Argentina tăng lên",
+  "21:20 Nông sản 9107: Lúa mì Euronext nhích lên khi Nga kéo dài miễn thuế xuất khẩu ngũ cốc"
  ]
 }
