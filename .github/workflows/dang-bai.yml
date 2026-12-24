@@ -18,30 +18,51 @@ concurrency:
 permissions:
   contents: write
 
+# Moi lan chay GitHub cap mot may co IP khac nhau, thinh thoang IP do khong ket noi duoc toi web (bi cat o 35 phut, mat ca luot).
+# Vi vay buoc dau tien thu ket noi; khong duoc thi job ket thuc som va job sau (may khac, IP khac) chay lai cung cac buoc do.
 jobs:
-  run:
+  may1:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    env:
+    outputs:
+      ok: ${{ steps.net.outputs.ok }}
+    env: &env
       WP_URL: ${{ secrets.WP_URL }}
       WP_USER: ${{ secrets.WP_USER }}
       WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
-    steps:
+    steps: &buoc
+      - name: Kiem tra ket noi web
+        id: net
+        run: |
+          ok=false
+          for i in 1 2 3; do
+            if curl -sS -o /dev/null --connect-timeout 12 -m 40 https://giaodichhanghoa247.vn/robots.txt; then ok=true; break; fi
+            sleep 5
+          done
+          echo "ok=$ok" >> "$GITHUB_OUTPUT"
+          if [ "$ok" = "false" ]; then
+            echo "::warning::May nay khong ket noi duoc toi web"
+            if [ "$GITHUB_JOB" = "may4" ]; then echo "::error::Da thu 4 may deu khong vao duoc web"; exit 1; fi
+          fi
       - uses: actions/checkout@v4
+        if: steps.net.outputs.ok == 'true'
         with:
           ref: main
       - uses: actions/setup-python@v5
+        if: steps.net.outputs.ok == 'true'
         with:
           python-version: "3.12"
           cache: pip
       - run: pip install -q -r requirements.txt
+        if: steps.net.outputs.ok == 'true'
       - name: Dang bai
+        if: steps.net.outputs.ok == 'true'
         run: python dang_bai.py
       - name: Ve anh dai dien ban tin
-        if: always()
+        if: always() && steps.net.outputs.ok == 'true'
         run: python -c "import ban_tin_anh; print(ban_tin_anh.run())"
       - name: Luu ket qua
-        if: always()
+        if: always() && steps.net.outputs.ok == 'true'
         run: |
           git config user.name "gd-bot"
           git config user.email "gd-bot@users.noreply.github.com"
@@ -52,3 +73,33 @@ jobs:
             for i in 1 2 3 4 5; do git pull --rebase -q && git push && ok=1 && break; sleep 5; done
             [ "$ok" = "1" ] || { echo "::error::Khong luu duoc ket qua len GitHub"; exit 1; }
           fi
+
+  may2:
+    needs: may1
+    if: needs.may1.outputs.ok == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      ok: ${{ steps.net.outputs.ok }}
+    env: *env
+    steps: *buoc
+
+  may3:
+    needs: may2
+    if: needs.may2.outputs.ok == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      ok: ${{ steps.net.outputs.ok }}
+    env: *env
+    steps: *buoc
+
+  may4:
+    needs: may3
+    if: needs.may3.outputs.ok == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      ok: ${{ steps.net.outputs.ok }}
+    env: *env
+    steps: *buoc
