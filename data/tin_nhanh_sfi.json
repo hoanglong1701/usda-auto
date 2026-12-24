@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16261,
+  "SFI Thông tin FA": 16262,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2242
  },
  "hash": [
-  "74e15f7388ed",
   "ce303d91aff2",
   "6c94aaa89c4b",
   "51844b704df8",
@@ -3009,11 +3008,11 @@
   "27a0db6fa272",
   "1ccbc20a92ed",
   "f8a3797b7a53",
-  "ed3c21134b4c"
+  "ed3c21134b4c",
+  "da5393841337"
  ],
- "luot": "2026-12-25 00:30",
+ "luot": "2026-12-25 00:36",
  "bai": [
-  "16:32 Kim loại 8710: Quỹ HuAn: Fed gần kết thúc chu kỳ tăng lãi suất; cơ hội phân bổ vàng được chú ý",
   "16:49 Năng lượng 8713: Theo dữ liệu được dẫn lại, xuất khẩu bốn loại dầu thô chính của Nigeria dự kiến trung bình 818.000 thùng/ngày trong tháng 2, giảm từ 911.000 thùng/ngày của…",
   "16:50 Nông sản 8718: Xuất khẩu ngô yếu của Mỹ làm gia tăng kỳ vọng nguồn cung toàn cầu sẽ dồi dào hơn",
   "17:00 Năng lượng 8725: Novak (Phó Thủ tướng Nga): Nga giữ nguyên dự báo sản lượng dầu năm 2026 ở mức 494 triệu tấn, dù sản lượng thực tế có thể khác biệt phần nào so với kỳ vọng",
@@ -3212,6 +3211,7 @@
   "22:13 Nông sản 9115: Armenia gia hạn lệnh cấm xuất khẩu lúa mì ra ngoài Liên minh Kinh tế Á-Âu (EAEU) đến tháng 7/2027",
   "22:51 Nông sản 9116: Hiệp hội năng lượng mặt trời cho rằng Luật Nông nghiệp 2026 sẽ giúp nông dân giảm chi phí năng lượng",
   "23:19 Vĩ mô 9117: Tỷ giá USD/JPY tăng trên mức 162, tăng 0,12% trong phiên",
-  "23:40 Vĩ mô 9118: Theo kết quả đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tuần ngày 24/12, lãi suất cao nhất ở mức 4,165%"
+  "23:40 Vĩ mô 9118: Theo kết quả đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tuần ngày 24/12, lãi suất cao nhất ở mức 4,165%",
+  "00:31 Vĩ mô 9119: Nhà Trắng cho biết Tổng thống Trump đã ký bản ghi nhớ chỉ đạo chính quyền rà soát các quyền hạn tổng thống hiện có nhằm bảo vệ việc làm cổ cồn trắng của Mỹ…"
  ]
 }
