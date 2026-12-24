@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16238,
+  "SFI Thông tin FA": 16239,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2236
+  "SFI Thông tin Nông sản": 2237
  },
  "hash": [
-  "194cf359d546",
   "4304f462e0fd",
   "75d22a42345b",
   "8fa1abde3848",
@@ -3009,11 +3008,11 @@
   "d71e08e1f615",
   "5b906872503c",
   "50bd454ef6bb",
-  "93caaf4e57f5"
+  "93caaf4e57f5",
+  "876427b08806"
  ],
- "luot": "2026-12-24 20:50",
+ "luot": "2026-12-24 20:55",
  "bai": [
-  "14:14 Nông sản 8695: Giá ngô giảm ảnh hưởng nguồn cung Nam Mỹ, 23/12/2026 ngô giao dịch yếu hơn với giá EXW tại Đức ở mức 0,272 EUR/kg, do triển vọng vụ mùa Brazil và Argentina khả…",
   "14:16 Nông sản 8696: Trung Quốc ủng hộ đàm phán hòa bình Ukraine, sẵn sàng bảo vệ chuỗi cung ứng toàn cầu",
   "14:31 Kim loại 8697: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,32% xuống 778,1 nhân dân tệ/gram khi đóng cửa phiên thứ Tư ngày 23/12, trong khi bạc T+D giảm 1,45% xuống…",
   "14:46 Vĩ mô 8698: Doanh số bán lẻ xe NEV Trung Quốc giảm 4% so với cùng kỳ trong 20 ngày đầu tháng 12",
@@ -3212,6 +3211,7 @@
   "20:25 Vĩ mô 9101: Chênh lệch lợi suất trái phiếu hạng CCC đạt mức tương đương thời kỳ suy thoái",
   "20:31 Kim loại 9102: Thiếc tại London tăng thêm 2% trong phiên, giao dịch ở mức 42.050 USD/tấn",
   "20:34 Năng lượng 9103: Macron (Tổng thống Pháp): Tái khẳng định cam kết đảm bảo tự do hàng hải hoàn toàn qua eo biển Hormuz và bảo đảm thanh tra viên IAEA được tiến hành kiểm tra tại…",
-  "20:37 Năng lượng 9104: Gazprom của Nga: Đã cung cấp 39,5 tỷ mét khối khí đốt cho Trung Quốc qua đường ống Sức mạnh Siberia trong năm 2026"
+  "20:37 Năng lượng 9104: Gazprom của Nga: Đã cung cấp 39,5 tỷ mét khối khí đốt cho Trung Quốc qua đường ống Sức mạnh Siberia trong năm 2026",
+  "20:54 Nông sản 9105: Romania chiếm hơn một phần ba lượng lúa mì xuất khẩu của EU trong niên vụ 2026/27"
  ]
 }
