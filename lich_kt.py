@@ -29,6 +29,10 @@ WASDE = "<b>Báo cáo cung cầu WASDE của USDA</b> – Cập nhật cung cầ
 STEO = "<b>Triển vọng năng lượng ngắn hạn STEO (EIA)</b> – Dự báo cung cầu và giá dầu, khí của Mỹ và thế giới."
 BAO_CAO = [("2026-11-10", 12, 0, "Nông sản", WASDE, 1), ("2026-12-10", 12, 0, "Nông sản", WASDE, 1),
            ("2026-11-10", 12, 0, "Dầu thô, ngô", STEO, 0), ("2026-12-08", 12, 0, "Dầu thô, ngô", STEO, 0)]
+WASDE_2027 = ["01-12", "02-10", "03-10", "04-09", "05-12", "06-11", "07-09", "08-12", "09-10", "10-08", "11-10", "12-10"]
+STEO_2027 = ["01-12", "02-09", "03-09", "04-06", "05-11", "06-08", "07-07", "08-10", "09-08", "10-13", "11-09", "12-07"]
+BAO_CAO += [("2027-" + d, 12, 0, "Nông sản", WASDE, 1) for d in WASDE_2027]
+BAO_CAO += [("2027-" + d, 12, 0, "Dầu thô, ngô", STEO, 0) for d in STEO_2027]
 # ten tin ForexFactory -> tieng Viet
 TEN = [
     (r"^Core CPI m/m$", "CPI lõi (tháng/tháng)"), (r"^CPI m/m$", "CPI (tháng/tháng)"), (r"^CPI y/y$", "CPI (năm/năm)"),
