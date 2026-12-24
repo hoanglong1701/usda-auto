@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16147,
+  "SFI Thông tin FA": 16151,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2218
+  "SFI Thông tin Nông sản": 2219
  },
  "hash": [
-  "5687b0b1d374",
-  "fc2ae46f00cd",
-  "1b8abb7b9bbd",
   "183ea99dc1ad",
   "8e2ba677d1ce",
   "3f91cd4aaa4c",
@@ -3009,13 +3006,13 @@
   "e4e84dcd3494",
   "2af0fd44bc05",
   "41c8fbe1993c",
-  "3e4ae21e1290"
+  "3e4ae21e1290",
+  "1385165c11f6",
+  "c7699858e8fe",
+  "d6f5b603a3b4"
  ],
- "luot": "2026-12-24 09:00",
+ "luot": "2026-12-24 09:19",
  "bai": [
-  "22:45 Nông sản 8614: Xuất khẩu lúa mì mềm của EU niên vụ 2026/27 đến ngày 20/12 tăng 7%",
-  "23:32 Vĩ mô 8615: Theo đấu giá trái phiếu Kho bạc Mỹ kỳ hạn 1 năm, lợi suất cao nhất được chấp nhận là 4,515%, tăng từ mức 4,37% trước đó",
-  "23:32 Vĩ mô 8616: Tỷ lệ cầu/cung trong phiên đấu giá trái phiếu Mỹ kỳ hạn 1 năm ngày 22/12 đạt 3,25, tăng từ 3.04",
   "23:32 Vĩ mô 8617: Theo đấu giá trái phiếu Kho bạc Mỹ kỳ hạn 6 tuần đến ngày 22/12, lợi suất cao nhất là 4,22%, so với 4,14% trước đó",
   "23:54 Nguyên liệu công nghiệp 8618: Giá cà phê Arabica giảm do tồn kho dồi dào",
   "00:13 Kim loại 8619: Bộ trưởng Khai khoáng Chile cho biết thông tin hiện có không cho thấy nguy cơ sập đập chứa chất thải tại mỏ đồng Los Bronces của Anglo American sắp xảy ra",
@@ -3212,6 +3209,9 @@
   "08:16 Năng lượng 8885: Hợp đồng than cốc luyện kim Trung Quốc tăng mạnh trong phiên",
   "08:22 Vĩ mô 8886: PBOC đã thực hiện 58,5 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm ngày hôm nay, với tổng giá trị chào mua và trả thưởng là 58,5 tỷ nhân dân tệ",
   "08:50 Vĩ mô 8887: Nhật Bản dự kiến tăng gấp đôi phát hành trái phiếu chính phủ JGB cho nhà đầu tư cá nhân",
-  "08:57 Năng lượng 8888: Giá dầu giảm khi lo ngại nguồn cung hạ nhiệt sau khi Trump loại trừ khả năng hành động ngay lập tức nhằm vào Iran"
+  "08:57 Năng lượng 8888: Giá dầu giảm khi lo ngại nguồn cung hạ nhiệt sau khi Trump loại trừ khả năng hành động ngay lập tức nhằm vào Iran",
+  "09:00 Năng lượng 8889: Houthi tuyên bố tấn công tháp chưng cất tại nhà máy lọc dầu Yanbu, Saudi Arabia",
+  "09:02 Năng lượng 8890: Lực lượng Houthi cho biết đã tấn công một nhà máy lọc dầu tại Riyadh, Saudi Arabia. Thông tin này chưa được xác nhận độc lập",
+  "09:02 Nguyên liệu công nghiệp 8891: MSPO tập trung phát triển tiêu chuẩn chứng nhận mới nhằm nâng cao năng lực cạnh tranh của ngành dầu cọ"
  ]
 }
