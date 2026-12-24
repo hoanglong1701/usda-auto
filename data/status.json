@@ -245,9 +245,10 @@
   "msg": "dung khung Tuần 02/11 – 06/11/2026 (19 dong)"
  },
  "ban_tin_anh": {
-  "ok": true,
-  "at": "2026-12-23T11:29:32Z",
-  "msg": "khong co bai can anh"
+  "ok": false,
+  "at": "2026-12-24T04:20:19Z",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='giaodichhanghoa247.vn', port=443): Max retries exceeded with url: /index.php/wp-json/wp/v2/categories?slug=ban-tin&_fields=id (Caused by ConnectTimeoutError(<HTTPSConnection(host='giaodichhanghoa247.vn', port=443) at 0x7fd30ca38fe0>, 'Connection to giaodichhanghoa247.vn timed out. (connect timeout=60)'))",
+  "trace": "uto/run.py\", line 144, in main\n    msg = fn()\n          ^^^^\n  File \"/home/runner/work/usda-auto/usda-auto/ban_tin_anh.py\", line 266, in run\n    r = s.get(base + \"/categories\", params={\"slug\": \"ban-tin\", \"_fields\": \"id\"}, timeout=60)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 717, in send\n    raise ConnectTimeout(e, request=request)\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='giaodichhanghoa247.vn', port=443): Max retries exceeded with url: /index.php/wp-json/wp/v2/categories?slug=ban-tin&_fields=id (Caused by ConnectTimeoutError(<HTTPSConnection(host='giaodichhanghoa247.vn', port=443) at 0x7fd30ca38fe0>, 'Connection to giaodichhanghoa247.vn timed out. (connect timeout=60)'))\n"
  },
  "lai_suat_fed": {
   "ok": true,
