@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16264,
+  "SFI Thông tin FA": 16265,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2242
  },
  "hash": [
-  "6c94aaa89c4b",
   "51844b704df8",
   "20e890329885",
   "4ccdf95ce681",
@@ -3009,11 +3008,11 @@
   "f8a3797b7a53",
   "ed3c21134b4c",
   "da5393841337",
-  "ff1da53de910"
+  "ff1da53de910",
+  "42539792dd1c"
  ],
- "luot": "2026-12-25 00:55",
+ "luot": "2026-12-25 01:14",
  "bai": [
-  "16:50 Nông sản 8718: Xuất khẩu ngô yếu của Mỹ làm gia tăng kỳ vọng nguồn cung toàn cầu sẽ dồi dào hơn",
   "17:00 Năng lượng 8725: Novak (Phó Thủ tướng Nga): Nga giữ nguyên dự báo sản lượng dầu năm 2026 ở mức 494 triệu tấn, dù sản lượng thực tế có thể khác biệt phần nào so với kỳ vọng",
   "17:01 Năng lượng 8726: Novak (Phó Thủ tướng Nga): Sản lượng khí tự nhiên dự kiến đạt 686 tỷ mét khối trong năm 2026, sản lượng LNG dự báo đạt 42-43 tỷ mét khối",
   "17:02 Vĩ mô 8727: Theo PBOC, lãi suất repo thế chấp qua đêm liên ngân hàng (R001) tháng 11 trung bình 1,35%, tăng 3 điểm cơ bản so với tháng 10",
@@ -3212,6 +3211,7 @@
   "23:19 Vĩ mô 9117: Tỷ giá USD/JPY tăng trên mức 162, tăng 0,12% trong phiên",
   "23:40 Vĩ mô 9118: Theo kết quả đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tuần ngày 24/12, lãi suất cao nhất ở mức 4,165%",
   "00:31 Vĩ mô 9119: Nhà Trắng cho biết Tổng thống Trump đã ký bản ghi nhớ chỉ đạo chính quyền rà soát các quyền hạn tổng thống hiện có nhằm bảo vệ việc làm cổ cồn trắng của Mỹ…",
-  "00:46 Năng lượng 9120: Theo Cơ quan Thương mại Hàng hải Anh (UKMTO), thuyền trưởng một tàu chở dầu báo cáo tàu gặp sự cố an ninh hàng hải khi đang hoàn tất hành trình rời eo biển…"
+  "00:46 Năng lượng 9120: Theo Cơ quan Thương mại Hàng hải Anh (UKMTO), thuyền trưởng một tàu chở dầu báo cáo tàu gặp sự cố an ninh hàng hải khi đang hoàn tất hành trình rời eo biển…",
+  "00:56 Năng lượng 9122: Tàu chở dầu thứ 12 không tuân thủ bị trúng thủy lôi và bốc cháy tại eo biển Hormuz"
  ]
 }
