@@ -10,6 +10,10 @@ on:
   schedule:
     - cron: "10,40 0 * * 1-6"
   workflow_dispatch:
+    inputs:
+      gia_lap_hong:
+        description: "Thu nghiem: so may dau coi nhu khong vao duoc web (0-3)"
+        default: "0"
 
 concurrency:
   group: gdhh247-dang-bai
@@ -33,9 +37,12 @@ jobs:
     steps: &buoc
       - name: Kiem tra ket noi web
         id: net
+        env:
+          GIA_LAP: ${{ github.event.inputs.gia_lap_hong || '0' }}
         run: |
           ok=false
           for i in 1 2 3; do
+            if [ "${GITHUB_JOB#may}" -le "$GIA_LAP" ]; then echo "gia lap hong"; break; fi
             if curl -sS -o /dev/null --connect-timeout 12 -m 40 https://giaodichhanghoa247.vn/robots.txt; then ok=true; break; fi
             sleep 5
           done
