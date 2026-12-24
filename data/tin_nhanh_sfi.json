@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16187,
+  "SFI Thông tin FA": 16189,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2227
  },
  "hash": [
-  "2d7411cc9aac",
   "534e5520119e",
   "bb035be464d8",
   "5ce9f2876248",
@@ -3009,11 +3008,11 @@
   "343a938f85b4",
   "429cef2ddef5",
   "0eebad449ff6",
-  "ab4925f6dfb9"
+  "ab4925f6dfb9",
+  "77b3331ae548"
  ],
- "luot": "2026-12-24 14:50",
+ "luot": "2026-12-24 14:55",
  "bai": [
-  "06:18 Nông sản 8649: Theo IMF, Ukraine đã đảm bảo cam kết tài trợ cho 12 tháng tới; khoảng trống tài chính 2026-29 nới rộng",
   "06:52 Vĩ mô 8650: Biên bản họp Ngân hàng Trung ương Nhật Bản: một số thành viên cho rằng cần thêm thời gian để đánh giá rủi ro đối với nền kinh tế và giá cả, cũng như điều kiện…",
   "06:52 Vĩ mô 8651: Biên bản họp Ngân hàng Trung ương Nhật Bản (BOJ)",
   "06:53 Vĩ mô 8652: Biên bản BOJ: các thành viên đồng ý ngân hàng trung ương nên tiếp tục tăng lãi suất",
@@ -3212,6 +3211,7 @@
   "14:05 Năng lượng 8968: Trung Quốc giảm giá xăng dầu bán lẻ từ nửa đêm 24/12",
   "14:12 Nông sản 8969: Mandate B16 của Brazil có thể gây áp lực giảm thêm lên giá khô đậu tương toàn cầu",
   "14:15 Vĩ mô 8970: MOFCOM: Trung Quốc không phải là nguồn gốc các vấn đề của châu Âu, mà là đối tác trong việc giải quyết chúng",
-  "14:30 Kim loại 8971: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,04% lên 785,3 nhân dân tệ/gram khi đóng cửa thứ Năm. Bạc T+D tăng 2,75% lên 10.130 nhân dân tệ/kg"
+  "14:30 Kim loại 8971: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,04% lên 785,3 nhân dân tệ/gram khi đóng cửa thứ Năm. Bạc T+D tăng 2,75% lên 10.130 nhân dân tệ/kg",
+  "14:54 Kim loại 8973: Anglo American kéo dài đóng cửa mỏ đồng Los Bronces ở Chile thêm 15 ngày làm việc"
  ]
 }
