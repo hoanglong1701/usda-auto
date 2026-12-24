@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16226,
+  "SFI Thông tin FA": 16227,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2232
+  "SFI Thông tin Nông sản": 2233
  },
  "hash": [
-  "9917b40078f2",
   "d89c3bb71c78",
   "58cc82f9365f",
   "4afda03f5402",
@@ -3009,11 +3008,11 @@
   "4258ee2df4e1",
   "1b5dee472c3b",
   "406d66a62dd8",
-  "8df5cb52d294"
+  "8df5cb52d294",
+  "cb48a9edd077"
  ],
- "luot": "2026-12-24 19:40",
+ "luot": "2026-12-24 19:45",
  "bai": [
-  "13:29 Nông sản 8686: Nga phát động tấn công quy mô lớn vào Ukraine trước khi lệnh ngừng bắn dịp lễ có hiệu lực",
   "13:30 Vĩ mô 8687: Khảo sát cho thấy dự báo về đồng yên năm 2027 phân hóa mạnh, dao động từ 145 đến 170 yên/USD",
   "13:34 Vĩ mô 8688: Xác suất lãi suất của Ngân hàng Anh (BoE): theo dữ liệu thị trường về các kịch bản lãi suất chính sách của BoE",
   "13:37 Năng lượng 8689: Ifo: Ngành hóa chất Đức đối mặt thách thức nghiêm trọng trong năm 2027 khi chi phí năng lượng cao làm sâu thêm áp lực cơ cấu",
@@ -3212,6 +3211,7 @@
   "19:07 Năng lượng 9092: Giá khí tự nhiên châu Âu giảm tới 5%, xuống còn 63,12 euro/MWh",
   "19:29 Vĩ mô 9093: Swissquote: Lộ trình chính sách của Fed là yếu tố then chốt quyết định USD có duy trì đà mạnh trong năm 2027",
   "19:38 Nguyên liệu công nghiệp 9094: Giá dầu cọ Malaysia tiếp tục tăng nhờ nhu cầu xuất khẩu mạnh",
-  "19:38 Vĩ mô 9095: Thủ tướng Ukraine cho biết 1,2 tỷ USD tài trợ của WBG, được Anh bảo lãnh, phân bổ cho ngân sách nhà nước"
+  "19:38 Vĩ mô 9095: Thủ tướng Ukraine cho biết 1,2 tỷ USD tài trợ của WBG, được Anh bảo lãnh, phân bổ cho ngân sách nhà nước",
+  "19:42 Nông sản 9096: Lợi nhuận thấp có thể hạn chế diện tích gieo trồng lúa mì ở châu Âu và vùng Biển Đen trong năm 2027"
  ]
 }
