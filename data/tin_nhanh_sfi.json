@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16144,
+  "SFI Thông tin FA": 16145,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2218
  },
  "hash": [
-  "552e44c048a3",
   "b316865d8a14",
   "5687b0b1d374",
   "fc2ae46f00cd",
@@ -3009,11 +3008,11 @@
   "78c451ef7e84",
   "c2ebef5e9283",
   "e4e84dcd3494",
-  "2af0fd44bc05"
+  "2af0fd44bc05",
+  "41c8fbe1993c"
  ],
- "luot": "2026-12-24 08:50",
+ "luot": "2026-12-24 08:55",
  "bai": [
-  "22:27 Nông sản 8612: Sitharaman (Bộ trưởng Tài chính Ấn Độ): Nguồn cung phân bón không thiếu hụt, và sản lượng urê trong nước đang tăng, dù sản xuất phân bón vẫn phụ thuộc vào…",
   "22:27 Năng lượng 8613: UAE tìm mua tàu chở LNG cũ để bảo đảm xuất khẩu khí đốt trong bối cảnh chiến sự Iran",
   "22:45 Nông sản 8614: Xuất khẩu lúa mì mềm của EU niên vụ 2026/27 đến ngày 20/12 tăng 7%",
   "23:32 Vĩ mô 8615: Theo đấu giá trái phiếu Kho bạc Mỹ kỳ hạn 1 năm, lợi suất cao nhất được chấp nhận là 4,515%, tăng từ mức 4,37% trước đó",
@@ -3212,6 +3211,7 @@
   "08:00 Kim loại 8882: Giá vàng giao dịch thực tế (T+D) tại Sở Giao dịch Vàng Thượng Hải tăng 0,33% lên 779,76 nhân dân tệ/gram, bạc T+D tăng 1,3% lên 9.987 nhân dân tệ/kg trong…",
   "08:08 Nông sản 8883: Hợp đồng tương lai đậu tương phục hồi",
   "08:16 Năng lượng 8885: Hợp đồng than cốc luyện kim Trung Quốc tăng mạnh trong phiên",
-  "08:22 Vĩ mô 8886: PBOC đã thực hiện 58,5 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm ngày hôm nay, với tổng giá trị chào mua và trả thưởng là 58,5 tỷ nhân dân tệ"
+  "08:22 Vĩ mô 8886: PBOC đã thực hiện 58,5 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm ngày hôm nay, với tổng giá trị chào mua và trả thưởng là 58,5 tỷ nhân dân tệ",
+  "08:50 Vĩ mô 8887: Nhật Bản dự kiến tăng gấp đôi phát hành trái phiếu chính phủ JGB cho nhà đầu tư cá nhân"
  ]
 }
