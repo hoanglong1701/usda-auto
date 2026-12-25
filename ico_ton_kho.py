@@ -56,7 +56,8 @@ def doc(thang, nam):
         return None
     try:
         for p in PdfReader(io.BytesIO(r.content)).pages:
-            t = p.extract_text() or ""
+            # tu 11/2026 PDF cua ICO dung chu ghep "\ufb01" trong "Certified"
+            t = (p.extract_text() or "").replace("\ufb01", "fi").replace("\ufb02", "fl")
             if "ertified stocks on the New York" in t:
                 x = bang(t)
                 if x:
