@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16327,
+  "SFI Thông tin FA": 16330,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2253
  },
  "hash": [
-  "c68079d8dc94",
-  "3a307427c97b",
-  "e4e2d4bad767",
   "befb760c7205",
   "6e4a06b1bb31",
   "5e954a782c51",
@@ -3009,13 +3006,13 @@
   "8140c6ff26b3",
   "2d9902d17707",
   "41c0d2d8b6e5",
-  "4c3eadfd473f"
+  "4c3eadfd473f",
+  "da6ed8e17787",
+  "fa6e7b4bd0c2",
+  "4419708a5251"
  ],
- "luot": "2026-12-25 14:15",
+ "luot": "2026-12-25 14:20",
  "bai": [
-  "21:05 Vĩ mô 8807: Đơn đặt hàng hàng hóa vốn lõi của Mỹ tháng 11 giảm bất ngờ 1,5%, cho thấy đầu tư thiết bị doanh nghiệp có thể chậm lại",
-  "21:07 Nguyên liệu công nghiệp 8808: Sản lượng dầu cọ toàn cầu có thể giảm tới 5% trong năm 2027",
-  "21:18 Nông sản 8809: Giá lúa mì châu Âu giảm 0,95%, lúa mì Mỹ giảm 1,9% trong bối cảnh thị trường tập trung vào hoạt động tại cảng",
   "21:18 Năng lượng 8810: Theo Tasnim, quân đội Iran cho rằng một tàu chở khí đã trúng mìn tại eo biển Hormuz. Thông tin này chưa được xác nhận độc lập",
   "21:21 Kim loại 8811: ICSG: Thị trường đồng tinh luyện toàn cầu thặng dư 26.000 tấn trong tháng 10",
   "21:23 Năng lượng 8812: Ukraine tăng xuất khẩu hướng dương sang EU nhưng mất thị phần trên thị trường dầu và khô dầu",
@@ -3212,6 +3209,9 @@
   "14:01 Nguyên liệu công nghiệp 9217: Theo số liệu, diện tích trồng bông của Trung Quốc năm 2026 đạt 3,0187 triệu hécta, tăng 39.500 hécta (tương đương 1,3%) so với năm 2025",
   "14:01 Vĩ mô 9218: Hầu hết hợp đồng hàng hóa Trung Quốc giảm giữa phiên",
   "14:04 Năng lượng 9219: Ấn Độ gia hạn đến tháng 5/2027 yêu cầu nhà máy điện than nhập khẩu Mundra của Tata Power vận hành hết công suất",
-  "14:14 Nguyên liệu công nghiệp 9225: Theo Sở Giao dịch Thượng Hải, trong tuần này tồn kho đồng giảm 20.013 tấn, nhôm tăng 3.802 tấn, kẽm giảm 9.029 tấn, chì giảm 77 tấn, niken giảm 1.208 tấn…"
+  "14:14 Nguyên liệu công nghiệp 9225: Theo Sở Giao dịch Thượng Hải, trong tuần này tồn kho đồng giảm 20.013 tấn, nhôm tăng 3.802 tấn, kẽm giảm 9.029 tấn, chì giảm 77 tấn, niken giảm 1.208 tấn…",
+  "14:18 Năng lượng 9226: Eneos của Nhật Bản ngừng hoạt động ngoài kế hoạch tại tháp chưng cất dầu thô Negishi",
+  "14:18 Vĩ mô 9227: Hợp đồng tương lai trái phiếu Kho bạc Mỹ giảm giữa phiên",
+  "14:18 Vĩ mô 9228: Trung Quốc kêu gọi Mỹ không ban hành đạo luật kiểm soát xuất khẩu chip, cảnh báo đáp trả nếu thực thi"
  ]
 }
