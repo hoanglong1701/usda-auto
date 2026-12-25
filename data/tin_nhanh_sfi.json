@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16367,
+  "SFI Thông tin FA": 16368,
   "SFI - Báo cáo hàng hóa": 505,
-  "SFI Thông tin Nông sản": 2255
+  "SFI Thông tin Nông sản": 2256
  },
  "hash": [
-  "8affdc69f40e",
   "df507110ee98",
   "88e69c2e84f5",
   "0c09c3a06100",
@@ -3009,11 +3008,11 @@
   "729a768065e8",
   "033cf9edb8b8",
   "456cf648a36d",
-  "1a42e7872515"
+  "1a42e7872515",
+  "415dae9193f9"
  ],
- "luot": "2026-12-25 20:00",
+ "luot": "2026-12-25 20:05",
  "bai": [
-  "22:30 Năng lượng 8827: Theo EIA, tồn kho dầu thô tại Cushing (Oklahoma) trong tuần kết thúc 18/12 tăng 1,218 triệu thùng, sau khi giảm 257.000 thùng trong tuần trước",
   "22:30 Năng lượng 8828: Theo EIA, dự trữ dầu chiến lược (SPR) của Mỹ trong tuần kết thúc 18/12 giảm 3,661 triệu thùng, so với mức giảm 3,964 triệu thùng của tuần trước",
   "22:31 Năng lượng 8829: Tỷ lệ sử dụng công suất nhà máy lọc dầu Mỹ trong tuần kết thúc ngày 18/12 đạt 98,2%, so với mức dự báo 96,7% và 96,9% của kỳ trước",
   "22:31 Năng lượng 8830: Theo EIA, nhu cầu dầu thô ngầm định của Mỹ trong tuần kết thúc 18/12 đạt 20,529 triệu thùng/ngày, tăng từ mức 19,998 triệu thùng/ngày",
@@ -3212,6 +3211,7 @@
   "19:10 Nông sản 9257: Vụ thu hoạch tại Brazil gây áp lực giảm giá đậu tương toàn cầu",
   "19:39 Năng lượng 9258: Phát ngôn viên IRGC cho biết xuất khẩu dầu thô chiếm dưới 10% sản lượng kinh tế của Iran",
   "19:47 Năng lượng 9259: Phát ngôn viên IRGC Mohebbi cho biết Iran sẽ nhắm vào các trung tâm dữ liệu AI của Mỹ nếu Mỹ không kích trở lại",
-  "19:58 Năng lượng 9260: Tàu chở nhiên liệu bị không kích tại cảng Ras Isa, Yemen"
+  "19:58 Năng lượng 9260: Tàu chở nhiên liệu bị không kích tại cảng Ras Isa, Yemen",
+  "20:00 Vĩ mô 9261: Giá các hợp đồng tương lai trong nước Trung Quốc chủ yếu giảm khi mở phiên đêm"
  ]
 }
