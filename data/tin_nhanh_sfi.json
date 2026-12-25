@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16369,
+  "SFI Thông tin FA": 16371,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2256
  },
  "hash": [
-  "df507110ee98",
-  "88e69c2e84f5",
   "0c09c3a06100",
   "12d779c3de60",
   "d0d6cfc293bc",
@@ -3009,12 +3007,12 @@
   "033cf9edb8b8",
   "456cf648a36d",
   "1a42e7872515",
-  "415dae9193f9"
+  "415dae9193f9",
+  "612fedbd6427",
+  "805963ca9119"
  ],
- "luot": "2026-12-25 20:45",
+ "luot": "2026-12-25 21:04",
  "bai": [
-  "22:30 Năng lượng 8828: Theo EIA, dự trữ dầu chiến lược (SPR) của Mỹ trong tuần kết thúc 18/12 giảm 3,661 triệu thùng, so với mức giảm 3,964 triệu thùng của tuần trước",
-  "22:31 Năng lượng 8829: Tỷ lệ sử dụng công suất nhà máy lọc dầu Mỹ trong tuần kết thúc ngày 18/12 đạt 98,2%, so với mức dự báo 96,7% và 96,9% của kỳ trước",
   "22:31 Năng lượng 8830: Theo EIA, nhu cầu dầu thô ngầm định của Mỹ trong tuần kết thúc 18/12 đạt 20,529 triệu thùng/ngày, tăng từ mức 19,998 triệu thùng/ngày",
   "22:31 Năng lượng 8831: Theo EIA, nhu cầu xăng ngầm định của Mỹ trong tuần kết thúc 18/12 đạt 9,5744 triệu thùng/ngày, tăng từ mức 9,3849 triệu thùng/ngày",
   "22:31 Năng lượng 8832: Theo EIA, nhu cầu nhiên liệu chưng cất (distillate) ngầm định của Mỹ trong tuần kết thúc 18/12 đạt 5,393 triệu thùng/ngày, giảm so với mức 5,56 triệu…",
@@ -3212,6 +3210,8 @@
   "19:39 Năng lượng 9258: Phát ngôn viên IRGC cho biết xuất khẩu dầu thô chiếm dưới 10% sản lượng kinh tế của Iran",
   "19:47 Năng lượng 9259: Phát ngôn viên IRGC Mohebbi cho biết Iran sẽ nhắm vào các trung tâm dữ liệu AI của Mỹ nếu Mỹ không kích trở lại",
   "19:58 Năng lượng 9260: Tàu chở nhiên liệu bị không kích tại cảng Ras Isa, Yemen",
-  "20:00 Vĩ mô 9261: Giá các hợp đồng tương lai trong nước Trung Quốc chủ yếu giảm khi mở phiên đêm"
+  "20:00 Vĩ mô 9261: Giá các hợp đồng tương lai trong nước Trung Quốc chủ yếu giảm khi mở phiên đêm",
+  "20:47 Năng lượng 9262: Chính phủ Nga cho biết thiết bị mới tại các nhà máy dầu sẽ giúp tăng nguồn cung nhiên liệu",
+  "20:47 Năng lượng 9263: Nga cho biết các thiết bị lọc dầu mới có thể làm dịu tình trạng thiếu nhiên liệu trong nước"
  ]
 }
