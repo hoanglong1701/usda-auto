@@ -1,0 +1,16 @@
+{
+ "ten": "thu-ton-kho-rob-2512",
+ "thu": false,
+ "luc": "2026-12-25T07:39:55Z",
+ "loi": 1,
+ "viec": [
+  {
+   "ngay": "2026-12-24",
+   "kq": "da co so ngay nay, khong ghi"
+  },
+  {
+   "viec": "ton_kho_rob",
+   "loi": "ValueError: lech qua 25% so voi 2026-12-24 (6090 lo), can xem lai"
+  }
+ ]
+}
