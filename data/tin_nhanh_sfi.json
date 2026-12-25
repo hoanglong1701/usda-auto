@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16374,
+  "SFI Thông tin FA": 16375,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2258
  },
  "hash": [
-  "d0d6cfc293bc",
   "c73e8dea5e3e",
   "179d4d3e5f83",
   "0173afe536e7",
@@ -3009,11 +3008,11 @@
   "612fedbd6427",
   "805963ca9119",
   "ab8df44af503",
-  "7a86ea8adc3f"
+  "7a86ea8adc3f",
+  "d7ca57dc7258"
  ],
- "luot": "2026-12-25 21:35",
+ "luot": "2026-12-25 21:40",
  "bai": [
-  "22:31 Năng lượng 8832: Theo EIA, nhu cầu nhiên liệu chưng cất (distillate) ngầm định của Mỹ trong tuần kết thúc 18/12 đạt 5,393 triệu thùng/ngày, giảm so với mức 5,56 triệu…",
   "22:31 Năng lượng 8833: Theo EIA, dự trữ dầu chiến lược (SPR) của Mỹ trong tuần kết thúc 18/12 đạt mức thấp kỷ lục",
   "23:02 Vĩ mô 8834: Bộ Tài chính Mỹ sẽ bán 70 tỷ USD trái phiếu Kho bạc kỳ hạn 5 năm vào ngày 28/12, thanh toán vào ngày 31/12",
   "23:07 Nông sản 8835: Giá ngô futures giữ trên vùng hỗ trợ 438,06 trong bối cảnh áp lực bán dai dẳng",
@@ -3212,6 +3211,7 @@
   "20:47 Năng lượng 9262: Chính phủ Nga cho biết thiết bị mới tại các nhà máy dầu sẽ giúp tăng nguồn cung nhiên liệu",
   "20:47 Năng lượng 9263: Nga cho biết các thiết bị lọc dầu mới có thể làm dịu tình trạng thiếu nhiên liệu trong nước",
   "21:22 Nguyên liệu công nghiệp 9264: Hợp đồng tương lai cà phê giữ vùng hỗ trợ 287,88 nhờ lực mua và chỉ báo Stoch RSI ở vùng quá bán",
-  "21:28 Nguyên liệu công nghiệp 9265: Giá đường thô kỳ hạn giảm do lực bán chiếm ưu thế và điều kiện kỹ thuật quá bán"
+  "21:28 Nguyên liệu công nghiệp 9265: Giá đường thô kỳ hạn giảm do lực bán chiếm ưu thế và điều kiện kỹ thuật quá bán",
+  "21:35 Năng lượng 9266: Iran dự kiến đưa doanh thu bán dầu qua sàn năng lượng vào ngân sách 2027"
  ]
 }
