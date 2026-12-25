@@ -54,7 +54,6 @@ import tom_tat
 import doi_cache
 import indexnow_all
 import ico_ton_kho
-import xuat_khau_cp
 import iandm_ca_phe
 import gia_ngay
 import lai_suat_fed
@@ -109,7 +108,6 @@ JOBS = {
     "doi_cache_lai": doi_cache.run_back,
     "indexnow_all": indexnow_all.run,
     "ico_ton_kho": ico_ton_kho.run,
-    "xuat_khau_cp": xuat_khau_cp.run,
     "iandm_ca_phe": iandm_ca_phe.run,
     "iandm_thu": iandm_ca_phe.thu,
     "gia_ngay": gia_ngay.run,

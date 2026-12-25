@@ -7,6 +7,7 @@ Goi: {"ten": "ban-tin-2026-12-28", "thu": false, "viec": [ ... ]}   ("thu": true
            hoac {"loai": "trang", "id": 111, "vung": "kn-111", "html": "..."} (doan khuyen nghi Vang Bac tren trang 111)
   - ton_kho_rob: {"loai": "ton_kho_rob", "ngay": "2026-12-28", "lo": 6090, "nguon": "Barchart", "link": "https://..."}
            them 1 diem ton kho robusta ICE London (don vi lo) vao khoa "rob" trang du lieu 1884
+  - xk_ca_phe: {"loai": "xk_ca_phe", "xk": {...}} do xuat_khau_cp.py tao, ghi khoa "xk" trang du lieu 1884
 Moi viec kiem tra rieng: viec loi thi bo qua va bao, cac viec khac van chay. Ket qua ghi data/cho_dang_kq/<ten>.json, goi da xong thi xoa.
 Bai da dang cong khai khong bao gio bi keo ve nhap. Noi dung cu cua trang duoc luu trong data/backup.
 """
@@ -160,6 +161,38 @@ def lam_ton_kho_rob(v, thu):
     return {"ngay": v["ngay"], "lo": lo, "kq": "thu: hop le" if thu else "da ghi"}
 
 
+def lam_xk_ca_phe(v, thu):
+    """Xuat khau ca phe Viet Nam theo thang (xuat_khau_cp.py tao goi tren may anh Long) -> khoa "xk" trang du lieu 1884."""
+    x, t = v["xk"], v["xk"]["thang"]
+    if len(t) < 24 or x["nguon"][:27] != "https://www.customs.gov.vn/":
+        raise ValueError("goi xuat khau thieu du lieu")
+    so = lambda th: int(th[:4]) * 12 + int(th[5:])  # noqa
+    for i, r in enumerate(t):
+        if so(r[0]) != so(t[0][0]) + i or r[3] not in ("CT", "DC", "SB"):
+            raise ValueError("thang khong lien tuc hoac sai trang thai: %s" % r)
+        if not (3000 <= r[1] <= 400000 and 1000 <= r[2] / r[1] <= 12000):
+            raise ValueError("so bat thuong: %s" % r)
+    if t[-1][0] >= datetime.date.today().isoformat()[:7]:
+        raise ValueError("thang chua ket thuc: %s" % t[-1][0])
+    ky = x.get("ky")
+    if ky and not (so(ky["thang"]) == so(t[-1][0]) + 1 and 1000 <= ky["tan"] <= 300000 and 1000 <= ky["usd"] / ky["tan"] <= 12000):
+        raise ValueError("ky 1 khong hop le: %s" % ky)
+    obj = wp.load(1884)
+    cu = (obj.get("xk") or {}).get("thang") or []
+    if len(t) < len(cu):
+        raise ValueError("it thang hon ban dang co (%d < %d)" % (len(t), len(cu)))
+    moi = {r[0]: r for r in t}
+    for r in cu:
+        if r[0] not in moi or abs(moi[r[0]][1] - r[1]) > 0.15 * r[1]:
+            raise ValueError("thang %s lech qua 15%% hoac bi mat so voi ban dang co" % r[0])
+    if obj.get("xk") == x:
+        return {"thang": t[-1][0], "kq": "khong doi"}
+    if not thu:
+        obj["xk"] = x
+        wp.save(1884, obj)
+    return {"thang": t[-1][0], "tan": t[-1][1], "ky": ky, "kq": "thu: hop le" if thu else "da ghi"}
+
+
 def chay_goi(path):
     goi = json.load(open(path, encoding="utf-8"))
     ten = re.sub(r"[^a-z0-9-]", "-", goi.get("ten") or os.path.splitext(os.path.basename(path))[0])
@@ -167,7 +200,7 @@ def chay_goi(path):
     for i, v in enumerate(goi["viec"]):
         nhan = v.get("slug") or v.get("id") or v.get("loai")
         try:
-            r = {"bai": lam_bai, "trang": lam_trang, "ton_kho_rob": lam_ton_kho_rob}[v["loai"]](v, thu)
+            r = {"bai": lam_bai, "trang": lam_trang, "ton_kho_rob": lam_ton_kho_rob, "xk_ca_phe": lam_xk_ca_phe}[v["loai"]](v, thu)
         except Exception as e:  # mot viec loi khong chan cac viec khac
             loi += 1
             r = {"viec": nhan, "loi": "%s: %s" % (type(e).__name__, str(e)[:300])}

@@ -3,12 +3,16 @@
 Danh sach bao cao: trang "So lieu dinh ky" cua customs.gov.vn (chi lat trang, khong dung o tra cuu).
   - "Xuat khau hang hoa thang MM/YYYY"  -> bieu 2X: luong va tri gia trong thang, cong don tu dau nam
   - "Xuat khau hang hoa tu ngay 01/.. den het ngay 15/.." -> bieu 1X: ky 1 cua thang dang chay
-Moi thang lay ban moi nhat: chinh thuc > dieu chinh > so bo. Ghi khoa "xk" cua trang du lieu 1884, giu nguyen khoa khac:
+CHAY TREN MAY ANH LONG (Hai quan khong nhan ket noi tu may GitHub o nuoc ngoai):
+  python xuat_khau_cp.py <thu muc ghi goi>   roi dua goi len data/cho_dang/ (dang_bai.py, viec "xk_ca_phe").
+Moi thang lay ban moi nhat: chinh thuc > dieu chinh > so bo. Goi ghi khoa "xk" cua trang du lieu 1884:
   {"thang": [["yyyy-mm", tan, usd, "CT|DC|SB"]...], "ky": {"thang", "tan", "usd"} hoac null,
    "cd": {"yyyy-mm": [tan, usd]}, "file": {"yyyy-mm": url}, "cap": "yyyy-mm-dd"}
 """
 import datetime
 import io
+import json
+import os
 import re
 import sys
 import time
@@ -18,7 +22,7 @@ from pypdf import PdfReader
 
 import wp
 
-PAGE = 1884
+NHO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "xk_ca_phe_nho.json")
 DAU = "2023-09"
 API = "https://www.customs.gov.vn/bridge?url=/customs/api/GetTKHQInfo"
 NGUON = "https://www.customs.gov.vn/index.jsp?pageId=4901&group=undefined&category=S%E1%BB%91%20li%E1%BB%87u%20%C4%91%E1%BB%8Bnh%20k%E1%BB%B3"
@@ -141,29 +145,25 @@ def cap_nhat(cu):
     return {"thang": [[t] + list(so[t]) for t in sorted(so)], "ky": ky, "cd": cd, "file": file, "nguon": NGUON}, loi
 
 
-def run(thu=False):
-    cu = {} if thu else (wp.load(PAGE).get("xk") or {})
+def main(thu_muc):
+    """Doc Hai quan, neu co so moi thi viet goi JSON vao thu_muc va luu ban nho. In "KHONG DOI" hoac "GOI: <duong dan>"."""
+    cu = json.load(open(NHO, encoding="utf-8")) if os.path.exists(NHO) else {}
     moi, loi = cap_nhat(cu)
-    kq = "%d thang, %s den %s; ky 1: %s" % (len(moi["thang"]), moi["thang"][0][0], moi["thang"][-1][0], moi["ky"])
-    if thu:
-        return moi, loi
-    if {k: v for k, v in cu.items() if k != "cap"} != moi:
-        moi["cap"] = (datetime.datetime.utcnow() + datetime.timedelta(hours=7)).date().isoformat()
-        obj = wp.load(PAGE)  # doc lai ngay truoc khi ghi, tac vu khac cung ghi trang nay
-        obj["xk"] = moi
-        wp.save(PAGE, obj)
-        kq = "Da ghi xuat khau ca phe: " + kq
-    else:
-        kq = "Xuat khau ca phe khong doi: " + kq
-    if loi:
-        raise RuntimeError(kq + "; LOI: " + " | ".join(loi))
-    return kq
+    print("%d thang, moi nhat: %s; ky 1: %s" % (len(moi["thang"]), moi["thang"][-1], moi["ky"]))
+    for x in loi:
+        print("LOI:", x)
+    if {k: v for k, v in cu.items() if k != "cap"} == moi:
+        print("KHONG DOI")
+        return 1 if loi else 0
+    ngay = datetime.date.today().isoformat()
+    moi["cap"] = ngay
+    goi = os.path.join(thu_muc, "xuat-khau-ca-phe-%s.json" % ngay)
+    ten = os.path.splitext(os.path.basename(goi))[0]
+    json.dump({"ten": ten, "thu": False, "viec": [{"loai": "xk_ca_phe", "xk": moi}]}, open(goi, "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump(moi, open(NHO, "w", encoding="utf-8"), ensure_ascii=False)
+    print("GOI:", goi)
+    return 1 if loi else 0
 
 
 if __name__ == "__main__":
-    import json
-    m, l = run(True)
-    json.dump(m, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False)
-    for x in m["thang"]:
-        print(x[0], x[1], x[2], round(x[2] / x[1]), x[3], m["cd"].get(x[0]))
-    print(m["ky"], "LOI:", l)
+    sys.exit(main(sys.argv[1]))
