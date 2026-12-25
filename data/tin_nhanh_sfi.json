@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16348,
+  "SFI Thông tin FA": 16349,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2254
  },
  "hash": [
-  "9c0727f7211d",
   "29748fbd848d",
   "2c462acdcc05",
   "65186d2a53f5",
@@ -3009,11 +3008,11 @@
   "4b11a6478f7c",
   "b136da666627",
   "c5bc0b837d70",
-  "054f709f6f9d"
+  "054f709f6f9d",
+  "2342dd1e9f1a"
  ],
- "luot": "2026-12-25 18:00",
+ "luot": "2026-12-25 18:05",
  "bai": [
-  "22:17 Nguyên liệu công nghiệp 8818: Ấn Độ có thể đối mặt tình trạng thiếu đường do diện tích trồng mía giảm",
   "22:30 Năng lượng 8819: Theo EIA, tồn kho dầu sưởi (heating oil) Mỹ trong tuần kết thúc 18/12 tăng 438.000 thùng (kỳ trước: tăng 159.000 thùng)",
   "22:30 Năng lượng 8820: Theo EIA, tồn kho dầu thô Mỹ trong tuần kết thúc 18/12 tăng 828.000 thùng (dự báo: giảm 764.000 thùng; kỳ trước: giảm 2,074 triệu thùng)",
   "22:30 Năng lượng 8821: Theo EIA, tồn kho xăng Mỹ trong tuần kết thúc 18/12 tăng 877.000 thùng (dự báo: tăng 1,924 triệu thùng; kỳ trước: tăng 3,109 triệu thùng)",
@@ -3212,6 +3211,7 @@
   "17:12 Vĩ mô 9248: PBOC đánh giá thị trường trái phiếu từ góc độ an toàn vĩ mô, giám sát chặt chẽ giao dịch bất hợp lý của các nhà đầu tư lớn",
   "17:13 Vĩ mô 9249: Theo PBoC, đánh giá cường độ, tốc độ và thời gian thực thi chính sách dựa trên điều kiện trong nước và quốc tế",
   "17:14 Vĩ mô 9250: Theo PBoC, tăng cường hệ thống ổn định thị trường vốn, cung cấp hỗ trợ thanh khoản dồi dào",
-  "17:14 Vĩ mô 9251: Theo PBoC, duy trì đồng nhân dân tệ về cơ bản ổn định ở mức hợp lý, cân bằng"
+  "17:14 Vĩ mô 9251: Theo PBoC, duy trì đồng nhân dân tệ về cơ bản ổn định ở mức hợp lý, cân bằng",
+  "18:02 Vĩ mô 9252: Bộ Chính trị Trung Quốc tổ chức cuộc họp sinh hoạt dân chủ do Xi Jinping chủ trì"
  ]
 }
