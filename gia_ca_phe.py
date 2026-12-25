@@ -8,6 +8,9 @@ Khoa "sg" (tu 25/12/2026): [ngay, gia trung binh trong nuoc, gia dong cua Robust
 moi ngay (tru Chu Nhat) de ve bieu do chenh lech voi gia the gioi.
 Tu 25/12/2026: gia 4 vung lay Bao Lam Dong, roi Vietnambiz, vi trang Bao Ha Tinh tung dung so (22-25/12/2026) ma van
 ghi ngay moi. Bang ky han van lay Bao Ha Tinh. Lich su 30 ngay cua Bao Lam Dong dung de sua lai cac ngay truoc.
+Khoa "ar" (tu 25/12/2026): [phien, Arabica New York cent/lb, Robusta London USD/tan, ky han Arabica, ky han Robusta]
+moi phien ca hai san cung mo, de ve chenh lech Arabica - Robusta. Arabica lay tung ky han tren Yahoo, doi chieu bang
+ky han Bao Ha Tinh; Robusta lay tu khoa "sg".
 Giu lich su gia trung binh 4 vung 400 ngay. Khong co so moi hon thi giu nguyen du lieu cu.
 """
 import re
@@ -197,13 +200,89 @@ def ghep_sg(obj, vung, ngay, b_rm):
     return sorted(sg)[-400:]
 
 
+def phien_truoc(ngay):
+    """Ngay trong tuan lien truoc `ngay`: phien ma dong "sg" cua ngay do dang dung."""
+    d = datetime.date.fromisoformat(ngay) - datetime.timedelta(days=1)
+    while d.weekday() > 4:
+        d -= datetime.timedelta(days=1)
+    return d.isoformat()
+
+
+def kh_arabica(kh):
+    """Ky han Robusta 'mm/yy' -> cac ky han Arabica gan nhat (Arabica khong co thang 11 va thang 1)."""
+    m, y = int(kh[:2]), int(kh[3:])
+    if m == 11:
+        return ["12/%02d" % y]
+    if m == 1:
+        return ["12/%02d" % (y - 1), "03/%02d" % y]
+    return [kh]
+
+
+def gia_kc(kh):
+    """Yahoo, dung ky han 'mm/yy' -> {ngay phien: (gia dong cua, khoi luong)} trong 1 thang."""
+    ma = "KC%s%s.NYB" % ({3: "H", 5: "K", 7: "N", 9: "U", 12: "Z"}[int(kh[:2])], kh[3:])
+    r = requests.get("https://query1.finance.yahoo.com/v8/finance/chart/" + ma, params={"range": "1mo", "interval": "1d"},
+                     headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
+    r.raise_for_status()
+    j = r.json()["chart"]["result"][0]
+    q = j["indicators"]["quote"][0]
+    return {datetime.datetime.fromtimestamp(a, datetime.timezone.utc).date().isoformat(): (round(c, 2), v or 0)
+            for a, c, v in zip(j["timestamp"], q["close"], q["volume"]) if c}
+
+
+def ghep_ar(obj, sg, b_kc, now=None, lay=gia_kc):
+    """Bo sung cac phien trong 10 ngay gan nhat vao khoa "ar". Nguon loi thi giu nguyen, hom sau tu bu."""
+    cu = [list(x) for x in obj.get("ar", [])]
+    if not cu:
+        return cu
+    try:
+        now = now or datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7)))
+        hom_nay, tu = now.date().isoformat(), (now.date() - datetime.timedelta(days=10)).isoformat()
+        gop = {x[0]: x for x in cu}
+        khoa = lambda k: (int(k[3:]), int(k[:2]))  # noqa: E731
+        kho, truoc, xong = {}, None, set()
+        for g in sg:
+            p = phien_truoc(g[0])
+            if p in xong:
+                continue
+            xong.add(p)
+            lap = truoc is not None and truoc[2] == g[2] and truoc[4] == g[4]  # gia y nguyen: San London nghi
+            truoc = g
+            if g[0] < tu or lap or (g[0] == hom_nay and now.hour < 2):
+                continue
+            tr = [x for x in gop.values() if x[0] < p]
+            kt = max(tr)[3] if tr else "01/00"
+            ds = [gop[p][3]] if p in gop else [k for k in kh_arabica(g[4]) if khoa(k) >= khoa(kt)]
+            for k in ds:
+                if k not in kho:
+                    kho[k] = lay(k)
+            co = [(kho[k][p][1], k) for k in ds if p in kho[k]]
+            if not co:  # San New York nghi
+                continue
+            k = max(co)[1]
+            gia = kho[k][p][0]
+            if g[0] == hom_nay and now.hour < 15:  # bang ky han sang nay phai cung mot gia
+                bang = next((float(d[2].replace(",", "")) for d in b_kc[1:] if len(d) > 2 and d[1] == k), None)
+                if bang is not None and abs(bang - gia) > 1:
+                    print("Arabica hai nguon lech, cho hom sau:", p, k, gia, bang)
+                    continue
+            if not 50 <= gia <= 900 or not 0.7 <= gia * 22.0462 / g[2] <= 6:
+                print("Arabica bat thuong, bo qua:", p, k, gia, g[2])
+                continue
+            gop[p] = [p, gia, g[2], k, g[4]]
+        return sorted(gop.values())[-400:]
+    except Exception as e:  # noqa
+        print("Chenh lech Arabica loi:", str(e)[:120])
+        return cu
+
+
 def doc_bht():
     """Trang Bao Ha Tinh -> (vung, tg, ls moi nhat truoc): vung [[ten, gia, thay doi]], ls [[ngay, trung binh, cao nhat]]."""
     r = requests.get(BHT, headers=UA, timeout=60)
     r.raise_for_status()
     p = Bang()
     p.feed(r.text)
-    vung, tg, ls, b_rm = [], [], [], []
+    vung, tg, ls, b_rm, b_kc = [], [], [], [], []
     for b in p.bang:
         dau = b[0][0] if b and b[0] else ""
         if dau == "Vùng":
@@ -221,8 +300,9 @@ def doc_bht():
                 b_rm = b
                 tg += hop_dong(b, "Robusta London", "USD/tấn", 0)
             elif b[1][0].startswith("KC"):
+                b_kc = b
                 tg += hop_dong(b, "Arabica New York", "cent/lb", 2)
-    return vung, tg, sorted(ls, reverse=True), b_rm
+    return vung, tg, sorted(ls, reverse=True), b_rm, b_kc
 
 
 def hop_ly(gia):
@@ -287,7 +367,7 @@ def doc_vnb(ngay):
 def ghi_bht(pid, obj):
     """Tra ve thong bao neu dung duoc nguon Bao Ha Tinh, None neu nguon nay khong dung duoc (chuyen sang du phong)."""
     try:
-        vung, tg, ls, b_rm = doc_bht()
+        vung, tg, ls, b_rm, b_kc = doc_bht()
     except Exception as e:  # noqa  loi nguon chinh thi chuyen du phong
         print("Bao Ha Tinh loi:", str(e)[:120])
         return None
@@ -321,7 +401,8 @@ def ghi_bht(pid, obj):
         if x[0] in ls_ld and x[0] < ngay:
             x[1] = gop[x[0]][1]
     ls_moi = sorted(gop.values())[-400:]
-    if ls_moi == obj.get("ls") and sg == obj.get("sg", []) and obj.get("url") == url and obj.get("bai") == ngay and obj.get("vung") == vung and obj.get("tg") == tg:
+    ar = ghep_ar(obj, sg, b_kc)
+    if ls_moi == obj.get("ls") and sg == obj.get("sg", []) and ar == obj.get("ar", []) and obj.get("url") == url and obj.get("bai") == ngay and obj.get("vung") == vung and obj.get("tg") == tg:
         return "Gia ca phe khong doi (%s)" % ngay
     obj.update({
         "asof": hom_nay.isoformat(),
@@ -333,6 +414,7 @@ def ghi_bht(pid, obj):
         "vung": vung,
         "tg": tg,
         "sg": sg,
+        "ar": ar,
         "tb": round(sum(v[1] for v in vung) / len(vung)),
         "ls": ls_moi,
     })
