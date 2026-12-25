@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16315,
+  "SFI Thông tin FA": 16316,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2248
+  "SFI Thông tin Nông sản": 2249
  },
  "hash": [
-  "22aee65db1e4",
   "e30d77879258",
   "407966469051",
   "34d608dbe747",
@@ -3009,11 +3008,11 @@
   "1fd02c5586bb",
   "0668e49ab9f1",
   "6c6527639e08",
-  "775be845ab40"
+  "775be845ab40",
+  "1902d3c7ab69"
  ],
- "luot": "2026-12-25 12:45",
+ "luot": "2026-12-25 12:50",
  "bai": [
-  "20:32 Vĩ mô 8797: Chỉ số giá GDP SAAR (bản cuối) quý 3 ở Mỹ: 2,1% | Dự báo: 1,9% ; Kỳ trước: 1,9%",
   "20:34 Vĩ mô 8798: Lợi suất hợp đồng tương lai lãi suất ngắn hạn của Mỹ hầu như không đổi sau số liệu PCE, thị trường vẫn định giá khả năng Fed tăng lãi suất vào tháng 1",
   "20:41 Nông sản 8799: Ấn Độ sẽ mở cửa thị trường cho dầu đậu tương Mỹ theo hạn ngạch thuế quan",
   "20:52 Vĩ mô 8800: Timiraos: Lạm phát hàng hóa lõi trước đại dịch gần như bằng 0, và chỉ quay lại mức đó trong thời gian ngắn năm 2024, nhưng đã tăng 2,4% trong 12 tháng đến…",
@@ -3212,6 +3211,7 @@
   "10:29 Nông sản 9184: Trung Quốc tổ chức hội nghị dự trữ lương thực và vật tư quốc gia",
   "10:36 Năng lượng 9190: Hàn Quốc chống chọi với sự cố tràn dầu trong vùng biển động sau khi hai tàu chở dầu va chạm nhau",
   "10:40 Vĩ mô 9191: Theo Bộ Tài chính Trung Quốc, tăng lương hưu cơ bản cho cư dân thành thị, nông thôn và người nghỉ hưu",
-  "10:41 Vĩ mô 9192: Trung Quốc theo đuổi chính sách tài khóa chủ động và hiệu quả hơn trong năm 2027"
+  "10:41 Vĩ mô 9192: Trung Quốc theo đuổi chính sách tài khóa chủ động và hiệu quả hơn trong năm 2027",
+  "12:46 Nông sản 9208: Giá ngô được hỗ trợ nhờ nhu cầu ethanol và mua công nghiệp"
  ]
 }
