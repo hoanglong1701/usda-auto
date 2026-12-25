@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16298,
+  "SFI Thông tin FA": 16300,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2246
  },
  "hash": [
-  "4f802671867a",
   "176c7ac2fad9",
   "c3931698a844",
   "b1d4577940ae",
@@ -3009,11 +3008,11 @@
   "f0679d1abf17",
   "342854662d12",
   "c50f0fdff086",
-  "c79cd691795c"
+  "c79cd691795c",
+  "ea8e2b1ef3ec"
  ],
- "luot": "2026-12-25 07:20",
+ "luot": "2026-12-25 07:25",
  "bai": [
-  "19:43 Nông sản 8785: Giá gạo IR-64 5% đồ tại Ấn Độ tăng lên 418 USD/tấn, được hỗ trợ bởi nhu cầu xuất khẩu ổn định",
   "20:00 Năng lượng 8786: Các hợp đồng tương lai hàng hóa trong nước Trung Quốc phần lớn giảm khi phiên đêm bắt đầu",
   "20:02 Vĩ mô 8787: Khảo sát Reuters: Lãi suất Nga dự kiến giảm xuống 13% vào cuối 2027",
   "20:21 Năng lượng 8788: Theo Refinitiv, doanh thu dầu khí của Nga được dự báo giảm 6% so với cùng kỳ trong năm 2026, xuống còn 7,9 nghìn tỷ rúp",
@@ -3212,6 +3211,7 @@
   "06:30 Vĩ mô 9162: Số liệu kinh tế tháng 12 ở Nhật Bản: CPI Tokyo (YoY): 3,1% | trước 2,8%",
   "06:33 Vĩ mô 9163: Lạm phát lõi CPI Tokyo vượt 3% lần đầu tiên kể từ tháng 6/2025",
   "07:03 Kim loại 9164: Thị trường tài chính nhiều nước đóng cửa nhân ngày Giáng sinh",
-  "07:09 Năng lượng 9165: Trump: Vừa ký lệnh áp thuế 100% đối với nhập khẩu than antraxit, giúp các mỏ than Mỹ phát triển"
+  "07:09 Năng lượng 9165: Trump: Vừa ký lệnh áp thuế 100% đối với nhập khẩu than antraxit, giúp các mỏ than Mỹ phát triển",
+  "07:24 Vĩ mô 9166: Ngân hàng Nhân dân Trung Quốc (PBOC) dự kiến cố định tỷ giá trung tâm nhân dân tệ ở mức 6,6754 CNY/USD, theo ước tính"
  ]
 }
