@@ -239,8 +239,8 @@ def dang(cat, v, td, dong):
     # chan dang trung: bai cung thoi diem (toi giay) va cung tieu de da co thi bo qua
     t = v.astimezone(datetime.timezone.utc)
     try:
-        q = s.get(base, params={"after": (t - datetime.timedelta(seconds=2)).strftime("%Y-%m-%dT%H:%M:%S"),
-                                "before": (t + datetime.timedelta(seconds=2)).strftime("%Y-%m-%dT%H:%M:%S"),
+        q = s.get(base, params={"after": (t - datetime.timedelta(seconds=2)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                                "before": (t + datetime.timedelta(seconds=2)).strftime("%Y-%m-%dT%H:%M:%SZ"),
                                 "per_page": 50, "_fields": "id,title", "status": "publish"}, timeout=30)
         if q.ok:
             k = lambda x: re.sub(r"\W+", "", html.unescape(re.sub(r"<[^>]+>", "", x)).lower())  # noqa: E731
