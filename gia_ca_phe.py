@@ -4,6 +4,8 @@
 Nguon chinh: trang cong cu gia ca phe cua Bao Ha Tinh (co gia trong ngay, lich su 30 ngay, bang ky han).
 Du phong: ban tin "Gia ca phe hom nay" cua Bao Van Hoa (baovanhoa.vn): tim bai moi nhat qua RSS trang chu,
 doc bang gia theo vung (co dong Dak Lak) va bang gia the gioi (co dong Robusta/Arabica).
+Khoa "sg" (tu 25/12/2026): [ngay, gia trung binh trong nuoc, gia dong cua Robusta London gan nhat, ty gia, ky han]
+moi ngay (tru Chu Nhat) de ve bieu do chenh lech voi gia the gioi.
 Giu lich su gia trung binh 4 vung 180 ngay. Khong co so moi hon thi giu nguyen du lieu cu.
 """
 import re
@@ -11,6 +13,7 @@ import datetime
 from html.parser import HTMLParser
 import requests
 import wp
+import gia_vn
 
 SLUG = "du-lieu-gia-ca-phe"
 RSS = "https://baovanhoa.vn/rss/home.rss"
@@ -144,13 +147,54 @@ def hop_dong(b, ten, dv, nd):
     return out
 
 
+def ky_han_chinh(b, truoc=""):
+    """Bang ky han Robusta -> [gia, 'mm/yy'] cua ky han co khoi luong lon nhat, khong lui ve ky han truoc `truoc`."""
+    khoa = lambda k: (int(k[3:]), int(k[:2]))  # noqa: E731
+    ds = []
+    for d in b[1:]:
+        if len(d) >= 8 and re.match(r"\d{2}/\d{2}$", d[1]) and (not truoc or khoa(d[1]) >= khoa(truoc)):
+            ds.append((so(d[7]) or 0, float(d[2].replace(",", "")), d[1]))
+    if not ds or max(ds)[0] <= 0:
+        return None
+    return [round(max(ds)[1]), max(ds)[2]]
+
+
+def ghep_sg(obj, vung, ngay, b_rm):
+    """Them/cap nhat dong so sanh cua ngay `ngay`. Gia trong nuoc sang nay theo phien London dem qua, nen gia London chi
+    lay khi san dang dong: 1h den 15h gio Viet Nam cua chinh ngay do. Sau 15h chi sua gia trong nuoc."""
+    now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7)))
+    sg = [list(x) for x in obj.get("sg", [])]
+    if ngay != now.date().isoformat() or now.weekday() == 6:
+        return sg
+    tb = round(sum(v[1] for v in vung) / len(vung))
+    cu = next((x for x in sg if x[0] == ngay), None)
+    if cu:
+        cu[1] = tb
+    if not 1 <= now.hour < 15:
+        return sg
+    kh = ky_han_chinh(b_rm, sg[-1][4] if sg else "")
+    if not kh or not 500 <= kh[0] <= 20000:
+        return sg
+    try:
+        r = gia_vn.vcb()
+        tg = round((r["buy"] + r["sell"]) / 2)
+    except Exception as e:  # noqa  loi ty gia thi dung ty gia dong gan nhat
+        print("VCB loi:", str(e)[:100])
+        tg = sg[-1][3] if sg else 0
+    if not 20000 < tg < 40000 or abs(tb / (kh[0] * tg / 1000) - 1) > 0.4:
+        print("Chenh lech bat thuong, bo qua:", tb, kh, tg)
+        return sg
+    sg = [x for x in sg if x[0] != ngay] + [[ngay, tb, kh[0], tg, kh[1]]]
+    return sorted(sg)[-400:]
+
+
 def doc_bht():
     """Trang Bao Ha Tinh -> (vung, tg, ls moi nhat truoc): vung [[ten, gia, thay doi]], ls [[ngay, trung binh, cao nhat]]."""
     r = requests.get(BHT, headers=UA, timeout=60)
     r.raise_for_status()
     p = Bang()
     p.feed(r.text)
-    vung, tg, ls = [], [], []
+    vung, tg, ls, b_rm = [], [], [], []
     for b in p.bang:
         dau = b[0][0] if b and b[0] else ""
         if dau == "Vùng":
@@ -165,16 +209,17 @@ def doc_bht():
                     ls.append(["%s-%s-%s" % (m.group(3), m.group(2), m.group(1)), round(sum(gia) / 4), max(gia)])
         elif dau == "Hợp đồng" and len(b) > 1 and len(b[1]) > 1:
             if b[1][0].startswith("RM"):
+                b_rm = b
                 tg += hop_dong(b, "Robusta London", "USD/tấn", 0)
             elif b[1][0].startswith("KC"):
                 tg += hop_dong(b, "Arabica New York", "cent/lb", 2)
-    return vung, tg, sorted(ls, reverse=True)
+    return vung, tg, sorted(ls, reverse=True), b_rm
 
 
 def ghi_bht(pid, obj):
     """Tra ve thong bao neu dung duoc nguon Bao Ha Tinh, None neu nguon nay khong dung duoc (chuyen sang du phong)."""
     try:
-        vung, tg, ls = doc_bht()
+        vung, tg, ls, b_rm = doc_bht()
     except Exception as e:  # noqa  loi nguon chinh thi chuyen du phong
         print("Bao Ha Tinh loi:", str(e)[:120])
         return None
@@ -188,7 +233,8 @@ def ghi_bht(pid, obj):
     if obj.get("bai", "") > ngay:
         return None
     tg = tg or obj.get("tg", [])
-    if obj.get("url") == BHT and obj.get("bai") == ngay and obj.get("vung") == vung and obj.get("tg") == tg:
+    sg = ghep_sg(obj, vung, ngay, b_rm)
+    if sg == obj.get("sg", []) and obj.get("url") == BHT and obj.get("bai") == ngay and obj.get("vung") == vung and obj.get("tg") == tg:
         return "Gia ca phe khong doi (%s)" % ngay
     gop = {x[0]: x for x in obj.get("ls", [])}
     gop.update({x[0]: x for x in ls})
@@ -201,6 +247,7 @@ def ghi_bht(pid, obj):
         "phien": PHIEN,
         "vung": vung,
         "tg": tg,
+        "sg": sg,
         "tb": round(sum(v[1] for v in vung) / len(vung)),
         "ls": sorted(gop.values())[-180:],
     })
