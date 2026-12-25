@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16375,
+  "SFI Thông tin FA": 16376,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2258
  },
  "hash": [
-  "c73e8dea5e3e",
   "179d4d3e5f83",
   "0173afe536e7",
   "bb355038f387",
@@ -3009,11 +3008,11 @@
   "805963ca9119",
   "ab8df44af503",
   "7a86ea8adc3f",
-  "d7ca57dc7258"
+  "d7ca57dc7258",
+  "ba37befc629e"
  ],
- "luot": "2026-12-25 21:45",
+ "luot": "2026-12-25 21:50",
  "bai": [
-  "22:31 Năng lượng 8833: Theo EIA, dự trữ dầu chiến lược (SPR) của Mỹ trong tuần kết thúc 18/12 đạt mức thấp kỷ lục",
   "23:02 Vĩ mô 8834: Bộ Tài chính Mỹ sẽ bán 70 tỷ USD trái phiếu Kho bạc kỳ hạn 5 năm vào ngày 28/12, thanh toán vào ngày 31/12",
   "23:07 Nông sản 8835: Giá ngô futures giữ trên vùng hỗ trợ 438,06 trong bối cảnh áp lực bán dai dẳng",
   "23:20 Vĩ mô 8836: Schnabel (ECB): Các ngân hàng đã nhận ra áp lực lạm phát quá muộn",
@@ -3212,6 +3211,7 @@
   "20:47 Năng lượng 9263: Nga cho biết các thiết bị lọc dầu mới có thể làm dịu tình trạng thiếu nhiên liệu trong nước",
   "21:22 Nguyên liệu công nghiệp 9264: Hợp đồng tương lai cà phê giữ vùng hỗ trợ 287,88 nhờ lực mua và chỉ báo Stoch RSI ở vùng quá bán",
   "21:28 Nguyên liệu công nghiệp 9265: Giá đường thô kỳ hạn giảm do lực bán chiếm ưu thế và điều kiện kỹ thuật quá bán",
-  "21:35 Năng lượng 9266: Iran dự kiến đưa doanh thu bán dầu qua sàn năng lượng vào ngân sách 2027"
+  "21:35 Năng lượng 9266: Iran dự kiến đưa doanh thu bán dầu qua sàn năng lượng vào ngân sách 2027",
+  "21:45 Năng lượng 9267: Ghalibaf: Lệnh phong tỏa của Mỹ có thể tạm thời kìm hãm xuất khẩu dầu Iran"
  ]
 }
