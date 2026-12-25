@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-25T07:45:18Z",
-  "msg": "48 trang, lan 1 tb 1112 ms, lan 2 tb 1100 ms, 48/48 trang co cache"
+  "at": "2026-12-25T07:57:22Z",
+  "msg": "48 trang, lan 1 tb 1582 ms, lan 2 tb 1419 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -206,7 +206,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-25T07:45:07Z",
+  "at": "2026-12-25T07:57:01Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
@@ -268,5 +268,11 @@
   "ok": true,
   "at": "2026-12-25T02:49:59Z",
   "msg": "712 bai trong cua so 2026-12-15..2026-12-18, noindex 660, loi 0"
+ },
+ "xuat_khau_cp": {
+  "ok": false,
+  "at": "2026-12-25T07:54:19Z",
+  "error": "RuntimeError: Hai quan khong tra loi (ConnectTimeout): https://www.customs.gov.vn/bridge?url=/customs/api/GetTKHQInfo",
+  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/usda-auto/usda-auto/run.py\", line 146, in main\n    msg = fn()\n          ^^^^\n  File \"/home/runner/work/usda-auto/usda-auto/xuat_khau_cp.py\", line 146, in run\n    moi, loi = cap_nhat(cu)\n               ^^^^^^^^^^^^\n  File \"/home/runner/work/usda-auto/usda-auto/xuat_khau_cp.py\", line 106, in cap_nhat\n    ds, dsky = danh_sach(240 if so else 480)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/usda-auto/usda-auto/xuat_khau_cp.py\", line 54, in danh_sach\n    r = _goi(\"POST\", API, headers={\"User-Agent\": wp.UA, \"X-Requested-With\": \"XMLHttpRequest\", \"Referer\": NGUON,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/usda-auto/usda-auto/xuat_khau_cp.py\", line 47, in _goi\n    raise RuntimeError(\"Hai quan khong tra loi (%s): %s\" % (loi, url[:90]))\nRuntimeError: Hai quan khong tra loi (ConnectTimeout): https://www.customs.gov.vn/bridge?url=/customs/api/GetTKHQInfo\n"
  }
 }
