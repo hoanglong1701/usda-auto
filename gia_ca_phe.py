@@ -178,9 +178,12 @@ def ghep_sg(obj, vung, ngay, b_rm):
     try:
         r = gia_vn.vcb()
         tg = round((r["buy"] + r["sell"]) / 2)
-    except Exception as e:  # noqa  loi ty gia thi dung ty gia dong gan nhat
+    except Exception as e:  # noqa  VCB gioi han 1 lan / 5 phut: lay ty gia job gia_vn vua ghi o trang 178
         print("VCB loi:", str(e)[:100])
-        tg = sg[-1][3] if sg else 0
+        try:
+            tg = int(wp.load(gia_vn.PAGE)["r"])
+        except Exception:  # noqa
+            tg = sg[-1][3] if sg else 0
     if not 20000 < tg < 40000 or abs(tb / (kh[0] * tg / 1000) - 1) > 0.4:
         print("Chenh lech bat thuong, bo qua:", tb, kh, tg)
         return sg
