@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-14",
+ "cap_nhat": "2026-12-25",
  "ds": [
   {
    "sp": "cu",
@@ -257,37 +257,42 @@
    "sp": "cf",
    "nhom": "nl",
    "org": "USDA",
-   "ten": "Coffee: World Markets and Trade (tháng 7/2026)",
-   "ngay": "2026-07",
+   "ten": "Coffee: World Markets and Trade (tháng 12/2026)",
+   "ngay": "2026-12-16",
    "xu_huong": "du",
    "so": [
     [
      "Sản lượng thế giới 2026/27",
-     "189,7 triệu bao (+6%, kỷ lục)"
+     "191,6 triệu bao (+6%, kỷ lục; tháng 7: 189,7)"
     ],
     [
-     "Brazil 2026/27",
-     "71,9 triệu bao"
+     "Tiêu thụ 2026/27",
+     "179,3 triệu bao (tháng 7: 179,7)"
     ],
     [
-     "Tiêu thụ",
-     "179,7 triệu bao (kỷ lục)"
-    ],
-    [
-     "Xuất khẩu",
-     "131,4 triệu bao (kỷ lục)"
+     "Sản lượng trừ tiêu thụ",
+     "dư khoảng 12,2 triệu bao (tháng 7: khoảng 10,0)"
     ],
     [
      "Tồn kho cuối vụ",
-     "26,3 triệu bao (+1,9 triệu)"
+     "25,4 triệu bao (+3,0 triệu so với vụ trước; tháng 7: 26,3)"
+    ],
+    [
+     "Brazil / Việt Nam",
+     "72,5 / 33,2 triệu bao"
+    ],
+    [
+     "Xuất khẩu cà phê nhân",
+     "133,0 triệu bao (tháng 7: 131,4)"
     ]
    ],
-   "y": "USDA dự báo sản lượng kỷ lục ở Brazil, Việt Nam, Ethiopia, Uganda. Tồn kho tăng lại nhưng vẫn dưới mức trung bình dài hạn.",
-   "ke_tiep": "Hai lần/năm; bản tiếp theo ngày 16/12/2026",
+   "y": "USDA nâng sản lượng 2026/27 thêm 1,9 triệu bao và hạ nhẹ tiêu thụ nên phần sản lượng vượt tiêu thụ rộng hơn. Arabica tăng 12,5%, Robusta giảm 1,2%. Tồn kho cuối vụ thấp hơn bản tháng 7 khoảng 0,9 triệu bao nhưng vẫn cao hơn vụ trước.",
+   "ke_tiep": "Hai lần/năm; bản tiếp theo khoảng giữa năm 2027",
    "link": "https://apps.fas.usda.gov/psdonline/circulars/coffee.pdf",
    "nguon": [
     "https://apps.fas.usda.gov/psdonline/circulars/coffee.pdf",
-    "https://www.barchart.com/story/news/3431105/coffee-prices-fall-as-usda-predicts-6-increase-in-global-coffee-production"
+    "https://dailycoffeenews.com/2026/12/17/global-coffee-market-outlook-record-production-persistent-risks/",
+    "https://www.barchart.com/story/news/9431428/dry-brazil-weather-supports-coffee-prices"
    ]
   },
   {
@@ -501,6 +506,216 @@
    "nguon": [
     "https://apps.fas.usda.gov/psdonline/app/index.html#/app/downloads"
    ]
+  }
+ ],
+ "tl_cf": [
+  {
+   "nv": "2025/26",
+   "org": "USDA",
+   "ngay": "2025-06",
+   "sx": 178.7,
+   "tt": 169.4,
+   "cd": 9.3,
+   "tk": 22.8,
+   "ghi": "Dự báo đầu tiên cho niên vụ",
+   "link": "https://www.fas.usda.gov/sites/default/files/2025-06/coffee.pdf"
+  },
+  {
+   "nv": "2025/26",
+   "org": "USDA",
+   "ngay": "2025-12-18",
+   "sx": 178.8,
+   "tt": 173.9,
+   "cd": 4.9,
+   "tk": 20.1,
+   "ghi": "Sản lượng gần như giữ nguyên, tiêu thụ nâng 4,5 triệu bao",
+   "link": "https://www.fas.usda.gov/sites/default/files/2025-12/coffee.pdf"
+  },
+  {
+   "nv": "2025/26",
+   "org": "USDA",
+   "ngay": "2026-07-22",
+   "sx": 178.8,
+   "tt": 173.5,
+   "cd": 5.3,
+   "tk": 24.4,
+   "ghi": "Giữ sản lượng: nâng Việt Nam, Peru, hạ Colombia, Guatemala",
+   "link": "https://backend.qahwaworld.com/usda-world-coffee-market-report-2026/"
+  },
+  {
+   "nv": "2025/26",
+   "org": "ICO",
+   "ngay": "2026-09-10",
+   "sx": 183.6,
+   "tt": 180.6,
+   "cd": 3.0,
+   "tk": null,
+   "ghi": "Dư cung lần đầu sau 4 niên vụ thiếu hụt",
+   "link": "https://www.ico.org/documents/cy2025-26/cmr-0826-e.pdf"
+  },
+  {
+   "nv": "2025/26",
+   "org": "USDA",
+   "ngay": "2026-12-16",
+   "sx": 180.634,
+   "tt": 171.102,
+   "cd": 9.5,
+   "tk": 22.326,
+   "ghi": "Nâng sản lượng 1,8 triệu bao, hạ tiêu thụ 2,4 triệu bao",
+   "link": "https://apps.fas.usda.gov/psdonline/circulars/coffee.pdf"
+  },
+  {
+   "nv": "2026/27",
+   "org": "Rabobank",
+   "ngay": "2026-02",
+   "sx": null,
+   "tt": null,
+   "cd": 8.64,
+   "tk": null,
+   "ghi": "ICO dẫn lại dự báo của Rabobank trong báo cáo tháng 2",
+   "link": "https://www.ico.org/documents/cy2025-26/cmr-0226-e.pdf"
+  },
+  {
+   "nv": "2026/27",
+   "org": "USDA",
+   "ngay": "2026-07-22",
+   "sx": 189.7,
+   "tt": 179.7,
+   "cd": 10.0,
+   "tk": 26.3,
+   "ghi": "Dự báo đầu tiên cho niên vụ, Brazil 71,9 triệu bao",
+   "link": "https://backend.qahwaworld.com/usda-world-coffee-market-report-2026/"
+  },
+  {
+   "nv": "2026/27",
+   "org": "Marex",
+   "ngay": "2026-08",
+   "sx": null,
+   "tt": null,
+   "cd": 10.5,
+   "tk": null,
+   "ghi": "Dự báo dư cung công bố trong tháng 8",
+   "link": "https://www.ico.org/documents/cy2025-26/cmr-0826-e.pdf"
+  },
+  {
+   "nv": "2026/27",
+   "org": "Rabobank",
+   "ngay": "2026-08-30",
+   "sx": 181.7,
+   "tt": 172.8,
+   "cd": 8.9,
+   "tk": null,
+   "ghi": "Báo cáo quý, đánh giá cung cầu ở mức thoải mái",
+   "link": "https://www.ico.org/documents/cy2025-26/cmr-0826-e.pdf"
+  },
+  {
+   "nv": "2026/27",
+   "org": "USDA",
+   "ngay": "2026-12-16",
+   "sx": 191.577,
+   "tt": 179.342,
+   "cd": 12.2,
+   "tk": 25.401,
+   "ghi": "Nâng Brazil lên 72,5 triệu bao, Việt Nam lên 33,2 triệu bao",
+   "link": "https://apps.fas.usda.gov/psdonline/circulars/coffee.pdf"
+  },
+  {
+   "nv": "Năm 2026",
+   "org": "StoneX",
+   "ngay": "2026-04-02",
+   "sx": 182.5,
+   "tt": null,
+   "cd": 10.0,
+   "tk": 48.2,
+   "ghi": "Sản lượng tăng 9,6% so với năm 2025",
+   "link": "https://www.ico.org/documents/cy2025-26/cmr-0426-e.pdf"
+  },
+  {
+   "nv": "Năm 2026",
+   "org": "StoneX",
+   "ngay": "2026-12-16",
+   "sx": 187.7,
+   "tt": 173.8,
+   "cd": 13.9,
+   "tk": 52.2,
+   "ghi": "Nâng sản lượng thêm 5,2 triệu bao",
+   "link": "https://www.comunicaffe.com/stonex-global-coffee-output-to-rise-10-3-to-187-7-million-bags-in-2026-with-13-9-million-bag-surplus-but-weather-and-logistics-still-pose-risks/"
+  },
+  {
+   "nv": "Năm 2027",
+   "org": "StoneX",
+   "ngay": "2026-12-16",
+   "sx": 182.6,
+   "tt": 176.8,
+   "cd": 5.8,
+   "tk": 58.0,
+   "ghi": "Dự báo đầu tiên, sản lượng Brazil giảm theo chu kỳ",
+   "link": "https://www.comunicaffe.com/stonex-global-coffee-output-to-rise-10-3-to-187-7-million-bags-in-2026-with-13-9-million-bag-surplus-but-weather-and-logistics-still-pose-risks/"
+  },
+  {
+   "nv": "Brazil 2026",
+   "org": "CONAB",
+   "ngay": "2026-02-05",
+   "sx": 66.2,
+   "tt": null,
+   "cd": null,
+   "tk": null,
+   "ghi": "Khảo sát lần 1",
+   "link": "https://www.ico.org/documents/cy2025-26/cmr-0226-e.pdf",
+   "ara": 44.1,
+   "rob": 22.1
+  },
+  {
+   "nv": "Brazil 2026",
+   "org": "CONAB",
+   "ngay": "2026-05-21",
+   "sx": 66.7,
+   "tt": null,
+   "cd": null,
+   "tk": null,
+   "ghi": "Khảo sát lần 2: nâng arabica, hạ conilon",
+   "link": "https://www.ico.org/documents/cy2025-26/cmr-0526-e.pdf",
+   "ara": 45.8,
+   "rob": 20.9
+  },
+  {
+   "nv": "Brazil 2026",
+   "org": "USDA",
+   "ngay": "2026-07-22",
+   "sx": 71.9,
+   "tt": null,
+   "cd": null,
+   "tk": null,
+   "ghi": "Dự báo kỷ lục nhờ mưa đúng lúc ra hoa",
+   "link": "https://backend.qahwaworld.com/usda-world-coffee-market-report-2026/",
+   "ara": 47.5,
+   "rob": 24.4
+  },
+  {
+   "nv": "Brazil 2026",
+   "org": "CONAB",
+   "ngay": "2026-09-24",
+   "sx": 67.61,
+   "tt": null,
+   "cd": null,
+   "tk": null,
+   "ghi": "Khảo sát lần 3, thu hoạch xong 99%",
+   "link": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe",
+   "ara": 48.2,
+   "rob": 19.4
+  },
+  {
+   "nv": "Brazil 2026",
+   "org": "USDA",
+   "ngay": "2026-11-16",
+   "sx": 72.5,
+   "tt": null,
+   "cd": null,
+   "tk": null,
+   "ghi": "Văn phòng USDA tại Brasília nâng dự báo",
+   "link": "https://www.ico.org/documents/cy2026-27/cmr-1126-e.pdf",
+   "ara": null,
+   "rob": null
   }
  ]
 }
