@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16334,
+  "SFI Thông tin FA": 16335,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2254
  },
  "hash": [
-  "5e954a782c51",
   "1fba47985cd2",
   "b585bb41e413",
   "1b931f908bd8",
@@ -3009,11 +3008,11 @@
   "fa6e7b4bd0c2",
   "4419708a5251",
   "fbfb15c0bbc6",
-  "005fec683c36"
+  "005fec683c36",
+  "76dca7c42351"
  ],
- "luot": "2026-12-25 15:30",
+ "luot": "2026-12-25 15:35",
  "bai": [
-  "21:23 Năng lượng 8812: Ukraine tăng xuất khẩu hướng dương sang EU nhưng mất thị phần trên thị trường dầu và khô dầu",
   "21:27 Năng lượng 8813: Hợp đồng tương lai dầu thô SC Trung Quốc tháng gần nhất giảm 4,55% xuống 571,5 nhân dân tệ/thùng, khối lượng giao dịch vượt 15,9 tỷ nhân dân tệ",
   "21:35 Năng lượng 8814: Giá dầu WTI giảm 4% trong phiên, hiện ở mức 81,14 USD/thùng",
   "21:41 Năng lượng 8815: Trump: Mỹ và Israel chưa có kế hoạch tấn công Iran ngay lập tức, giá dầu thu hẹp đà tăng",
@@ -3212,6 +3211,7 @@
   "14:18 Vĩ mô 9227: Hợp đồng tương lai trái phiếu Kho bạc Mỹ giảm giữa phiên",
   "14:18 Vĩ mô 9228: Trung Quốc kêu gọi Mỹ không ban hành đạo luật kiểm soát xuất khẩu chip, cảnh báo đáp trả nếu thực thi",
   "14:28 Nguyên liệu công nghiệp 9229: Giá cà phê robusta hôm nay (25/12) đạt mức cao nhất trong 3 tuần, nông dân tiếp tục tích trữ hàng chờ giá tăng thêm",
-  "15:11 Nguyên liệu công nghiệp 9234: Nhập khẩu dầu cọ tăng 28,5% khi Tây Ban Nha nổi lên là nhà cung cấp lớn"
+  "15:11 Nguyên liệu công nghiệp 9234: Nhập khẩu dầu cọ tăng 28,5% khi Tây Ban Nha nổi lên là nhà cung cấp lớn",
+  "15:31 Vĩ mô 9243: Đồng nhân dân tệ trong nước đóng cửa ở mức 6,6840 USD lúc 16:30 ngày 25/12, giảm 26 điểm so với phiên trước"
  ]
 }
