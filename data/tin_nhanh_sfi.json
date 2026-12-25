@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16305,
+  "SFI Thông tin FA": 16306,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2247
  },
  "hash": [
-  "6ffb4c9215b9",
   "fb4c6169b041",
   "77c991094d4a",
   "23b4911bb661",
@@ -3009,11 +3008,11 @@
   "ea8e2b1ef3ec",
   "733c7738570b",
   "14a4dbde8008",
-  "e53f73c57978"
+  "e53f73c57978",
+  "7c5b30bb2e46"
  ],
- "luot": "2026-12-25 08:55",
+ "luot": "2026-12-25 09:00",
  "bai": [
-  "20:23 Nông sản 8789: Giá thịt gà, thịt lợn và trứng tại Brazil có thể tăng 10–20% trong năm 2027",
   "20:25 Năng lượng 8790: Hai tàu chở dầu bị tấn công tại vùng biển gần cảng Basra của Iraq, Cơ quan Thông tấn Iraq đưa tin, dẫn nguồn từ một nguồn tin an ninh",
   "20:30 Nông sản 8791: USDA nâng dự báo sản lượng lúa mì Argentina lên 24 triệu tấn",
   "20:30 Nông sản 8792: BÁO CÁO DOANH SỐ XUẤT KHẨU – TUẦN KẾT THÚC 17/12/2026",
@@ -3212,6 +3211,7 @@
   "07:24 Vĩ mô 9166: Ngân hàng Nhân dân Trung Quốc (PBOC) dự kiến cố định tỷ giá trung tâm nhân dân tệ ở mức 6,6754 CNY/USD, theo ước tính",
   "08:00 Nguyên liệu công nghiệp 9167: Hầu hết các hợp đồng tương lai nội địa lớn giảm khi mở cửa",
   "08:00 Kim loại 9168: Giá vàng giao dịch kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,06% lên 783 nhân dân tệ/gram khi mở cửa phiên sáng thứ Năm ngày 25/12",
-  "08:29 Vĩ mô 9169: PBOC rút 40,5 tỷ nhân dân tệ thông qua các hợp đồng mua lại đảo ngược hôm nay, 228,5 tỷ trong tuần này"
+  "08:29 Vĩ mô 9169: PBOC rút 40,5 tỷ nhân dân tệ thông qua các hợp đồng mua lại đảo ngược hôm nay, 228,5 tỷ trong tuần này",
+  "08:56 Vĩ mô 9170: Theo PBOC Thượng Hải, tín dụng nhân dân tệ khối Đồng bằng sông Dương Tử tháng 11 tăng 57,3 tỷ nhân dân tệ, thấp hơn 142,9 tỷ so với cùng kỳ năm trước"
  ]
 }
