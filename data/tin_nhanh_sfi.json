@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16390,
+  "SFI Thông tin FA": 16391,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2259
  },
  "hash": [
-  "d7b190f132aa",
   "2f1feef4ac1a",
   "4663f9e912d8",
   "08f6a49a4844",
@@ -3009,11 +3008,11 @@
   "3b0f6aa7947c",
   "c6cf92b53fd7",
   "7fbd37dccb5d",
-  "a0e6ae32fb20"
+  "a0e6ae32fb20",
+  "06bf037b313c"
  ],
- "luot": "2026-12-26 03:00",
+ "luot": "2026-12-26 03:05",
  "bai": [
-  "23:26 Năng lượng 8838: Một tàu chở dầu thứ ba bị tấn công gần cảng Basra của Iraq, theo các nguồn tin an ninh và cảng",
   "23:28 Năng lượng 8839: Theo EIA, tỷ lệ sử dụng công suất nhà máy lọc dầu vùng Bờ Vịnh Mỹ đạt mức cao kỷ lục trong tuần gần nhất",
   "23:33 Vĩ mô 8840: Đấu thầu tín phiếu kho bạc Mỹ kỳ hạn 4 tháng: lợi suất trúng thầu cao nhất 4,435%, tăng so với 4,37% trước đó",
   "23:33 Vĩ mô 8841: Đấu thầu tín phiếu kho bạc Mỹ kỳ hạn 4 tháng: tỷ lệ bid-cover đạt 2,96, giảm so với 3,14 trước đó",
@@ -3212,6 +3211,7 @@
   "22:00 Kim loại 9268: Phố Wall chứng kiến ​​​​vàng phục hồi vào năm 2027, với một số ngân hàng dự báo sẽ quay trở lại mức 5.000 USD",
   "22:01 Nguyên liệu công nghiệp 9269: Phần lớn các hợp đồng giao dịch sôi động nhất trên thị trường hợp đồng tương lai nội địa Trung Quốc tăng khi đóng cửa phiên 11 giờ tối (11 p.m.)",
   "23:02 Năng lượng 9270: Cơ quan Thương mại Hàng hải Anh (UKMTO) ghi nhận một sự cố cách Jubail, Saudi Arabia 66 hải lý về phía đông bắc",
-  "02:19 Năng lượng 9272: Xung đột Iran khiến các hãng hàng không phải đổi lộ trình, chi phí nhiên liệu toàn cầu dự báo lập kỷ lục"
+  "02:19 Năng lượng 9272: Xung đột Iran khiến các hãng hàng không phải đổi lộ trình, chi phí nhiên liệu toàn cầu dự báo lập kỷ lục",
+  "03:03 Năng lượng 9273: Lực lượng Phòng vệ Cách mạng Iran cho biết hai tàu chở dầu bị trúng mìn và bốc cháy ở phía đông eo biển Hormuz"
  ]
 }
