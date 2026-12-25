@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16333,
+  "SFI Thông tin FA": 16334,
   "SFI - Báo cáo hàng hóa": 505,
-  "SFI Thông tin Nông sản": 2253
+  "SFI Thông tin Nông sản": 2254
  },
  "hash": [
-  "6e4a06b1bb31",
   "5e954a782c51",
   "1fba47985cd2",
   "b585bb41e413",
@@ -3009,11 +3008,11 @@
   "da6ed8e17787",
   "fa6e7b4bd0c2",
   "4419708a5251",
-  "fbfb15c0bbc6"
+  "fbfb15c0bbc6",
+  "005fec683c36"
  ],
- "luot": "2026-12-25 15:10",
+ "luot": "2026-12-25 15:15",
  "bai": [
-  "21:21 Kim loại 8811: ICSG: Thị trường đồng tinh luyện toàn cầu thặng dư 26.000 tấn trong tháng 10",
   "21:23 Năng lượng 8812: Ukraine tăng xuất khẩu hướng dương sang EU nhưng mất thị phần trên thị trường dầu và khô dầu",
   "21:27 Năng lượng 8813: Hợp đồng tương lai dầu thô SC Trung Quốc tháng gần nhất giảm 4,55% xuống 571,5 nhân dân tệ/thùng, khối lượng giao dịch vượt 15,9 tỷ nhân dân tệ",
   "21:35 Năng lượng 8814: Giá dầu WTI giảm 4% trong phiên, hiện ở mức 81,14 USD/thùng",
@@ -3212,6 +3211,7 @@
   "14:18 Năng lượng 9226: Eneos của Nhật Bản ngừng hoạt động ngoài kế hoạch tại tháp chưng cất dầu thô Negishi",
   "14:18 Vĩ mô 9227: Hợp đồng tương lai trái phiếu Kho bạc Mỹ giảm giữa phiên",
   "14:18 Vĩ mô 9228: Trung Quốc kêu gọi Mỹ không ban hành đạo luật kiểm soát xuất khẩu chip, cảnh báo đáp trả nếu thực thi",
-  "14:28 Nguyên liệu công nghiệp 9229: Giá cà phê robusta hôm nay (25/12) đạt mức cao nhất trong 3 tuần, nông dân tiếp tục tích trữ hàng chờ giá tăng thêm"
+  "14:28 Nguyên liệu công nghiệp 9229: Giá cà phê robusta hôm nay (25/12) đạt mức cao nhất trong 3 tuần, nông dân tiếp tục tích trữ hàng chờ giá tăng thêm",
+  "15:11 Nguyên liệu công nghiệp 9234: Nhập khẩu dầu cọ tăng 28,5% khi Tây Ban Nha nổi lên là nhà cung cấp lớn"
  ]
 }
