@@ -6,9 +6,12 @@ Du phong: ban tin "Gia ca phe hom nay" cua Bao Van Hoa (baovanhoa.vn): tim bai m
 doc bang gia theo vung (co dong Dak Lak) va bang gia the gioi (co dong Robusta/Arabica).
 Khoa "sg" (tu 25/12/2026): [ngay, gia trung binh trong nuoc, gia dong cua Robusta London gan nhat, ty gia, ky han]
 moi ngay (tru Chu Nhat) de ve bieu do chenh lech voi gia the gioi.
-Giu lich su gia trung binh 4 vung 180 ngay. Khong co so moi hon thi giu nguyen du lieu cu.
+Tu 25/12/2026: gia 4 vung lay Bao Lam Dong, roi Vietnambiz, vi trang Bao Ha Tinh tung dung so (22-25/12/2026) ma van
+ghi ngay moi. Bang ky han van lay Bao Ha Tinh. Lich su 30 ngay cua Bao Lam Dong dung de sua lai cac ngay truoc.
+Giu lich su gia trung binh 4 vung 400 ngay. Khong co so moi hon thi giu nguyen du lieu cu.
 """
 import re
+import html
 import datetime
 from html.parser import HTMLParser
 import requests
@@ -18,7 +21,10 @@ import gia_vn
 SLUG = "du-lieu-gia-ca-phe"
 RSS = "https://baovanhoa.vn/rss/home.rss"
 BHT = "https://baohatinh.vn/cong-cu/gia-ca-phe-hom-nay"
+BLD = "https://baolamdong.vn/gia-ca-phe/"
+VNB = "https://vietnambiz.vn"
 UA = {"User-Agent": wp.UA}
+TEN = [("dl", "Đắk Lắk"), ("ld", "Lâm Đồng"), ("gl", "Gia Lai"), ("dn", "Đắk Nông")]
 PHIEN = 2  # tang khi doi cach doc bai de doc lai bai hien tai
 LINK = re.compile(r"https://baovanhoa\.vn/[\w/-]*gia-ca-phe-hom-nay-(\d{2,8})[\w-]*\.html")
 
@@ -219,6 +225,65 @@ def doc_bht():
     return vung, tg, sorted(ls, reverse=True), b_rm
 
 
+def hop_ly(gia):
+    return len(gia) == 4 and all(40000 <= x <= 200000 for x in gia)
+
+
+def doc_bld():
+    """Bao Lam Dong -> (ngay, vung, {ngay: [gia 4 vung]}) tu chuoi 30 ngay cua bieu do; loi thi (None, [], {})."""
+    try:
+        r = requests.get(BLD, headers=UA, timeout=60)
+        r.raise_for_status()
+        k = re.search(r"GCF\.dom\s*=\s*\{([\s\S]*?)\n\s*\};", r.text).group(1)
+        cuoi = datetime.date.fromisoformat(re.search(r"end:\s*'(\d{4}-\d\d-\d\d)'", k).group(1))
+        c = {m.group(1): [int(x) for x in m.group(2).split(",")]
+             for m in re.finditer(r"key:\s*'(\w\w)'[^\[\]]*data:\s*\[([\d,\s]+)\]", k)}
+        c = [c[a] for a, _ in TEN]
+        n = len(c[0])
+        if n < 2 or any(len(x) != n for x in c):
+            raise ValueError("chuoi khong deu")
+        ls = {(cuoi - datetime.timedelta(days=n - 1 - i)).isoformat(): [x[i] for x in c] for i in range(n)}
+        if not all(hop_ly(g) for g in ls.values()):
+            raise ValueError("gia bat thuong")
+        return cuoi.isoformat(), [[t, x[-1], x[-1] - x[-2]] for (_, t), x in zip(TEN, c)], ls
+    except Exception as e:  # noqa
+        print("Bao Lam Dong loi:", str(e)[:120])
+        return None, [], {}
+
+
+def doc_vnb(ngay):
+    """Bai "Gia ca phe hom nay" cua Vietnambiz dung ngay `ngay` -> (url, vung); chua co bai hoac loi thi (None, [])."""
+    try:
+        r = requests.get(VNB + "/gia-ca-phe.html", headers=UA, timeout=60)
+        r.raise_for_status()
+        d = datetime.date.fromisoformat(ngay)
+        m = re.search(r"/gia-ca-phe-hom-nay-0?%d0?%d-[a-z0-9-]*-%d\d+\.htm" % (d.day, d.month, d.year), r.text)
+        if not m:
+            return None, []
+        url = VNB + m.group(0)
+        r = requests.get(url, headers=UA, timeout=60)
+        r.raise_for_status()
+        if not re.search(r'"datePublished":\s*"%s' % ngay, r.text):
+            return None, []
+        p = Bang()
+        p.feed(r.text)
+        gom = {}
+        for b in p.bang:
+            for o in b:
+                ten = next((t for _, t in TEN if html.unescape(o[0]).startswith(t)), None)
+                if ten and len(o) >= 3 and ten not in gom:
+                    gom[ten] = [ten, so(o[1]), so(o[2]) or 0]
+        vung = [gom[t] for _, t in TEN if t in gom and gom[t][1]]
+        gia = [v[1] for v in vung]
+        # o gia bi go nham tung co (25/8/2026 Dak Nong 99.700, dung la 97.700): cac vung khong lech nhau qua 2.000
+        if not hop_ly(gia) or max(gia) - min(gia) > 2000:
+            return None, []
+        return url, vung
+    except Exception as e:  # noqa
+        print("Vietnambiz loi:", str(e)[:120])
+        return None, []
+
+
 def ghi_bht(pid, obj):
     """Tra ve thong bao neu dung duoc nguon Bao Ha Tinh, None neu nguon nay khong dung duoc (chuyen sang du phong)."""
     try:
@@ -236,26 +301,43 @@ def ghi_bht(pid, obj):
     if obj.get("bai", "") > ngay:
         return None
     tg = tg or obj.get("tg", [])
-    sg = ghep_sg(obj, vung, ngay, b_rm)
-    if sg == obj.get("sg", []) and obj.get("url") == BHT and obj.get("bai") == ngay and obj.get("vung") == vung and obj.get("tg") == tg:
-        return "Gia ca phe khong doi (%s)" % ngay
+    url, nguon = BHT, "Báo Hà Tĩnh"
+    n_ld, v_ld, ls_ld = doc_bld()
+    if n_ld == ngay:
+        url, nguon, vung = BLD, "Báo Lâm Đồng", v_ld
+    else:
+        u, v = doc_vnb(ngay)
+        if u:
+            url, nguon, vung = u, "Vietnambiz", v
     gop = {x[0]: x for x in obj.get("ls", [])}
-    gop.update({x[0]: x for x in ls})
+    for x in ls:  # lich su da co thi giu, chi bo sung ngay thieu
+        gop.setdefault(x[0], x)
+    for d, g in ls_ld.items():
+        if d < ngay:
+            gop[d] = [d, round(sum(g) / 4), max(g)]
+    gop[ngay] = [ngay, round(sum(v[1] for v in vung) / len(vung)), max(v[1] for v in vung)]
+    sg = ghep_sg(obj, vung, ngay, b_rm)
+    for x in sg:
+        if x[0] in ls_ld and x[0] < ngay:
+            x[1] = gop[x[0]][1]
+    ls_moi = sorted(gop.values())[-400:]
+    if ls_moi == obj.get("ls") and sg == obj.get("sg", []) and obj.get("url") == url and obj.get("bai") == ngay and obj.get("vung") == vung and obj.get("tg") == tg:
+        return "Gia ca phe khong doi (%s)" % ngay
     obj.update({
         "asof": hom_nay.isoformat(),
         "bai": ngay,
         "ngay_gia": "%s/%s" % (ngay[8:10], ngay[5:7]),
-        "url": BHT,
-        "nguon": "Báo Hà Tĩnh",
+        "url": url,
+        "nguon": nguon,
         "phien": PHIEN,
         "vung": vung,
         "tg": tg,
         "sg": sg,
         "tb": round(sum(v[1] for v in vung) / len(vung)),
-        "ls": sorted(gop.values())[-180:],
+        "ls": ls_moi,
     })
     wp.save(pid, obj)
-    return "Gia ca phe %s (Bao Ha Tinh): %d vung, TB %s d/kg, %d dong the gioi" % (ngay, len(vung), format(obj["tb"], ","), len(tg))
+    return "Gia ca phe %s (%s): %d vung, TB %s d/kg, %d dong the gioi" % (ngay, nguon, len(vung), format(obj["tb"], ","), len(tg))
 
 
 def run():
@@ -288,7 +370,7 @@ def run():
     tb = round(sum(v[1] for v in vung) / len(vung))
     ls = [x for x in obj.get("ls", []) if x[0] != ngay_bai.isoformat()]
     ls.append([ngay_bai.isoformat(), tb, max(v[1] for v in vung)])
-    ls = sorted(ls)[-180:]
+    ls = sorted(ls)[-400:]
     obj.update({
         "asof": datetime.date.today().isoformat(),
         "bai": ngay_bai.isoformat(),
