@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16295,
+  "SFI Thông tin FA": 16296,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2246
  },
  "hash": [
-  "5e9f29a3c12f",
   "3f01e2d27212",
   "4f802671867a",
   "176c7ac2fad9",
@@ -3009,11 +3008,11 @@
   "07d473fd57b4",
   "fc85a5529ea6",
   "f0679d1abf17",
-  "342854662d12"
+  "342854662d12",
+  "c50f0fdff086"
  ],
- "luot": "2026-12-25 07:00",
+ "luot": "2026-12-25 07:05",
  "bai": [
-  "19:41 Nông sản 8783: Nga có nguy cơ mất dần vị thế trên thị trường ngũ cốc toàn cầu khi các nước nhập khẩu đa dạng hóa nguồn cung",
   "19:41 Nông sản 8784: Giá dầu cọ và dầu đậu tương tăng nhưng chưa hỗ trợ được giá dầu hướng dương",
   "19:43 Nông sản 8785: Giá gạo IR-64 5% đồ tại Ấn Độ tăng lên 418 USD/tấn, được hỗ trợ bởi nhu cầu xuất khẩu ổn định",
   "20:00 Năng lượng 8786: Các hợp đồng tương lai hàng hóa trong nước Trung Quốc phần lớn giảm khi phiên đêm bắt đầu",
@@ -3212,6 +3211,7 @@
   "04:14 Năng lượng 9135: Lực lượng IRGC cho biết hai tàu chở dầu trúng thủy lôi tại eo biển Hormuz",
   "04:20 Nguyên liệu công nghiệp 9136: Giá cà phê tăng 5% khi dự báo khô hạn ở Brazil lấn át vụ mùa kỷ lục",
   "06:30 Vĩ mô 9162: Số liệu kinh tế tháng 12 ở Nhật Bản: CPI Tokyo (YoY): 3,1% | trước 2,8%",
-  "06:33 Vĩ mô 9163: Lạm phát lõi CPI Tokyo vượt 3% lần đầu tiên kể từ tháng 6/2025"
+  "06:33 Vĩ mô 9163: Lạm phát lõi CPI Tokyo vượt 3% lần đầu tiên kể từ tháng 6/2025",
+  "07:03 Kim loại 9164: Thị trường tài chính nhiều nước đóng cửa nhân ngày Giáng sinh"
  ]
 }
