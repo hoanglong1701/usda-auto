@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-25T10:03:00Z",
-  "msg": "48 trang, lan 1 tb 1832 ms, lan 2 tb 1641 ms, 48/48 trang co cache"
+  "at": "2026-12-25T10:58:42Z",
+  "msg": "48 trang, lan 1 tb 1542 ms, lan 2 tb 1406 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -130,9 +130,10 @@
   "msg": "106: 25925 -> 24549 ky tu | 107: 115917 -> 118133 ky tu | 112: them id tieu de | menu: 20 muc, them 3 muc Kien thuc dau tu"
  },
  "nang_luong": {
-  "ok": true,
-  "at": "2026-12-12T18:48:25Z",
-  "msg": "EIA 2025, STEO 2026-12-08; Comtrade 2025; ghi trang 1634"
+  "ok": false,
+  "at": "2026-12-25T10:58:24Z",
+  "error": "BadZipFile: File is not a zip file",
+  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/usda-auto/usda-auto/run.py\", line 144, in main\n    msg = fn()\n          ^^^^\n  File \"/home/runner/work/usda-auto/usda-auto/nang_luong.py\", line 226, in run\n    obj = {\"asof\": datetime.date.today().isoformat(), \"eia\": eia_intl(), \"steo\": eia_steo()}\n                                                             ^^^^^^^^^^\n  File \"/home/runner/work/usda-auto/usda-auto/nang_luong.py\", line 84, in eia_intl\n    with zipfile.ZipFile(io.BytesIO(b)).open(\"INTL.txt\") as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/zipfile/__init__.py\", line 1396, in __init__\n    self._RealGetContents()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/zipfile/__init__.py\", line 1463, in _RealGetContents\n    raise BadZipFile(\"File is not a zip file\")\nzipfile.BadZipFile: File is not a zip file\n"
  },
  "tuyen_duong": {
   "ok": true,
@@ -206,8 +207,8 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-25T10:02:42Z",
-  "msg": "ghi tom tat trang 178"
+  "at": "2026-12-25T10:58:24Z",
+  "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
   "ok": true,
