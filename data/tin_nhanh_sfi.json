@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16331,
+  "SFI Thông tin FA": 16332,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2253
  },
  "hash": [
-  "befb760c7205",
   "6e4a06b1bb31",
   "5e954a782c51",
   "1fba47985cd2",
@@ -3009,11 +3008,11 @@
   "4c3eadfd473f",
   "da6ed8e17787",
   "fa6e7b4bd0c2",
-  "4419708a5251"
+  "4419708a5251",
+  "fbfb15c0bbc6"
  ],
- "luot": "2026-12-25 14:25",
+ "luot": "2026-12-25 14:30",
  "bai": [
-  "21:18 Năng lượng 8810: Theo Tasnim, quân đội Iran cho rằng một tàu chở khí đã trúng mìn tại eo biển Hormuz. Thông tin này chưa được xác nhận độc lập",
   "21:21 Kim loại 8811: ICSG: Thị trường đồng tinh luyện toàn cầu thặng dư 26.000 tấn trong tháng 10",
   "21:23 Năng lượng 8812: Ukraine tăng xuất khẩu hướng dương sang EU nhưng mất thị phần trên thị trường dầu và khô dầu",
   "21:27 Năng lượng 8813: Hợp đồng tương lai dầu thô SC Trung Quốc tháng gần nhất giảm 4,55% xuống 571,5 nhân dân tệ/thùng, khối lượng giao dịch vượt 15,9 tỷ nhân dân tệ",
@@ -3212,6 +3211,7 @@
   "14:14 Nguyên liệu công nghiệp 9225: Theo Sở Giao dịch Thượng Hải, trong tuần này tồn kho đồng giảm 20.013 tấn, nhôm tăng 3.802 tấn, kẽm giảm 9.029 tấn, chì giảm 77 tấn, niken giảm 1.208 tấn…",
   "14:18 Năng lượng 9226: Eneos của Nhật Bản ngừng hoạt động ngoài kế hoạch tại tháp chưng cất dầu thô Negishi",
   "14:18 Vĩ mô 9227: Hợp đồng tương lai trái phiếu Kho bạc Mỹ giảm giữa phiên",
-  "14:18 Vĩ mô 9228: Trung Quốc kêu gọi Mỹ không ban hành đạo luật kiểm soát xuất khẩu chip, cảnh báo đáp trả nếu thực thi"
+  "14:18 Vĩ mô 9228: Trung Quốc kêu gọi Mỹ không ban hành đạo luật kiểm soát xuất khẩu chip, cảnh báo đáp trả nếu thực thi",
+  "14:28 Nguyên liệu công nghiệp 9229: Giá cà phê robusta hôm nay (25/12) đạt mức cao nhất trong 3 tuần, nông dân tiếp tục tích trữ hàng chờ giá tăng thêm"
  ]
 }
