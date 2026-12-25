@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-25T07:06:00Z",
-  "msg": "48 trang, lan 1 tb 1280 ms, lan 2 tb 1012 ms, 48/48 trang co cache"
+  "at": "2026-12-25T07:08:46Z",
+  "msg": "48 trang, lan 1 tb 1532 ms, lan 2 tb 1445 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -206,8 +206,8 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-25T07:05:40Z",
-  "msg": "ghi tom tat trang 1519"
+  "at": "2026-12-25T07:08:29Z",
+  "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
   "ok": true,
@@ -216,8 +216,8 @@
  },
  "ico_ton_kho": {
   "ok": true,
-  "at": "2026-12-23T10:02:05Z",
-  "msg": "Ton kho ICO khong doi (156 thang)"
+  "at": "2026-12-25T07:08:14Z",
+  "msg": "Ton kho ICO: 158 thang, 2013-08 den 2026-11; dao nhan nam [2025]; thieu nam -; bo diem -"
  },
  "iandm_ca_phe_thu": {
   "ok": true,
