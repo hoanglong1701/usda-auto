@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16378,
+  "SFI Thông tin FA": 16379,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2258
  },
  "hash": [
-  "179d4d3e5f83",
   "0173afe536e7",
   "bb355038f387",
   "2c0071f00228",
@@ -3009,11 +3008,11 @@
   "ab8df44af503",
   "7a86ea8adc3f",
   "d7ca57dc7258",
-  "ba37befc629e"
+  "ba37befc629e",
+  "3b0f6aa7947c"
  ],
- "luot": "2026-12-25 21:55",
+ "luot": "2026-12-25 22:00",
  "bai": [
-  "23:02 Vĩ mô 8834: Bộ Tài chính Mỹ sẽ bán 70 tỷ USD trái phiếu Kho bạc kỳ hạn 5 năm vào ngày 28/12, thanh toán vào ngày 31/12",
   "23:07 Nông sản 8835: Giá ngô futures giữ trên vùng hỗ trợ 438,06 trong bối cảnh áp lực bán dai dẳng",
   "23:20 Vĩ mô 8836: Schnabel (ECB): Các ngân hàng đã nhận ra áp lực lạm phát quá muộn",
   "23:26 Năng lượng 8837: Theo EIA, lượng dầu thô đưa vào chế biến tại các nhà máy lọc dầu Mỹ đạt mức cao nhất kể từ tháng 12/2019 trong tuần gần nhất",
@@ -3212,6 +3211,7 @@
   "21:22 Nguyên liệu công nghiệp 9264: Hợp đồng tương lai cà phê giữ vùng hỗ trợ 287,88 nhờ lực mua và chỉ báo Stoch RSI ở vùng quá bán",
   "21:28 Nguyên liệu công nghiệp 9265: Giá đường thô kỳ hạn giảm do lực bán chiếm ưu thế và điều kiện kỹ thuật quá bán",
   "21:35 Năng lượng 9266: Iran dự kiến đưa doanh thu bán dầu qua sàn năng lượng vào ngân sách 2027",
-  "21:45 Năng lượng 9267: Ghalibaf: Lệnh phong tỏa của Mỹ có thể tạm thời kìm hãm xuất khẩu dầu Iran"
+  "21:45 Năng lượng 9267: Ghalibaf: Lệnh phong tỏa của Mỹ có thể tạm thời kìm hãm xuất khẩu dầu Iran",
+  "22:00 Kim loại 9268: Phố Wall chứng kiến ​​​​vàng phục hồi vào năm 2027, với một số ngân hàng dự báo sẽ quay trở lại mức 5.000 USD"
  ]
 }
