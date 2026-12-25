@@ -5,16 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16341,
+  "SFI Thông tin FA": 16346,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2254
  },
  "hash": [
-  "1fba47985cd2",
-  "b585bb41e413",
-  "1b931f908bd8",
-  "be9355fe51bd",
-  "9ffe0bb7b4c5",
   "9c0727f7211d",
   "29748fbd848d",
   "2c462acdcc05",
@@ -3009,15 +3004,15 @@
   "4419708a5251",
   "fbfb15c0bbc6",
   "005fec683c36",
-  "76dca7c42351"
+  "76dca7c42351",
+  "db5c3e0398c9",
+  "4b11a6478f7c",
+  "b136da666627",
+  "c5bc0b837d70",
+  "054f709f6f9d"
  ],
- "luot": "2026-12-25 17:10",
+ "luot": "2026-12-25 17:15",
  "bai": [
-  "21:27 Năng lượng 8813: Hợp đồng tương lai dầu thô SC Trung Quốc tháng gần nhất giảm 4,55% xuống 571,5 nhân dân tệ/thùng, khối lượng giao dịch vượt 15,9 tỷ nhân dân tệ",
-  "21:35 Năng lượng 8814: Giá dầu WTI giảm 4% trong phiên, hiện ở mức 81,14 USD/thùng",
-  "21:41 Năng lượng 8815: Trump: Mỹ và Israel chưa có kế hoạch tấn công Iran ngay lập tức, giá dầu thu hẹp đà tăng",
-  "22:00 Năng lượng 8816: Các hợp đồng tương lai giao dịch sôi động nhất trên thị trường Trung Quốc đại lục đa số giảm vào lúc đóng cửa lúc 11 giờ tối",
-  "22:06 Nông sản 8817: Doanh số xuất khẩu ngô của Mỹ tăng vọt trên 2 triệu tấn (MMT), trong khi đậu tương chạm mức thấp nhất niên vụ tiếp thị",
   "22:17 Nguyên liệu công nghiệp 8818: Ấn Độ có thể đối mặt tình trạng thiếu đường do diện tích trồng mía giảm",
   "22:30 Năng lượng 8819: Theo EIA, tồn kho dầu sưởi (heating oil) Mỹ trong tuần kết thúc 18/12 tăng 438.000 thùng (kỳ trước: tăng 159.000 thùng)",
   "22:30 Năng lượng 8820: Theo EIA, tồn kho dầu thô Mỹ trong tuần kết thúc 18/12 tăng 828.000 thùng (dự báo: giảm 764.000 thùng; kỳ trước: giảm 2,074 triệu thùng)",
@@ -3212,6 +3207,11 @@
   "14:18 Vĩ mô 9228: Trung Quốc kêu gọi Mỹ không ban hành đạo luật kiểm soát xuất khẩu chip, cảnh báo đáp trả nếu thực thi",
   "14:28 Nguyên liệu công nghiệp 9229: Giá cà phê robusta hôm nay (25/12) đạt mức cao nhất trong 3 tuần, nông dân tiếp tục tích trữ hàng chờ giá tăng thêm",
   "15:11 Nguyên liệu công nghiệp 9234: Nhập khẩu dầu cọ tăng 28,5% khi Tây Ban Nha nổi lên là nhà cung cấp lớn",
-  "15:31 Vĩ mô 9243: Đồng nhân dân tệ trong nước đóng cửa ở mức 6,6840 USD lúc 16:30 ngày 25/12, giảm 26 điểm so với phiên trước"
+  "15:31 Vĩ mô 9243: Đồng nhân dân tệ trong nước đóng cửa ở mức 6,6840 USD lúc 16:30 ngày 25/12, giảm 26 điểm so với phiên trước",
+  "17:12 Vĩ mô 9247: PBOC: Tiếp tục chính sách tiền tệ nới lỏng vừa phải",
+  "17:12 Vĩ mô 9248: PBOC đánh giá thị trường trái phiếu từ góc độ an toàn vĩ mô, giám sát chặt chẽ giao dịch bất hợp lý của các nhà đầu tư lớn",
+  "17:13 Vĩ mô 9249: Theo PBoC, đánh giá cường độ, tốc độ và thời gian thực thi chính sách dựa trên điều kiện trong nước và quốc tế",
+  "17:14 Vĩ mô 9250: Theo PBoC, tăng cường hệ thống ổn định thị trường vốn, cung cấp hỗ trợ thanh khoản dồi dào",
+  "17:14 Vĩ mô 9251: Theo PBoC, duy trì đồng nhân dân tệ về cơ bản ổn định ở mức hợp lý, cân bằng"
  ]
 }
