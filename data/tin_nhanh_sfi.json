@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16309,
+  "SFI Thông tin FA": 16310,
   "SFI - Báo cáo hàng hóa": 504,
-  "SFI Thông tin Nông sản": 2247
+  "SFI Thông tin Nông sản": 2248
  },
  "hash": [
-  "23b4911bb661",
-  "870eeeb17334",
   "4b596526b4b1",
   "bf94b56d9bee",
   "3ad81c359ef3",
@@ -3009,12 +3007,12 @@
   "e53f73c57978",
   "7c5b30bb2e46",
   "a7aeccb1a1a1",
-  "95cace80942c"
+  "95cace80942c",
+  "4284bbd33709",
+  "1fd02c5586bb"
  ],
- "luot": "2026-12-25 10:25",
+ "luot": "2026-12-25 10:30",
  "bai": [
-  "20:30 Nông sản 8792: BÁO CÁO DOANH SỐ XUẤT KHẨU – TUẦN KẾT THÚC 17/12/2026",
-  "20:30 Nông sản 8793: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 17/12/2026",
   "20:30 Vĩ mô 8794: Số liệu kinh tế tháng 11 ở Mỹ: GDP thực (QoQ) (bản cuối): 4,3% | dự báo 4,3% | trước 4,3%",
   "20:31 Kim loại 8795: Giá vàng giao ngay giảm nhẹ sau khi có số liệu, hiện ở mức 3.599,37 USD/ounce",
   "20:31 Vĩ mô 8796: Chỉ số giá PCE tháng 11 ở Mỹ: PCE toàn phần (YoY): 3,8% | dự báo 3,7% | trước 3,8%",
@@ -3212,6 +3210,8 @@
   "08:29 Vĩ mô 9169: PBOC rút 40,5 tỷ nhân dân tệ thông qua các hợp đồng mua lại đảo ngược hôm nay, 228,5 tỷ trong tuần này",
   "08:56 Vĩ mô 9170: Theo PBOC Thượng Hải, tín dụng nhân dân tệ khối Đồng bằng sông Dương Tử tháng 11 tăng 57,3 tỷ nhân dân tệ, thấp hơn 142,9 tỷ so với cùng kỳ năm trước",
   "09:05 Vĩ mô 9171: Katayama (Bộ trưởng Tài chính Nhật Bản): Nhật Bản dự định tiếp tục thúc đẩy phiên bản DOGE của Nhật Bản trong rà soát chi tiêu",
-  "09:51 Kim loại 9178: Hợp đồng lithium carbonate kỳ hạn gần nhất trên sàn Trung Quốc giảm hơn 3%, xuống 86.500 nhân dân tệ/tấn"
+  "09:51 Kim loại 9178: Hợp đồng lithium carbonate kỳ hạn gần nhất trên sàn Trung Quốc giảm hơn 3%, xuống 86.500 nhân dân tệ/tấn",
+  "10:29 Nông sản 9183: Ngô giảm khi xuất khẩu Mỹ yếu vượt qua rủi ro thời tiết Brazil",
+  "10:29 Nông sản 9184: Trung Quốc tổ chức hội nghị dự trữ lương thực và vật tư quốc gia"
  ]
 }
