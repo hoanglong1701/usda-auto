@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16380,
+  "SFI Thông tin FA": 16381,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2259
  },
  "hash": [
-  "bb355038f387",
   "2c0071f00228",
   "d7b190f132aa",
   "2f1feef4ac1a",
@@ -3009,11 +3008,11 @@
   "d7ca57dc7258",
   "ba37befc629e",
   "3b0f6aa7947c",
-  "c6cf92b53fd7"
+  "c6cf92b53fd7",
+  "7fbd37dccb5d"
  ],
- "luot": "2026-12-25 23:00",
+ "luot": "2026-12-25 23:05",
  "bai": [
-  "23:20 Vĩ mô 8836: Schnabel (ECB): Các ngân hàng đã nhận ra áp lực lạm phát quá muộn",
   "23:26 Năng lượng 8837: Theo EIA, lượng dầu thô đưa vào chế biến tại các nhà máy lọc dầu Mỹ đạt mức cao nhất kể từ tháng 12/2019 trong tuần gần nhất",
   "23:26 Năng lượng 8838: Một tàu chở dầu thứ ba bị tấn công gần cảng Basra của Iraq, theo các nguồn tin an ninh và cảng",
   "23:28 Năng lượng 8839: Theo EIA, tỷ lệ sử dụng công suất nhà máy lọc dầu vùng Bờ Vịnh Mỹ đạt mức cao kỷ lục trong tuần gần nhất",
@@ -3212,6 +3211,7 @@
   "21:35 Năng lượng 9266: Iran dự kiến đưa doanh thu bán dầu qua sàn năng lượng vào ngân sách 2027",
   "21:45 Năng lượng 9267: Ghalibaf: Lệnh phong tỏa của Mỹ có thể tạm thời kìm hãm xuất khẩu dầu Iran",
   "22:00 Kim loại 9268: Phố Wall chứng kiến ​​​​vàng phục hồi vào năm 2027, với một số ngân hàng dự báo sẽ quay trở lại mức 5.000 USD",
-  "22:01 Nguyên liệu công nghiệp 9269: Phần lớn các hợp đồng giao dịch sôi động nhất trên thị trường hợp đồng tương lai nội địa Trung Quốc tăng khi đóng cửa phiên 11 giờ tối (11 p.m.)"
+  "22:01 Nguyên liệu công nghiệp 9269: Phần lớn các hợp đồng giao dịch sôi động nhất trên thị trường hợp đồng tương lai nội địa Trung Quốc tăng khi đóng cửa phiên 11 giờ tối (11 p.m.)",
+  "23:02 Năng lượng 9270: Cơ quan Thương mại Hàng hải Anh (UKMTO) ghi nhận một sự cố cách Jubail, Saudi Arabia 66 hải lý về phía đông bắc"
  ]
 }
