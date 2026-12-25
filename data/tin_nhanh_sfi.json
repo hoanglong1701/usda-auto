@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16310,
+  "SFI Thông tin FA": 16311,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2248
  },
  "hash": [
-  "4b596526b4b1",
   "bf94b56d9bee",
   "3ad81c359ef3",
   "22aee65db1e4",
@@ -3009,11 +3008,11 @@
   "a7aeccb1a1a1",
   "95cace80942c",
   "4284bbd33709",
-  "1fd02c5586bb"
+  "1fd02c5586bb",
+  "0668e49ab9f1"
  ],
- "luot": "2026-12-25 10:35",
+ "luot": "2026-12-25 10:40",
  "bai": [
-  "20:30 Vĩ mô 8794: Số liệu kinh tế tháng 11 ở Mỹ: GDP thực (QoQ) (bản cuối): 4,3% | dự báo 4,3% | trước 4,3%",
   "20:31 Kim loại 8795: Giá vàng giao ngay giảm nhẹ sau khi có số liệu, hiện ở mức 3.599,37 USD/ounce",
   "20:31 Vĩ mô 8796: Chỉ số giá PCE tháng 11 ở Mỹ: PCE toàn phần (YoY): 3,8% | dự báo 3,7% | trước 3,8%",
   "20:32 Vĩ mô 8797: Chỉ số giá GDP SAAR (bản cuối) quý 3 ở Mỹ: 2,1% | Dự báo: 1,9% ; Kỳ trước: 1,9%",
@@ -3212,6 +3211,7 @@
   "09:05 Vĩ mô 9171: Katayama (Bộ trưởng Tài chính Nhật Bản): Nhật Bản dự định tiếp tục thúc đẩy phiên bản DOGE của Nhật Bản trong rà soát chi tiêu",
   "09:51 Kim loại 9178: Hợp đồng lithium carbonate kỳ hạn gần nhất trên sàn Trung Quốc giảm hơn 3%, xuống 86.500 nhân dân tệ/tấn",
   "10:29 Nông sản 9183: Ngô giảm khi xuất khẩu Mỹ yếu vượt qua rủi ro thời tiết Brazil",
-  "10:29 Nông sản 9184: Trung Quốc tổ chức hội nghị dự trữ lương thực và vật tư quốc gia"
+  "10:29 Nông sản 9184: Trung Quốc tổ chức hội nghị dự trữ lương thực và vật tư quốc gia",
+  "10:36 Năng lượng 9190: Hàn Quốc chống chọi với sự cố tràn dầu trong vùng biển động sau khi hai tàu chở dầu va chạm nhau"
  ]
 }
