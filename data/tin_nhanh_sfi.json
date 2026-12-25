@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16321,
+  "SFI Thông tin FA": 16322,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2251
  },
  "hash": [
-  "963b29cda95c",
   "e62a9a53924d",
   "523ab0fc3d8c",
   "abcb16fb3503",
@@ -3009,11 +3008,11 @@
   "ccb0babfcaa8",
   "791507fb6534",
   "f30a6d7d693c",
-  "7c08111eb9f7"
+  "7c08111eb9f7",
+  "91c6bdc62721"
  ],
- "luot": "2026-12-25 13:45",
+ "luot": "2026-12-25 13:50",
  "bai": [
-  "20:54 Năng lượng 8802: Theo ICE, giá khí tự nhiên giao tháng gần nhất tại Hà Lan giảm 5% xuống 66,58 euro/MWh",
   "20:58 Vĩ mô 8803: Khảo sát Refinitiv: Lạm phát Nga năm 2027 dự kiến ở mức 5,7%, cao hơn mục tiêu 1,7 điểm phần trăm của ngân hàng trung ương",
   "20:58 Kim loại 8804: Giá vàng và bạc tiếp tục giảm sau khi có số liệu PCE",
   "21:00 Năng lượng 8805: Doanh thu dầu khí của Nga năm 2026 dự báo giảm 6% xuống mức thấp nhất từ năm 2020",
@@ -3212,6 +3211,7 @@
   "13:01 Kim loại 9209: Giá hợp đồng tương lai hydroxit liti 2706 của Trung Quốc giảm 5,52% xuống 76.360 nhân dân tệ/tấn, khối lượng giao dịch khoảng 5,427 tỷ nhân dân tệ, khối lượng…",
   "13:03 Năng lượng 9210: Cảnh sát biển Hàn Quốc cho biết vụ va chạm tàu gần Jindo khó gây ô nhiễm biển quy mô lớn",
   "13:23 Nguyên liệu công nghiệp 9211: Giá dầu cọ vững ở Đông Nam Á, 25/12/2026",
-  "13:34 Nông sản 9214: Giá gạo bán buôn ở Ấn Độ vẫn ổn định về cơ bản; đề xuất thuế xuất khẩu 30% làm gia tăng bất định trên thị trường"
+  "13:34 Nông sản 9214: Giá gạo bán buôn ở Ấn Độ vẫn ổn định về cơ bản; đề xuất thuế xuất khẩu 30% làm gia tăng bất định trên thị trường",
+  "13:45 Năng lượng 9215: Chính phủ Ấn Độ đã yêu cầu nhà máy điện than nhập khẩu của Tata Power tại Gujarat vận hành hết công suất đến tháng 5/2027"
  ]
 }
