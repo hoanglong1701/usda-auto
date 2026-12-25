@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16311,
+  "SFI Thông tin FA": 16313,
   "SFI - Báo cáo hàng hóa": 504,
   "SFI Thông tin Nông sản": 2248
  },
  "hash": [
-  "bf94b56d9bee",
-  "3ad81c359ef3",
   "22aee65db1e4",
   "e30d77879258",
   "407966469051",
@@ -3009,12 +3007,12 @@
   "95cace80942c",
   "4284bbd33709",
   "1fd02c5586bb",
-  "0668e49ab9f1"
+  "0668e49ab9f1",
+  "6c6527639e08",
+  "775be845ab40"
  ],
- "luot": "2026-12-25 10:40",
+ "luot": "2026-12-25 10:45",
  "bai": [
-  "20:31 Kim loại 8795: Giá vàng giao ngay giảm nhẹ sau khi có số liệu, hiện ở mức 3.599,37 USD/ounce",
-  "20:31 Vĩ mô 8796: Chỉ số giá PCE tháng 11 ở Mỹ: PCE toàn phần (YoY): 3,8% | dự báo 3,7% | trước 3,8%",
   "20:32 Vĩ mô 8797: Chỉ số giá GDP SAAR (bản cuối) quý 3 ở Mỹ: 2,1% | Dự báo: 1,9% ; Kỳ trước: 1,9%",
   "20:34 Vĩ mô 8798: Lợi suất hợp đồng tương lai lãi suất ngắn hạn của Mỹ hầu như không đổi sau số liệu PCE, thị trường vẫn định giá khả năng Fed tăng lãi suất vào tháng 1",
   "20:41 Nông sản 8799: Ấn Độ sẽ mở cửa thị trường cho dầu đậu tương Mỹ theo hạn ngạch thuế quan",
@@ -3212,6 +3210,8 @@
   "09:51 Kim loại 9178: Hợp đồng lithium carbonate kỳ hạn gần nhất trên sàn Trung Quốc giảm hơn 3%, xuống 86.500 nhân dân tệ/tấn",
   "10:29 Nông sản 9183: Ngô giảm khi xuất khẩu Mỹ yếu vượt qua rủi ro thời tiết Brazil",
   "10:29 Nông sản 9184: Trung Quốc tổ chức hội nghị dự trữ lương thực và vật tư quốc gia",
-  "10:36 Năng lượng 9190: Hàn Quốc chống chọi với sự cố tràn dầu trong vùng biển động sau khi hai tàu chở dầu va chạm nhau"
+  "10:36 Năng lượng 9190: Hàn Quốc chống chọi với sự cố tràn dầu trong vùng biển động sau khi hai tàu chở dầu va chạm nhau",
+  "10:40 Vĩ mô 9191: Theo Bộ Tài chính Trung Quốc, tăng lương hưu cơ bản cho cư dân thành thị, nông thôn và người nghỉ hưu",
+  "10:41 Vĩ mô 9192: Trung Quốc theo đuổi chính sách tài khóa chủ động và hiệu quả hơn trong năm 2027"
  ]
 }
