@@ -7,6 +7,8 @@ Goi: {"ten": "ban-tin-2026-12-28", "thu": false, "viec": [ ... ]}   ("thu": true
            hoac {"loai": "trang", "id": 111, "vung": "kn-111", "html": "..."} (doan khuyen nghi Vang Bac tren trang 111)
   - ton_kho_rob: {"loai": "ton_kho_rob", "ngay": "2026-12-28", "lo": 6090, "nguon": "Barchart", "link": "https://..."}
            them 1 diem ton kho robusta ICE London (don vi lo) vao khoa "rob" trang du lieu 1884
+  - ton_kho_ara: {"loai": "ton_kho_ara", "ngay": "2026-12-22", "bao": 450707, "nguon": "Safras e Mercado", "link": "https://..."}
+           them 1 diem ton kho arabica ICE New York (bao 60 kg) vao khoa "ara" trang du lieu 1884
   - xk_ca_phe: {"loai": "xk_ca_phe", "xk": {...}} do xuat_khau_cp.py tao, ghi khoa "xk" trang du lieu 1884
 Moi viec kiem tra rieng: viec loi thi bo qua va bao, cac viec khac van chay. Ket qua ghi data/cho_dang_kq/<ten>.json, goi da xong thi xoa.
 Bai da dang cong khai khong bao gio bi keo ve nhap. Noi dung cu cua trang duoc luu trong data/backup.
@@ -161,6 +163,32 @@ def lam_ton_kho_rob(v, thu):
     return {"ngay": v["ngay"], "lo": lo, "kq": "thu: hop le" if thu else "da ghi"}
 
 
+def lam_ton_kho_ara(v, thu):
+    ngay, bao, link = datetime.date.fromisoformat(v["ngay"]), v["bao"], v["link"]
+    if isinstance(bao, bool) or not isinstance(bao, int) or not 50000 <= bao <= 3000000:
+        raise ValueError("so bao khong hop le: %s" % bao)
+    if not 0 <= (datetime.date.today() - ngay).days <= 14 or ngay.weekday() > 4:
+        raise ValueError("ngay ton kho khong hop le: %s" % ngay)
+    if not link.startswith("https://") or not v["nguon"].strip():
+        raise ValueError("thieu nguon hoac link")
+    obj = wp.load(1884)
+    ara = obj.setdefault("ara", [])
+    if any(x[0] == v["ngay"] for x in ara):
+        return {"ngay": v["ngay"], "kq": "da co so ngay nay, khong ghi"}
+    # so sanh voi diem gan nhat truoc do; so tuan cua I and M Smith (im.ara) co khi ghi tre 1 phien
+    cu = max((x[:2] for x in ara + ((obj.get("im") or {}).get("ara") or []) if x[0] < v["ngay"]), default=None)
+    if cu:
+        cach = (ngay - datetime.date.fromisoformat(cu[0])).days
+        nguong = 0.25 if cach <= 4 else 0.5
+        if abs(bao - cu[1]) > nguong * cu[1]:
+            raise ValueError("lech qua %d%% so voi %s (%s bao), can xem lai" % (nguong * 100, cu[0], cu[1]))
+    if not thu:
+        ara.append([v["ngay"], bao, v["nguon"].strip(), link])
+        ara.sort(key=lambda x: x[0])
+        wp.save(1884, obj)
+    return {"ngay": v["ngay"], "bao": bao, "kq": "thu: hop le" if thu else "da ghi"}
+
+
 def lam_xk_ca_phe(v, thu):
     """Xuat khau ca phe Viet Nam theo thang (xuat_khau_cp.py tao goi tren may anh Long) -> khoa "xk" trang du lieu 1884."""
     x, t = v["xk"], v["xk"]["thang"]
@@ -200,7 +228,8 @@ def chay_goi(path):
     for i, v in enumerate(goi["viec"]):
         nhan = v.get("slug") or v.get("id") or v.get("loai")
         try:
-            r = {"bai": lam_bai, "trang": lam_trang, "ton_kho_rob": lam_ton_kho_rob, "xk_ca_phe": lam_xk_ca_phe}[v["loai"]](v, thu)
+            r = {"bai": lam_bai, "trang": lam_trang, "ton_kho_rob": lam_ton_kho_rob,
+                 "ton_kho_ara": lam_ton_kho_ara, "xk_ca_phe": lam_xk_ca_phe}[v["loai"]](v, thu)
         except Exception as e:  # mot viec loi khong chan cac viec khac
             loi += 1
             r = {"viec": nhan, "loi": "%s: %s" % (type(e).__name__, str(e)[:300])}
