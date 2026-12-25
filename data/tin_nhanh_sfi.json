@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16364,
+  "SFI Thông tin FA": 16365,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2255
  },
  "hash": [
-  "1bc219f6bb17",
   "76f8d5eb4c17",
   "9d122a47ff7d",
   "8affdc69f40e",
@@ -3009,11 +3008,11 @@
   "ee5166d316fa",
   "9a777d3c3ae2",
   "64adf2ad67e5",
-  "729a768065e8"
+  "729a768065e8",
+  "033cf9edb8b8"
  ],
- "luot": "2026-12-25 19:35",
+ "luot": "2026-12-25 19:40",
  "bai": [
-  "22:30 Năng lượng 8824: Theo EIA, lượng nhập khẩu sản phẩm dầu của Mỹ trong tuần kết thúc 18/12 đạt 40.000 thùng/ngày (kỳ trước: -195.000 thùng/ngày)",
   "22:30 Năng lượng 8825: Theo EIA, tồn kho xăng công thức mới Mỹ trong tuần kết thúc 18/12 giảm 1.000 thùng (kỳ trước: tăng 1.000 thùng)",
   "22:30 Năng lượng 8826: Số liệu EIA tuần kết thúc 18/12 ở Mỹ: Nhập khẩu sản phẩm dầu mỏ của EIA: 0,040M | trước -0,195M",
   "22:30 Năng lượng 8827: Theo EIA, tồn kho dầu thô tại Cushing (Oklahoma) trong tuần kết thúc 18/12 tăng 1,218 triệu thùng, sau khi giảm 257.000 thùng trong tuần trước",
@@ -3212,6 +3211,7 @@
   "18:45 Năng lượng 9254: Phát ngôn viên IRGC cho biết chưa hơn 10% nền kinh tế Iran phụ thuộc vào xuất khẩu dầu thô",
   "18:53 Năng lượng 9255: Theo hai nguồn quân sự, một cuộc không kích đã nhắm vào một tàu đang cố dỡ dầu tại cảng Ras Isa (Yemen) mà không có sự cho phép trước",
   "19:02 Kim loại 9256: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,13% xuống 781,52 nhân dân tệ/gram vào đầu phiên tối thứ Sáu ngày 25/12",
-  "19:10 Nông sản 9257: Vụ thu hoạch tại Brazil gây áp lực giảm giá đậu tương toàn cầu"
+  "19:10 Nông sản 9257: Vụ thu hoạch tại Brazil gây áp lực giảm giá đậu tương toàn cầu",
+  "19:39 Năng lượng 9258: Phát ngôn viên IRGC cho biết xuất khẩu dầu thô chiếm dưới 10% sản lượng kinh tế của Iran"
  ]
 }
