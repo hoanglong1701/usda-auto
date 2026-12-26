@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16424,
+  "SFI Thông tin FA": 16426,
   "SFI - Báo cáo hàng hóa": 505,
-  "SFI Thông tin Nông sản": 2267
+  "SFI Thông tin Nông sản": 2268
  },
  "hash": [
-  "496d95049a10",
-  "49e3e25fe732",
   "8950a68e6a06",
   "ce933925924d",
   "bc83bef2f16d",
@@ -3009,12 +3007,12 @@
   "14941f764dc2",
   "32e8efd3f27f",
   "ebed0d93730c",
-  "2589ee1db3f0"
+  "2589ee1db3f0",
+  "cd8c6af7b726",
+  "f9834dadbddc"
  ],
- "luot": "2026-12-26 17:55",
+ "luot": "2026-12-26 18:00",
  "bai": [
-  "01:03 Năng lượng 8855: Theo Baker Hughes, số giàn khoan khí tự nhiên Mỹ trong tuần kết thúc 25/12 đạt 127 giàn, tăng từ 126 giàn của tuần trước",
-  "01:20 Năng lượng 8857: Xuất khẩu dầu từ các cảng miền nam Iraq vẫn tiếp diễn dù tàu chở dầu bị tấn công, theo các nguồn tin dầu khí và cảng",
   "01:36 Nông sản 8858: USDA lên kế hoạch xây cơ sở nuôi ruồi đực vô sinh tại Arizona khi số ca sâu New World screwworm tăng ở Texas",
   "01:37 Kim loại 8859: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 0,23% lên 778,99 nhân dân tệ/gram khi đóng cửa phiên tối thứ Tư. Bạc T+D tăng 1,19% lên 9.976 nhân dân tệ/kg",
   "01:37 Vĩ mô 8860: Theo giá đóng cửa phiên đêm Trung Quốc lúc 2:30 sáng, hợp đồng vàng Thượng Hải giao dịch sôi động nhất tăng 0,22% lên 781 nhân dân tệ/gram, bạc tăng 1,30% lên…",
@@ -3212,6 +3210,8 @@
   "15:41 Nông sản 9301: Giá gạo nội địa tăng có thể kéo theo thuế xuất khẩu hoặc các hạn chế xuất khẩu IREF",
   "15:49 Nông sản 9302: Giá dưa chuột tại Nhật Bản tăng lên mức cao nhất trong 40 năm",
   "15:53 Nông sản 9303: Khủng hoảng gạo: Nông dân và thương lái xác định nguyên nhân giá tăng tại các chợ ở Lagos",
-  "16:36 Năng lượng 9306: Tồn trữ khí đốt EU suy giảm chậm lại, tồn kho phục hồi về mức năm 2021"
+  "16:36 Năng lượng 9306: Tồn trữ khí đốt EU suy giảm chậm lại, tồn kho phục hồi về mức năm 2021",
+  "17:57 Nông sản 9307: Công nghệ thu gom và bảo quản phấn hoa ngô có thể giúp nông dân bảo vệ năng suất",
+  "17:58 Năng lượng 9308: Quân đội Iran cho biết bốn tàu chở dầu bốc cháy sau khi va phải thủy lôi gần eo biển Hormuz"
  ]
 }
