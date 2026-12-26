@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16418,
+  "SFI Thông tin FA": 16419,
   "SFI - Báo cáo hàng hóa": 505,
-  "SFI Thông tin Nông sản": 2265
+  "SFI Thông tin Nông sản": 2266
  },
  "hash": [
-  "2157ada3636b",
   "c3f78acdb118",
   "53573a516d89",
   "496d95049a10",
@@ -3009,11 +3008,11 @@
   "fb01330919ef",
   "b2eaf0ec32c6",
   "22ae160925af",
-  "14941f764dc2"
+  "14941f764dc2",
+  "32e8efd3f27f"
  ],
- "luot": "2026-12-26 15:45",
+ "luot": "2026-12-26 15:50",
  "bai": [
-  "00:37 Năng lượng 8852: Ukraine giảm tấn công giúp các nhà máy lọc dầu Nga phục hồi; đà tăng giá xăng chậm lại, thấp nhất trong 5 tuần",
   "01:01 Vĩ mô 8853: Lợi suất TIPS kỳ hạn 5 năm khi phát hành (when-issued) trước đợt đấu thầu 24 tỷ USD khoảng 2,725%",
   "01:03 Năng lượng 8854: Theo Baker Hughes, số giàn khoan dầu đang hoạt động tại Mỹ tăng lên 477 giàn trong tuần kết thúc 25/12, so với 476 giàn của tuần trước",
   "01:03 Năng lượng 8855: Theo Baker Hughes, số giàn khoan khí tự nhiên Mỹ trong tuần kết thúc 25/12 đạt 127 giàn, tăng từ 126 giàn của tuần trước",
@@ -3212,6 +3211,7 @@
   "12:53 Nông sản 9294: Giá bột mì đạt mức cao kỷ lục 4,000 Rupi/20kg dù nhập khẩu lúa mì",
   "13:29 Nông sản 9297: Hiện chưa có kế hoạch siết xuất khẩu gạo ngay, nhưng Ấn Độ có thể xem xét lại thuế nếu giá tiếp tục tăng",
   "13:30 Năng lượng 9298: Hàn Quốc khởi động quy trình thiết kế tàu ngầm chạy bằng năng lượng hạt nhân",
-  "15:41 Nông sản 9301: Giá gạo nội địa tăng có thể kéo theo thuế xuất khẩu hoặc các hạn chế xuất khẩu IREF"
+  "15:41 Nông sản 9301: Giá gạo nội địa tăng có thể kéo theo thuế xuất khẩu hoặc các hạn chế xuất khẩu IREF",
+  "15:49 Nông sản 9302: Giá dưa chuột tại Nhật Bản tăng lên mức cao nhất trong 40 năm"
  ]
 }
