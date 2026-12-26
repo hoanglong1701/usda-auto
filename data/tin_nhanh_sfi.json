@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16405,
+  "SFI Thông tin FA": 16406,
   "SFI - Báo cáo hàng hóa": 505,
-  "SFI Thông tin Nông sản": 2261
+  "SFI Thông tin Nông sản": 2262
  },
  "hash": [
-  "3a42e003cd70",
   "8e3f48cea9ba",
   "bfb9c66be3c4",
   "21564629ec32",
@@ -3009,11 +3008,11 @@
   "6b6f16fa114e",
   "134d5e50afb1",
   "825357a76996",
-  "43a711598896"
+  "43a711598896",
+  "96222803a94a"
  ],
- "luot": "2026-12-26 12:10",
+ "luot": "2026-12-26 12:15",
  "bai": [
-  "00:14 Năng lượng 8846: Phó Bộ trưởng Dầu khí Iraq phụ trách khí cho biết iraq xuất khẩu 3,8 triệu thùng/ngày dầu thô trong tháng 11",
   "00:24 Nông sản 8847: Giá đậu tương futures phục hồi do lo ngại thời tiết tại Brazil",
   "00:28 Năng lượng 8848: Theo Cơ quan Thông tấn Saudi, một ủy ban điều tra của Iraq cho biết đã xác định vụ tấn công tàu chở dầu không được phát động từ lãnh thổ Iraq",
   "00:33 Năng lượng 8849: Chủ tịch Công ty Dầu khí Quốc gia Libya (National Oil Corp.) cho biết đường ống dẫn dầu Az Zawiyah-Hamada đã mở lại và nối lại hoạt động",
@@ -3212,6 +3211,7 @@
   "10:16 Vĩ mô 9288: Bộ Công nghiệp và Công nghệ thông tin Trung Quốc thúc đẩy chuyển đổi xanh công nghiệp, hướng ngành tiêu tốn nhiều năng lượng về các vùng giàu năng lượng tái tạo",
   "10:31 Vĩ mô 9289: Putin: Đảm bảo ổn định kinh tế là thành tựu lớn nhất của chính phủ Nga năm nay",
   "11:49 Năng lượng 9290: Đường ống dẫn khí đốt Zunyi-Ji'an bắt đầu xây dựng, với công suất hàng năm là 9 tỷ mét khối",
-  "12:08 Nông sản 9291: Nga cho biết đã tiến hành các đợt tấn công phối hợp vào Ukraine sau khi lệnh ngừng bắn kết thúc"
+  "12:08 Nông sản 9291: Nga cho biết đã tiến hành các đợt tấn công phối hợp vào Ukraine sau khi lệnh ngừng bắn kết thúc",
+  "12:11 Nông sản 9292: Giá gạo hôm nay 26/12 gạo thơm Jasmine tăng 500 đồng/kg"
  ]
 }
