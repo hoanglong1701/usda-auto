@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16457,
+  "SFI Thông tin FA": 16459,
   "SFI - Báo cáo hàng hóa": 505,
-  "SFI Thông tin Nông sản": 2268
+  "SFI Thông tin Nông sản": 2269
  },
  "hash": [
-  "6138c3d8ff04",
   "bb1370faa296",
   "2c7eab568979",
   "7e2779d1014c",
@@ -3009,11 +3008,11 @@
   "0497f35888c8",
   "af355b73be87",
   "733ba1f6d26e",
-  "7231d98b2fec"
+  "7231d98b2fec",
+  "ada5a9deb65c"
  ],
- "luot": "2026-12-27 02:00",
+ "luot": "2026-12-27 02:05",
  "bai": [
-  "03:31 Kim loại 8866: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ giảm vị thế bán ròng đối với bạc COMEX 125 hợp đồng xuống 4.343 hợp đồng",
   "03:31 Kim loại 8867: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ tăng vị thế mua ròng đối với đồng COMEX 1.844 hợp đồng lên 24.546 hợp đồng",
   "03:31 Năng lượng 8868: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ tăng vị thế mua ròng đối với dầu WTI 14.900 hợp đồng lên 54.072 hợp đồng",
   "03:31 Năng lượng 8869: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ giảm vị thế bán ròng đối với khí tự nhiên tại bốn thị trường lớn NYMEX và ICE 19.813 hợp đồng xuống còn…",
@@ -3212,6 +3211,7 @@
   "23:27 Kim loại 9311: Hamad Hussain (Capital Economics): Đồng USD mạnh và kỳ vọng Fed siết chặt thêm tiếp tục gây sức ép lên vàng",
   "00:10 Nông sản 9313: Nga tấn công nhà máy sản xuất đạn thông minh ở Cherkasy, đánh trúng hạ tầng năng lượng và tàu chở hàng quân sự",
   "01:11 Năng lượng 9314: Các lô LNG Nga đua nhau cập bến châu Âu trước lệnh cấm nhập khẩu của EU",
-  "01:13 Năng lượng 9315: Petroecuador tạm dừng hoạt động nhà máy lọc dầu lớn nhất Ecuador do lũ lụt"
+  "01:13 Năng lượng 9315: Petroecuador tạm dừng hoạt động nhà máy lọc dầu lớn nhất Ecuador do lũ lụt",
+  "02:04 Nông sản 9316: Xuất khẩu gạo được dự báo tăng cả về khối lượng lẫn giá trị trong năm 2026, theo kế hoạch phát triển thị trường tương lai của Bộ Công Thương"
  ]
 }
