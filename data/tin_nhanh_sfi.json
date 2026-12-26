@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16446,
+  "SFI Thông tin FA": 16447,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2268
  },
  "hash": [
-  "bc83bef2f16d",
   "69f0e2b1672f",
   "9e7ae5dc64bd",
   "5237ae42002e",
@@ -3009,11 +3008,11 @@
   "cd8c6af7b726",
   "f9834dadbddc",
   "dd393ee6e4bc",
-  "e9e92c8d108c"
+  "e9e92c8d108c",
+  "0497f35888c8"
  ],
- "luot": "2026-12-26 23:25",
+ "luot": "2026-12-26 23:30",
  "bai": [
-  "01:37 Vĩ mô 8860: Theo giá đóng cửa phiên đêm Trung Quốc lúc 2:30 sáng, hợp đồng vàng Thượng Hải giao dịch sôi động nhất tăng 0,22% lên 781 nhân dân tệ/gram, bạc tăng 1,30% lên…",
   "03:24 Kim loại 8863: LBMA điều tra hoạt động đáng ngờ trên website, tạm ngừng truy cập dữ liệu giá kim loại quý lịch sử",
   "03:30 Nông sản 8864: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 21/12/2026",
   "03:30 Kim loại 8865: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ giảm vị thế mua ròng đối với vàng COMEX 1.867 hợp đồng xuống còn 106.699 hợp đồng",
@@ -3212,6 +3211,7 @@
   "17:57 Nông sản 9307: Công nghệ thu gom và bảo quản phấn hoa ngô có thể giúp nông dân bảo vệ năng suất",
   "17:58 Năng lượng 9308: Quân đội Iran cho biết bốn tàu chở dầu bốc cháy sau khi va phải thủy lôi gần eo biển Hormuz",
   "20:25 Vĩ mô 9309: Quảng Đông đầu tư 325,6 tỷ nhân dân tệ vào cải tạo đô thị trong 9 tháng đầu năm",
-  "21:46 Vĩ mô 9310: CEBR: Kinh tế Anh có thể vượt Đức đang gặp khó khăn vào năm 2044"
+  "21:46 Vĩ mô 9310: CEBR: Kinh tế Anh có thể vượt Đức đang gặp khó khăn vào năm 2044",
+  "23:27 Kim loại 9311: Hamad Hussain (Capital Economics): Đồng USD mạnh và kỳ vọng Fed siết chặt thêm tiếp tục gây sức ép lên vàng"
  ]
 }
