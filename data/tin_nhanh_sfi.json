@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16411,
+  "SFI Thông tin FA": 16412,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2264
  },
  "hash": [
-  "fbb347590399",
   "e3508d76f16c",
   "2157ada3636b",
   "c3f78acdb118",
@@ -3009,11 +3008,11 @@
   "96222803a94a",
   "06ac7e96d4d6",
   "fb01330919ef",
-  "b2eaf0ec32c6"
+  "b2eaf0ec32c6",
+  "22ae160925af"
  ],
- "luot": "2026-12-26 13:30",
+ "luot": "2026-12-26 13:35",
  "bai": [
-  "00:33 Nguyên liệu công nghiệp 8850: Đồng real Brazil mạnh lên thúc đẩy lực mua bù bán trên thị trường hợp đồng tương lai đường",
   "00:36 Nông sản 8851: Bộ Tư pháp Mỹ yêu cầu tòa bác bỏ biện hộ của Bayer trong vụ kiện độc quyền hạt giống ngô",
   "00:37 Năng lượng 8852: Ukraine giảm tấn công giúp các nhà máy lọc dầu Nga phục hồi; đà tăng giá xăng chậm lại, thấp nhất trong 5 tuần",
   "01:01 Vĩ mô 8853: Lợi suất TIPS kỳ hạn 5 năm khi phát hành (when-issued) trước đợt đấu thầu 24 tỷ USD khoảng 2,725%",
@@ -3212,6 +3211,7 @@
   "12:11 Nông sản 9292: Giá gạo hôm nay 26/12 gạo thơm Jasmine tăng 500 đồng/kg",
   "12:17 Nông sản 9293: Việt Nam xuất khẩu 8,1 triệu tấn gạo, trong khi Philippines nhập khẩu gần 3,3 triệu tấn",
   "12:53 Nông sản 9294: Giá bột mì đạt mức cao kỷ lục 4,000 Rupi/20kg dù nhập khẩu lúa mì",
-  "13:29 Nông sản 9297: Hiện chưa có kế hoạch siết xuất khẩu gạo ngay, nhưng Ấn Độ có thể xem xét lại thuế nếu giá tiếp tục tăng"
+  "13:29 Nông sản 9297: Hiện chưa có kế hoạch siết xuất khẩu gạo ngay, nhưng Ấn Độ có thể xem xét lại thuế nếu giá tiếp tục tăng",
+  "13:30 Năng lượng 9298: Hàn Quốc khởi động quy trình thiết kế tàu ngầm chạy bằng năng lượng hạt nhân"
  ]
 }
