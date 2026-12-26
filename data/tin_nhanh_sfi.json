@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16407,
+  "SFI Thông tin FA": 16408,
   "SFI - Báo cáo hàng hóa": 505,
-  "SFI Thông tin Nông sản": 2262
+  "SFI Thông tin Nông sản": 2263
  },
  "hash": [
-  "bfb9c66be3c4",
   "21564629ec32",
   "fbb347590399",
   "e3508d76f16c",
@@ -3009,11 +3008,11 @@
   "825357a76996",
   "43a711598896",
   "96222803a94a",
-  "06ac7e96d4d6"
+  "06ac7e96d4d6",
+  "fb01330919ef"
  ],
- "luot": "2026-12-26 12:50",
+ "luot": "2026-12-26 12:55",
  "bai": [
-  "00:28 Năng lượng 8848: Theo Cơ quan Thông tấn Saudi, một ủy ban điều tra của Iraq cho biết đã xác định vụ tấn công tàu chở dầu không được phát động từ lãnh thổ Iraq",
   "00:33 Năng lượng 8849: Chủ tịch Công ty Dầu khí Quốc gia Libya (National Oil Corp.) cho biết đường ống dẫn dầu Az Zawiyah-Hamada đã mở lại và nối lại hoạt động",
   "00:33 Nguyên liệu công nghiệp 8850: Đồng real Brazil mạnh lên thúc đẩy lực mua bù bán trên thị trường hợp đồng tương lai đường",
   "00:36 Nông sản 8851: Bộ Tư pháp Mỹ yêu cầu tòa bác bỏ biện hộ của Bayer trong vụ kiện độc quyền hạt giống ngô",
@@ -3212,6 +3211,7 @@
   "11:49 Năng lượng 9290: Đường ống dẫn khí đốt Zunyi-Ji'an bắt đầu xây dựng, với công suất hàng năm là 9 tỷ mét khối",
   "12:08 Nông sản 9291: Nga cho biết đã tiến hành các đợt tấn công phối hợp vào Ukraine sau khi lệnh ngừng bắn kết thúc",
   "12:11 Nông sản 9292: Giá gạo hôm nay 26/12 gạo thơm Jasmine tăng 500 đồng/kg",
-  "12:17 Nông sản 9293: Việt Nam xuất khẩu 8,1 triệu tấn gạo, trong khi Philippines nhập khẩu gần 3,3 triệu tấn"
+  "12:17 Nông sản 9293: Việt Nam xuất khẩu 8,1 triệu tấn gạo, trong khi Philippines nhập khẩu gần 3,3 triệu tấn",
+  "12:53 Nông sản 9294: Giá bột mì đạt mức cao kỷ lục 4,000 Rupi/20kg dù nhập khẩu lúa mì"
  ]
 }
