@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16401,
+  "SFI Thông tin FA": 16402,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2261
  },
  "hash": [
-  "abfc33d7f5a7",
   "d70669ea92c8",
   "059f71a7fb82",
   "ba74b3375e08",
@@ -3009,11 +3008,11 @@
   "06bf037b313c",
   "b3a589d7982e",
   "4806c99f3570",
-  "8fea101578e9"
+  "8fea101578e9",
+  "6b6f16fa114e"
  ],
- "luot": "2026-12-26 10:15",
+ "luot": "2026-12-26 10:20",
  "bai": [
-  "23:38 Năng lượng 8842: Theo EIA, xuất khẩu xăng động cơ thành phẩm của Mỹ trong tuần gần nhất giảm xuống mức thấp nhất kể từ tháng 8/2025",
   "23:53 Năng lượng 8843: Lực lượng Vệ binh Cách mạng Hồi giáo (IRGC) cho biết hai tàu chở dầu đã phát nổ và bốc cháy sau khi trúng thủy lôi, trong lúc thực hiện chuyển dầu thô từ tàu…",
   "23:54 Năng lượng 8844: Theo EIA, tỷ lệ sử dụng công suất nhà máy lọc dầu Mỹ tuần gần nhất đạt mức cao nhất kể từ tháng 9/1998",
   "00:00 Năng lượng 8845: Theo EIA, tồn kho khí tự nhiên Mỹ trong tuần kết thúc 18/12 giảm 101 bcf (dự báo: giảm 102 bcf; kỳ trước: giảm 55 bcf)",
@@ -3212,6 +3211,7 @@
   "03:03 Năng lượng 9273: Lực lượng Phòng vệ Cách mạng Iran cho biết hai tàu chở dầu bị trúng mìn và bốc cháy ở phía đông eo biển Hormuz",
   "04:44 Nông sản 9275: Đức tiêu hủy khoảng 250.000 gia cầm sau ổ cúm gia cầm",
   "06:12 Nguyên liệu công nghiệp 9276: Nhiều hộ dân tộc thiểu số đã trở nên khá giả nhờ cà phê",
-  "07:47 Vĩ mô 9277: Bắc Kinh ban hành kế hoạch phát triển khu vực tài chính giai đoạn Kế hoạch 5 năm lần thứ 15, đặt ra 30 nhiệm vụ trên 8 lĩnh vực"
+  "07:47 Vĩ mô 9277: Bắc Kinh ban hành kế hoạch phát triển khu vực tài chính giai đoạn Kế hoạch 5 năm lần thứ 15, đặt ra 30 nhiệm vụ trên 8 lĩnh vực",
+  "10:16 Vĩ mô 9288: Bộ Công nghiệp và Công nghệ thông tin Trung Quốc thúc đẩy chuyển đổi xanh công nghiệp, hướng ngành tiêu tốn nhiều năng lượng về các vùng giàu năng lượng tái tạo"
  ]
 }
