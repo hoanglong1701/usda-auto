@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16421,
+  "SFI Thông tin FA": 16422,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2267
  },
  "hash": [
-  "53573a516d89",
   "496d95049a10",
   "49e3e25fe732",
   "8950a68e6a06",
@@ -3009,11 +3008,11 @@
   "22ae160925af",
   "14941f764dc2",
   "32e8efd3f27f",
-  "ebed0d93730c"
+  "ebed0d93730c",
+  "2589ee1db3f0"
  ],
- "luot": "2026-12-26 16:35",
+ "luot": "2026-12-26 16:40",
  "bai": [
-  "01:03 Năng lượng 8854: Theo Baker Hughes, số giàn khoan dầu đang hoạt động tại Mỹ tăng lên 477 giàn trong tuần kết thúc 25/12, so với 476 giàn của tuần trước",
   "01:03 Năng lượng 8855: Theo Baker Hughes, số giàn khoan khí tự nhiên Mỹ trong tuần kết thúc 25/12 đạt 127 giàn, tăng từ 126 giàn của tuần trước",
   "01:20 Năng lượng 8857: Xuất khẩu dầu từ các cảng miền nam Iraq vẫn tiếp diễn dù tàu chở dầu bị tấn công, theo các nguồn tin dầu khí và cảng",
   "01:36 Nông sản 8858: USDA lên kế hoạch xây cơ sở nuôi ruồi đực vô sinh tại Arizona khi số ca sâu New World screwworm tăng ở Texas",
@@ -3212,6 +3211,7 @@
   "13:30 Năng lượng 9298: Hàn Quốc khởi động quy trình thiết kế tàu ngầm chạy bằng năng lượng hạt nhân",
   "15:41 Nông sản 9301: Giá gạo nội địa tăng có thể kéo theo thuế xuất khẩu hoặc các hạn chế xuất khẩu IREF",
   "15:49 Nông sản 9302: Giá dưa chuột tại Nhật Bản tăng lên mức cao nhất trong 40 năm",
-  "15:53 Nông sản 9303: Khủng hoảng gạo: Nông dân và thương lái xác định nguyên nhân giá tăng tại các chợ ở Lagos"
+  "15:53 Nông sản 9303: Khủng hoảng gạo: Nông dân và thương lái xác định nguyên nhân giá tăng tại các chợ ở Lagos",
+  "16:36 Năng lượng 9306: Tồn trữ khí đốt EU suy giảm chậm lại, tồn kho phục hồi về mức năm 2021"
  ]
 }
