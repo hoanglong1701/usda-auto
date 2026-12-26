@@ -41,7 +41,7 @@
  },
  "probe": {
   "ok": true,
-  "at": "2026-12-25T07:35:53Z",
+  "at": "2026-12-26T07:10:45Z",
   "msg": "ghi data/probe.json, tat ca nguon OK"
  },
  "fred_test": {
@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-26T06:38:43Z",
-  "msg": "48 trang, lan 1 tb 1541 ms, lan 2 tb 1464 ms, 48/48 trang co cache"
+  "at": "2026-12-26T07:11:00Z",
+  "msg": "48 trang, lan 1 tb 1348 ms, lan 2 tb 1255 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -207,7 +207,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-26T06:38:28Z",
+  "at": "2026-12-26T07:10:46Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
