@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16466,
+  "SFI Thông tin FA": 16467,
   "SFI - Báo cáo hàng hóa": 505,
-  "SFI Thông tin Nông sản": 2269
+  "SFI Thông tin Nông sản": 2270
  },
  "hash": [
-  "bb1370faa296",
   "2c7eab568979",
   "7e2779d1014c",
   "933aef405dbe",
@@ -3009,11 +3008,11 @@
   "af355b73be87",
   "733ba1f6d26e",
   "7231d98b2fec",
-  "ada5a9deb65c"
+  "ada5a9deb65c",
+  "ffe2d15ae06b"
  ],
- "luot": "2026-12-27 04:55",
+ "luot": "2026-12-27 05:00",
  "bai": [
-  "03:31 Kim loại 8867: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ tăng vị thế mua ròng đối với đồng COMEX 1.844 hợp đồng lên 24.546 hợp đồng",
   "03:31 Năng lượng 8868: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ tăng vị thế mua ròng đối với dầu WTI 14.900 hợp đồng lên 54.072 hợp đồng",
   "03:31 Năng lượng 8869: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ giảm vị thế bán ròng đối với khí tự nhiên tại bốn thị trường lớn NYMEX và ICE 19.813 hợp đồng xuống còn…",
   "03:36 Nguyên liệu công nghiệp 8870: Giá cà phê Arabica tăng mạnh khi dự báo thời tiết khô và nóng tại Brazil",
@@ -3212,6 +3211,7 @@
   "00:10 Nông sản 9313: Nga tấn công nhà máy sản xuất đạn thông minh ở Cherkasy, đánh trúng hạ tầng năng lượng và tàu chở hàng quân sự",
   "01:11 Năng lượng 9314: Các lô LNG Nga đua nhau cập bến châu Âu trước lệnh cấm nhập khẩu của EU",
   "01:13 Năng lượng 9315: Petroecuador tạm dừng hoạt động nhà máy lọc dầu lớn nhất Ecuador do lũ lụt",
-  "02:04 Nông sản 9316: Xuất khẩu gạo được dự báo tăng cả về khối lượng lẫn giá trị trong năm 2026, theo kế hoạch phát triển thị trường tương lai của Bộ Công Thương"
+  "02:04 Nông sản 9316: Xuất khẩu gạo được dự báo tăng cả về khối lượng lẫn giá trị trong năm 2026, theo kế hoạch phát triển thị trường tương lai của Bộ Công Thương",
+  "04:56 Nguyên liệu công nghiệp 9318: Tòa án Môi trường Chile gia hạn đình chỉ mỏ đồng Los Bronces đến ngày 15/01"
  ]
 }
