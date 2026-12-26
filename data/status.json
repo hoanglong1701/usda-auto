@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-26T16:58:42Z",
-  "msg": "48 trang, lan 1 tb 1387 ms, lan 2 tb 1469 ms, 48/48 trang co cache"
+  "at": "2026-12-26T20:16:46Z",
+  "msg": "48 trang, lan 1 tb 1432 ms, lan 2 tb 1440 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -207,7 +207,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-26T16:58:29Z",
+  "at": "2026-12-26T20:16:33Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
@@ -227,7 +227,7 @@
  },
  "iandm_ca_phe": {
   "ok": true,
-  "at": "2026-12-25T21:24:20Z",
+  "at": "2026-12-26T20:14:43Z",
   "msg": "I&M Smith: doc 0 bao cao (loi 0), COT 173 diem, arabica 300, robusta 2; con 0 bai chua doc"
  },
  "gia_ngay": {
