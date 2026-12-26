@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16403,
+  "SFI Thông tin FA": 16404,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2261
  },
  "hash": [
-  "059f71a7fb82",
   "ba74b3375e08",
   "3a42e003cd70",
   "8e3f48cea9ba",
@@ -3009,11 +3008,11 @@
   "4806c99f3570",
   "8fea101578e9",
   "6b6f16fa114e",
-  "134d5e50afb1"
+  "134d5e50afb1",
+  "825357a76996"
  ],
- "luot": "2026-12-26 11:45",
+ "luot": "2026-12-26 11:50",
  "bai": [
-  "23:54 Năng lượng 8844: Theo EIA, tỷ lệ sử dụng công suất nhà máy lọc dầu Mỹ tuần gần nhất đạt mức cao nhất kể từ tháng 9/1998",
   "00:00 Năng lượng 8845: Theo EIA, tồn kho khí tự nhiên Mỹ trong tuần kết thúc 18/12 giảm 101 bcf (dự báo: giảm 102 bcf; kỳ trước: giảm 55 bcf)",
   "00:14 Năng lượng 8846: Phó Bộ trưởng Dầu khí Iraq phụ trách khí cho biết iraq xuất khẩu 3,8 triệu thùng/ngày dầu thô trong tháng 11",
   "00:24 Nông sản 8847: Giá đậu tương futures phục hồi do lo ngại thời tiết tại Brazil",
@@ -3212,6 +3211,7 @@
   "06:12 Nguyên liệu công nghiệp 9276: Nhiều hộ dân tộc thiểu số đã trở nên khá giả nhờ cà phê",
   "07:47 Vĩ mô 9277: Bắc Kinh ban hành kế hoạch phát triển khu vực tài chính giai đoạn Kế hoạch 5 năm lần thứ 15, đặt ra 30 nhiệm vụ trên 8 lĩnh vực",
   "10:16 Vĩ mô 9288: Bộ Công nghiệp và Công nghệ thông tin Trung Quốc thúc đẩy chuyển đổi xanh công nghiệp, hướng ngành tiêu tốn nhiều năng lượng về các vùng giàu năng lượng tái tạo",
-  "10:31 Vĩ mô 9289: Putin: Đảm bảo ổn định kinh tế là thành tựu lớn nhất của chính phủ Nga năm nay"
+  "10:31 Vĩ mô 9289: Putin: Đảm bảo ổn định kinh tế là thành tựu lớn nhất của chính phủ Nga năm nay",
+  "11:49 Năng lượng 9290: Đường ống dẫn khí đốt Zunyi-Ji'an bắt đầu xây dựng, với công suất hàng năm là 9 tỷ mét khối"
  ]
 }
