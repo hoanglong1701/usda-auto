@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16452,
+  "SFI Thông tin FA": 16454,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2268
  },
  "hash": [
-  "9e7ae5dc64bd",
-  "5237ae42002e",
   "6138c3d8ff04",
   "bb1370faa296",
   "2c7eab568979",
@@ -3009,12 +3007,12 @@
   "dd393ee6e4bc",
   "e9e92c8d108c",
   "0497f35888c8",
-  "af355b73be87"
+  "af355b73be87",
+  "733ba1f6d26e",
+  "7231d98b2fec"
  ],
- "luot": "2026-12-27 01:10",
+ "luot": "2026-12-27 01:15",
  "bai": [
-  "03:30 Nông sản 8864: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 21/12/2026",
-  "03:30 Kim loại 8865: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ giảm vị thế mua ròng đối với vàng COMEX 1.867 hợp đồng xuống còn 106.699 hợp đồng",
   "03:31 Kim loại 8866: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ giảm vị thế bán ròng đối với bạc COMEX 125 hợp đồng xuống 4.343 hợp đồng",
   "03:31 Kim loại 8867: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ tăng vị thế mua ròng đối với đồng COMEX 1.844 hợp đồng lên 24.546 hợp đồng",
   "03:31 Năng lượng 8868: Theo CFTC, trong tuần kết thúc ngày 21/12, nhà đầu cơ tăng vị thế mua ròng đối với dầu WTI 14.900 hợp đồng lên 54.072 hợp đồng",
@@ -3212,6 +3210,8 @@
   "20:25 Vĩ mô 9309: Quảng Đông đầu tư 325,6 tỷ nhân dân tệ vào cải tạo đô thị trong 9 tháng đầu năm",
   "21:46 Vĩ mô 9310: CEBR: Kinh tế Anh có thể vượt Đức đang gặp khó khăn vào năm 2044",
   "23:27 Kim loại 9311: Hamad Hussain (Capital Economics): Đồng USD mạnh và kỳ vọng Fed siết chặt thêm tiếp tục gây sức ép lên vàng",
-  "00:10 Nông sản 9313: Nga tấn công nhà máy sản xuất đạn thông minh ở Cherkasy, đánh trúng hạ tầng năng lượng và tàu chở hàng quân sự"
+  "00:10 Nông sản 9313: Nga tấn công nhà máy sản xuất đạn thông minh ở Cherkasy, đánh trúng hạ tầng năng lượng và tàu chở hàng quân sự",
+  "01:11 Năng lượng 9314: Các lô LNG Nga đua nhau cập bến châu Âu trước lệnh cấm nhập khẩu của EU",
+  "01:13 Năng lượng 9315: Petroecuador tạm dừng hoạt động nhà máy lọc dầu lớn nhất Ecuador do lũ lụt"
  ]
 }
