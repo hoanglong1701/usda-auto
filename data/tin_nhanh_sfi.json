@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16439,
+  "SFI Thông tin FA": 16440,
   "SFI - Báo cáo hàng hóa": 505,
   "SFI Thông tin Nông sản": 2268
  },
  "hash": [
-  "8950a68e6a06",
   "ce933925924d",
   "bc83bef2f16d",
   "69f0e2b1672f",
@@ -3009,11 +3008,11 @@
   "ebed0d93730c",
   "2589ee1db3f0",
   "cd8c6af7b726",
-  "f9834dadbddc"
+  "f9834dadbddc",
+  "dd393ee6e4bc"
  ],
- "luot": "2026-12-26 20:20",
+ "luot": "2026-12-26 20:25",
  "bai": [
-  "01:36 Nông sản 8858: USDA lên kế hoạch xây cơ sở nuôi ruồi đực vô sinh tại Arizona khi số ca sâu New World screwworm tăng ở Texas",
   "01:37 Kim loại 8859: Giá vàng T+D tại Sở Giao dịch Vàng Thượng Hải tăng 0,23% lên 778,99 nhân dân tệ/gram khi đóng cửa phiên tối thứ Tư. Bạc T+D tăng 1,19% lên 9.976 nhân dân tệ/kg",
   "01:37 Vĩ mô 8860: Theo giá đóng cửa phiên đêm Trung Quốc lúc 2:30 sáng, hợp đồng vàng Thượng Hải giao dịch sôi động nhất tăng 0,22% lên 781 nhân dân tệ/gram, bạc tăng 1,30% lên…",
   "03:24 Kim loại 8863: LBMA điều tra hoạt động đáng ngờ trên website, tạm ngừng truy cập dữ liệu giá kim loại quý lịch sử",
@@ -3212,6 +3211,7 @@
   "15:53 Nông sản 9303: Khủng hoảng gạo: Nông dân và thương lái xác định nguyên nhân giá tăng tại các chợ ở Lagos",
   "16:36 Năng lượng 9306: Tồn trữ khí đốt EU suy giảm chậm lại, tồn kho phục hồi về mức năm 2021",
   "17:57 Nông sản 9307: Công nghệ thu gom và bảo quản phấn hoa ngô có thể giúp nông dân bảo vệ năng suất",
-  "17:58 Năng lượng 9308: Quân đội Iran cho biết bốn tàu chở dầu bốc cháy sau khi va phải thủy lôi gần eo biển Hormuz"
+  "17:58 Năng lượng 9308: Quân đội Iran cho biết bốn tàu chở dầu bốc cháy sau khi va phải thủy lôi gần eo biển Hormuz",
+  "20:25 Vĩ mô 9309: Quảng Đông đầu tư 325,6 tỷ nhân dân tệ vào cải tạo đô thị trong 9 tháng đầu năm"
  ]
 }
