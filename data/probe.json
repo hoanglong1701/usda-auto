@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-26",
+ "asof": "2026-12-27",
  "errors": [],
  "notes": [
   "Lich kinh te ForexFactory/TradingView: can trinh duyet/JS, khong fetch duoc tu GitHub Actions.",
@@ -10,7 +10,7 @@
  "yahoo": {
   "GC=F": {
    "latest_date": "2026-12-24",
-   "latest_close": 3646.699951171875,
+   "latest_close": 3651.5,
    "series": [
     [
      "2026-12-21",
@@ -26,14 +26,14 @@
     ],
     [
      "2026-12-24",
-     3646.699951171875
+     3651.5
     ]
    ],
    "label": "Vang futures (COMEX)"
   },
   "SI=F": {
    "latest_date": "2026-12-24",
-   "latest_close": 42.42399978637695,
+   "latest_close": 42.810001373291016,
    "series": [
     [
      "2026-12-21",
@@ -49,7 +49,7 @@
     ],
     [
      "2026-12-24",
-     42.42399978637695
+     42.810001373291016
     ]
    ],
    "label": "Bac futures (COMEX)"
