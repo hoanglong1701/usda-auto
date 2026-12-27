@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-27T10:47:04Z",
-  "msg": "48 trang, lan 1 tb 1574 ms, lan 2 tb 1367 ms, 48/48 trang co cache"
+  "at": "2026-12-27T17:31:19Z",
+  "msg": "48 trang, lan 1 tb 1081 ms, lan 2 tb 1005 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -147,7 +147,7 @@
  },
  "gia_ca_phe": {
   "ok": true,
-  "at": "2026-12-27T09:26:18Z",
+  "at": "2026-12-27T17:30:24Z",
   "msg": "Gia ca phe 2026-12-27 (Vietnambiz): 4 vung, TB 74,850 d/kg, 4 dong the gioi"
  },
  "gia_fob_thu": {
@@ -207,7 +207,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-27T10:46:50Z",
+  "at": "2026-12-27T17:31:09Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
