@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16481,
+  "SFI Thông tin FA": 16482,
   "SFI - Báo cáo hàng hóa": 506,
-  "SFI Thông tin Nông sản": 2271
+  "SFI Thông tin Nông sản": 2272
  },
  "hash": [
-  "349ed20ba0f6",
   "17f5fddef72a",
   "03cdb745abab",
   "2914dbb17b77",
@@ -3009,11 +3008,11 @@
   "e1e8cc77fe21",
   "1ab1da5ca962",
   "c9f9ded80975",
-  "c56828ca3f84"
+  "c56828ca3f84",
+  "9f4a392cf858"
  ],
- "luot": "2026-12-27 11:15",
+ "luot": "2026-12-27 11:20",
  "bai": [
-  "05:10 Nông sản 8875: Xuất khẩu gạo sang Trung Quốc tăng gấp ba lên 147 triệu USD",
   "05:20 Năng lượng 8876: Trump ký ban hành Đạo luật Nông nghiệp cho phép bán xăng E15 quanh năm",
   "05:54 Năng lượng 8877: Libya mở lại đường ống dẫn dầu Al-Hamada–AZ Zawiya và tiếp tục vận hành",
   "06:50 Vĩ mô 8878: Theo Bộ Tài chính Nhật Bản, trong tuần kết thúc ngày 18/12, Nhật Bản bán ròng 1,362 nghìn tỷ yên trái phiếu nước ngoài, so với mức mua ròng đã điều chỉnh 621,7…",
@@ -3212,6 +3211,7 @@
   "07:18 Nông sản 9321: Nga cho biết đã tấn công cơ sở hạ tầng trên khắp Ukraine sau khi lệnh ngừng bắn 48 giờ kết thúc",
   "08:30 Vĩ mô 9322: Lợi nhuận của các doanh nghiệp công nghiệp quy mô lớn Trung Quốc đạt 7,455 nghìn tỷ nhân dân tệ trong 11 tháng đầu năm, tăng 14,8% so với cùng kỳ năm trước…",
   "08:41 Kim loại 9323: NBS: Nhu cầu phi co giãn từ các ngành mới nổi gồm năng lượng mới và AI thúc đẩy lợi nhuận chuỗi cung ứng kim loại màu và hóa dầu tăng nhanh",
-  "09:35 Nguyên liệu công nghiệp 9324: Giá cà phê Việt Nam giảm nhẹ, 27/12/2026 4,5 EUR/kg FOB"
+  "09:35 Nguyên liệu công nghiệp 9324: Giá cà phê Việt Nam giảm nhẹ, 27/12/2026 4,5 EUR/kg FOB",
+  "11:17 Nông sản 9325: Sản lượng lúa mì Ấn Độ có thể giảm 110 lakh tấn, nhưng đậu chickpea là mối lo lớn hơn"
  ]
 }
