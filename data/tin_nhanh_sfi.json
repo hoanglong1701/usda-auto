@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16475,
+  "SFI Thông tin FA": 16476,
   "SFI - Báo cáo hàng hóa": 506,
   "SFI Thông tin Nông sản": 2271
  },
  "hash": [
-  "a6f8ad545c9a",
   "13245803d53d",
   "349ed20ba0f6",
   "17f5fddef72a",
@@ -3009,11 +3008,11 @@
   "f1752f4106de",
   "13060c4a629d",
   "e1e8cc77fe21",
-  "1ab1da5ca962"
+  "1ab1da5ca962",
+  "c9f9ded80975"
  ],
- "luot": "2026-12-27 08:40",
+ "luot": "2026-12-27 08:45",
  "bai": [
-  "04:44 Nông sản 8873: Trump: Mỹ đang mở rộng tín dụng cho nông dân bằng cách nâng hạn mức bảo lãnh khoản vay nông nghiệp lên 100% và thành lập vĩnh viễn một văn phòng thủy sản trong…",
   "04:50 Năng lượng 8874: Trump: Mỹ đã vận chuyển nhiều dầu ra khỏi eo biển Hormuz tuần trước hơn so với trước chiến tranh",
   "05:10 Nông sản 8875: Xuất khẩu gạo sang Trung Quốc tăng gấp ba lên 147 triệu USD",
   "05:20 Năng lượng 8876: Trump ký ban hành Đạo luật Nông nghiệp cho phép bán xăng E15 quanh năm",
@@ -3212,6 +3211,7 @@
   "06:01 Nông sản 9319: Đậu tương trên đà tăng tuần thứ ba liên tiếp",
   "07:01 Kim loại 9320: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 23/12/2026",
   "07:18 Nông sản 9321: Nga cho biết đã tấn công cơ sở hạ tầng trên khắp Ukraine sau khi lệnh ngừng bắn 48 giờ kết thúc",
-  "08:30 Vĩ mô 9322: Lợi nhuận của các doanh nghiệp công nghiệp quy mô lớn Trung Quốc đạt 7,455 nghìn tỷ nhân dân tệ trong 11 tháng đầu năm, tăng 14,8% so với cùng kỳ năm trước…"
+  "08:30 Vĩ mô 9322: Lợi nhuận của các doanh nghiệp công nghiệp quy mô lớn Trung Quốc đạt 7,455 nghìn tỷ nhân dân tệ trong 11 tháng đầu năm, tăng 14,8% so với cùng kỳ năm trước…",
+  "08:41 Kim loại 9323: NBS: Nhu cầu phi co giãn từ các ngành mới nổi gồm năng lượng mới và AI thúc đẩy lợi nhuận chuỗi cung ứng kim loại màu và hóa dầu tăng nhanh"
  ]
 }
