@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16484,
+  "SFI Thông tin FA": 16485,
   "SFI - Báo cáo hàng hóa": 506,
   "SFI Thông tin Nông sản": 2272
  },
  "hash": [
-  "03cdb745abab",
   "2914dbb17b77",
   "75131152bda6",
   "d3e0fb8da739",
@@ -3009,11 +3008,11 @@
   "c9f9ded80975",
   "c56828ca3f84",
   "9f4a392cf858",
-  "41641d9b352a"
+  "41641d9b352a",
+  "c3483724c481"
  ],
- "luot": "2026-12-27 13:10",
+ "luot": "2026-12-27 13:15",
  "bai": [
-  "05:54 Năng lượng 8877: Libya mở lại đường ống dẫn dầu Al-Hamada–AZ Zawiya và tiếp tục vận hành",
   "06:50 Vĩ mô 8878: Theo Bộ Tài chính Nhật Bản, trong tuần kết thúc ngày 18/12, Nhật Bản bán ròng 1,362 nghìn tỷ yên trái phiếu nước ngoài, so với mức mua ròng đã điều chỉnh 621,7…",
   "06:51 Nông sản 8879: Giá đậu tương phục hồi sau thông tin Trung Quốc mua 204.000 tấn",
   "07:44 Năng lượng 8880: Giá xăng và dầu diesel tại Mỹ đạt mức cao nhất trước Giáng sinh kể từ năm 2000",
@@ -3212,6 +3211,7 @@
   "08:41 Kim loại 9323: NBS: Nhu cầu phi co giãn từ các ngành mới nổi gồm năng lượng mới và AI thúc đẩy lợi nhuận chuỗi cung ứng kim loại màu và hóa dầu tăng nhanh",
   "09:35 Nguyên liệu công nghiệp 9324: Giá cà phê Việt Nam giảm nhẹ, 27/12/2026 4,5 EUR/kg FOB",
   "11:17 Nông sản 9325: Sản lượng lúa mì Ấn Độ có thể giảm 110 lakh tấn, nhưng đậu chickpea là mối lo lớn hơn",
-  "12:11 Vĩ mô 9326: Trụ sở chính của PBOC Thượng Hải: Tiền gửi ở Đồng bằng sông Dương Tử đạt 93,1 nghìn tỷ nhân dân tệ vào cuối tháng 11, tăng 7,9% so với cùng kỳ năm ngoái"
+  "12:11 Vĩ mô 9326: Trụ sở chính của PBOC Thượng Hải: Tiền gửi ở Đồng bằng sông Dương Tử đạt 93,1 nghìn tỷ nhân dân tệ vào cuối tháng 11, tăng 7,9% so với cùng kỳ năm ngoái",
+  "13:13 Vĩ mô 9327: GDP Hong Kong ba quý đầu tăng nhanh nhất trong 5 năm; tăng trưởng năm 2025 vượt kỳ vọng"
  ]
 }
