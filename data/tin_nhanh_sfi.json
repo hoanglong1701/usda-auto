@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16470,
+  "SFI Thông tin FA": 16472,
   "SFI - Báo cáo hàng hóa": 506,
   "SFI Thông tin Nông sản": 2271
  },
  "hash": [
-  "933aef405dbe",
   "5c3e373d70c4",
   "a6f8ad545c9a",
   "13245803d53d",
@@ -3009,11 +3008,11 @@
   "ada5a9deb65c",
   "ffe2d15ae06b",
   "f1752f4106de",
-  "13060c4a629d"
+  "13060c4a629d",
+  "e1e8cc77fe21"
  ],
- "luot": "2026-12-27 07:15",
+ "luot": "2026-12-27 07:20",
  "bai": [
-  "03:36 Nguyên liệu công nghiệp 8870: Giá cà phê Arabica tăng mạnh khi dự báo thời tiết khô và nóng tại Brazil",
   "03:52 Vĩ mô 8871: Bessent (Bộ trưởng Tài chính Mỹ): Mỹ và Trung Quốc đã đồng ý gia hạn thỏa thuận Busan thêm sáu tháng, đến ngày 10/7/2027",
   "04:44 Nông sản 8873: Trump: Mỹ đang mở rộng tín dụng cho nông dân bằng cách nâng hạn mức bảo lãnh khoản vay nông nghiệp lên 100% và thành lập vĩnh viễn một văn phòng thủy sản trong…",
   "04:50 Năng lượng 8874: Trump: Mỹ đã vận chuyển nhiều dầu ra khỏi eo biển Hormuz tuần trước hơn so với trước chiến tranh",
@@ -3212,6 +3211,7 @@
   "02:04 Nông sản 9316: Xuất khẩu gạo được dự báo tăng cả về khối lượng lẫn giá trị trong năm 2026, theo kế hoạch phát triển thị trường tương lai của Bộ Công Thương",
   "04:56 Nguyên liệu công nghiệp 9318: Tòa án Môi trường Chile gia hạn đình chỉ mỏ đồng Los Bronces đến ngày 15/01",
   "06:01 Nông sản 9319: Đậu tương trên đà tăng tuần thứ ba liên tiếp",
-  "07:01 Kim loại 9320: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 23/12/2026"
+  "07:01 Kim loại 9320: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 23/12/2026",
+  "07:18 Nông sản 9321: Nga cho biết đã tấn công cơ sở hạ tầng trên khắp Ukraine sau khi lệnh ngừng bắn 48 giờ kết thúc"
  ]
 }
