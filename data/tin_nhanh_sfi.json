@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16751,
+  "SFI Thông tin FA": 16753,
   "SFI - Báo cáo hàng hóa": 511,
   "SFI Thông tin Nông sản": 2307
  },
  "hash": [
-  "97272625575f",
   "23f90974830b",
   "82b4e8ba6a0f",
   "9950e34a3814",
@@ -3009,11 +3008,11 @@
   "30b068a84997",
   "30a41ea0be87",
   "b5a6efb0bb9b",
-  "480cdc747db6"
+  "480cdc747db6",
+  "322975af1436"
  ],
- "luot": "2026-12-28 23:35",
+ "luot": "2026-12-28 23:40",
  "bai": [
-  "06:30 Vĩ mô 9162: Số liệu kinh tế tháng 12 ở Nhật Bản: CPI Tokyo (YoY): 3,1% | trước 2,8%",
   "06:33 Vĩ mô 9163: Lạm phát lõi CPI Tokyo vượt 3% lần đầu tiên kể từ tháng 6/2025",
   "07:03 Kim loại 9164: Thị trường tài chính nhiều nước đóng cửa nhân ngày Giáng sinh",
   "07:09 Năng lượng 9165: Trump: Vừa ký lệnh áp thuế 100% đối với nhập khẩu than antraxit, giúp các mỏ than Mỹ phát triển",
@@ -3212,6 +3211,7 @@
   "23:25 Năng lượng 9502: Sheinbaum (Tổng thống Mexico): Người dân Cuba đang chịu đựng lệnh phong tỏa thương mại kéo dài, cộng với các hạn chế đối với dầu và nhiên liệu",
   "23:32 Vĩ mô 9503: Đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 2 năm có lợi suất trúng thầu cao nhất là 4,864%, so với mức 4,70% trước đó",
   "23:32 Vĩ mô 9504: Phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 2 năm ngày 28/12: 82% khối lượng được phân bổ ở mức lợi suất trúng thầu cao nhất, so với 74,54% trước đó",
-  "23:33 Vĩ mô 9505: Tỷ lệ bid-cover trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 2 năm ngày 28/12 đạt 2,47, giảm so với mức 2,65 trước đó"
+  "23:33 Vĩ mô 9505: Tỷ lệ bid-cover trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 2 năm ngày 28/12 đạt 2,47, giảm so với mức 2,65 trước đó",
+  "23:40 Vĩ mô 9506: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm tăng sau phiên đấu thầu, hiện ở mức 4,86%"
  ]
 }
