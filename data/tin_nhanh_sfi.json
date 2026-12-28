@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16762,
+  "SFI Thông tin FA": 16763,
   "SFI - Báo cáo hàng hóa": 511,
   "SFI Thông tin Nông sản": 2308
  },
  "hash": [
-  "a52c7bc88224",
   "3f14d12c464a",
   "af7fe6ecefc0",
   "55e980eb5bed",
@@ -3009,11 +3008,11 @@
   "322975af1436",
   "fb3e96e5f8d5",
   "f5c290273241",
-  "2c4cfa8f0f6e"
+  "2c4cfa8f0f6e",
+  "e1ff33d1fa0b"
  ],
- "luot": "2026-12-29 00:40",
+ "luot": "2026-12-29 00:45",
  "bai": [
-  "07:24 Vĩ mô 9166: Ngân hàng Nhân dân Trung Quốc (PBOC) dự kiến cố định tỷ giá trung tâm nhân dân tệ ở mức 6,6754 CNY/USD, theo ước tính",
   "08:00 Nguyên liệu công nghiệp 9167: Hầu hết các hợp đồng tương lai nội địa lớn giảm khi mở cửa",
   "08:00 Kim loại 9168: Giá vàng giao dịch kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,06% lên 783 nhân dân tệ/gram khi mở cửa phiên sáng thứ Năm ngày 25/12",
   "08:29 Vĩ mô 9169: PBOC rút 40,5 tỷ nhân dân tệ thông qua các hợp đồng mua lại đảo ngược hôm nay, 228,5 tỷ trong tuần này",
@@ -3212,6 +3211,7 @@
   "23:40 Vĩ mô 9506: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm tăng sau phiên đấu thầu, hiện ở mức 4,86%",
   "23:49 Năng lượng 9507: Tàu chở dầu bị trúng đạn không xác định khi đang rời eo biển Hormuz",
   "23:51 Nguyên liệu công nghiệp 9508: Đồng real Brazil suy yếu gây áp lực lên giá cà phê arabica",
-  "00:13 Nông sản 9509: Bộ Quốc phòng Nga cho biết hệ thống phòng không đã bắn hạ 29 UAV Ukraine trên không phận Krasnodar, Crimea và Biển Đen trong 24 giờ qua"
+  "00:13 Nông sản 9509: Bộ Quốc phòng Nga cho biết hệ thống phòng không đã bắn hạ 29 UAV Ukraine trên không phận Krasnodar, Crimea và Biển Đen trong 24 giờ qua",
+  "00:44 Năng lượng 9510: Giá khí tự nhiên Mỹ giảm mạnh tới 15% do triển vọng thời tiết ấm hơn làm suy yếu nhu cầu sưởi ấm"
  ]
 }
