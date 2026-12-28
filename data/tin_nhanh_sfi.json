@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16530,
+  "SFI Thông tin FA": 16531,
   "SFI - Báo cáo hàng hóa": 506,
-  "SFI Thông tin Nông sản": 2277
+  "SFI Thông tin Nông sản": 2278
  },
  "hash": [
-  "8d42d0384a5c",
   "df63317010ca",
   "385ceaebee1e",
   "7536eba0404c",
@@ -3009,11 +3008,11 @@
   "8bc794a8c93e",
   "c7062094fd75",
   "c58fde16bf0d",
-  "5787b097f171"
+  "5787b097f171",
+  "e91f1afba353"
  ],
- "luot": "2026-12-28 12:45",
+ "luot": "2026-12-28 12:50",
  "bai": [
-  "12:07 Năng lượng 8932: Theo Financial Times, Mỹ có kế hoạch bán khí tự nhiên hóa lỏng (LNG) trị giá 45 tỷ USD cho châu Âu",
   "12:11 Năng lượng 8956: Mỹ lên kế hoạch bán LNG trị giá 45 tỷ USD cho châu Âu trong 13 năm khi lệnh cấm đối với Nga có hiệu lực",
   "12:33 Nguyên liệu công nghiệp 8957: Dầu cọ Malaysia hướng tới tuần tăng thứ hai liên tiếp",
   "12:41 Năng lượng 8958: Theo dữ liệu chính phủ Saudi Arabia, xuất khẩu dầu mỏ của nước này trong tháng 10 tăng 48,9%",
@@ -3212,6 +3211,7 @@
   "11:04 Kim loại 9406: Giá trang sức vàng tại Thâm Quyến giảm khoảng 35% so với đỉnh năm nay, thu hút người mua sắm",
   "11:16 Kim loại 9407: Áp lực trả nợ gia tăng trên thị trường cho vay thế chấp vàng trị giá khoảng 100 tỷ USD tại Ấn Độ",
   "12:03 Nông sản 9413: Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công một tàu chở hàng tại Odesa, Ukraine",
-  "12:45 Vĩ mô 9414: USD/JPY vượt đỉnh trước đó, lên mức cao nhất kể từ ngày 30/07, hiện ở 162,39, tăng 0,36% trong phiên"
+  "12:45 Vĩ mô 9414: USD/JPY vượt đỉnh trước đó, lên mức cao nhất kể từ ngày 30/07, hiện ở 162,39, tăng 0,36% trong phiên",
+  "12:45 Nguyên liệu công nghiệp 9415: Giá đường bán lẻ tại Ấn Độ tăng 31% so với cùng kỳ năm trước, lên 60,91 rupee/kg, làm gia tăng áp lực lạm phát tại nước này"
  ]
 }
