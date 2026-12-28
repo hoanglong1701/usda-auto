@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16771,
+  "SFI Thông tin FA": 16772,
   "SFI - Báo cáo hàng hóa": 511,
   "SFI Thông tin Nông sản": 2308
  },
  "hash": [
-  "7b3468484b2b",
   "cdddb4d75c93",
   "2dc5dbb5c8e6",
   "5ebdf32877d5",
@@ -3009,11 +3008,11 @@
   "cce64fd631e9",
   "e091935178cb",
   "5524be466361",
-  "ee1be786b4b9"
+  "ee1be786b4b9",
+  "6acd30d927f9"
  ],
- "luot": "2026-12-29 01:06",
+ "luot": "2026-12-29 01:10",
  "bai": [
-  "10:29 Nông sản 9184: Trung Quốc tổ chức hội nghị dự trữ lương thực và vật tư quốc gia",
   "10:36 Năng lượng 9190: Hàn Quốc chống chọi với sự cố tràn dầu trong vùng biển động sau khi hai tàu chở dầu va chạm nhau",
   "10:40 Vĩ mô 9191: Theo Bộ Tài chính Trung Quốc, tăng lương hưu cơ bản cho cư dân thành thị, nông thôn và người nghỉ hưu",
   "10:41 Vĩ mô 9192: Trung Quốc theo đuổi chính sách tài khóa chủ động và hiệu quả hơn trong năm 2027",
@@ -3212,6 +3211,7 @@
   "01:02 Vĩ mô 9514: Tỷ lệ bid-cover trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 5 năm ngày 28/12 đạt 2,26, so với 2,37 trước đó",
   "01:02 Vĩ mô 9515: Phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 5 năm ngày 28/12: 49,19% khối lượng được phân bổ ở mức lợi suất cao nhất, giảm so với 63,47% trước đó",
   "01:03 Vĩ mô 9516: Tỷ lệ bid-cover trong phiên đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng tuần kết thúc ngày 28/12 đạt 2,92, tăng từ 2,82 trước đó",
-  "01:03 Vĩ mô 9517: Lợi suất trúng thầu trái phiếu Kho bạc Mỹ kỳ hạn 5 năm trong tuần kết thúc ngày 28/12 là 4,888%, tăng từ 4,72% trước đó"
+  "01:03 Vĩ mô 9517: Lợi suất trúng thầu trái phiếu Kho bạc Mỹ kỳ hạn 5 năm trong tuần kết thúc ngày 28/12 là 4,888%, tăng từ 4,72% trước đó",
+  "01:08 Năng lượng 9518: Một phát ngôn viên của Lực lượng Vệ binh Cách mạng Hồi giáo (IRGC) cho biết các tàu chiến Mỹ đang rút lui, một UAV đã bị bắn hạ và một tàu chở dầu đang bốc…"
  ]
 }
