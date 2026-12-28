@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16520,
+  "SFI Thông tin FA": 16521,
   "SFI - Báo cáo hàng hóa": 506,
-  "SFI Thông tin Nông sản": 2274
+  "SFI Thông tin Nông sản": 2275
  },
  "hash": [
-  "07f41e569882",
   "049819bb86e1",
   "989205e52d41",
   "9b1cadded301",
@@ -3009,11 +3008,11 @@
   "43571cf079e6",
   "573b091ab404",
   "692a1946910b",
-  "5ae944131f91"
+  "5ae944131f91",
+  "cc66c0115bbe"
  ],
- "luot": "2026-12-28 10:30",
+ "luot": "2026-12-28 10:35",
  "bai": [
-  "10:57 Vĩ mô 8902: Ueda (Thống đốc BoJ): Lập trường cơ bản của ngân hàng trung ương là tăng lãi suất dựa trên điều kiện kinh tế, giá cả và tài chính",
   "11:01 Năng lượng 8903: Giá dầu Brent giảm xuống dưới 90 USD/thùng, giảm 0,37% trong phiên",
   "11:27 Nguyên liệu công nghiệp 8922: Phát triển MSPO 3,0 sẽ là trọng tâm nhằm nâng cao năng lực cạnh tranh của ngành dầu cọ",
   "11:33 Vĩ mô 8929: Theo Bộ Thương mại Trung Quốc (MOFCOM), Trung Quốc và Mỹ đã đồng ý gia hạn thỏa thuận chung về tham vấn thương mại và kinh tế song phương tại Kuala Lumpur…",
@@ -3212,6 +3211,7 @@
   "09:39 Vĩ mô 9353: Biên bản BoJ: nhiều thành viên xem đồng yên suy yếu là rủi ro tăng giá, ủng hộ tăng lãi suất thêm",
   "09:41 Năng lượng 9354: Petroecuador nối lại xuất khẩu dầu thô từ nhà máy lọc dầu Esmeraldas sau sự cố khẩn cấp",
   "09:50 Kim loại 9355: Giá vàng giao ngay giảm 1% trong ngày xuống 3.600,59 USD/ounce",
-  "10:16 Vĩ mô 9380: Chủ tịch Cơ quan Việc làm Liên bang Đức cho biết thị trường lao động sẽ tiếp tục yếu trong năm 2027"
+  "10:16 Vĩ mô 9380: Chủ tịch Cơ quan Việc làm Liên bang Đức cho biết thị trường lao động sẽ tiếp tục yếu trong năm 2027",
+  "10:30 Nguyên liệu công nghiệp 9401: Chốt phiên sáng, đa số hợp đồng tương lai nội địa giao dịch sôi động nhất giảm"
  ]
 }
