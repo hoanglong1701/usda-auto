@@ -86,8 +86,8 @@
  },
  "gia_vn": {
   "ok": true,
-  "at": "2026-12-28T02:20:38Z",
-  "msg": "da ghi trang 178: vang SJC (theo Phú Quý) 130500000/135000000, bac 1515000/1562000, ty gia 25885; CANH BAO: SJC loi, dung gia SJC theo Phu Quy; CANH BAO nguon loi: SJC"
+  "at": "2026-12-28T06:59:14Z",
+  "msg": "da ghi trang 178: vang SJC (theo Phú Quý) 130000000/134400000, bac 1514000/1561000, ty gia 25865; CANH BAO: SJC loi, dung gia SJC theo Phu Quy; CANH BAO nguon loi: SJC"
  },
  "sua_trang_gia": {
   "ok": true,
@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-28T05:04:06Z",
-  "msg": "48 trang, lan 1 tb 1915 ms, lan 2 tb 1389 ms, 45/48 trang co cache"
+  "at": "2026-12-28T06:59:52Z",
+  "msg": "48 trang, lan 1 tb 1438 ms, lan 2 tb 1060 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -147,7 +147,7 @@
  },
  "gia_ca_phe": {
   "ok": true,
-  "at": "2026-12-28T02:20:51Z",
+  "at": "2026-12-28T06:59:25Z",
   "msg": "Gia ca phe 2026-12-28 (Báo Hà Tĩnh): 4 vung, TB 74,850 d/kg, 4 dong the gioi"
  },
  "gia_fob_thu": {
@@ -207,8 +207,8 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-28T05:03:47Z",
-  "msg": "ghi tom tat trang 1519"
+  "at": "2026-12-28T06:59:38Z",
+  "msg": "ghi tom tat trang 178"
  },
  "ico_ton_kho_thu": {
   "ok": true,
