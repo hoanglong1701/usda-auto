@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16640,
+  "SFI Thông tin FA": 16644,
   "SFI - Báo cáo hàng hóa": 506,
   "SFI Thông tin Nông sản": 2297
  },
  "hash": [
-  "5dcaa3b9b0a1",
   "46708de9650a",
   "0f946a3f5246",
   "0779d10ece0d",
@@ -3009,11 +3008,11 @@
   "24932dd669b5",
   "f4540719dc8f",
   "bb1d1e04b478",
-  "dcfeccaf2dcb"
+  "dcfeccaf2dcb",
+  "ecf0f719375f"
  ],
- "luot": "2026-12-28 18:50",
+ "luot": "2026-12-28 18:55",
  "bai": [
-  "19:07 Năng lượng 9092: Giá khí tự nhiên châu Âu giảm tới 5%, xuống còn 63,12 euro/MWh",
   "19:29 Vĩ mô 9093: Swissquote: Lộ trình chính sách của Fed là yếu tố then chốt quyết định USD có duy trì đà mạnh trong năm 2027",
   "19:38 Nguyên liệu công nghiệp 9094: Giá dầu cọ Malaysia tiếp tục tăng nhờ nhu cầu xuất khẩu mạnh",
   "19:38 Vĩ mô 9095: Thủ tướng Ukraine cho biết 1,2 tỷ USD tài trợ của WBG, được Anh bảo lãnh, phân bổ cho ngân sách nhà nước",
@@ -3212,6 +3211,7 @@
   "17:08 Kim loại 9459: Quỹ E Fund Gold ETF giảm phí dịch vụ bán hàng đối với một số quỹ do công ty quản lý",
   "17:23 Năng lượng 9461: Lực lượng Vệ binh Cách mạng Iran cảnh báo chủ tàu rằng Mỹ không thể tự bảo vệ, càng không thể hộ tống tàu",
   "18:01 Năng lượng 9464: Cố vấn an ninh quốc gia của Tổng thống Trump, Mike Waltz, cho biết chương trình UAV của chính quyền Cuba đe dọa các cơ sở dầu khí dọc bờ Vịnh của Mỹ và một…",
-  "18:15 Nông sản 9465: Chính sách giá thịt bò của Trump gây tranh cãi, ảnh hưởng đến việc tái đàn bò"
+  "18:15 Nông sản 9465: Chính sách giá thịt bò của Trump gây tranh cãi, ảnh hưởng đến việc tái đàn bò",
+  "18:55 Vĩ mô 9466: Đồng USD tăng mạnh, USD/JPY chạm 162,91, cao nhất từ cuối tháng 7 do nhu cầu trú ẩn an toàn sau cuộc tấn công của Mỹ vào Cuba"
  ]
 }
