@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16798,
+  "SFI Thông tin FA": 16800,
   "SFI - Báo cáo hàng hóa": 513,
   "SFI Thông tin Nông sản": 2312
  },
  "hash": [
-  "a0f3d2b42e9e",
   "f8dbe24b85fb",
   "363ede1eab10",
   "eaa7fef2d1ee",
@@ -3009,11 +3008,11 @@
   "5b31c73d06dd",
   "4fa9e7c3e522",
   "2963a22e934e",
-  "b2955e7b37a4"
+  "b2955e7b37a4",
+  "671aa412055b"
  ],
- "luot": "2026-12-29 04:25",
+ "luot": "2026-12-29 04:30",
  "bai": [
-  "14:01 Vĩ mô 9218: Hầu hết hợp đồng hàng hóa Trung Quốc giảm giữa phiên",
   "14:04 Năng lượng 9219: Ấn Độ gia hạn đến tháng 5/2027 yêu cầu nhà máy điện than nhập khẩu Mundra của Tata Power vận hành hết công suất",
   "14:14 Nguyên liệu công nghiệp 9225: Theo Sở Giao dịch Thượng Hải, trong tuần này tồn kho đồng giảm 20.013 tấn, nhôm tăng 3.802 tấn, kẽm giảm 9.029 tấn, chì giảm 77 tấn, niken giảm 1.208 tấn…",
   "14:18 Năng lượng 9226: Eneos của Nhật Bản ngừng hoạt động ngoài kế hoạch tại tháp chưng cất dầu thô Negishi",
@@ -3212,6 +3211,7 @@
   "02:34 Nguyên liệu công nghiệp 9525: Đồng real Brazil suy yếu kéo giá đường giảm",
   "03:28 Năng lượng 9526: Cuba có trữ lượng coban lớn thứ năm thế giới; giá kim loại chưa phản ứng trước hành động quân sự của Mỹ",
   "03:48 Nguyên liệu công nghiệp 9527: Giá bông giảm chạm mức giới hạn do lo ngại thương mại Trung Quốc kích hoạt bán kỹ thuật",
-  "04:22 Nông sản 9528: ANEC – DỰ BÁO XUẤT KHẨU BRAZIL – TUẦN 50/2026"
+  "04:22 Nông sản 9528: ANEC – DỰ BÁO XUẤT KHẨU BRAZIL – TUẦN 50/2026",
+  "04:28 Năng lượng 9529: Theo kênh Al Hadath của Saudi Arabia, chính phủ Iraq đang điều tra để xác định các đối tượng đứng sau vụ tấn công một tàu chở dầu"
  ]
 }
