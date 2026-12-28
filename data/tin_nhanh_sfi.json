@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16718,
+  "SFI Thông tin FA": 16724,
   "SFI - Báo cáo hàng hóa": 507,
   "SFI Thông tin Nông sản": 2307
  },
  "hash": [
-  "e58bccfd1d3d",
   "64dfc46138b3",
   "bdf2a2835efe",
   "c67f9648051a",
@@ -3009,11 +3008,11 @@
   "5e3d2f3fb6bb",
   "088ca6935f53",
   "47deddc6f87a",
-  "cf9cd0bf8b6f"
+  "cf9cd0bf8b6f",
+  "7de460baad7b"
  ],
- "luot": "2026-12-28 22:20",
+ "luot": "2026-12-28 22:25",
  "bai": [
-  "23:40 Vĩ mô 9118: Theo kết quả đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tuần ngày 24/12, lãi suất cao nhất ở mức 4,165%",
   "00:31 Vĩ mô 9119: Nhà Trắng cho biết Tổng thống Trump đã ký bản ghi nhớ chỉ đạo chính quyền rà soát các quyền hạn tổng thống hiện có nhằm bảo vệ việc làm cổ cồn trắng của Mỹ…",
   "00:46 Năng lượng 9120: Theo Cơ quan Thương mại Hàng hải Anh (UKMTO), thuyền trưởng một tàu chở dầu báo cáo tàu gặp sự cố an ninh hàng hải khi đang hoàn tất hành trình rời eo biển…",
   "00:56 Năng lượng 9122: Tàu chở dầu thứ 12 không tuân thủ bị trúng thủy lôi và bốc cháy tại eo biển Hormuz",
@@ -3212,6 +3211,7 @@
   "21:50 Nông sản 9488: IMF dự báo hạn chế xuất khẩu qua hành lang Biển Đen của Ukraine kéo dài đến tháng 6/2027",
   "21:52 Vĩ mô 9489: Thống đốc Ngân hàng Trung ương Nga Elvira Nabiullina nói với Tổng thống Vladimir Putin rằng lạm phát hằng năm dự kiến khoảng 8% vào cuối năm 2026",
   "21:57 Nông sản 9490: Nông dân trồng đậu tương Brazil đối mặt với thách thức thời tiết trong đợt thu hoạch sớm",
-  "22:01 Năng lượng 9491: Các hợp đồng tương lai nội địa Trung Quốc giao dịch sôi động nhất phần lớn giảm tại thời điểm đóng cửa lúc 11 giờ tối"
+  "22:01 Năng lượng 9491: Các hợp đồng tương lai nội địa Trung Quốc giao dịch sôi động nhất phần lớn giảm tại thời điểm đóng cửa lúc 11 giờ tối",
+  "22:22 Năng lượng 9492: Hợp đồng tương lai khí tự nhiên Mỹ giảm 12% trong phiên xuống 2,750 USD/MMBtu"
  ]
 }
