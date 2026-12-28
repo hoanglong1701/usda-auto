@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16534,
+  "SFI Thông tin FA": 16535,
   "SFI - Báo cáo hàng hóa": 506,
-  "SFI Thông tin Nông sản": 2280
+  "SFI Thông tin Nông sản": 2281
  },
  "hash": [
-  "cb20bd4b1638",
   "c206fce3ddd5",
   "0fcf5f1bad42",
   "e6f1b40ed671",
@@ -3009,11 +3008,11 @@
   "9f86073fe809",
   "cbe7012318a6",
   "2fee582d9b65",
-  "38778bdda8f1"
+  "38778bdda8f1",
+  "66c0215954d5"
  ],
- "luot": "2026-12-28 13:25",
+ "luot": "2026-12-28 13:30",
  "bai": [
-  "13:12 Nông sản 8961: Theo nguồn tin thị trường, Nga kéo dài việc đình chỉ thuế xuất khẩu ngũ cốc đến hết tháng 3 năm sau",
   "13:12 Kim loại 8962: Hợp đồng tương lai bạc SHFE kỳ hạn tháng 2/2027 tăng 3,01% trong phiên lên 10.150 nhân dân tệ/kg",
   "13:23 Kim loại 8963: Giá vàng giao ngay tăng hơn 1% trong phiên, lên 3.660,53 USD/ounce",
   "13:25 Kim loại 8964: Hợp đồng bạch kim tương lai được giao dịch nhiều nhất tại Trung Quốc tăng 6% trong phiên, lên 342,95 nhân dân tệ/gram",
@@ -3212,6 +3211,7 @@
   "12:57 Nông sản 9417: Giá gạo Ấn Độ tăng, 28/12/2026 0,69 EUR/kg FOB",
   "13:05 Năng lượng 9418: Giá hợp đồng tương lai khí tự nhiên Mỹ giảm tới 6% trong phiên, hiện ở mức 2,937 USD/MMBtu",
   "13:09 Nông sản 9419: Giá ngô Ấn Độ đi ngang, 28/12/2026 1,319 EUR/kg FOB",
-  "13:09 Nông sản 9420: Giá lúa mì tại Ấn Độ và các nguồn xuất khẩu diễn biến trái chiều, 28/12/2026 0,14 EUR/kg FCA Ukraine và 0,235 EUR/kg FOB Pháp cho thấy giá lúa mì trái chiều…"
+  "13:09 Nông sản 9420: Giá lúa mì tại Ấn Độ và các nguồn xuất khẩu diễn biến trái chiều, 28/12/2026 0,14 EUR/kg FCA Ukraine và 0,235 EUR/kg FOB Pháp cho thấy giá lúa mì trái chiều…",
+  "13:27 Nguyên liệu công nghiệp 9421: Giá cà phê đang tăng trở lại; nông dân Tây Nguyên chờ bán sau Tết"
  ]
 }
