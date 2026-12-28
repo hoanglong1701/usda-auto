@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16531,
+  "SFI Thông tin FA": 16532,
   "SFI - Báo cáo hàng hóa": 506,
-  "SFI Thông tin Nông sản": 2278
+  "SFI Thông tin Nông sản": 2279
  },
  "hash": [
-  "df63317010ca",
-  "385ceaebee1e",
   "7536eba0404c",
   "e49efbae4ac3",
   "607606da1bff",
@@ -3009,12 +3007,12 @@
   "c7062094fd75",
   "c58fde16bf0d",
   "5787b097f171",
-  "e91f1afba353"
+  "e91f1afba353",
+  "ab1bf5345c0e",
+  "9f86073fe809"
  ],
- "luot": "2026-12-28 12:57",
+ "luot": "2026-12-28 13:00",
  "bai": [
-  "12:11 Năng lượng 8956: Mỹ lên kế hoạch bán LNG trị giá 45 tỷ USD cho châu Âu trong 13 năm khi lệnh cấm đối với Nga có hiệu lực",
-  "12:33 Nguyên liệu công nghiệp 8957: Dầu cọ Malaysia hướng tới tuần tăng thứ hai liên tiếp",
   "12:41 Năng lượng 8958: Theo dữ liệu chính phủ Saudi Arabia, xuất khẩu dầu mỏ của nước này trong tháng 10 tăng 48,9%",
   "12:42 Năng lượng 8959: Theo chính phủ Saudi Arabia, xuất khẩu dầu mỏ tháng 10 tăng 48,9%, xuất khẩu hàng hóa tăng 28,9%",
   "13:09 Kim loại 8960: Hợp đồng tương lai cacbonat liti tháng 5/2027 tại Trung Quốc giảm 3,79% xuống 87.200 nhân dân tệ/tấn, giá trị giao dịch vượt 15,8 tỷ nhân dân tệ và khối lượng…",
@@ -3212,6 +3210,8 @@
   "11:16 Kim loại 9407: Áp lực trả nợ gia tăng trên thị trường cho vay thế chấp vàng trị giá khoảng 100 tỷ USD tại Ấn Độ",
   "12:03 Nông sản 9413: Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công một tàu chở hàng tại Odesa, Ukraine",
   "12:45 Vĩ mô 9414: USD/JPY vượt đỉnh trước đó, lên mức cao nhất kể từ ngày 30/07, hiện ở 162,39, tăng 0,36% trong phiên",
-  "12:45 Nguyên liệu công nghiệp 9415: Giá đường bán lẻ tại Ấn Độ tăng 31% so với cùng kỳ năm trước, lên 60,91 rupee/kg, làm gia tăng áp lực lạm phát tại nước này"
+  "12:45 Nguyên liệu công nghiệp 9415: Giá đường bán lẻ tại Ấn Độ tăng 31% so với cùng kỳ năm trước, lên 60,91 rupee/kg, làm gia tăng áp lực lạm phát tại nước này",
+  "12:57 Nguyên liệu công nghiệp 9416: Giá cà phê và hồ tiêu hôm nay 28/12 tăng",
+  "12:57 Nông sản 9417: Giá gạo Ấn Độ tăng, 28/12/2026 0,69 EUR/kg FOB"
  ]
 }
