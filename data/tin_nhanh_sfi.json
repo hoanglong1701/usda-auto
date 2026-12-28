@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16629,
+  "SFI Thông tin FA": 16632,
   "SFI - Báo cáo hàng hóa": 506,
   "SFI Thông tin Nông sản": 2296
  },
  "hash": [
-  "3b9d36e5da9f",
   "394bcf3a9572",
   "5dcaa3b9b0a1",
   "46708de9650a",
@@ -3009,11 +3008,11 @@
   "cdc36bdce8bf",
   "7662983a350c",
   "24932dd669b5",
-  "f4540719dc8f"
+  "f4540719dc8f",
+  "bb1d1e04b478"
  ],
- "luot": "2026-12-28 18:00",
+ "luot": "2026-12-28 18:05",
  "bai": [
-  "18:40 Vĩ mô 9090: Schnabel (ECB): Quyết định tăng lãi suất tháng 3 sẽ phụ thuộc vào dữ liệu lạm phát",
   "19:02 Kim loại 9091: Giá vàng kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,04% lên 785,3 nhân dân tệ/gram khi bắt đầu phiên tối ngày 24/12",
   "19:07 Năng lượng 9092: Giá khí tự nhiên châu Âu giảm tới 5%, xuống còn 63,12 euro/MWh",
   "19:29 Vĩ mô 9093: Swissquote: Lộ trình chính sách của Fed là yếu tố then chốt quyết định USD có duy trì đà mạnh trong năm 2027",
@@ -3212,6 +3211,7 @@
   "16:39 Nông sản 9457: Lạm phát tháng 2 giảm xuống 2,1% do giá gạo hạ nhiệt",
   "17:04 Nguyên liệu công nghiệp 9458: Xuất khẩu dầu cọ của Malaysia có thể tăng 10,5%",
   "17:08 Kim loại 9459: Quỹ E Fund Gold ETF giảm phí dịch vụ bán hàng đối với một số quỹ do công ty quản lý",
-  "17:23 Năng lượng 9461: Lực lượng Vệ binh Cách mạng Iran cảnh báo chủ tàu rằng Mỹ không thể tự bảo vệ, càng không thể hộ tống tàu"
+  "17:23 Năng lượng 9461: Lực lượng Vệ binh Cách mạng Iran cảnh báo chủ tàu rằng Mỹ không thể tự bảo vệ, càng không thể hộ tống tàu",
+  "18:01 Năng lượng 9464: Cố vấn an ninh quốc gia của Tổng thống Trump, Mike Waltz, cho biết chương trình UAV của chính quyền Cuba đe dọa các cơ sở dầu khí dọc bờ Vịnh của Mỹ và một…"
  ]
 }
