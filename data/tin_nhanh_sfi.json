@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16533,
+  "SFI Thông tin FA": 16534,
   "SFI - Báo cáo hàng hóa": 506,
-  "SFI Thông tin Nông sản": 2279
+  "SFI Thông tin Nông sản": 2280
  },
  "hash": [
-  "e49efbae4ac3",
-  "607606da1bff",
   "cb20bd4b1638",
   "c206fce3ddd5",
   "0fcf5f1bad42",
@@ -3009,12 +3007,12 @@
   "e91f1afba353",
   "ab1bf5345c0e",
   "9f86073fe809",
-  "cbe7012318a6"
+  "cbe7012318a6",
+  "2fee582d9b65",
+  "38778bdda8f1"
  ],
- "luot": "2026-12-28 13:05",
+ "luot": "2026-12-28 13:10",
  "bai": [
-  "12:42 Năng lượng 8959: Theo chính phủ Saudi Arabia, xuất khẩu dầu mỏ tháng 10 tăng 48,9%, xuất khẩu hàng hóa tăng 28,9%",
-  "13:09 Kim loại 8960: Hợp đồng tương lai cacbonat liti tháng 5/2027 tại Trung Quốc giảm 3,79% xuống 87.200 nhân dân tệ/tấn, giá trị giao dịch vượt 15,8 tỷ nhân dân tệ và khối lượng…",
   "13:12 Nông sản 8961: Theo nguồn tin thị trường, Nga kéo dài việc đình chỉ thuế xuất khẩu ngũ cốc đến hết tháng 3 năm sau",
   "13:12 Kim loại 8962: Hợp đồng tương lai bạc SHFE kỳ hạn tháng 2/2027 tăng 3,01% trong phiên lên 10.150 nhân dân tệ/kg",
   "13:23 Kim loại 8963: Giá vàng giao ngay tăng hơn 1% trong phiên, lên 3.660,53 USD/ounce",
@@ -3212,6 +3210,8 @@
   "12:45 Nguyên liệu công nghiệp 9415: Giá đường bán lẻ tại Ấn Độ tăng 31% so với cùng kỳ năm trước, lên 60,91 rupee/kg, làm gia tăng áp lực lạm phát tại nước này",
   "12:57 Nguyên liệu công nghiệp 9416: Giá cà phê và hồ tiêu hôm nay 28/12 tăng",
   "12:57 Nông sản 9417: Giá gạo Ấn Độ tăng, 28/12/2026 0,69 EUR/kg FOB",
-  "13:05 Năng lượng 9418: Giá hợp đồng tương lai khí tự nhiên Mỹ giảm tới 6% trong phiên, hiện ở mức 2,937 USD/MMBtu"
+  "13:05 Năng lượng 9418: Giá hợp đồng tương lai khí tự nhiên Mỹ giảm tới 6% trong phiên, hiện ở mức 2,937 USD/MMBtu",
+  "13:09 Nông sản 9419: Giá ngô Ấn Độ đi ngang, 28/12/2026 1,319 EUR/kg FOB",
+  "13:09 Nông sản 9420: Giá lúa mì tại Ấn Độ và các nguồn xuất khẩu diễn biến trái chiều, 28/12/2026 0,14 EUR/kg FCA Ukraine và 0,235 EUR/kg FOB Pháp cho thấy giá lúa mì trái chiều…"
  ]
 }
