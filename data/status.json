@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-28T09:02:33Z",
-  "msg": "48 trang, lan 1 tb 1167 ms, lan 2 tb 977 ms, 48/48 trang co cache"
+  "at": "2026-12-28T09:39:09Z",
+  "msg": "48 trang, lan 1 tb 1234 ms, lan 2 tb 1087 ms, 47/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -142,8 +142,8 @@
  },
  "cot": {
   "ok": true,
-  "at": "2026-12-26T01:00:05Z",
-  "msg": "COT tuan 2026-12-21, 26 hop dong, LME 2026-12-18; khong doi"
+  "at": "2026-12-28T09:38:40Z",
+  "msg": "COT tuan 2026-12-21, 25 hop dong, LME 2026-12-18; ghi trang 1639"
  },
  "gia_ca_phe": {
   "ok": true,
@@ -207,7 +207,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-28T09:02:20Z",
+  "at": "2026-12-28T09:38:58Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
