@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-28T09:39:09Z",
-  "msg": "48 trang, lan 1 tb 1234 ms, lan 2 tb 1087 ms, 47/48 trang co cache"
+  "at": "2026-12-28T09:52:53Z",
+  "msg": "48 trang, lan 1 tb 1443 ms, lan 2 tb 1415 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -196,9 +196,10 @@
   "msg": "chay thu, khong ghi"
  },
  "cuoc_bien": {
-  "ok": true,
-  "at": "2026-12-25T09:04:50Z",
-  "msg": "da ghi cuoc bien GTR 2026-12-24: 10 tuyen; bo qua vung xuat: Quebec N. China"
+  "ok": false,
+  "at": "2026-12-28T09:52:37Z",
+  "error": "RuntimeError: Khong thay link GTR",
+  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/usda-auto/usda-auto/run.py\", line 144, in main\n    msg = fn()\n          ^^^^\n  File \"/home/runner/work/usda-auto/usda-auto/cuoc_bien.py\", line 87, in run\n    so, pdf = moi_nhat()\n              ^^^^^^^^^^\n  File \"/home/runner/work/usda-auto/usda-auto/cuoc_bien.py\", line 40, in moi_nhat\n    raise RuntimeError(\"Khong thay link GTR\")\nRuntimeError: Khong thay link GTR\n"
  },
  "tom_tat_thu": {
   "ok": true,
@@ -207,7 +208,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-28T09:38:58Z",
+  "at": "2026-12-28T09:52:38Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
