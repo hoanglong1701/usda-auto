@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16518,
+  "SFI Thông tin FA": 16519,
   "SFI - Báo cáo hàng hóa": 506,
   "SFI Thông tin Nông sản": 2274
  },
  "hash": [
-  "7435168397c6",
   "0dfb696c4a5a",
   "07f41e569882",
   "049819bb86e1",
@@ -3009,11 +3008,11 @@
   "59a474e01955",
   "ec0dc2ebf0da",
   "43571cf079e6",
-  "573b091ab404"
+  "573b091ab404",
+  "692a1946910b"
  ],
- "luot": "2026-12-28 09:50",
+ "luot": "2026-12-28 09:55",
  "bai": [
-  "10:50 Nông sản 8900: Trung Quốc mua vào 400 triệu tấn lương thực trong năm 2026",
   "10:53 Vĩ mô 8901: Ueda (Thống đốc BoJ): AI có thể tác động đáng kể đến thị trường lao động",
   "10:57 Vĩ mô 8902: Ueda (Thống đốc BoJ): Lập trường cơ bản của ngân hàng trung ương là tăng lãi suất dựa trên điều kiện kinh tế, giá cả và tài chính",
   "11:01 Năng lượng 8903: Giá dầu Brent giảm xuống dưới 90 USD/thùng, giảm 0,37% trong phiên",
@@ -3212,6 +3211,7 @@
   "07:23 Nguyên liệu công nghiệp 9346: Chuyên gia Iceberg X kỳ vọng hợp đồng dầu cọ thô tiếp tục xu hướng tăng trong tuần",
   "07:23 Vĩ mô 9347: Theo ước tính, PBOC sẽ đặt tỷ giá trung tâm nhân dân tệ ở mức 6,6841 CNY/USD",
   "09:39 Vĩ mô 9353: Biên bản BoJ: nhiều thành viên xem đồng yên suy yếu là rủi ro tăng giá, ủng hộ tăng lãi suất thêm",
-  "09:41 Năng lượng 9354: Petroecuador nối lại xuất khẩu dầu thô từ nhà máy lọc dầu Esmeraldas sau sự cố khẩn cấp"
+  "09:41 Năng lượng 9354: Petroecuador nối lại xuất khẩu dầu thô từ nhà máy lọc dầu Esmeraldas sau sự cố khẩn cấp",
+  "09:50 Kim loại 9355: Giá vàng giao ngay giảm 1% trong ngày xuống 3.600,59 USD/ounce"
  ]
 }
