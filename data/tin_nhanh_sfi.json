@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16545,
+  "SFI Thông tin FA": 16546,
   "SFI - Báo cáo hàng hóa": 506,
-  "SFI Thông tin Nông sản": 2283
+  "SFI Thông tin Nông sản": 2284
  },
  "hash": [
-  "65b786144077",
   "53519c9a93a0",
   "a2583798569e",
   "1b3311c6d8d6",
@@ -3009,11 +3008,11 @@
   "f2d8b437bfb6",
   "b3257ce8d577",
   "166aaad4384e",
-  "3484f441ce66"
+  "3484f441ce66",
+  "d1bb9a01d7bb"
  ],
- "luot": "2026-12-28 14:20",
+ "luot": "2026-12-28 14:25",
  "bai": [
-  "14:01 Vĩ mô 8967: Hợp đồng tương lai Trung Quốc chủ yếu giảm vào giữa phiên dầu nhiên liệu lưu huỳnh thấp (LU) và dầu thô SC giảm hơn 5%",
   "14:05 Năng lượng 8968: Trung Quốc giảm giá xăng dầu bán lẻ từ nửa đêm 24/12",
   "14:12 Nông sản 8969: Mandate B16 của Brazil có thể gây áp lực giảm thêm lên giá khô đậu tương toàn cầu",
   "14:15 Vĩ mô 8970: MOFCOM: Trung Quốc không phải là nguồn gốc các vấn đề của châu Âu, mà là đối tác trong việc giải quyết chúng",
@@ -3212,6 +3211,7 @@
   "13:36 Năng lượng 9423: Một số nhà máy lọc dầu châu Á tìm kiếm cơ chế bảo vệ mạnh hơn trong hợp đồng cung cấp dầu thô năm 2027",
   "13:45 Vĩ mô 9424: Quỹ ETF Harvest CSI 500 (159922) ghi nhận giá trị giao dịch vượt 5,5 tỷ nhân dân tệ, gấp hơn 20 lần phiên trước và lập kỷ lục",
   "13:52 Nông sản 9425: Giá lúa mì giảm tại Biển Đen và EU, 28/12/2026",
-  "13:52 Nguyên liệu công nghiệp 9426: Giá bông giảm tại Ấn Độ, 28/12/2026"
+  "13:52 Nguyên liệu công nghiệp 9426: Giá bông giảm tại Ấn Độ, 28/12/2026",
+  "14:22 Nguyên liệu công nghiệp 9430: Giá đường tại Ấn Độ vững, 28/12/2026 0,56 EUR/kg FCA"
  ]
 }
