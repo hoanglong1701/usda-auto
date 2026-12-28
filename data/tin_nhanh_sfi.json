@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16580,
+  "SFI Thông tin FA": 16583,
   "SFI - Báo cáo hàng hóa": 506,
   "SFI Thông tin Nông sản": 2289
  },
  "hash": [
-  "ebd5f2c87bd6",
   "fb12d3d63f59",
   "f01b854d588e",
   "3d8755525f70",
@@ -3009,11 +3008,11 @@
   "ec7c5958097d",
   "ea6ed86df98e",
   "0fda22226dda",
-  "5af56e8b7c21"
+  "5af56e8b7c21",
+  "45ad03cc80d9"
  ],
- "luot": "2026-12-28 15:40",
+ "luot": "2026-12-28 15:45",
  "bai": [
-  "16:02 Kim loại 8979: Theo LME, tồn kho nhôm giảm 100 tấn, đồng tăng 1.400 tấn, kẽm giảm 1.425 tấn, thiếc giảm 25 tấn, chì giảm 1.650 tấn và niken giảm 2.082 tấn",
   "16:06 Nông sản 8980: Giá lúa mạch tại Ukraine được dự báo sẽ tăng trong đầu năm 2027",
   "16:17 Vĩ mô 8981: Stournaras (ECB): Không cần ECB phản ứng mạnh hơn trước đà tăng lạm phát đang diễn ra",
   "16:22 Vĩ mô 8983: Stournaras (ECB): ECB có khả năng tạm dừng tăng lãi suất tại cuộc họp tới",
@@ -3212,6 +3211,7 @@
   "14:56 Nông sản 9437: Nhập khẩu đậu tương của Trung Quốc từ Mỹ tăng mạnh khi lô hàng từ Brazil giảm",
   "14:57 Nguyên liệu công nghiệp 9438: Giá cà phê tăng mạnh, Việt Nam kỳ vọng đạt sản lượng kỷ lục",
   "15:20 Nguyên liệu công nghiệp 9439: Các nhà máy đường Ấn Độ có thể chỉ sử dụng 67% công suất sản xuất ethanol",
-  "15:21 Nông sản 9440: Đảng Jamaat-i-Islami (Pakistan) tổ chức biểu tình phản đối giá bột mì tăng, hạn chế vận chuyển lúa mì và tình trạng mất điện"
+  "15:21 Nông sản 9440: Đảng Jamaat-i-Islami (Pakistan) tổ chức biểu tình phản đối giá bột mì tăng, hạn chế vận chuyển lúa mì và tình trạng mất điện",
+  "15:41 Vĩ mô 9441: Trung Quốc điều chỉnh thuế suất và danh mục đối với một số hàng hóa từ năm 2027"
  ]
 }
