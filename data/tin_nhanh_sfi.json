@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16784,
+  "SFI Thông tin FA": 16785,
   "SFI - Báo cáo hàng hóa": 511,
-  "SFI Thông tin Nông sản": 2310
+  "SFI Thông tin Nông sản": 2311
  },
  "hash": [
-  "7c5dcc400cfc",
   "ec7892d43c23",
   "91dcdc460970",
   "0a356034514c",
@@ -3009,11 +3008,11 @@
   "80570656cb48",
   "9ccf7fb5f11b",
   "bce804731913",
-  "e6548590070e"
+  "e6548590070e",
+  "5b31c73d06dd"
  ],
- "luot": "2026-12-29 02:30",
+ "luot": "2026-12-29 02:35",
  "bai": [
-  "13:23 Nguyên liệu công nghiệp 9211: Giá dầu cọ vững ở Đông Nam Á, 25/12/2026",
   "13:34 Nông sản 9214: Giá gạo bán buôn ở Ấn Độ vẫn ổn định về cơ bản; đề xuất thuế xuất khẩu 30% làm gia tăng bất định trên thị trường",
   "13:45 Năng lượng 9215: Chính phủ Ấn Độ đã yêu cầu nhà máy điện than nhập khẩu của Tata Power tại Gujarat vận hành hết công suất đến tháng 5/2027",
   "14:01 Nguyên liệu công nghiệp 9217: Theo số liệu, diện tích trồng bông của Trung Quốc năm 2026 đạt 3,0187 triệu hécta, tăng 39.500 hécta (tương đương 1,3%) so với năm 2025",
@@ -3212,6 +3211,7 @@
   "01:43 Năng lượng 9521: Trump chỉ trích Macron phản đối các cuộc không kích của Mỹ vào Cuba, nói Pháp không có quyền can thiệp vào lợi ích của Mỹ",
   "01:49 Kim loại 9522: Các quan chức Chile cho biết hiện chưa có lịch trình rõ ràng để khởi động lại mỏ Anglo American đang bị đóng cửa",
   "01:50 Nguyên liệu công nghiệp 9523: Trump: Bài đăng liên quan Trung Quốc khiến giá bông và nhóm nông sản giảm",
-  "02:29 Năng lượng 9524: Midland Oil dự kiến nâng sản lượng dầu thô mỏ East Baghdad South lên 200.000 thùng/ngày vào năm 2030"
+  "02:29 Năng lượng 9524: Midland Oil dự kiến nâng sản lượng dầu thô mỏ East Baghdad South lên 200.000 thùng/ngày vào năm 2030",
+  "02:34 Nguyên liệu công nghiệp 9525: Đồng real Brazil suy yếu kéo giá đường giảm"
  ]
 }
