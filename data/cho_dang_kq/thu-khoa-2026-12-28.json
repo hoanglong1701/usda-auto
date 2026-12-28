@@ -1,0 +1,16 @@
+{
+ "ten": "thu-khoa-2026-12-28",
+ "thu": true,
+ "luc": "2026-12-28T04:55:40Z",
+ "loi": 0,
+ "viec": [
+  {
+   "slug": "bac-nhan-dinh-ngay-28-12-2026",
+   "kq": "thu: hop le, cap nhat bai 9382"
+  },
+  {
+   "id": 111,
+   "kq": "thu: hop le, 83773 -> 83608 ky tu"
+  }
+ ]
+}
