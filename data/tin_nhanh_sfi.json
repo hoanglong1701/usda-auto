@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16685,
+  "SFI Thông tin FA": 16687,
   "SFI - Báo cáo hàng hóa": 507,
-  "SFI Thông tin Nông sản": 2305
+  "SFI Thông tin Nông sản": 2306
  },
  "hash": [
-  "04a02fbc2e2a",
   "8e0d46e6314d",
   "01e08aa6865e",
   "756601a209fe",
@@ -3009,11 +3008,11 @@
   "7e97e9c5f55d",
   "8f59bc145155",
   "5f93e01f9918",
-  "f2732c7eecd4"
+  "f2732c7eecd4",
+  "ed7433161def"
  ],
- "luot": "2026-12-28 21:20",
+ "luot": "2026-12-28 21:25",
  "bai": [
-  "22:07 Vĩ mô 9111: Tỷ lệ bid-cover của phiên đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 8 tuần đạt 3,07, tăng so với mức 2,81 trước đó",
   "22:07 Vĩ mô 9112: Theo kết quả đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 8 tuần đến ngày 24/12, tỷ lệ phân bổ ở mức lãi suất cao nhất là 0,1%, so với 55,45% trước đó",
   "22:08 Kim loại 9113: LME tiếp tục theo dõi sát thị trường nhôm. Ủy ban đặc biệt có thể thực hiện thêm biện pháp nếu cần thiết",
   "22:13 Năng lượng 9114: Bessent (Bộ trưởng Tài chính Mỹ): Nếu Iran không có dầu thô dự trữ trên biển và thường xuyên phải cắt điện luân phiên, vậy tại sao nước này vẫn còn bộ trưởng…",
@@ -3212,6 +3211,7 @@
   "21:04 Nguyên liệu công nghiệp 9481: MPOB cho biết dầu cọ Malaysia-Indonesia pha trộn tuân thủ quy định, không phát hiện khai sai xuất xứ",
   "21:07 Năng lượng 9482: Giá hợp đồng tương lai khí tự nhiên Mỹ giảm 9% trong phiên xuống 2,843 USD/MMBtu",
   "21:14 Nông sản 9483: Theo Rabobank, diện tích trồng đậu tương của Mỹ có thể tăng gần 800.000 hecta vào năm 2027",
-  "21:16 Nguyên liệu công nghiệp 9484: Hội đồng Dầu cọ Malaysia (MPOB) cho biết hỗn hợp dầu cọ Malaysia-Indonesia tuân thủ quy định xuất khẩu, không phát hiện bằng chứng khai sai xuất xứ hay làm giả…"
+  "21:16 Nguyên liệu công nghiệp 9484: Hội đồng Dầu cọ Malaysia (MPOB) cho biết hỗn hợp dầu cọ Malaysia-Indonesia tuân thủ quy định xuất khẩu, không phát hiện bằng chứng khai sai xuất xứ hay làm giả…",
+  "21:22 Nông sản 9485: Giá đậu tương Mỹ giảm do lo ngại nhu cầu từ Trung Quốc"
  ]
 }
