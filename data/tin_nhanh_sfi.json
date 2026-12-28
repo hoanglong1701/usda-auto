@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16664,
+  "SFI Thông tin FA": 16667,
   "SFI - Báo cáo hàng hóa": 507,
-  "SFI Thông tin Nông sản": 2299
+  "SFI Thông tin Nông sản": 2300
  },
  "hash": [
-  "be4fee9b5843",
-  "4e63e6a2a818",
-  "335ea8ca2fa4",
   "0ebcc1a9a092",
   "50a863ba823b",
   "4683dbc1d1ea",
@@ -3009,13 +3006,13 @@
   "b97cf15ba56f",
   "e931ec57efa0",
   "452655dad8ee",
-  "e196a58ffeea"
+  "e196a58ffeea",
+  "987d8128b6d5",
+  "fb4fb3299673",
+  "b3a58a2760d2"
  ],
- "luot": "2026-12-28 20:20",
+ "luot": "2026-12-28 20:25",
  "bai": [
-  "20:31 Kim loại 9102: Thiếc tại London tăng thêm 2% trong phiên, giao dịch ở mức 42.050 USD/tấn",
-  "20:34 Năng lượng 9103: Macron (Tổng thống Pháp): Tái khẳng định cam kết đảm bảo tự do hàng hải hoàn toàn qua eo biển Hormuz và bảo đảm thanh tra viên IAEA được tiến hành kiểm tra tại…",
-  "20:37 Năng lượng 9104: Gazprom của Nga: Đã cung cấp 39,5 tỷ mét khối khí đốt cho Trung Quốc qua đường ống Sức mạnh Siberia trong năm 2026",
   "20:54 Nông sản 9105: Romania chiếm hơn một phần ba lượng lúa mì xuất khẩu của EU trong niên vụ 2026/27",
   "21:18 Nông sản 9106: Các hạn chế nhập khẩu thịt bò Brazil của EU đang thúc đẩy lượng xuất khẩu từ Uruguay và Argentina tăng lên",
   "21:20 Nông sản 9107: Lúa mì Euronext nhích lên khi Nga kéo dài miễn thuế xuất khẩu ngũ cốc",
@@ -3212,6 +3209,9 @@
   "20:00 Vĩ mô 9472: Trong phiên đêm, nhiều hợp đồng tương lai Trung Quốc được giao dịch sôi động giảm giá",
   "20:02 Kim loại 9473: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 24/12/2026",
   "20:04 Kim loại 9474: Hợp đồng thiếc Thượng Hải giao tháng gần nhất giảm 4% trong phiên xuống 304.410 nhân dân tệ/tấn",
-  "20:07 Năng lượng 9475: Tồn kho dầu thô Dự trữ Chiến lược Mỹ (SPR) giảm xuống 255,7 triệu thùng tuần trước, mức thấp nhất từ trước đến nay"
+  "20:07 Năng lượng 9475: Tồn kho dầu thô Dự trữ Chiến lược Mỹ (SPR) giảm xuống 255,7 triệu thùng tuần trước, mức thấp nhất từ trước đến nay",
+  "20:21 Nông sản 9476: Giá đậu tương giảm khi lo ngại về nhu cầu Trung Quốc lấn át rủi ro thời tiết ngày càng tăng tại Brazil",
+  "20:21 Nông sản 9477: Giá hợp đồng ngũ cốc Chicago giảm do doanh số xuất khẩu của Mỹ chậm lại",
+  "20:21 Kim loại 9478: Hợp đồng thiếc Thượng Hải giao gần nhất giảm hơn 5% trong phiên xuống 301.090 nhân dân tệ/tấn"
  ]
 }
