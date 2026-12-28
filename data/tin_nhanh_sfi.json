@@ -5,18 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16726,
+  "SFI Thông tin FA": 16733,
   "SFI - Báo cáo hàng hóa": 507,
   "SFI Thông tin Nông sản": 2307
  },
  "hash": [
-  "64dfc46138b3",
-  "bdf2a2835efe",
-  "c67f9648051a",
-  "8a317a55aed3",
-  "adeb5a28ff59",
-  "ac552ba9b127",
-  "acb1060b07ca",
   "c8f8fe67c246",
   "32659be304aa",
   "301dd0c6b616",
@@ -3009,17 +3002,17 @@
   "088ca6935f53",
   "47deddc6f87a",
   "cf9cd0bf8b6f",
-  "7de460baad7b"
+  "7de460baad7b",
+  "d1bbd444be4c",
+  "a02e4a82c91c",
+  "39df490b9c6d",
+  "b19e48a2146c",
+  "edf638af2a7d",
+  "9cb08ce8a6a6",
+  "5565385516af"
  ],
- "luot": "2026-12-28 22:30",
+ "luot": "2026-12-28 22:35",
  "bai": [
-  "00:31 Vĩ mô 9119: Nhà Trắng cho biết Tổng thống Trump đã ký bản ghi nhớ chỉ đạo chính quyền rà soát các quyền hạn tổng thống hiện có nhằm bảo vệ việc làm cổ cồn trắng của Mỹ…",
-  "00:46 Năng lượng 9120: Theo Cơ quan Thương mại Hàng hải Anh (UKMTO), thuyền trưởng một tàu chở dầu báo cáo tàu gặp sự cố an ninh hàng hải khi đang hoàn tất hành trình rời eo biển…",
-  "00:56 Năng lượng 9122: Tàu chở dầu thứ 12 không tuân thủ bị trúng thủy lôi và bốc cháy tại eo biển Hormuz",
-  "01:26 Nông sản 9123: Giá ngô tăng khi Luật Nông nghiệp Mỹ hợp pháp hóa E15 quanh năm",
-  "01:28 Năng lượng 9124: Hochul (Thống đốc bang New York): Dự luật yêu cầu các trung tâm dữ liệu có công suất điện từ 20MW trở lên phải mua ít nhất 70% năng lượng từ nguồn tái tạo",
-  "01:30 Kim loại 9125: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,06% lên 783 nhân dân tệ/gram trong phiên chiều thứ Năm ngày 24/12. Bạc T+D tăng 1,11% lên 10.151 nhân dân…",
-  "02:13 Nông sản 9128: Giá lúa mì CBOT giảm do kỳ vọng xuất khẩu từ Biển Đen tăng lên",
   "02:30 Năng lượng 9131: Bessent (Bộ trưởng Tài chính Mỹ): Iran đang nói dối về việc các tàu chở dầu trúng thủy lôi ở Hormuz",
   "02:31 Năng lượng 9132: Bessent (Bộ trưởng Tài chính Mỹ): Eo biển Hormuz mở cho tất cả trừ Iran",
   "02:49 Nguyên liệu công nghiệp 9133: Giá cà phê Arabica đóng cửa giảm sau khi chạm mức cao nhất trong tám tuần",
@@ -3212,6 +3205,13 @@
   "21:52 Vĩ mô 9489: Thống đốc Ngân hàng Trung ương Nga Elvira Nabiullina nói với Tổng thống Vladimir Putin rằng lạm phát hằng năm dự kiến khoảng 8% vào cuối năm 2026",
   "21:57 Nông sản 9490: Nông dân trồng đậu tương Brazil đối mặt với thách thức thời tiết trong đợt thu hoạch sớm",
   "22:01 Năng lượng 9491: Các hợp đồng tương lai nội địa Trung Quốc giao dịch sôi động nhất phần lớn giảm tại thời điểm đóng cửa lúc 11 giờ tối",
-  "22:22 Năng lượng 9492: Hợp đồng tương lai khí tự nhiên Mỹ giảm 12% trong phiên xuống 2,750 USD/MMBtu"
+  "22:22 Năng lượng 9492: Hợp đồng tương lai khí tự nhiên Mỹ giảm 12% trong phiên xuống 2,750 USD/MMBtu",
+  "22:31 Vĩ mô 9493: Chỉ số hoạt động kinh doanh Dallas Fed của Mỹ tháng 12 giảm xuống -1,9 từ mức 6,8 của kỳ trước",
+  "22:32 Vĩ mô 9494: Chỉ số sản lượng sản xuất Dallas Fed của Mỹ tháng 12 tăng lên 20,2 từ mức 4,4 trước đó",
+  "22:32 Vĩ mô 9495: Chỉ số giá thành phẩm Dallas Fed của Mỹ tháng 12 25,7 | Dự báo: 29,4; Kỳ trước: -",
+  "22:32 Vĩ mô 9496: Chỉ số việc làm ngành sản xuất Dallas Fed của Mỹ tháng 12 8 | Dự báo: 11,6; Kỳ trước: -",
+  "22:33 Vĩ mô 9497: Chỉ số lưu lượng hàng xuất xưởng sản xuất Dallas Fed của Mỹ tháng 12 đạt 16,2 | Dự báo: 11,7; Kỳ trước: -",
+  "22:33 Vĩ mô 9498: Chỉ số giá nguyên vật liệu đầu vào sản xuất Dallas Fed của Mỹ tháng 12 đạt 45,8 | Dự báo: 41,7; Kỳ trước: -",
+  "22:33 Vĩ mô 9499: Chỉ số đơn hàng mới của Fed tại Dallas tháng 12 5,1, trước -1"
  ]
 }
