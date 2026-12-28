@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16779,
+  "SFI Thông tin FA": 16781,
   "SFI - Báo cáo hàng hóa": 511,
-  "SFI Thông tin Nông sản": 2309
+  "SFI Thông tin Nông sản": 2310
  },
  "hash": [
-  "8ff7f98a9fde",
-  "8b22cc108abe",
   "d15d5adb51fc",
   "7c5dcc400cfc",
   "ec7892d43c23",
@@ -3009,12 +3007,12 @@
   "6acd30d927f9",
   "80b926a77be5",
   "f7870c3238ab",
-  "80570656cb48"
+  "80570656cb48",
+  "9ccf7fb5f11b",
+  "bce804731913"
  ],
- "luot": "2026-12-29 01:45",
+ "luot": "2026-12-29 01:50",
  "bai": [
-  "12:46 Nông sản 9208: Giá ngô được hỗ trợ nhờ nhu cầu ethanol và mua công nghiệp",
-  "13:01 Kim loại 9209: Giá hợp đồng tương lai hydroxit liti 2706 của Trung Quốc giảm 5,52% xuống 76.360 nhân dân tệ/tấn, khối lượng giao dịch khoảng 5,427 tỷ nhân dân tệ, khối lượng…",
   "13:03 Năng lượng 9210: Cảnh sát biển Hàn Quốc cho biết vụ va chạm tàu gần Jindo khó gây ô nhiễm biển quy mô lớn",
   "13:23 Nguyên liệu công nghiệp 9211: Giá dầu cọ vững ở Đông Nam Á, 25/12/2026",
   "13:34 Nông sản 9214: Giá gạo bán buôn ở Ấn Độ vẫn ổn định về cơ bản; đề xuất thuế xuất khẩu 30% làm gia tăng bất định trên thị trường",
@@ -3212,6 +3210,8 @@
   "01:08 Năng lượng 9518: Một phát ngôn viên của Lực lượng Vệ binh Cách mạng Hồi giáo (IRGC) cho biết các tàu chiến Mỹ đang rút lui, một UAV đã bị bắn hạ và một tàu chở dầu đang bốc…",
   "01:32 Kim loại 9519: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,55% xuống 773,2 nhân dân tệ/gram vào phiên tối thứ Hai ngày 28/12. Bạc T+D giảm 1,0% xuống 9.919 nhân dân…",
   "01:35 Nguyên liệu công nghiệp 9520: Giá bông giảm chạm mức giới hạn sau các bình luận của Trump",
-  "01:43 Năng lượng 9521: Trump chỉ trích Macron phản đối các cuộc không kích của Mỹ vào Cuba, nói Pháp không có quyền can thiệp vào lợi ích của Mỹ"
+  "01:43 Năng lượng 9521: Trump chỉ trích Macron phản đối các cuộc không kích của Mỹ vào Cuba, nói Pháp không có quyền can thiệp vào lợi ích của Mỹ",
+  "01:49 Kim loại 9522: Các quan chức Chile cho biết hiện chưa có lịch trình rõ ràng để khởi động lại mỏ Anglo American đang bị đóng cửa",
+  "01:50 Nguyên liệu công nghiệp 9523: Trump: Bài đăng liên quan Trung Quốc khiến giá bông và nhóm nông sản giảm"
  ]
 }
