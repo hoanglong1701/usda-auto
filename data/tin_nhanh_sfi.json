@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16619,
+  "SFI Thông tin FA": 16620,
   "SFI - Báo cáo hàng hóa": 506,
-  "SFI Thông tin Nông sản": 2295
+  "SFI Thông tin Nông sản": 2296
  },
  "hash": [
-  "a83b88aa8c97",
   "01a9eb50862f",
   "0bc6478859a1",
   "3b9d36e5da9f",
@@ -3009,11 +3008,11 @@
   "d6fe206981c0",
   "c30e7f61245d",
   "94ba03ba9ec0",
-  "cdc36bdce8bf"
+  "cdc36bdce8bf",
+  "7662983a350c"
  ],
- "luot": "2026-12-28 17:00",
+ "luot": "2026-12-28 17:05",
  "bai": [
-  "18:00 Nông sản 9087: Giá ngô tại Ukraine giảm do nhu cầu xuất khẩu suy yếu",
   "18:12 Vĩ mô 9088: Xuất khẩu nông sản phục hồi giữa các cuộc chiến thương mại năm 2026 của Trump",
   "18:31 Nông sản 9089: Giá gạo xuất khẩu Ấn Độ đi ngang, giao dịch chậm lại trước kỳ nghỉ lễ",
   "18:40 Vĩ mô 9090: Schnabel (ECB): Quyết định tăng lãi suất tháng 3 sẽ phụ thuộc vào dữ liệu lạm phát",
@@ -3212,6 +3211,7 @@
   "16:20 Kim loại 9453: Anglo American sẽ hoãn các hoạt động khai thác tại mỏ đồng Los Bronces cho đến khi hoàn tất công tác khắc phục",
   "16:27 Kim loại 9454: Theo chính phủ Hồng Kông, xuất khẩu vàng ròng của Hồng Kông sang Trung Quốc đại lục trong tháng 11 giảm xuống 62,66 tấn, từ mức 76,194 tấn trước đó",
   "16:34 Nguyên liệu công nghiệp 9455: Hiện tượng El Niño và nhu cầu nhiên liệu sinh học (biodiesel) của Indonesia được dự báo sẽ đẩy giá dầu cọ tăng trong niên vụ FY27",
-  "16:39 Nông sản 9457: Lạm phát tháng 2 giảm xuống 2,1% do giá gạo hạ nhiệt"
+  "16:39 Nông sản 9457: Lạm phát tháng 2 giảm xuống 2,1% do giá gạo hạ nhiệt",
+  "17:04 Nguyên liệu công nghiệp 9458: Xuất khẩu dầu cọ của Malaysia có thể tăng 10,5%"
  ]
 }
