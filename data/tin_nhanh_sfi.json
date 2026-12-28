@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16607,
+  "SFI Thông tin FA": 16610,
   "SFI - Báo cáo hàng hóa": 506,
-  "SFI Thông tin Nông sản": 2292
+  "SFI Thông tin Nông sản": 2293
  },
  "hash": [
-  "bacbf3e52275",
-  "e3a7a79749aa",
   "fdf66b1ad582",
   "dd51127c2b8e",
   "2c129f6ccfb4",
@@ -3009,12 +3007,12 @@
   "239ebbe416c8",
   "c0f2e61187e3",
   "d9e75da5af65",
-  "00a8e837d13b"
+  "00a8e837d13b",
+  "5e0d8d5afd6a",
+  "d6fe206981c0"
  ],
- "luot": "2026-12-28 16:15",
+ "luot": "2026-12-28 16:20",
  "bai": [
-  "17:20 Năng lượng 9080: Theo dự báo, nhập khẩu nhiên liệu ô tô bằng đường biển của Nga trong tháng 12 dự kiến tăng 13% so với tháng trước, lên 440.000 tấn, theo số liệu và tính toán",
-  "17:31 Năng lượng 9083: Nhập khẩu nhiên liệu tinh chế đường biển của Nga được dự báo tăng 13% so với tháng trước trong tháng 12",
   "17:35 Năng lượng 9084: Bộ Năng lượng Nga cho biết thị trường nhiên liệu trong nước ổn định, các cơ quan chức năng theo dõi nguồn cung tới các khu vực",
   "17:57 Năng lượng 9085: Thị trường dầu bước vào cuối năm 2026 với tâm lý giảm giá, khi căng thẳng Trung Đông hạ nhiệt",
   "18:00 Nguyên liệu công nghiệp 9086: El Niño đang mạnh lên, đe dọa vụ cà phê Colombia năm 2027",
@@ -3212,6 +3210,8 @@
   "16:00 Vĩ mô 9447: Để duy trì tính thanh khoản của hệ thống ngân hàng dồi dào, PBOC sẽ tiến hành các hợp đồng mua lại đảo ngược kỳ hạn 7 ngày trị giá 200 tỷ nhân dân tệ vào ngày…",
   "16:03 Năng lượng 9448: Trump cho rằng UAV Cuba đe dọa tàu thuyền Mỹ, dù chưa có bằng chứng về đội UAV quy mô lớn",
   "16:05 Năng lượng 9449: Xuất khẩu dầu thô của Nga ngoài Trung Quốc và Ấn Độ vẫn còn hạn chế trong năm 2026, dù có các kế hoạch mở rộng thị trường mới, theo dữ liệu của LSEG",
-  "16:07 Nông sản 9450: Giá lợn sống Trung Quốc được dự báo ổn định trong tuần này"
+  "16:07 Nông sản 9450: Giá lợn sống Trung Quốc được dự báo ổn định trong tuần này",
+  "16:15 Nông sản 9452: Giá đậu tương Trung Quốc đi ngang, 28/12/2026 0,87 EUR/kg FOB",
+  "16:20 Kim loại 9453: Anglo American sẽ hoãn các hoạt động khai thác tại mỏ đồng Los Bronces cho đến khi hoàn tất công tác khắc phục"
  ]
 }
