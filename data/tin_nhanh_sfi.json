@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16748,
+  "SFI Thông tin FA": 16751,
   "SFI - Báo cáo hàng hóa": 511,
   "SFI Thông tin Nông sản": 2307
  },
  "hash": [
-  "9b4dbbde8f88",
-  "341ca9e1b9a6",
-  "bd64b2db4554",
   "97272625575f",
   "23f90974830b",
   "82b4e8ba6a0f",
@@ -3009,13 +3006,13 @@
   "5565385516af",
   "670ad9168e39",
   "069408376ace",
-  "30b068a84997"
+  "30b068a84997",
+  "30a41ea0be87",
+  "b5a6efb0bb9b",
+  "480cdc747db6"
  ],
- "luot": "2026-12-28 23:30",
+ "luot": "2026-12-28 23:35",
  "bai": [
-  "03:25 Năng lượng 9134: Các vụ tấn công gần đây nhắm vào tàu chở dầu khiến Iraq thiệt hại hơn 700 triệu USD, theo phát ngôn viên chính phủ Iraq",
-  "04:14 Năng lượng 9135: Lực lượng IRGC cho biết hai tàu chở dầu trúng thủy lôi tại eo biển Hormuz",
-  "04:20 Nguyên liệu công nghiệp 9136: Giá cà phê tăng 5% khi dự báo khô hạn ở Brazil lấn át vụ mùa kỷ lục",
   "06:30 Vĩ mô 9162: Số liệu kinh tế tháng 12 ở Nhật Bản: CPI Tokyo (YoY): 3,1% | trước 2,8%",
   "06:33 Vĩ mô 9163: Lạm phát lõi CPI Tokyo vượt 3% lần đầu tiên kể từ tháng 6/2025",
   "07:03 Kim loại 9164: Thị trường tài chính nhiều nước đóng cửa nhân ngày Giáng sinh",
@@ -3212,6 +3209,9 @@
   "22:33 Vĩ mô 9499: Chỉ số đơn hàng mới của Fed tại Dallas tháng 12 5,1, trước -1",
   "22:59 Nông sản 9500: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 24/12/2026",
   "23:00 Nông sản 9501: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 24/12/2026",
-  "23:25 Năng lượng 9502: Sheinbaum (Tổng thống Mexico): Người dân Cuba đang chịu đựng lệnh phong tỏa thương mại kéo dài, cộng với các hạn chế đối với dầu và nhiên liệu"
+  "23:25 Năng lượng 9502: Sheinbaum (Tổng thống Mexico): Người dân Cuba đang chịu đựng lệnh phong tỏa thương mại kéo dài, cộng với các hạn chế đối với dầu và nhiên liệu",
+  "23:32 Vĩ mô 9503: Đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 2 năm có lợi suất trúng thầu cao nhất là 4,864%, so với mức 4,70% trước đó",
+  "23:32 Vĩ mô 9504: Phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 2 năm ngày 28/12: 82% khối lượng được phân bổ ở mức lợi suất trúng thầu cao nhất, so với 74,54% trước đó",
+  "23:33 Vĩ mô 9505: Tỷ lệ bid-cover trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 2 năm ngày 28/12 đạt 2,47, giảm so với mức 2,65 trước đó"
  ]
 }
