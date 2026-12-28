@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16670,
+  "SFI Thông tin FA": 16674,
   "SFI - Báo cáo hàng hóa": 507,
-  "SFI Thông tin Nông sản": 2300
+  "SFI Thông tin Nông sản": 2301
  },
  "hash": [
-  "0ebcc1a9a092",
   "50a863ba823b",
   "4683dbc1d1ea",
   "396697006933",
@@ -3009,11 +3008,11 @@
   "e196a58ffeea",
   "987d8128b6d5",
   "fb4fb3299673",
-  "b3a58a2760d2"
+  "b3a58a2760d2",
+  "ddd75e75df87"
  ],
- "luot": "2026-12-28 20:55",
+ "luot": "2026-12-28 21:00",
  "bai": [
-  "20:54 Nông sản 9105: Romania chiếm hơn một phần ba lượng lúa mì xuất khẩu của EU trong niên vụ 2026/27",
   "21:18 Nông sản 9106: Các hạn chế nhập khẩu thịt bò Brazil của EU đang thúc đẩy lượng xuất khẩu từ Uruguay và Argentina tăng lên",
   "21:20 Nông sản 9107: Lúa mì Euronext nhích lên khi Nga kéo dài miễn thuế xuất khẩu ngũ cốc",
   "21:26 Nguyên liệu công nghiệp 9108: Giá đường thô kỳ hạn đi ngang, được hỗ trợ bởi lực mua và điều kiện kỹ thuật quá bán",
@@ -3212,6 +3211,7 @@
   "20:07 Năng lượng 9475: Tồn kho dầu thô Dự trữ Chiến lược Mỹ (SPR) giảm xuống 255,7 triệu thùng tuần trước, mức thấp nhất từ trước đến nay",
   "20:21 Nông sản 9476: Giá đậu tương giảm khi lo ngại về nhu cầu Trung Quốc lấn át rủi ro thời tiết ngày càng tăng tại Brazil",
   "20:21 Nông sản 9477: Giá hợp đồng ngũ cốc Chicago giảm do doanh số xuất khẩu của Mỹ chậm lại",
-  "20:21 Kim loại 9478: Hợp đồng thiếc Thượng Hải giao gần nhất giảm hơn 5% trong phiên xuống 301.090 nhân dân tệ/tấn"
+  "20:21 Kim loại 9478: Hợp đồng thiếc Thượng Hải giao gần nhất giảm hơn 5% trong phiên xuống 301.090 nhân dân tệ/tấn",
+  "20:56 Nông sản 9479: Diện tích trồng đậu gà của Ấn Độ giảm 18%, sản lượng có thể không đủ đáp ứng nhu cầu trong nước"
  ]
 }
