@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16654,
+  "SFI Thông tin FA": 16656,
   "SFI - Báo cáo hàng hóa": 506,
-  "SFI Thông tin Nông sản": 2297
+  "SFI Thông tin Nông sản": 2298
  },
  "hash": [
-  "ce1b4bf2ff6b",
-  "f5e2b92b8e13",
   "24bbb97098b9",
   "d623ab01ef34",
   "e0f935d7a5c7",
@@ -3009,12 +3007,12 @@
   "ecf0f719375f",
   "e26df17a7369",
   "119e1e937b3e",
-  "8e31b3f82e8e"
+  "8e31b3f82e8e",
+  "675d8afdf0ad",
+  "c6e8f2b34ada"
  ],
- "luot": "2026-12-28 19:45",
+ "luot": "2026-12-28 19:50",
  "bai": [
-  "19:42 Nông sản 9096: Lợi nhuận thấp có thể hạn chế diện tích gieo trồng lúa mì ở châu Âu và vùng Biển Đen trong năm 2027",
-  "19:49 Nông sản 9097: Ngô tăng nhẹ nhờ xuất khẩu Mỹ mạnh và sản lượng ethanol cao",
   "19:56 Nguyên liệu công nghiệp 9098: Giá dầu cọ Malaysia tăng gần 4% trong tuần, đóng cửa cao nhất trong chín tuần",
   "19:59 Vĩ mô 9099: Theo Deutsche Bank, đường cong lợi suất trái phiếu Kho bạc Mỹ có thể dốc lên trong nửa cuối 2027",
   "20:00 Vĩ mô 9100: Giao dịch phái sinh Trung Quốc đại lục hỗn hợp khi mở phiên đêm",
@@ -3212,6 +3210,8 @@
   "18:55 Vĩ mô 9466: Đồng USD tăng mạnh, USD/JPY chạm 162,91, cao nhất từ cuối tháng 7 do nhu cầu trú ẩn an toàn sau cuộc tấn công của Mỹ vào Cuba",
   "18:59 Năng lượng 9467: Người sắp làm Thư ký Báo chí Nhà Trắng nói các cuộc không kích vào Cuba đã loại bỏ mối đe dọa tiềm tàng đối với lục địa Mỹ",
   "19:16 Năng lượng 9468: Theo ICE, trong tuần kết thúc ngày 22/12, nhà đầu cơ tăng vị thế mua ròng đối với dầu Brent 63.613 hợp đồng lên 164.170 hợp đồng",
-  "19:19 Năng lượng 9469: Theo ICE, vị thế mua ròng đầu cơ đối với hợp đồng tương lai dầu diesel trong tuần kết thúc ngày 22/12 tăng 11.716 hợp đồng lên 43.832 hợp đồng"
+  "19:19 Năng lượng 9469: Theo ICE, vị thế mua ròng đầu cơ đối với hợp đồng tương lai dầu diesel trong tuần kết thúc ngày 22/12 tăng 11.716 hợp đồng lên 43.832 hợp đồng",
+  "19:46 Nông sản 9470: Giá đậu tương vững trước sự dịch chuyển của Trung Quốc sang hàng Mỹ, 28/12/2026",
+  "19:46 Năng lượng 9471: Lực lượng Houthi cho biết Saudi Arabia đã tấn công một trạm xăng ở huyện Hus, tỉnh Amran"
  ]
 }
