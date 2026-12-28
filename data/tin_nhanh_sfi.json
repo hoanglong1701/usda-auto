@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16660,
+  "SFI Thông tin FA": 16662,
   "SFI - Báo cáo hàng hóa": 507,
   "SFI Thông tin Nông sản": 2299
  },
  "hash": [
-  "4ac697b60ea7",
   "be4fee9b5843",
   "4e63e6a2a818",
   "335ea8ca2fa4",
@@ -3009,11 +3008,11 @@
   "c6e8f2b34ada",
   "b97cf15ba56f",
   "e931ec57efa0",
-  "452655dad8ee"
+  "452655dad8ee",
+  "e196a58ffeea"
  ],
- "luot": "2026-12-28 20:05",
+ "luot": "2026-12-28 20:10",
  "bai": [
-  "20:25 Vĩ mô 9101: Chênh lệch lợi suất trái phiếu hạng CCC đạt mức tương đương thời kỳ suy thoái",
   "20:31 Kim loại 9102: Thiếc tại London tăng thêm 2% trong phiên, giao dịch ở mức 42.050 USD/tấn",
   "20:34 Năng lượng 9103: Macron (Tổng thống Pháp): Tái khẳng định cam kết đảm bảo tự do hàng hải hoàn toàn qua eo biển Hormuz và bảo đảm thanh tra viên IAEA được tiến hành kiểm tra tại…",
   "20:37 Năng lượng 9104: Gazprom của Nga: Đã cung cấp 39,5 tỷ mét khối khí đốt cho Trung Quốc qua đường ống Sức mạnh Siberia trong năm 2026",
@@ -3212,6 +3211,7 @@
   "19:46 Năng lượng 9471: Lực lượng Houthi cho biết Saudi Arabia đã tấn công một trạm xăng ở huyện Hus, tỉnh Amran",
   "20:00 Vĩ mô 9472: Trong phiên đêm, nhiều hợp đồng tương lai Trung Quốc được giao dịch sôi động giảm giá",
   "20:02 Kim loại 9473: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 24/12/2026",
-  "20:04 Kim loại 9474: Hợp đồng thiếc Thượng Hải giao tháng gần nhất giảm 4% trong phiên xuống 304.410 nhân dân tệ/tấn"
+  "20:04 Kim loại 9474: Hợp đồng thiếc Thượng Hải giao tháng gần nhất giảm 4% trong phiên xuống 304.410 nhân dân tệ/tấn",
+  "20:07 Năng lượng 9475: Tồn kho dầu thô Dự trữ Chiến lược Mỹ (SPR) giảm xuống 255,7 triệu thùng tuần trước, mức thấp nhất từ trước đến nay"
  ]
 }
