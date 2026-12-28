@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16538,
+  "SFI Thông tin FA": 16539,
   "SFI - Báo cáo hàng hóa": 506,
   "SFI Thông tin Nông sản": 2282
  },
  "hash": [
-  "e6f1b40ed671",
   "ab41877fd606",
   "474a0ec447ae",
   "65b786144077",
@@ -3009,11 +3008,11 @@
   "38778bdda8f1",
   "66c0215954d5",
   "6d7f10da8945",
-  "f2d8b437bfb6"
+  "f2d8b437bfb6",
+  "b3257ce8d577"
  ],
- "luot": "2026-12-28 13:40",
+ "luot": "2026-12-28 13:45",
  "bai": [
-  "13:25 Kim loại 8964: Hợp đồng bạch kim tương lai được giao dịch nhiều nhất tại Trung Quốc tăng 6% trong phiên, lên 342,95 nhân dân tệ/gram",
   "13:31 Năng lượng 8965: Truyền thông nhà nước Iran cho biết Lực lượng Vệ binh Cách mạng Hồi giáo (IRGC) Hải quân đã phá hủy một tàu mặt nước không người lái của Mỹ tại eo biển Hormuz",
   "13:38 Nguyên liệu công nghiệp 8966: Ngân hàng Thế giới dự báo giá ca cao sẽ tăng 10% trong năm 2027 sau khi giảm 37% trong năm 2026, trong khi giá cà phê và trà giảm bớt",
   "14:01 Vĩ mô 8967: Hợp đồng tương lai Trung Quốc chủ yếu giảm vào giữa phiên dầu nhiên liệu lưu huỳnh thấp (LU) và dầu thô SC giảm hơn 5%",
@@ -3212,6 +3211,7 @@
   "13:09 Nông sản 9420: Giá lúa mì tại Ấn Độ và các nguồn xuất khẩu diễn biến trái chiều, 28/12/2026 0,14 EUR/kg FCA Ukraine và 0,235 EUR/kg FOB Pháp cho thấy giá lúa mì trái chiều…",
   "13:27 Nguyên liệu công nghiệp 9421: Giá cà phê đang tăng trở lại; nông dân Tây Nguyên chờ bán sau Tết",
   "13:33 Nông sản 9422: Giá gạo châu Á đi ngang, 28/12/2026 ở mức 0,86 EUR/kg FOB",
-  "13:36 Năng lượng 9423: Một số nhà máy lọc dầu châu Á tìm kiếm cơ chế bảo vệ mạnh hơn trong hợp đồng cung cấp dầu thô năm 2027"
+  "13:36 Năng lượng 9423: Một số nhà máy lọc dầu châu Á tìm kiếm cơ chế bảo vệ mạnh hơn trong hợp đồng cung cấp dầu thô năm 2027",
+  "13:45 Vĩ mô 9424: Quỹ ETF Harvest CSI 500 (159922) ghi nhận giá trị giao dịch vượt 5,5 tỷ nhân dân tệ, gấp hơn 20 lần phiên trước và lập kỷ lục"
  ]
 }
