@@ -1,0 +1,48 @@
+{
+ "ten": "boi-canh-2026-12-28",
+ "thu": false,
+ "luc": "2026-12-28T02:59:59Z",
+ "loi": 0,
+ "viec": [
+  {
+   "id": 299,
+   "kq": "da cap nhat"
+  },
+  {
+   "id": 301,
+   "kq": "da cap nhat"
+  },
+  {
+   "id": 1666,
+   "kq": "da cap nhat"
+  },
+  {
+   "id": 302,
+   "kq": "da cap nhat"
+  },
+  {
+   "id": 300,
+   "kq": "da cap nhat"
+  },
+  {
+   "id": 111,
+   "kq": "da cap nhat"
+  },
+  {
+   "ngay": "2026-12-24",
+   "kq": "da co so ngay nay, khong ghi"
+  },
+  {
+   "ngay": "2026-12-16",
+   "kq": "da co so ngay nay, khong ghi"
+  },
+  {
+   "ngay": "2026-12-21",
+   "kq": "da co so ngay nay, khong ghi"
+  },
+  {
+   "ngay": "2026-12-22",
+   "kq": "da co so ngay nay, khong ghi"
+  }
+ ]
+}
