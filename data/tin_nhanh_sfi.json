@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16680,
+  "SFI Thông tin FA": 16684,
   "SFI - Báo cáo hàng hóa": 507,
-  "SFI Thông tin Nông sản": 2303
+  "SFI Thông tin Nông sản": 2304
  },
  "hash": [
-  "520918ecdff5",
   "c0dfaa71cd51",
   "04a02fbc2e2a",
   "8e0d46e6314d",
@@ -3009,11 +3008,11 @@
   "ddd75e75df87",
   "4cc53a3ee8be",
   "7e97e9c5f55d",
-  "8f59bc145155"
+  "8f59bc145155",
+  "5f93e01f9918"
  ],
- "luot": "2026-12-28 21:10",
+ "luot": "2026-12-28 21:15",
  "bai": [
-  "21:30 Kim loại 9109: Vàng giữ trên 3.600 USD/oz trong phiên giao dịch mỏng trước Giáng sinh",
   "22:02 Kim loại 9110: LME cắt giảm thêm 50% mức trần phí bảo hiểm tiền mặt nhôm và cơ chế trì hoãn giao hàng",
   "22:07 Vĩ mô 9111: Tỷ lệ bid-cover của phiên đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 8 tuần đạt 3,07, tăng so với mức 2,81 trước đó",
   "22:07 Vĩ mô 9112: Theo kết quả đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 8 tuần đến ngày 24/12, tỷ lệ phân bổ ở mức lãi suất cao nhất là 0,1%, so với 55,45% trước đó",
@@ -3212,6 +3211,7 @@
   "20:56 Nông sản 9479: Diện tích trồng đậu gà của Ấn Độ giảm 18%, sản lượng có thể không đủ đáp ứng nhu cầu trong nước",
   "21:04 Nguyên liệu công nghiệp 9480: Giá cao su SMR 20 đóng cửa tăng, cao nhất từ tháng 5/2012",
   "21:04 Nguyên liệu công nghiệp 9481: MPOB cho biết dầu cọ Malaysia-Indonesia pha trộn tuân thủ quy định, không phát hiện khai sai xuất xứ",
-  "21:07 Năng lượng 9482: Giá hợp đồng tương lai khí tự nhiên Mỹ giảm 9% trong phiên xuống 2,843 USD/MMBtu"
+  "21:07 Năng lượng 9482: Giá hợp đồng tương lai khí tự nhiên Mỹ giảm 9% trong phiên xuống 2,843 USD/MMBtu",
+  "21:14 Nông sản 9483: Theo Rabobank, diện tích trồng đậu tương của Mỹ có thể tăng gần 800.000 hecta vào năm 2027"
  ]
 }
