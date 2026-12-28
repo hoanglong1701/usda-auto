@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16620,
+  "SFI Thông tin FA": 16621,
   "SFI - Báo cáo hàng hóa": 506,
   "SFI Thông tin Nông sản": 2296
  },
  "hash": [
-  "01a9eb50862f",
   "0bc6478859a1",
   "3b9d36e5da9f",
   "394bcf3a9572",
@@ -3009,11 +3008,11 @@
   "c30e7f61245d",
   "94ba03ba9ec0",
   "cdc36bdce8bf",
-  "7662983a350c"
+  "7662983a350c",
+  "24932dd669b5"
  ],
- "luot": "2026-12-28 17:05",
+ "luot": "2026-12-28 17:10",
  "bai": [
-  "18:12 Vĩ mô 9088: Xuất khẩu nông sản phục hồi giữa các cuộc chiến thương mại năm 2026 của Trump",
   "18:31 Nông sản 9089: Giá gạo xuất khẩu Ấn Độ đi ngang, giao dịch chậm lại trước kỳ nghỉ lễ",
   "18:40 Vĩ mô 9090: Schnabel (ECB): Quyết định tăng lãi suất tháng 3 sẽ phụ thuộc vào dữ liệu lạm phát",
   "19:02 Kim loại 9091: Giá vàng kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 1,04% lên 785,3 nhân dân tệ/gram khi bắt đầu phiên tối ngày 24/12",
@@ -3212,6 +3211,7 @@
   "16:27 Kim loại 9454: Theo chính phủ Hồng Kông, xuất khẩu vàng ròng của Hồng Kông sang Trung Quốc đại lục trong tháng 11 giảm xuống 62,66 tấn, từ mức 76,194 tấn trước đó",
   "16:34 Nguyên liệu công nghiệp 9455: Hiện tượng El Niño và nhu cầu nhiên liệu sinh học (biodiesel) của Indonesia được dự báo sẽ đẩy giá dầu cọ tăng trong niên vụ FY27",
   "16:39 Nông sản 9457: Lạm phát tháng 2 giảm xuống 2,1% do giá gạo hạ nhiệt",
-  "17:04 Nguyên liệu công nghiệp 9458: Xuất khẩu dầu cọ của Malaysia có thể tăng 10,5%"
+  "17:04 Nguyên liệu công nghiệp 9458: Xuất khẩu dầu cọ của Malaysia có thể tăng 10,5%",
+  "17:08 Kim loại 9459: Quỹ E Fund Gold ETF giảm phí dịch vụ bán hàng đối với một số quỹ do công ty quản lý"
  ]
 }
