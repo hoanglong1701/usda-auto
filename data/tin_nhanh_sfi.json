@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16526,
+  "SFI Thông tin FA": 16529,
   "SFI - Báo cáo hàng hóa": 506,
-  "SFI Thông tin Nông sản": 2276
+  "SFI Thông tin Nông sản": 2277
  },
  "hash": [
-  "5d2e07a085d2",
   "14eafd9c3030",
   "8d42d0384a5c",
   "df63317010ca",
@@ -3009,11 +3008,11 @@
   "cc66c0115bbe",
   "676c5670a653",
   "8bc794a8c93e",
-  "c7062094fd75"
+  "c7062094fd75",
+  "c58fde16bf0d"
  ],
- "luot": "2026-12-28 12:00",
+ "luot": "2026-12-28 12:05",
  "bai": [
-  "11:33 Vĩ mô 8930: Theo Bộ Thương mại Trung Quốc (MOFCOM), Trung Quốc và Mỹ đã đồng ý gia hạn thỏa thuận thương mại tạm thời đến ngày 10/7",
   "11:50 Nông sản 8931: Giá gạo tăng mạnh nhưng nông dân Thái Lan đối mặt áp lực cắt giảm diện tích gieo trồng",
   "12:07 Năng lượng 8932: Theo Financial Times, Mỹ có kế hoạch bán khí tự nhiên hóa lỏng (LNG) trị giá 45 tỷ USD cho châu Âu",
   "12:11 Năng lượng 8956: Mỹ lên kế hoạch bán LNG trị giá 45 tỷ USD cho châu Âu trong 13 năm khi lệnh cấm đối với Nga có hiệu lực",
@@ -3212,6 +3211,7 @@
   "10:30 Nguyên liệu công nghiệp 9401: Chốt phiên sáng, đa số hợp đồng tương lai nội địa giao dịch sôi động nhất giảm",
   "10:37 Nông sản 9402: Guotai Haitong: Theo dõi cơ hội hàng hóa nông sản quanh cuối năm và đầu năm 2027",
   "11:04 Kim loại 9406: Giá trang sức vàng tại Thâm Quyến giảm khoảng 35% so với đỉnh năm nay, thu hút người mua sắm",
-  "11:16 Kim loại 9407: Áp lực trả nợ gia tăng trên thị trường cho vay thế chấp vàng trị giá khoảng 100 tỷ USD tại Ấn Độ"
+  "11:16 Kim loại 9407: Áp lực trả nợ gia tăng trên thị trường cho vay thế chấp vàng trị giá khoảng 100 tỷ USD tại Ấn Độ",
+  "12:03 Nông sản 9413: Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công một tàu chở hàng tại Odesa, Ukraine"
  ]
 }
