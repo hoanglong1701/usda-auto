@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16815,
+  "SFI Thông tin FA": 16816,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2313
  },
  "hash": [
-  "ab817cf51b50",
   "0aea0d6f94d2",
   "7af34ef87aab",
   "6b414093a620",
@@ -3009,11 +3008,11 @@
   "8dec4ab6af1e",
   "a1566115889b",
   "8919781f2800",
-  "5275f0bffb1e"
+  "5275f0bffb1e",
+  "57fb71ca2a44"
  ],
- "luot": "2026-12-29 06:30",
+ "luot": "2026-12-29 06:35",
  "bai": [
-  "15:11 Nguyên liệu công nghiệp 9234: Nhập khẩu dầu cọ tăng 28,5% khi Tây Ban Nha nổi lên là nhà cung cấp lớn",
   "15:31 Vĩ mô 9243: Đồng nhân dân tệ trong nước đóng cửa ở mức 6,6840 USD lúc 16:30 ngày 25/12, giảm 26 điểm so với phiên trước",
   "17:12 Vĩ mô 9247: PBOC: Tiếp tục chính sách tiền tệ nới lỏng vừa phải",
   "17:12 Vĩ mô 9248: PBOC đánh giá thị trường trái phiếu từ góc độ an toàn vĩ mô, giám sát chặt chẽ giao dịch bất hợp lý của các nhà đầu tư lớn",
@@ -3212,6 +3211,7 @@
   "04:46 Kim loại 9533: Chỉ số đô la Mỹ tăng 0,32% lên 106,399",
   "05:51 Nguyên liệu công nghiệp 9534: CONAB – TIẾN ĐỘ GIEO TRỒNG BRAZIL – TUẦN ĐẾN 25/12/2026",
   "06:09 Nông sản 9535: Shafaq News: Chi phí tăng và giá thấp đang gây sức ép lên nông dân trồng lúa mì tại KRI",
-  "06:28 Kim loại 9560: Giá vàng giao ngay vượt 3.600 USD/oz, tăng 0,18% trong phiên"
+  "06:28 Kim loại 9560: Giá vàng giao ngay vượt 3.600 USD/oz, tăng 0,18% trong phiên",
+  "06:33 Năng lượng 9561: Theo Bộ Tư lệnh Trung ương Mỹ, phá hủy UAV trên biển của Iran bị nghi cài mìn ở eo biển Hormuz"
  ]
 }
