@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16521,
+  "SFI Thông tin FA": 16522,
   "SFI - Báo cáo hàng hóa": 506,
-  "SFI Thông tin Nông sản": 2275
+  "SFI Thông tin Nông sản": 2276
  },
  "hash": [
-  "049819bb86e1",
   "989205e52d41",
   "9b1cadded301",
   "5d2e07a085d2",
@@ -3009,11 +3008,11 @@
   "573b091ab404",
   "692a1946910b",
   "5ae944131f91",
-  "cc66c0115bbe"
+  "cc66c0115bbe",
+  "676c5670a653"
  ],
- "luot": "2026-12-28 10:35",
+ "luot": "2026-12-28 10:40",
  "bai": [
-  "11:01 Năng lượng 8903: Giá dầu Brent giảm xuống dưới 90 USD/thùng, giảm 0,37% trong phiên",
   "11:27 Nguyên liệu công nghiệp 8922: Phát triển MSPO 3,0 sẽ là trọng tâm nhằm nâng cao năng lực cạnh tranh của ngành dầu cọ",
   "11:33 Vĩ mô 8929: Theo Bộ Thương mại Trung Quốc (MOFCOM), Trung Quốc và Mỹ đã đồng ý gia hạn thỏa thuận chung về tham vấn thương mại và kinh tế song phương tại Kuala Lumpur…",
   "11:33 Vĩ mô 8930: Theo Bộ Thương mại Trung Quốc (MOFCOM), Trung Quốc và Mỹ đã đồng ý gia hạn thỏa thuận thương mại tạm thời đến ngày 10/7",
@@ -3212,6 +3211,7 @@
   "09:41 Năng lượng 9354: Petroecuador nối lại xuất khẩu dầu thô từ nhà máy lọc dầu Esmeraldas sau sự cố khẩn cấp",
   "09:50 Kim loại 9355: Giá vàng giao ngay giảm 1% trong ngày xuống 3.600,59 USD/ounce",
   "10:16 Vĩ mô 9380: Chủ tịch Cơ quan Việc làm Liên bang Đức cho biết thị trường lao động sẽ tiếp tục yếu trong năm 2027",
-  "10:30 Nguyên liệu công nghiệp 9401: Chốt phiên sáng, đa số hợp đồng tương lai nội địa giao dịch sôi động nhất giảm"
+  "10:30 Nguyên liệu công nghiệp 9401: Chốt phiên sáng, đa số hợp đồng tương lai nội địa giao dịch sôi động nhất giảm",
+  "10:37 Nông sản 9402: Guotai Haitong: Theo dõi cơ hội hàng hóa nông sản quanh cuối năm và đầu năm 2027"
  ]
 }
