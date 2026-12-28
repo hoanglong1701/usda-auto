@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16812,
+  "SFI Thông tin FA": 16813,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2312
+  "SFI Thông tin Nông sản": 2313
  },
  "hash": [
-  "0d3079530a72",
   "87095e1a9def",
   "ab817cf51b50",
   "0aea0d6f94d2",
@@ -3009,11 +3008,11 @@
   "bbbe6906a547",
   "6c592b5b6829",
   "8dec4ab6af1e",
-  "a1566115889b"
+  "a1566115889b",
+  "8919781f2800"
  ],
- "luot": "2026-12-29 06:05",
+ "luot": "2026-12-29 06:10",
  "bai": [
-  "14:18 Vĩ mô 9228: Trung Quốc kêu gọi Mỹ không ban hành đạo luật kiểm soát xuất khẩu chip, cảnh báo đáp trả nếu thực thi",
   "14:28 Nguyên liệu công nghiệp 9229: Giá cà phê robusta hôm nay (25/12) đạt mức cao nhất trong 3 tuần, nông dân tiếp tục tích trữ hàng chờ giá tăng thêm",
   "15:11 Nguyên liệu công nghiệp 9234: Nhập khẩu dầu cọ tăng 28,5% khi Tây Ban Nha nổi lên là nhà cung cấp lớn",
   "15:31 Vĩ mô 9243: Đồng nhân dân tệ trong nước đóng cửa ở mức 6,6840 USD lúc 16:30 ngày 25/12, giảm 26 điểm so với phiên trước",
@@ -3212,6 +3211,7 @@
   "04:32 Vĩ mô 9530: Lượng trái phiếu Kho bạc Mỹ do các ngân hàng trung ương nước ngoài nắm giữ tăng 5,086 tỷ USD trong tuần kết thúc ngày 23/12, so với mức tăng 28,767 tỷ USD của…",
   "04:37 Năng lượng 9531: Tàu chở dầu bị vật thể không xác định tấn công khi rời eo biển Hormuz",
   "04:46 Kim loại 9533: Chỉ số đô la Mỹ tăng 0,32% lên 106,399",
-  "05:51 Nguyên liệu công nghiệp 9534: CONAB – TIẾN ĐỘ GIEO TRỒNG BRAZIL – TUẦN ĐẾN 25/12/2026"
+  "05:51 Nguyên liệu công nghiệp 9534: CONAB – TIẾN ĐỘ GIEO TRỒNG BRAZIL – TUẦN ĐẾN 25/12/2026",
+  "06:09 Nông sản 9535: Shafaq News: Chi phí tăng và giá thấp đang gây sức ép lên nông dân trồng lúa mì tại KRI"
  ]
 }
