@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16702,
+  "SFI Thông tin FA": 16707,
   "SFI - Báo cáo hàng hóa": 507,
-  "SFI Thông tin Nông sản": 2306
+  "SFI Thông tin Nông sản": 2307
  },
  "hash": [
-  "e0427ac5c437",
   "38f2a112561a",
   "e58bccfd1d3d",
   "64dfc46138b3",
@@ -3009,11 +3008,11 @@
   "63f894660ec0",
   "31342ad75ef7",
   "5e3d2f3fb6bb",
-  "088ca6935f53"
+  "088ca6935f53",
+  "47deddc6f87a"
  ],
- "luot": "2026-12-28 21:55",
+ "luot": "2026-12-28 22:00",
  "bai": [
-  "22:51 Nông sản 9116: Hiệp hội năng lượng mặt trời cho rằng Luật Nông nghiệp 2026 sẽ giúp nông dân giảm chi phí năng lượng",
   "23:19 Vĩ mô 9117: Tỷ giá USD/JPY tăng trên mức 162, tăng 0,12% trong phiên",
   "23:40 Vĩ mô 9118: Theo kết quả đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tuần ngày 24/12, lãi suất cao nhất ở mức 4,165%",
   "00:31 Vĩ mô 9119: Nhà Trắng cho biết Tổng thống Trump đã ký bản ghi nhớ chỉ đạo chính quyền rà soát các quyền hạn tổng thống hiện có nhằm bảo vệ việc làm cổ cồn trắng của Mỹ…",
@@ -3212,6 +3211,7 @@
   "21:32 Năng lượng 9486: Giá hợp đồng tương lai khí tự nhiên Mỹ giảm 11% khi dự báo thời tiết chuyển ấm hơn",
   "21:39 Năng lượng 9487: Hợp đồng than cốc luyện kim giao gần nhất giảm hơn 2% trong phiên xuống 1.354 nhân dân tệ/tấn",
   "21:50 Nông sản 9488: IMF dự báo hạn chế xuất khẩu qua hành lang Biển Đen của Ukraine kéo dài đến tháng 6/2027",
-  "21:52 Vĩ mô 9489: Thống đốc Ngân hàng Trung ương Nga Elvira Nabiullina nói với Tổng thống Vladimir Putin rằng lạm phát hằng năm dự kiến khoảng 8% vào cuối năm 2026"
+  "21:52 Vĩ mô 9489: Thống đốc Ngân hàng Trung ương Nga Elvira Nabiullina nói với Tổng thống Vladimir Putin rằng lạm phát hằng năm dự kiến khoảng 8% vào cuối năm 2026",
+  "21:57 Nông sản 9490: Nông dân trồng đậu tương Brazil đối mặt với thách thức thời tiết trong đợt thu hoạch sớm"
  ]
 }
