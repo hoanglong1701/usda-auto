@@ -1,40 +1,40 @@
 {
- "cap_nhat": "2026-12-25",
+ "cap_nhat": "2026-12-28",
  "ds": [
   {
    "sp": "cu",
    "nhom": "kl",
    "org": "ICSG",
-   "ten": "Bản tin đồng tháng 11/2026 (số liệu 9 tháng) và dự báo 2026–2027",
-   "ngay": "2026-11-23",
+   "ten": "Bản tin đồng tháng 12/2026 (số liệu 10 tháng) và dự báo 2026–2027",
+   "ngay": "2026-12-23",
    "xu_huong": "du",
    "so": [
     [
-     "Cân đối tinh luyện 9 tháng 2026",
-     "+222 nghìn tấn (dư), cùng kỳ 2025 dư 127 nghìn tấn"
+     "Cân đối tinh luyện 10 tháng 2026",
+     "+257 nghìn tấn (dư), cùng kỳ 2025 dư 153 nghìn tấn"
     ],
     [
      "Điều chỉnh theo tồn kho ngoại quan Trung Quốc",
-     "+185 nghìn tấn (dư)"
+     "+218 nghìn tấn (dư)"
     ],
     [
-     "Sản lượng mỏ / tinh luyện / tiêu thụ 9 tháng",
-     "−0,9% / +1,4% / +1%"
+     "Sản lượng mỏ / tinh luyện / tiêu thụ 10 tháng",
+     "−0,5% / +1,4% / +1%"
     ],
     [
-     "Tồn kho LME, COMEX, SHFE cuối tháng 10",
-     "1,068 triệu tấn (+43% so với cuối 2025, cao nhất từ 5/2003)"
+     "Tồn kho LME, COMEX, SHFE cuối tháng 11",
+     "1,123 triệu tấn (+51% so với cuối 2025, cao nhất từ 4/2003)"
     ],
     [
      "Dự báo cân đối 2026 / 2027 (tháng 10)",
      "+104 / +368 nghìn tấn (dư)"
     ]
    ],
-   "y": "Dư cung 9 tháng nới rộng so với cùng kỳ năm trước, tồn kho trên các sàn lên cao nhất hơn 23 năm. Sản lượng mỏ vẫn giảm do Chile (−8%), Grasberg ở Indonesia (tinh quặng −21%) và Kamoa ở CHDC Congo; tiêu thụ ngoài Trung Quốc giảm 0,4%. Giá LME bình quân tháng 10 đạt 14.532 USD/tấn.",
-   "ke_tiep": "Bản tin tháng khoảng ngày 20 hằng tháng (số liệu tháng 10 khoảng cuối tháng 12/2026); dự báo tiếp theo tháng 4/2027",
+   "y": "Riêng tháng 10 dư 26 nghìn tấn sau khi thiếu 26 nghìn tấn trong tháng 9; tồn kho trên các sàn tiếp tục tăng. Sản lượng mỏ vẫn giảm do Chile (−8%) và Grasberg ở Indonesia (tinh quặng −13%); tiêu thụ ngoài Trung Quốc giảm 0,5%. Giá LME bình quân tháng 11 là 13.166 USD/tấn, giảm 9,4% so với tháng 10.",
+   "ke_tiep": "Bản tin tháng khoảng ngày 20 hằng tháng (số liệu tháng 11 khoảng cuối tháng 1/2027); dự báo tiếp theo tháng 4/2027",
    "link": "https://icsg.org/press-releases/",
    "nguon": [
-    "https://icsg.org/download/2026-11-23-monthly-press-release/",
+    "https://icsg.org/download/2026-12-23-monthly-press-release/",
     "https://www.miningweekly.com/article/icsg-sees-global-refined-copper-surplus-widening-in-2027-2026-10-14"
    ]
   },
@@ -43,71 +43,72 @@
    "nhom": "kl",
    "org": "IAI",
    "ten": "Sản lượng nhôm nguyên sinh thế giới",
-   "ngay": "2026-11",
+   "ngay": "2026-12",
    "xu_huong": "thieu",
    "so": [
     [
-     "Sản lượng tháng 10/2026",
-     "6,25 triệu tấn (khoảng −1% so với cùng kỳ)"
+     "Sản lượng tháng 11/2026",
+     "6,09 triệu tấn (−0,2% so với cùng kỳ)"
     ],
     [
      "Bình quân mỗi ngày",
-     "201,6 nghìn tấn (tháng 9: 200,9 nghìn tấn)"
+     "203,1 nghìn tấn (tháng 10: 201,6 nghìn tấn)"
     ],
     [
-     "10 tháng đầu năm 2026",
-     "61,05 triệu tấn (−0,9%)"
+     "11 tháng đầu năm 2026",
+     "67,16 triệu tấn (−0,8%)"
     ],
     [
-     "Vùng Vịnh (GCC) 10 tháng",
-     "3,56 triệu tấn (−30,5%); tháng 10: 352 nghìn tấn (tháng 9: 325 nghìn tấn)"
+     "Vùng Vịnh (GCC) 11 tháng",
+     "3,93 triệu tấn (−30,3%)"
     ],
     [
-     "Trung Quốc 10 tháng (IAI ước tính)",
-     "37,71 triệu tấn (+2,5%)"
+     "Trung Quốc 11 tháng (IAI ước tính)",
+     "41,48 triệu tấn (+2,6%)"
     ]
    ],
-   "y": "Sản lượng nhôm thế giới tháng 10 nhích lên theo ngày nhưng vẫn thấp hơn cùng kỳ. Vùng Vịnh hồi phục chậm (EGA Al Taweelah mới chạy lại khoảng 61% số bể điện phân, mục tiêu đủ công suất quý 1/2027), châu Phi giảm mạnh do Mozal đóng cửa. Châu Âu tăng 5,8% nhờ các nhà máy khởi động lại.",
-   "ke_tiep": "IAI công bố số liệu tháng khoảng ngày 20 hằng tháng (số liệu tháng 11 khoảng 20/12/2026)",
+   "y": "Sản lượng nhôm thế giới tính theo ngày tiếp tục nhích lên, mức giảm so với cùng kỳ thu hẹp. Vùng Vịnh hồi phục dần: đến 1/12 EGA Al Taweelah đã chạy lại khoảng 75% khả năng, mục tiêu đủ công suất quý 1/2027. Châu Phi giảm 27,1% do Mozal đóng cửa, châu Âu tăng 5,9% nhờ các nhà máy khởi động lại.",
+   "ke_tiep": "IAI công bố số liệu tháng khoảng ngày 20 hằng tháng (số liệu tháng 12 và cả năm khoảng 20/1/2027)",
    "link": "https://international-aluminium.org/statistics/primary-aluminium-production/",
    "nguon": [
-    "https://www.freepressjournal.in/business/global-aluminium-production-hits-625-million-tonnes-in-october-china-leads-the-charge-but-annual-output-slips",
-    "https://www.bigmint.co/insights/detail/global-primary-aluminium-output-declines-about-1-in-10mcy26-amid-regional-supply-disruptions-811365"
+    "https://news.metal.com/newscontent/LLBBKVBXKZ7PBOMOUV2RBQV6MBSWGASJ2RL2VCQ-global-primary-aluminum-output-declines-in-november-2026-chinas-production-also-dips",
+    "https://www.bigmint.co/insights/detail/global-primary-aluminium-production-declines-1-y-o-y-in-jan-nov26-amid-gulf-african-supply-disruptions-820583"
    ]
   },
   {
    "sp": "zn",
    "nhom": "kl",
    "org": "ILZSG",
-   "ten": "Dự báo thị trường kẽm (phiên họp tháng 10/2026)",
-   "ngay": "2026-10-19",
+   "ten": "Bản tin kẽm tháng 12/2026 (số liệu 10 tháng) và dự báo 2026–2027",
+   "ngay": "2026-12-17",
    "xu_huong": "thieu",
    "so": [
     [
-     "Cân đối kẽm tinh luyện 2026",
+     "Cân đối kẽm tinh luyện 10 tháng 2026",
+     "+83 nghìn tấn (dư)"
+    ],
+    [
+     "Sản lượng mỏ / tinh luyện / tiêu thụ 10 tháng",
+     "−4,5% / −0,1% / −0,3%"
+    ],
+    [
+     "Thay đổi tồn kho 10 tháng",
+     "+110 nghìn tấn"
+    ],
+    [
+     "Dự báo cân đối cả năm 2026 (tháng 10)",
      "−88 nghìn tấn (thiếu)"
     ],
     [
-     "Cân đối 2027",
+     "Dự báo cân đối 2027 (tháng 10)",
      "+25 nghìn tấn (dư)"
-    ],
-    [
-     "Sản lượng kẽm tinh luyện 2027",
-     "14,21 triệu tấn (+2%)"
-    ],
-    [
-     "Tiêu thụ 2027",
-     "14,19 triệu tấn (+1,2%)"
-    ],
-    [
-     "Sản lượng mỏ 2027",
-     "12,78 triệu tấn (+3%)"
     ]
    ],
-   "y": "Năm 2026 thiếu hụt (tháng 4 dự báo thiếu 19 nghìn tấn, nay nâng lên 88 nghìn tấn), sang 2027 chuyển sang dư nhẹ khi sản lượng mỏ tăng. Nhu cầu Trung Quốc chậm lại, chỉ +0,3% năm 2027.",
-   "ke_tiep": "Bản tin tháng khoảng ngày 20; dự báo tiếp theo tháng 4/2027",
+   "y": "Số thực tế 10 tháng vẫn dư, trái với dự báo cả năm thiếu 88 nghìn tấn, nhưng riêng tháng 9 và tháng 10 tiêu thụ đã vượt sản lượng. Sản lượng mỏ giảm mạnh ở Peru, Thụy Điển và Mỹ (Antamina, Garpenberg, Red Dog). Trung Quốc chuyển sang xuất khẩu ròng 95 nghìn tấn kẽm tinh luyện, cùng kỳ 2025 nhập khẩu ròng 253 nghìn tấn.",
+   "ke_tiep": "Bản tin tháng khoảng ngày 20 (số liệu 11 tháng khoảng tháng 1/2027); dự báo tiếp theo tháng 4/2027",
    "link": "https://www.ilzsg.org/press-releases/",
    "nguon": [
+    "https://www.ilzsg.org/wp-content/uploads/3.PRESS%20RELEASES/ILZSG%20Press%20Release%20December%202026.pdf",
     "https://www.indexbox.io/blog/ilzsg-forecasts-zinc-and-lead-market-surpluses-for-2027/"
    ]
   },
@@ -115,35 +116,36 @@
    "sp": "pb",
    "nhom": "kl",
    "org": "ILZSG",
-   "ten": "Dự báo thị trường chì (phiên họp tháng 10/2026)",
-   "ngay": "2026-10-19",
+   "ten": "Bản tin chì tháng 12/2026 (số liệu 10 tháng) và dự báo 2026–2027",
+   "ngay": "2026-12-17",
    "xu_huong": "du",
    "so": [
     [
-     "Cân đối chì tinh luyện 2026",
+     "Cân đối chì tinh luyện 10 tháng 2026",
+     "+42 nghìn tấn (dư)"
+    ],
+    [
+     "Sản lượng mỏ / tinh luyện / tiêu thụ 10 tháng",
+     "−4,5% / +0,6% / −0,2%"
+    ],
+    [
+     "Thay đổi tồn kho 10 tháng",
+     "−52 nghìn tấn"
+    ],
+    [
+     "Dự báo cân đối cả năm 2026 (tháng 10)",
      "+90 nghìn tấn (dư)"
     ],
     [
-     "Cân đối 2027",
+     "Dự báo cân đối 2027 (tháng 10)",
      "+163 nghìn tấn (dư)"
-    ],
-    [
-     "Sản lượng chì tinh luyện 2027",
-     "14,08 triệu tấn (+1,5%)"
-    ],
-    [
-     "Tiêu thụ 2027",
-     "13,92 triệu tấn (+1%)"
-    ],
-    [
-     "Sản lượng mỏ 2027",
-     "4,58 triệu tấn (+2,9%)"
     ]
    ],
-   "y": "Chì tiếp tục dư cung và khoản dư nới rộng năm 2027 vì nguồn cung tăng nhanh hơn tiêu thụ.",
-   "ke_tiep": "Bản tin tháng khoảng ngày 20; dự báo tiếp theo tháng 4/2027",
+   "y": "Chì tiếp tục dư cung nhờ Ấn Độ tăng sản lượng, dù chì tái chế ở Trung Quốc bị hạn chế vì thiếu phế liệu. Trung Quốc nhập khẩu ròng 283 nghìn tấn chì tinh luyện, tăng 259 nghìn tấn so với cùng kỳ. ILZSG dự báo khoản dư nới rộng trong năm 2027.",
+   "ke_tiep": "Bản tin tháng khoảng ngày 20 (số liệu 11 tháng khoảng tháng 1/2027); dự báo tiếp theo tháng 4/2027",
    "link": "https://www.ilzsg.org/press-releases/",
    "nguon": [
+    "https://www.ilzsg.org/wp-content/uploads/3.PRESS%20RELEASES/ILZSG%20Press%20Release%20December%202026.pdf",
     "https://www.indexbox.io/blog/ilzsg-forecasts-zinc-and-lead-market-surpluses-for-2027/"
    ]
   },
@@ -151,35 +153,36 @@
    "sp": "ni",
    "nhom": "kl",
    "org": "INSG",
-   "ten": "Dự báo thị trường niken (tháng 10/2026)",
-   "ngay": "2026-10-13",
+   "ten": "Số liệu niken 10 tháng 2026 và dự báo 2026–2027",
+   "ngay": "2026-12-17",
    "xu_huong": "du",
    "so": [
     [
-     "Cân đối 2026",
-     "+19 nghìn tấn (dư), tháng 4 dự báo thiếu 32 nghìn tấn"
+     "Cân đối niken nguyên sinh 10 tháng 2026",
+     "+109 nghìn tấn (dư)"
     ],
     [
-     "Cân đối 2027",
-     "+70 nghìn tấn (dư)"
+     "Sản lượng mỏ / nguyên sinh / tiêu thụ 10 tháng",
+     "−2,3% / −0,2% / +4,0%"
     ],
     [
-     "Tiêu thụ 2026",
-     "3,85 triệu tấn (+7,6%)"
+     "Dự báo cân đối 2026 / 2027 (tháng 10)",
+     "+19 / +70 nghìn tấn (dư)"
     ],
     [
-     "Sản lượng 2026",
-     "3,87 triệu tấn"
+     "Dự báo sản lượng / tiêu thụ 2026",
+     "3,87 / 3,85 triệu tấn"
     ],
     [
-     "Sản lượng 2027",
-     "4,07 triệu tấn, tiêu thụ khoảng 4,0 triệu tấn"
+     "Dự báo sản lượng / tiêu thụ 2027",
+     "4,07 / khoảng 4,0 triệu tấn"
     ]
    ],
-   "y": "Dự báo đảo chiều từ thiếu sang dư nhờ sản lượng Indonesia cao hơn kỳ vọng. Nhu cầu từ thép không gỉ còn tăng, còn pin xe điện tăng chậm do cạnh tranh từ pin LFP. Hạn ngạch khai thác (RKAB) của Indonesia vẫn là biến số lớn nhất.",
-   "ke_tiep": "Bản tin tháng cuối mỗi tháng; dự báo tiếp theo tháng 4/2027",
+   "y": "Mức dư 10 tháng đã cao hơn nhiều dự báo cả năm (19 nghìn tấn), dù tiêu thụ tăng 4% nhờ Trung Quốc và Indonesia. Sản lượng mỏ giảm chủ yếu ở Indonesia, bù một phần bởi Philippines, Zambia, Guatemala và New Caledonia. Hạn ngạch khai thác (RKAB) năm 2027 của Indonesia vẫn là biến số lớn nhất.",
+   "ke_tiep": "Bản tin tháng trong nửa cuối mỗi tháng; dự báo tiếp theo tháng 4/2027",
    "link": "https://insg.org/",
    "nguon": [
+    "https://www.mining.com/web/global-nickel-market-records-109000-ton-surplus-in-jan-oct-insg-says/",
     "https://www.mining.com/web/global-nickel-market-set-for-surplus-this-year-and-next-insg-says",
     "https://www.petromindo.com/news/article/global-nickel-surplus-seen-widening-to-70-000-tons-in-2027-insg"
    ]
@@ -188,10 +191,18 @@
    "sp": "sn",
    "nhom": "kl",
    "org": "ITA",
-   "ten": "Triển vọng cung cầu thiếc",
-   "ngay": "2026-10",
+   "ten": "Nghiên cứu tiêu thụ thiếc 2026 (Tin Use Study) và triển vọng dài hạn",
+   "ngay": "2026-11-06",
    "xu_huong": "thieu",
    "so": [
+    [
+     "Tiêu thụ thiếc tinh luyện 2026 (ITA)",
+     "−2,2%"
+    ],
+    [
+     "Tiêu thụ thiếc tinh luyện 2025 (ITA)",
+     "−1,3%"
+    ],
     [
      "Nhu cầu 2026–2035",
      "+22%"
@@ -205,10 +216,11 @@
      "sản lượng +3%, nhu cầu +3,5%: thiếu hụt"
     ]
    ],
-   "y": "Nhu cầu thiếc (hàn linh kiện điện tử, bán dẫn, trung tâm dữ liệu) tăng nhanh hơn nguồn cung. Nguồn cung bị giới hạn ở Myanmar và CHDC Congo nên thị trường dự báo thiếu hụt kéo dài.",
+   "y": "ITA dự báo tiêu thụ thiếc giảm năm thứ hai liên tiếp vì điện mặt trời Trung Quốc chậm lại, kinh tế yếu và giá thiếc cao kỷ lục; Coface trước đó dự báo nhu cầu 2026 tăng nên hai nguồn khác nhau. Về dài hạn, nhu cầu từ điện tử và bán dẫn vẫn được dự báo tăng nhanh hơn nguồn cung.",
    "ke_tiep": "ITA cập nhật tin hằng tuần, báo cáo chuyên sâu theo quý",
    "link": "https://www.internationaltin.org/",
    "nguon": [
+    "https://www.internationaltin.org/tin-demand-tested-by-record-prices/",
     "https://www.indexbox.io/blog/tin-demand-to-outpace-supply-by-2035-industry-forum-told/",
     "https://www.coface.com/news-economy-and-insights/tin-is-riding-high-on-the-metals-market-s-latest-surge"
    ]
@@ -325,7 +337,7 @@
     ]
    ],
    "y": "Năm được mùa của arabica (chu kỳ 2 năm) giúp Brazil đạt kỷ lục, cao hơn 4,5 triệu bao so với năm 2020. Minas Gerais chiếm hơn một nửa sản lượng.",
-   "ke_tiep": "Đợt khảo sát thứ 4 khoảng tháng 12/2026",
+   "ke_tiep": "Đợt khảo sát thứ 4 ngày 7/1/2027",
    "link": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe",
    "nguon": [
     "https://agenciagov.ebc.com.br/noticias/202609/producao-de-cafe-e-estimada-em-67-6-milhoes-de-sacas-influenciada-por-bienalidade-positiva-em-2026"
@@ -443,17 +455,21 @@
    "sp": "su",
    "nhom": "nl",
    "org": "UNICA",
-   "ten": "Ép mía Trung Nam Brazil vụ 2026/27 (nửa đầu tháng 11, số liệu Bộ Nông nghiệp Brazil)",
-   "ngay": "2026-12-01",
+   "ten": "Ép mía Trung Nam Brazil vụ 2026/27 (nửa cuối tháng 11, số liệu Bộ Nông nghiệp Brazil)",
+   "ngay": "2026-12-14",
    "xu_huong": "trung",
    "so": [
     [
-     "Ép mía 1–15/11/2026",
-     "32,67 triệu tấn (+66,4%)"
+     "Ép mía 16–30/11/2026",
+     "28,15 triệu tấn (+78,7%)"
     ],
     [
-     "Sản lượng đường 1–15/11/2026",
-     "2,05 triệu tấn (+112,5%)"
+     "Sản lượng đường 16–30/11/2026",
+     "1,60 triệu tấn (+109,9%)"
+    ],
+    [
+     "Sản lượng ethanol 16–30/11/2026",
+     "1,43 tỷ lít (+21,5%)"
     ],
     [
      "Lũy kế vụ 2026/27 đến 15/11",
@@ -464,10 +480,11 @@
      "48% đường, 52% ethanol"
     ]
    ],
-   "y": "Số liệu nửa tháng do Bộ Nông nghiệp Brazil (MAPA) công bố, Reuters đưa tin; bản tin nửa tháng của UNICA chưa công khai. Ép mía tăng vọt sau nhiều kỳ mưa do El Niño làm chậm thu hoạch và nhà máy dành nhiều mía hơn cho đường, nhưng lũy kế sản lượng đường vẫn thấp hơn vụ trước 10,7%. Vụ ép dự kiến kéo dài sang tháng 12.",
-   "ke_tiep": "Số liệu nửa cuối tháng 11 khoảng giữa tháng 12/2026",
+   "y": "Số liệu nửa tháng do Bộ Nông nghiệp Brazil (MAPA) công bố, Reuters đưa tin; bản tin nửa tháng của UNICA chưa công khai. Sản lượng đường nửa cuối tháng 11 gấp hơn hai lần cùng kỳ khi vụ ép kéo dài sau các đợt mưa. Tính đến giữa tháng 11, lũy kế sản lượng đường vẫn thấp hơn vụ trước 10,7%.",
+   "ke_tiep": "Số liệu nửa đầu tháng 12 khoảng cuối tháng 12/2026 đến đầu tháng 1/2027",
    "link": "https://unicadata.com.br/",
    "nguon": [
+    "https://www.moneytimes.com.br/producao-de-acucar-do-centro-sul-salta-110-na-2a-quinzena-de-novembro-aponta-governo-fets/",
     "https://www.novacana.com/noticias/producao-de-acucar-do-centro-sul-mais-que-dobra-na-1-quinzena-de-novembro-diz-mapa"
    ]
   },
