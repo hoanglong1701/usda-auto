@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16691,
+  "SFI Thông tin FA": 16695,
   "SFI - Báo cáo hàng hóa": 507,
   "SFI Thông tin Nông sản": 2306
  },
  "hash": [
-  "01e08aa6865e",
   "756601a209fe",
   "2fcb5cf70c4d",
   "e0427ac5c437",
@@ -3009,11 +3008,11 @@
   "5f93e01f9918",
   "f2732c7eecd4",
   "ed7433161def",
-  "63f894660ec0"
+  "63f894660ec0",
+  "31342ad75ef7"
  ],
- "luot": "2026-12-28 21:35",
+ "luot": "2026-12-28 21:40",
  "bai": [
-  "22:08 Kim loại 9113: LME tiếp tục theo dõi sát thị trường nhôm. Ủy ban đặc biệt có thể thực hiện thêm biện pháp nếu cần thiết",
   "22:13 Năng lượng 9114: Bessent (Bộ trưởng Tài chính Mỹ): Nếu Iran không có dầu thô dự trữ trên biển và thường xuyên phải cắt điện luân phiên, vậy tại sao nước này vẫn còn bộ trưởng…",
   "22:13 Nông sản 9115: Armenia gia hạn lệnh cấm xuất khẩu lúa mì ra ngoài Liên minh Kinh tế Á-Âu (EAEU) đến tháng 7/2027",
   "22:51 Nông sản 9116: Hiệp hội năng lượng mặt trời cho rằng Luật Nông nghiệp 2026 sẽ giúp nông dân giảm chi phí năng lượng",
@@ -3212,6 +3211,7 @@
   "21:14 Nông sản 9483: Theo Rabobank, diện tích trồng đậu tương của Mỹ có thể tăng gần 800.000 hecta vào năm 2027",
   "21:16 Nguyên liệu công nghiệp 9484: Hội đồng Dầu cọ Malaysia (MPOB) cho biết hỗn hợp dầu cọ Malaysia-Indonesia tuân thủ quy định xuất khẩu, không phát hiện bằng chứng khai sai xuất xứ hay làm giả…",
   "21:22 Nông sản 9485: Giá đậu tương Mỹ giảm do lo ngại nhu cầu từ Trung Quốc",
-  "21:32 Năng lượng 9486: Giá hợp đồng tương lai khí tự nhiên Mỹ giảm 11% khi dự báo thời tiết chuyển ấm hơn"
+  "21:32 Năng lượng 9486: Giá hợp đồng tương lai khí tự nhiên Mỹ giảm 11% khi dự báo thời tiết chuyển ấm hơn",
+  "21:39 Năng lượng 9487: Hợp đồng than cốc luyện kim giao gần nhất giảm hơn 2% trong phiên xuống 1.354 nhân dân tệ/tấn"
  ]
 }
