@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16514,
+  "SFI Thông tin FA": 16516,
   "SFI - Báo cáo hàng hóa": 506,
-  "SFI Thông tin Nông sản": 2273
+  "SFI Thông tin Nông sản": 2274
  },
  "hash": [
-  "c7cbd14fe174",
-  "75520bb382a3",
   "821cfa897c5f",
   "48b454a3fd56",
   "7435168397c6",
@@ -3009,12 +3007,12 @@
   "2d4bfb6ffa6d",
   "e40adfb6e474",
   "8f6f206b2e6d",
-  "ab35713d0e81"
+  "ab35713d0e81",
+  "59a474e01955",
+  "ec0dc2ebf0da"
  ],
- "luot": "2026-12-28 07:20",
+ "luot": "2026-12-28 07:25",
  "bai": [
-  "10:00 Năng lượng 8893: Hợp đồng dầu nhiên liệu giao dịch sôi nhất giảm 4% xuống còn 3.606 nhân dân tệ/tấn",
-  "10:05 Vĩ mô 8894: Công suất lắp đặt phát điện của Trung Quốc tăng 10,8% so với cùng kỳ trong tháng 1–11, so với mức 10,9% trước đó",
   "10:44 Vĩ mô 8898: Ueda (Thống đốc BoJ): Kinh tế Nhật Bản đã phục hồi ở mức vừa phải",
   "10:47 Vĩ mô 8899: Nhà đầu tư Nhật Bản giảm nắm giữ trái phiếu nước ngoài mạnh nhất trong ba tháng khi triển vọng lãi suất Mỹ thay đổi",
   "10:50 Nông sản 8900: Trung Quốc mua vào 400 triệu tấn lương thực trong năm 2026",
@@ -3212,6 +3210,8 @@
   "06:56 Vĩ mô 9342: Tóm tắt của BoJ: một thành viên cho biết việc tăng lãi suất vượt quá 1,5% là điều quan trọng để đánh giá khả năng hỗ trợ tài chính thông qua nền kinh tế, giá…",
   "06:59 Vĩ mô 9343: Tóm tắt BOJ: đại diện văn phòng nội các cho biết BOJ phải xem xét tác động của việc tăng lãi suất đối với các hộ gia đình có thế chấp, các công ty nhỏ hơn…",
   "06:59 Vĩ mô 9344: Tóm tắt BOJ: một thành viên cho biết áp lực lạm phát vẫn tồn tại nhưng phải cảnh giác trước sự biến động ngày càng tăng trên thị trường vốn",
-  "06:59 Vĩ mô 9345: Tóm tắt BoJ: một thành viên nói rằng lạm phát cơ bản không nhất thiết phải tăng"
+  "06:59 Vĩ mô 9345: Tóm tắt BoJ: một thành viên nói rằng lạm phát cơ bản không nhất thiết phải tăng",
+  "07:23 Nguyên liệu công nghiệp 9346: Chuyên gia Iceberg X kỳ vọng hợp đồng dầu cọ thô tiếp tục xu hướng tăng trong tuần",
+  "07:23 Vĩ mô 9347: Theo ước tính, PBOC sẽ đặt tỷ giá trung tâm nhân dân tệ ở mức 6,6841 CNY/USD"
  ]
 }
