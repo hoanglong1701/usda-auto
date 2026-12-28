@@ -5,16 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16510,
+  "SFI Thông tin FA": 16514,
   "SFI - Báo cáo hàng hóa": 506,
   "SFI Thông tin Nông sản": 2273
  },
  "hash": [
-  "3929e17090e4",
-  "d6f8004f1d3f",
-  "c6996c707d72",
-  "629a0bdd345c",
-  "8031bea64eae",
   "c7cbd14fe174",
   "75520bb382a3",
   "821cfa897c5f",
@@ -3009,15 +3004,15 @@
   "10b38793d6d0",
   "3dbf73644ddf",
   "8e1dee3dbcd8",
-  "a25f51d8b8b2"
+  "a25f51d8b8b2",
+  "2b5d644542f5",
+  "2d4bfb6ffa6d",
+  "e40adfb6e474",
+  "8f6f206b2e6d",
+  "ab35713d0e81"
  ],
- "luot": "2026-12-28 06:55",
+ "luot": "2026-12-28 07:00",
  "bai": [
-  "08:57 Năng lượng 8888: Giá dầu giảm khi lo ngại nguồn cung hạ nhiệt sau khi Trump loại trừ khả năng hành động ngay lập tức nhằm vào Iran",
-  "09:00 Năng lượng 8889: Houthi tuyên bố tấn công tháp chưng cất tại nhà máy lọc dầu Yanbu, Saudi Arabia",
-  "09:02 Năng lượng 8890: Lực lượng Houthi cho biết đã tấn công một nhà máy lọc dầu tại Riyadh, Saudi Arabia. Thông tin này chưa được xác nhận độc lập",
-  "09:02 Nguyên liệu công nghiệp 8891: MSPO tập trung phát triển tiêu chuẩn chứng nhận mới nhằm nâng cao năng lực cạnh tranh của ngành dầu cọ",
-  "09:41 Kim loại 8892: Hợp đồng bạch kim giao dịch sôi nhất tăng 4% trong phiên, lên 336,45 nhân dân tệ/gram",
   "10:00 Năng lượng 8893: Hợp đồng dầu nhiên liệu giao dịch sôi nhất giảm 4% xuống còn 3.606 nhân dân tệ/tấn",
   "10:05 Vĩ mô 8894: Công suất lắp đặt phát điện của Trung Quốc tăng 10,8% so với cùng kỳ trong tháng 1–11, so với mức 10,9% trước đó",
   "10:44 Vĩ mô 8898: Ueda (Thống đốc BoJ): Kinh tế Nhật Bản đã phục hồi ở mức vừa phải",
@@ -3212,6 +3207,11 @@
   "06:52 Vĩ mô 9337: Tóm tắt của BoJ: một thành viên nói rằng tốt hơn hết là nên trì hoãn việc tăng lãi suất cho đến khi mức tiêu thụ phục hồi",
   "06:53 Vĩ mô 9338: Tóm tắt BOJ: một thành viên cho biết vẫn còn khoảng cách đáng kể trước khi điều kiện tài chính trở nên hạn chế",
   "06:53 Vĩ mô 9339: Một thành viên cho rằng cần ưu tiên kiềm chế lạm phát để kích thích tiêu dùng",
-  "06:54 Vĩ mô 9340: Tóm tắt BOJ: một thành viên cho biết tập trung vào việc liệu triển vọng tăng lãi suất toàn cầu có còn tồn tại trong năm tới hay không"
+  "06:54 Vĩ mô 9340: Tóm tắt BOJ: một thành viên cho biết tập trung vào việc liệu triển vọng tăng lãi suất toàn cầu có còn tồn tại trong năm tới hay không",
+  "06:55 Vĩ mô 9341: Tóm tắt BOJ: Một thành viên cho biết ngân hàng trung ương không nên có quan điểm cố định về thời gian, tốc độ tăng lãi suất",
+  "06:56 Vĩ mô 9342: Tóm tắt của BoJ: một thành viên cho biết việc tăng lãi suất vượt quá 1,5% là điều quan trọng để đánh giá khả năng hỗ trợ tài chính thông qua nền kinh tế, giá…",
+  "06:59 Vĩ mô 9343: Tóm tắt BOJ: đại diện văn phòng nội các cho biết BOJ phải xem xét tác động của việc tăng lãi suất đối với các hộ gia đình có thế chấp, các công ty nhỏ hơn…",
+  "06:59 Vĩ mô 9344: Tóm tắt BOJ: một thành viên cho biết áp lực lạm phát vẫn tồn tại nhưng phải cảnh giác trước sự biến động ngày càng tăng trên thị trường vốn",
+  "06:59 Vĩ mô 9345: Tóm tắt BoJ: một thành viên nói rằng lạm phát cơ bản không nhất thiết phải tăng"
  ]
 }
