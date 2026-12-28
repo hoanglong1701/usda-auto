@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16589,
+  "SFI Thông tin FA": 16593,
   "SFI - Báo cáo hàng hóa": 506,
-  "SFI Thông tin Nông sản": 2289
+  "SFI Thông tin Nông sản": 2291
  },
  "hash": [
-  "f01b854d588e",
-  "3d8755525f70",
   "2ed829c82a20",
   "20c14d46a99d",
   "47c868845739",
@@ -3009,12 +3007,12 @@
   "0fda22226dda",
   "5af56e8b7c21",
   "45ad03cc80d9",
-  "ac7b5701f0a8"
+  "ac7b5701f0a8",
+  "14b82ab82098",
+  "7ac14184e958"
  ],
- "luot": "2026-12-28 15:55",
+ "luot": "2026-12-28 16:00",
  "bai": [
-  "16:17 Vĩ mô 8981: Stournaras (ECB): Không cần ECB phản ứng mạnh hơn trước đà tăng lạm phát đang diễn ra",
-  "16:22 Vĩ mô 8983: Stournaras (ECB): ECB có khả năng tạm dừng tăng lãi suất tại cuộc họp tới",
   "16:26 Vĩ mô 8984: PBOC sẽ tiến hành hoạt động MLF một năm trị giá 200 tỷ nhân dân tệ vào ngày 25 tháng 12 năm 2026, sử dụng hình thức đấu thầu có lãi suất, số tiền cố định với…",
   "16:37 Vĩ mô 9045: Trưởng nhóm PBOC Pan gặp Tổng Giám đốc HKMA Yue Mon, thảo luận phát triển thị trường nhân dân tệ ngoài khơi và kết nối tài chính Hong Kong – Trung Quốc đại lục",
   "17:01 Vĩ mô 9078: Thống đốc PBOC Pan Gongsheng gặp Wu Qing",
@@ -3212,6 +3210,8 @@
   "15:20 Nguyên liệu công nghiệp 9439: Các nhà máy đường Ấn Độ có thể chỉ sử dụng 67% công suất sản xuất ethanol",
   "15:21 Nông sản 9440: Đảng Jamaat-i-Islami (Pakistan) tổ chức biểu tình phản đối giá bột mì tăng, hạn chế vận chuyển lúa mì và tình trạng mất điện",
   "15:41 Vĩ mô 9441: Trung Quốc điều chỉnh thuế suất và danh mục đối với một số hàng hóa từ năm 2027",
-  "15:45 Năng lượng 9442: Truyền hình nhà nước Iran: đàm phán sẽ bắt đầu và eo biển Hormuz sẽ mở lại nếu đáp ứng bảy điều kiện của Iran"
+  "15:45 Năng lượng 9442: Truyền hình nhà nước Iran: đàm phán sẽ bắt đầu và eo biển Hormuz sẽ mở lại nếu đáp ứng bảy điều kiện của Iran",
+  "15:57 Nông sản 9443: Giá ngô tại Ukraine và EU phân hóa, 28/12/2026",
+  "15:58 Nguyên liệu công nghiệp 9444: Giá dầu cọ tăng do kế hoạch dùng diesel sinh học của Indonesia, ngày 28/12/2026"
  ]
 }
