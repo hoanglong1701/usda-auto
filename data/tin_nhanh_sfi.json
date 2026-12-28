@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16755,
+  "SFI Thông tin FA": 16756,
   "SFI - Báo cáo hàng hóa": 511,
-  "SFI Thông tin Nông sản": 2307
+  "SFI Thông tin Nông sản": 2308
  },
  "hash": [
-  "82b4e8ba6a0f",
   "9950e34a3814",
   "a52c7bc88224",
   "3f14d12c464a",
@@ -3009,11 +3008,11 @@
   "b5a6efb0bb9b",
   "480cdc747db6",
   "322975af1436",
-  "fb3e96e5f8d5"
+  "fb3e96e5f8d5",
+  "f5c290273241"
  ],
- "luot": "2026-12-28 23:50",
+ "luot": "2026-12-28 23:55",
  "bai": [
-  "07:03 Kim loại 9164: Thị trường tài chính nhiều nước đóng cửa nhân ngày Giáng sinh",
   "07:09 Năng lượng 9165: Trump: Vừa ký lệnh áp thuế 100% đối với nhập khẩu than antraxit, giúp các mỏ than Mỹ phát triển",
   "07:24 Vĩ mô 9166: Ngân hàng Nhân dân Trung Quốc (PBOC) dự kiến cố định tỷ giá trung tâm nhân dân tệ ở mức 6,6754 CNY/USD, theo ước tính",
   "08:00 Nguyên liệu công nghiệp 9167: Hầu hết các hợp đồng tương lai nội địa lớn giảm khi mở cửa",
@@ -3212,6 +3211,7 @@
   "23:32 Vĩ mô 9504: Phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 2 năm ngày 28/12: 82% khối lượng được phân bổ ở mức lợi suất trúng thầu cao nhất, so với 74,54% trước đó",
   "23:33 Vĩ mô 9505: Tỷ lệ bid-cover trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 2 năm ngày 28/12 đạt 2,47, giảm so với mức 2,65 trước đó",
   "23:40 Vĩ mô 9506: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm tăng sau phiên đấu thầu, hiện ở mức 4,86%",
-  "23:49 Năng lượng 9507: Tàu chở dầu bị trúng đạn không xác định khi đang rời eo biển Hormuz"
+  "23:49 Năng lượng 9507: Tàu chở dầu bị trúng đạn không xác định khi đang rời eo biển Hormuz",
+  "23:51 Nguyên liệu công nghiệp 9508: Đồng real Brazil suy yếu gây áp lực lên giá cà phê arabica"
  ]
 }
