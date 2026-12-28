@@ -5,6 +5,7 @@ Goi: {"ten": "ban-tin-2026-12-28", "thu": false, "viec": [ ... ]}   ("thu": true
             "anh": [{"ten": "x.jpg", "b64": "...", "alt": "..."}]}   trong content dung {{ANH:x.jpg}}; anh dau tien la anh dai dien
   - trang: {"loai": "trang", "id": 299, "dau": "<!-- gd:..:start -->\\n", "cuoi": "\\n<!-- gd:..:end -->", "html": "..."}
            hoac {"loai": "trang", "id": 111, "vung": "kn-111", "html": "..."} (doan khuyen nghi Vang Bac tren trang 111)
+           trang cung nhan "anh" nhu bai (tu 28/12/2026), trong html dung {{ANH:x.jpg}}
   - ton_kho_rob: {"loai": "ton_kho_rob", "ngay": "2026-12-28", "lo": 6090, "nguon": "Barchart", "link": "https://..."}
            them 1 diem ton kho robusta ICE London (don vi lo) vao khoa "rob" trang du lieu 1884
   - ton_kho_ara: {"loai": "ton_kho_ara", "ngay": "2026-12-22", "bao": 450707, "nguon": "Safras e Mercado", "link": "https://..."}
@@ -78,15 +79,36 @@ def _ok(r, viec):
     return r.json()
 
 
+def _tai_anh(s, base, a, alt):
+    """Tai 1 anh len thu vien, tra ve (id, link)."""
+    m = _ok(s.post(base + "/media", data=base64.b64decode(a["b64"]), timeout=120,
+                   headers={"Content-Type": "image/jpeg",
+                            "Content-Disposition": 'attachment; filename="%s"' % a["ten"]}), "tai anh " + a["ten"])
+    s.post("%s/media/%d" % (base, m["id"]), json={"alt_text": a.get("alt", alt)}, timeout=60)
+    return m["id"], m["source_url"]
+
+
 def lam_trang(v, thu):
     pid = int(v["id"])
     if pid not in TRANG_DUOC_SUA:
         raise ValueError("trang %d khong nam trong danh sach duoc sua" % pid)
-    kiem_noi_dung(v["html"], "trang %d" % pid, 600)
+    anh, thu_nd = v.get("anh") or [], v["html"]
+    for a in anh:
+        if "{{ANH:%s}}" % a["ten"] not in thu_nd:
+            raise ValueError("anh %s khong duoc dung trong trang" % a["ten"])
+        thu_nd = thu_nd.replace("{{ANH:%s}}" % a["ten"], "https://x/")
+    kiem_noi_dung(thu_nd, "trang %d" % pid, 600)
     raw = wp.get_raw(pid)
-    moi = thay_vung(raw, v)
+    moi = thay_vung(raw, dict(v, html=thu_nd))
     if thu:
         return {"id": pid, "kq": "thu: hop le, %d -> %d ky tu" % (len(raw), len(moi))}
+    if anh:  # chi tai anh sau khi noi dung va moc deu hop le
+        s, html = wp._sess(), v["html"]
+        for a in anh:
+            html = html.replace("{{ANH:%s}}" % a["ten"], _tai_anh(s, wp._cfg()[0] + "/index.php/wp-json/wp/v2", a, "Bieu do")[1])
+        v = dict(v, html=html)
+        raw = wp.get_raw(pid)
+        moi = thay_vung(raw, v)
     wp.backup_raw(pid, raw)
     doc_lai = wp.set_raw(pid, moi)
     if v["html"].strip()[:200] not in doc_lai:
@@ -117,12 +139,9 @@ def lam_bai(v, thu):
         return {"slug": slug, "kq": "thu: hop le, %s" % ("cap nhat bai %d" % cu[0]["id"] if cu else "tao bai moi")}
     mid = 0
     for a in anh:
-        m = _ok(s.post(base + "/media", data=base64.b64decode(a["b64"]), timeout=120,
-                       headers={"Content-Type": "image/jpeg",
-                                "Content-Disposition": 'attachment; filename="%s"' % a["ten"]}), "tai anh " + a["ten"])
-        s.post("%s/media/%d" % (base, m["id"]), json={"alt_text": a.get("alt", title)}, timeout=60)
-        content = content.replace("{{ANH:%s}}" % a["ten"], m["source_url"])
-        mid = mid or m["id"]
+        i, link = _tai_anh(s, base, a, title)
+        content = content.replace("{{ANH:%s}}" % a["ten"], link)
+        mid = mid or i
     body = {"title": title, "content": content, "categories": sorted(cm), "status": v.get("status", "draft")}
     if v.get("excerpt"):
         body["excerpt"] = v["excerpt"]
