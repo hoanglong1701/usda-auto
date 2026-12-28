@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16560,
+  "SFI Thông tin FA": 16566,
   "SFI - Báo cáo hàng hóa": 506,
-  "SFI Thông tin Nông sản": 2285
+  "SFI Thông tin Nông sản": 2287
  },
  "hash": [
-  "679c21b90154",
-  "661a240be719",
   "ce01fe493025",
   "5735f76dc1dc",
   "ebd5f2c87bd6",
@@ -3009,12 +3007,12 @@
   "1cee59fc6e50",
   "fe3bf45df808",
   "e8b6f150e21f",
-  "f29e4aff3eb1"
+  "f29e4aff3eb1",
+  "ec7c5958097d",
+  "ea6ed86df98e"
  ],
- "luot": "2026-12-28 14:55",
+ "luot": "2026-12-28 15:00",
  "bai": [
-  "15:18 Nông sản 8975: Dự báo vụ đậu tương Brazil bị cắt giảm 4 triệu tấn trong ba tuần do hạn hán",
-  "15:35 Nông sản 8976: Theo Bộ Nông nghiệp và Phát triển nông thôn Trung Quốc, giá thu mua lợn trung bình tại các lò mổ chỉ định trong tuần 14–20/12/2026 đạt 11,26 nhân dân tệ/kg…",
   "15:43 Năng lượng 8977: Theo AAA, giá bán lẻ dầu diesel trung bình tại Mỹ giảm xuống dưới 5 USD/gallon lần đầu tiên kể từ tháng 7",
   "15:47 Năng lượng 8978: Giá diesel bán lẻ Mỹ giảm xuống dưới 5 USD/gallon lần đầu tiên kể từ tháng 7",
   "16:02 Kim loại 8979: Theo LME, tồn kho nhôm giảm 100 tấn, đồng tăng 1.400 tấn, kẽm giảm 1.425 tấn, thiếc giảm 25 tấn, chì giảm 1.650 tấn và niken giảm 2.082 tấn",
@@ -3212,6 +3210,8 @@
   "14:49 Năng lượng 9433: Novak (Phó Thủ tướng Nga): Sản lượng diesel của Nga vượt nhu cầu trong nước",
   "14:52 Nông sản 9434: Sood: Lương thực (gạo) từ FCI dùng cho sản xuất ethanol vẫn tốt hơn là để ngũ cốc bị hỏng, nhưng ưu tiên hàng đầu vẫn là lương thực",
   "14:52 Nông sản 9435: Xuất khẩu gạo của Pakistan sang Trung Quốc đạt 147 triệu USD trong năm 2026",
-  "14:53 Năng lượng 9436: Novak (Phó Thủ tướng Nga): Nga sẽ cung cấp LNG cho các nước khác"
+  "14:53 Năng lượng 9436: Novak (Phó Thủ tướng Nga): Nga sẽ cung cấp LNG cho các nước khác",
+  "14:56 Nông sản 9437: Nhập khẩu đậu tương của Trung Quốc từ Mỹ tăng mạnh khi lô hàng từ Brazil giảm",
+  "14:57 Nguyên liệu công nghiệp 9438: Giá cà phê tăng mạnh, Việt Nam kỳ vọng đạt sản lượng kỷ lục"
  ]
 }
