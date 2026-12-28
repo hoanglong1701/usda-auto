@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16738,
-  "SFI - Báo cáo hàng hóa": 507,
+  "SFI Thông tin FA": 16742,
+  "SFI - Báo cáo hàng hóa": 511,
   "SFI Thông tin Nông sản": 2307
  },
  "hash": [
-  "c8f8fe67c246",
-  "32659be304aa",
   "301dd0c6b616",
   "9b4dbbde8f88",
   "341ca9e1b9a6",
@@ -3009,12 +3007,12 @@
   "b19e48a2146c",
   "edf638af2a7d",
   "9cb08ce8a6a6",
-  "5565385516af"
+  "5565385516af",
+  "670ad9168e39",
+  "069408376ace"
  ],
- "luot": "2026-12-28 22:55",
+ "luot": "2026-12-28 23:00",
  "bai": [
-  "02:30 Năng lượng 9131: Bessent (Bộ trưởng Tài chính Mỹ): Iran đang nói dối về việc các tàu chở dầu trúng thủy lôi ở Hormuz",
-  "02:31 Năng lượng 9132: Bessent (Bộ trưởng Tài chính Mỹ): Eo biển Hormuz mở cho tất cả trừ Iran",
   "02:49 Nguyên liệu công nghiệp 9133: Giá cà phê Arabica đóng cửa giảm sau khi chạm mức cao nhất trong tám tuần",
   "03:25 Năng lượng 9134: Các vụ tấn công gần đây nhắm vào tàu chở dầu khiến Iraq thiệt hại hơn 700 triệu USD, theo phát ngôn viên chính phủ Iraq",
   "04:14 Năng lượng 9135: Lực lượng IRGC cho biết hai tàu chở dầu trúng thủy lôi tại eo biển Hormuz",
@@ -3212,6 +3210,8 @@
   "22:32 Vĩ mô 9496: Chỉ số việc làm ngành sản xuất Dallas Fed của Mỹ tháng 12 8 | Dự báo: 11,6; Kỳ trước: -",
   "22:33 Vĩ mô 9497: Chỉ số lưu lượng hàng xuất xưởng sản xuất Dallas Fed của Mỹ tháng 12 đạt 16,2 | Dự báo: 11,7; Kỳ trước: -",
   "22:33 Vĩ mô 9498: Chỉ số giá nguyên vật liệu đầu vào sản xuất Dallas Fed của Mỹ tháng 12 đạt 45,8 | Dự báo: 41,7; Kỳ trước: -",
-  "22:33 Vĩ mô 9499: Chỉ số đơn hàng mới của Fed tại Dallas tháng 12 5,1, trước -1"
+  "22:33 Vĩ mô 9499: Chỉ số đơn hàng mới của Fed tại Dallas tháng 12 5,1, trước -1",
+  "22:59 Nông sản 9500: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 24/12/2026",
+  "23:00 Nông sản 9501: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 24/12/2026"
  ]
 }
