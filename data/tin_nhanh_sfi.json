@@ -5,15 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16872,
+  "SFI Thông tin FA": 16875,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2327
+  "SFI Thông tin Nông sản": 2328
  },
  "hash": [
-  "17795a6650d7",
-  "f42b452c8343",
-  "b316c6c378cd",
-  "29c529fd60cc",
   "e1d855de4dd2",
   "52da7ad150d6",
   "31045cb034ac",
@@ -3009,14 +3005,14 @@
   "2b497b5996b8",
   "f6c3631691e2",
   "1a149c725c6b",
-  "77cef947a240"
+  "77cef947a240",
+  "4ce22586b598",
+  "7d532dc938ea",
+  "e6a1f846824c",
+  "2a0fb23c8fd3"
  ],
- "luot": "2026-12-29 14:10",
+ "luot": "2026-12-29 14:15",
  "bai": [
-  "13:30 Năng lượng 9298: Hàn Quốc khởi động quy trình thiết kế tàu ngầm chạy bằng năng lượng hạt nhân",
-  "15:41 Nông sản 9301: Giá gạo nội địa tăng có thể kéo theo thuế xuất khẩu hoặc các hạn chế xuất khẩu IREF",
-  "15:49 Nông sản 9302: Giá dưa chuột tại Nhật Bản tăng lên mức cao nhất trong 40 năm",
-  "15:53 Nông sản 9303: Khủng hoảng gạo: Nông dân và thương lái xác định nguyên nhân giá tăng tại các chợ ở Lagos",
   "16:36 Năng lượng 9306: Tồn trữ khí đốt EU suy giảm chậm lại, tồn kho phục hồi về mức năm 2021",
   "17:57 Nông sản 9307: Công nghệ thu gom và bảo quản phấn hoa ngô có thể giúp nông dân bảo vệ năng suất",
   "17:58 Năng lượng 9308: Quân đội Iran cho biết bốn tàu chở dầu bốc cháy sau khi va phải thủy lôi gần eo biển Hormuz",
@@ -3212,6 +3208,10 @@
   "14:01 Vĩ mô 9637: Trung Quốc thực hiện 99 vụ phóng vật thể vào không gian trong năm 2026, mức kỷ lục",
   "14:03 Nguyên liệu công nghiệp 9638: MPOB đặt hạn 1/1 để thi hành giới hạn 3-MCPDE và GE đối với chủ giấy phép nhà máy tinh luyện",
   "14:07 Nông sản 9639: Giá trị gia tăng nông nghiệp và các ngành liên quan của Trung Quốc chiếm 14,98% GDP năm 2025",
-  "14:08 Nông sản 9640: Các cơ quan mua hàng nhà nước Trung Quốc tiếp tục mua đậu tương Mỹ, bất chấp lo ngại về dự luật chip AI"
+  "14:08 Nông sản 9640: Các cơ quan mua hàng nhà nước Trung Quốc tiếp tục mua đậu tương Mỹ, bất chấp lo ngại về dự luật chip AI",
+  "14:13 Năng lượng 9641: Giá điện hợp đồng năm 2027 của Quảng Đông tăng gần 25% so với cùng kỳ",
+  "14:14 Nông sản 9642: Trung Quốc mua tối đa 11 lô đậu tương Mỹ",
+  "14:15 Năng lượng 9643: MPOB sẽ thi hành giới hạn chất gây ô nhiễm tại các nhà máy tinh luyện từ ngày 1/1",
+  "14:15 Năng lượng 9644: Theo ICE, giá khí đốt bán buôn kỳ hạn gần nhất tại Anh tăng 5,3% lên 165,28 pence/therm"
  ]
 }
