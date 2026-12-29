@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16913,
+  "SFI Thông tin FA": 16914,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2333
  },
  "hash": [
-  "aec69934e2f8",
   "58286a7d932a",
   "7105a4b21127",
   "79e006df4e07",
@@ -3009,11 +3008,11 @@
   "383478d6d97f",
   "50f48a9fbe52",
   "629435292254",
-  "8049541a70b0"
+  "8049541a70b0",
+  "8fa9ee0d4f5f"
  ],
- "luot": "2026-12-29 18:30",
+ "luot": "2026-12-29 18:35",
  "bai": [
-  "06:51 Vĩ mô 9335: Biên bản cuộc họp tháng 12 của Ngân hàng Trung ương Nhật Bản (BoJ)",
   "06:52 Vĩ mô 9336: Tóm tắt BoJ: một thành viên cho biết nguy cơ trì hoãn tăng lãi suất tại cuộc họp này là rất lớn trong bối cảnh lo ngại về tác động lạm phát từ sự sụt giảm gần…",
   "06:52 Vĩ mô 9337: Tóm tắt của BoJ: một thành viên nói rằng tốt hơn hết là nên trì hoãn việc tăng lãi suất cho đến khi mức tiêu thụ phục hồi",
   "06:53 Vĩ mô 9338: Tóm tắt BOJ: một thành viên cho biết vẫn còn khoảng cách đáng kể trước khi điều kiện tài chính trở nên hạn chế",
@@ -3212,6 +3211,7 @@
   "17:25 Nông sản 9670: Theo nguồn tin, Trung Quốc mua hơn 700.000 tấn đậu tương Mỹ",
   "17:51 Vĩ mô 9673: Nhà hoạch định nhà nước Trung Quốc, Bộ tài chính thề sẽ ngăn chặn sự chậm trễ, lạm dụng quỹ trao đổi tiêu dùng",
   "18:02 Kim loại 9674: Tương quan vàng - rand đạt mức kỷ lục khi cả hai cùng chịu áp lực từ đồng USD và lợi suất thực của Mỹ",
-  "18:23 Kim loại 9675: Giao dịch thưa thớt dịp nghỉ lễ có thể khuếch đại biến động của USD; kỳ vọng tăng lãi suất hỗ trợ triển vọng ngắn hạn"
+  "18:23 Kim loại 9675: Giao dịch thưa thớt dịp nghỉ lễ có thể khuếch đại biến động của USD; kỳ vọng tăng lãi suất hỗ trợ triển vọng ngắn hạn",
+  "18:33 Vĩ mô 9676: Lợi suất trái phiếu chính phủ 10 năm của Đức tăng lên 3,321%, cao nhất trong gần bốn tuần"
  ]
 }
