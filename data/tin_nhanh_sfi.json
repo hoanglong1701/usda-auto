@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16868,
+  "SFI Thông tin FA": 16870,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2324
+  "SFI Thông tin Nông sản": 2325
  },
  "hash": [
-  "9629380b8e5a",
-  "7ce3b5fc2e26",
   "59e179d46eb0",
   "8142d93fd239",
   "17795a6650d7",
@@ -3009,12 +3007,12 @@
   "ef9b4fec0072",
   "44490e997bb5",
   "a8f2f26d4a97",
-  "952d5da59dfe"
+  "952d5da59dfe",
+  "2b497b5996b8",
+  "f6c3631691e2"
  ],
- "luot": "2026-12-29 14:00",
+ "luot": "2026-12-29 14:05",
  "bai": [
-  "12:11 Nông sản 9292: Giá gạo hôm nay 26/12 gạo thơm Jasmine tăng 500 đồng/kg",
-  "12:17 Nông sản 9293: Việt Nam xuất khẩu 8,1 triệu tấn gạo, trong khi Philippines nhập khẩu gần 3,3 triệu tấn",
   "12:53 Nông sản 9294: Giá bột mì đạt mức cao kỷ lục 4,000 Rupi/20kg dù nhập khẩu lúa mì",
   "13:29 Nông sản 9297: Hiện chưa có kế hoạch siết xuất khẩu gạo ngay, nhưng Ấn Độ có thể xem xét lại thuế nếu giá tiếp tục tăng",
   "13:30 Năng lượng 9298: Hàn Quốc khởi động quy trình thiết kế tàu ngầm chạy bằng năng lượng hạt nhân",
@@ -3212,6 +3210,8 @@
   "13:10 Vĩ mô 9633: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm tăng 7,5 điểm cơ bản lên 4,275%",
   "13:11 Vĩ mô 9634: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 5 năm tăng 5 điểm cơ bản lên 2,19%",
   "13:27 Nông sản 9635: Ngoại trưởng Nga Lavrov cho biết Tổng thống Ukraine Zelensky đang tìm cách mở rộng xung đột và lôi kéo các đảng mới bằng cách leo thang căng thẳng ở Biển Đen…",
-  "13:32 Nguyên liệu công nghiệp 9636: Giá đường giảm tại Brazil, 29/12/2026"
+  "13:32 Nguyên liệu công nghiệp 9636: Giá đường giảm tại Brazil, 29/12/2026",
+  "14:01 Vĩ mô 9637: Trung Quốc thực hiện 99 vụ phóng vật thể vào không gian trong năm 2026, mức kỷ lục",
+  "14:03 Nguyên liệu công nghiệp 9638: MPOB đặt hạn 1/1 để thi hành giới hạn 3-MCPDE và GE đối với chủ giấy phép nhà máy tinh luyện"
  ]
 }
