@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16854,
+  "SFI Thông tin FA": 16855,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2321
+  "SFI Thông tin Nông sản": 2322
  },
  "hash": [
-  "3a89df69019f",
   "6f4623bb22a7",
   "7a5aaf77dd30",
   "7b21a32da1be",
@@ -3009,11 +3008,11 @@
   "0ba0bf2cd55d",
   "e3369eb48d1d",
   "14b7444b34a6",
-  "09ff718bc199"
+  "09ff718bc199",
+  "2f463acedce5"
  ],
- "luot": "2026-12-29 12:35",
+ "luot": "2026-12-29 12:40",
  "bai": [
-  "02:19 Năng lượng 9272: Xung đột Iran khiến các hãng hàng không phải đổi lộ trình, chi phí nhiên liệu toàn cầu dự báo lập kỷ lục",
   "03:03 Năng lượng 9273: Lực lượng Phòng vệ Cách mạng Iran cho biết hai tàu chở dầu bị trúng mìn và bốc cháy ở phía đông eo biển Hormuz",
   "04:44 Nông sản 9275: Đức tiêu hủy khoảng 250.000 gia cầm sau ổ cúm gia cầm",
   "06:12 Nguyên liệu công nghiệp 9276: Nhiều hộ dân tộc thiểu số đã trở nên khá giả nhờ cà phê",
@@ -3212,6 +3211,7 @@
   "12:05 Năng lượng 9621: Hàn Quốc tìm cách đạt thỏa thuận với Mỹ về nhiên liệu cho tàu ngầm chạy bằng năng lượng hạt nhân càng sớm càng tốt",
   "12:26 Vĩ mô 9622: Triển vọng lạm phát: Giá lương thực và vụ đông yếu làm triển vọng năm 2027 thêm bất định",
   "12:26 Nông sản 9623: Giá lúa mì tại Ấn Độ ổn định, 29/12/2026",
-  "12:26 Nguyên liệu công nghiệp 9624: Giá đường tại Ấn Độ giảm, 29/12/2026"
+  "12:26 Nguyên liệu công nghiệp 9624: Giá đường tại Ấn Độ giảm, 29/12/2026",
+  "12:38 Nông sản 9627: Giá ngô tại Ấn Độ đi ngang, 29/12/2026 1,319 EUR/kg FOB"
  ]
 }
