@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16948,
+  "SFI Thông tin FA": 16951,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2338
+  "SFI Thông tin Nông sản": 2339
  },
  "hash": [
-  "063b7a3186de",
-  "c18d79700ac8",
-  "4c6d02538c45",
   "13f3073a509e",
   "226f69b8c8e0",
   "3eb0f6667cc9",
@@ -3009,13 +3006,13 @@
   "ad52de230acb",
   "9a6b1f8e04a9",
   "db43373d65f5",
-  "adfc7787c6d8"
+  "adfc7787c6d8",
+  "ba77a095acc6",
+  "017a6ef13949",
+  "3f75cf173f88"
  ],
- "luot": "2026-12-29 21:25",
+ "luot": "2026-12-29 21:30",
  "bai": [
-  "10:30 Nguyên liệu công nghiệp 9401: Chốt phiên sáng, đa số hợp đồng tương lai nội địa giao dịch sôi động nhất giảm",
-  "10:37 Nông sản 9402: Guotai Haitong: Theo dõi cơ hội hàng hóa nông sản quanh cuối năm và đầu năm 2027",
-  "11:04 Kim loại 9406: Giá trang sức vàng tại Thâm Quyến giảm khoảng 35% so với đỉnh năm nay, thu hút người mua sắm",
   "11:16 Kim loại 9407: Áp lực trả nợ gia tăng trên thị trường cho vay thế chấp vàng trị giá khoảng 100 tỷ USD tại Ấn Độ",
   "12:03 Nông sản 9413: Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công một tàu chở hàng tại Odesa, Ukraine",
   "12:45 Vĩ mô 9414: USD/JPY vượt đỉnh trước đó, lên mức cao nhất kể từ ngày 30/07, hiện ở 162,39, tăng 0,36% trong phiên",
@@ -3212,6 +3209,9 @@
   "21:05 Năng lượng 9689: TASS: Bộ Tài chính Nga đang xem xét thay đổi cơ chế trợ cấp nhiên liệu",
   "21:12 Vĩ mô 9690: Trung Quốc sẽ duy trì mức thuế nhập khẩu thấp đối với hạt lanh, hạt hướng dương và khô dầu hạt có dầu trong năm 2027",
   "21:18 Vĩ mô 9691: Tăng trưởng giá nhà Mỹ chậm lại còn 1,9% so với cùng kỳ tháng 10; giá nhà thực tế giảm tháng thứ 17 liên tiếp",
-  "21:21 Nông sản 9692: Theo Interfax, xuất khẩu ngũ cốc của Nga sang Trung Quốc đạt mức kỷ lục 7,4 triệu tấn trong năm 2026"
+  "21:21 Nông sản 9692: Theo Interfax, xuất khẩu ngũ cốc của Nga sang Trung Quốc đạt mức kỷ lục 7,4 triệu tấn trong năm 2026",
+  "21:25 Nguyên liệu công nghiệp 9693: Tổng kết 2026: Quy định mới, vấn đề cũ trên thị trường cà phê nhân xanh",
+  "21:25 Nguyên liệu công nghiệp 9694: Giá đường thô futures giữ trên vùng kháng cự 17,48 nhờ lực mua chiếm ưu thế và biến động ở mức vừa phải",
+  "21:30 Năng lượng 9695: Trump: Mỹ chỉ còn cách thỏa thuận với Iran một bước, Tehran đang trì hoãn"
  ]
 }
