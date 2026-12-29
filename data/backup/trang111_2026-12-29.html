@@ -1,0 +1,764 @@
+<!-- wp:html -->
+<script>(function(){if(window.__gdShim){return}window.__gdShim=1;var of=window.fetch,q={},tm=null,cache={},A=String.fromCharCode(38);function mk(p){return new Response(JSON.stringify({content:{rendered:p.content.rendered},modified:p.modified}),{status:200,headers:{"Content-Type":"application/json"}})}function go(){var ids=Object.keys(q),loc=q;q={};tm=null;of("/index.php/wp-json/wp/v2/pages?include="+ids.join(",")+A+"per_page=100"+A+"_fields=id,modified,content.rendered",{credentials:"omit"}).then(function(r){return r.json()}).then(function(a){a.forEach(function(p){cache[p.id]=p});ids.forEach(function(id){loc[id].forEach(function(c){if(cache[id]){c[0](mk(cache[id]))}else{c[1](new Error("nf"))}})})}).catch(function(e){ids.forEach(function(id){loc[id].forEach(function(c){c[1](e)})})})}window.fetch=function(u,o){var s=(typeof u==="string")?u:(u!=null?(u.url?u.url:""):"");var k="wp-json/wp/v2/pages/",i=s.indexOf(k);if(i<0){return of.apply(this,arguments)}var j=i+k.length,d="";while(j<s.length){var ch=s.charAt(j);if(ch>="0"){if(ch<="9"){d+=ch;j++;continue}}break}if(d===""){return of.apply(this,arguments)}if(s.charAt(j)!=="?"){return of.apply(this,arguments)}var meth=(o?(o.method?o.method:"GET"):"GET").toUpperCase();if(meth!=="GET"){return of.apply(this,arguments)}if(s.indexOf("context=edit")>-1){return of.apply(this,arguments)}return new Promise(function(res,rej){if(cache[d]){res(mk(cache[d]));return}if(!q[d]){q[d]=[]}q[d].push([res,rej]);if(!tm){tm=setTimeout(go,40)}})}})();</script>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>Trang riêng về Kim loại quý - Vàng Bạc vật chất.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Tin tức nhanh</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<div class="gd-nl"><style>.gd-nl{max-width:1000px;margin:0 auto;font-family:Roboto,"Helvetica Neue",Arial,system-ui,sans-serif;color:#111;text-align:left}.gd-nl *{box-sizing:border-box}.gd-nl-n{font-size:13px;color:#555;margin:0 0 8px;text-align:right}.gd-nl-box{background:#fff;border:1px solid #e6dede;border-radius:12px;box-shadow:0 2px 14px rgba(200,0,0,.12);max-height:540px;overflow-y:auto}.gd-nl a.gd-nl-r span{border:0!important;border-bottom:0!important;box-shadow:none!important;text-decoration:none!important}.gd-nl a.gd-nl-r{display:grid;grid-template-columns:56px 52px 104px 1fr;gap:12px;align-items:center;padding:11px 16px;border-bottom:1px solid #f0e8e8;color:#111}.gd-nl a.gd-nl-r:last-child{border-bottom:0}.gd-nl a.gd-nl-r,.gd-nl a.gd-nl-r:hover,.gd-nl a.gd-nl-r *{text-decoration:none!important;border-bottom-style:solid}.gd-nl a.gd-nl-r:hover{background:#fff5f5}.gd-nl a.gd-nl-r:hover .gd-nl-h{color:#c80000}.gd-nl-t{font-weight:700;font-size:13px}.gd-nl-d{font-size:13px;color:#555}.gd-nl-k{justify-self:start;background:#c80000;color:#fff;border-radius:999px;padding:1px 9px;font-size:11px;font-weight:700;white-space:nowrap}.gd-nl-h{font-size:15px;font-weight:500;line-height:1.4}.gd-nl-e{padding:18px;text-align:center;color:#555;font-size:14px;margin:0}@media(max-width:640px){.gd-nl a.gd-nl-r{grid-template-columns:auto auto 1fr;gap:4px 10px;padding:10px 14px}.gd-nl-k{justify-self:end}.gd-nl-h{grid-column:1/-1}}</style><p class="gd-nl-n" id="gd-nl-n"></p><div class="gd-nl-box" id="gd-nl"><p class="gd-nl-e">Đang tải tin...</p></div>
+<script>(function(){var g=document.getElementById('gd-nl');if(!g)return;var C={4:'Kim loại',5:'Nông sản',6:'Năng lượng',7:'Vĩ mô'};var A=String.fromCharCode(38);function z(n){return(n<10?'0':'')+n}
+fetch('/index.php/wp-json/wp/v2/posts?categories=4,7'+A+'per_page=100'+A+'_fields=id,link,title,date_gmt,categories',{credentials:'omit'}).then(function(r){return r.json()}).then(function(a){if(!a||!a.length){g.innerHTML='<p class="gd-nl-e">Chưa có tin mới.</p>';return}
+var PM=/vàng|bạc|kim loại quý|bạch kim|platin|(^|[^a-z])(gold|silver)([^a-z]|$)/i,NO=/(hợp|cộng|hội|bất|tương|đại|lưu)\s+đồng/giu,KC=/(LME|SHFE|kim loại cơ bản|kim loại công nghiệp|thiếc|nhôm|kẽm|niken|nickel|quặng|copper|alumin|zinc|lithium|liti|coban|cobalt|(^|[^\p{L}])đồng(?![\p{L}])(?!\s+(USD|đô|yên|yen|euro|bảng|nhân dân tệ|NDT|won|rupee|rúp|real|peso|lira|franc|tiền|nội tệ|Việt|thời|ý|loạt|minh|bộ|tình|hành|nghĩa|đều|phục|thuận|nhất|bằng|ruộng|hồ|lòng|chí|nghiệp|cảm|xu|bào|dạng|đẳng|thanh|thau|bạc)(?![\p{L}])))/iu;a=a.filter(function(p){var h=p.title.rendered;if(PM.test(h))return true;if(p.categories.indexOf(4)!==-1)return false;return !KC.test(h.replace(NO,' '))});var o='';a.forEach(function(p){var d=new Date(p.date_gmt+'Z');var v=new Date(d.getTime()+25200000);var tm=z(v.getUTCHours())+':'+z(v.getUTCMinutes());var dt=z(v.getUTCDate())+'/'+z(v.getUTCMonth()+1);var k=C[p.categories[0]]||'';
+o+='<a class="gd-nl-r" href="'+p.link+'"><span class="gd-nl-t">'+tm+'</span><span class="gd-nl-d">'+dt+'</span><span class="gd-nl-k">'+k+'</span><span class="gd-nl-h">'+p.title.rendered+'</span></a>'});
+g.innerHTML=o;document.getElementById('gd-nl-n').textContent=a.length+' tin gần nhất, giờ Việt Nam. Cuộn để xem thêm.'}).catch(function(){g.innerHTML='<p class="gd-nl-e">Chưa tải được tin, mời xem mục Tin tức nhanh.</p>'})})();</script></div>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Bối cảnh kinh tế vĩ mô, địa chính trị hiện tại</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<!-- gd:boi-canh-vang:start -->
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p><strong>Cập nhật ngày 29/12/2026.</strong> Phiên 28/12, Vàng COMEX tháng 2 giảm 1,2% về 3.603,1 USD/oz, Bạc giảm 2,0% về 41,894 USD/oz: tin Mỹ không kích Cuba và lo ngại Trung Quốc đáp trả luật siết chip đẩy dòng tiền vào USD thay vì Vàng. Thị trường chờ biên bản họp tháng 12 của Fed (02h00 ngày 31/12 giờ Việt Nam) và đặt khoảng 83% khả năng Fed tăng lãi suất trong tháng 1/2027.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Chính sách của Fed</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Lãi suất:</strong> 4,00–4,25% sau lần tăng ngày 09/12; thị trường đặt khoảng 83% khả năng Fed tăng tiếp 0,25 điểm % ở cuộc họp 26–27/01/2027 (Barchart, 28/12). Biên bản cuộc họp tháng 12 công bố 02h00 ngày 31/12.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Lạm phát:</strong> PCE lõi tháng 11 tăng 3,4% so với cùng kỳ (tháng 10: 3,3%), PCE toàn phần 3,8% (công bố 23/12).</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Dự báo:</strong> Deutsche Bank cho rằng chu kỳ tăng lãi suất kết thúc trong nửa cuối 2027 (24/12); ING dự báo Vàng lên 4.500 USD/oz vào quý IV/2027 khi thị trường tính tới việc Fed hạ lãi suất. Khảo sát của FT (25/12, qua SFI) cho mức dự báo trung bình cuối năm 2027 cũng khoảng 4.500 USD/oz, nhưng phần lớn cho rằng lãi suất Mỹ cao còn gây áp lực trong nửa đầu năm.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Lợi suất, USD và tâm lý thị trường</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Giá Vàng Bạc:</strong> đóng cửa 28/12 Vàng COMEX tháng 2 3.603,1 USD/oz (−1,2%), thấp hơn 32,3% so với kỷ lục 5.318,4 USD/oz (29/01/2026); Bạc tháng 3 41,894 USD/oz (−2,0%), tỷ lệ Vàng/Bạc khoảng 86,0 lần.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Lợi suất:</strong> trái phiếu Mỹ 10 năm khoảng 5,03% (28/12); lợi suất thực 10 năm 2,86% (FRED, 22/12): chi phí cơ hội giữ Vàng cao.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>USD:</strong> DXY khoảng 106,42 (28/12), tăng 0,3%, sát đỉnh 1 năm 106,65: lực cản với Vàng Bạc.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Việt Nam:</strong> Vàng miếng SJC 130,0–134,4 triệu đồng/lượng (theo Phú Quý, 18h00 ngày 28/12), cao hơn giá thế giới quy đổi khoảng 21,7 triệu đồng (+19,3%); Bạc Phú Quý 1,509–1,556 triệu đồng/lượng.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Vị thế quỹ:</strong> quỹ mua ròng Vàng 105.651 hợp đồng, bán ròng Bạc 3.097 hợp đồng (CFTC, 21/12, kỳ mới nhất).</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Năng lượng và địa chính trị</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Dầu:</strong> Brent tháng 2 giảm 0,7% về 90,15 USD/thùng (28/12): tăng đầu phiên vì tin Cuba rồi quay đầu khi Mỹ gửi thư đề nghị đàm phán trực tiếp với Iran.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Hormuz, Oman:</strong> thêm một tàu chở dầu trúng đạn khi rời eo Hormuz (UKMTO, 28/12). Ngoại trưởng Iran nói chưa có “kênh đàm phán nghiêm túc” với Mỹ.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Chuỗi tác động:</strong> căng thẳng đẩy dầu cao sẽ giữ lạm phát cao, củng cố khả năng Fed tăng lãi suất, USD và lợi suất mạnh: bất lợi cho Vàng Bạc. Khi dầu ổn định hoặc hạ, áp lực này dịu bớt.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Mỹ – Trung:</strong> Trung Quốc nói sẽ có “biện pháp đáp trả kiên quyết” nếu luật siết chip có hiệu lực khoảng 01/01/2027, chưa nêu cụ thể (28/12); lệnh tạm hoãn siết đất hiếm hết hạn 10/01, đình chiến thuế quan kéo dài tới 10/07/2027.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Tâm lý thị trường: cổ phiếu Mỹ, trái phiếu, tiền tệ, chính trị</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Cổ phiếu Mỹ:</strong> phiên 28/12 S&amp;P 500 −0,16% về 7.418,97 điểm, Nasdaq −0,38%, Dow Jones −0,11%; cổ phiếu chip hồi lại cuối phiên.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Trái phiếu:</strong> lợi suất 10 năm Mỹ khoảng 5,03%, 2 năm khoảng 4,85% (28/12); cầu với đợt đấu thầu 70 tỷ USD trái phiếu 5 năm yếu hơn trung bình.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Tiền tệ:</strong> DXY 106,42; USD/CNH khoảng 6,682; USD/JPY khoảng 162,7 (28/12), yên yếu nhất từ cuối tháng 7.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Chính trị, vĩ mô:</strong> Mỹ không kích một cơ sở quân sự và xưởng đóng tàu ở La Habana ngày 28/12, Cuba tuyên bố cắt quan hệ ngoại giao; thâm hụt thương mại hàng hóa Mỹ tháng 11 lên kỷ lục 162,7 tỷ USD.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Tác động tới vàng bạc:</strong> USD sát đỉnh 1 năm, lợi suất trên 5% và khả năng Fed tăng lãi suất là lực cản chính; xuất khẩu Vàng ròng từ Hồng Kông sang Trung Quốc tháng 11 giảm còn 62,66 tấn; ngân hàng trung ương mua Vàng quý III tăng 42% (Allianz GI) là lực đỡ dài hạn.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><strong>Kịch bản tham khảo:</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Nếu đàm phán Mỹ–Iran đổ vỡ đẩy Brent lên trên 94 USD, biên bản họp Fed nghiêng về tăng lãi suất và USD vượt đỉnh 106,65: Vàng có thể về vùng 3.550–3.570 USD/oz, Bạc về vùng 40–40,8 USD/oz.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Ngược lại, nếu căng thẳng với Iran hạ nhiệt, dầu giảm và USD lùi về dưới 106: Vàng có thể hồi về vùng 3.650–3.680 USD/oz, Bạc vùng 43–43,8 USD/oz.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">Nguồn tham khảo: TradingView, Yahoo Finance (COMEX, DXY, Brent, 28/12/2026), Barchart, NBC News, CNBC (28/12/2026), investingLive (29/12/2026), FRED (DFII10, 22/12/2026), Bộ Thương mại Mỹ (23/12/2026), UKMTO, Chính phủ Hồng Kông, Deutsche Bank, FT, Allianz GI qua SFI (Saigon Futures, 22–29/12/2026), ING qua Kitco (12/2026), CFTC (21/12/2026), SJC, Phú Quý (28/12/2026); số liệu tính đến sáng ngày 29/12/2026 và có thể thay đổi. Phần diễn giải do GDHH247 biên soạn.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<!-- gd:boi-canh-vang:end -->
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p><em>Nội dung mang tính chất nghiên cứu và tham khảo thị trường, không phải khuyến nghị mua/bán và không đảm bảo lợi nhuận. Giao dịch hàng hóa phái sinh có sử dụng đòn bẩy, tiềm ẩn rủi ro cao và có thể phát sinh thua lỗ vượt vốn ban đầu. Nhà đầu tư cần tự đánh giá mức độ rủi ro phù hợp với bản thân trước khi ra quyết định.</em></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Các yếu tố cơ bản</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Ngân hàng trung ương mua vàng</h3>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<style>
+.gd-st{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:8px 0 16px}@media(max-width:900px){.gd-st{grid-template-columns:1fr}}
+.gd-st .sp{border:1px solid #e3e7ec;border-radius:12px;background:#fff;padding:16px;text-align:left}
+.gd-st h4{margin:0 0 2px;font-size:18px;line-height:1.35;text-align:left}
+.gd-st .sb{font-size:13px;color:#6a7482;margin:0 0 10px;line-height:1.4}
+.gd-st .vc{display:flex;align-items:flex-end;justify-content:space-around;gap:8px;border-bottom:1px solid #cfd5dc;margin-bottom:50px}
+.gd-st .vc-i{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;flex:1;min-width:0;position:relative}
+.gd-st .vc-i strong{font-size:15px;color:#1e293b;margin-bottom:4px}
+.gd-st .vc-i u{display:block;width:44%;max-width:56px;border-radius:5px 5px 0 0;text-decoration:none}
+.gd-st .vc-i em{position:absolute;top:100%;margin-top:6px;font-style:normal;font-size:12.5px;color:#475569;text-align:center;line-height:1.25;width:100%}
+.gd-st .dv{position:relative;display:flex;justify-content:space-around;margin-bottom:6px}
+.gd-st .dv-z{position:absolute;left:0;right:0;height:1px;background:#94a3b8}
+.gd-st .dv-i{position:relative;flex:1;height:100%}
+.gd-st .dv-i u{position:absolute;left:50%;width:30px;margin-left:-15px;border-radius:4px;text-decoration:none}
+.gd-st .dv-i strong{position:absolute;left:0;right:0;text-align:center;font-size:14px;color:#1e293b}
+.gd-st .dv-i em{position:absolute;bottom:0;left:0;right:0;text-align:center;font-style:normal;font-size:12px;color:#475569;line-height:1.25}
+.gd-lk{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 16px}@media(max-width:700px){.gd-lk{grid-template-columns:1fr}}
+.gd-lk div{border:1px solid #e3e7ec;border-radius:12px;padding:14px 16px;background:#fff;text-align:left}
+.gd-lk b{display:block;font-size:16px;margin-bottom:6px;color:#1e293b}
+.gd-lk span{display:block;font-size:14.5px;line-height:1.55;color:#475569}
+.gd-lk .a{border-top:4px solid #d93636}.gd-lk .b{border-top:4px solid #1e9e57}
+</style><style>
+.gd-cb{border:1px solid #e3e7ec;border-radius:12px;background:#fff;padding:16px;margin:0 0 16px;text-align:left}
+.gd-cb h4{margin:0 0 2px;font-size:18px;line-height:1.35}
+.gd-cb .sb{font-size:13px;color:#6a7482;margin:0 0 12px;line-height:1.4}
+.gd-cb .sc{overflow-x:auto}
+.gd-cb .pl{position:relative;min-width:560px;height:240px;border-bottom:1px solid #cfd5dc;display:flex;align-items:flex-end;gap:6px;margin-bottom:34px;padding-right:46px}
+.gd-cb .cb-i{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;position:relative;z-index:1}
+.gd-cb .cb-i strong{font-size:13.5px;color:#1e293b;margin-bottom:3px}
+.gd-cb .cb-i u{display:block;width:62%;max-width:46px;border-radius:5px 5px 0 0;text-decoration:none}
+.gd-cb .cb-i em{position:absolute;top:100%;margin-top:6px;font-style:normal;font-size:12.5px;color:#475569;white-space:normal;text-align:center;line-height:1.2;width:100%}
+.gd-cb .av{position:absolute;left:0;right:0;bottom:90.3px;border-top:2px dashed #d93636;z-index:2}
+.gd-cb .av span{position:absolute;right:0;top:-11px;font-weight:700;font-size:12.5px;color:#d93636;background:#fff;padding:0 4px}
+.gd-cb .lg{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:#475569;margin:0 0 8px}
+.gd-cb .lg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.gd-cb .ft{font-size:13px;color:#6a7482;margin:10px 0 0;line-height:1.5}
+</style><div class="gd-cb"><h4>Ngân hàng trung ương mua vàng ròng theo năm</h4><p class="sb">Tấn. Các ngân hàng trung ương chuyển sang mua ròng liên tục từ năm 2010, từ năm 2022 mức mua vượt 1.000 tấn mỗi năm</p>
+<div class="lg"><span><i style="background:#5b6b7b"></i>2014 - 2021</span><span><i style="background:#a67c00"></i>2022 - 2025</span><span><i style="background:#d9b95a"></i>9 tháng đầu 2026</span><span><i style="background:#d93636"></i>Trung bình 2010 - 2021: 473 tấn/năm</span></div>
+<div class="sc"><div class="pl"><div class="av"><span>473</span></div><div class="cb-i"><strong>601</strong><u style="height:114.73636363636363px;background:#5b6b7b"></u><em>2014</em></div><div class="cb-i"><strong>580</strong><u style="height:110.72727272727272px;background:#5b6b7b"></u><em>2015</em></div><div class="cb-i"><strong>395</strong><u style="height:75.4090909090909px;background:#5b6b7b"></u><em>2016</em></div><div class="cb-i"><strong>379</strong><u style="height:72.35454545454546px;background:#5b6b7b"></u><em>2017</em></div><div class="cb-i"><strong>656</strong><u style="height:125.23636363636362px;background:#5b6b7b"></u><em>2018</em></div><div class="cb-i"><strong>605</strong><u style="height:115.50000000000001px;background:#5b6b7b"></u><em>2019</em></div><div class="cb-i"><strong>255</strong><u style="height:48.68181818181818px;background:#5b6b7b"></u><em>2020</em></div><div class="cb-i"><strong>450</strong><u style="height:85.90909090909092px;background:#5b6b7b"></u><em>2021</em></div><div class="cb-i"><strong>1.082</strong><u style="height:206.56363636363636px;background:#a67c00"></u><em>2022</em></div><div class="cb-i"><strong>1.051</strong><u style="height:200.64545454545456px;background:#a67c00"></u><em>2023</em></div><div class="cb-i"><strong>1.092</strong><u style="height:208.47272727272727px;background:#a67c00"></u><em>2024</em></div><div class="cb-i"><strong>863</strong><u style="height:164.75454545454545px;background:#a67c00"></u><em>2025</em></div><div class="cb-i"><strong>675</strong><u style="height:128.86px;background:#d9b95a"></u><em>9T đầu 2026</em></div></div></div>
+<p class="ft">Nguồn: Hội đồng Vàng Thế giới (WGC), Gold Demand Trends. Số liệu các năm được WGC điều chỉnh theo thời gian nên có thể lệch nhẹ giữa các báo cáo. Chín tháng đầu 2026 là 675 tấn, trong đó quý 3 là 321 tấn (cao nhất kể từ quý 4/2024); số quý 1 và quý 2 được WGC điều chỉnh nên tổng có thể lệch nhẹ.</p></div>
+<style>
+.gd-cn{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 16px}@media(max-width:820px){.gd-cn{grid-template-columns:1fr}}
+.gd-cn .p{border:1px solid #e3e7ec;border-radius:12px;background:#fff;padding:16px;text-align:left}
+.gd-cn h4{margin:0 0 2px;font-size:18px;line-height:1.35}
+.gd-cn .sb{font-size:13px;color:#6a7482;margin:0 0 12px;line-height:1.4}
+.gd-cn .r{display:grid;grid-template-columns:96px 1fr 58px;align-items:center;gap:8px;margin:0 0 9px;font-size:14px;color:#1e293b}
+.gd-cn .r span{line-height:1.25}
+.gd-cn .r b{text-align:right;font-weight:700;white-space:nowrap}
+.gd-cn .t{height:18px;background:#f1f3f6;border-radius:4px;position:relative;overflow:hidden}
+.gd-cn .t i{position:absolute;top:0;bottom:0;border-radius:4px}
+.gd-cn .d .t{background:none;border-left:0}
+.gd-cn .d .t:before{content:"";position:absolute;top:-3px;bottom:-3px;left:50%;width:1px;background:#94a3b8}
+.gd-cn .up{color:#1e9e57}.gd-cn .dn{color:#d93636}
+.gd-cn .ft{font-size:12.5px;color:#6a7482;margin:10px 0 0;line-height:1.5}
+</style><div class="gd-cn">
+<div class="p"><h4>Các nước mua, bán vàng 9 tháng đầu 2026</h4><p class="sb">Mua ròng (+) / bán ròng (−), tấn. Cộng nửa đầu năm và quý 3</p>
+<div class="r"><span>Ba Lan</span><div class="t"><i style="left:0;width:100%;background:#a67c00"></i></div><b>+122</b></div>
+<div class="r"><span>Trung Quốc</span><div class="t"><i style="left:0;width:84%;background:#a67c00"></i></div><b>+103</b></div>
+<div class="r"><span>Uzbekistan</span><div class="t"><i style="left:0;width:45%;background:#a67c00"></i></div><b>+55</b></div>
+<div class="r"><span>Kazakhstan</span><div class="t"><i style="left:0;width:34%;background:#a67c00"></i></div><b>+41</b></div>
+<div class="r"><span>Séc</span><div class="t"><i style="left:0;width:13%;background:#a67c00"></i></div><b>+16</b></div>
+<div class="r"><span>Nga</span><div class="t"><i style="left:0;width:52%;background:#d93636"></i></div><b class="dn">−63</b></div>
+<div class="r"><span>Thổ Nhĩ Kỳ*</span><div class="t"><i style="left:0;width:68%;background:#d93636"></i></div><b class="dn">−83</b></div>
+<p class="ft">* Thổ Nhĩ Kỳ: số nửa đầu năm (chủ yếu bán trong quý 1), WGC chưa nêu số quý 3.</p></div>
+<div class="p d"><h4>Tốc độ mua quý 3 so với nửa đầu năm</h4><p class="sb">% thay đổi của lượng mua quý 3/2026 so với trung bình mỗi quý trong nửa đầu năm</p>
+<div class="r"><span>Trung Quốc</span><div class="t"><i style="left:50%;width:50%;background:#1e9e57"></i></div><b class="up">+215%</b></div>
+<div class="r"><span>Kazakhstan</span><div class="t"><i style="left:50%;width:2%;background:#1e9e57"></i></div><b class="up">+4%</b></div>
+<div class="r"><span>Ba Lan</span><div class="t"><i style="left:49%;width:1%;background:#d93636"></i></div><b class="dn">−2%</b></div>
+<div class="r"><span>Séc</span><div class="t"><i style="left:45.5%;width:4.5%;background:#d93636"></i></div><b class="dn">−9%</b></div>
+<div class="r"><span>Uzbekistan</span><div class="t"><i style="left:34%;width:16%;background:#d93636"></i></div><b class="dn">−32%</b></div>
+<p class="ft">Quý 3/2026: Trung Quốc 63 tấn, Ba Lan 40, Kazakhstan 14, Uzbekistan 14, Séc 5, Nga bán 19. Trung bình quý nửa đầu năm: Ba Lan 41, Uzbekistan 20,5, Trung Quốc 20, Kazakhstan 13,5, Séc 5,5. Thanh xanh của Trung Quốc vượt khung (vẽ tối đa +100%).</p></div>
+</div>
+<p class="gd-cn-n" style="font-size:12.5px;color:#6a7482;margin:-6px 0 16px;line-height:1.5;text-align:left">Nguồn: Hội đồng Vàng Thế giới (WGC), Central bank gold statistics: June 2026 và Gold Demand Trends Q3 2026 (số liệu từ IMF IFS và các ngân hàng trung ương). Chỉ gồm số các nước đã công bố; khoảng 2/3 lượng mua quý 3 toàn cầu (201/321 tấn) là ước tính không công bố nên không chia được theo nước.</p>
+<div class="gd-st">
+<div class="sp"><h4>Ngân hàng trung ương mua vàng</h4><p class="sb">Mua ròng, tấn. Ba Lan và Trung Quốc là số đã báo cáo</p><div class="vc" style="height:160px"><div class="vc-i"><strong>289</strong><u style="height:117.04px;background:#5b6b7b"></u><em>Quý 2/2026</em></div><div class="vc-i"><strong>321</strong><u style="height:130.00px;background:#a67c00"></u><em>Quý 3/2026</em></div><div class="vc-i"><strong>40</strong><u style="height:16.20px;background:#a67c00"></u><em>Ba Lan (Q3)</em></div><div class="vc-i"><strong>63</strong><u style="height:25.51px;background:#a67c00"></u><em>Trung Quốc (Q3)</em></div></div></div>
+<div class="sp"><h4>Vàng thỏi và vàng xu</h4><p class="sb">Nhu cầu quý 3/2026, tấn</p><div class="vc" style="height:160px"><div class="vc-i"><strong>268</strong><u style="height:130.00px;background:#a67c00"></u><em>Tổng</em></div><div class="vc-i"><strong>79</strong><u style="height:38.32px;background:#a67c00"></u><em>Trung Quốc</em></div><div class="vc-i"><strong>189</strong><u style="height:91.68px;background:#5b6b7b"></u><em>Còn lại</em></div></div></div>
+<div class="sp"><h4>Mức thay đổi so với kỳ trước</h4><p class="sb">Phần trăm. Xanh là tăng, đỏ là giảm</p><div class="dv" style="height:200px"><div class="dv-z" style="top:116.17721518987341px"></div><div class="dv-i"><strong style="top:34.38px">+42%</strong><u style="top:52.38px;height:63.80px;background:#1e9e57"></u><em>NHTW mua vàng</em></div><div class="dv-i"><strong style="top:70.83544303797467px">+18%</strong><u style="top:88.83544303797467px;height:27.341772151898734px;background:#1e9e57"></u><em>Bạc thỏi, xu</em></div><div class="dv-i"><strong style="top:75.39240506329114px">+15%</strong><u style="top:93.39240506329114px;height:22.78481012658228px;background:#1e9e57"></u><em>Thâm hụt bạc</em></div><div class="dv-i"><strong style="top:121.21518987341771px">-2%</strong><u style="top:116.17721518987341px;height:3.0379746835443036px;background:#d93636"></u><em>Cung bạc</em></div><div class="dv-i"><strong style="top:144px">-17%</strong><u style="top:116.17721518987341px;height:25.822784810126585px;background:#d93636"></u><em>Trang sức vàng</em></div></div></div>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Cung cầu vàng và bạc</h3>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<style>
+.page-id-111 .entry-content h3.wp-block-heading{font-size:20px;line-height:1.35}
+.gd-fd{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:8px 0 16px}@media(max-width:820px){.gd-fd{grid-template-columns:1fr}}
+.gd-fd .fd-p{border:1px solid #e3e7ec;border-radius:12px;background:#fff;padding:16px}
+.gd-fd h4{margin:0 0 12px;font-size:18px;line-height:1.35}
+.gd-fd .fd-g{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.gd-fd .fd-t{border:1px solid #e3e7ec;border-radius:10px;padding:10px 12px;background:#fafbfc}
+.gd-fd .fd-t b{display:block;font-size:13px;font-weight:600;color:#5b6572;line-height:1.3}
+.gd-fd .fd-t span{display:block;font-size:22px;font-weight:700;color:#1e293b;margin:2px 0}
+.gd-fd .fd-t i{display:block;font-style:normal;font-size:12.5px;color:#6a7482;line-height:1.35}
+.gd-fd .fd-t i.up{color:#1e9e57}.gd-fd .fd-t i.dn{color:#d93636}
+.gd-fd .fd-c{font-size:14px;font-weight:600;color:#1e293b;margin:4px 0 8px}
+.gd-fd .fd-r{display:grid;grid-template-columns:118px 1fr 64px;gap:8px;align-items:center;margin:6px 0;font-size:14px}
+.gd-fd .fd-r em{font-style:normal;color:#334155}
+.gd-fd .fd-k{height:14px;background:#eef1f5;border-radius:7px;overflow:hidden}
+.gd-fd .fd-k u{display:block;height:100%;border-radius:7px;text-decoration:none}
+.gd-fd .fd-r strong{text-align:right;color:#1e293b}
+.gd-fd .fd-s{font-size:13px;color:#6a7482;margin:10px 0 0;line-height:1.5}
+.gd-more{border:1px solid #e3e7ec;border-radius:12px;background:#fff;margin:8px 0 16px}
+.gd-more summary{cursor:pointer;padding:14px 16px;font-size:16px;font-weight:600;color:#1e293b;list-style:none}
+.gd-more summary::-webkit-details-marker{display:none}
+.gd-more summary:after{content:"+";float:right;font-size:20px;line-height:1}
+.gd-more[open] summary:after{content:"\2212"}
+.gd-more .gd-mb{padding:0 16px 8px;font-size:16px;line-height:1.7}
+.gd-more .gd-mb h3{font-size:20px;line-height:1.35;margin:18px 0 8px}
+.gd-more .gd-mb p,.gd-more .gd-mb li{font-size:16px;line-height:1.7}
+</style>
+<div class="gd-fd">
+<div class="fd-p"><h4>Vàng: cầu vật chất quý 3/2026</h4><div class="fd-g"><div class="fd-t"><b>Ngân hàng trung ương mua ròng</b><span>321 tấn</span><i class="up">+42% so với cùng kỳ, cao nhất từ quý 4/2024</i></div><div class="fd-t"><b>Tổng cầu</b><span>1.369 tấn</span><i class="">-1% so với cùng kỳ; 9 tháng đầu năm 3.881 tấn</i></div><div class="fd-t"><b>Trang sức</b><span>313 tấn</span><i class="dn">-17% so với cùng kỳ, thấp nhất mọi quý 3</i></div><div class="fd-t"><b>Quỹ ETF</b><span>+211 tấn</span><i class="up">Vào ròng, nắm giữ kỷ lục 4.256 tấn</i></div></div><div class="fd-c">Các cấu phần cầu (tấn)</div><div class="fd-r"><em>Ngân hàng TW</em><div class="fd-k"><u style="width:100.0%;background:#a67c00"></u></div><strong>321</strong></div><div class="fd-r"><em>Trang sức</em><div class="fd-k"><u style="width:97.5%;background:#a67c00"></u></div><strong>313</strong></div><div class="fd-r"><em>Vàng thỏi, xu</em><div class="fd-k"><u style="width:83.5%;background:#a67c00"></u></div><strong>268</strong></div><div class="fd-r"><em>ETF (vào ròng)</em><div class="fd-k"><u style="width:65.7%;background:#a67c00"></u></div><strong>211</strong></div><p class="fd-s">Nguồn: Hội đồng Vàng Thế giới (WGC), quý 3/2026. Giá bình quân quý 4.262 USD/oz; giá trị tổng cầu khoảng 188 tỷ USD (+22% so với cùng kỳ).</p></div>
+<div class="fd-p"><h4>Bạc: cán cân cung cầu 2026</h4><div class="fd-g"><div class="fd-t"><b>Thâm hụt dự kiến</b><span>46,3 triệu oz</span><i class="">Năm thứ 6 liên tiếp; +15% so với 2025</i></div><div class="fd-t"><b>Tổng cung</b><span>-2%</span><i class="dn">Mỏ khó tăng nhanh theo giá</i></div><div class="fd-t"><b>Bạc thỏi, bạc xu</b><span>+18%</span><i class="up">Người mua lẻ Mỹ phục hồi</i></div><div class="fd-t"><b>Tỷ lệ vàng/bạc</b><span>~69 lần</span><i class="">Bạc rẻ hơn vàng so với đầu năm</i></div></div><div class="fd-c">Thâm hụt thị trường bạc (triệu oz)</div><div class="fd-r"><em>2022</em><div class="fd-k"><u style="width:100%;background:#5b6b7b"></u></div><strong>254</strong></div><div class="fd-r"><em>2025</em><div class="fd-k"><u style="width:15.9%;background:#5b6b7b"></u></div><strong>40,3</strong></div><div class="fd-r"><em>2026 (dự báo)</em><div class="fd-k"><u style="width:18.2%;background:#5b6b7b"></u></div><strong>46,3</strong></div><p class="fd-s">Nguồn: Viện Bạc (Silver Institute). Thâm hụt đã thu hẹp mạnh từ đỉnh 2022 nhưng chưa về trạng thái cân bằng.</p></div>
+</div>
+<p style="font-size:13px;color:#6a7482;margin:0 0 16px">Nguồn: Hội đồng Vàng Thế giới (WGC) quý 3/2026 và Viện Bạc (Silver Institute) 2026. Mức thay đổi tính so với cùng kỳ năm trước (vàng), so với năm 2025 (bạc).</p>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<style>.gd-rmb{text-align:center;margin:8px 0 12px}.gd-rmb button{font:700 15px/1 Roboto,sans-serif;padding:12px 26px;border-radius:999px;border:1.5px solid #c80000;background:#fff;color:#c80000;cursor:pointer}.gd-rmb button:hover,.gd-rmb button.on{background:#c80000;color:#fff}.gd-rm,.gd-hx{max-height:0;overflow:hidden;padding:0!important;margin:0!important}.gd-rm.open,.gd-hx.open{max-height:none;overflow:visible}</style><div class="gd-chuyen" style="border:1px solid #e6dede;border-left:4px solid #c00000;border-radius:10px;padding:14px 16px;margin:10px 0 26px;background:#fffafa"><div style="font-weight:700;font-size:17px;margin:0 0 4px">Các chỉ số kinh tế liên quan</div><div style="font-size:14px;color:#444;line-height:1.55;margin:0 0 8px">Nợ công, thâm hụt ngân sách các nước cùng lạm phát Mỹ (CPI, PCE), việc làm (NFP) và dự báo lạm phát của Fed, IMF, OECD đã chuyển sang trang riêng.</div><a href="/kim-loai-quy/chi-so-kinh-te/" style="color:#c00000;font-weight:600">Xem trang Các chỉ số kinh tế liên quan →</a></div><script>document.addEventListener("click",function(e){var b=e.target.closest?e.target.closest("button[data-for]"):null;if(!b)return;var ids=b.getAttribute("data-for").split(","),o=null;ids.forEach(function(id){var g=document.getElementById(id);if(!g)return;if(o===null)o=!g.classList.contains("open");g.classList.toggle("open",o)});if(o){b.parentNode.style.display="none"}setTimeout(function(){try{window.dispatchEvent(new Event("resize"))}catch(x){}},150)});</script>
+<!-- /wp:html -->
+
+
+
+<!-- wp:paragraph -->
+<p><em>Nội dung mang tính chất nghiên cứu và tham khảo thị trường, không phải khuyến nghị mua/bán và không đảm bảo lợi nhuận. Giao dịch hàng hóa phái sinh có sử dụng đòn bẩy, tiềm ẩn rủi ro cao và có thể phát sinh thua lỗ vượt vốn ban đầu. Nhà đầu tư cần tự đánh giá mức độ rủi ro phù hợp với bản thân trước khi ra quyết định.</em></p>
+<!-- /wp:paragraph -->
+
+
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Phân tích chuyên sâu và khuyến nghị</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<!-- khối này hiện thẻ gdhh-card của bài khuyến nghị Vàng, Bạc mới nhất (chuyên mục 9); khi đã có bài Vàng thì ẩn phần nhận định kiểu cũ bên dưới -->
+<style>#kn-vb{margin:6px 0 28px}#kn-vb .kn-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}#kn-vb .kn-row button{border:1px solid #d9d2d2;background:#fff;color:#222;border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer;font-family:inherit}#kn-vb .kn-row button.on{background:#c00000;border-color:#c00000;color:#fff;font-weight:600}#kn-vb .kn-sub{font-size:13px;color:#666;margin:0 0 12px}#kn-vb .kn-sub a{color:#c00000}#kn-vb .kn-more{text-align:center;margin:4px 0 18px}#kn-vb .kn-more button{border:1.5px solid #c00000;background:#fff;color:#c00000;border-radius:999px;padding:8px 22px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit}</style>
+<div id="kn-vb" style="display:none"><div class="kn-row"></div><p class="kn-sub"></p><div class="kn-body"></div></div>
+<script>(function(){var R=document.getElementById("kn-vb");if(!R){return}
+var P={},cur="vang",A=String.fromCharCode(38),ST=[];
+function dm(s){var d=new Date(Date.parse(s+"Z")+25200000).toISOString();return d.slice(11,16)+" ngày "+d.slice(8,10)+"/"+d.slice(5,7)+"/"+d.slice(0,4)}
+function q(s){return String(s).replace(/[<>"]/g,"")}
+function txt(e){return e?(e.textContent||"").replace(/\s+/g," ").trim():""}
+function gon(){var s=R.querySelector(".gdhh-card__scen");if(!s){return}var a=[],e=s.nextElementSibling;while(e){a.push(e);e=e.nextElementSibling}if(!a.length){return}a.forEach(function(x){x.style.display="none"});var w=document.createElement("div");w.className="kn-more";var b=document.createElement("button");b.type="button";b.textContent="Đọc thêm ▾";b.onclick=function(){a.forEach(function(x){x.style.display=""});w.remove()};w.appendChild(b);s.parentNode.insertBefore(w,a[0])}
+/* doc phan nhan dinh kieu cu tren trang (do phien khuyen nghi ghi) de dung the cho kim loai chua co bai */
+function lay(){ST=[];var e=R.nextElementSibling;while(e){if(e.tagName==="H2"){break}ST.push(e);e=e.nextElementSibling}}
+function doc(ten){var h=-1,i,o={kb:[]},U=ten.toUpperCase();for(i=0;i!==ST.length;i++){if(ST[i].tagName==="H4"){if(txt(ST[i]).toUpperCase().indexOf(U)===0){h=i}}}if(h===-1){return null}
+o.tieu=txt(ST[h]);o.xh="";o.mg="";o.img="";for(i=h+1;i!==ST.length;i++){var z=ST[i];if(z.tagName==="H4"||z.querySelector(".gd-rmb button")||/gd-rmb/.test(z.className)){break}var s0=txt(z);if(/^Xu hướng:/.test(s0)){o.xh=s0.replace(/^Xu hướng:\s*/,"")}else if(/^Mức giá:/.test(s0)){o.mg=s0.replace(/^Mức giá:\s*/,"")}else{var f=z.querySelector("img");if(f){o.img='<img src="'+q(f.currentSrc||f.src)+'" alt="'+q(f.alt||ten)+'" loading="lazy">'}}}
+var g=document.getElementById("g3");if(g){var c=[].slice.call(g.children),on=false,sec="";c.forEach(function(x){var s=txt(x);if(/: chi tiết kỹ thuật$/.test(s)){on=s.toUpperCase().indexOf(U)===0;return}if(!on){return}
+if(/^Kịch bản:?$/.test(s)){sec="kb";return}if(/^Bối cảnh thị trường:?$/.test(s)){sec="bc";return}if(/^Các yếu tố tích cực/.test(s)){sec="pos";return}if(/^Các yếu tố tiêu cực/.test(s)){sec="neg";return}if(/^Hướng tin:/.test(s)){o.ht=s;return}
+if(/^Diễn biến giá:/.test(s)){o.db=s}else if(x.tagName==="UL"){var L=[].map.call(x.querySelectorAll("li"),function(l){return txt(l)});if(sec==="pos"){o.pos=L}else if(sec==="neg"){o.neg=L}else if(sec==="kb"||!o.kb.length){o.kb=o.kb.concat(L.filter(function(t){return /·\s+(MUA|BÁN)\s+\[/.test(t)}))}}else if(x.querySelector("table")){var tb=x.querySelector("table").cloneNode(true),hd=[].map.call(tb.querySelectorAll("thead th"),function(z){return txt(z)});tb.className="gdhh-table";[].forEach.call(tb.querySelectorAll("tbody tr"),function(r){[].forEach.call(r.children,function(td,j){td.setAttribute("data-l",hd[j]||"")})});o.bang=tb.outerHTML}else if(/^Bối cảnh thị trường:/.test(s)){o.bc=s}else if(/^Lưu ý quản trị:/.test(s)){o.lu=s}else if(x.querySelector("em")){o.mt=s}})}
+if(!o.db){o.db=""}return o}
+function sp(s){var a=[],d=0,b="",i,ch;for(i=0;i!==s.length;i++){ch=s.charAt(i);if(ch==="("){d++}else if(ch===")"){d--}if(ch===";"){if(!(d>0)){a.push(b.trim());b="";continue}}b+=ch}if(b.trim()){a.push(b.trim())}return a}
+function the(o,ten,ma){var m=o.xh.match(/4H\s+(\S+(?:\s+ngang)?)\s+·\s+1H\s+(\S+(?:\s+ngang)?)\s+\(tin cậy:\s*([^)]+)\)\.?\s*(.*)$/i)||[];var x4=m[1]||"",x1=m[2]||"",tc=m[3]||"",cl=(m[4]||"").replace(/^Chưa có khuyến nghị vào lệnh phái sinh[^.]*\.\s*/,"");function RD(s){return s.replace(/\d+(?:\.\d+)?/g,function(x){var f=parseFloat(x);return f>=100?String(Math.round(f)):f.toFixed(2)})}
+function tl(v){return /giảm/i.test(v)?"gdhh-t-1":(/tăng/i.test(v)?"gdhh-t1":"gdhh-t0")}function cap(v){return v.charAt(0).toUpperCase()+v.slice(1)}
+var ngay=(o.tieu.match(/(\d{2}\/\d{2}\/\d{4})/)||["",""])[1];
+var h='<div class="gdhh-card"><div class="gdhh-card__head"><span class="gdhh-card__badge">'+ma+'</span><h2 class="gdhh-card__title">'+ten+' spot</h2><span class="gdhh-card__meta">'+ngay+' · khung 4H/1H</span><span class="gdhh-card__conf'+(/thấp/i.test(tc)?" gdhh-conf--low":"")+'">Tin cậy: '+q(cap(tc))+'</span></div>';
+h+='<div class="gdhh-card__tiles"><div class="gdhh-tile"><span class="gdhh-tile__lab">Xu hướng 4H</span><span class="gdhh-tile__val '+tl(x4)+'">'+q(cap(x4))+'</span></div><div class="gdhh-tile"><span class="gdhh-tile__lab">Xu hướng 1H</span><span class="gdhh-tile__val '+tl(x1)+'">'+q(cap(x1))+'</span></div>'+["Kháng cự 4H","Hỗ trợ 4H","Kháng cự 1H","Hỗ trợ 1H"].map(function(L){var v=RD((o.mg.match(new RegExp(L+":\\s*([^·]+)"))||["",""])[1].trim());return v?'<div class="gdhh-tile"><span class="gdhh-tile__lab '+(/Kháng/.test(L)?"gdhh-red":"gdhh-grn")+'">'+L+'</span><span class="gdhh-tile__val">'+q(v)+'</span></div>':""}).join("")+'</div>';
+h+='<div class="gdhh-card__cols"><div class="gdhh-box"><span class="gdhh-box__lab">Diễn biến giá</span><p>'+q(o.db.replace(/^Diễn biến giá:\s*/,""))+'</p></div><div class="gdhh-box gdhh-box--dark"><span class="gdhh-box__lab">Chiến lược giao dịch</span><p>'+q(cl)+'</p></div></div><div class="gdhh-card__scen">';
+o.kb.forEach(function(li,i){var k=li.match(/^(.*?)\s+·\s+(MUA|BÁN)\s+\[([^\]]+)\]\s+—\s+(.*?)\.\s+Kích hoạt:\s*(.*?)\.?\s+Vô hiệu:\s*(.*?)\.?$/)||[];var vv=sp(k[4]||""),cs=/SELL/i.test(k[3]||"")?"sell":(/BUY/i.test(k[3]||"")?"buy":"wait");if(k[2]){if(!k[3]||/CHƯA VÀO|CHỜ/i.test(k[3])){k[3]=k[2]==="BÁN"?"Chờ bán":"Chờ mua";cs=k[2]==="BÁN"?"sell":"buy"}}
+h+='<div class="gdhh-scen"><div class="gdhh-scen__top"><span class="gdhh-scen__n">'+"ABC".charAt(i)+'</span><h3>'+q(k[1]||"")+' · '+q(k[2]||"")+'</h3><span class="gdhh-chip gdhh-chip--'+cs+'">'+q(k[3]||"")+'</span></div><p class="gdhh-scen__line"><b>'+q(vv[0]||"")+'</b></p><ul class="gdhh-scen__lv">'+vv.slice(1).map(function(v){return "<li>"+q(v)+"</li>"}).join("")+'</ul><p class="gdhh-scen__note">Kích hoạt: '+q(k[5]||"")+'. Vô hiệu: '+q(k[6]||"")+'.</p></div>'});
+h+='</div>';if(o.img){h+='<figure class="gdhh-card__chart">'+o.img+'</figure>'}
+if(o.bang){h+='<div class="gdhh-card__basis"><h3>Cơ sở phân tích kỹ thuật</h3><div class="gdhh-tablewrap">'+o.bang+'</div></div>'}
+var bct=o.bc?o.bc.replace(/^Bối cảnh thị trường:\s*/,""):"";function ul(t,a){return (a?a.length:0)?"<p><b>"+t+"</b></p><ul>"+a.map(function(v){return "<li>"+q(v)+"</li>"}).join("")+"</ul>":""}if(bct||o.pos||o.neg||o.ht){h+='<div class="gdhh-card__ctx"><h3>Bối cảnh thị trường</h3>'+(bct?"<p>"+q(bct)+"</p>":"")+ul("Các yếu tố tích cực",o.pos)+ul("Các yếu tố tiêu cực",o.neg)+(o.ht?"<p><b>"+q(o.ht)+"</b></p>":"")+'</div>'}
+if(o.lu){h+='<div class="gdhh-card__warn"><b>Lưu ý quản trị</b>'+q(o.lu.replace(/^Lưu ý quản trị:\s*/,""))+'</div>'}
+if(o.mt){h+='<p class="gdhh-card__disc">'+q(o.mt)+'</p>'}return h+'</div>'}
+function ve(){var b=R.querySelector(".kn-row");b.innerHTML="";["vang","bac"].forEach(function(k){if(!P[k]){return}var x=document.createElement("button");x.type="button";x.textContent=k==="vang"?"Vàng spot":"Bạc spot";if(k===cur){x.className="on"}x.onclick=function(){cur=k;ve()};b.appendChild(x)});
+var p=P[cur];R.querySelector(".kn-sub").innerHTML=p.sub;R.querySelector(".kn-body").innerHTML=p.html;var tt=R.querySelector(".gdhh-card__title");if(tt){tt.textContent=cur==="vang"?"Vàng spot":"Bạc spot"}gon()}
+function tu(){[["vang","Vàng","GOLD"],["bac","Bạc","SILVER"]].forEach(function(x){if(P[x[0]]){return}try{var o=doc(x[1]);if(o){P[x[0]]={sub:"Giá spot thế giới, nhận định ngày "+(o.tieu.match(/(\d{2}\/\d{2}\/\d{4})/)||["",""])[1]+", chỉ để tham chiếu cho mảng vàng bạc vật chất.",html:the(o,x[1],x[2])}}}catch(e){}})}
+function hien(){if(!P.vang){if(!P.bac){return false}cur="bac"}R.style.display="";ST.forEach(function(x){x.style.display="none"});ve();return true}
+/* dung the ngay tu phan nhan dinh tren trang; chi tai bai chuyen muc 9 khi trang thieu kim loai nao do */
+function bd(){lay();tu();if(P.vang){if(P.bac){hien();return}}
+fetch("/index.php/wp-json/wp/v2/posts?categories=9"+A+"per_page=10"+A+"_fields=title,link,date_gmt,content").then(function(r){return r.json()}).then(function(a){a.forEach(function(p){var t=p.title.rendered;[["vang",/^Vàng/i],["bac",/^Bạc/i]].forEach(function(x){if(!P[x[0]]){if(x[1].test(t)){P[x[0]]={sub:"Khuyến nghị mới nhất, đăng lúc "+dm(p.date_gmt)+'. <a href="'+p.link+'">Xem bài đầy đủ</a>',html:p.content.rendered}}}})});hien()}).catch(function(){hien()})}
+if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",bd)}else{bd()}})();</script>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">VÀNG (giá thế giới) – Nhận định ngày 28/12/2026</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong>Xu hướng:</strong> 4H đi ngang · 1H đi ngang (tin cậy: thấp). Do giá đang sideway, chờ bán ở vùng kháng cự 3653 – 3691 hoặc chờ mua ở vùng hỗ trợ 3568 – 3590 (không mua/bán đuổi). Dừng ban đầu 1,5 ATR 4H, sau đó trailing 3 ATR, không chốt ở 1:1, chỉ chốt một phần từ 2R.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://giaodichhanghoa247.vn/wp-content/uploads/2026/12/gdhh247-vang-the-gioi-28-12-2026.jpg" alt="Biểu đồ VÀNG thế giới khung 4H"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">BẠC (giá thế giới) – Nhận định ngày 28/12/2026</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong>Xu hướng:</strong> 4H đi ngang · 1H tăng (tin cậy: thấp). Do giá đang sideway, chờ bán ở vùng kháng cự 42.990 – 43.815 hoặc chờ mua ở vùng hỗ trợ 40.715 – 41.135 (không mua/bán đuổi). Dừng ban đầu 1,5 ATR 4H, sau đó trailing 3 ATR, không chốt ở 1:1, chỉ chốt một phần từ 2R.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://giaodichhanghoa247.vn/wp-content/uploads/2026/12/gdhh247-bac-the-gioi-28-12-2026.jpg" alt="Biểu đồ BẠC thế giới khung 4H"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:html -->
+<div class="gd-rmb"><button type="button" data-for="g3">Đọc thêm ▾</button></div>
+<!-- /wp:html -->
+
+<!-- wp:group {"anchor":"g3","className":"gd-rm"} -->
+<div id="g3" class="wp-block-group gd-rm"><!-- wp:paragraph -->
+<p><strong>Vàng: chi tiết kỹ thuật</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Diễn biến giá:</strong> Phiên 24/12 tăng từ 3591 lên 3633 (biên ngày 3591 – 3663). Hiện giá 3602, thấp hơn 31 so với đóng cửa phiên 24/12.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Kháng cự / hỗ trợ 4H:</strong> kháng cự 3653 – 3691 (đỉnh swing 24/12, 21/12; test nhiều lần), 3683 – 3727 (đỉnh swing 17/12, 15/12; test nhiều lần); hỗ trợ 3568 – 3590 (đáy swing 23/12, 22/12; test nhiều lần).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Kháng cự / hỗ trợ 1H:</strong> kháng cự 3653 – 3663 (đỉnh swing 24/12; test nhiều lần), 3686 – 3691 (đỉnh swing 21/12); hỗ trợ 3568 – 3579 (đáy swing 23/12, 22/12; test nhiều lần).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Cơ sở phân tích kỹ thuật (bảng công cụ, 4H chính, 1H canh vào):</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Dow/cấu trúc (SMC), 4H:</strong> BOS↑ 3802 (swing 08/12 18h, phá 10/12 02h); CHoCH↓ 3718 (swing 10/12 02h, phá 10/12 22h); BOS↓ 3672 (swing 15/12 18h, phá 16/12 14h); BOS↓ 3661 (swing 17/12 22h, phá 18/12 14h); BOS↓ 3628 (swing 18/12 22h, phá 21/12 18h); CHoCH↑ 3614 (swing 23/12 14h, phá 24/12 02h) (Tăng)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Cấu trúc 1H (canh vào):</strong> Đi ngang; ATR 1H 14.8 (Trung tính)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>SMC/ICT:</strong> Vị trí trong biên 84 nến 4H: 12% (discount); FVG giảm 4H 3690 – 3693 (18/12 06h, còn mở) (Trung tính)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>SMA/EMA (4H):</strong> EMA20 3625, EMA50 3646, EMA200 3740; SMA20 3613; giá 3602 (Giảm)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>MACD (4H):</strong> MACD histogram 4.506 (Tăng)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>RSI14 (4H):</strong> RSI 42.5 (Giảm)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>ATR14:</strong> ATR 4H 28.3; ATR 1H 14.8 (Trung tính)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Supertrend (10;3) và EMA 1H:</strong> Supertrend 1H 3658 (giảm); EMA20 1H 3629 (Giảm)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Fibonacci:</strong> 1H: sau nhịp giảm, giá ở sát đáy nhịp, chưa hồi; 4H: sau nhịp giảm, giá ở sát đáy nhịp, chưa hồi (Cản/đỡ)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Elliott (đếm sóng 4H, 1H):</strong> 1H: sóng đẩy tăng, giá đang ở sóng 2; 4H: sóng đẩy giảm, giá đang ở sóng 3 (Trung tính)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Mô hình giá:</strong> 1H: chưa có mô hình rõ; 4H: Vai-đầu-vai ngược (đáy) (—)</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><strong>Bối cảnh thị trường</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Các yếu tố tích cực:</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Ngân hàng trung ương mua Vàng quý III tăng 42% so với cùng kỳ, cao nhất từ quý IV/2024 (Allianz GI, 22/12)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Khảo sát của Financial Times: giá Vàng bình quân dự báo cho cuối 2027 khoảng 4.500 USD/oz (25/12)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Mỹ đề nghị đàm phán trực tiếp với Iran; nếu Iran nhận lời, dầu giảm sẽ giúp lạm phát dễ hạ hơn. Iran chưa trả lời và nêu bảy điều kiện (Reuters, 28/12)</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><strong>Các yếu tố tiêu cực:</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Vàng COMEX tháng 2 giảm 0,83% về 3.616,6 USD/oz sáng 28/12 khi DXY nhích lên 106,24 từ 106,06; tuần trước là tuần giảm thứ ba liên tiếp (Yahoo Finance, TradingView)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>CME FedWatch đặt khoảng 85% khả năng Fed tăng 0,25 điểm % ở cuộc họp 26–27/01/2027; PCE lõi tháng 11 tăng 3,4% so với cùng kỳ (CME FedWatch, Bộ Thương mại Mỹ)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Lợi suất Mỹ 10 năm khoảng 5,03%, lợi suất thực 2,86%, làm tăng chi phí cơ hội giữ Vàng (Yahoo Finance 24/12, FRED 22/12); quỹ giảm mua ròng 1.259 hợp đồng còn 105.651 (CFTC, 21/12)</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Hướng tin: giảm (mức nhẹ), kỹ thuật 4H đi ngang, tin và kỹ thuật chưa đồng thuận. Nguồn: bản tin hằng ngày GDHH247 ngày 28/12/2026.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Bạc: chi tiết kỹ thuật</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Diễn biến giá:</strong> Phiên 24/12 tăng từ 41.465 lên 42.625 (biên ngày 41.455 – 42.895). Hiện giá 42.005, thấp hơn 0.620 so với đóng cửa phiên 24/12.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Kháng cự / hỗ trợ 4H:</strong> kháng cự 42.990 – 43.815 (đỉnh swing 21/12, 17/12; test nhiều lần), 43.970 – 44.455 (đỉnh swing 14/12, 11/12; test nhiều lần); hỗ trợ 40.715 – 41.135 (đáy swing 23/12, 22/12; test nhiều lần).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Kháng cự / hỗ trợ 1H:</strong> kháng cự 42.450 – 42.895 (đỉnh swing 24/12, 21/12; test nhiều lần), 43.055 – 43.060 (đỉnh swing 28/12); hỗ trợ 41.665 – 41.860 (đáy swing 24/12), 40.715 – 40.810 (đáy swing 23/12, 22/12; test nhiều lần).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Cơ sở phân tích kỹ thuật (bảng công cụ, 4H chính, 1H canh vào):</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Dow/cấu trúc (SMC), 4H:</strong> BOS↑ 46.105 (swing 08/12 06h, phá 10/12 02h); CHoCH↓ 44.675 (swing 10/12 02h, phá 10/12 22h); BOS↓ 42.710 (swing 11/12 22h, phá 14/12 14h); CHoCH↑ 43.425 (swing 15/12 22h, phá 17/12 22h); CHoCH↓ 42.120 (swing 18/12 18h, phá 21/12 18h); CHoCH↑ 41.820 (swing 23/12 06h, phá 24/12 02h) (Tăng)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Cấu trúc 1H (canh vào):</strong> Tăng (3/4 chỉ báo cùng chiều); ATR 1H 0.3645 (Tăng)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>SMC/ICT:</strong> Vị trí trong biên 84 nến 4H: 20% (discount); FVG tăng 4H 41.550 – 41.625 (23/12 22h, còn mở) (Trung tính)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>SMA/EMA (4H):</strong> EMA20 42.100, EMA50 42.480, EMA200 45.150; SMA20 41.815; giá 42.005 (Giảm)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>MACD (4H):</strong> MACD histogram 0.1362 (Tăng)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>RSI14 (4H):</strong> RSI 47.8 (Giảm)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>ATR14:</strong> ATR 4H 0.6506; ATR 1H 0.3645 (Trung tính)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Supertrend (10;3) và EMA 1H:</strong> Supertrend 1H 41.825 (tăng); EMA20 1H 42.350 (Tăng)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Fibonacci:</strong> 1H: sau nhịp giảm, hồi nông 6.7%, chưa tới vùng 23,6%; 4H: sau nhịp tăng, đang hồi 45.0% (giữa 38,2–50%) (Cản/đỡ)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Elliott (đếm sóng 4H, 1H):</strong> 1H: sóng đẩy tăng, giá đang ở sóng 2; 4H: sóng đẩy giảm, giá đang ở sóng 3 (Trung tính)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>Mô hình giá:</strong> 1H: Kênh tăng; 4H: Kênh giảm (—)</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><strong>Bối cảnh thị trường</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Các yếu tố tích cực:</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Bạc sáng 28/12 vẫn cao hơn đáy 1 năm (38,42 USD/oz) khoảng 10% (COMEX)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Quỹ đầu cơ chỉ bán ròng nhẹ 3.097 hợp đồng, bớt 162 hợp đồng so với kỳ trước (CFTC, 21/12)</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><strong>Các yếu tố tiêu cực:</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Bạc COMEX tháng 3 giảm 1,40% về 42,155 USD/oz sáng 28/12; tỷ lệ Vàng/Bạc nhích lên khoảng 85,8 lần từ 85,3 lần (COMEX)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>CME FedWatch đặt khoảng 85% khả năng Fed tăng 0,25 điểm % ở cuộc họp 26–27/01/2027 (28/12)</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Lợi suất Mỹ 10 năm khoảng 5,03%, lợi suất thực 2,86% (Yahoo Finance 24/12, FRED 22/12)</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Hướng tin: giảm (mức nhẹ), kỹ thuật 4H đi ngang, tin và kỹ thuật chưa đồng thuận. Nguồn: bản tin hằng ngày GDHH247 ngày 28/12/2026.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Nội dung trong bài mang tính chất phân tích và tham khảo thị trường, không phải khuyến nghị mua/bán cụ thể và không đảm bảo lợi nhuận. Giao dịch hàng hóa phái sinh có sử dụng đòn bẩy, tiềm ẩn rủi ro cao và có thể phát sinh thua lỗ vượt vốn ban đầu. Nhà đầu tư cần tự đánh giá mức độ rủi ro phù hợp với bản thân trước khi ra quyết định giao dịch.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Chênh lệch giá Thế giới và giá Việt Nam</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<div class="gd-pm"><style>
+.gd-pm{--c:#fff;--c2:#f5f7fa;--b:#e3e7ec;--t:#1a2233;--m:#5b6572;--g:#1e9e57;--a:#e08a00;--r:#d93636;max-width:1100px;margin:0 auto;font-family:inherit;color:var(--t)}
+.gd-pm .rw{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.gd-pm .pl{background:var(--c2);border:1px solid var(--b);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--m)}
+.gd-pm .gr{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:820px){.gd-pm .gr{grid-template-columns:1fr}}
+.gd-pm .cd{background:var(--c);border:1px solid var(--b);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.gd-pm .hd{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}.gd-pm .hd small{font-weight:400;text-transform:none;color:var(--m);font-size:12px;text-align:right}
+.gd-pm .tg{display:inline-flex;border:1px solid var(--b);border-radius:8px;overflow:hidden}.gd-pm .tg button{border:0;background:var(--c2);color:var(--m);padding:6px 12px;font-size:12px;font-weight:700;cursor:pointer}.gd-pm .tg button.on{background:#0b3d91;color:#fff}
+.gd-pm .sg{display:grid;grid-template-columns:1fr 1fr;gap:10px}.gd-pm .st{background:var(--c2);border:1px solid var(--b);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:3px}
+.gd-pm .st span{font-size:11px;font-weight:700;color:var(--m);text-transform:uppercase}.gd-pm .st b{font-size:16px}.gd-pm .st i{font-size:11px;color:var(--m);font-style:normal}
+.gd-pm .up{color:var(--g)}.gd-pm .dn{color:var(--r)}.gd-pm svg{width:100%;height:auto;display:block}
+.gd-pm .ct{font-size:12px;color:var(--m)}.gd-pm .lg{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--m)}.gd-pm .lg u{display:inline-block;width:14px;height:3px;margin-right:4px;vertical-align:middle;text-decoration:none}
+.gd-pm .df{display:grid;grid-template-columns:1fr 1fr;gap:10px}.gd-pm .df>div{display:flex;flex-direction:column}.gd-pm .df .wr{margin-top:auto}@media(max-width:560px){.df{grid-template-columns:1fr}}.gd-pm .wr{position:relative}.gd-pm .tp{position:absolute;top:4px;background:#fff;border:1px solid var(--b);border-radius:8px;padding:6px 9px;font-size:11px;box-shadow:0 4px 14px rgba(0,0,0,.12);opacity:0;pointer-events:none;white-space:nowrap}
+</style>
+<div class="rw"><span class="pl" id="pmU">…</span><span class="pl" id="pmR">…</span></div>
+<div class="gr" id="pmG"></div></div>
+<script>(function(){var D={"u":"2026-09-30T12:41:17.866564+07:00","r":25955,"silver":{"unit":"Bạc thỏi Phú Quý 999 1Kilo","i":61.201,"l":"Phú Quý","b":2148000.0,"s":2214000.0,"bk":57279857,"sk":59039852,"c":[["24/05",65675,78613],["25/05",64730,81307],["26/05",62780,79467],["27/05",63629,77333],["28/05",63320,76107],["31/05",62957,78373],["01/06",63185,78747],["02/06",61175,79040],["03/06",62148,77520],["04/06",56984,76400],["07/06",57348,70560],["08/06",54962,70400],["09/06",53351,71387],["10/06",56642,66640],["11/06",57223,66533],["14/06",58850,70720],["15/06",58892,73493],["16/06",57138,73227],["17/06",55273,72507],["18/06",54569,69867],["21/06",54749,67600],["22/06",51776,69227],["23/06",48312,64853],["24/06",48667,62427],["25/06",49783,59520],["28/06",49040,61707],["29/06",49275,60240],["30/06",49723,61493],["01/07",51282,61360],["02/07",52485,62213],["05/07",52180,64667],["06/07",50445,64373],["07/07",49033,63200],["08/07",50439,60560],["09/07",50349,61227],["12/07",48489,62133],["13/07",49368,60907],["14/07",48599,60347],["15/07",46694,60213],["16/07",47015,58880],["19/07",47452,58427],["20/07",49455,59440],["21/07",50216,61013],["22/07",48496,61333],["23/07",48952,59920],["26/07",49111,59600],["27/07",48036,60373],["28/07",48468,58453],["29/07",49614,58853],["30/07",48473,59253],["02/08",48939,58693],["03/08",50061,58960],["04/08",52187,59920],["05/08",51752,62213],["06/08",53457,62187],["09/08",55290,63253],["10/08",54402,63280],["11/08",54942,64027],["12/08",54228,64240],["13/08",54407,62933],["16/08",55327,63067],["17/08",53262,63813],["18/08",56348,62933],["19/08",57271,62613],["20/08",58009,63840],["23/08",58009,64347],["24/08",57755,63813],["25/08",57299,63333],["26/08",58262,63227],["27/08",55809,63093],["30/08",55980,60640],["31/08",53894,62773],["01/09",54946,60800],["02/09",56333,60507],["03/09",55688,61520],["06/09",55653,61627],["07/09",55303,61120],["08/09",56594,61440],["09/09",53475,61813],["10/09",54249,60960],["13/09",53195,60560],["14/09",53563,59787],["15/09",52974,59440],["16/09",54856,60960],["17/09",55725,60507],["20/09",55532,61227],["21/09",56400,61440],["22/09",54204,61147],["23/09",53708,60667],["24/09",53657,60187]]},"gold":{"unit":"Vàng miếng SJC 1L/10L/1KG (999.9), quy theo lượng (37.5g)","i":4176.5,"l":"SJC","b":140500000.0,"s":143500000.0,"bk":null,"sk":null,"c":[["16/04",4063691,4565333],["20/04",3970396,4568000],["21/04",3987024,4549333],["22/04",3948028,4533333],["23/04",3961199,4512000],["28/04",3821553,4466667],["29/04",3887450,4426667],["04/05",3833176,4434667],["05/05",3945353,4400000],["06/05",3942216,4426667],["07/05",3966216,4466667],["11/05",3966031,4405333],["12/05",3943865,4413333],["13/05",3912855,4400000],["14/05",3818971,4400000],["18/05",3769743,4368000],["19/05",3821545,4360000],["20/05",3821309,4320000],["21/05",3792936,4330667],["25/05",3791153,4320000],["26/05",3747880,4306667],["27/05",3781274,4285333],["28/05",3818874,4200000],["01/06",3774655,4226667],["02/06",3729877,4200000],["03/06",3764003,4186667],["04/06",3640026,4160000],["07/06",3641860,4005333],["08/06",3582901,3834667],["09/06",3424823,3834667],["10/06",3541883,3688000],["11/06",3548077,3690667],["15/06",3642882,4013333],["16/06",3580954,4040000],["17/06",3540032,4034667],["18/06",3494960,4034667],["22/06",3457398,3962667],["23/06",3363834,3920000],["24/06",3386896,3920000],["25/06",3438592,3898667],["29/06",3370583,3946667],["30/06",3390920,3920000],["01/07",3468214,3904000],["02/07",3512025,3957333],["06/07",3453508,4026667],["07/07",3429117,4000000],["08/07",3468369,3960000],["09/07",3465745,3973333],["13/07",3408641,3957333],["14/07",3415302,3933333],["15/07",3344556,3960000],["16/07",3378817,3952000],["20/07",3429289,3893333],["21/07",3473391,3904000],["22/07",3406122,3893333],["23/07",3408700,3733333],["27/07",3388367,3813333],["28/07",3420050,3773333],["29/07",3451111,3773333],["30/07",3402241,3778667],["03/08",3429062,3760000],["04/08",3572228,3746667],["05/08",3566740,3781333],["06/08",3651843,3805333],["10/08",3673972,3842667],["11/08",3707850,3826667],["12/08",3659695,3848000],["13/08",3681184,3848000],["17/08",3645653,3845333],["18/08",3804172,3848000],["19/08",3800728,3805333],["20/08",3871407,3893333],["24/08",3918561,4000000],["25/08",3864456,4016000],["26/08",3870696,4008000],["27/08",3746930,4000000],["31/08",3640464,3965333],["03/09",3725764,3957333],["07/09",3663425,3906667],["08/09",3702458,3909333],["09/09",3630892,3909333],["10/09",3658139,3909333],["14/09",3611430,3882667],["15/09",3586173,3874667],["16/09",3651763,3906667],["17/09",3682500,3888000],["21/09",3665809,3909333],["22/09",3605984,3864000],["23/09",3594537,3880000],["24/09",3598932,3850667]]}},RATE=D.r||25585,GL=37.5,OZ=31.1034768,el=document.getElementById('pmG'),U={silver:'luong',gold:'luong'},Z={silver:90,gold:90};
+var fv=function(n){return Math.round(n).toLocaleString('vi-VN')+' đ'},ft=function(n){return Math.abs(n)>=1e9?(n/1e9).toLocaleString('vi-VN',{maximumFractionDigits:2,minimumFractionDigits:2})+' tỷ':(n/1e6).toLocaleString('vi-VN',{maximumFractionDigits:1,minimumFractionDigits:1})+' tr'},fp=function(n){return(n>=0?'+':'')+n.toFixed(1)+'%'},fs=function(n){return(n>=0?'+':'')+fv(n)};
+function ch(id,dates,ser,fy,fyf,W,H,fill){if(W>400){var pw=document.getElementById(id).getBoundingClientRect().width;if(pw>0?pw<W:0){W=Math.round(pw);H=Math.round(pw*.62)}}var m={l:40,r:8,t:10,b:18},iw=W-m.l-m.r,ih=H-m.t-m.b,all=[].concat.apply([],ser.map(function(s){return s.v})),mn=Math.min.apply(0,all),mx=Math.max.apply(0,all),p=(mx-mn)*.12||1;mn-=p;mx+=p;
+var X=function(i){return m.l+i/(dates.length-1)*iw},Y=function(v){return m.t+(1-(v-mn)/(mx-mn))*ih},o='';
+for(var g=0;g<=3;g++){var y=m.t+g/3*ih;o+='<line x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+y+'" y2="'+y+'" stroke="#e3e7ec"/><text x="'+(m.l-5)+'" y="'+(y+3)+'" text-anchor="end" font-size="9" fill="#5b6572">'+fy(mx-g/3*(mx-mn))+'</text>'}
+[0,dates.length>>1,dates.length-1].forEach(function(i){o+='<text x="'+(i==dates.length-1?X(i)+m.r-2:X(i))+'" y="'+(H-4)+'" text-anchor="'+(i==dates.length-1?'end':'middle')+'" font-size="9" fill="#5b6572">'+dates[i]+'</text>'});
+ser.forEach(function(s){var l=s.v.map(function(v,i){return(i?'L':'M')+X(i).toFixed(1)+','+Y(v).toFixed(1)}).join(' ');if(fill)o+='<path d="'+l+' L'+X(s.v.length-1)+','+(m.t+ih)+' L'+m.l+','+(m.t+ih)+'Z" fill="'+s.c+'" opacity=".13"/>';o+='<path d="'+l+'" fill="none" stroke="'+s.c+'" stroke-width="2"'+(s.d?' stroke-dasharray="5,4"':'')+'/>'});
+o+='<line id="'+id+'L" y1="'+m.t+'" y2="'+(m.t+ih)+'" stroke="#8b95a1" stroke-dasharray="2,2" style="opacity:0"/><rect id="'+id+'H" x="0" y="'+m.t+'" width="'+W+'" height="'+ih+'" fill="transparent"/>';
+var svg=document.getElementById(id);svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.innerHTML=o;var tp=document.getElementById(id+'T'),ln=document.getElementById(id+'L');
+function sh(e){var b=svg.getBoundingClientRect(),i=Math.max(0,Math.min(dates.length-1,Math.round(((e.clientX-b.left)/b.width*W-m.l)/iw*(dates.length-1)))),x=X(i);ln.setAttribute('x1',x);ln.setAttribute('x2',x);ln.style.opacity=1;tp.innerHTML=dates[i]+ser.map(function(s){return'<br><span style="color:'+s.c+'">●</span> '+s.n+': <b>'+fyf(s.v[i])+'</b>'}).join('');tp.style.opacity=1;var l=x*b.width/W;tp.style.left=(l+tp.offsetWidth+12>b.width?l-tp.offsetWidth-8:l+8)+'px'}
+var h=document.getElementById(id+'H');h.onmousemove=sh;h.ontouchstart=h.ontouchmove=function(e){sh(e.touches[0])};h.onmouseleave=function(){ln.style.opacity=0;tp.style.opacity=0}}
+function card(k,name,color){var s=D[k],kg=(U[k]=='kg'&&(k=='gold'||s.bk)),sell=kg?(s.sk||s.s*1000/GL):s.s,buy=kg?(s.bk||s.b*1000/GL):s.b,intl=s.i/OZ*(kg?1000:GL)*RATE,df=sell-intl,pc=df/intl*100,u=kg?'VNĐ/kg':'VNĐ/lượng',cls=df>=0?'up':'dn';
+document.getElementById(k+'A').innerHTML='<div class="st"><span>'+s.l+' — Bán ra ('+u+')</span><b>'+fv(sell)+'</b></div><div class="st"><span>'+s.l+' — Mua vào ('+u+')</span><b>'+fv(buy)+'</b></div><div class="st"><span>Quốc tế quy đổi</span><b>'+fv(intl)+'</b><i>$'+s.i.toLocaleString('en-US',{minimumFractionDigits:2})+'/oz · '+RATE.toLocaleString('vi-VN')+' đ/USD</i></div><div class="st"><span>Trong nước cao hơn</span><b class="'+cls+'">'+fp(pc)+'</b><i class="'+cls+'">'+fs(df)+'</i></div>'}
+function build(){el.innerHTML='';[['silver','Bạc','#8b95a1'],['gold','Vàng','#e08a00']].forEach(function(a){var k=a[0],s=D[k],kg=(U[k]=='kg'&&(k=='gold'||!!s.bk)),q=kg?1e3:1e3*GL/1000,un=kg?'VNĐ/kg':'VNĐ/lượng';el.insertAdjacentHTML('beforeend','<div class="cd"><div class="hd"><span>'+a[1]+'</span><small>'+s.unit+'</small></div>'+'<div class="tg" id="tg'+k+'"><button data-u="luong" class="'+(U[k]=='luong'?'on':'')+'">Lượng</button><button data-u="kg" class="'+(U[k]=='kg'?'on':'')+'">Kilogram</button></div>'+'<div class="sg" id="'+k+'A"></div><div><div class="tg" id="zm'+k+'" style="margin-bottom:8px">'+[30,90,365].map(function(z){return'<button data-z="'+z+'" class="'+(Z[k]==z?'on':'')+'">'+(z==365?'1 năm':z+' ngày')+'</button>'}).join('')+'</div><div class="ct">Giá mua/bán trong nước vs quốc tế quy đổi ('+un+') · '+Math.min(Z[k],s.c.length)+' ngày, đường mua là ước lượng</div><div class="wr"><svg id="'+k+'M"></svg><div class="tp" id="'+k+'MT"></div></div><div class="lg"><span><u style="background:#1e9e57"></u>Mua vào (ước lượng)</span><span><u style="background:#e08a00"></u>Bán ra</span><span><u style="background:#d93636"></u>Quốc tế quy đổi</span></div></div><div class="df"><div><div class="ct">Chênh lệch % so với quốc tế</div><div class="wr"><svg id="'+k+'P"></svg><div class="tp" id="'+k+'PT"></div></div></div><div><div class="ct">Chênh lệch '+un+'</div><div class="wr"><svg id="'+k+'V"></svg><div class="tp" id="'+k+'VT"></div></div></div></div></div>');
+card(k);var C=s.c.slice(-Z[k]),dt=C.map(function(x){return x[0]}),it=C.map(function(x){return x[1]*q}),so=C.map(function(x){return x[2]*q}),rt=s.b/s.s,bu=so.map(function(v){return v*rt}),dv=so.map(function(v,i){return v-it[i]}),dp=dv.map(function(v,i){return v/it[i]*100}),cl=function(a){return a[a.length-1]>=0?'#1e9e57':'#d93636'};
+ch(k+'M',dt,[{v:bu,c:'#1e9e57',d:1,n:'Mua vào'},{v:so,c:'#e08a00',n:'Bán ra'},{v:it,c:'#d93636',n:'Quốc tế'}],ft,fv,600,240);ch(k+'P',dt,[{v:dp,c:cl(dp),n:'Chênh lệch'}],function(v){return v.toFixed(0)+'%'},fp,280,140,1);ch(k+'V',dt,[{v:dv,c:cl(dv),n:'Chênh lệch'}],ft,fs,280,140,1)});
+['silver','gold'].forEach(function(k){var t=document.getElementById('tg'+k);t.onclick=function(e){var u=e.target.getAttribute('data-u');if(!u||u==U[k])return;U[k]=u;[].forEach.call(t.children,function(b){b.className=b.getAttribute('data-u')==u?'on':''});build()};var z=document.getElementById('zm'+k);z.onclick=function(e){var v=+e.target.getAttribute('data-z');if(!v||v==Z[k])return;Z[k]=v;build()}})}
+build();document.getElementById('pmU').textContent='Cập nhật số liệu: '+new Date(D.u).toLocaleString('vi-VN',{hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit',year:'numeric',timeZone:'Asia/Ho_Chi_Minh'});document.getElementById('pmR').textContent='Tỷ giá quy đổi: '+RATE.toLocaleString('vi-VN')+' đ/USD (Vietcombank, trung bình mua/bán)';fetch('/index.php/wp-json/wp/v2/pages/178?_fields=content.rendered&t='+Date.now()).then(function(r){return r.json()}).then(function(j){var e=new DOMParser().parseFromString(j.content.rendered,'text/html').getElementById('gd-data');return e.textContent}).then(function(t){var n=JSON.parse(t);if(!n||!n.silver||!n.gold)return;D=n;if(n.r){RATE=n.r}build();document.getElementById('pmR').textContent='Tỷ giá quy đổi: '+RATE.toLocaleString('vi-VN')+' đ/USD (Vietcombank, trung bình mua/bán)';document.getElementById('pmU').textContent='Cập nhật số liệu: '+new Date(D.u).toLocaleString('vi-VN',{hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit',year:'numeric',timeZone:'Asia/Ho_Chi_Minh'})}).catch(function(){})})();</script>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<div class="gd-cv" id="gdCv">
+<style>
+.gd-cv{--ink:#111;--mut:#555;--line:#e3e7ec;--brand:#c80000;--tint:#fff4f4;max-width:1100px;margin:28px auto 0;font-family:Roboto,Arial,sans-serif;color:var(--ink);text-align:left}
+.gd-cv *{box-sizing:border-box}
+.gd-cv .cv-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;box-shadow:0 2px 14px rgba(200,0,0,.08)}
+.gd-cv h3.cv-t{margin:0 0 4px;font:900 22px/28px Roboto,sans-serif;color:var(--ink);text-align:center}
+.gd-cv .cv-s{margin:0 0 18px;text-align:center;font-size:13px;color:var(--mut)}
+.gd-cv .cv-m{display:flex;gap:8px;justify-content:center;margin:0 0 18px}
+.gd-cv .cv-m button{font:700 14px/1 Roboto,sans-serif;padding:10px 22px;border-radius:999px;border:1px solid #8a8080;background:#fff;color:var(--ink);cursor:pointer}
+.gd-cv .cv-m button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.gd-cv .cv-g{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gd-cv label{display:block;font:700 11px/16px Roboto,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);margin:0 0 4px}
+.gd-cv input,.gd-cv select{width:100%;height:44px;padding:0 12px;border:1px solid #cfd6de;border-radius:8px;background:#fff;font:500 16px/1 "Roboto Mono",ui-monospace,Menlo,monospace;color:var(--ink)}
+.gd-cv select{font-family:Roboto,Arial,sans-serif;font-weight:500;font-size:14px;padding:0 6px}
+.gd-cv input:focus,.gd-cv select:focus{outline:2px solid var(--brand);outline-offset:0;border-color:var(--brand)}
+.gd-cv .cv-r{margin:18px 0 0;padding:18px;border-radius:10px;background:var(--tint);border:1px solid #f3c9c9;text-align:center}
+.gd-cv .cv-r small{display:block;font-size:13px;color:var(--mut)}
+.gd-cv .cv-v{display:block;margin:4px 0;font:900 34px/42px Roboto,sans-serif;color:var(--brand);font-variant-numeric:tabular-nums}
+.gd-cv .cv-f{margin-top:6px;font:400 12px/18px "Roboto Mono",ui-monospace,Menlo,monospace;color:var(--mut)}
+.gd-cv .cv-c{margin-top:10px;font-size:14px;color:var(--ink)}
+.gd-cv .cv-c b{font-variant-numeric:tabular-nums}
+.gd-cv .up{color:#007a3d}.gd-cv .dn{color:#c80000}
+.gd-cv .cv-h{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;font-size:12px;color:var(--mut)}
+.gd-cv .cv-h button{color:#111;font:700 12px/1 Roboto,sans-serif;padding:7px 12px;border-radius:999px;border:1px solid #8a8080;background:#fff;cursor:pointer;white-space:nowrap}
+.gd-cv .cv-n{margin:12px 0 0;font-size:12px;line-height:18px;color:var(--mut)}
+@media(max-width:720px){.gd-cv .cv-g{grid-template-columns:1fr 1fr}.gd-cv .cv-v{font-size:28px;line-height:36px}.gd-cv .cv-card{padding:16px}}
+</style>
+<div class="cv-card">
+<h3 class="cv-t">Quy đổi giá thế giới sang VNĐ</h3>
+<p class="cv-s">Nhập giá vàng/bạc thế giới (USD/oz) để tự quy đổi ra giá VNĐ theo đơn vị anh/chị cần.</p>
+<div class="cv-m" id="cvM"><button type="button" data-k="silver" class="on">Bạc</button><button type="button" data-k="gold">Vàng</button></div>
+<div class="cv-g">
+<div><label for="cvP">Giá thế giới (USD/oz)</label><input id="cvP" type="text" inputmode="decimal" autocomplete="off"></div>
+<div><label for="cvR">Tỷ giá (VNĐ/USD)</label><input id="cvR" type="text" inputmode="decimal" autocomplete="off"></div>
+<div><label for="cvU">Đơn vị</label><select id="cvU"><option value="37.5">Lượng (37,5 g)</option><option value="3.75">Chỉ (3,75 g)</option><option value="1000">Kilogram</option><option value="1">Gram</option><option value="31.1034768">Ounce (oz)</option></select></div>
+<div><label for="cvQ">Số lượng</label><input id="cvQ" type="text" inputmode="decimal" autocomplete="off" value="1"></div>
+</div>
+<div class="cv-r"><small id="cvL">Giá quy đổi</small><span class="cv-v" id="cvV">—</span><div class="cv-f" id="cvF"></div><div class="cv-c" id="cvC"></div></div>
+<div class="cv-h"><span id="cvT"></span><button type="button" id="cvB">Dùng giá hiện tại</button></div>
+<p class="cv-n">Giá quy đổi chỉ mang tính tham khảo, chưa gồm thuế, phí gia công, chênh lệch mua bán và phí của đơn vị kinh doanh. 1 ounce (troy) = 31,1035 gram.</p>
+</div>
+<script>(function(){
+var OZ=31.1034768,def={silver:61.201,gold:4176.5,rate:25585,dom:{silver:2214000,gold:143500000},t:''},k='silver',touched=false,st={silver:null,gold:null},root=document.getElementById('gdCv');
+function $(i){return document.getElementById(i)}
+function num(s,mode){s=String(s).replace(/\s/g,'');if(!s)return NaN;var c=s.indexOf(','),d=s.indexOf('.');
+ if(c>=0&&d>=0){var last=Math.max(c,d);var dec=s.charAt(last);var oth=dec==','?'.':',';s=s.split(oth).join('').replace(dec,'.')}
+ else if(c>=0||d>=0){var sep=c>=0?',':'.';var parts=s.split(sep);if(parts.length>2){s=parts.join('')}else if(mode=='thou'&&/^\d{1,3}$/.test(parts[0])&&/^\d{3}$/.test(parts[1])){s=parts.join('')}else s=parts.join('.')}
+ return parseFloat(s)}
+function fv(n){return Math.round(n).toLocaleString('vi-VN')+' đ'}
+function f2(n,m){return n.toLocaleString('vi-VN',{maximumFractionDigits:m==null?3:m})}
+function calc(){var u=parseFloat($('cvU').value),pm=k=='gold'?'thou':'dec',p=num($('cvP').value,pm),r=num($('cvR').value,'thou'),q=num($('cvQ').value,'dec'),name=$('cvU').options[$('cvU').selectedIndex].text.split(' (')[0];
+ st[k]=$('cvP').value;
+ if(!(p>0)||!(r>0)||!(q>0)){$('cvV').textContent='—';$('cvF').textContent='Nhập đủ giá, tỷ giá và số lượng';$('cvC').textContent='';$('cvL').textContent='Giá quy đổi';return}
+ var per=p/OZ*u*r,tot=per*q;
+ $('cvL').textContent=(k=='gold'?'Vàng':'Bạc')+' · '+f2(q)+' '+name.toLowerCase().replace(/\b(wti|brent|fed|cpi|pce|nfp|usd|dxy|comex|gdp|etf|ppi|vix|ism|fomc|ecb|boj|spdr|s\x26p)\b/g,function(w){return w==="brent"?"Brent":(w==="fed"?"Fed":w.toUpperCase())})+' quy đổi';
+ $('cvV').textContent=fv(tot);
+ $('cvF').textContent=f2(p,3)+' USD/oz ÷ 31,1035 × '+f2(u*q,3)+' g × '+f2(r,2)+' đ/USD';
+ var c='';if(u==37.5&&def.dom[k]){var d=def.dom[k]*q,df=d-tot,pc=df/tot*100;c='Giá '+(k=='gold'?'SJC':'Phú Quý')+' bán ra hiện tại: <b>'+fv(d)+'</b> · cao hơn quốc tế quy đổi <b class="'+(df>=0?'up':'dn')+'">'+(df>=0?'+':'')+pc.toFixed(1)+'%</b>'}
+ $('cvC').innerHTML=c}
+function setDefaults(){$('cvP').value=String(def[k]).replace('.',',');$('cvR').value=def.rate.toLocaleString('vi-VN');st[k]=$('cvP').value;calc()}
+function show(){$('cvP').value=st[k]!=null?st[k]:String(def[k]).replace('.',',');calc()}
+$('cvM').onclick=function(e){var b=e.target.getAttribute('data-k');if(!b||b==k)return;st[k]=$('cvP').value;k=b;[].forEach.call($('cvM').children,function(x){x.className=x.getAttribute('data-k')==k?'on':''});show()};
+['cvP','cvR','cvQ'].forEach(function(i){$(i).addEventListener('input',function(){touched=true;calc()})});$('cvU').addEventListener('change',function(){touched=true;calc()});
+$('cvB').onclick=function(){st[k]=null;$('cvP').value=String(def[k]).replace('.',',');$('cvR').value=def.rate.toLocaleString('vi-VN');calc()};
+function tt(){$('cvT').textContent=def.t?('Giá thế giới cập nhật: '+def.t):''}
+setDefaults();tt();
+fetch('/index.php/wp-json/wp/v2/pages/178?_fields=content.rendered&t='+Date.now()).then(function(r){return r.json()}).then(function(j){var e=new DOMParser().parseFromString(j.content.rendered,'text/html').getElementById('gd-data');return JSON.parse(e.textContent)}).then(function(n){if(!n||!n.silver||!n.gold)return;def.silver=n.silver.i;def.gold=n.gold.i;def.dom={silver:n.silver.s,gold:n.gold.s};if(n.r){def.rate=n.r}def.t=new Date(n.u).toLocaleString('vi-VN',{hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit',year:'numeric',timeZone:'Asia/Ho_Chi_Minh'});if(!touched)setDefaults();else calc();tt()}).catch(function(){})})();</script>
+</div>
+<!-- /wp:html -->
+
+
+<!-- wp:heading {"style":{"spacing":{"margin":{"top":"56px"}}}} -->
+<h2 class="wp-block-heading" id="cot-vb" style="margin-top:56px">Vị thế COT (CFTC): vàng, bạc</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<style>
+.gdcot{font-family:inherit;color:#222;margin:8px 0 24px}
+.gdcot .c-sub{font-size:13px;color:#666;margin:0 0 10px;line-height:1.5}
+.gdcot .c-box{border:1px solid #e6dede;border-radius:10px;padding:14px;background:#fff}
+.gdcot .c-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.gdcot .c-row button{border:1px solid #d9d2d2;background:#fff;color:#222;border-radius:999px;padding:6px 13px;font-size:14px;cursor:pointer;font-family:inherit}
+.gdcot .c-row button.on{background:#c00000;border-color:#c00000;color:#fff;font-weight:600}
+.gdcot .c-sum{font-size:14px;line-height:1.6;margin:6px 0 10px}
+.gdcot svg{width:100%;height:auto;display:block}
+.gdcot .c-lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin:6px 0}
+.gdcot .c-lg b{width:11px;height:11px;border-radius:3px;display:inline-block;margin-right:5px;vertical-align:-1px}
+.gdcot .c-tw{overflow-x:auto}
+.gdcot table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
+.gdcot th,.gdcot td{padding:6px 8px;border-bottom:1px solid #eee;text-align:right;white-space:nowrap}
+.gdcot th:first-child,.gdcot td:first-child{text-align:left}
+.gdcot th{background:#faf7f7;font-weight:600;color:#444}
+.gdcot .up{color:#0a7a3d}.gdcot .dn{color:#c00000}
+.gdcot .c-note{font-size:13px;color:#666;margin:8px 0 0;line-height:1.55}
+</style>
+<div class="gdcot" id="gdcot-vb">
+<p class="c-sub">Báo cáo Commitments of Traders của Ủy ban Giao dịch Hàng hóa Tương lai Mỹ (CFTC). Từ 16/12/2026 CFTC công bố 2 kỳ mỗi tuần: số liệu chốt thứ Hai công bố tối thứ Tư, số liệu chốt thứ Tư công bố tối thứ Sáu (giờ Mỹ, tức sáng thứ Năm và sáng thứ Bảy giờ Việt Nam). Vị thế ròng = mua trừ bán, đơn vị hợp đồng.</p>
+<div class="c-box">
+<div class="c-row" data-r="btn"></div>
+<p class="c-sum" data-r="sum">Đang tải số liệu…</p>
+<div data-r="ch"></div>
+<div class="c-lg"><span><b style="background:#2f6db3"></b>Quỹ đầu cơ (Managed Money) ròng</span><span><b style="background:#8a8080"></b>Nhà sản xuất, thương mại ròng</span><span><b style="background:#e0a100"></b>Swap dealer ròng</span></div>
+<div class="c-tw" data-r="tb"></div>
+<p class="c-note">Quỹ đầu cơ (Managed Money): quỹ đầu tư, CTA, thường theo xu hướng giá. Nhà sản xuất, thương mại: doanh nghiệp sản xuất, chế biến, kinh doanh hàng thật, thường bán để phòng hộ. Vị thế ròng của quỹ đầu cơ ở mức cực trị (rất cao hoặc rất thấp so với 2 năm) thường đi kèm rủi ro đảo chiều. Nội dung tham khảo, không phải khuyến nghị đầu tư.</p>
+</div>
+</div>
+<script>
+(function(){
+var NH="vb",R=document.getElementById("gdcot-"+NH);if(!R){return}
+function Q(k){return R.querySelector('[data-r="'+k+'"]')}
+function nf(n){return Number(n).toLocaleString("vi-VN")}
+function sg(n){return (n>0?"+":"")+nf(n)}
+function cl(n){return n>0?"up":(n<0?"dn":"")}
+function dm(s){return s.slice(8,10)+"/"+s.slice(5,7)+"/"+s.slice(0,4)}
+fetch("/index.php/wp-json/wp/v2/pages?slug=du-lieu-cot").then(function(r){return r.json()}).then(function(a){
+var doc=new DOMParser().parseFromString(a[0].content.rendered,"text/html");var D=JSON.parse(doc.getElementById("gd-data").textContent);
+var SP=D.sp.filter(function(s){return s[2]===NH});if(!SP.length){Q("sum").textContent="Chưa có số liệu COT cho nhóm này.";return}
+var cur=SP[0][0];
+function btn(){var b=Q("btn");b.innerHTML="";SP.forEach(function(s){var e=document.createElement("button");e.type="button";e.textContent=s[1];if(s[0]===cur){e.className="on"}e.onclick=function(){cur=s[0];btn();ve()};b.appendChild(e)})}
+function ve(){
+var x=D.d[cur],n=x.d.length,i=n-1,t=SP.filter(function(s){return s[0]===cur})[0][1];
+var mm=x.mml.map(function(v,k){return v-x.mms[k]}),pm=x.pml.map(function(v,k){return v-x.pms[k]}),sw=x.swl.map(function(v,k){return v-x.sws[k]});
+var or_=x.orl.map(function(v,k){return v-x.ors[k]}),nr=x.nrl.map(function(v,k){return v-x.nrs[k]});
+var mx=Math.max.apply(null,mm),mn=Math.min.apply(null,mm),pct=mx===mn?50:Math.round((mm[i]-mn)/(mx-mn)*100);
+var s="Số liệu chốt "+dm(x.d[i])+": quỹ đầu cơ "+(mm[i]>=0?"mua ròng ":"bán ròng ")+nf(Math.abs(mm[i]))+" hợp đồng "+t+" (kỳ trước "+sg(mm[i]-mm[i-1])+")";
+s+=", nằm ở mức "+pct+"% trong biên độ 2 năm (0% là thấp nhất, 100% là cao nhất). Nhà sản xuất, thương mại ròng "+sg(pm[i])+". Tổng hợp đồng mở "+nf(x.oi[i])+" ("+sg(x.oi[i]-x.oi[i-1])+").";
+Q("sum").textContent=s;
+var W=Q("ch").getBoundingClientRect().width||700;if(W>860){W=860}var H=W<600?220:280,L=W<600?50:62,Rr=8,T=10,B=26,pw=W-L-Rr,ph=H-T-B;
+var all=mm.concat(pm,sw),hi=Math.max.apply(null,all),lo=Math.min.apply(null,all);if(lo>0){lo=0}if(hi<0){hi=0}
+var sp=(hi-lo)/4,p=Math.pow(10,Math.floor(Math.log(sp)/Math.LN10)),st=Math.ceil(sp/p)*p;hi=Math.ceil(hi/st)*st;lo=Math.floor(lo/st)*st;
+function Y(v){return T+(hi-v)/(hi-lo)*ph}function X(k){return L+(k+0.5)/n*pw}
+var o='<svg viewBox="0 0 '+W+' '+H+'" xmlns="http://www.w3.org/2000/svg" font-size="11" fill="#555">';
+for(var g=lo;g<=hi+st/2;g+=st){o+='<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+Y(g).toFixed(1)+'" y2="'+Y(g).toFixed(1)+'" stroke="'+(g===0?"#999":"#eee")+'"/><text x="'+(L-5)+'" y="'+(Y(g)+4).toFixed(1)+'" text-anchor="end">'+(Math.abs(g)>=1000?nf(Math.round(g/1000))+"K":nf(g))+'</text>'}
+var bw=Math.max(1,pw/n-1);mm.forEach(function(v,k){var y1=Y(Math.max(v,0)),y2=Y(Math.min(v,0));o+='<rect x="'+(X(k)-bw/2).toFixed(1)+'" y="'+y1.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+Math.max(0.5,y2-y1).toFixed(1)+'" fill="#2f6db3" opacity="0.85"><title>'+dm(x.d[k])+": "+sg(v)+'</title></rect>'});
+function ln(a,c){var d="";a.forEach(function(v,k){d+=(k?"L":"M")+X(k).toFixed(1)+" "+Y(v).toFixed(1)+" "});return '<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="1.6"/>'}
+o+=ln(pm,"#8a8080")+ln(sw,"#e0a100");
+[0,Math.floor(n/2),n-1].forEach(function(k){o+='<text x="'+X(k).toFixed(1)+'" y="'+(H-8)+'" text-anchor="'+(k===0?"start":(k===n-1?"end":"middle"))+'">'+dm(x.d[k])+'</text>'});
+Q("ch").innerHTML=o+"</svg>";
+var rows=[["Quỹ đầu cơ (Managed Money)",x.mml,x.mms],["Nhà sản xuất, thương mại",x.pml,x.pms],["Swap dealer",x.swl,x.sws],["Tổ chức khác",x.orl,x.ors],["Nhỏ lẻ (không báo cáo)",x.nrl,x.nrs]];
+var h='<table><tr><th>Nhóm</th><th>Mua</th><th>Bán</th><th>Ròng</th><th>Thay đổi ròng so với kỳ trước</th><th>% hợp đồng mở</th></tr>';
+rows.forEach(function(r){var nt=r[1][i]-r[2][i],nt0=r[1][i-1]-r[2][i-1];h+="<tr><td>"+r[0]+"</td><td>"+nf(r[1][i])+"</td><td>"+nf(r[2][i])+'</td><td class="'+cl(nt)+'">'+sg(nt)+'</td><td class="'+cl(nt-nt0)+'">'+sg(nt-nt0)+"</td><td>"+(x.oi[i]?Math.round((r[1][i]+r[2][i])/2/x.oi[i]*100):0)+"%</td></tr>"});
+Q("tb").innerHTML=h+"</table>"}
+btn();ve();var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(ve,150)})
+}).catch(function(){Q("sum").textContent="Chưa tải được số liệu COT, bạn vui lòng tải lại trang."})})();
+</script>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<div class="gd-chuyen" style="border:1px solid #e6dede;border-left:4px solid #c00000;border-radius:10px;padding:14px 16px;margin:10px 0 26px;background:#fffafa"><div style="font-weight:700;font-size:17px;margin:0 0 4px">Phân tích định lượng vàng bạc</div><div style="font-size:14px;color:#444;line-height:1.55;margin:0 0 8px">Phản ứng giá vàng bạc trước tin kinh tế Mỹ, kiểm chứng giả thuyết, các giai đoạn lớn từ 1970, tương quan với giá dầu và lịch sử lãi suất Fed (EFFR) đã chuyển sang trang riêng.</div><a href="/kim-loai-quy/phan-tich-dinh-luong/" style="color:#c00000;font-weight:600">Xem trang Phân tích định lượng vàng bạc →</a></div>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size"><em>Nội dung tham khảo, không phải khuyến nghị mua/bán cụ thể. Nhà đầu tư tự chịu trách nhiệm với quyết định giao dịch của mình.</em></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<!-- gd:bang-dien-thoai:start -->
+<style>
+@media(max-width:600px){
+table.gd-the,table.gd-the tbody{display:block;width:100%;min-width:0!important}
+table.gd-the tr.gd-hd{display:none}
+table.gd-the tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;padding:10px 2px;border-bottom:1px solid #e6e6e6}
+table.gd-the td{display:block;border:0!important;padding:0!important;text-align:left!important;white-space:normal!important;font-size:13px;line-height:1.45}
+table.gd-the td:before{content:attr(data-l);display:block;font-size:11px;color:#888;line-height:1.3}
+table.gd-the td:nth-child(1){grid-column:1/-1;font-weight:700;font-size:14px}
+table.gd-the td:nth-child(1):before{display:none}
+table.gd-the.gd-bc td:nth-child(2){grid-column:1/-1;color:#444}
+table.gd-the.gd-bc td:nth-child(2):before{display:none}
+table.gd-the.gd-4 tr{grid-template-columns:repeat(4,1fr);gap:4px 8px}
+table.gd-the small{display:block}
+}
+</style>
+<script>
+(function(){
+var M=[["gddd","gd-bc"],["gddu","gd-bc"],["gdera","gd-bc"],["cr-tb","gd-4"]];
+function lam(id,k){var el=document.getElementById(id);if(!el){return}var tb=el.querySelector("table");if(!tb){return}
+if(tb.className.indexOf("gd-the")>=0){return}
+var tr=tb.querySelectorAll("tr"),hd=null;if(!tr.length){return}
+if(tr[0].querySelector("th")){hd=[].map.call(tr[0].children,function(c){return c.textContent.trim()});tr[0].className+=" gd-hd"}
+if(!hd){return}
+[].forEach.call(tr,function(r,i){if(i===0){return}[].forEach.call(r.children,function(c,j){c.setAttribute("data-l",hd[j]||"")})});
+tb.className+=" gd-the "+k}
+function chay(){M.forEach(function(m){lam(m[0],m[1])})}
+chay();
+var ob=new MutationObserver(function(){chay()});
+M.forEach(function(m){var el=document.getElementById(m[0]);if(el){ob.observe(el,{childList:true,subtree:true})}});
+})();
+</script>
+<!-- gd:bang-dien-thoai:end -->
+<!-- /wp:html -->
