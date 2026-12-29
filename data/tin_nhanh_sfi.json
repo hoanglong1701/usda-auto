@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16897,
+  "SFI Thông tin FA": 16898,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2331
  },
  "hash": [
-  "bc70fff40df5",
   "57a6b52f8743",
   "f0ba5ce1bff1",
   "c40e3cd22982",
@@ -3009,11 +3008,11 @@
   "0424b183e006",
   "532018d2c874",
   "a0e9346f20fc",
-  "aa7b5920c8c8"
+  "aa7b5920c8c8",
+  "3328c700881d"
  ],
- "luot": "2026-12-29 15:51",
+ "luot": "2026-12-29 15:55",
  "bai": [
-  "08:30 Vĩ mô 9322: Lợi nhuận của các doanh nghiệp công nghiệp quy mô lớn Trung Quốc đạt 7,455 nghìn tỷ nhân dân tệ trong 11 tháng đầu năm, tăng 14,8% so với cùng kỳ năm trước…",
   "08:41 Kim loại 9323: NBS: Nhu cầu phi co giãn từ các ngành mới nổi gồm năng lượng mới và AI thúc đẩy lợi nhuận chuỗi cung ứng kim loại màu và hóa dầu tăng nhanh",
   "09:35 Nguyên liệu công nghiệp 9324: Giá cà phê Việt Nam giảm nhẹ, 27/12/2026 4,5 EUR/kg FOB",
   "11:17 Nông sản 9325: Sản lượng lúa mì Ấn Độ có thể giảm 110 lakh tấn, nhưng đậu chickpea là mối lo lớn hơn",
@@ -3212,6 +3211,7 @@
   "15:32 Vĩ mô 9659: Bộ Tài chính Trung Quốc cùng năm cơ quan khác mở rộng đối tượng được hưởng trợ cấp lãi suất cho các khoản vay, bao gồm vay phục vụ du lịch và dịch vụ nhà ở của…",
   "15:32 Nông sản 9660: Giá đậu tương trên thị trường toàn cầu tăng nhẹ, 29/12/2026 ở mức 0,82 EUR/kg FOB, do thời tiết Nam Mỹ hỗn hợp và nhu cầu ổn định từ Trung Quốc",
   "15:45 Năng lượng 9661: Giá dầu cọ tăng phiên thứ ba liên tiếp nhờ các loại dầu thực vật cạnh tranh và dầu thô đi lên",
-  "15:49 Năng lượng 9662: Bộ trưởng Dầu mỏ Iran cho biết chương trình tiết kiệm năng lượng đã giảm lượng tiêu thụ khí tự nhiên dân dụng trung bình khoảng 70 triệu mét khối"
+  "15:49 Năng lượng 9662: Bộ trưởng Dầu mỏ Iran cho biết chương trình tiết kiệm năng lượng đã giảm lượng tiêu thụ khí tự nhiên dân dụng trung bình khoảng 70 triệu mét khối",
+  "15:52 Vĩ mô 9664: Ngân hàng Trung ương Nga công bố kế hoạch can thiệp ngoại hối 1H 2027, theo đó sẽ bán ngoại tệ trị giá 1,97 tỷ rúp mỗi ngày, bên cạnh các đợt can thiệp thị…"
  ]
 }
