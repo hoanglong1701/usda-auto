@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16849,
+  "SFI Thông tin FA": 16850,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2319
  },
  "hash": [
-  "3c2bfb3dfc91",
   "70d6c57e12e1",
   "f702e708f224",
   "c136dff64222",
@@ -3009,11 +3008,11 @@
   "c86bf3294084",
   "dca60db9a646",
   "ade6c36a0962",
-  "5ed5601560e9"
+  "5ed5601560e9",
+  "0ba0bf2cd55d"
  ],
- "luot": "2026-12-29 12:05",
+ "luot": "2026-12-29 12:07",
  "bai": [
-  "21:45 Năng lượng 9267: Ghalibaf: Lệnh phong tỏa của Mỹ có thể tạm thời kìm hãm xuất khẩu dầu Iran",
   "22:00 Kim loại 9268: Phố Wall chứng kiến ​​​​vàng phục hồi vào năm 2027, với một số ngân hàng dự báo sẽ quay trở lại mức 5.000 USD",
   "22:01 Nguyên liệu công nghiệp 9269: Phần lớn các hợp đồng giao dịch sôi động nhất trên thị trường hợp đồng tương lai nội địa Trung Quốc tăng khi đóng cửa phiên 11 giờ tối (11 p.m.)",
   "23:02 Năng lượng 9270: Cơ quan Thương mại Hàng hải Anh (UKMTO) ghi nhận một sự cố cách Jubail, Saudi Arabia 66 hải lý về phía đông bắc",
@@ -3212,6 +3211,7 @@
   "11:08 Nguyên liệu công nghiệp 9606: Dầu cọ thô nhận thấy đà mua duy trì, có thể hướng tới mức 4900 RM",
   "11:17 Năng lượng 9607: Lực lượng Vệ binh Cách mạng Hồi giáo Iran cho biết ba tàu chở dầu đã phát nổ ở phía tây eo biển Hormuz và phía bắc cảng Khasab",
   "11:50 Năng lượng 9619: Qatar Gas Transport xác nhận tàu LNG BU SAMRA bị nhiều vật thể không xác định tấn công khi đi qua eo biển Hormuz",
-  "11:56 Nông sản 9620: Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công hạ tầng cảng tại vùng Odesa, Ukraine"
+  "11:56 Nông sản 9620: Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công hạ tầng cảng tại vùng Odesa, Ukraine",
+  "12:05 Năng lượng 9621: Hàn Quốc tìm cách đạt thỏa thuận với Mỹ về nhiên liệu cho tàu ngầm chạy bằng năng lượng hạt nhân càng sớm càng tốt"
  ]
 }
