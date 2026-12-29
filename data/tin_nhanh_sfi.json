@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16942,
+  "SFI Thông tin FA": 16943,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2337
  },
  "hash": [
-  "def11907a51f",
   "919959e87418",
   "559af6c08874",
   "063b7a3186de",
@@ -3009,11 +3008,11 @@
   "2d75489dbcf7",
   "8da80b8182e0",
   "711fccf8d2dc",
-  "ad52de230acb"
+  "ad52de230acb",
+  "9a6b1f8e04a9"
  ],
- "luot": "2026-12-29 21:10",
+ "luot": "2026-12-29 21:15",
  "bai": [
-  "09:41 Năng lượng 9354: Petroecuador nối lại xuất khẩu dầu thô từ nhà máy lọc dầu Esmeraldas sau sự cố khẩn cấp",
   "09:50 Kim loại 9355: Giá vàng giao ngay giảm 1% trong ngày xuống 3.600,59 USD/ounce",
   "10:16 Vĩ mô 9380: Chủ tịch Cơ quan Việc làm Liên bang Đức cho biết thị trường lao động sẽ tiếp tục yếu trong năm 2027",
   "10:30 Nguyên liệu công nghiệp 9401: Chốt phiên sáng, đa số hợp đồng tương lai nội địa giao dịch sôi động nhất giảm",
@@ -3212,6 +3211,7 @@
   "20:39 Năng lượng 9686: Ngân hàng trung ương UAE dự báo GDP ngành dầu khí tăng gần 20% năm tới, GDP thực tế tăng 9,4%",
   "20:44 Vĩ mô 9687: Tinubu (Tổng thống Nigeria): Ngân sách dự kiến tăng trưởng GDP 4,8% trong năm tới",
   "20:56 Năng lượng 9688: Ghalibaf (Chủ tịch Quốc hội Iran): Cải thiện hiệu suất năng lượng có thể tiết kiệm tương đương 1,8 triệu thùng dầu thô mỗi ngày",
-  "21:05 Năng lượng 9689: TASS: Bộ Tài chính Nga đang xem xét thay đổi cơ chế trợ cấp nhiên liệu"
+  "21:05 Năng lượng 9689: TASS: Bộ Tài chính Nga đang xem xét thay đổi cơ chế trợ cấp nhiên liệu",
+  "21:12 Vĩ mô 9690: Trung Quốc sẽ duy trì mức thuế nhập khẩu thấp đối với hạt lanh, hạt hướng dương và khô dầu hạt có dầu trong năm 2027"
  ]
 }
