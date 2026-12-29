@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16971,
+  "SFI Thông tin FA": 16972,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2342
+  "SFI Thông tin Nông sản": 2343
  },
  "hash": [
-  "fbfdcf978e2e",
   "d8cbb7dfed85",
   "351235723b7c",
   "3b8b9196e225",
@@ -3009,11 +3008,11 @@
   "3da165ae13dc",
   "688db779e05e",
   "4fbd2180d6f0",
-  "270fa832578a"
+  "270fa832578a",
+  "f835716172e0"
  ],
- "luot": "2026-12-30 01:25",
+ "luot": "2026-12-30 01:30",
  "bai": [
-  "13:36 Năng lượng 9423: Một số nhà máy lọc dầu châu Á tìm kiếm cơ chế bảo vệ mạnh hơn trong hợp đồng cung cấp dầu thô năm 2027",
   "13:45 Vĩ mô 9424: Quỹ ETF Harvest CSI 500 (159922) ghi nhận giá trị giao dịch vượt 5,5 tỷ nhân dân tệ, gấp hơn 20 lần phiên trước và lập kỷ lục",
   "13:52 Nông sản 9425: Giá lúa mì giảm tại Biển Đen và EU, 28/12/2026",
   "13:52 Nguyên liệu công nghiệp 9426: Giá bông giảm tại Ấn Độ, 28/12/2026",
@@ -3212,6 +3211,7 @@
   "01:04 Vĩ mô 9703: Lợi suất cao nhất trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 7 năm đạt 4,985%, tăng từ mức 4,71% trước đó",
   "01:18 Vĩ mô 9704: Chỉ số USD (DXY) tăng lên 106,789, cao nhất kể từ tháng 3/2025",
   "01:19 Vĩ mô 9705: Tỷ giá EUR/USD giảm xuống 1,0624, thấp nhất kể từ tháng 3/2025",
-  "01:23 Nông sản 9706: Thị trường ngũ cốc CBOT: Nông dân North Dakota giành chiến thắng đầu tiên trong cuộc thi năng suất lúa mì quốc gia với 131 giạ/mẫu Anh"
+  "01:23 Nông sản 9706: Thị trường ngũ cốc CBOT: Nông dân North Dakota giành chiến thắng đầu tiên trong cuộc thi năng suất lúa mì quốc gia với 131 giạ/mẫu Anh",
+  "01:28 Nông sản 9707: ANEC dự báo xuất khẩu đậu tương của Brazil năm 2026 sẽ đạt mức kỷ lục 113,9 triệu tấn, tăng từ 108,7 triệu tấn năm 2025"
  ]
 }
