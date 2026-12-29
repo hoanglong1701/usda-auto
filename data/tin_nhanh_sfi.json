@@ -5,16 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16838,
+  "SFI Thông tin FA": 16843,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2316
+  "SFI Thông tin Nông sản": 2318
  },
  "hash": [
-  "381787fdbad0",
-  "3929c2349ddb",
-  "1c6d20f2af27",
-  "818cb5872247",
-  "4aa7859613c9",
   "4f29b3618daa",
   "d87c18323d1b",
   "0731390a92e9",
@@ -3009,15 +3004,15 @@
   "69301b2401ce",
   "0dcf74f379a3",
   "baed1a7ec50d",
-  "1a4509e64fad"
+  "1a4509e64fad",
+  "4d81f757b828",
+  "f218ad5ff4a1",
+  "45dd287b204c",
+  "a51602ebb4cb",
+  "23a55fbdbef7"
  ],
- "luot": "2026-12-29 10:40",
+ "luot": "2026-12-29 10:59",
  "bai": [
-  "19:39 Năng lượng 9258: Phát ngôn viên IRGC cho biết xuất khẩu dầu thô chiếm dưới 10% sản lượng kinh tế của Iran",
-  "19:47 Năng lượng 9259: Phát ngôn viên IRGC Mohebbi cho biết Iran sẽ nhắm vào các trung tâm dữ liệu AI của Mỹ nếu Mỹ không kích trở lại",
-  "19:58 Năng lượng 9260: Tàu chở nhiên liệu bị không kích tại cảng Ras Isa, Yemen",
-  "20:00 Vĩ mô 9261: Giá các hợp đồng tương lai trong nước Trung Quốc chủ yếu giảm khi mở phiên đêm",
-  "20:47 Năng lượng 9262: Chính phủ Nga cho biết thiết bị mới tại các nhà máy dầu sẽ giúp tăng nguồn cung nhiên liệu",
   "20:47 Năng lượng 9263: Nga cho biết các thiết bị lọc dầu mới có thể làm dịu tình trạng thiếu nhiên liệu trong nước",
   "21:22 Nguyên liệu công nghiệp 9264: Hợp đồng tương lai cà phê giữ vùng hỗ trợ 287,88 nhờ lực mua và chỉ báo Stoch RSI ở vùng quá bán",
   "21:28 Nguyên liệu công nghiệp 9265: Giá đường thô kỳ hạn giảm do lực bán chiếm ưu thế và điều kiện kỹ thuật quá bán",
@@ -3212,6 +3207,11 @@
   "09:12 Kim loại 9596: Thiếc trên LME giảm hơn 6% trong phiên xuống 39.400 USD/tấn",
   "09:23 Năng lượng 9597: Theo Kpler, các cuộc không kích của Mỹ vào Cuba ít có khả năng tác động đáng kể tới thị trường dầu toàn cầu trong ngắn hạn",
   "10:30 Vĩ mô 9599: Giá các hợp đồng tương lai trong nước Trung Quốc giảm rộng khi giữa phiên",
-  "10:38 Nguyên liệu công nghiệp 9600: MPOB sẽ công bố triển vọng ngành dầu cọ 2027, chuyên gia toàn cầu bàn về triển vọng thị trường và giá"
+  "10:38 Nguyên liệu công nghiệp 9600: MPOB sẽ công bố triển vọng ngành dầu cọ 2027, chuyên gia toàn cầu bàn về triển vọng thị trường và giá",
+  "10:43 Nguyên liệu công nghiệp 9601: Ấn Độ tăng nhập khẩu đường không thuế sau khi giá toàn cầu giảm mạnh",
+  "10:46 Vĩ mô 9602: Zhongtai Securities: Trợ cấp lãi suất thế chấp diện rộng có thể đẩy nhanh tiêu thụ tồn kho nhà ở",
+  "10:49 Vĩ mô 9603: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm tăng 5 điểm cơ bản lên 2,770%",
+  "10:57 Nguyên liệu công nghiệp 9604: Ấn Độ mở rộng nhập khẩu đường miễn thuế giữa rủi ro về sản lượng khi giá toàn cầu giảm",
+  "10:58 Vĩ mô 9605: Thâm Quyến bắt đầu trợ cấp tiêu dùng từ ngày 1/1"
  ]
 }
