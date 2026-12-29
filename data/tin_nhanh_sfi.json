@@ -5,15 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16887,
+  "SFI Thông tin FA": 16893,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2330
+  "SFI Thông tin Nông sản": 2331
  },
  "hash": [
-  "233f1176afc8",
-  "2ad6f6dc372d",
-  "26ad938f7cc2",
-  "e2d163753e72",
   "8d8e694ed0af",
   "07643fcdc28e",
   "bc70fff40df5",
@@ -3009,14 +3005,14 @@
   "9ae92c97ab9b",
   "c6b0cd95d590",
   "d193f30c283f",
-  "1576c3e7bf87"
+  "1576c3e7bf87",
+  "4ce99c01c150",
+  "b9aef2455525",
+  "0424b183e006",
+  "532018d2c874"
  ],
- "luot": "2026-12-29 15:25",
+ "luot": "2026-12-29 15:35",
  "bai": [
-  "01:13 Năng lượng 9315: Petroecuador tạm dừng hoạt động nhà máy lọc dầu lớn nhất Ecuador do lũ lụt",
-  "02:04 Nông sản 9316: Xuất khẩu gạo được dự báo tăng cả về khối lượng lẫn giá trị trong năm 2026, theo kế hoạch phát triển thị trường tương lai của Bộ Công Thương",
-  "04:56 Nguyên liệu công nghiệp 9318: Tòa án Môi trường Chile gia hạn đình chỉ mỏ đồng Los Bronces đến ngày 15/01",
-  "06:01 Nông sản 9319: Đậu tương trên đà tăng tuần thứ ba liên tiếp",
   "07:01 Kim loại 9320: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 23/12/2026",
   "07:18 Nông sản 9321: Nga cho biết đã tấn công cơ sở hạ tầng trên khắp Ukraine sau khi lệnh ngừng bắn 48 giờ kết thúc",
   "08:30 Vĩ mô 9322: Lợi nhuận của các doanh nghiệp công nghiệp quy mô lớn Trung Quốc đạt 7,455 nghìn tỷ nhân dân tệ trong 11 tháng đầu năm, tăng 14,8% so với cùng kỳ năm trước…",
@@ -3212,6 +3208,10 @@
   "14:39 Kim loại 9652: Theo Citigroup, giá quặng sắt khác biệt so với lô hàng của các nhà cung cấp phi truyền thống",
   "15:08 Vĩ mô 9653: Lợi suất trái phiếu chính phủ Anh kỳ hạn 20 và 30 năm tăng 6 điểm cơ bản, lên mức cao nhất kể từ ngày 07/12",
   "15:14 Năng lượng 9654: Iran tăng cường phối hợp Bộ Ngoại giao – Bộ Dầu mỏ để hỗ trợ xuất khẩu dầu khí",
-  "15:20 Nông sản 9656: Giá lúa mì tại châu Âu giảm, 29/12/2026 0,235 EUR/kg FOB"
+  "15:20 Nông sản 9656: Giá lúa mì tại châu Âu giảm, 29/12/2026 0,235 EUR/kg FOB",
+  "15:28 Vĩ mô 9657: Bộ Tài chính Trung Quốc cùng năm cơ quan khác gia hạn trợ cấp lãi suất cho bốn loại khoản vay đến hết năm 2027",
+  "15:31 Vĩ mô 9658: Trung Quốc mở rộng đối tượng cho vay được hưởng trợ cấp lãi suất với doanh nghiệp nhỏ, dịch vụ và tiêu dùng",
+  "15:32 Vĩ mô 9659: Bộ Tài chính Trung Quốc cùng năm cơ quan khác mở rộng đối tượng được hưởng trợ cấp lãi suất cho các khoản vay, bao gồm vay phục vụ du lịch và dịch vụ nhà ở của…",
+  "15:32 Nông sản 9660: Giá đậu tương trên thị trường toàn cầu tăng nhẹ, 29/12/2026 ở mức 0,82 EUR/kg FOB, do thời tiết Nam Mỹ hỗn hợp và nhu cầu ổn định từ Trung Quốc"
  ]
 }
