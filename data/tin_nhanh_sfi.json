@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16821,
+  "SFI Thông tin FA": 16822,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2313
  },
  "hash": [
-  "6b414093a620",
   "49264f643595",
   "02a60daa33ac",
   "e5ec65823ec2",
@@ -3009,11 +3008,11 @@
   "5275f0bffb1e",
   "57fb71ca2a44",
   "603b15371fc7",
-  "1c50944e2d32"
+  "1c50944e2d32",
+  "fd27f3382d5c"
  ],
- "luot": "2026-12-29 07:45",
+ "luot": "2026-12-29 07:50",
  "bai": [
-  "17:12 Vĩ mô 9248: PBOC đánh giá thị trường trái phiếu từ góc độ an toàn vĩ mô, giám sát chặt chẽ giao dịch bất hợp lý của các nhà đầu tư lớn",
   "17:13 Vĩ mô 9249: Theo PBoC, đánh giá cường độ, tốc độ và thời gian thực thi chính sách dựa trên điều kiện trong nước và quốc tế",
   "17:14 Vĩ mô 9250: Theo PBoC, tăng cường hệ thống ổn định thị trường vốn, cung cấp hỗ trợ thanh khoản dồi dào",
   "17:14 Vĩ mô 9251: Theo PBoC, duy trì đồng nhân dân tệ về cơ bản ổn định ở mức hợp lý, cân bằng",
@@ -3212,6 +3211,7 @@
   "06:28 Kim loại 9560: Giá vàng giao ngay vượt 3.600 USD/oz, tăng 0,18% trong phiên",
   "06:33 Năng lượng 9561: Theo Bộ Tư lệnh Trung ương Mỹ, phá hủy UAV trên biển của Iran bị nghi cài mìn ở eo biển Hormuz",
   "07:12 Kim loại 9562: CITIC Securities dự báo Mỹ có thể chạm trần nợ một lần nữa vào tháng 2-3/2027",
-  "07:13 Năng lượng 9563: CITIC Securities dự báo Brent giao dịch ở mức cao trong khoảng 85-90 USD/thùng vào tháng 1/2027"
+  "07:13 Năng lượng 9563: CITIC Securities dự báo Brent giao dịch ở mức cao trong khoảng 85-90 USD/thùng vào tháng 1/2027",
+  "07:47 Kim loại 9565: Vàng nhích lên khi nhà đầu tư chờ biên bản họp Fed để tìm manh mối về lãi suất"
  ]
 }
