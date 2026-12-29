@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16828,
+  "SFI Thông tin FA": 16829,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2314
  },
  "hash": [
-  "932b3bdee29a",
   "38c6d71d8d06",
   "1cbaed155e00",
   "5930e582da11",
@@ -3009,11 +3008,11 @@
   "fd27f3382d5c",
   "04fc5d7a8972",
   "fa1a71b2e249",
-  "e002e65924c2"
+  "e002e65924c2",
+  "fec2393c8be9"
  ],
- "luot": "2026-12-29 08:50",
+ "luot": "2026-12-29 08:55",
  "bai": [
-  "18:02 Vĩ mô 9252: Bộ Chính trị Trung Quốc tổ chức cuộc họp sinh hoạt dân chủ do Xi Jinping chủ trì",
   "18:40 Nông sản 9253: Việt Nam dự kiến có hơn 8,2 triệu tấn gạo sẵn sàng xuất khẩu trong năm 2027",
   "18:45 Năng lượng 9254: Phát ngôn viên IRGC cho biết chưa hơn 10% nền kinh tế Iran phụ thuộc vào xuất khẩu dầu thô",
   "18:53 Năng lượng 9255: Theo hai nguồn quân sự, một cuộc không kích đã nhắm vào một tàu đang cố dỡ dầu tại cảng Ras Isa (Yemen) mà không có sự cho phép trước",
@@ -3212,6 +3211,7 @@
   "07:47 Kim loại 9565: Vàng nhích lên khi nhà đầu tư chờ biên bản họp Fed để tìm manh mối về lãi suất",
   "08:00 Kim loại 9566: Phần lớn các hợp đồng tương lai nội địa giao dịch sôi động nhất giảm giá khi mở cửa",
   "08:21 Vĩ mô 9592: PBOC đã thực hiện 103 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm, với lãi suất hoạt động không đổi ở mức 1,25%",
-  "08:24 Vĩ mô 9593: PBOC báo cáo lỗ ròng 153 tỷ nhân dân tệ thông qua các hợp đồng repo ngược"
+  "08:24 Vĩ mô 9593: PBOC báo cáo lỗ ròng 153 tỷ nhân dân tệ thông qua các hợp đồng repo ngược",
+  "08:51 Năng lượng 9594: Giá dầu nhích lên khi các cuộc tấn công ở eo biển Hormuz làm gia tăng lo ngại về nguồn cung"
  ]
 }
