@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16921,
+  "SFI Thông tin FA": 16922,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2334
+  "SFI Thông tin Nông sản": 2335
  },
  "hash": [
-  "79e006df4e07",
   "e67f9494056e",
   "808133d1395a",
   "e1688128c1de",
@@ -3009,11 +3008,11 @@
   "8049541a70b0",
   "8fa9ee0d4f5f",
   "86a097d87c0a",
-  "925bc3b6e80f"
+  "925bc3b6e80f",
+  "5c767055617d"
  ],
- "luot": "2026-12-29 19:40",
+ "luot": "2026-12-29 19:45",
  "bai": [
-  "06:53 Vĩ mô 9338: Tóm tắt BOJ: một thành viên cho biết vẫn còn khoảng cách đáng kể trước khi điều kiện tài chính trở nên hạn chế",
   "06:53 Vĩ mô 9339: Một thành viên cho rằng cần ưu tiên kiềm chế lạm phát để kích thích tiêu dùng",
   "06:54 Vĩ mô 9340: Tóm tắt BOJ: một thành viên cho biết tập trung vào việc liệu triển vọng tăng lãi suất toàn cầu có còn tồn tại trong năm tới hay không",
   "06:55 Vĩ mô 9341: Tóm tắt BOJ: Một thành viên cho biết ngân hàng trung ương không nên có quan điểm cố định về thời gian, tốc độ tăng lãi suất",
@@ -3212,6 +3211,7 @@
   "18:23 Kim loại 9675: Giao dịch thưa thớt dịp nghỉ lễ có thể khuếch đại biến động của USD; kỳ vọng tăng lãi suất hỗ trợ triển vọng ngắn hạn",
   "18:33 Vĩ mô 9676: Lợi suất trái phiếu chính phủ 10 năm của Đức tăng lên 3,321%, cao nhất trong gần bốn tuần",
   "19:03 Kim loại 9677: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,38% xuống 772,5 nhân dân tệ/gram, trong khi bạc T+D tăng 0,38% lên 10.066 nhân dân tệ/kg vào đầu phiên…",
-  "19:06 Nông sản 9678: AgResource Brasil dự báo sản lượng đậu tương Brazil niên vụ 2026/27 đạt 176,7 triệu tấn, giảm so với ước tính trước đó là 179 triệu tấn"
+  "19:06 Nông sản 9678: AgResource Brasil dự báo sản lượng đậu tương Brazil niên vụ 2026/27 đạt 176,7 triệu tấn, giảm so với ước tính trước đó là 179 triệu tấn",
+  "19:43 Nguyên liệu công nghiệp 9679: Chile cho biết không có rò rỉ mới nào tại mỏ đồng của Anglo American"
  ]
 }
