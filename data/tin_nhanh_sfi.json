@@ -5,17 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16986,
+  "SFI Thông tin FA": 16992,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2347
  },
  "hash": [
-  "71bb0f6fb270",
-  "6a88f084e1ce",
-  "384424e25a77",
-  "edfaabeb1e0d",
-  "259a63c4c3d8",
-  "7c78b9660ef7",
   "ba119f67bf0e",
   "50d60a9e8f9d",
   "0b83a5db00a8",
@@ -3009,16 +3003,16 @@
   "24fb34ffd314",
   "a61a5f4ba3e9",
   "7cfef48c2b04",
-  "8a315ed393b3"
+  "8a315ed393b3",
+  "e5a427d4f8b5",
+  "f1275302c976",
+  "aeb9f96730c7",
+  "d615f18c1da7",
+  "3fae4fdbc024",
+  "f0ba54cbd891"
  ],
- "luot": "2026-12-30 04:40",
+ "luot": "2026-12-30 04:45",
  "bai": [
-  "14:53 Năng lượng 9436: Novak (Phó Thủ tướng Nga): Nga sẽ cung cấp LNG cho các nước khác",
-  "14:56 Nông sản 9437: Nhập khẩu đậu tương của Trung Quốc từ Mỹ tăng mạnh khi lô hàng từ Brazil giảm",
-  "14:57 Nguyên liệu công nghiệp 9438: Giá cà phê tăng mạnh, Việt Nam kỳ vọng đạt sản lượng kỷ lục",
-  "15:20 Nguyên liệu công nghiệp 9439: Các nhà máy đường Ấn Độ có thể chỉ sử dụng 67% công suất sản xuất ethanol",
-  "15:21 Nông sản 9440: Đảng Jamaat-i-Islami (Pakistan) tổ chức biểu tình phản đối giá bột mì tăng, hạn chế vận chuyển lúa mì và tình trạng mất điện",
-  "15:41 Vĩ mô 9441: Trung Quốc điều chỉnh thuế suất và danh mục đối với một số hàng hóa từ năm 2027",
   "15:45 Năng lượng 9442: Truyền hình nhà nước Iran: đàm phán sẽ bắt đầu và eo biển Hormuz sẽ mở lại nếu đáp ứng bảy điều kiện của Iran",
   "15:57 Nông sản 9443: Giá ngô tại Ukraine và EU phân hóa, 28/12/2026",
   "15:58 Nguyên liệu công nghiệp 9444: Giá dầu cọ tăng do kế hoạch dùng diesel sinh học của Indonesia, ngày 28/12/2026",
@@ -3212,6 +3206,12 @@
   "03:16 Nguyên liệu công nghiệp 9714: Bông tiếp tục giảm trong phiên thứ Ba do áp lực từ bên ngoài",
   "03:16 Nông sản 9715: Sau chuông đóng cửa: Ngũ cốc phục hồi bất chấp đà tăng của đồng USD",
   "03:46 Nông sản 9716: Thời tiết khô hạn ở miền Bắc, mưa lớn ở miền Nam do El Niño đang thử thách vụ đậu tương kỷ lục của Nam Mỹ",
-  "04:39 Năng lượng 9717: Theo API, tồn kho dầu thô Mỹ trong tuần kết thúc 25/12 tăng 8,508 triệu thùng (dự báo: giảm 2,1 triệu thùng; kỳ trước: tăng 2,484 triệu thùng)"
+  "04:39 Năng lượng 9717: Theo API, tồn kho dầu thô Mỹ trong tuần kết thúc 25/12 tăng 8,508 triệu thùng (dự báo: giảm 2,1 triệu thùng; kỳ trước: tăng 2,484 triệu thùng)",
+  "04:40 Năng lượng 9718: Theo API, tồn kho xăng Mỹ trong tuần kết thúc 25/12 giảm 2,066 triệu thùng (dự báo: tăng 4,21 triệu thùng; kỳ trước: tăng 4,056 triệu thùng)",
+  "04:40 Năng lượng 9719: Theo API, tồn kho nhiên liệu chưng cất Mỹ trong tuần kết thúc 25/12 tăng 1,127 triệu thùng (dự báo: tăng 3,69 triệu thùng; kỳ trước: tăng 3,798 triệu thùng)",
+  "04:40 Năng lượng 9720: Theo API, tồn kho dầu thô tại Cushing (Mỹ) trong tuần kết thúc 25/12 giảm 411.000 thùng, sau khi tăng 1,734 triệu thùng ở kỳ trước",
+  "04:40 Năng lượng 9721: Theo API, tồn kho dầu sưởi (nhiên liệu chưng cất) của Mỹ trong tuần kết thúc 25/12 giảm 565.000 thùng, trái với mức tăng 223.000 thùng ở kỳ trước",
+  "04:41 Năng lượng 9722: Số liệu API tuần kết thúc 25/12 ở Mỹ: API nhập khẩu dầu thô: -0,320M | trước 0,556M",
+  "04:41 Năng lượng 9723: Theo API, sản lượng dầu thô Mỹ trong tuần kết thúc 25/12 tăng 14.000 thùng/ngày (kỳ trước: giảm 60.000 thùng/ngày)"
  ]
 }
