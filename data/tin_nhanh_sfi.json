@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16964,
+  "SFI Thông tin FA": 16965,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2341
  },
  "hash": [
-  "82f1a93eee0b",
   "0dc0b65dd146",
   "2f30f06b1e01",
   "f9eaffe68be7",
@@ -3009,11 +3008,11 @@
   "3f75cf173f88",
   "52734201cdaf",
   "06641ecbffae",
-  "20ddc1d92586"
+  "20ddc1d92586",
+  "573376611c60"
  ],
- "luot": "2026-12-30 00:50",
+ "luot": "2026-12-30 00:55",
  "bai": [
-  "12:45 Nguyên liệu công nghiệp 9415: Giá đường bán lẻ tại Ấn Độ tăng 31% so với cùng kỳ năm trước, lên 60,91 rupee/kg, làm gia tăng áp lực lạm phát tại nước này",
   "12:57 Nguyên liệu công nghiệp 9416: Giá cà phê và hồ tiêu hôm nay 28/12 tăng",
   "12:57 Nông sản 9417: Giá gạo Ấn Độ tăng, 28/12/2026 0,69 EUR/kg FOB",
   "13:05 Năng lượng 9418: Giá hợp đồng tương lai khí tự nhiên Mỹ giảm tới 6% trong phiên, hiện ở mức 2,937 USD/MMBtu",
@@ -3212,6 +3211,7 @@
   "21:30 Năng lượng 9695: Trump: Mỹ chỉ còn cách thỏa thuận với Iran một bước, Tehran đang trì hoãn",
   "22:01 Nguyên liệu công nghiệp 9696: Các hợp đồng tương lai trong nước diễn biến trái chiều tại thời điểm đóng cửa lúc 23:00",
   "22:26 Nguyên liệu công nghiệp 9697: Hợp đồng tương lai cà phê, ca cao giảm khi triển vọng nguồn cung cải thiện, trong khi đường thô tăng",
-  "00:44 Năng lượng 9698: Theo Fars News, IRGC Iran cho biết một tàu chở dầu vi phạm quy định đã va phải thủy lôi và bốc cháy tại phía đông eo biển Hormuz khoảng một giờ trước"
+  "00:44 Năng lượng 9698: Theo Fars News, IRGC Iran cho biết một tàu chở dầu vi phạm quy định đã va phải thủy lôi và bốc cháy tại phía đông eo biển Hormuz khoảng một giờ trước",
+  "00:50 Kim loại 9699: Vàng giao ngay giảm hơn 1% trước khi biên bản họp Fed được công bố"
  ]
 }
