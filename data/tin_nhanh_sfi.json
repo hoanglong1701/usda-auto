@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16864,
+  "SFI Thông tin FA": 16866,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2323
  },
  "hash": [
-  "32be4eddf365",
   "187172b8024f",
   "9629380b8e5a",
   "7ce3b5fc2e26",
@@ -3009,11 +3008,11 @@
   "905721c39c34",
   "144135213a7d",
   "ef9b4fec0072",
-  "44490e997bb5"
+  "44490e997bb5",
+  "a8f2f26d4a97"
  ],
- "luot": "2026-12-29 13:25",
+ "luot": "2026-12-29 13:30",
  "bai": [
-  "11:49 Năng lượng 9290: Đường ống dẫn khí đốt Zunyi-Ji'an bắt đầu xây dựng, với công suất hàng năm là 9 tỷ mét khối",
   "12:08 Nông sản 9291: Nga cho biết đã tiến hành các đợt tấn công phối hợp vào Ukraine sau khi lệnh ngừng bắn kết thúc",
   "12:11 Nông sản 9292: Giá gạo hôm nay 26/12 gạo thơm Jasmine tăng 500 đồng/kg",
   "12:17 Nông sản 9293: Việt Nam xuất khẩu 8,1 triệu tấn gạo, trong khi Philippines nhập khẩu gần 3,3 triệu tấn",
@@ -3212,6 +3211,7 @@
   "13:05 Vĩ mô 9631: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 20 năm tăng 6,5 điểm cơ bản lên 3,725%",
   "13:10 Năng lượng 9632: Quốc hội Hàn Quốc thông qua gia hạn triển khai hải quân và mở rộng khu vực hoạt động gần eo biển Hormuz",
   "13:10 Vĩ mô 9633: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm tăng 7,5 điểm cơ bản lên 4,275%",
-  "13:11 Vĩ mô 9634: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 5 năm tăng 5 điểm cơ bản lên 2,19%"
+  "13:11 Vĩ mô 9634: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 5 năm tăng 5 điểm cơ bản lên 2,19%",
+  "13:27 Nông sản 9635: Ngoại trưởng Nga Lavrov cho biết Tổng thống Ukraine Zelensky đang tìm cách mở rộng xung đột và lôi kéo các đảng mới bằng cách leo thang căng thẳng ở Biển Đen…"
  ]
 }
