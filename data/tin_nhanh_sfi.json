@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16852,
+  "SFI Thông tin FA": 16854,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2319
+  "SFI Thông tin Nông sản": 2321
  },
  "hash": [
-  "70d6c57e12e1",
-  "f702e708f224",
-  "c136dff64222",
   "3a89df69019f",
   "6f4623bb22a7",
   "7a5aaf77dd30",
@@ -3009,13 +3006,13 @@
   "dca60db9a646",
   "ade6c36a0962",
   "5ed5601560e9",
-  "0ba0bf2cd55d"
+  "0ba0bf2cd55d",
+  "e3369eb48d1d",
+  "14b7444b34a6",
+  "09ff718bc199"
  ],
- "luot": "2026-12-29 12:25",
+ "luot": "2026-12-29 12:30",
  "bai": [
-  "22:00 Kim loại 9268: Phố Wall chứng kiến ​​​​vàng phục hồi vào năm 2027, với một số ngân hàng dự báo sẽ quay trở lại mức 5.000 USD",
-  "22:01 Nguyên liệu công nghiệp 9269: Phần lớn các hợp đồng giao dịch sôi động nhất trên thị trường hợp đồng tương lai nội địa Trung Quốc tăng khi đóng cửa phiên 11 giờ tối (11 p.m.)",
-  "23:02 Năng lượng 9270: Cơ quan Thương mại Hàng hải Anh (UKMTO) ghi nhận một sự cố cách Jubail, Saudi Arabia 66 hải lý về phía đông bắc",
   "02:19 Năng lượng 9272: Xung đột Iran khiến các hãng hàng không phải đổi lộ trình, chi phí nhiên liệu toàn cầu dự báo lập kỷ lục",
   "03:03 Năng lượng 9273: Lực lượng Phòng vệ Cách mạng Iran cho biết hai tàu chở dầu bị trúng mìn và bốc cháy ở phía đông eo biển Hormuz",
   "04:44 Nông sản 9275: Đức tiêu hủy khoảng 250.000 gia cầm sau ổ cúm gia cầm",
@@ -3212,6 +3209,9 @@
   "11:17 Năng lượng 9607: Lực lượng Vệ binh Cách mạng Hồi giáo Iran cho biết ba tàu chở dầu đã phát nổ ở phía tây eo biển Hormuz và phía bắc cảng Khasab",
   "11:50 Năng lượng 9619: Qatar Gas Transport xác nhận tàu LNG BU SAMRA bị nhiều vật thể không xác định tấn công khi đi qua eo biển Hormuz",
   "11:56 Nông sản 9620: Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công hạ tầng cảng tại vùng Odesa, Ukraine",
-  "12:05 Năng lượng 9621: Hàn Quốc tìm cách đạt thỏa thuận với Mỹ về nhiên liệu cho tàu ngầm chạy bằng năng lượng hạt nhân càng sớm càng tốt"
+  "12:05 Năng lượng 9621: Hàn Quốc tìm cách đạt thỏa thuận với Mỹ về nhiên liệu cho tàu ngầm chạy bằng năng lượng hạt nhân càng sớm càng tốt",
+  "12:26 Vĩ mô 9622: Triển vọng lạm phát: Giá lương thực và vụ đông yếu làm triển vọng năm 2027 thêm bất định",
+  "12:26 Nông sản 9623: Giá lúa mì tại Ấn Độ ổn định, 29/12/2026",
+  "12:26 Nguyên liệu công nghiệp 9624: Giá đường tại Ấn Độ giảm, 29/12/2026"
  ]
 }
