@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16945,
+  "SFI Thông tin FA": 16948,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2337
+  "SFI Thông tin Nông sản": 2338
  },
  "hash": [
-  "559af6c08874",
   "063b7a3186de",
   "c18d79700ac8",
   "4c6d02538c45",
@@ -3009,11 +3008,11 @@
   "711fccf8d2dc",
   "ad52de230acb",
   "9a6b1f8e04a9",
-  "db43373d65f5"
+  "db43373d65f5",
+  "adfc7787c6d8"
  ],
- "luot": "2026-12-29 21:20",
+ "luot": "2026-12-29 21:25",
  "bai": [
-  "10:16 Vĩ mô 9380: Chủ tịch Cơ quan Việc làm Liên bang Đức cho biết thị trường lao động sẽ tiếp tục yếu trong năm 2027",
   "10:30 Nguyên liệu công nghiệp 9401: Chốt phiên sáng, đa số hợp đồng tương lai nội địa giao dịch sôi động nhất giảm",
   "10:37 Nông sản 9402: Guotai Haitong: Theo dõi cơ hội hàng hóa nông sản quanh cuối năm và đầu năm 2027",
   "11:04 Kim loại 9406: Giá trang sức vàng tại Thâm Quyến giảm khoảng 35% so với đỉnh năm nay, thu hút người mua sắm",
@@ -3212,6 +3211,7 @@
   "20:56 Năng lượng 9688: Ghalibaf (Chủ tịch Quốc hội Iran): Cải thiện hiệu suất năng lượng có thể tiết kiệm tương đương 1,8 triệu thùng dầu thô mỗi ngày",
   "21:05 Năng lượng 9689: TASS: Bộ Tài chính Nga đang xem xét thay đổi cơ chế trợ cấp nhiên liệu",
   "21:12 Vĩ mô 9690: Trung Quốc sẽ duy trì mức thuế nhập khẩu thấp đối với hạt lanh, hạt hướng dương và khô dầu hạt có dầu trong năm 2027",
-  "21:18 Vĩ mô 9691: Tăng trưởng giá nhà Mỹ chậm lại còn 1,9% so với cùng kỳ tháng 10; giá nhà thực tế giảm tháng thứ 17 liên tiếp"
+  "21:18 Vĩ mô 9691: Tăng trưởng giá nhà Mỹ chậm lại còn 1,9% so với cùng kỳ tháng 10; giá nhà thực tế giảm tháng thứ 17 liên tiếp",
+  "21:21 Nông sản 9692: Theo Interfax, xuất khẩu ngũ cốc của Nga sang Trung Quốc đạt mức kỷ lục 7,4 triệu tấn trong năm 2026"
  ]
 }
