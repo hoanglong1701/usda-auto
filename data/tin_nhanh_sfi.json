@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16870,
+  "SFI Thông tin FA": 16872,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2325
+  "SFI Thông tin Nông sản": 2327
  },
  "hash": [
-  "59e179d46eb0",
-  "8142d93fd239",
   "17795a6650d7",
   "f42b452c8343",
   "b316c6c378cd",
@@ -3009,12 +3007,12 @@
   "a8f2f26d4a97",
   "952d5da59dfe",
   "2b497b5996b8",
-  "f6c3631691e2"
+  "f6c3631691e2",
+  "1a149c725c6b",
+  "77cef947a240"
  ],
- "luot": "2026-12-29 14:05",
+ "luot": "2026-12-29 14:10",
  "bai": [
-  "12:53 Nông sản 9294: Giá bột mì đạt mức cao kỷ lục 4,000 Rupi/20kg dù nhập khẩu lúa mì",
-  "13:29 Nông sản 9297: Hiện chưa có kế hoạch siết xuất khẩu gạo ngay, nhưng Ấn Độ có thể xem xét lại thuế nếu giá tiếp tục tăng",
   "13:30 Năng lượng 9298: Hàn Quốc khởi động quy trình thiết kế tàu ngầm chạy bằng năng lượng hạt nhân",
   "15:41 Nông sản 9301: Giá gạo nội địa tăng có thể kéo theo thuế xuất khẩu hoặc các hạn chế xuất khẩu IREF",
   "15:49 Nông sản 9302: Giá dưa chuột tại Nhật Bản tăng lên mức cao nhất trong 40 năm",
@@ -3212,6 +3210,8 @@
   "13:27 Nông sản 9635: Ngoại trưởng Nga Lavrov cho biết Tổng thống Ukraine Zelensky đang tìm cách mở rộng xung đột và lôi kéo các đảng mới bằng cách leo thang căng thẳng ở Biển Đen…",
   "13:32 Nguyên liệu công nghiệp 9636: Giá đường giảm tại Brazil, 29/12/2026",
   "14:01 Vĩ mô 9637: Trung Quốc thực hiện 99 vụ phóng vật thể vào không gian trong năm 2026, mức kỷ lục",
-  "14:03 Nguyên liệu công nghiệp 9638: MPOB đặt hạn 1/1 để thi hành giới hạn 3-MCPDE và GE đối với chủ giấy phép nhà máy tinh luyện"
+  "14:03 Nguyên liệu công nghiệp 9638: MPOB đặt hạn 1/1 để thi hành giới hạn 3-MCPDE và GE đối với chủ giấy phép nhà máy tinh luyện",
+  "14:07 Nông sản 9639: Giá trị gia tăng nông nghiệp và các ngành liên quan của Trung Quốc chiếm 14,98% GDP năm 2025",
+  "14:08 Nông sản 9640: Các cơ quan mua hàng nhà nước Trung Quốc tiếp tục mua đậu tương Mỹ, bất chấp lo ngại về dự luật chip AI"
  ]
 }
