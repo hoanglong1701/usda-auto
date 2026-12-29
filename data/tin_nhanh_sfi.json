@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16879,
+  "SFI Thông tin FA": 16880,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2329
  },
  "hash": [
-  "10337f23b1a8",
   "65c28c0e0ed8",
   "50863d7197f7",
   "151d34c2fb76",
@@ -3009,11 +3008,11 @@
   "2a0fb23c8fd3",
   "5780436af9c2",
   "65fa248c0328",
-  "1ff4b20f72f3"
+  "1ff4b20f72f3",
+  "69065af402cf"
  ],
- "luot": "2026-12-29 14:30",
+ "luot": "2026-12-29 14:35",
  "bai": [
-  "20:25 Vĩ mô 9309: Quảng Đông đầu tư 325,6 tỷ nhân dân tệ vào cải tạo đô thị trong 9 tháng đầu năm",
   "21:46 Vĩ mô 9310: CEBR: Kinh tế Anh có thể vượt Đức đang gặp khó khăn vào năm 2044",
   "23:27 Kim loại 9311: Hamad Hussain (Capital Economics): Đồng USD mạnh và kỳ vọng Fed siết chặt thêm tiếp tục gây sức ép lên vàng",
   "00:10 Nông sản 9313: Nga tấn công nhà máy sản xuất đạn thông minh ở Cherkasy, đánh trúng hạ tầng năng lượng và tàu chở hàng quân sự",
@@ -3212,6 +3211,7 @@
   "14:15 Năng lượng 9644: Theo ICE, giá khí đốt bán buôn kỳ hạn gần nhất tại Anh tăng 5,3% lên 165,28 pence/therm",
   "14:19 Nông sản 9645: Nắng nóng và thiếu mưa đe dọa vụ đậu tương Brazil — StoneX",
   "14:19 Nông sản 9646: Argentina tăng gấp 2,3 lần xuất khẩu thịt bò sang Mỹ",
-  "14:22 Năng lượng 9647: Iraq xuất khẩu lô dầu thô thứ hai qua Syria để né rủi ro eo biển Hormuz"
+  "14:22 Năng lượng 9647: Iraq xuất khẩu lô dầu thô thứ hai qua Syria để né rủi ro eo biển Hormuz",
+  "14:31 Kim loại 9651: Giá vàng kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,19% lên 779 nhân dân tệ/gram khi đóng cửa phiên thứ Ba ngày 29/12"
  ]
 }
