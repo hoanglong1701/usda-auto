@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16877,
+  "SFI Thông tin FA": 16878,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2329
  },
  "hash": [
-  "31045cb034ac",
   "10337f23b1a8",
   "65c28c0e0ed8",
   "50863d7197f7",
@@ -3009,11 +3008,11 @@
   "e6a1f846824c",
   "2a0fb23c8fd3",
   "5780436af9c2",
-  "65fa248c0328"
+  "65fa248c0328",
+  "1ff4b20f72f3"
  ],
- "luot": "2026-12-29 14:20",
+ "luot": "2026-12-29 14:25",
  "bai": [
-  "17:58 Năng lượng 9308: Quân đội Iran cho biết bốn tàu chở dầu bốc cháy sau khi va phải thủy lôi gần eo biển Hormuz",
   "20:25 Vĩ mô 9309: Quảng Đông đầu tư 325,6 tỷ nhân dân tệ vào cải tạo đô thị trong 9 tháng đầu năm",
   "21:46 Vĩ mô 9310: CEBR: Kinh tế Anh có thể vượt Đức đang gặp khó khăn vào năm 2044",
   "23:27 Kim loại 9311: Hamad Hussain (Capital Economics): Đồng USD mạnh và kỳ vọng Fed siết chặt thêm tiếp tục gây sức ép lên vàng",
@@ -3212,6 +3211,7 @@
   "14:15 Năng lượng 9643: MPOB sẽ thi hành giới hạn chất gây ô nhiễm tại các nhà máy tinh luyện từ ngày 1/1",
   "14:15 Năng lượng 9644: Theo ICE, giá khí đốt bán buôn kỳ hạn gần nhất tại Anh tăng 5,3% lên 165,28 pence/therm",
   "14:19 Nông sản 9645: Nắng nóng và thiếu mưa đe dọa vụ đậu tương Brazil — StoneX",
-  "14:19 Nông sản 9646: Argentina tăng gấp 2,3 lần xuất khẩu thịt bò sang Mỹ"
+  "14:19 Nông sản 9646: Argentina tăng gấp 2,3 lần xuất khẩu thịt bò sang Mỹ",
+  "14:22 Năng lượng 9647: Iraq xuất khẩu lô dầu thô thứ hai qua Syria để né rủi ro eo biển Hormuz"
  ]
 }
