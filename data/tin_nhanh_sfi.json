@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16880,
+  "SFI Thông tin FA": 16881,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2329
  },
  "hash": [
-  "65c28c0e0ed8",
   "50863d7197f7",
   "151d34c2fb76",
   "cb088912c61f",
@@ -3009,11 +3008,11 @@
   "5780436af9c2",
   "65fa248c0328",
   "1ff4b20f72f3",
-  "69065af402cf"
+  "69065af402cf",
+  "9ae92c97ab9b"
  ],
- "luot": "2026-12-29 14:35",
+ "luot": "2026-12-29 14:40",
  "bai": [
-  "21:46 Vĩ mô 9310: CEBR: Kinh tế Anh có thể vượt Đức đang gặp khó khăn vào năm 2044",
   "23:27 Kim loại 9311: Hamad Hussain (Capital Economics): Đồng USD mạnh và kỳ vọng Fed siết chặt thêm tiếp tục gây sức ép lên vàng",
   "00:10 Nông sản 9313: Nga tấn công nhà máy sản xuất đạn thông minh ở Cherkasy, đánh trúng hạ tầng năng lượng và tàu chở hàng quân sự",
   "01:11 Năng lượng 9314: Các lô LNG Nga đua nhau cập bến châu Âu trước lệnh cấm nhập khẩu của EU",
@@ -3212,6 +3211,7 @@
   "14:19 Nông sản 9645: Nắng nóng và thiếu mưa đe dọa vụ đậu tương Brazil — StoneX",
   "14:19 Nông sản 9646: Argentina tăng gấp 2,3 lần xuất khẩu thịt bò sang Mỹ",
   "14:22 Năng lượng 9647: Iraq xuất khẩu lô dầu thô thứ hai qua Syria để né rủi ro eo biển Hormuz",
-  "14:31 Kim loại 9651: Giá vàng kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,19% lên 779 nhân dân tệ/gram khi đóng cửa phiên thứ Ba ngày 29/12"
+  "14:31 Kim loại 9651: Giá vàng kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,19% lên 779 nhân dân tệ/gram khi đóng cửa phiên thứ Ba ngày 29/12",
+  "14:39 Kim loại 9652: Theo Citigroup, giá quặng sắt khác biệt so với lô hàng của các nhà cung cấp phi truyền thống"
  ]
 }
