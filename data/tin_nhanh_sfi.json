@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16952,
+  "SFI Thông tin FA": 16954,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2339
+  "SFI Thông tin Nông sản": 2340
  },
  "hash": [
-  "13f3073a509e",
   "226f69b8c8e0",
   "3eb0f6667cc9",
   "82f1a93eee0b",
@@ -3009,11 +3008,11 @@
   "adfc7787c6d8",
   "ba77a095acc6",
   "017a6ef13949",
-  "3f75cf173f88"
+  "3f75cf173f88",
+  "52734201cdaf"
  ],
- "luot": "2026-12-29 22:00",
+ "luot": "2026-12-29 22:05",
  "bai": [
-  "11:16 Kim loại 9407: Áp lực trả nợ gia tăng trên thị trường cho vay thế chấp vàng trị giá khoảng 100 tỷ USD tại Ấn Độ",
   "12:03 Nông sản 9413: Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công một tàu chở hàng tại Odesa, Ukraine",
   "12:45 Vĩ mô 9414: USD/JPY vượt đỉnh trước đó, lên mức cao nhất kể từ ngày 30/07, hiện ở 162,39, tăng 0,36% trong phiên",
   "12:45 Nguyên liệu công nghiệp 9415: Giá đường bán lẻ tại Ấn Độ tăng 31% so với cùng kỳ năm trước, lên 60,91 rupee/kg, làm gia tăng áp lực lạm phát tại nước này",
@@ -3212,6 +3211,7 @@
   "21:21 Nông sản 9692: Theo Interfax, xuất khẩu ngũ cốc của Nga sang Trung Quốc đạt mức kỷ lục 7,4 triệu tấn trong năm 2026",
   "21:25 Nguyên liệu công nghiệp 9693: Tổng kết 2026: Quy định mới, vấn đề cũ trên thị trường cà phê nhân xanh",
   "21:25 Nguyên liệu công nghiệp 9694: Giá đường thô futures giữ trên vùng kháng cự 17,48 nhờ lực mua chiếm ưu thế và biến động ở mức vừa phải",
-  "21:30 Năng lượng 9695: Trump: Mỹ chỉ còn cách thỏa thuận với Iran một bước, Tehran đang trì hoãn"
+  "21:30 Năng lượng 9695: Trump: Mỹ chỉ còn cách thỏa thuận với Iran một bước, Tehran đang trì hoãn",
+  "22:01 Nguyên liệu công nghiệp 9696: Các hợp đồng tương lai trong nước diễn biến trái chiều tại thời điểm đóng cửa lúc 23:00"
  ]
 }
