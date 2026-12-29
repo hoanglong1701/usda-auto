@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16843,
+  "SFI Thông tin FA": 16844,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2318
  },
  "hash": [
-  "4f29b3618daa",
   "d87c18323d1b",
   "0731390a92e9",
   "f9319f0bfbca",
@@ -3009,11 +3008,11 @@
   "f218ad5ff4a1",
   "45dd287b204c",
   "a51602ebb4cb",
-  "23a55fbdbef7"
+  "23a55fbdbef7",
+  "c86bf3294084"
  ],
- "luot": "2026-12-29 11:05",
+ "luot": "2026-12-29 11:15",
  "bai": [
-  "20:47 Năng lượng 9263: Nga cho biết các thiết bị lọc dầu mới có thể làm dịu tình trạng thiếu nhiên liệu trong nước",
   "21:22 Nguyên liệu công nghiệp 9264: Hợp đồng tương lai cà phê giữ vùng hỗ trợ 287,88 nhờ lực mua và chỉ báo Stoch RSI ở vùng quá bán",
   "21:28 Nguyên liệu công nghiệp 9265: Giá đường thô kỳ hạn giảm do lực bán chiếm ưu thế và điều kiện kỹ thuật quá bán",
   "21:35 Năng lượng 9266: Iran dự kiến đưa doanh thu bán dầu qua sàn năng lượng vào ngân sách 2027",
@@ -3212,6 +3211,7 @@
   "10:46 Vĩ mô 9602: Zhongtai Securities: Trợ cấp lãi suất thế chấp diện rộng có thể đẩy nhanh tiêu thụ tồn kho nhà ở",
   "10:49 Vĩ mô 9603: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm tăng 5 điểm cơ bản lên 2,770%",
   "10:57 Nguyên liệu công nghiệp 9604: Ấn Độ mở rộng nhập khẩu đường miễn thuế giữa rủi ro về sản lượng khi giá toàn cầu giảm",
-  "10:58 Vĩ mô 9605: Thâm Quyến bắt đầu trợ cấp tiêu dùng từ ngày 1/1"
+  "10:58 Vĩ mô 9605: Thâm Quyến bắt đầu trợ cấp tiêu dùng từ ngày 1/1",
+  "11:08 Nguyên liệu công nghiệp 9606: Dầu cọ thô nhận thấy đà mua duy trì, có thể hướng tới mức 4900 RM"
  ]
 }
