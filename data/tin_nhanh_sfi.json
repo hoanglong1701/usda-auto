@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16836,
+  "SFI Thông tin FA": 16837,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2314
+  "SFI Thông tin Nông sản": 2315
  },
  "hash": [
-  "d6128ed033d3",
   "4603e18be4db",
   "381787fdbad0",
   "3929c2349ddb",
@@ -3009,11 +3008,11 @@
   "fec2393c8be9",
   "b7d2fd957bab",
   "69301b2401ce",
-  "0dcf74f379a3"
+  "0dcf74f379a3",
+  "baed1a7ec50d"
  ],
- "luot": "2026-12-29 10:30",
+ "luot": "2026-12-29 10:35",
  "bai": [
-  "19:02 Kim loại 9256: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,13% xuống 781,52 nhân dân tệ/gram vào đầu phiên tối thứ Sáu ngày 25/12",
   "19:10 Nông sản 9257: Vụ thu hoạch tại Brazil gây áp lực giảm giá đậu tương toàn cầu",
   "19:39 Năng lượng 9258: Phát ngôn viên IRGC cho biết xuất khẩu dầu thô chiếm dưới 10% sản lượng kinh tế của Iran",
   "19:47 Năng lượng 9259: Phát ngôn viên IRGC Mohebbi cho biết Iran sẽ nhắm vào các trung tâm dữ liệu AI của Mỹ nếu Mỹ không kích trở lại",
@@ -3212,6 +3211,7 @@
   "08:51 Năng lượng 9594: Giá dầu nhích lên khi các cuộc tấn công ở eo biển Hormuz làm gia tăng lo ngại về nguồn cung",
   "09:02 Vĩ mô 9595: Thượng Hải công bố kế hoạch thúc đẩy 'Model Shanghai' và đẩy nhanh phát triển kinh tế thông minh",
   "09:12 Kim loại 9596: Thiếc trên LME giảm hơn 6% trong phiên xuống 39.400 USD/tấn",
-  "09:23 Năng lượng 9597: Theo Kpler, các cuộc không kích của Mỹ vào Cuba ít có khả năng tác động đáng kể tới thị trường dầu toàn cầu trong ngắn hạn"
+  "09:23 Năng lượng 9597: Theo Kpler, các cuộc không kích của Mỹ vào Cuba ít có khả năng tác động đáng kể tới thị trường dầu toàn cầu trong ngắn hạn",
+  "10:30 Vĩ mô 9599: Giá các hợp đồng tương lai trong nước Trung Quốc giảm rộng khi giữa phiên"
  ]
 }
