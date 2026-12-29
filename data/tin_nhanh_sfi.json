@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16974,
+  "SFI Thông tin FA": 16975,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2344
+  "SFI Thông tin Nông sản": 2345
  },
  "hash": [
-  "3b8b9196e225",
   "29bd314d3ae9",
   "945998ed277d",
   "5a69a5f63f10",
@@ -3009,11 +3008,11 @@
   "270fa832578a",
   "f835716172e0",
   "a71414dafc51",
-  "8768cfb7f681"
+  "8768cfb7f681",
+  "f1235eccdffd"
  ],
- "luot": "2026-12-30 01:35",
+ "luot": "2026-12-30 01:40",
  "bai": [
-  "13:52 Nguyên liệu công nghiệp 9426: Giá bông giảm tại Ấn Độ, 28/12/2026",
   "14:22 Nguyên liệu công nghiệp 9430: Giá đường tại Ấn Độ vững, 28/12/2026 0,56 EUR/kg FCA",
   "14:31 Kim loại 9431: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,67% xuống 776,13 nhân dân tệ/gram khi đóng cửa phiên thứ Hai. Bạc T+D giảm 1,27% xuống 9.945 nhân dân…",
   "14:48 Vĩ mô 9432: Yên Nhật giảm xuống mức thấp nhất kể từ tháng 7 do thanh khoản mỏng cuối năm",
@@ -3212,6 +3211,7 @@
   "01:23 Nông sản 9706: Thị trường ngũ cốc CBOT: Nông dân North Dakota giành chiến thắng đầu tiên trong cuộc thi năng suất lúa mì quốc gia với 131 giạ/mẫu Anh",
   "01:28 Nông sản 9707: ANEC dự báo xuất khẩu đậu tương của Brazil năm 2026 sẽ đạt mức kỷ lục 113,9 triệu tấn, tăng từ 108,7 triệu tấn năm 2025",
   "01:30 Kim loại 9708: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 1,33% xuống 765,14 nhân dân tệ/gram trong phiên giao dịch tối thứ Ba ngày 29/12",
-  "01:31 Kim loại 9709: Các hợp đồng chính phiên đêm đóng cửa giảm"
+  "01:31 Kim loại 9709: Các hợp đồng chính phiên đêm đóng cửa giảm",
+  "01:38 Nông sản 9710: Thị trường ngũ cốc CBOT: Đậu tương giữ mức tăng phiên thứ Ba sau thông tin Trung Quốc được cho là đang mua vào"
  ]
 }
