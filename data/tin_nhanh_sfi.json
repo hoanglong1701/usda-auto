@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16886,
+  "SFI Thông tin FA": 16887,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2329
+  "SFI Thông tin Nông sản": 2330
  },
  "hash": [
-  "cb088912c61f",
   "233f1176afc8",
   "2ad6f6dc372d",
   "26ad938f7cc2",
@@ -3009,11 +3008,11 @@
   "69065af402cf",
   "9ae92c97ab9b",
   "c6b0cd95d590",
-  "d193f30c283f"
+  "d193f30c283f",
+  "1576c3e7bf87"
  ],
- "luot": "2026-12-29 15:20",
+ "luot": "2026-12-29 15:25",
  "bai": [
-  "01:11 Năng lượng 9314: Các lô LNG Nga đua nhau cập bến châu Âu trước lệnh cấm nhập khẩu của EU",
   "01:13 Năng lượng 9315: Petroecuador tạm dừng hoạt động nhà máy lọc dầu lớn nhất Ecuador do lũ lụt",
   "02:04 Nông sản 9316: Xuất khẩu gạo được dự báo tăng cả về khối lượng lẫn giá trị trong năm 2026, theo kế hoạch phát triển thị trường tương lai của Bộ Công Thương",
   "04:56 Nguyên liệu công nghiệp 9318: Tòa án Môi trường Chile gia hạn đình chỉ mỏ đồng Los Bronces đến ngày 15/01",
@@ -3212,6 +3211,7 @@
   "14:31 Kim loại 9651: Giá vàng kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,19% lên 779 nhân dân tệ/gram khi đóng cửa phiên thứ Ba ngày 29/12",
   "14:39 Kim loại 9652: Theo Citigroup, giá quặng sắt khác biệt so với lô hàng của các nhà cung cấp phi truyền thống",
   "15:08 Vĩ mô 9653: Lợi suất trái phiếu chính phủ Anh kỳ hạn 20 và 30 năm tăng 6 điểm cơ bản, lên mức cao nhất kể từ ngày 07/12",
-  "15:14 Năng lượng 9654: Iran tăng cường phối hợp Bộ Ngoại giao – Bộ Dầu mỏ để hỗ trợ xuất khẩu dầu khí"
+  "15:14 Năng lượng 9654: Iran tăng cường phối hợp Bộ Ngoại giao – Bộ Dầu mỏ để hỗ trợ xuất khẩu dầu khí",
+  "15:20 Nông sản 9656: Giá lúa mì tại châu Âu giảm, 29/12/2026 0,235 EUR/kg FOB"
  ]
 }
