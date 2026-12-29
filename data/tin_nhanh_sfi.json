@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16932,
+  "SFI Thông tin FA": 16933,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2337
  },
  "hash": [
-  "d934150b6e9e",
   "f3244b6a944c",
   "15f308831afd",
   "bda842268d7d",
@@ -3009,11 +3008,11 @@
   "38cd8b9e9239",
   "bf6c44fca612",
   "0e46408d0945",
-  "3d0f3c743078"
+  "3d0f3c743078",
+  "e349089710d0"
  ],
- "luot": "2026-12-29 20:25",
+ "luot": "2026-12-29 20:30",
  "bai": [
-  "06:59 Vĩ mô 9343: Tóm tắt BOJ: đại diện văn phòng nội các cho biết BOJ phải xem xét tác động của việc tăng lãi suất đối với các hộ gia đình có thế chấp, các công ty nhỏ hơn…",
   "06:59 Vĩ mô 9344: Tóm tắt BOJ: một thành viên cho biết áp lực lạm phát vẫn tồn tại nhưng phải cảnh giác trước sự biến động ngày càng tăng trên thị trường vốn",
   "06:59 Vĩ mô 9345: Tóm tắt BoJ: một thành viên nói rằng lạm phát cơ bản không nhất thiết phải tăng",
   "07:23 Nguyên liệu công nghiệp 9346: Chuyên gia Iceberg X kỳ vọng hợp đồng dầu cọ thô tiếp tục xu hướng tăng trong tuần",
@@ -3212,6 +3211,7 @@
   "19:59 Năng lượng 9680: Tàu chở dầu bị đạn không rõ nguồn gốc trúng mạn trái tại eo biển Hormuz",
   "20:00 Vĩ mô 9681: Đầu phiên đêm, đa số hợp đồng hàng hóa Trung Quốc giảm",
   "20:09 Nguyên liệu công nghiệp 9682: Theo Bộ Nông nghiệp Brazil, sản lượng đường khu vực Trung Tâm - Nam (Center-South) tăng 104,1% so với cùng kỳ, đạt 521.700 tấn trong đầu tháng 12",
-  "20:24 Năng lượng 9683: Iran đã khôi phục khoảng 70% công suất hóa dầu bị hư hại trong xung đột với Mỹ"
+  "20:24 Năng lượng 9683: Iran đã khôi phục khoảng 70% công suất hóa dầu bị hư hại trong xung đột với Mỹ",
+  "20:29 Vĩ mô 9684: Trung Quốc trợ cấp 6% giá xe mới: hỗ trợ tối đa 13.000 nhân dân tệ cho xe du lịch và bán tải điện mới"
  ]
 }
