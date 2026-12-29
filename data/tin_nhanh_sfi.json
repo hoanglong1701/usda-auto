@@ -5,15 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16965,
+  "SFI Thông tin FA": 16967,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2341
  },
  "hash": [
-  "0dc0b65dd146",
-  "2f30f06b1e01",
-  "f9eaffe68be7",
-  "54ed7370bb77",
   "8ea17d6e8877",
   "22cfa840c0e0",
   "53fa94aa15d2",
@@ -3009,14 +3005,14 @@
   "52734201cdaf",
   "06641ecbffae",
   "20ddc1d92586",
-  "573376611c60"
+  "573376611c60",
+  "e111ae8fff09",
+  "f76f61b15db6",
+  "153f71a67434",
+  "3da165ae13dc"
  ],
- "luot": "2026-12-30 01:00",
+ "luot": "2026-12-30 01:05",
  "bai": [
-  "12:57 Nguyên liệu công nghiệp 9416: Giá cà phê và hồ tiêu hôm nay 28/12 tăng",
-  "12:57 Nông sản 9417: Giá gạo Ấn Độ tăng, 28/12/2026 0,69 EUR/kg FOB",
-  "13:05 Năng lượng 9418: Giá hợp đồng tương lai khí tự nhiên Mỹ giảm tới 6% trong phiên, hiện ở mức 2,937 USD/MMBtu",
-  "13:09 Nông sản 9419: Giá ngô Ấn Độ đi ngang, 28/12/2026 1,319 EUR/kg FOB",
   "13:09 Nông sản 9420: Giá lúa mì tại Ấn Độ và các nguồn xuất khẩu diễn biến trái chiều, 28/12/2026 0,14 EUR/kg FCA Ukraine và 0,235 EUR/kg FOB Pháp cho thấy giá lúa mì trái chiều…",
   "13:27 Nguyên liệu công nghiệp 9421: Giá cà phê đang tăng trở lại; nông dân Tây Nguyên chờ bán sau Tết",
   "13:33 Nông sản 9422: Giá gạo châu Á đi ngang, 28/12/2026 ở mức 0,86 EUR/kg FOB",
@@ -3212,6 +3208,10 @@
   "22:01 Nguyên liệu công nghiệp 9696: Các hợp đồng tương lai trong nước diễn biến trái chiều tại thời điểm đóng cửa lúc 23:00",
   "22:26 Nguyên liệu công nghiệp 9697: Hợp đồng tương lai cà phê, ca cao giảm khi triển vọng nguồn cung cải thiện, trong khi đường thô tăng",
   "00:44 Năng lượng 9698: Theo Fars News, IRGC Iran cho biết một tàu chở dầu vi phạm quy định đã va phải thủy lôi và bốc cháy tại phía đông eo biển Hormuz khoảng một giờ trước",
-  "00:50 Kim loại 9699: Vàng giao ngay giảm hơn 1% trước khi biên bản họp Fed được công bố"
+  "00:50 Kim loại 9699: Vàng giao ngay giảm hơn 1% trước khi biên bản họp Fed được công bố",
+  "01:00 Vĩ mô 9700: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 7 năm trên thị trường phát hành chưa chính thức (WI) đạt 4,970% trước phiên đấu thầu 44 tỷ USD",
+  "01:04 Vĩ mô 9701: Theo kết quả đấu thầu, tỷ lệ bao phủ đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 7 năm đạt 2,3, thấp hơn mức 2,43 trước đó",
+  "01:04 Vĩ mô 9702: Trong phiên đấu thầu trái phiếu Mỹ kỳ hạn 7 năm, 88,76% khối lượng trúng thầu được phân bổ ở mức lợi suất cao, so với 41,41% trước đó",
+  "01:04 Vĩ mô 9703: Lợi suất cao nhất trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 7 năm đạt 4,985%, tăng từ mức 4,71% trước đó"
  ]
 }
