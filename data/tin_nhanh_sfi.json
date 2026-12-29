@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16898,
+  "SFI Thông tin FA": 16900,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2331
  },
  "hash": [
-  "57a6b52f8743",
   "f0ba5ce1bff1",
   "c40e3cd22982",
   "c084425472f2",
@@ -3009,11 +3008,11 @@
   "532018d2c874",
   "a0e9346f20fc",
   "aa7b5920c8c8",
-  "3328c700881d"
+  "3328c700881d",
+  "8177db15f6ba"
  ],
- "luot": "2026-12-29 15:55",
+ "luot": "2026-12-29 16:00",
  "bai": [
-  "08:41 Kim loại 9323: NBS: Nhu cầu phi co giãn từ các ngành mới nổi gồm năng lượng mới và AI thúc đẩy lợi nhuận chuỗi cung ứng kim loại màu và hóa dầu tăng nhanh",
   "09:35 Nguyên liệu công nghiệp 9324: Giá cà phê Việt Nam giảm nhẹ, 27/12/2026 4,5 EUR/kg FOB",
   "11:17 Nông sản 9325: Sản lượng lúa mì Ấn Độ có thể giảm 110 lakh tấn, nhưng đậu chickpea là mối lo lớn hơn",
   "12:11 Vĩ mô 9326: Trụ sở chính của PBOC Thượng Hải: Tiền gửi ở Đồng bằng sông Dương Tử đạt 93,1 nghìn tỷ nhân dân tệ vào cuối tháng 11, tăng 7,9% so với cùng kỳ năm ngoái",
@@ -3212,6 +3211,7 @@
   "15:32 Nông sản 9660: Giá đậu tương trên thị trường toàn cầu tăng nhẹ, 29/12/2026 ở mức 0,82 EUR/kg FOB, do thời tiết Nam Mỹ hỗn hợp và nhu cầu ổn định từ Trung Quốc",
   "15:45 Năng lượng 9661: Giá dầu cọ tăng phiên thứ ba liên tiếp nhờ các loại dầu thực vật cạnh tranh và dầu thô đi lên",
   "15:49 Năng lượng 9662: Bộ trưởng Dầu mỏ Iran cho biết chương trình tiết kiệm năng lượng đã giảm lượng tiêu thụ khí tự nhiên dân dụng trung bình khoảng 70 triệu mét khối",
-  "15:52 Vĩ mô 9664: Ngân hàng Trung ương Nga công bố kế hoạch can thiệp ngoại hối 1H 2027, theo đó sẽ bán ngoại tệ trị giá 1,97 tỷ rúp mỗi ngày, bên cạnh các đợt can thiệp thị…"
+  "15:52 Vĩ mô 9664: Ngân hàng Trung ương Nga công bố kế hoạch can thiệp ngoại hối 1H 2027, theo đó sẽ bán ngoại tệ trị giá 1,97 tỷ rúp mỗi ngày, bên cạnh các đợt can thiệp thị…",
+  "15:56 Vĩ mô 9665: Vương Nghị: Năm 2026 là năm mang tính bước ngoặt trong quan hệ Trung – Mỹ"
  ]
 }
