@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16860,
+  "SFI Thông tin FA": 16864,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2323
  },
  "hash": [
-  "fb5352d5284a",
-  "220e6ad9f91b",
-  "b69c4af89302",
   "32be4eddf365",
   "187172b8024f",
   "9629380b8e5a",
@@ -3009,13 +3006,13 @@
   "2f463acedce5",
   "eef4c814c27b",
   "6b7d044c9e54",
-  "905721c39c34"
+  "905721c39c34",
+  "144135213a7d",
+  "ef9b4fec0072",
+  "44490e997bb5"
  ],
- "luot": "2026-12-29 13:10",
+ "luot": "2026-12-29 13:15",
  "bai": [
-  "07:47 Vĩ mô 9277: Bắc Kinh ban hành kế hoạch phát triển khu vực tài chính giai đoạn Kế hoạch 5 năm lần thứ 15, đặt ra 30 nhiệm vụ trên 8 lĩnh vực",
-  "10:16 Vĩ mô 9288: Bộ Công nghiệp và Công nghệ thông tin Trung Quốc thúc đẩy chuyển đổi xanh công nghiệp, hướng ngành tiêu tốn nhiều năng lượng về các vùng giàu năng lượng tái tạo",
-  "10:31 Vĩ mô 9289: Putin: Đảm bảo ổn định kinh tế là thành tựu lớn nhất của chính phủ Nga năm nay",
   "11:49 Năng lượng 9290: Đường ống dẫn khí đốt Zunyi-Ji'an bắt đầu xây dựng, với công suất hàng năm là 9 tỷ mét khối",
   "12:08 Nông sản 9291: Nga cho biết đã tiến hành các đợt tấn công phối hợp vào Ukraine sau khi lệnh ngừng bắn kết thúc",
   "12:11 Nông sản 9292: Giá gạo hôm nay 26/12 gạo thơm Jasmine tăng 500 đồng/kg",
@@ -3212,6 +3209,9 @@
   "12:38 Nông sản 9627: Giá ngô tại Ấn Độ đi ngang, 29/12/2026 1,319 EUR/kg FOB",
   "12:44 Nông sản 9629: Giá gạo Ấn Độ ổn định, 29/12/2026",
   "13:01 Vĩ mô 9630: Chỉ số PMI sản xuất §SP§ Global tháng 12 ở Nga từ §SP§ Global 51,9 | Dự báo: -; Kỳ trước: 48,9",
-  "13:05 Vĩ mô 9631: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 20 năm tăng 6,5 điểm cơ bản lên 3,725%"
+  "13:05 Vĩ mô 9631: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 20 năm tăng 6,5 điểm cơ bản lên 3,725%",
+  "13:10 Năng lượng 9632: Quốc hội Hàn Quốc thông qua gia hạn triển khai hải quân và mở rộng khu vực hoạt động gần eo biển Hormuz",
+  "13:10 Vĩ mô 9633: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm tăng 7,5 điểm cơ bản lên 4,275%",
+  "13:11 Vĩ mô 9634: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 5 năm tăng 5 điểm cơ bản lên 2,19%"
  ]
 }
