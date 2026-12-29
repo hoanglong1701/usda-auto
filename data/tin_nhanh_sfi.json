@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16994,
+  "SFI Thông tin FA": 16996,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2347
  },
  "hash": [
-  "ba119f67bf0e",
-  "50d60a9e8f9d",
   "0b83a5db00a8",
   "3e7a257180a2",
   "95a3118a26f5",
@@ -3009,12 +3007,12 @@
   "aeb9f96730c7",
   "d615f18c1da7",
   "3fae4fdbc024",
-  "f0ba54cbd891"
+  "f0ba54cbd891",
+  "0efc5ae7cdfa",
+  "79827e5336a5"
  ],
- "luot": "2026-12-30 05:00",
+ "luot": "2026-12-30 05:05",
  "bai": [
-  "15:45 Năng lượng 9442: Truyền hình nhà nước Iran: đàm phán sẽ bắt đầu và eo biển Hormuz sẽ mở lại nếu đáp ứng bảy điều kiện của Iran",
-  "15:57 Nông sản 9443: Giá ngô tại Ukraine và EU phân hóa, 28/12/2026",
   "15:58 Nguyên liệu công nghiệp 9444: Giá dầu cọ tăng do kế hoạch dùng diesel sinh học của Indonesia, ngày 28/12/2026",
   "16:00 Vĩ mô 9447: Để duy trì tính thanh khoản của hệ thống ngân hàng dồi dào, PBOC sẽ tiến hành các hợp đồng mua lại đảo ngược kỳ hạn 7 ngày trị giá 200 tỷ nhân dân tệ vào ngày…",
   "16:03 Năng lượng 9448: Trump cho rằng UAV Cuba đe dọa tàu thuyền Mỹ, dù chưa có bằng chứng về đội UAV quy mô lớn",
@@ -3212,6 +3210,8 @@
   "04:40 Năng lượng 9720: Theo API, tồn kho dầu thô tại Cushing (Mỹ) trong tuần kết thúc 25/12 giảm 411.000 thùng, sau khi tăng 1,734 triệu thùng ở kỳ trước",
   "04:40 Năng lượng 9721: Theo API, tồn kho dầu sưởi (nhiên liệu chưng cất) của Mỹ trong tuần kết thúc 25/12 giảm 565.000 thùng, trái với mức tăng 223.000 thùng ở kỳ trước",
   "04:41 Năng lượng 9722: Số liệu API tuần kết thúc 25/12 ở Mỹ: API nhập khẩu dầu thô: -0,320M | trước 0,556M",
-  "04:41 Năng lượng 9723: Theo API, sản lượng dầu thô Mỹ trong tuần kết thúc 25/12 tăng 14.000 thùng/ngày (kỳ trước: giảm 60.000 thùng/ngày)"
+  "04:41 Năng lượng 9723: Theo API, sản lượng dầu thô Mỹ trong tuần kết thúc 25/12 tăng 14.000 thùng/ngày (kỳ trước: giảm 60.000 thùng/ngày)",
+  "05:04 Năng lượng 9724: Tàu chở dầu bị trúng đạn không xác định ở eo biển Hormuz",
+  "05:05 Năng lượng 9725: Houthi tuyên bố các cảng Biển Đỏ của Saudi Arabia sẽ trở thành \"khu vực tác chiến quân sự\""
  ]
 }
