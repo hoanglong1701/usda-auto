@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-29T19:08:47Z",
-  "msg": "48 trang, lan 1 tb 1812 ms, lan 2 tb 1482 ms, 48/48 trang co cache"
+  "at": "2026-12-29T20:30:01Z",
+  "msg": "48 trang, lan 1 tb 1657 ms, lan 2 tb 1450 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -121,7 +121,7 @@
  },
  "lich_kt": {
   "ok": true,
-  "at": "2026-12-29T07:25:31Z",
+  "at": "2026-12-29T20:29:43Z",
   "msg": "khong thay doi"
  },
  "sua_menu_trang": {
@@ -208,7 +208,7 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-29T19:08:32Z",
+  "at": "2026-12-29T20:29:44Z",
   "msg": "khong thay doi"
  },
  "ico_ton_kho_thu": {
