@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 16900,
+  "SFI Thông tin FA": 16901,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2331
  },
  "hash": [
-  "f0ba5ce1bff1",
-  "c40e3cd22982",
   "c084425472f2",
   "ec6bd6684af3",
   "fa88e70b1be8",
@@ -3009,12 +3007,12 @@
   "a0e9346f20fc",
   "aa7b5920c8c8",
   "3328c700881d",
-  "8177db15f6ba"
+  "8177db15f6ba",
+  "2ae7fee4aa24",
+  "96b2a29511c0"
  ],
- "luot": "2026-12-29 16:00",
+ "luot": "2026-12-29 16:05",
  "bai": [
-  "09:35 Nguyên liệu công nghiệp 9324: Giá cà phê Việt Nam giảm nhẹ, 27/12/2026 4,5 EUR/kg FOB",
-  "11:17 Nông sản 9325: Sản lượng lúa mì Ấn Độ có thể giảm 110 lakh tấn, nhưng đậu chickpea là mối lo lớn hơn",
   "12:11 Vĩ mô 9326: Trụ sở chính của PBOC Thượng Hải: Tiền gửi ở Đồng bằng sông Dương Tử đạt 93,1 nghìn tỷ nhân dân tệ vào cuối tháng 11, tăng 7,9% so với cùng kỳ năm ngoái",
   "13:13 Vĩ mô 9327: GDP Hong Kong ba quý đầu tăng nhanh nhất trong 5 năm; tăng trưởng năm 2025 vượt kỳ vọng",
   "13:40 Năng lượng 9328: Hải quân Iran cho biết hai tàu chở dầu đi vào vùng cấm phía đông eo biển Hormuz, va mìn và bốc cháy",
@@ -3212,6 +3210,8 @@
   "15:45 Năng lượng 9661: Giá dầu cọ tăng phiên thứ ba liên tiếp nhờ các loại dầu thực vật cạnh tranh và dầu thô đi lên",
   "15:49 Năng lượng 9662: Bộ trưởng Dầu mỏ Iran cho biết chương trình tiết kiệm năng lượng đã giảm lượng tiêu thụ khí tự nhiên dân dụng trung bình khoảng 70 triệu mét khối",
   "15:52 Vĩ mô 9664: Ngân hàng Trung ương Nga công bố kế hoạch can thiệp ngoại hối 1H 2027, theo đó sẽ bán ngoại tệ trị giá 1,97 tỷ rúp mỗi ngày, bên cạnh các đợt can thiệp thị…",
-  "15:56 Vĩ mô 9665: Vương Nghị: Năm 2026 là năm mang tính bước ngoặt trong quan hệ Trung – Mỹ"
+  "15:56 Vĩ mô 9665: Vương Nghị: Năm 2026 là năm mang tính bước ngoặt trong quan hệ Trung – Mỹ",
+  "16:02 Kim loại 9666: Theo LME, tồn kho nhôm giảm 500 tấn, đồng giảm 450 tấn, kẽm giảm 1.450 tấn, thiếc giảm 70 tấn, chì giảm 1.525 tấn và niken giảm 1.782 tấn",
+  "16:02 Năng lượng 9667: Ngân hàng Thế giới dự báo giá các mặt hàng nông sản toàn cầu tăng 18% trong giai đoạn 2026-27; chi phí năng lượng gây rủi ro cho ngành đường"
  ]
 }
