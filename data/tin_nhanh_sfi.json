@@ -5,16 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17211,
+  "SFI Thông tin FA": 17215,
   "SFI - Báo cáo hàng hóa": 526,
   "SFI Thông tin Nông sản": 2379
  },
  "hash": [
-  "fc646a9b3c7f",
-  "e5306a8b00c7",
-  "27365ebfa55a",
-  "f84bd428c598",
-  "ba03409a0735",
   "7bc36acc4d22",
   "5381316b4841",
   "e9f1704f5504",
@@ -3009,15 +3004,15 @@
   "b83c2f307872",
   "f2df275126b7",
   "34bab289ddea",
-  "35d98cce1036"
+  "35d98cce1036",
+  "67e52b24971d",
+  "97b5ebddc4f9",
+  "b7b35a8d20b5",
+  "03c380a7b2c7",
+  "e0c7b864c9f1"
  ],
- "luot": "2026-12-31 03:30",
+ "luot": "2026-12-31 03:35",
  "bai": [
-  "14:22 Năng lượng 9647: Iraq xuất khẩu lô dầu thô thứ hai qua Syria để né rủi ro eo biển Hormuz",
-  "14:31 Kim loại 9651: Giá vàng kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,19% lên 779 nhân dân tệ/gram khi đóng cửa phiên thứ Ba ngày 29/12",
-  "14:39 Kim loại 9652: Theo Citigroup, giá quặng sắt khác biệt so với lô hàng của các nhà cung cấp phi truyền thống",
-  "15:08 Vĩ mô 9653: Lợi suất trái phiếu chính phủ Anh kỳ hạn 20 và 30 năm tăng 6 điểm cơ bản, lên mức cao nhất kể từ ngày 07/12",
-  "15:14 Năng lượng 9654: Iran tăng cường phối hợp Bộ Ngoại giao – Bộ Dầu mỏ để hỗ trợ xuất khẩu dầu khí",
   "15:20 Nông sản 9656: Giá lúa mì tại châu Âu giảm, 29/12/2026 0,235 EUR/kg FOB",
   "15:28 Vĩ mô 9657: Bộ Tài chính Trung Quốc cùng năm cơ quan khác gia hạn trợ cấp lãi suất cho bốn loại khoản vay đến hết năm 2027",
   "15:31 Vĩ mô 9658: Trung Quốc mở rộng đối tượng cho vay được hưởng trợ cấp lãi suất với doanh nghiệp nhỏ, dịch vụ và tiêu dùng",
@@ -3212,6 +3207,11 @@
   "02:29 Nguyên liệu công nghiệp 9922: Sản lượng cà phê của Colombia trong tháng 01 giảm 19%",
   "03:11 Nông sản 9923: Giá ngô tiếp tục dao động qua lại, chịu áp lực giảm trong phiên thứ Tư",
   "03:13 Năng lượng 9924: Lực lượng Vệ binh Cách mạng Iran cho biết tàu chở dầu thứ sáu bị cáo buộc vi phạm quy định đã trúng thủy lôi ở phía đông eo biển Hormuz và bốc cháy",
-  "03:30 Nông sản 9925: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 28/12/2026"
+  "03:30 Nông sản 9925: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 28/12/2026",
+  "03:30 Năng lượng 9926: Theo CFTC, trong tuần kết thúc ngày 28/12, nhà đầu cơ giảm vị thế mua ròng đối với dầu WTI 9.827 hợp đồng xuống 44.244 hợp đồng",
+  "03:30 Kim loại 9927: Theo CFTC, trong tuần kết thúc ngày 28/12, nhà đầu cơ tăng vị thế bán ròng đối với bạc COMEX 456 hợp đồng lên 4.799 hợp đồng",
+  "03:31 Kim loại 9928: Theo CFTC, trong tuần kết thúc ngày 28/12, nhà đầu cơ tăng vị thế mua ròng đối với đồng COMEX 4.862 hợp đồng lên 29.409 hợp đồng",
+  "03:31 Kim loại 9929: Theo CFTC, trong tuần kết thúc ngày 28/12, nhà đầu cơ giảm vị thế mua ròng đối với hợp đồng tương lai vàng COMEX 1.736 hợp đồng xuống 104.963 hợp đồng",
+  "03:31 Năng lượng 9930: Theo CFTC, trong tuần kết thúc ngày 28/12, nhà đầu cơ tăng vị thế bán ròng đối với khí tự nhiên tại bốn thị trường lớn NYMEX và ICE thêm 1.103 hợp đồng lên…"
  ]
 }
