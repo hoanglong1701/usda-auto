@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17038,
+  "SFI Thông tin FA": 17039,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2354
  },
  "hash": [
-  "83579935d26f",
   "7dcabd592909",
   "413c75ff7c6c",
   "4db74fde86bb",
@@ -3009,11 +3008,11 @@
   "d8677298c11f",
   "d8fb1782324c",
   "61a165bf9bf8",
-  "b554ea134998"
+  "b554ea134998",
+  "09a55e656598"
  ],
- "luot": "2026-12-30 12:30",
+ "luot": "2026-12-30 12:35",
  "bai": [
-  "20:21 Nông sản 9476: Giá đậu tương giảm khi lo ngại về nhu cầu Trung Quốc lấn át rủi ro thời tiết ngày càng tăng tại Brazil",
   "20:21 Nông sản 9477: Giá hợp đồng ngũ cốc Chicago giảm do doanh số xuất khẩu của Mỹ chậm lại",
   "20:21 Kim loại 9478: Hợp đồng thiếc Thượng Hải giao gần nhất giảm hơn 5% trong phiên xuống 301.090 nhân dân tệ/tấn",
   "20:56 Nông sản 9479: Diện tích trồng đậu gà của Ấn Độ giảm 18%, sản lượng có thể không đủ đáp ứng nhu cầu trong nước",
@@ -3212,6 +3211,7 @@
   "11:24 Năng lượng 9810: Lực lượng Vệ binh Cách mạng Hồi giáo Iran cho biết hai tàu chở dầu bị cáo buộc vi phạm quy định đã phát nổ ở phía đông và phía tây eo biển Hormuz",
   "11:29 Năng lượng 9811: Singapore tăng giá điện và khí đốt dân dụng trong quý I/2027",
   "11:50 Kim loại 9812: Nhôm giảm xuống mức thấp nhất 18 tháng do triển vọng thặng dư và lo ngại về AI",
-  "12:08 Nguyên liệu công nghiệp 9813: Vị thế đầu cơ hàng hóa xuống thấp nhất hơn hai năm, nhà đầu tư quan tâm suy giảm"
+  "12:08 Nguyên liệu công nghiệp 9813: Vị thế đầu cơ hàng hóa xuống thấp nhất hơn hai năm, nhà đầu tư quan tâm suy giảm",
+  "12:34 Năng lượng 9814: Iran cho biết bốn tàu chở dầu đã trúng mìn ở phía đông eo biển Hormuz kể từ tối qua"
  ]
 }
