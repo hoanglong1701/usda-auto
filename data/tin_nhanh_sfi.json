@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17003,
+  "SFI Thông tin FA": 17005,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2349
  },
  "hash": [
-  "95a3118a26f5",
   "e0ab91890e1f",
   "e97feae6bb84",
   "57f5e4694742",
@@ -3009,11 +3008,11 @@
   "0efc5ae7cdfa",
   "79827e5336a5",
   "2aeb0f6497d7",
-  "cb3f5779bd6b"
+  "cb3f5779bd6b",
+  "a5d290f470d1"
  ],
- "luot": "2026-12-30 07:20",
+ "luot": "2026-12-30 07:25",
  "bai": [
-  "16:03 Năng lượng 9448: Trump cho rằng UAV Cuba đe dọa tàu thuyền Mỹ, dù chưa có bằng chứng về đội UAV quy mô lớn",
   "16:05 Năng lượng 9449: Xuất khẩu dầu thô của Nga ngoài Trung Quốc và Ấn Độ vẫn còn hạn chế trong năm 2026, dù có các kế hoạch mở rộng thị trường mới, theo dữ liệu của LSEG",
   "16:07 Nông sản 9450: Giá lợn sống Trung Quốc được dự báo ổn định trong tuần này",
   "16:15 Nông sản 9452: Giá đậu tương Trung Quốc đi ngang, 28/12/2026 0,87 EUR/kg FOB",
@@ -3212,6 +3211,7 @@
   "05:04 Năng lượng 9724: Tàu chở dầu bị trúng đạn không xác định ở eo biển Hormuz",
   "05:05 Năng lượng 9725: Houthi tuyên bố các cảng Biển Đỏ của Saudi Arabia sẽ trở thành \"khu vực tác chiến quân sự\"",
   "06:02 Nông sản 9727: Đậu tương Mỹ tăng giá nhờ nhu cầu từ Trung Quốc làm dịu lo ngại căng thẳng thương mại",
-  "06:20 Nông sản 9728: Nhập khẩu lúa mì của Mỹ được dự báo đạt mức cao nhất kể từ năm 2017"
+  "06:20 Nông sản 9728: Nhập khẩu lúa mì của Mỹ được dự báo đạt mức cao nhất kể từ năm 2017",
+  "07:22 Vĩ mô 9755: Theo ước tính, PBOC sẽ đặt tỷ giá trung tâm đồng nhân dân tệ ở mức 6,6802 nhân dân tệ/USD"
  ]
 }
