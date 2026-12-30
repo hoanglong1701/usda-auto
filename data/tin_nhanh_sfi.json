@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17056,
+  "SFI Thông tin FA": 17057,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2360
  },
  "hash": [
-  "750da934f6de",
   "071e0a7d8659",
   "51fa37fdef07",
   "67ca2b61582d",
@@ -3009,11 +3008,11 @@
   "670a5aaae682",
   "0f276eb37c47",
   "8d88b558b015",
-  "be5b63717807"
+  "be5b63717807",
+  "e4acf11f50ef"
  ],
- "luot": "2026-12-30 14:30",
+ "luot": "2026-12-30 14:35",
  "bai": [
-  "22:01 Năng lượng 9491: Các hợp đồng tương lai nội địa Trung Quốc giao dịch sôi động nhất phần lớn giảm tại thời điểm đóng cửa lúc 11 giờ tối",
   "22:22 Năng lượng 9492: Hợp đồng tương lai khí tự nhiên Mỹ giảm 12% trong phiên xuống 2,750 USD/MMBtu",
   "22:31 Vĩ mô 9493: Chỉ số hoạt động kinh doanh Dallas Fed của Mỹ tháng 12 giảm xuống -1,9 từ mức 6,8 của kỳ trước",
   "22:32 Vĩ mô 9494: Chỉ số sản lượng sản xuất Dallas Fed của Mỹ tháng 12 tăng lên 20,2 từ mức 4,4 trước đó",
@@ -3212,6 +3211,7 @@
   "14:18 Nông sản 9828: Sàn giao dịch hàng hóa Trịnh Châu cho biết sẽ ngay lập tức tạm ngừng niêm yết các hợp đồng tương lai mới đối với lúa mì gluten mạnh và gạo japonica",
   "14:23 Nông sản 9829: Giá gạo Ấn Độ vững, ngày 30/12/2026 0,69 EUR/kg FOB",
   "14:23 Nông sản 9830: Giá ngô Ấn Độ vững, 30/12/2026 1,319 EUR/kg FOB",
-  "14:23 Nông sản 9831: Giá gạo Ấn Độ ổn định, FOB New Delhi, ngày 30/12/2026 0,86 EUR/kg FOB"
+  "14:23 Nông sản 9831: Giá gạo Ấn Độ ổn định, FOB New Delhi, ngày 30/12/2026 0,86 EUR/kg FOB",
+  "14:31 Kim loại 9832: Theo Sở Giao dịch Vàng Thượng Hải, vàng T+D giảm 1,27% xuống 765,6 nhân dân tệ/gram khi đóng cửa phiên thứ Tư ngày 30/12. Bạc T+D giảm 1,87% xuống 9.840 nhân…"
  ]
 }
