@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17065,
+  "SFI Thông tin FA": 17066,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2363
+  "SFI Thông tin Nông sản": 2364
  },
  "hash": [
-  "2ae5990cfb33",
   "d649ba413f63",
   "457bb7c1ff4d",
   "4820fa24f18f",
@@ -3009,11 +3008,11 @@
   "e4acf11f50ef",
   "457b46f55158",
   "f445c65e938e",
-  "9cfb042e650d"
+  "9cfb042e650d",
+  "106479d4bd21"
  ],
- "luot": "2026-12-30 15:25",
+ "luot": "2026-12-30 15:30",
  "bai": [
-  "22:32 Vĩ mô 9495: Chỉ số giá thành phẩm Dallas Fed của Mỹ tháng 12 25,7 | Dự báo: 29,4; Kỳ trước: -",
   "22:32 Vĩ mô 9496: Chỉ số việc làm ngành sản xuất Dallas Fed của Mỹ tháng 12 8 | Dự báo: 11,6; Kỳ trước: -",
   "22:33 Vĩ mô 9497: Chỉ số lưu lượng hàng xuất xưởng sản xuất Dallas Fed của Mỹ tháng 12 đạt 16,2 | Dự báo: 11,7; Kỳ trước: -",
   "22:33 Vĩ mô 9498: Chỉ số giá nguyên vật liệu đầu vào sản xuất Dallas Fed của Mỹ tháng 12 đạt 45,8 | Dự báo: 41,7; Kỳ trước: -",
@@ -3212,6 +3211,7 @@
   "14:31 Kim loại 9832: Theo Sở Giao dịch Vàng Thượng Hải, vàng T+D giảm 1,27% xuống 765,6 nhân dân tệ/gram khi đóng cửa phiên thứ Tư ngày 30/12. Bạc T+D giảm 1,87% xuống 9.840 nhân…",
   "14:47 Nguyên liệu công nghiệp 9833: Indonesia đẩy mạnh chương trình B50 nhiên liệu sinh học, El Niño có thể đẩy giá dầu cọ lên trong năm 2027",
   "14:53 Nông sản 9834: Giá lúa mì ổn định ở châu Âu và Biển Đen, ngày 30/12/2026 0,16 EUR/kg FCA",
-  "15:23 Vĩ mô 9835: Doanh số bán lẻ ô tô con Trung Quốc giảm 17% so với cùng kỳ trong 1–27/12"
+  "15:23 Vĩ mô 9835: Doanh số bán lẻ ô tô con Trung Quốc giảm 17% so với cùng kỳ trong 1–27/12",
+  "15:30 Nông sản 9836: Dự báo sản lượng cọ và đậu tương giảm hỗ trợ giá dầu thực vật"
  ]
 }
