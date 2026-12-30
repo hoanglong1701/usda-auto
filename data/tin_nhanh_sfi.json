@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17137,
+  "SFI Thông tin FA": 17138,
   "SFI - Báo cáo hàng hóa": 516,
-  "SFI Thông tin Nông sản": 2373
+  "SFI Thông tin Nông sản": 2374
  },
  "hash": [
-  "64fe49abcc34",
   "2177456beee5",
   "04aef5713004",
   "dfafc1e0ba24",
@@ -3009,11 +3008,11 @@
   "9dd20d837132",
   "c48e50c4c613",
   "b7f8a64aedac",
-  "2fadef31a3a3"
+  "2fadef31a3a3",
+  "08798431dc8c"
  ],
- "luot": "2026-12-30 21:25",
+ "luot": "2026-12-30 21:30",
  "bai": [
-  "04:37 Năng lượng 9531: Tàu chở dầu bị vật thể không xác định tấn công khi rời eo biển Hormuz",
   "04:46 Kim loại 9533: Chỉ số đô la Mỹ tăng 0,32% lên 106,399",
   "05:51 Nguyên liệu công nghiệp 9534: CONAB – TIẾN ĐỘ GIEO TRỒNG BRAZIL – TUẦN ĐẾN 25/12/2026",
   "06:09 Nông sản 9535: Shafaq News: Chi phí tăng và giá thấp đang gây sức ép lên nông dân trồng lúa mì tại KRI",
@@ -3212,6 +3211,7 @@
   "21:01 Năng lượng 9871: Người lái xe Nga đang gánh chi phí nhiên liệu tăng khi các cuộc tấn công vào nhà máy lọc dầu làm giá xăng leo thang",
   "21:01 Nông sản 9872: Ngày 30/12/2026, USDA xác nhận các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 339.000 tấn đậu tương đến Trung Quốc",
   "21:03 Nông sản 9873: Bộ Quốc phòng Nga cáo buộc tấn công tàu chở hàng hóa quân sự tại cảng Yuzhny của Ukraine",
-  "21:11 Kim loại 9874: Sản lượng đồng của Codelco giảm mạnh 21% trong tháng 11, trong khi mức giảm sản lượng đồng toàn quốc của Chile thu hẹp"
+  "21:11 Kim loại 9874: Sản lượng đồng của Codelco giảm mạnh 21% trong tháng 11, trong khi mức giảm sản lượng đồng toàn quốc của Chile thu hẹp",
+  "21:29 Nguyên liệu công nghiệp 9875: Giá đường thô kỳ hạn dao động quanh vùng hỗ trợ 16,98 trong giao dịch đi ngang"
  ]
 }
