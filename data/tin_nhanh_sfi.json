@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17170,
+  "SFI Thông tin FA": 17171,
   "SFI - Báo cáo hàng hóa": 516,
-  "SFI Thông tin Nông sản": 2374
+  "SFI Thông tin Nông sản": 2375
  },
  "hash": [
-  "42dcc358216b",
   "67a06c9967c8",
   "4cfc0e8f2865",
   "9be7b3dc7e2e",
@@ -3009,11 +3008,11 @@
   "3ad7db853352",
   "f17acbbe7626",
   "310c36066bc3",
-  "32ac7d0fc832"
+  "32ac7d0fc832",
+  "66c8e8192983"
  ],
- "luot": "2026-12-30 23:55",
+ "luot": "2026-12-31 00:01",
  "bai": [
-  "10:58 Vĩ mô 9605: Thâm Quyến bắt đầu trợ cấp tiêu dùng từ ngày 1/1",
   "11:08 Nguyên liệu công nghiệp 9606: Dầu cọ thô nhận thấy đà mua duy trì, có thể hướng tới mức 4900 RM",
   "11:17 Năng lượng 9607: Lực lượng Vệ binh Cách mạng Hồi giáo Iran cho biết ba tàu chở dầu đã phát nổ ở phía tây eo biển Hormuz và phía bắc cảng Khasab",
   "11:50 Năng lượng 9619: Qatar Gas Transport xác nhận tàu LNG BU SAMRA bị nhiều vật thể không xác định tấn công khi đi qua eo biển Hormuz",
@@ -3212,6 +3211,7 @@
   "22:44 Năng lượng 9893: Giá dầu Brent và WTI gần như không đổi dù dữ liệu EIA cho thấy tồn kho dầu thô Mỹ tăng bất ngờ",
   "23:32 Vĩ mô 9894: Đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng ngày 30/12: lợi suất cao nhất 4,43%, so với 4,435% trước đó",
   "23:32 Vĩ mô 9895: Đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng ngày 30/12: tỷ lệ được phân bổ ở mức lợi suất cao nhất là 35,81%, so với 25,65% trước đó",
-  "23:32 Vĩ mô 9896: Tỷ lệ bid-cover đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng đạt 3,15, tăng từ 2.96"
+  "23:32 Vĩ mô 9896: Tỷ lệ bid-cover đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng đạt 3,15, tăng từ 2.96",
+  "23:55 Nguyên liệu công nghiệp 9897: Giá cà phê chịu áp lực do đồng real của Brazil suy yếu"
  ]
 }
