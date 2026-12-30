@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17147,
+  "SFI Thông tin FA": 17148,
   "SFI - Báo cáo hàng hóa": 516,
   "SFI Thông tin Nông sản": 2374
  },
  "hash": [
-  "04aef5713004",
   "dfafc1e0ba24",
   "274fe9b77751",
   "a1dbc6316449",
@@ -3009,11 +3008,11 @@
   "b7f8a64aedac",
   "2fadef31a3a3",
   "08798431dc8c",
-  "bc247cb26f46"
+  "bc247cb26f46",
+  "e01f957f9fc7"
  ],
- "luot": "2026-12-30 22:00",
+ "luot": "2026-12-30 22:05",
  "bai": [
-  "05:51 Nguyên liệu công nghiệp 9534: CONAB – TIẾN ĐỘ GIEO TRỒNG BRAZIL – TUẦN ĐẾN 25/12/2026",
   "06:09 Nông sản 9535: Shafaq News: Chi phí tăng và giá thấp đang gây sức ép lên nông dân trồng lúa mì tại KRI",
   "06:28 Kim loại 9560: Giá vàng giao ngay vượt 3.600 USD/oz, tăng 0,18% trong phiên",
   "06:33 Năng lượng 9561: Theo Bộ Tư lệnh Trung ương Mỹ, phá hủy UAV trên biển của Iran bị nghi cài mìn ở eo biển Hormuz",
@@ -3212,6 +3211,7 @@
   "21:03 Nông sản 9873: Bộ Quốc phòng Nga cáo buộc tấn công tàu chở hàng hóa quân sự tại cảng Yuzhny của Ukraine",
   "21:11 Kim loại 9874: Sản lượng đồng của Codelco giảm mạnh 21% trong tháng 11, trong khi mức giảm sản lượng đồng toàn quốc của Chile thu hẹp",
   "21:29 Nguyên liệu công nghiệp 9875: Giá đường thô kỳ hạn dao động quanh vùng hỗ trợ 16,98 trong giao dịch đi ngang",
-  "21:45 Vĩ mô 9876: Chỉ số PMI Chicago tháng 12 ở Mỹ: 53,9 | Dự báo: 56,0 ; Kỳ trước: 57,4"
+  "21:45 Vĩ mô 9876: Chỉ số PMI Chicago tháng 12 ở Mỹ: 53,9 | Dự báo: 56,0 ; Kỳ trước: 57,4",
+  "22:05 Năng lượng 9877: Hải quân Iran: tàu chở dầu thứ tư trúng thủy lôi và bốc cháy ở eo biển Hormuz, tổng số tàu bốc cháy lên 5"
  ]
 }
