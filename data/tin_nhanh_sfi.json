@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17200,
+  "SFI Thông tin FA": 17203,
   "SFI - Báo cáo hàng hóa": 518,
-  "SFI Thông tin Nông sản": 2378
+  "SFI Thông tin Nông sản": 2379
  },
  "hash": [
-  "66641b5b8d40",
-  "f4b020c67967",
   "4f770d5486f2",
   "fc646a9b3c7f",
   "e5306a8b00c7",
@@ -3009,12 +3007,12 @@
   "72eb57912807",
   "e6bae7b53ff3",
   "bb18754ce985",
-  "b83c2f307872"
+  "b83c2f307872",
+  "f2df275126b7",
+  "34bab289ddea"
  ],
- "luot": "2026-12-31 03:10",
+ "luot": "2026-12-31 03:15",
  "bai": [
-  "14:15 Năng lượng 9644: Theo ICE, giá khí đốt bán buôn kỳ hạn gần nhất tại Anh tăng 5,3% lên 165,28 pence/therm",
-  "14:19 Nông sản 9645: Nắng nóng và thiếu mưa đe dọa vụ đậu tương Brazil — StoneX",
   "14:19 Nông sản 9646: Argentina tăng gấp 2,3 lần xuất khẩu thịt bò sang Mỹ",
   "14:22 Năng lượng 9647: Iraq xuất khẩu lô dầu thô thứ hai qua Syria để né rủi ro eo biển Hormuz",
   "14:31 Kim loại 9651: Giá vàng kỳ hạn T+D trên Sở Giao dịch Vàng Thượng Hải tăng 0,19% lên 779 nhân dân tệ/gram khi đóng cửa phiên thứ Ba ngày 29/12",
@@ -3212,6 +3210,8 @@
   "02:03 Kim loại 9919: Giá vàng giao ngay gần như không đổi sau khi biên bản họp Fed được công bố, lần cuối giảm 0,46% xuống 3.526,86 USD/ounce",
   "02:03 Vĩ mô 9920: Biên bản họp Fed: các quan chức nhìn chung cho rằng điều kiện tài chính chưa mang tính thắt chặt",
   "02:23 Nông sản 9921: Theo dự báo, xuất khẩu đậu tương của Brazil năm 2026 sẽ tăng 4,8%, trong khi xuất khẩu khô đậu tương tăng 11,7%",
-  "02:29 Nguyên liệu công nghiệp 9922: Sản lượng cà phê của Colombia trong tháng 01 giảm 19%"
+  "02:29 Nguyên liệu công nghiệp 9922: Sản lượng cà phê của Colombia trong tháng 01 giảm 19%",
+  "03:11 Nông sản 9923: Giá ngô tiếp tục dao động qua lại, chịu áp lực giảm trong phiên thứ Tư",
+  "03:13 Năng lượng 9924: Lực lượng Vệ binh Cách mạng Iran cho biết tàu chở dầu thứ sáu bị cáo buộc vi phạm quy định đã trúng thủy lôi ở phía đông eo biển Hormuz và bốc cháy"
  ]
 }
