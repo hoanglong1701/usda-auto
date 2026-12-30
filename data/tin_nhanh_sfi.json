@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17040,
+  "SFI Thông tin FA": 17042,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2354
+  "SFI Thông tin Nông sản": 2355
  },
  "hash": [
-  "413c75ff7c6c",
-  "4db74fde86bb",
   "be0839ebbf4a",
   "b44371dfa0cb",
   "bd18131336ad",
@@ -3009,12 +3007,12 @@
   "61a165bf9bf8",
   "b554ea134998",
   "09a55e656598",
-  "9d9543290d28"
+  "9d9543290d28",
+  "44ae1bdafb4b",
+  "5100c1e194e8"
  ],
- "luot": "2026-12-30 13:15",
+ "luot": "2026-12-30 13:20",
  "bai": [
-  "20:21 Kim loại 9478: Hợp đồng thiếc Thượng Hải giao gần nhất giảm hơn 5% trong phiên xuống 301.090 nhân dân tệ/tấn",
-  "20:56 Nông sản 9479: Diện tích trồng đậu gà của Ấn Độ giảm 18%, sản lượng có thể không đủ đáp ứng nhu cầu trong nước",
   "21:04 Nguyên liệu công nghiệp 9480: Giá cao su SMR 20 đóng cửa tăng, cao nhất từ tháng 5/2012",
   "21:04 Nguyên liệu công nghiệp 9481: MPOB cho biết dầu cọ Malaysia-Indonesia pha trộn tuân thủ quy định, không phát hiện khai sai xuất xứ",
   "21:07 Năng lượng 9482: Giá hợp đồng tương lai khí tự nhiên Mỹ giảm 9% trong phiên xuống 2,843 USD/MMBtu",
@@ -3212,6 +3210,8 @@
   "11:50 Kim loại 9812: Nhôm giảm xuống mức thấp nhất 18 tháng do triển vọng thặng dư và lo ngại về AI",
   "12:08 Nguyên liệu công nghiệp 9813: Vị thế đầu cơ hàng hóa xuống thấp nhất hơn hai năm, nhà đầu tư quan tâm suy giảm",
   "12:34 Năng lượng 9814: Iran cho biết bốn tàu chở dầu đã trúng mìn ở phía đông eo biển Hormuz kể từ tối qua",
-  "13:00 Vĩ mô 9815: Chỉ số PMI dịch vụ tháng 12 ở Nga từ §SP§ Global 47,6 | Kỳ trước: 49,2"
+  "13:00 Vĩ mô 9815: Chỉ số PMI dịch vụ tháng 12 ở Nga từ §SP§ Global 47,6 | Kỳ trước: 49,2",
+  "13:15 Vĩ mô 9816: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm tăng 5,5 điểm cơ bản lên 4,330%",
+  "13:17 Nông sản 9817: Trung Quốc được cho là sẽ đáp ứng cam kết mua đậu tương của Mỹ trong năm 2026 bất chấp các hạn chế mới, theo Bloomberg"
  ]
 }
