@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17068,
+  "SFI Thông tin FA": 17069,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2364
  },
  "hash": [
-  "4820fa24f18f",
   "e2ce5af0ece3",
   "c00886957920",
   "1b7051692359",
@@ -3009,11 +3008,11 @@
   "9cfb042e650d",
   "106479d4bd21",
   "d8b749cb280c",
-  "fbea26a74f8a"
+  "fbea26a74f8a",
+  "bebab0e39e95"
  ],
- "luot": "2026-12-30 15:35",
+ "luot": "2026-12-30 15:40",
  "bai": [
-  "22:33 Vĩ mô 9498: Chỉ số giá nguyên vật liệu đầu vào sản xuất Dallas Fed của Mỹ tháng 12 đạt 45,8 | Dự báo: 41,7; Kỳ trước: -",
   "22:33 Vĩ mô 9499: Chỉ số đơn hàng mới của Fed tại Dallas tháng 12 5,1, trước -1",
   "22:59 Nông sản 9500: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 24/12/2026",
   "23:00 Nông sản 9501: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 24/12/2026",
@@ -3212,6 +3211,7 @@
   "15:23 Vĩ mô 9835: Doanh số bán lẻ ô tô con Trung Quốc giảm 17% so với cùng kỳ trong 1–27/12",
   "15:30 Nông sản 9836: Dự báo sản lượng cọ và đậu tương giảm hỗ trợ giá dầu thực vật",
   "15:31 Vĩ mô 9837: Nhân dân tệ ngoài khơi đóng cửa ở mức 6,66260 USD vào lúc 16:30 ngày 30/12, tăng 96 pips so với phiên trước",
-  "15:33 Năng lượng 9838: Tàu chở xe hơi bị trúng đạn không rõ nguồn gốc gần Fujairah, gây cháy trên tàu"
+  "15:33 Năng lượng 9838: Tàu chở xe hơi bị trúng đạn không rõ nguồn gốc gần Fujairah, gây cháy trên tàu",
+  "15:36 Vĩ mô 9839: Bộ Thương mại Trung Quốc ban hành hạn ngạch nhập khẩu len năm 2027"
  ]
 }
