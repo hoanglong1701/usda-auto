@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17025,
+  "SFI Thông tin FA": 17028,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2352
+  "SFI Thông tin Nông sản": 2353
  },
  "hash": [
-  "9f5d8b9f3ef9",
-  "e4290510696a",
-  "8c86ed47e183",
   "4159e0a2f6de",
   "0221a93855a2",
   "122a90e347c9",
@@ -3009,13 +3006,13 @@
   "890c1afc0d76",
   "3114720bab58",
   "aaeee1b5fc90",
-  "2868460dabf0"
+  "2868460dabf0",
+  "af62862b7faa",
+  "8d0fd99fd94f",
+  "fcfb7650d072"
  ],
- "luot": "2026-12-30 10:30",
+ "luot": "2026-12-30 10:35",
  "bai": [
-  "18:15 Nông sản 9465: Chính sách giá thịt bò của Trump gây tranh cãi, ảnh hưởng đến việc tái đàn bò",
-  "18:55 Vĩ mô 9466: Đồng USD tăng mạnh, USD/JPY chạm 162,91, cao nhất từ cuối tháng 7 do nhu cầu trú ẩn an toàn sau cuộc tấn công của Mỹ vào Cuba",
-  "18:59 Năng lượng 9467: Người sắp làm Thư ký Báo chí Nhà Trắng nói các cuộc không kích vào Cuba đã loại bỏ mối đe dọa tiềm tàng đối với lục địa Mỹ",
   "19:16 Năng lượng 9468: Theo ICE, trong tuần kết thúc ngày 22/12, nhà đầu cơ tăng vị thế mua ròng đối với dầu Brent 63.613 hợp đồng lên 164.170 hợp đồng",
   "19:19 Năng lượng 9469: Theo ICE, vị thế mua ròng đầu cơ đối với hợp đồng tương lai dầu diesel trong tuần kết thúc ngày 22/12 tăng 11.716 hợp đồng lên 43.832 hợp đồng",
   "19:46 Nông sản 9470: Giá đậu tương vững trước sự dịch chuyển của Trung Quốc sang hàng Mỹ, 28/12/2026",
@@ -3212,6 +3209,9 @@
   "09:43 Năng lượng 9786: Các nhà máy lọc dầu nhà nước Ấn Độ chuyển phần lớn hoạt động mua đô la trở lại thị trường mở, theo nguồn tin",
   "10:01 Vĩ mô 9794: Tiêu chuẩn quốc gia bắt buộc đầu tiên của Trung Quốc về hệ thống hỗ trợ lái xe kết hợp có hiệu lực từ ngày 1/1/2027",
   "10:02 Nông sản 9795: Điều kiện thời tiết nhìn chung thuận lợi cho lúa mì mùa đông vượt qua mùa đông an toàn ở miền Bắc Trung Quốc trong tháng 1; tăng cường giám sát nguy cơ sương…",
-  "10:13 Vĩ mô 9798: SMBC Nikko: Đà tăng USD/JPY bị hạn chế trong năm nay"
+  "10:13 Vĩ mô 9798: SMBC Nikko: Đà tăng USD/JPY bị hạn chế trong năm nay",
+  "10:30 Nguyên liệu công nghiệp 9801: Khi kết thúc phiên sáng, phần lớn các hợp đồng tương lai hàng hóa Trung Quốc giao dịch sôi động nhất đều giảm",
+  "10:32 Vĩ mô 9802: Trung Quốc mở rộng trợ cấp mua ô tô năm 2027, áp dụng cho xe điện mua trực tiếp, mức hỗ trợ tối đa 13.000 nhân dân tệ",
+  "10:32 Năng lượng 9803: Một tàu chở dầu bị vật thể không xác định tấn công gần nhà máy lọc dầu Jizan của Saudi Arabia"
  ]
 }
