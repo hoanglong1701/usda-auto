@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17022,
+  "SFI Thông tin FA": 17023,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2352
  },
  "hash": [
-  "1f31134d580f",
   "9f5d8b9f3ef9",
   "e4290510696a",
   "8c86ed47e183",
@@ -3009,11 +3008,11 @@
   "ed4328377571",
   "890c1afc0d76",
   "3114720bab58",
-  "aaeee1b5fc90"
+  "aaeee1b5fc90",
+  "2868460dabf0"
  ],
- "luot": "2026-12-30 10:10",
+ "luot": "2026-12-30 10:15",
  "bai": [
-  "18:01 Năng lượng 9464: Cố vấn an ninh quốc gia của Tổng thống Trump, Mike Waltz, cho biết chương trình UAV của chính quyền Cuba đe dọa các cơ sở dầu khí dọc bờ Vịnh của Mỹ và một…",
   "18:15 Nông sản 9465: Chính sách giá thịt bò của Trump gây tranh cãi, ảnh hưởng đến việc tái đàn bò",
   "18:55 Vĩ mô 9466: Đồng USD tăng mạnh, USD/JPY chạm 162,91, cao nhất từ cuối tháng 7 do nhu cầu trú ẩn an toàn sau cuộc tấn công của Mỹ vào Cuba",
   "18:59 Năng lượng 9467: Người sắp làm Thư ký Báo chí Nhà Trắng nói các cuộc không kích vào Cuba đã loại bỏ mối đe dọa tiềm tàng đối với lục địa Mỹ",
@@ -3212,6 +3211,7 @@
   "09:17 Nông sản 9785: Trung Quốc mua hơn 700.000 tấn đậu tương Mỹ chỉ trong một ngày, tiến gần cam kết 25 triệu tấn trong năm",
   "09:43 Năng lượng 9786: Các nhà máy lọc dầu nhà nước Ấn Độ chuyển phần lớn hoạt động mua đô la trở lại thị trường mở, theo nguồn tin",
   "10:01 Vĩ mô 9794: Tiêu chuẩn quốc gia bắt buộc đầu tiên của Trung Quốc về hệ thống hỗ trợ lái xe kết hợp có hiệu lực từ ngày 1/1/2027",
-  "10:02 Nông sản 9795: Điều kiện thời tiết nhìn chung thuận lợi cho lúa mì mùa đông vượt qua mùa đông an toàn ở miền Bắc Trung Quốc trong tháng 1; tăng cường giám sát nguy cơ sương…"
+  "10:02 Nông sản 9795: Điều kiện thời tiết nhìn chung thuận lợi cho lúa mì mùa đông vượt qua mùa đông an toàn ở miền Bắc Trung Quốc trong tháng 1; tăng cường giám sát nguy cơ sương…",
+  "10:13 Vĩ mô 9798: SMBC Nikko: Đà tăng USD/JPY bị hạn chế trong năm nay"
  ]
 }
