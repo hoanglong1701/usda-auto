@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17042,
+  "SFI Thông tin FA": 17043,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2355
+  "SFI Thông tin Nông sản": 2356
  },
  "hash": [
-  "be0839ebbf4a",
   "b44371dfa0cb",
   "bd18131336ad",
   "7e9cc01b5208",
@@ -3009,11 +3008,11 @@
   "09a55e656598",
   "9d9543290d28",
   "44ae1bdafb4b",
-  "5100c1e194e8"
+  "5100c1e194e8",
+  "a6f5626abd0d"
  ],
- "luot": "2026-12-30 13:25",
+ "luot": "2026-12-30 13:30",
  "bai": [
-  "21:04 Nguyên liệu công nghiệp 9480: Giá cao su SMR 20 đóng cửa tăng, cao nhất từ tháng 5/2012",
   "21:04 Nguyên liệu công nghiệp 9481: MPOB cho biết dầu cọ Malaysia-Indonesia pha trộn tuân thủ quy định, không phát hiện khai sai xuất xứ",
   "21:07 Năng lượng 9482: Giá hợp đồng tương lai khí tự nhiên Mỹ giảm 9% trong phiên xuống 2,843 USD/MMBtu",
   "21:14 Nông sản 9483: Theo Rabobank, diện tích trồng đậu tương của Mỹ có thể tăng gần 800.000 hecta vào năm 2027",
@@ -3212,6 +3211,7 @@
   "12:34 Năng lượng 9814: Iran cho biết bốn tàu chở dầu đã trúng mìn ở phía đông eo biển Hormuz kể từ tối qua",
   "13:00 Vĩ mô 9815: Chỉ số PMI dịch vụ tháng 12 ở Nga từ §SP§ Global 47,6 | Kỳ trước: 49,2",
   "13:15 Vĩ mô 9816: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm tăng 5,5 điểm cơ bản lên 4,330%",
-  "13:17 Nông sản 9817: Trung Quốc được cho là sẽ đáp ứng cam kết mua đậu tương của Mỹ trong năm 2026 bất chấp các hạn chế mới, theo Bloomberg"
+  "13:17 Nông sản 9817: Trung Quốc được cho là sẽ đáp ứng cam kết mua đậu tương của Mỹ trong năm 2026 bất chấp các hạn chế mới, theo Bloomberg",
+  "13:30 Nông sản 9818: Giá nông sản toàn cầu có mức tăng năm lớn nhất trong năm năm do xung đột địa chính trị và thời tiết cực đoan"
  ]
 }
