@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17035,
+  "SFI Thông tin FA": 17037,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2353
  },
  "hash": [
-  "7e03d091ae26",
   "f8babfc43eab",
   "83579935d26f",
   "7dcabd592909",
@@ -3009,11 +3008,11 @@
   "78a1b3af8fa8",
   "74dae2f6ce70",
   "d8677298c11f",
-  "d8fb1782324c"
+  "d8fb1782324c",
+  "61a165bf9bf8"
  ],
- "luot": "2026-12-30 11:50",
+ "luot": "2026-12-30 11:55",
  "bai": [
-  "20:04 Kim loại 9474: Hợp đồng thiếc Thượng Hải giao tháng gần nhất giảm 4% trong phiên xuống 304.410 nhân dân tệ/tấn",
   "20:07 Năng lượng 9475: Tồn kho dầu thô Dự trữ Chiến lược Mỹ (SPR) giảm xuống 255,7 triệu thùng tuần trước, mức thấp nhất từ trước đến nay",
   "20:21 Nông sản 9476: Giá đậu tương giảm khi lo ngại về nhu cầu Trung Quốc lấn át rủi ro thời tiết ngày càng tăng tại Brazil",
   "20:21 Nông sản 9477: Giá hợp đồng ngũ cốc Chicago giảm do doanh số xuất khẩu của Mỹ chậm lại",
@@ -3212,6 +3211,7 @@
   "11:12 Vĩ mô 9808: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 30 năm tăng 5,0 điểm cơ bản lên 4,140%",
   "11:19 Năng lượng 9809: Iran cảnh báo Hàn Quốc sẽ phải đối mặt với \"hậu quả\" nếu nước này tiến hành hoạt động hải quân gần eo biển Hormuz",
   "11:24 Năng lượng 9810: Lực lượng Vệ binh Cách mạng Hồi giáo Iran cho biết hai tàu chở dầu bị cáo buộc vi phạm quy định đã phát nổ ở phía đông và phía tây eo biển Hormuz",
-  "11:29 Năng lượng 9811: Singapore tăng giá điện và khí đốt dân dụng trong quý I/2027"
+  "11:29 Năng lượng 9811: Singapore tăng giá điện và khí đốt dân dụng trong quý I/2027",
+  "11:50 Kim loại 9812: Nhôm giảm xuống mức thấp nhất 18 tháng do triển vọng thặng dư và lo ngại về AI"
  ]
 }
