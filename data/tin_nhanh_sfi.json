@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17162,
+  "SFI Thông tin FA": 17163,
   "SFI - Báo cáo hàng hóa": 516,
   "SFI Thông tin Nông sản": 2374
  },
  "hash": [
-  "a2f5d34674f6",
   "5ebe8a0ab2c3",
   "1d40a6db7ef5",
   "9622318252b3",
@@ -3009,11 +3008,11 @@
   "23ad4fca9b71",
   "415403968606",
   "42fc7f0254bd",
-  "28adf94b493d"
+  "28adf94b493d",
+  "3ad7db853352"
  ],
- "luot": "2026-12-30 22:44",
+ "luot": "2026-12-30 22:45",
  "bai": [
-  "10:43 Nguyên liệu công nghiệp 9601: Ấn Độ tăng nhập khẩu đường không thuế sau khi giá toàn cầu giảm mạnh",
   "10:46 Vĩ mô 9602: Zhongtai Securities: Trợ cấp lãi suất thế chấp diện rộng có thể đẩy nhanh tiêu thụ tồn kho nhà ở",
   "10:49 Vĩ mô 9603: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm tăng 5 điểm cơ bản lên 2,770%",
   "10:57 Nguyên liệu công nghiệp 9604: Ấn Độ mở rộng nhập khẩu đường miễn thuế giữa rủi ro về sản lượng khi giá toàn cầu giảm",
@@ -3212,6 +3211,7 @@
   "22:30 Năng lượng 9889: Theo EIA, nhu cầu xăng ngầm định của Mỹ trong tuần kết thúc 25/12 đạt 9,5797 triệu thùng/ngày (kỳ trước: 9,5744 triệu thùng/ngày)",
   "22:30 Năng lượng 9890: Tỷ lệ vận hành nhà máy lọc dầu Mỹ trong tuần kết thúc 25/12 đạt 97,3% (dự báo: 98%; kỳ trước: 98,2%)",
   "22:31 Năng lượng 9891: Theo EIA, nhu cầu ngầm định đối với nhiên liệu chưng cất của Mỹ trong tuần kết thúc 25/12 đạt 4,9869 triệu thùng/ngày (kỳ trước: 5,3927 triệu thùng/ngày)",
-  "22:38 Kim loại 9892: Sản lượng đồng của Codelco giảm 21% so với cùng kỳ trong tháng 11"
+  "22:38 Kim loại 9892: Sản lượng đồng của Codelco giảm 21% so với cùng kỳ trong tháng 11",
+  "22:44 Năng lượng 9893: Giá dầu Brent và WTI gần như không đổi dù dữ liệu EIA cho thấy tồn kho dầu thô Mỹ tăng bất ngờ"
  ]
 }
