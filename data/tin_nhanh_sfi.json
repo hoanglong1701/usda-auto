@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17033,
+  "SFI Thông tin FA": 17034,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2353
  },
  "hash": [
-  "62ebf79e4ca3",
   "4743eef2a11a",
   "7e03d091ae26",
   "f8babfc43eab",
@@ -3009,11 +3008,11 @@
   "12fae5fbd3dd",
   "5ae59f3b01c9",
   "78a1b3af8fa8",
-  "74dae2f6ce70"
+  "74dae2f6ce70",
+  "d8677298c11f"
  ],
- "luot": "2026-12-30 11:20",
+ "luot": "2026-12-30 11:25",
  "bai": [
-  "20:00 Vĩ mô 9472: Trong phiên đêm, nhiều hợp đồng tương lai Trung Quốc được giao dịch sôi động giảm giá",
   "20:02 Kim loại 9473: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 24/12/2026",
   "20:04 Kim loại 9474: Hợp đồng thiếc Thượng Hải giao tháng gần nhất giảm 4% trong phiên xuống 304.410 nhân dân tệ/tấn",
   "20:07 Năng lượng 9475: Tồn kho dầu thô Dự trữ Chiến lược Mỹ (SPR) giảm xuống 255,7 triệu thùng tuần trước, mức thấp nhất từ trước đến nay",
@@ -3212,6 +3211,7 @@
   "10:50 Năng lượng 9806: Phillip Nova: Thị trường dầu chuyển trọng tâm sang rủi ro gián đoạn nguồn cung thực tế",
   "10:53 Năng lượng 9807: Cơ quan Năng lượng Quốc gia Trung Quốc ban hành hướng dẫn nhằm tiếp tục thúc đẩy phát triển chất lượng cao cho thủy điện tích năng",
   "11:12 Vĩ mô 9808: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 30 năm tăng 5,0 điểm cơ bản lên 4,140%",
-  "11:19 Năng lượng 9809: Iran cảnh báo Hàn Quốc sẽ phải đối mặt với \"hậu quả\" nếu nước này tiến hành hoạt động hải quân gần eo biển Hormuz"
+  "11:19 Năng lượng 9809: Iran cảnh báo Hàn Quốc sẽ phải đối mặt với \"hậu quả\" nếu nước này tiến hành hoạt động hải quân gần eo biển Hormuz",
+  "11:24 Năng lượng 9810: Lực lượng Vệ binh Cách mạng Hồi giáo Iran cho biết hai tàu chở dầu bị cáo buộc vi phạm quy định đã phát nổ ở phía đông và phía tây eo biển Hormuz"
  ]
 }
