@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17173,
+  "SFI Thông tin FA": 17175,
   "SFI - Báo cáo hàng hóa": 516,
   "SFI Thông tin Nông sản": 2375
  },
  "hash": [
-  "67a06c9967c8",
-  "4cfc0e8f2865",
-  "9be7b3dc7e2e",
   "a26c912f0739",
   "1ef66426cbcb",
   "903aba711489",
@@ -3009,13 +3006,13 @@
   "f17acbbe7626",
   "310c36066bc3",
   "32ac7d0fc832",
-  "66c8e8192983"
+  "66c8e8192983",
+  "726e174dd9c9",
+  "34e43fba8fc6",
+  "144ecdef1554"
  ],
- "luot": "2026-12-31 01:00",
+ "luot": "2026-12-31 01:06",
  "bai": [
-  "11:08 Nguyên liệu công nghiệp 9606: Dầu cọ thô nhận thấy đà mua duy trì, có thể hướng tới mức 4900 RM",
-  "11:17 Năng lượng 9607: Lực lượng Vệ binh Cách mạng Hồi giáo Iran cho biết ba tàu chở dầu đã phát nổ ở phía tây eo biển Hormuz và phía bắc cảng Khasab",
-  "11:50 Năng lượng 9619: Qatar Gas Transport xác nhận tàu LNG BU SAMRA bị nhiều vật thể không xác định tấn công khi đi qua eo biển Hormuz",
   "11:56 Nông sản 9620: Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công hạ tầng cảng tại vùng Odesa, Ukraine",
   "12:05 Năng lượng 9621: Hàn Quốc tìm cách đạt thỏa thuận với Mỹ về nhiên liệu cho tàu ngầm chạy bằng năng lượng hạt nhân càng sớm càng tốt",
   "12:26 Vĩ mô 9622: Triển vọng lạm phát: Giá lương thực và vụ đông yếu làm triển vọng năm 2027 thêm bất định",
@@ -3212,6 +3209,9 @@
   "23:32 Vĩ mô 9894: Đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng ngày 30/12: lợi suất cao nhất 4,43%, so với 4,435% trước đó",
   "23:32 Vĩ mô 9895: Đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng ngày 30/12: tỷ lệ được phân bổ ở mức lợi suất cao nhất là 35,81%, so với 25,65% trước đó",
   "23:32 Vĩ mô 9896: Tỷ lệ bid-cover đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng đạt 3,15, tăng từ 2.96",
-  "23:55 Nguyên liệu công nghiệp 9897: Giá cà phê chịu áp lực do đồng real của Brazil suy yếu"
+  "23:55 Nguyên liệu công nghiệp 9897: Giá cà phê chịu áp lực do đồng real của Brazil suy yếu",
+  "01:02 Năng lượng 9898: Theo Baker Hughes, số giàn khoan dầu của Mỹ trong tuần kết thúc ngày 01/01 giữ nguyên ở mức 477 giàn, không đổi so với tuần trước",
+  "01:03 Năng lượng 9899: Theo Baker Hughes, tổng số giàn khoan của Mỹ trong tuần kết thúc ngày 01/01 giữ nguyên ở mức 614 giàn, không đổi so với tuần trước",
+  "01:03 Năng lượng 9900: Theo Baker Hughes, số giàn khoan khí tự nhiên của Mỹ trong tuần kết thúc ngày 01/01 giữ nguyên ở mức 127 giàn, không đổi so với lần công bố trước"
  ]
 }
