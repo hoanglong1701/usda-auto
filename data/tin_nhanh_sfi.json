@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17222,
+  "SFI Thông tin FA": 17223,
   "SFI - Báo cáo hàng hóa": 526,
   "SFI Thông tin Nông sản": 2380
  },
  "hash": [
-  "e9f1704f5504",
   "9c408b50e2f3",
   "7e80c30f06e8",
   "e1406e1699d6",
@@ -3009,11 +3008,11 @@
   "03c380a7b2c7",
   "e0c7b864c9f1",
   "395f43e611dd",
-  "baafac240ba2"
+  "baafac240ba2",
+  "105e03df5e6c"
  ],
- "luot": "2026-12-31 05:00",
+ "luot": "2026-12-31 05:05",
  "bai": [
-  "15:31 Vĩ mô 9658: Trung Quốc mở rộng đối tượng cho vay được hưởng trợ cấp lãi suất với doanh nghiệp nhỏ, dịch vụ và tiêu dùng",
   "15:32 Vĩ mô 9659: Bộ Tài chính Trung Quốc cùng năm cơ quan khác mở rộng đối tượng được hưởng trợ cấp lãi suất cho các khoản vay, bao gồm vay phục vụ du lịch và dịch vụ nhà ở của…",
   "15:32 Nông sản 9660: Giá đậu tương trên thị trường toàn cầu tăng nhẹ, 29/12/2026 ở mức 0,82 EUR/kg FOB, do thời tiết Nam Mỹ hỗn hợp và nhu cầu ổn định từ Trung Quốc",
   "15:45 Năng lượng 9661: Giá dầu cọ tăng phiên thứ ba liên tiếp nhờ các loại dầu thực vật cạnh tranh và dầu thô đi lên",
@@ -3212,6 +3211,7 @@
   "03:31 Kim loại 9929: Theo CFTC, trong tuần kết thúc ngày 28/12, nhà đầu cơ giảm vị thế mua ròng đối với hợp đồng tương lai vàng COMEX 1.736 hợp đồng xuống 104.963 hợp đồng",
   "03:31 Năng lượng 9930: Theo CFTC, trong tuần kết thúc ngày 28/12, nhà đầu cơ tăng vị thế bán ròng đối với khí tự nhiên tại bốn thị trường lớn NYMEX và ICE thêm 1.103 hợp đồng lên…",
   "03:37 Năng lượng 9931: Iran cho biết sáu tàu chở dầu bốc cháy ở phía đông eo biển Hormuz trong 24 giờ qua",
-  "04:05 Nguyên liệu công nghiệp 9932: Giá dầu cọ CPO kỳ hạn kết thúc phiên chủ yếu tăng nhờ DCR tăng và triển vọng sản lượng giảm"
+  "04:05 Nguyên liệu công nghiệp 9932: Giá dầu cọ CPO kỳ hạn kết thúc phiên chủ yếu tăng nhờ DCR tăng và triển vọng sản lượng giảm",
+  "05:05 Vĩ mô 9933: Thị trường định giá 85% khả năng Fed tăng lãi suất 25 điểm cơ bản vào tháng 1"
  ]
 }
