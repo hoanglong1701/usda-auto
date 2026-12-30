@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17122,
+  "SFI Thông tin FA": 17123,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2372
  },
  "hash": [
-  "46474c5b9e36",
   "30a887b1c012",
   "69a37f16014d",
   "dc2de8fcfda2",
@@ -3009,11 +3008,11 @@
   "69195e8583e6",
   "c758ac458aa1",
   "491afea9a84b",
-  "a9d90fc12d8b"
+  "a9d90fc12d8b",
+  "4228b8c27d8b"
  ],
- "luot": "2026-12-30 20:05",
+ "luot": "2026-12-30 20:10",
  "bai": [
-  "01:50 Nguyên liệu công nghiệp 9523: Trump: Bài đăng liên quan Trung Quốc khiến giá bông và nhóm nông sản giảm",
   "02:29 Năng lượng 9524: Midland Oil dự kiến nâng sản lượng dầu thô mỏ East Baghdad South lên 200.000 thùng/ngày vào năm 2030",
   "02:34 Nguyên liệu công nghiệp 9525: Đồng real Brazil suy yếu kéo giá đường giảm",
   "03:28 Năng lượng 9526: Cuba có trữ lượng coban lớn thứ năm thế giới; giá kim loại chưa phản ứng trước hành động quân sự của Mỹ",
@@ -3212,6 +3211,7 @@
   "19:00 Kim loại 9863: Theo Sở Giao dịch Vàng Thượng Hải, giá vàng T+D giảm 0,75% xuống 759,94 nhân dân tệ/gram vào đầu phiên tối thứ Tư ngày 30/12",
   "19:42 Vĩ mô 9864: Yuyuan Tantian: Các công ty LLM Trung Quốc như Zhipu đang điều chỉnh mô hình để chạy trên chip nội địa, dự kiến sớm có tin tích cực",
   "20:00 Vĩ mô 9865: Phiên đêm mở cửa, phần lớn hợp đồng tương lai Trung Quốc giảm",
-  "20:01 Vĩ mô 9866: Theo Ngân hàng Trung ương Nga, thặng dư tài khoản vãng lai của Nga đạt 8,149 tỷ USD trong quý III"
+  "20:01 Vĩ mô 9866: Theo Ngân hàng Trung ương Nga, thặng dư tài khoản vãng lai của Nga đạt 8,149 tỷ USD trong quý III",
+  "20:06 Vĩ mô 9867: Chỉ số USD (DXY) tăng lên 107, tăng 0,19% trong phiên"
  ]
 }
