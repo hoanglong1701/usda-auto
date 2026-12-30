@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17013,
+  "SFI Thông tin FA": 17014,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2350
  },
  "hash": [
-  "6ec51df16cbe",
   "ac420fb4fb61",
   "b3adc6aee404",
   "fc988c1b8f07",
@@ -3009,11 +3008,11 @@
   "c52643e13807",
   "8dddc07a2146",
   "7670f49728c0",
-  "34b7dbc23edd"
+  "34b7dbc23edd",
+  "d363fda92d8b"
  ],
- "luot": "2026-12-30 09:10",
+ "luot": "2026-12-30 09:15",
  "bai": [
-  "16:34 Nguyên liệu công nghiệp 9455: Hiện tượng El Niño và nhu cầu nhiên liệu sinh học (biodiesel) của Indonesia được dự báo sẽ đẩy giá dầu cọ tăng trong niên vụ FY27",
   "16:39 Nông sản 9457: Lạm phát tháng 2 giảm xuống 2,1% do giá gạo hạ nhiệt",
   "17:04 Nguyên liệu công nghiệp 9458: Xuất khẩu dầu cọ của Malaysia có thể tăng 10,5%",
   "17:08 Kim loại 9459: Quỹ E Fund Gold ETF giảm phí dịch vụ bán hàng đối với một số quỹ do công ty quản lý",
@@ -3212,6 +3211,7 @@
   "08:00 Kim loại 9757: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 1,33% xuống 765,14 nhân dân tệ/gram khi mở cửa phiên thứ Tư, ngày 30/12",
   "08:21 Vĩ mô 9781: PBOC đã thực hiện 211,5 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm hôm nay ở mức 1,25%, không thay đổi so với hoạt động trước đó",
   "08:29 Vĩ mô 9782: Saxo Bank: Các quỹ đầu cơ gia tăng vị thế bán euro, đẩy đồng tiền này xuống dưới đáy đầu năm",
-  "08:58 Vĩ mô 9783: Đồng yen tiến sát vùng từng kích hoạt can thiệp ngoại hối chung Mỹ-Nhật"
+  "08:58 Vĩ mô 9783: Đồng yen tiến sát vùng từng kích hoạt can thiệp ngoại hối chung Mỹ-Nhật",
+  "09:13 Năng lượng 9784: Giá dầu giảm nhẹ bất chấp các cuộc tấn công mới của Houthi nhằm vào cơ sở hạ tầng năng lượng của Saudi Arabia"
  ]
 }
