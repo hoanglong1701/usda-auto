@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17073,
+  "SFI Thông tin FA": 17075,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2364
  },
  "hash": [
-  "c00886957920",
   "1b7051692359",
   "d048d440ec2b",
   "2eb1a1e90744",
@@ -3009,11 +3008,11 @@
   "d8b749cb280c",
   "fbea26a74f8a",
   "bebab0e39e95",
-  "64204a4d8f3a"
+  "64204a4d8f3a",
+  "cf9326170184"
  ],
- "luot": "2026-12-30 16:00",
+ "luot": "2026-12-30 16:05",
  "bai": [
-  "22:59 Nông sản 9500: BÁO CÁO THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 24/12/2026",
   "23:00 Nông sản 9501: ĐỒ THỊ THANH TRA XUẤT KHẨU – TUẦN KẾT THÚC 24/12/2026",
   "23:25 Năng lượng 9502: Sheinbaum (Tổng thống Mexico): Người dân Cuba đang chịu đựng lệnh phong tỏa thương mại kéo dài, cộng với các hạn chế đối với dầu và nhiên liệu",
   "23:32 Vĩ mô 9503: Đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 2 năm có lợi suất trúng thầu cao nhất là 4,864%, so với mức 4,70% trước đó",
@@ -3212,6 +3211,7 @@
   "15:31 Vĩ mô 9837: Nhân dân tệ ngoài khơi đóng cửa ở mức 6,66260 USD vào lúc 16:30 ngày 30/12, tăng 96 pips so với phiên trước",
   "15:33 Năng lượng 9838: Tàu chở xe hơi bị trúng đạn không rõ nguồn gốc gần Fujairah, gây cháy trên tàu",
   "15:36 Vĩ mô 9839: Bộ Thương mại Trung Quốc ban hành hạn ngạch nhập khẩu len năm 2027",
-  "15:46 Vĩ mô 9841: SAFE: Tổng kim ngạch thương mại hàng hóa và dịch vụ theo cán cân thanh toán của Trung Quốc đạt 5,6741 nghìn tỷ nhân dân tệ trong tháng 11/2026, trong đó xuất…"
+  "15:46 Vĩ mô 9841: SAFE: Tổng kim ngạch thương mại hàng hóa và dịch vụ theo cán cân thanh toán của Trung Quốc đạt 5,6741 nghìn tỷ nhân dân tệ trong tháng 11/2026, trong đó xuất…",
+  "16:04 Kim loại 9842: Theo LME, tồn kho nhôm giảm 1.350 tấn, đồng giảm 225 tấn, kẽm giảm 6.275 tấn, chì giảm 350 tấn và niken giảm 5.076 tấn; tồn kho thiếc tăng 20 tấn"
  ]
 }
