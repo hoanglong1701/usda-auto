@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17215,
+  "SFI Thông tin FA": 17217,
   "SFI - Báo cáo hàng hóa": 526,
   "SFI Thông tin Nông sản": 2379
  },
  "hash": [
-  "7bc36acc4d22",
   "5381316b4841",
   "e9f1704f5504",
   "9c408b50e2f3",
@@ -3009,11 +3008,11 @@
   "97b5ebddc4f9",
   "b7b35a8d20b5",
   "03c380a7b2c7",
-  "e0c7b864c9f1"
+  "e0c7b864c9f1",
+  "395f43e611dd"
  ],
- "luot": "2026-12-31 03:35",
+ "luot": "2026-12-31 03:40",
  "bai": [
-  "15:20 Nông sản 9656: Giá lúa mì tại châu Âu giảm, 29/12/2026 0,235 EUR/kg FOB",
   "15:28 Vĩ mô 9657: Bộ Tài chính Trung Quốc cùng năm cơ quan khác gia hạn trợ cấp lãi suất cho bốn loại khoản vay đến hết năm 2027",
   "15:31 Vĩ mô 9658: Trung Quốc mở rộng đối tượng cho vay được hưởng trợ cấp lãi suất với doanh nghiệp nhỏ, dịch vụ và tiêu dùng",
   "15:32 Vĩ mô 9659: Bộ Tài chính Trung Quốc cùng năm cơ quan khác mở rộng đối tượng được hưởng trợ cấp lãi suất cho các khoản vay, bao gồm vay phục vụ du lịch và dịch vụ nhà ở của…",
@@ -3212,6 +3211,7 @@
   "03:30 Kim loại 9927: Theo CFTC, trong tuần kết thúc ngày 28/12, nhà đầu cơ tăng vị thế bán ròng đối với bạc COMEX 456 hợp đồng lên 4.799 hợp đồng",
   "03:31 Kim loại 9928: Theo CFTC, trong tuần kết thúc ngày 28/12, nhà đầu cơ tăng vị thế mua ròng đối với đồng COMEX 4.862 hợp đồng lên 29.409 hợp đồng",
   "03:31 Kim loại 9929: Theo CFTC, trong tuần kết thúc ngày 28/12, nhà đầu cơ giảm vị thế mua ròng đối với hợp đồng tương lai vàng COMEX 1.736 hợp đồng xuống 104.963 hợp đồng",
-  "03:31 Năng lượng 9930: Theo CFTC, trong tuần kết thúc ngày 28/12, nhà đầu cơ tăng vị thế bán ròng đối với khí tự nhiên tại bốn thị trường lớn NYMEX và ICE thêm 1.103 hợp đồng lên…"
+  "03:31 Năng lượng 9930: Theo CFTC, trong tuần kết thúc ngày 28/12, nhà đầu cơ tăng vị thế bán ròng đối với khí tự nhiên tại bốn thị trường lớn NYMEX và ICE thêm 1.103 hợp đồng lên…",
+  "03:37 Năng lượng 9931: Iran cho biết sáu tàu chở dầu bốc cháy ở phía đông eo biển Hormuz trong 24 giờ qua"
  ]
 }
