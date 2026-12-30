@@ -86,8 +86,8 @@
  },
  "gia_vn": {
   "ok": true,
-  "at": "2026-12-30T02:57:26Z",
-  "msg": "da ghi trang 178: vang SJC (theo Phú Quý) 128400000/132400000, bac 1500000/1546000, ty gia 26005; CANH BAO: SJC loi, dung gia SJC theo Phu Quy; CANH BAO nguon loi: SJC"
+  "at": "2026-12-30T06:54:51Z",
+  "msg": "da ghi trang 178: vang SJC (theo Phú Quý) 128400000/132400000, bac 1509000/1556000, ty gia 25985; CANH BAO: SJC loi, dung gia SJC theo Phu Quy; CANH BAO nguon loi: SJC"
  },
  "sua_trang_gia": {
   "ok": true,
@@ -106,8 +106,8 @@
  },
  "lam_nong_cache": {
   "ok": true,
-  "at": "2026-12-30T06:51:48Z",
-  "msg": "48 trang, lan 1 tb 1892 ms, lan 2 tb 1424 ms, 48/48 trang co cache"
+  "at": "2026-12-30T06:55:43Z",
+  "msg": "48 trang, lan 1 tb 1538 ms, lan 2 tb 1575 ms, 48/48 trang co cache"
  },
  "lich_kt_thu": {
   "ok": true,
@@ -147,8 +147,8 @@
  },
  "gia_ca_phe": {
   "ok": true,
-  "at": "2026-12-30T02:57:40Z",
-  "msg": "Gia ca phe 2026-12-30 (Báo Hà Tĩnh): 4 vung, TB 74,625 d/kg, 4 dong the gioi"
+  "at": "2026-12-30T06:55:06Z",
+  "msg": "Gia ca phe 2026-12-30 (Báo Lâm Đồng): 4 vung, TB 73,875 d/kg, 4 dong the gioi"
  },
  "gia_fob_thu": {
   "ok": true,
@@ -208,8 +208,8 @@
  },
  "tom_tat": {
   "ok": true,
-  "at": "2026-12-30T06:51:32Z",
-  "msg": "khong thay doi"
+  "at": "2026-12-30T06:55:20Z",
+  "msg": "ghi tom tat trang 178"
  },
  "ico_ton_kho_thu": {
   "ok": true,
