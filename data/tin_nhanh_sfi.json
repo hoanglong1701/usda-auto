@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17127,
+  "SFI Thông tin FA": 17128,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2373
  },
  "hash": [
-  "69a37f16014d",
   "dc2de8fcfda2",
   "ad1829ec47d4",
   "7bad3cb3e79e",
@@ -3009,11 +3008,11 @@
   "491afea9a84b",
   "a9d90fc12d8b",
   "4228b8c27d8b",
-  "b604a041c6c4"
+  "b604a041c6c4",
+  "36630f075196"
  ],
- "luot": "2026-12-30 20:30",
+ "luot": "2026-12-30 20:35",
  "bai": [
-  "02:34 Nguyên liệu công nghiệp 9525: Đồng real Brazil suy yếu kéo giá đường giảm",
   "03:28 Năng lượng 9526: Cuba có trữ lượng coban lớn thứ năm thế giới; giá kim loại chưa phản ứng trước hành động quân sự của Mỹ",
   "03:48 Nguyên liệu công nghiệp 9527: Giá bông giảm chạm mức giới hạn do lo ngại thương mại Trung Quốc kích hoạt bán kỹ thuật",
   "04:22 Nông sản 9528: ANEC – DỰ BÁO XUẤT KHẨU BRAZIL – TUẦN 50/2026",
@@ -3212,6 +3211,7 @@
   "20:00 Vĩ mô 9865: Phiên đêm mở cửa, phần lớn hợp đồng tương lai Trung Quốc giảm",
   "20:01 Vĩ mô 9866: Theo Ngân hàng Trung ương Nga, thặng dư tài khoản vãng lai của Nga đạt 8,149 tỷ USD trong quý III",
   "20:06 Vĩ mô 9867: Chỉ số USD (DXY) tăng lên 107, tăng 0,19% trong phiên",
-  "20:22 Nông sản 9868: Xuất khẩu khô đậu tương của Brazil có thể đạt mức kỷ lục 25,8 triệu tấn"
+  "20:22 Nông sản 9868: Xuất khẩu khô đậu tương của Brazil có thể đạt mức kỷ lục 25,8 triệu tấn",
+  "20:32 Vĩ mô 9869: Theo Fed New York, phiên đấu thầu repo thường trực (standing repo) ngày 30/12 không nhận được chào giá nào"
  ]
 }
