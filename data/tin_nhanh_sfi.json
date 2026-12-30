@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17031,
+  "SFI Thông tin FA": 17032,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2353
  },
  "hash": [
-  "122a90e347c9",
   "d0f3dbf2fb93",
   "62ebf79e4ca3",
   "4743eef2a11a",
@@ -3009,11 +3008,11 @@
   "8d0fd99fd94f",
   "fcfb7650d072",
   "12fae5fbd3dd",
-  "5ae59f3b01c9"
+  "5ae59f3b01c9",
+  "78a1b3af8fa8"
  ],
- "luot": "2026-12-30 11:10",
+ "luot": "2026-12-30 11:15",
  "bai": [
-  "19:46 Nông sản 9470: Giá đậu tương vững trước sự dịch chuyển của Trung Quốc sang hàng Mỹ, 28/12/2026",
   "19:46 Năng lượng 9471: Lực lượng Houthi cho biết Saudi Arabia đã tấn công một trạm xăng ở huyện Hus, tỉnh Amran",
   "20:00 Vĩ mô 9472: Trong phiên đêm, nhiều hợp đồng tương lai Trung Quốc được giao dịch sôi động giảm giá",
   "20:02 Kim loại 9473: BÁO CÁO TỒN KHO ĐỒNG LME – SỐ LIỆU NGÀY 24/12/2026",
@@ -3212,6 +3211,7 @@
   "10:32 Vĩ mô 9802: Trung Quốc mở rộng trợ cấp mua ô tô năm 2027, áp dụng cho xe điện mua trực tiếp, mức hỗ trợ tối đa 13.000 nhân dân tệ",
   "10:32 Năng lượng 9803: Một tàu chở dầu bị vật thể không xác định tấn công gần nhà máy lọc dầu Jizan của Saudi Arabia",
   "10:50 Năng lượng 9806: Phillip Nova: Thị trường dầu chuyển trọng tâm sang rủi ro gián đoạn nguồn cung thực tế",
-  "10:53 Năng lượng 9807: Cơ quan Năng lượng Quốc gia Trung Quốc ban hành hướng dẫn nhằm tiếp tục thúc đẩy phát triển chất lượng cao cho thủy điện tích năng"
+  "10:53 Năng lượng 9807: Cơ quan Năng lượng Quốc gia Trung Quốc ban hành hướng dẫn nhằm tiếp tục thúc đẩy phát triển chất lượng cao cho thủy điện tích năng",
+  "11:12 Vĩ mô 9808: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 30 năm tăng 5,0 điểm cơ bản lên 4,140%"
  ]
 }
