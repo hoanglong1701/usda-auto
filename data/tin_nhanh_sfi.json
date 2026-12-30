@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17007,
+  "SFI Thông tin FA": 17008,
   "SFI - Báo cáo hàng hóa": 515,
   "SFI Thông tin Nông sản": 2350
  },
  "hash": [
-  "e97feae6bb84",
   "57f5e4694742",
   "22f239fc80c9",
   "23ab63bfe730",
@@ -3009,11 +3008,11 @@
   "2aeb0f6497d7",
   "cb3f5779bd6b",
   "a5d290f470d1",
-  "de16840e9d81"
+  "de16840e9d81",
+  "c52643e13807"
  ],
- "luot": "2026-12-30 08:00",
+ "luot": "2026-12-30 08:05",
  "bai": [
-  "16:07 Nông sản 9450: Giá lợn sống Trung Quốc được dự báo ổn định trong tuần này",
   "16:15 Nông sản 9452: Giá đậu tương Trung Quốc đi ngang, 28/12/2026 0,87 EUR/kg FOB",
   "16:20 Kim loại 9453: Anglo American sẽ hoãn các hoạt động khai thác tại mỏ đồng Los Bronces cho đến khi hoàn tất công tác khắc phục",
   "16:27 Kim loại 9454: Theo chính phủ Hồng Kông, xuất khẩu vàng ròng của Hồng Kông sang Trung Quốc đại lục trong tháng 11 giảm xuống 62,66 tấn, từ mức 76,194 tấn trước đó",
@@ -3212,6 +3211,7 @@
   "06:02 Nông sản 9727: Đậu tương Mỹ tăng giá nhờ nhu cầu từ Trung Quốc làm dịu lo ngại căng thẳng thương mại",
   "06:20 Nông sản 9728: Nhập khẩu lúa mì của Mỹ được dự báo đạt mức cao nhất kể từ năm 2017",
   "07:22 Vĩ mô 9755: Theo ước tính, PBOC sẽ đặt tỷ giá trung tâm đồng nhân dân tệ ở mức 6,6802 nhân dân tệ/USD",
-  "08:00 Nguyên liệu công nghiệp 9756: Các hợp đồng tương lai giao dịch sôi động nhất tại Trung Quốc phần lớn giảm khi mở cửa"
+  "08:00 Nguyên liệu công nghiệp 9756: Các hợp đồng tương lai giao dịch sôi động nhất tại Trung Quốc phần lớn giảm khi mở cửa",
+  "08:00 Kim loại 9757: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 1,33% xuống 765,14 nhân dân tệ/gram khi mở cửa phiên thứ Tư, ngày 30/12"
  ]
 }
