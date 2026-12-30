@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17052,
+  "SFI Thông tin FA": 17055,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2357
+  "SFI Thông tin Nông sản": 2359
  },
  "hash": [
-  "c8f9b67ecbee",
-  "109d50d77f14",
-  "8942e831528c",
   "5323cfc0c39f",
   "c0a4107616b5",
   "c7877e31466e",
@@ -3009,13 +3006,13 @@
   "233f1176afc8",
   "a605b368492b",
   "a2051aad061b",
-  "f8e92e3939b6"
+  "f8e92e3939b6",
+  "f3ed49f56b60",
+  "2382ce16baf4",
+  "670a5aaae682"
  ],
- "luot": "2026-12-30 14:15",
+ "luot": "2026-12-30 14:20",
  "bai": [
-  "21:22 Nông sản 9485: Giá đậu tương Mỹ giảm do lo ngại nhu cầu từ Trung Quốc",
-  "21:32 Năng lượng 9486: Giá hợp đồng tương lai khí tự nhiên Mỹ giảm 11% khi dự báo thời tiết chuyển ấm hơn",
-  "21:39 Năng lượng 9487: Hợp đồng than cốc luyện kim giao gần nhất giảm hơn 2% trong phiên xuống 1.354 nhân dân tệ/tấn",
   "21:50 Nông sản 9488: IMF dự báo hạn chế xuất khẩu qua hành lang Biển Đen của Ukraine kéo dài đến tháng 6/2027",
   "21:52 Vĩ mô 9489: Thống đốc Ngân hàng Trung ương Nga Elvira Nabiullina nói với Tổng thống Vladimir Putin rằng lạm phát hằng năm dự kiến khoảng 8% vào cuối năm 2026",
   "21:57 Nông sản 9490: Nông dân trồng đậu tương Brazil đối mặt với thách thức thời tiết trong đợt thu hoạch sớm",
@@ -3212,6 +3209,9 @@
   "13:32 Vĩ mô 9819: Xác suất lãi suất của BoJ",
   "13:50 Nông sản 9820: Theo Bộ Quốc phòng Nga, lực lượng Nga đã đánh chặn và phá hủy 69 UAV Ukraine trên không phận Nga, Crimea, Biển Đen và Biển Azov",
   "14:01 Nguyên liệu công nghiệp 9824: Giữa phiên, phần lớn các hợp đồng tương lai nội địa được giao dịch tích cực giảm giá",
-  "14:08 Vĩ mô 9825: Kálmán (Bộ trưởng Tài chính Hungary): Chính phủ dự kiến xây dựng lịch trình gia nhập khu vực đồng euro cùng ngân hàng trung ương trong năm 2027"
+  "14:08 Vĩ mô 9825: Kálmán (Bộ trưởng Tài chính Hungary): Chính phủ dự kiến xây dựng lịch trình gia nhập khu vực đồng euro cùng ngân hàng trung ương trong năm 2027",
+  "14:15 Nông sản 9826: Xuất khẩu ngô của Brazil có thể tăng 13% trong khi sản lượng chỉ tăng 1%",
+  "14:16 Vĩ mô 9827: Theo Bộ Ngoại giao Trung Quốc, các tổ chức quốc tế đang lạc quan về Trung Quốc và các tập đoàn đa quốc gia đang gia tăng đầu tư, dựa trên nền tảng kinh tế vững…",
+  "14:18 Nông sản 9828: Sàn giao dịch hàng hóa Trịnh Châu cho biết sẽ ngay lập tức tạm ngừng niêm yết các hợp đồng tương lai mới đối với lúa mì gluten mạnh và gạo japonica"
  ]
 }
