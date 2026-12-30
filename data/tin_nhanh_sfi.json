@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17080,
+  "SFI Thông tin FA": 17084,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2366
+  "SFI Thông tin Nông sản": 2367
  },
  "hash": [
-  "63c5c0e66a68",
-  "a827a8287c1a",
-  "16ec04fbba71",
   "e4539231261f",
   "721b6afac44b",
   "1b684792c116",
@@ -3009,13 +3006,13 @@
   "3e6acd82639f",
   "176a4ade1f1f",
   "3ceb058d182f",
-  "96b94bed14a7"
+  "96b94bed14a7",
+  "32d2d98ea394",
+  "520ec620e558",
+  "1c04e0852884"
  ],
- "luot": "2026-12-30 16:25",
+ "luot": "2026-12-30 16:30",
  "bai": [
-  "23:33 Vĩ mô 9505: Tỷ lệ bid-cover trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 2 năm ngày 28/12 đạt 2,47, giảm so với mức 2,65 trước đó",
-  "23:40 Vĩ mô 9506: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm tăng sau phiên đấu thầu, hiện ở mức 4,86%",
-  "23:49 Năng lượng 9507: Tàu chở dầu bị trúng đạn không xác định khi đang rời eo biển Hormuz",
   "23:51 Nguyên liệu công nghiệp 9508: Đồng real Brazil suy yếu gây áp lực lên giá cà phê arabica",
   "00:13 Nông sản 9509: Bộ Quốc phòng Nga cho biết hệ thống phòng không đã bắn hạ 29 UAV Ukraine trên không phận Krasnodar, Crimea và Biển Đen trong 24 giờ qua",
   "00:44 Năng lượng 9510: Giá khí tự nhiên Mỹ giảm mạnh tới 15% do triển vọng thời tiết ấm hơn làm suy yếu nhu cầu sưởi ấm",
@@ -3212,6 +3209,9 @@
   "16:08 Vĩ mô 9843: Theo SAFE, cán cân thanh toán Trung Quốc quý III/2026 ghi nhận thặng dư tài khoản vãng lai 1,9285 nghìn tỷ nhân dân tệ (284,4 tỷ USD), trong đó thặng dư hàng…",
   "16:14 Năng lượng 9844: Cố vấn Lãnh tụ tối cao Iran cho biết eo biển Hormuz sẽ không mở cửa",
   "16:17 Nguyên liệu công nghiệp 9845: Giá mía trên sàn ICE tại Brazil nhích tăng, ngày 30/12/2026 đường tinh luyện Brazil ở mức 0,54 EUR/kg FOB São Paulo, được hỗ trợ bởi thời tiết Brazil trái…",
-  "16:23 Nông sản 9846: Giá đậu tương Trung Quốc tăng, ngày 30/12/2026 0,87 EUR/kg FOB"
+  "16:23 Nông sản 9846: Giá đậu tương Trung Quốc tăng, ngày 30/12/2026 0,87 EUR/kg FOB",
+  "16:27 Vĩ mô 9847: Theo SAFE, tổng nợ nước ngoài của Trung Quốc đạt 17,33 nghìn tỷ nhân dân tệ tính đến cuối tháng 9/2026",
+  "16:28 Năng lượng 9848: Iran mở rộng giám sát, kiểm soát từ đông eo biển Hormuz ra vịnh Oman và bắc Ấn Độ Dương",
+  "16:29 Nông sản 9849: Dự báo sản lượng đậu tương Brazil giảm và Trung Quốc tiếp tục mua thêm sẽ hỗ trợ giá đậu tương"
  ]
 }
