@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17135,
+  "SFI Thông tin FA": 17136,
   "SFI - Báo cáo hàng hóa": 516,
   "SFI Thông tin Nông sản": 2373
  },
  "hash": [
-  "f2bcd61b009e",
   "64fe49abcc34",
   "2177456beee5",
   "04aef5713004",
@@ -3009,11 +3008,11 @@
   "8e8629c39dcf",
   "9dd20d837132",
   "c48e50c4c613",
-  "b7f8a64aedac"
+  "b7f8a64aedac",
+  "2fadef31a3a3"
  ],
- "luot": "2026-12-30 21:10",
+ "luot": "2026-12-30 21:15",
  "bai": [
-  "04:32 Vĩ mô 9530: Lượng trái phiếu Kho bạc Mỹ do các ngân hàng trung ương nước ngoài nắm giữ tăng 5,086 tỷ USD trong tuần kết thúc ngày 23/12, so với mức tăng 28,767 tỷ USD của…",
   "04:37 Năng lượng 9531: Tàu chở dầu bị vật thể không xác định tấn công khi rời eo biển Hormuz",
   "04:46 Kim loại 9533: Chỉ số đô la Mỹ tăng 0,32% lên 106,399",
   "05:51 Nguyên liệu công nghiệp 9534: CONAB – TIẾN ĐỘ GIEO TRỒNG BRAZIL – TUẦN ĐẾN 25/12/2026",
@@ -3212,6 +3211,7 @@
   "20:40 Năng lượng 9870: Đơn vị vận hành đường ống khí đốt cho biết các cuộc tấn công của Nga đã làm gián đoạn tạm thời dòng khí đốt qua Ukraine",
   "21:01 Năng lượng 9871: Người lái xe Nga đang gánh chi phí nhiên liệu tăng khi các cuộc tấn công vào nhà máy lọc dầu làm giá xăng leo thang",
   "21:01 Nông sản 9872: Ngày 30/12/2026, USDA xác nhận các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 339.000 tấn đậu tương đến Trung Quốc",
-  "21:03 Nông sản 9873: Bộ Quốc phòng Nga cáo buộc tấn công tàu chở hàng hóa quân sự tại cảng Yuzhny của Ukraine"
+  "21:03 Nông sản 9873: Bộ Quốc phòng Nga cáo buộc tấn công tàu chở hàng hóa quân sự tại cảng Yuzhny của Ukraine",
+  "21:11 Kim loại 9874: Sản lượng đồng của Codelco giảm mạnh 21% trong tháng 11, trong khi mức giảm sản lượng đồng toàn quốc của Chile thu hẹp"
  ]
 }
