@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17167,
+  "SFI Thông tin FA": 17168,
   "SFI - Báo cáo hàng hóa": 516,
   "SFI Thông tin Nông sản": 2374
  },
  "hash": [
-  "5ebe8a0ab2c3",
-  "1d40a6db7ef5",
-  "9622318252b3",
   "42dcc358216b",
   "67a06c9967c8",
   "4cfc0e8f2865",
@@ -3009,13 +3006,13 @@
   "415403968606",
   "42fc7f0254bd",
   "28adf94b493d",
-  "3ad7db853352"
+  "3ad7db853352",
+  "f17acbbe7626",
+  "310c36066bc3",
+  "32ac7d0fc832"
  ],
- "luot": "2026-12-30 23:30",
+ "luot": "2026-12-30 23:35",
  "bai": [
-  "10:46 Vĩ mô 9602: Zhongtai Securities: Trợ cấp lãi suất thế chấp diện rộng có thể đẩy nhanh tiêu thụ tồn kho nhà ở",
-  "10:49 Vĩ mô 9603: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm tăng 5 điểm cơ bản lên 2,770%",
-  "10:57 Nguyên liệu công nghiệp 9604: Ấn Độ mở rộng nhập khẩu đường miễn thuế giữa rủi ro về sản lượng khi giá toàn cầu giảm",
   "10:58 Vĩ mô 9605: Thâm Quyến bắt đầu trợ cấp tiêu dùng từ ngày 1/1",
   "11:08 Nguyên liệu công nghiệp 9606: Dầu cọ thô nhận thấy đà mua duy trì, có thể hướng tới mức 4900 RM",
   "11:17 Năng lượng 9607: Lực lượng Vệ binh Cách mạng Hồi giáo Iran cho biết ba tàu chở dầu đã phát nổ ở phía tây eo biển Hormuz và phía bắc cảng Khasab",
@@ -3212,6 +3209,9 @@
   "22:30 Năng lượng 9890: Tỷ lệ vận hành nhà máy lọc dầu Mỹ trong tuần kết thúc 25/12 đạt 97,3% (dự báo: 98%; kỳ trước: 98,2%)",
   "22:31 Năng lượng 9891: Theo EIA, nhu cầu ngầm định đối với nhiên liệu chưng cất của Mỹ trong tuần kết thúc 25/12 đạt 4,9869 triệu thùng/ngày (kỳ trước: 5,3927 triệu thùng/ngày)",
   "22:38 Kim loại 9892: Sản lượng đồng của Codelco giảm 21% so với cùng kỳ trong tháng 11",
-  "22:44 Năng lượng 9893: Giá dầu Brent và WTI gần như không đổi dù dữ liệu EIA cho thấy tồn kho dầu thô Mỹ tăng bất ngờ"
+  "22:44 Năng lượng 9893: Giá dầu Brent và WTI gần như không đổi dù dữ liệu EIA cho thấy tồn kho dầu thô Mỹ tăng bất ngờ",
+  "23:32 Vĩ mô 9894: Đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng ngày 30/12: lợi suất cao nhất 4,43%, so với 4,435% trước đó",
+  "23:32 Vĩ mô 9895: Đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng ngày 30/12: tỷ lệ được phân bổ ở mức lợi suất cao nhất là 35,81%, so với 25,65% trước đó",
+  "23:32 Vĩ mô 9896: Tỷ lệ bid-cover đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng đạt 3,15, tăng từ 2.96"
  ]
 }
