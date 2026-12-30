@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17231,
+  "SFI Thông tin FA": 17232,
   "SFI - Báo cáo hàng hóa": 526,
   "SFI Thông tin Nông sản": 2380
  },
  "hash": [
-  "e1406e1699d6",
   "27a78db9a1d8",
   "df1497f1480e",
   "5c15d7e7ef7b",
@@ -3009,11 +3008,11 @@
   "baafac240ba2",
   "105e03df5e6c",
   "30765a76f947",
-  "275031cbd83a"
+  "275031cbd83a",
+  "b86d80e715f3"
  ],
- "luot": "2026-12-31 06:45",
+ "luot": "2026-12-31 06:50",
  "bai": [
-  "15:45 Năng lượng 9661: Giá dầu cọ tăng phiên thứ ba liên tiếp nhờ các loại dầu thực vật cạnh tranh và dầu thô đi lên",
   "15:49 Năng lượng 9662: Bộ trưởng Dầu mỏ Iran cho biết chương trình tiết kiệm năng lượng đã giảm lượng tiêu thụ khí tự nhiên dân dụng trung bình khoảng 70 triệu mét khối",
   "15:52 Vĩ mô 9664: Ngân hàng Trung ương Nga công bố kế hoạch can thiệp ngoại hối 1H 2027, theo đó sẽ bán ngoại tệ trị giá 1,97 tỷ rúp mỗi ngày, bên cạnh các đợt can thiệp thị…",
   "15:56 Vĩ mô 9665: Vương Nghị: Năm 2026 là năm mang tính bước ngoặt trong quan hệ Trung – Mỹ",
@@ -3212,6 +3211,7 @@
   "04:05 Nguyên liệu công nghiệp 9932: Giá dầu cọ CPO kỳ hạn kết thúc phiên chủ yếu tăng nhờ DCR tăng và triển vọng sản lượng giảm",
   "05:05 Vĩ mô 9933: Thị trường định giá 85% khả năng Fed tăng lãi suất 25 điểm cơ bản vào tháng 1",
   "05:25 Năng lượng 9935: Centcom: Hơn 4.500 tàu thương mại đã đi qua eo biển Hormuz an toàn, tuyến hàng hải thương mại quan trọng toàn cầu, với sự hỗ trợ của lực lượng không quân Mỹ…",
-  "06:24 Năng lượng 9954: Saudi Arabia cho biết mối đe dọa đối với Riyadh đã qua đi. Tác động: giảm giá dầu Brent và WTI"
+  "06:24 Năng lượng 9954: Saudi Arabia cho biết mối đe dọa đối với Riyadh đã qua đi. Tác động: giảm giá dầu Brent và WTI",
+  "06:47 Vĩ mô 9962: Barclays dự báo Fed sẽ tiếp tục thắt chặt khi lo ngại lạm phát gia tăng"
  ]
 }
