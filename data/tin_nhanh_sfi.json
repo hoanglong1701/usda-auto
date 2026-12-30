@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17020,
+  "SFI Thông tin FA": 17022,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2351
+  "SFI Thông tin Nông sản": 2352
  },
  "hash": [
-  "fc988c1b8f07",
-  "d993f6fd9844",
   "1f31134d580f",
   "9f5d8b9f3ef9",
   "e4290510696a",
@@ -3009,12 +3007,12 @@
   "34b7dbc23edd",
   "d363fda92d8b",
   "ed4328377571",
-  "890c1afc0d76"
+  "890c1afc0d76",
+  "3114720bab58",
+  "aaeee1b5fc90"
  ],
- "luot": "2026-12-30 10:00",
+ "luot": "2026-12-30 10:05",
  "bai": [
-  "17:08 Kim loại 9459: Quỹ E Fund Gold ETF giảm phí dịch vụ bán hàng đối với một số quỹ do công ty quản lý",
-  "17:23 Năng lượng 9461: Lực lượng Vệ binh Cách mạng Iran cảnh báo chủ tàu rằng Mỹ không thể tự bảo vệ, càng không thể hộ tống tàu",
   "18:01 Năng lượng 9464: Cố vấn an ninh quốc gia của Tổng thống Trump, Mike Waltz, cho biết chương trình UAV của chính quyền Cuba đe dọa các cơ sở dầu khí dọc bờ Vịnh của Mỹ và một…",
   "18:15 Nông sản 9465: Chính sách giá thịt bò của Trump gây tranh cãi, ảnh hưởng đến việc tái đàn bò",
   "18:55 Vĩ mô 9466: Đồng USD tăng mạnh, USD/JPY chạm 162,91, cao nhất từ cuối tháng 7 do nhu cầu trú ẩn an toàn sau cuộc tấn công của Mỹ vào Cuba",
@@ -3212,6 +3210,8 @@
   "08:58 Vĩ mô 9783: Đồng yen tiến sát vùng từng kích hoạt can thiệp ngoại hối chung Mỹ-Nhật",
   "09:13 Năng lượng 9784: Giá dầu giảm nhẹ bất chấp các cuộc tấn công mới của Houthi nhằm vào cơ sở hạ tầng năng lượng của Saudi Arabia",
   "09:17 Nông sản 9785: Trung Quốc mua hơn 700.000 tấn đậu tương Mỹ chỉ trong một ngày, tiến gần cam kết 25 triệu tấn trong năm",
-  "09:43 Năng lượng 9786: Các nhà máy lọc dầu nhà nước Ấn Độ chuyển phần lớn hoạt động mua đô la trở lại thị trường mở, theo nguồn tin"
+  "09:43 Năng lượng 9786: Các nhà máy lọc dầu nhà nước Ấn Độ chuyển phần lớn hoạt động mua đô la trở lại thị trường mở, theo nguồn tin",
+  "10:01 Vĩ mô 9794: Tiêu chuẩn quốc gia bắt buộc đầu tiên của Trung Quốc về hệ thống hỗ trợ lái xe kết hợp có hiệu lực từ ngày 1/1/2027",
+  "10:02 Nông sản 9795: Điều kiện thời tiết nhìn chung thuận lợi cho lúa mì mùa đông vượt qua mùa đông an toàn ở miền Bắc Trung Quốc trong tháng 1; tăng cường giám sát nguy cơ sương…"
  ]
 }
