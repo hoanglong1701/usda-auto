@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17079,
+  "SFI Thông tin FA": 17080,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2365
+  "SFI Thông tin Nông sản": 2366
  },
  "hash": [
-  "fe30c1e99298",
   "63c5c0e66a68",
   "a827a8287c1a",
   "16ec04fbba71",
@@ -3009,11 +3008,11 @@
   "cf9326170184",
   "3e6acd82639f",
   "176a4ade1f1f",
-  "3ceb058d182f"
+  "3ceb058d182f",
+  "96b94bed14a7"
  ],
- "luot": "2026-12-30 16:20",
+ "luot": "2026-12-30 16:25",
  "bai": [
-  "23:32 Vĩ mô 9504: Phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 2 năm ngày 28/12: 82% khối lượng được phân bổ ở mức lợi suất trúng thầu cao nhất, so với 74,54% trước đó",
   "23:33 Vĩ mô 9505: Tỷ lệ bid-cover trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 2 năm ngày 28/12 đạt 2,47, giảm so với mức 2,65 trước đó",
   "23:40 Vĩ mô 9506: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm tăng sau phiên đấu thầu, hiện ở mức 4,86%",
   "23:49 Năng lượng 9507: Tàu chở dầu bị trúng đạn không xác định khi đang rời eo biển Hormuz",
@@ -3212,6 +3211,7 @@
   "16:04 Kim loại 9842: Theo LME, tồn kho nhôm giảm 1.350 tấn, đồng giảm 225 tấn, kẽm giảm 6.275 tấn, chì giảm 350 tấn và niken giảm 5.076 tấn; tồn kho thiếc tăng 20 tấn",
   "16:08 Vĩ mô 9843: Theo SAFE, cán cân thanh toán Trung Quốc quý III/2026 ghi nhận thặng dư tài khoản vãng lai 1,9285 nghìn tỷ nhân dân tệ (284,4 tỷ USD), trong đó thặng dư hàng…",
   "16:14 Năng lượng 9844: Cố vấn Lãnh tụ tối cao Iran cho biết eo biển Hormuz sẽ không mở cửa",
-  "16:17 Nguyên liệu công nghiệp 9845: Giá mía trên sàn ICE tại Brazil nhích tăng, ngày 30/12/2026 đường tinh luyện Brazil ở mức 0,54 EUR/kg FOB São Paulo, được hỗ trợ bởi thời tiết Brazil trái…"
+  "16:17 Nguyên liệu công nghiệp 9845: Giá mía trên sàn ICE tại Brazil nhích tăng, ngày 30/12/2026 đường tinh luyện Brazil ở mức 0,54 EUR/kg FOB São Paulo, được hỗ trợ bởi thời tiết Brazil trái…",
+  "16:23 Nông sản 9846: Giá đậu tương Trung Quốc tăng, ngày 30/12/2026 0,87 EUR/kg FOB"
  ]
 }
