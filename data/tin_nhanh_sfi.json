@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17119,
+  "SFI Thông tin FA": 17121,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2371
+  "SFI Thông tin Nông sản": 2372
  },
  "hash": [
-  "863e2e55f6dc",
   "e779b7821ca2",
   "46474c5b9e36",
   "30a887b1c012",
@@ -3009,11 +3008,11 @@
   "a0ced863ba28",
   "5370a58036ad",
   "69195e8583e6",
-  "c758ac458aa1"
+  "c758ac458aa1",
+  "491afea9a84b"
  ],
- "luot": "2026-12-30 19:55",
+ "luot": "2026-12-30 20:00",
  "bai": [
-  "01:43 Năng lượng 9521: Trump chỉ trích Macron phản đối các cuộc không kích của Mỹ vào Cuba, nói Pháp không có quyền can thiệp vào lợi ích của Mỹ",
   "01:49 Kim loại 9522: Các quan chức Chile cho biết hiện chưa có lịch trình rõ ràng để khởi động lại mỏ Anglo American đang bị đóng cửa",
   "01:50 Nguyên liệu công nghiệp 9523: Trump: Bài đăng liên quan Trung Quốc khiến giá bông và nhóm nông sản giảm",
   "02:29 Năng lượng 9524: Midland Oil dự kiến nâng sản lượng dầu thô mỏ East Baghdad South lên 200.000 thùng/ngày vào năm 2030",
@@ -3212,6 +3211,7 @@
   "18:25 Nông sản 9861: Bộ trưởng Ukraine cho biết hiện chưa có lịch trình khôi phục hoạt động hàng hải ở Biển Đen",
   "19:00 Nông sản 9862: Giá lương thực bán lẻ hành và cà chua giảm mạnh, nhưng gạo, đậu và dầu ăn vẫn đắt hơn so với cùng kỳ năm trước",
   "19:00 Kim loại 9863: Theo Sở Giao dịch Vàng Thượng Hải, giá vàng T+D giảm 0,75% xuống 759,94 nhân dân tệ/gram vào đầu phiên tối thứ Tư ngày 30/12",
-  "19:42 Vĩ mô 9864: Yuyuan Tantian: Các công ty LLM Trung Quốc như Zhipu đang điều chỉnh mô hình để chạy trên chip nội địa, dự kiến sớm có tin tích cực"
+  "19:42 Vĩ mô 9864: Yuyuan Tantian: Các công ty LLM Trung Quốc như Zhipu đang điều chỉnh mô hình để chạy trên chip nội địa, dự kiến sớm có tin tích cực",
+  "20:00 Vĩ mô 9865: Phiên đêm mở cửa, phần lớn hợp đồng tương lai Trung Quốc giảm"
  ]
 }
