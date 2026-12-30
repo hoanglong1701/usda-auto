@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17101,
+  "SFI Thông tin FA": 17103,
   "SFI - Báo cáo hàng hóa": 515,
-  "SFI Thông tin Nông sản": 2369
+  "SFI Thông tin Nông sản": 2370
  },
  "hash": [
-  "668feab6aa9c",
   "04a2a76e1948",
   "cf77a2868294",
   "df180de4bd96",
@@ -3009,11 +3008,11 @@
   "66743ccdfe3d",
   "835116462b5c",
   "15be6e50d9b7",
-  "1e44cb6cf638"
+  "1e44cb6cf638",
+  "a0ced863ba28"
  ],
- "luot": "2026-12-30 18:20",
+ "luot": "2026-12-30 18:25",
  "bai": [
-  "01:03 Vĩ mô 9517: Lợi suất trúng thầu trái phiếu Kho bạc Mỹ kỳ hạn 5 năm trong tuần kết thúc ngày 28/12 là 4,888%, tăng từ 4,72% trước đó",
   "01:08 Năng lượng 9518: Một phát ngôn viên của Lực lượng Vệ binh Cách mạng Hồi giáo (IRGC) cho biết các tàu chiến Mỹ đang rút lui, một UAV đã bị bắn hạ và một tàu chở dầu đang bốc…",
   "01:32 Kim loại 9519: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,55% xuống 773,2 nhân dân tệ/gram vào phiên tối thứ Hai ngày 28/12. Bạc T+D giảm 1,0% xuống 9.919 nhân dân…",
   "01:35 Nguyên liệu công nghiệp 9520: Giá bông giảm chạm mức giới hạn sau các bình luận của Trump",
@@ -3212,6 +3211,7 @@
   "17:26 Vĩ mô 9857: Theo ECB, các ngân hàng vay 174 triệu euro theo lãi suất biên",
   "17:26 Vĩ mô 9858: Theo ECB, các ngân hàng gửi 1,9 nghìn tỷ euro qua đêm tại ECB",
   "18:12 Nông sản 9859: Giá đậu tương kỳ hạn CBOT của Mỹ phục hồi khi Trung Quốc mua hơn 700.000 tấn",
-  "18:18 Vĩ mô 9860: Kocher (ECB): Thị trường hiện đã bớt căng thẳng hơn đối với trái phiếu Pháp"
+  "18:18 Vĩ mô 9860: Kocher (ECB): Thị trường hiện đã bớt căng thẳng hơn đối với trái phiếu Pháp",
+  "18:25 Nông sản 9861: Bộ trưởng Ukraine cho biết hiện chưa có lịch trình khôi phục hoạt động hàng hải ở Biển Đen"
  ]
 }
