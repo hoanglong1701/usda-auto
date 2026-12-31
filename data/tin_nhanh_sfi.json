@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17274,
+  "SFI Thông tin FA": 17275,
   "SFI - Báo cáo hàng hóa": 526,
   "SFI Thông tin Nông sản": 2389
  },
  "hash": [
-  "b4f8206da229",
   "b8ff53e5e001",
   "b1a2bdc41cf3",
   "4730a6e71d52",
@@ -3009,11 +3008,11 @@
   "6e8717ecd913",
   "e2f410a37ec8",
   "86d408063679",
-  "bba2841ca899"
+  "bba2841ca899",
+  "849f6d4484b7"
  ],
- "luot": "2026-12-31 13:10",
+ "luot": "2026-12-31 13:15",
  "bai": [
-  "01:04 Vĩ mô 9702: Trong phiên đấu thầu trái phiếu Mỹ kỳ hạn 7 năm, 88,76% khối lượng trúng thầu được phân bổ ở mức lợi suất cao, so với 41,41% trước đó",
   "01:04 Vĩ mô 9703: Lợi suất cao nhất trong phiên đấu thầu trái phiếu Kho bạc Mỹ kỳ hạn 7 năm đạt 4,985%, tăng từ mức 4,71% trước đó",
   "01:18 Vĩ mô 9704: Chỉ số USD (DXY) tăng lên 106,789, cao nhất kể từ tháng 3/2025",
   "01:19 Vĩ mô 9705: Tỷ giá EUR/USD giảm xuống 1,0624, thấp nhất kể từ tháng 3/2025",
@@ -3212,6 +3211,7 @@
   "10:44 Vĩ mô 10030: Theo Nhà Trắng, điều khoản thuế quan và các ngưỡng tỷ lệ áp dụng cho Haiti theo mục 213a của CBERA, có hiệu lực đến hết ngày 31/12/2028",
   "11:26 Nguyên liệu công nghiệp 10046: Giá đường tại Ấn Độ hạ nhiệt, 31/12/2026",
   "11:46 Kim loại 10051: Giá bạc giao ngay tăng 4% trong phiên, lên 42,11 USD/ounce",
-  "12:27 Năng lượng 10052: Xuất khẩu diesel Trung Đông xuống thấp nhất nhiều năm, biên lợi nhuận lọc dầu châu Á vượt 50 USD/thùng"
+  "12:27 Năng lượng 10052: Xuất khẩu diesel Trung Đông xuống thấp nhất nhiều năm, biên lợi nhuận lọc dầu châu Á vượt 50 USD/thùng",
+  "13:15 Năng lượng 10053: Hải quân Iran cho biết bảy tàu chở dầu đã đi vào phía đông eo biển Hormuz mà không phối hợp với lực lượng vũ trang nước này"
  ]
 }
