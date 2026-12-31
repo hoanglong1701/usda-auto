@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17332,
-  "SFI - Báo cáo hàng hóa": 527,
-  "SFI Thông tin Nông sản": 2396
+  "SFI Thông tin FA": 17335,
+  "SFI - Báo cáo hàng hóa": 529,
+  "SFI Thông tin Nông sản": 2397
  },
  "hash": [
-  "454670c1ecc6",
   "65b70a5f6498",
   "119ae8babc50",
   "91f26c589f1e",
@@ -3009,11 +3008,11 @@
   "f58d905dd038",
   "28e589224929",
   "21e4e4e70c37",
-  "8181e354509e"
+  "8181e354509e",
+  "53094ffd13f2"
  ],
- "luot": "2026-12-31 19:00",
+ "luot": "2026-12-31 19:05",
  "bai": [
-  "10:32 Vĩ mô 9802: Trung Quốc mở rộng trợ cấp mua ô tô năm 2027, áp dụng cho xe điện mua trực tiếp, mức hỗ trợ tối đa 13.000 nhân dân tệ",
   "10:32 Năng lượng 9803: Một tàu chở dầu bị vật thể không xác định tấn công gần nhà máy lọc dầu Jizan của Saudi Arabia",
   "10:50 Năng lượng 9806: Phillip Nova: Thị trường dầu chuyển trọng tâm sang rủi ro gián đoạn nguồn cung thực tế",
   "10:53 Năng lượng 9807: Cơ quan Năng lượng Quốc gia Trung Quốc ban hành hướng dẫn nhằm tiếp tục thúc đẩy phát triển chất lượng cao cho thủy điện tích năng",
@@ -3212,6 +3211,7 @@
   "18:12 Năng lượng 10098: Theo dữ liệu theo dõi tàu, châu Âu đã nhập khẩu khoảng 14,5 triệu tấn LNG kể từ đầu tháng 12, vượt mức kỷ lục hàng tháng trước đó được thiết lập vào tháng 2",
   "18:15 Vĩ mô 10099: Trung Quốc công bố thông điệp năm mới 2027: GDP dự kiến đạt khoảng 148 nghìn tỷ nhân dân tệ",
   "18:27 Năng lượng 10100: Giá dầu dự kiến hạ nhiệt trong năm 2027 khi nguồn cung tăng",
-  "18:52 Vĩ mô 10101: Mitsubishi UFJ: Đồng USD định giá cao năm 2027 phụ thuộc một phần vào làn sóng đầu tư AI"
+  "18:52 Vĩ mô 10101: Mitsubishi UFJ: Đồng USD định giá cao năm 2027 phụ thuộc một phần vào làn sóng đầu tư AI",
+  "19:02 Nguyên liệu công nghiệp 10103: Theo Viện Thống kê Quốc gia Chile, sản lượng đồng của Chile giảm 3,7% so với cùng kỳ năm trước trong tháng 11"
  ]
 }
