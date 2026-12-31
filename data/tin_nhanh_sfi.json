@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17250,
+  "SFI Thông tin FA": 17251,
   "SFI - Báo cáo hàng hóa": 526,
   "SFI Thông tin Nông sản": 2385
  },
  "hash": [
-  "6ad142e6a736",
   "a3f30267219d",
   "5065cd237cba",
   "cd0c746f28b0",
@@ -3009,11 +3008,11 @@
   "ef2875e74406",
   "50f670499b08",
   "5fb0d170d0d8",
-  "46a5b13cbf69"
+  "46a5b13cbf69",
+  "86e9b31c787a"
  ],
- "luot": "2026-12-31 09:40",
+ "luot": "2026-12-31 09:45",
  "bai": [
-  "19:59 Năng lượng 9680: Tàu chở dầu bị đạn không rõ nguồn gốc trúng mạn trái tại eo biển Hormuz",
   "20:00 Vĩ mô 9681: Đầu phiên đêm, đa số hợp đồng hàng hóa Trung Quốc giảm",
   "20:09 Nguyên liệu công nghiệp 9682: Theo Bộ Nông nghiệp Brazil, sản lượng đường khu vực Trung Tâm - Nam (Center-South) tăng 104,1% so với cùng kỳ, đạt 521.700 tấn trong đầu tháng 12",
   "20:24 Năng lượng 9683: Iran đã khôi phục khoảng 70% công suất hóa dầu bị hư hại trong xung đột với Mỹ",
@@ -3212,6 +3211,7 @@
   "08:31 Vĩ mô 9999: Chỉ số PMI sản xuất chính thức của Trung Quốc tháng 12 ở mức 49,5, phù hợp kỳ vọng và tăng từ 49,4 của kỳ trước",
   "08:31 Vĩ mô 10000: Chỉ số PMI tháng 12 ở Trung Quốc: Chỉ số PMI phi sản xuất: 50,0 | trước 49,7",
   "08:56 Vĩ mô 10001: LHQ thông qua ngân sách 3,39 tỷ USD cho năm 2027 giữa khủng hoảng thanh khoản",
-  "09:08 Nông sản 10002: Chiến tranh và thời tiết cực đoan đẩy giá gạo tăng; nhóm hàng nông sản ghi nhận mức tăng lớn nhất trong năm năm"
+  "09:08 Nông sản 10002: Chiến tranh và thời tiết cực đoan đẩy giá gạo tăng; nhóm hàng nông sản ghi nhận mức tăng lớn nhất trong năm năm",
+  "09:41 Kim loại 10003: Theo Nhà Trắng, tổng thống Trump đã ký sắc lệnh sửa đổi việc nhập khẩu đồng vào Mỹ"
  ]
 }
