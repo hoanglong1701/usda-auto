@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17367,
+  "SFI Thông tin FA": 17369,
   "SFI - Báo cáo hàng hóa": 536,
-  "SFI Thông tin Nông sản": 2398
+  "SFI Thông tin Nông sản": 2399
  },
  "hash": [
-  "f5d6b475b5b2",
   "cdb3aad5f735",
   "d77bad4f6cc6",
   "f7ec2dd5c46e",
@@ -3009,11 +3008,11 @@
   "5c84575fbbd8",
   "9f04e11dee52",
   "bcef327b8aeb",
-  "24a3581ba458"
+  "24a3581ba458",
+  "66247484d498"
  ],
- "luot": "2026-12-31 21:45",
+ "luot": "2026-12-31 21:50",
  "bai": [
-  "14:01 Nguyên liệu công nghiệp 9824: Giữa phiên, phần lớn các hợp đồng tương lai nội địa được giao dịch tích cực giảm giá",
   "14:08 Vĩ mô 9825: Kálmán (Bộ trưởng Tài chính Hungary): Chính phủ dự kiến xây dựng lịch trình gia nhập khu vực đồng euro cùng ngân hàng trung ương trong năm 2027",
   "14:15 Nông sản 9826: Xuất khẩu ngô của Brazil có thể tăng 13% trong khi sản lượng chỉ tăng 1%",
   "14:16 Vĩ mô 9827: Theo Bộ Ngoại giao Trung Quốc, các tổ chức quốc tế đang lạc quan về Trung Quốc và các tập đoàn đa quốc gia đang gia tăng đầu tư, dựa trên nền tảng kinh tế vững…",
@@ -3212,6 +3211,7 @@
   "21:02 Nông sản 10117: Ngày 31/12/2026, USDA xác nhận hợp đồng xuất khẩu 123.000 tấn đậu tương của Mỹ đến điểm đến chưa xác định, giao trong niên vụ 2026/27",
   "21:11 Kim loại 10118: Giá bạc giao ngay tăng 6% trong phiên, lên 42,92 USD/ounce",
   "21:28 Vĩ mô 10119: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 5 năm và 7 năm tăng 10 điểm cơ bản trong phiên",
-  "21:32 Vĩ mô 10120: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm tăng lên 5,175%, mức cao nhất kể từ ngày 14/10"
+  "21:32 Vĩ mô 10120: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm tăng lên 5,175%, mức cao nhất kể từ ngày 14/10",
+  "21:49 Nguyên liệu công nghiệp 10121: Ấn Độ gia hạn miễn thuế nhập khẩu bông thô đến hết tháng 6"
  ]
 }
