@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17343,
-  "SFI - Báo cáo hàng hóa": 529,
+  "SFI Thông tin FA": 17345,
+  "SFI - Báo cáo hàng hóa": 535,
   "SFI Thông tin Nông sản": 2397
  },
  "hash": [
-  "293c90ecb1d5",
-  "8395f27da8bb",
   "65dc406daa15",
   "c2c22f0da45e",
   "a680c246b9f2",
@@ -3009,12 +3007,12 @@
   "4ff9a1bf02d8",
   "bb67b86cd136",
   "fa2a2422543d",
-  "6cc16c877fb9"
+  "6cc16c877fb9",
+  "27f1ae268c2d",
+  "62d726f9bd6d"
  ],
- "luot": "2026-12-31 20:25",
+ "luot": "2026-12-31 20:30",
  "bai": [
-  "11:19 Năng lượng 9809: Iran cảnh báo Hàn Quốc sẽ phải đối mặt với \"hậu quả\" nếu nước này tiến hành hoạt động hải quân gần eo biển Hormuz",
-  "11:24 Năng lượng 9810: Lực lượng Vệ binh Cách mạng Hồi giáo Iran cho biết hai tàu chở dầu bị cáo buộc vi phạm quy định đã phát nổ ở phía đông và phía tây eo biển Hormuz",
   "11:29 Năng lượng 9811: Singapore tăng giá điện và khí đốt dân dụng trong quý I/2027",
   "11:50 Kim loại 9812: Nhôm giảm xuống mức thấp nhất 18 tháng do triển vọng thặng dư và lo ngại về AI",
   "12:08 Nguyên liệu công nghiệp 9813: Vị thế đầu cơ hàng hóa xuống thấp nhất hơn hai năm, nhà đầu tư quan tâm suy giảm",
@@ -3212,6 +3210,8 @@
   "19:13 Vĩ mô 10105: Một số nghị sĩ đảng Cộng hòa chỉ trích việc Trump áp thuế nhập khẩu thịt bò, đồng thời phê phán cuộc chiến thương mại với Canada",
   "19:16 Vĩ mô 10106: Siluanov (Bộ trưởng Tài chính Nga): Chi tiêu ngân sách liên bang Nga năm 2026 sẽ vượt mức ngân sách ban đầu 4,5 nghìn tỷ rúp (55 tỷ USD), chủ yếu do tăng chi…",
   "19:32 Năng lượng 10107: Ukraine cho biết đã tấn công 32 cơ sở chế biến dầu khí của Nga trong năm 2026",
-  "19:32 Nông sản 10108: Ukraine tuyên bố tấn công mục tiêu tại ít nhất 43 vùng của Nga trong năm 2026"
+  "19:32 Nông sản 10108: Ukraine tuyên bố tấn công mục tiêu tại ít nhất 43 vùng của Nga trong năm 2026",
+  "20:30 Nông sản 10109: BÁO CÁO DOANH SỐ XUẤT KHẨU – TUẦN KẾT THÚC 24/12/2026",
+  "20:30 Nông sản 10110: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 24/12/2026"
  ]
 }
