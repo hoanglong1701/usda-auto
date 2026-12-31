@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17383,
+  "SFI Thông tin FA": 17384,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2400
  },
  "hash": [
-  "73da8c2c7992",
-  "456096fed2f8",
   "3847133fe582",
   "ef58a99289c3",
   "7a5db060533a",
@@ -3009,12 +3007,12 @@
   "1e377afa6c02",
   "0d9ea7e2cfa6",
   "df540c11a252",
-  "9927baa6ec4a"
+  "9927baa6ec4a",
+  "2ae5288613e0",
+  "494ce4b86831"
  ],
- "luot": "2026-12-31 23:30",
+ "luot": "2026-12-31 23:35",
  "bai": [
-  "15:31 Vĩ mô 9837: Nhân dân tệ ngoài khơi đóng cửa ở mức 6,66260 USD vào lúc 16:30 ngày 30/12, tăng 96 pips so với phiên trước",
-  "15:33 Năng lượng 9838: Tàu chở xe hơi bị trúng đạn không rõ nguồn gốc gần Fujairah, gây cháy trên tàu",
   "15:36 Vĩ mô 9839: Bộ Thương mại Trung Quốc ban hành hạn ngạch nhập khẩu len năm 2027",
   "15:46 Vĩ mô 9841: SAFE: Tổng kim ngạch thương mại hàng hóa và dịch vụ theo cán cân thanh toán của Trung Quốc đạt 5,6741 nghìn tỷ nhân dân tệ trong tháng 11/2026, trong đó xuất…",
   "16:04 Kim loại 9842: Theo LME, tồn kho nhôm giảm 1.350 tấn, đồng giảm 225 tấn, kẽm giảm 6.275 tấn, chì giảm 350 tấn và niken giảm 5.076 tấn; tồn kho thiếc tăng 20 tấn",
@@ -3212,6 +3210,8 @@
   "22:32 Kim loại 10130: Vàng kỳ hạn New York tăng 1,7%; nhà phân tích cho rằng vàng có thể không phải lựa chọn đầu tiên của nhà đầu tư tìm nơi trú ẩn an toàn",
   "22:38 Vĩ mô 10131: Sửa đổi Luật PBOC chính thức hóa khuôn khổ trụ cột kép về chính sách tiền tệ và chính sách an toàn vĩ mô",
   "22:38 Vĩ mô 10132: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 đến 5 năm tiếp tục tăng, chạm mức cao nhất trong phiên",
-  "22:47 Vĩ mô 10133: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm tăng 10 điểm cơ bản trong phiên, lên 4,95%"
+  "22:47 Vĩ mô 10133: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 năm tăng 10 điểm cơ bản trong phiên, lên 4,95%",
+  "23:33 Vĩ mô 10134: Đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 8 tuần: 38,06% được phân bổ ở mức lãi suất cao nhất, so với 0,1% kỳ trước",
+  "23:33 Vĩ mô 10135: Đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 8 tuần ngày 31/12: tỷ lệ bid-cover đạt 2,73, so với 3,07 kỳ trước"
  ]
 }
