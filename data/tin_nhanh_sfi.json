@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17441,
+  "SFI Thông tin FA": 17442,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2403
  },
  "hash": [
-  "f0032a17d259",
   "b0826f6fcb6c",
   "60a1c391a8bf",
   "a031794a63ad",
@@ -3009,11 +3008,11 @@
   "2157452ff0d9",
   "1c057c8b2a50",
   "4eb9494ea97c",
-  "67e8c478ce57"
+  "67e8c478ce57",
+  "e00d591224b4"
  ],
- "luot": "2027-01-01 06:50",
+ "luot": "2027-01-01 06:55",
  "bai": [
-  "20:32 Vĩ mô 9869: Theo Fed New York, phiên đấu thầu repo thường trực (standing repo) ngày 30/12 không nhận được chào giá nào",
   "20:40 Năng lượng 9870: Đơn vị vận hành đường ống khí đốt cho biết các cuộc tấn công của Nga đã làm gián đoạn tạm thời dòng khí đốt qua Ukraine",
   "21:01 Năng lượng 9871: Người lái xe Nga đang gánh chi phí nhiên liệu tăng khi các cuộc tấn công vào nhà máy lọc dầu làm giá xăng leo thang",
   "21:01 Nông sản 9872: Ngày 30/12/2026, USDA xác nhận các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 339.000 tấn đậu tương đến Trung Quốc",
@@ -3212,6 +3211,7 @@
   "06:02 Vĩ mô 10166: Thủ tướng Canada Carney phản ứng trước thuế quan ô tô của Trump",
   "06:02 Vĩ mô 10167: Carney (Thủ tướng Canada): Các biện pháp thuế quan của Mỹ dựa trên thông tin sai lệch",
   "06:23 Vĩ mô 10193: Chủ tịch ECB Christine Lagarde cho biết tiền giấy và tiền xu euro bắt đầu được lưu hành từ ngày 1/1/2002",
-  "06:31 Vĩ mô 10194: Virginia ban bố tình trạng khẩn cấp vì các cuộc tấn công mạng"
+  "06:31 Vĩ mô 10194: Virginia ban bố tình trạng khẩn cấp vì các cuộc tấn công mạng",
+  "06:54 Năng lượng 10195: Fox News đưa tin nhiều máy bay tiếp nhiên liệu trên không của Mỹ đã hạ cánh xuống Tel Aviv, Israel, trong giờ vừa qua"
  ]
 }
