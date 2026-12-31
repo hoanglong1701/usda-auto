@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17338,
+  "SFI Thông tin FA": 17340,
   "SFI - Báo cáo hàng hóa": 529,
   "SFI Thông tin Nông sản": 2397
  },
  "hash": [
-  "91f26c589f1e",
-  "eaef07758388",
   "293c90ecb1d5",
   "8395f27da8bb",
   "65dc406daa15",
@@ -3009,12 +3007,12 @@
   "8181e354509e",
   "53094ffd13f2",
   "4ff9a1bf02d8",
-  "bb67b86cd136"
+  "bb67b86cd136",
+  "fa2a2422543d",
+  "6cc16c877fb9"
  ],
- "luot": "2026-12-31 19:30",
+ "luot": "2026-12-31 19:35",
  "bai": [
-  "10:53 Năng lượng 9807: Cơ quan Năng lượng Quốc gia Trung Quốc ban hành hướng dẫn nhằm tiếp tục thúc đẩy phát triển chất lượng cao cho thủy điện tích năng",
-  "11:12 Vĩ mô 9808: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 30 năm tăng 5,0 điểm cơ bản lên 4,140%",
   "11:19 Năng lượng 9809: Iran cảnh báo Hàn Quốc sẽ phải đối mặt với \"hậu quả\" nếu nước này tiến hành hoạt động hải quân gần eo biển Hormuz",
   "11:24 Năng lượng 9810: Lực lượng Vệ binh Cách mạng Hồi giáo Iran cho biết hai tàu chở dầu bị cáo buộc vi phạm quy định đã phát nổ ở phía đông và phía tây eo biển Hormuz",
   "11:29 Năng lượng 9811: Singapore tăng giá điện và khí đốt dân dụng trong quý I/2027",
@@ -3212,6 +3210,8 @@
   "18:52 Vĩ mô 10101: Mitsubishi UFJ: Đồng USD định giá cao năm 2027 phụ thuộc một phần vào làn sóng đầu tư AI",
   "19:02 Nguyên liệu công nghiệp 10103: Theo Viện Thống kê Quốc gia Chile, sản lượng đồng của Chile giảm 3,7% so với cùng kỳ năm trước trong tháng 11",
   "19:13 Vĩ mô 10105: Một số nghị sĩ đảng Cộng hòa chỉ trích việc Trump áp thuế nhập khẩu thịt bò, đồng thời phê phán cuộc chiến thương mại với Canada",
-  "19:16 Vĩ mô 10106: Siluanov (Bộ trưởng Tài chính Nga): Chi tiêu ngân sách liên bang Nga năm 2026 sẽ vượt mức ngân sách ban đầu 4,5 nghìn tỷ rúp (55 tỷ USD), chủ yếu do tăng chi…"
+  "19:16 Vĩ mô 10106: Siluanov (Bộ trưởng Tài chính Nga): Chi tiêu ngân sách liên bang Nga năm 2026 sẽ vượt mức ngân sách ban đầu 4,5 nghìn tỷ rúp (55 tỷ USD), chủ yếu do tăng chi…",
+  "19:32 Năng lượng 10107: Ukraine cho biết đã tấn công 32 cơ sở chế biến dầu khí của Nga trong năm 2026",
+  "19:32 Nông sản 10108: Ukraine tuyên bố tấn công mục tiêu tại ít nhất 43 vùng của Nga trong năm 2026"
  ]
 }
