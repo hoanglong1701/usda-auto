@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17364,
+  "SFI Thông tin FA": 17366,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2398
  },
  "hash": [
-  "787bb737ce0f",
   "24e9cf1b414e",
   "f5d6b475b5b2",
   "cdb3aad5f735",
@@ -3009,11 +3008,11 @@
   "5b061038a691",
   "1d78db09ac6b",
   "5c84575fbbd8",
-  "9f04e11dee52"
+  "9f04e11dee52",
+  "bcef327b8aeb"
  ],
- "luot": "2026-12-31 21:25",
+ "luot": "2026-12-31 21:30",
  "bai": [
-  "13:32 Vĩ mô 9819: Xác suất lãi suất của BoJ",
   "13:50 Nông sản 9820: Theo Bộ Quốc phòng Nga, lực lượng Nga đã đánh chặn và phá hủy 69 UAV Ukraine trên không phận Nga, Crimea, Biển Đen và Biển Azov",
   "14:01 Nguyên liệu công nghiệp 9824: Giữa phiên, phần lớn các hợp đồng tương lai nội địa được giao dịch tích cực giảm giá",
   "14:08 Vĩ mô 9825: Kálmán (Bộ trưởng Tài chính Hungary): Chính phủ dự kiến xây dựng lịch trình gia nhập khu vực đồng euro cùng ngân hàng trung ương trong năm 2027",
@@ -3212,6 +3211,7 @@
   "20:59 Năng lượng 10115: Iran cho biết thêm hai tàu chở dầu bốc cháy ở phía đông eo biển Hormuz",
   "21:02 Năng lượng 10116: Tư lệnh Quân đội Iran cho biết đi qua eo biển Hormuz an toàn phải tuân thủ quy định của Iran",
   "21:02 Nông sản 10117: Ngày 31/12/2026, USDA xác nhận hợp đồng xuất khẩu 123.000 tấn đậu tương của Mỹ đến điểm đến chưa xác định, giao trong niên vụ 2026/27",
-  "21:11 Kim loại 10118: Giá bạc giao ngay tăng 6% trong phiên, lên 42,92 USD/ounce"
+  "21:11 Kim loại 10118: Giá bạc giao ngay tăng 6% trong phiên, lên 42,92 USD/ounce",
+  "21:28 Vĩ mô 10119: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 5 năm và 7 năm tăng 10 điểm cơ bản trong phiên"
  ]
 }
