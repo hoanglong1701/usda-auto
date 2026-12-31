@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17403,
+  "SFI Thông tin FA": 17404,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2401
  },
  "hash": [
-  "0c0b91c3fcf6",
   "580e9c9c8364",
   "b9f0bf4ea01f",
   "d4cdc4c879d9",
@@ -3009,11 +3008,11 @@
   "0d52a16dcd4b",
   "efbe9eb9ba7c",
   "b87cd58e0f9b",
-  "8ec74fafcb72"
+  "8ec74fafcb72",
+  "90495d9ca04d"
  ],
- "luot": "2027-01-01 02:40",
+ "luot": "2027-01-01 02:45",
  "bai": [
-  "16:29 Nông sản 9849: Dự báo sản lượng đậu tương Brazil giảm và Trung Quốc tiếp tục mua thêm sẽ hỗ trợ giá đậu tương",
   "16:36 Nguyên liệu công nghiệp 9850: Sản lượng dầu cọ ở miền nam Malaysia giảm 23,6%",
   "16:39 Nông sản 9851: Zelenskiy: Việc sửa chữa đang được tiến hành ở hầu hết các khu vực bị Nga tấn công quy mô lớn",
   "16:40 Năng lượng 9852: Theo hai nhà giao dịch, xuất khẩu dầu của Nga qua các cảng phía tây dự kiến giảm 10% trong tháng 1 so với tháng 12",
@@ -3212,6 +3211,7 @@
   "02:31 Năng lượng 10143: Giá chốt phiên dầu WTI 80,87 USD/thùng, tăng 4,51 USD (+5,91%)",
   "02:34 Năng lượng 10144: Giá khí tự nhiên giao sau tại Mỹ giảm khoảng 27% trong năm 2026, mức giảm tệ nhất kể từ năm 2023",
   "02:37 Năng lượng 10145: Giá dầu WTI tương lai của Mỹ đã tăng khoảng 41% trong năm 2026, mức tăng mạnh nhất kể từ năm 2021",
-  "02:40 Năng lượng 10146: Giá dầu Brent giao tháng gần đóng cửa ở mức 90,33 USD/thùng, tăng 6,01 USD (+7,13%)"
+  "02:40 Năng lượng 10146: Giá dầu Brent giao tháng gần đóng cửa ở mức 90,33 USD/thùng, tăng 6,01 USD (+7,13%)",
+  "02:43 Năng lượng 10147: Giá dầu Brent tương lai tăng khoảng 48% trong năm 2026, mức tăng mạnh nhất kể từ năm 2021"
  ]
 }
