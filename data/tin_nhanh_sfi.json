@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17326,
+  "SFI Thông tin FA": 17329,
   "SFI - Báo cáo hàng hóa": 527,
   "SFI Thông tin Nông sản": 2396
  },
  "hash": [
-  "61e8aaf0afa5",
-  "d57a003e543c",
-  "c5d19d6f534f",
   "dfecf16d4def",
   "9dbc61886033",
   "454670c1ecc6",
@@ -3009,13 +3006,13 @@
   "0d0013f59c17",
   "fb8b751355b5",
   "e11aefc652dc",
-  "d445d195ae41"
+  "d445d195ae41",
+  "702a8d550892",
+  "f58d905dd038",
+  "28e589224929"
  ],
- "luot": "2026-12-31 18:10",
+ "luot": "2026-12-31 18:15",
  "bai": [
-  "09:43 Năng lượng 9786: Các nhà máy lọc dầu nhà nước Ấn Độ chuyển phần lớn hoạt động mua đô la trở lại thị trường mở, theo nguồn tin",
-  "10:01 Vĩ mô 9794: Tiêu chuẩn quốc gia bắt buộc đầu tiên của Trung Quốc về hệ thống hỗ trợ lái xe kết hợp có hiệu lực từ ngày 1/1/2027",
-  "10:02 Nông sản 9795: Điều kiện thời tiết nhìn chung thuận lợi cho lúa mì mùa đông vượt qua mùa đông an toàn ở miền Bắc Trung Quốc trong tháng 1; tăng cường giám sát nguy cơ sương…",
   "10:13 Vĩ mô 9798: SMBC Nikko: Đà tăng USD/JPY bị hạn chế trong năm nay",
   "10:30 Nguyên liệu công nghiệp 9801: Khi kết thúc phiên sáng, phần lớn các hợp đồng tương lai hàng hóa Trung Quốc giao dịch sôi động nhất đều giảm",
   "10:32 Vĩ mô 9802: Trung Quốc mở rộng trợ cấp mua ô tô năm 2027, áp dụng cho xe điện mua trực tiếp, mức hỗ trợ tối đa 13.000 nhân dân tệ",
@@ -3212,6 +3209,9 @@
   "17:36 Năng lượng 10093: Giá dầu WTI vượt 81 USD/thùng, tăng 4,62% trong phiên",
   "17:37 Nguyên liệu công nghiệp 10094: Cà phê Robusta Việt Nam: Giảm xuất khẩu thô, tìm kiếm vị thế thị trường thông qua xây dựng thương hiệu",
   "17:51 Kim loại 10095: Trump: Mỹ sẽ áp thuế nhập khẩu đồng tinh luyện",
-  "17:58 Vĩ mô 10096: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm tăng lên 5,154%, mức cao nhất trong sáu tuần, trong khi lợi suất kỳ hạn 30 năm tăng lên 5,558%, mức cao nhất trong…"
+  "17:58 Vĩ mô 10096: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm tăng lên 5,154%, mức cao nhất trong sáu tuần, trong khi lợi suất kỳ hạn 30 năm tăng lên 5,558%, mức cao nhất trong…",
+  "18:11 Kim loại 10097: Sở Giao dịch Thượng Hải (SHFE) cho biết biến động gần đây của tình hình quốc tế đã khiến giá đồng dao động mạnh, kêu gọi người tham gia thị trường thực hiện…",
+  "18:12 Năng lượng 10098: Theo dữ liệu theo dõi tàu, châu Âu đã nhập khẩu khoảng 14,5 triệu tấn LNG kể từ đầu tháng 12, vượt mức kỷ lục hàng tháng trước đó được thiết lập vào tháng 2",
+  "18:15 Vĩ mô 10099: Trung Quốc công bố thông điệp năm mới 2027: GDP dự kiến đạt khoảng 148 nghìn tỷ nhân dân tệ"
  ]
 }
