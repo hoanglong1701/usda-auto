@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17430,
+  "SFI Thông tin FA": 17431,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2403
  },
  "hash": [
-  "4aecdfe943d8",
   "9e0e2d34e866",
   "ec709a4817f5",
   "00895b334a29",
@@ -3009,11 +3008,11 @@
   "6df2cae6c2c1",
   "be6298b08d88",
   "e7225fc8bcb7",
-  "4ac68f8a4592"
+  "4ac68f8a4592",
+  "3dc242a366d7"
  ],
- "luot": "2027-01-01 05:40",
+ "luot": "2027-01-01 05:45",
  "bai": [
-  "19:00 Kim loại 9863: Theo Sở Giao dịch Vàng Thượng Hải, giá vàng T+D giảm 0,75% xuống 759,94 nhân dân tệ/gram vào đầu phiên tối thứ Tư ngày 30/12",
   "19:42 Vĩ mô 9864: Yuyuan Tantian: Các công ty LLM Trung Quốc như Zhipu đang điều chỉnh mô hình để chạy trên chip nội địa, dự kiến sớm có tin tích cực",
   "20:00 Vĩ mô 9865: Phiên đêm mở cửa, phần lớn hợp đồng tương lai Trung Quốc giảm",
   "20:01 Vĩ mô 9866: Theo Ngân hàng Trung ương Nga, thặng dư tài khoản vãng lai của Nga đạt 8,149 tỷ USD trong quý III",
@@ -3212,6 +3211,7 @@
   "05:07 Nguyên liệu công nghiệp 10160: MKH Oil Palm kỳ vọng kết quả kinh doanh FY27 vẫn bền vững nhờ giá CPO ở mức cao",
   "05:14 Năng lượng 10161: Theo EIA, sản lượng dầu thô Mỹ trong tháng 10 tăng 288.000 thùng/ngày lên 13,64 triệu thùng/ngày, so với mức 13,929 triệu thùng/ngày đã được điều chỉnh của…",
   "05:20 Năng lượng 10162: Xuất khẩu sản phẩm dầu mỏ hoàn tất của Mỹ giảm trong tháng 10",
-  "05:30 Kim loại 10163: Vàng kết thúc năm 2026 giảm mạnh nhất kể từ 2013; dầu thô tăng hơn 40%"
+  "05:30 Kim loại 10163: Vàng kết thúc năm 2026 giảm mạnh nhất kể từ 2013; dầu thô tăng hơn 40%",
+  "05:43 Vĩ mô 10164: Trump lên kế hoạch giảm thuế quan cho các hãng ô tô xây nhà máy tại Mỹ"
  ]
 }
