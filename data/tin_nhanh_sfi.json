@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17311,
+  "SFI Thông tin FA": 17314,
   "SFI - Báo cáo hàng hóa": 527,
   "SFI Thông tin Nông sản": 2396
  },
  "hash": [
-  "c0cd5caeb9c7",
-  "d2842e672d9b",
-  "a838a818d46e",
   "fd96a5e38a98",
   "ffea05ae6193",
   "37516d6e9270",
@@ -3009,13 +3006,13 @@
   "2eede8751bbc",
   "c62dfae64b80",
   "ca857c7e0844",
-  "f4f2adb3276d"
+  "f4f2adb3276d",
+  "ff1239fa01c6",
+  "392c8b033003",
+  "23e3b6dd92af"
  ],
- "luot": "2026-12-31 16:40",
+ "luot": "2026-12-31 16:45",
  "bai": [
-  "06:20 Nông sản 9728: Nhập khẩu lúa mì của Mỹ được dự báo đạt mức cao nhất kể từ năm 2017",
-  "07:22 Vĩ mô 9755: Theo ước tính, PBOC sẽ đặt tỷ giá trung tâm đồng nhân dân tệ ở mức 6,6802 nhân dân tệ/USD",
-  "08:00 Nguyên liệu công nghiệp 9756: Các hợp đồng tương lai giao dịch sôi động nhất tại Trung Quốc phần lớn giảm khi mở cửa",
   "08:00 Kim loại 9757: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 1,33% xuống 765,14 nhân dân tệ/gram khi mở cửa phiên thứ Tư, ngày 30/12",
   "08:21 Vĩ mô 9781: PBOC đã thực hiện 211,5 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm hôm nay ở mức 1,25%, không thay đổi so với hoạt động trước đó",
   "08:29 Vĩ mô 9782: Saxo Bank: Các quỹ đầu cơ gia tăng vị thế bán euro, đẩy đồng tiền này xuống dưới đáy đầu năm",
@@ -3212,6 +3209,9 @@
   "16:03 Kim loại 10081: Theo LME, tồn kho nhôm giảm 550 tấn, đồng giảm 3.400 tấn, kẽm giảm 3.150 tấn, thiếc giảm 35 tấn và niken giảm 24 tấn; chì không đổi",
   "16:27 Vĩ mô 10082: Tập đoàn Xi Jinping phát biểu tại buổi họp mặt đầu năm của CPPCC",
   "16:36 Vĩ mô 10083: Xác suất lãi suất của ECB: thị trường đang định giá khả năng thay đổi lãi suất điều hành của Ngân hàng Trung ương châu Âu",
-  "16:37 Nguyên liệu công nghiệp 10084: Giá dầu cọ tại Indonesia ổn định, 31/12/2026"
+  "16:37 Nguyên liệu công nghiệp 10084: Giá dầu cọ tại Indonesia ổn định, 31/12/2026",
+  "16:40 Vĩ mô 10085: Chủ tịch Tập Cận Bình cho biết tại cuộc họp mặt năm mới do Hội nghị tư vấn chính trị nhân dân Trung Quốc tổ chức",
+  "16:41 Vĩ mô 10086: Tập Cận Bình: Trung Quốc sẽ tổ chức Đại hội Đảng Cộng sản lần thứ 21 vào năm 2027, theo đuổi tiến bộ đồng thời đảm bảo ổn định",
+  "16:43 Năng lượng 10087: Israel sẽ họp nội các an ninh khi quân đội soạn danh sách mục tiêu tiềm năng ở Iran"
  ]
 }
