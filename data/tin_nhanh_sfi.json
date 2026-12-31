@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17237,
+  "SFI Thông tin FA": 17238,
   "SFI - Báo cáo hàng hóa": 526,
   "SFI Thông tin Nông sản": 2382
  },
  "hash": [
-  "410f9690fb2a",
   "307780658c4a",
   "5d61b4cc9e88",
   "caeb6b303b4c",
@@ -3009,11 +3008,11 @@
   "b86d80e715f3",
   "f53962b07027",
   "a6c850db357d",
-  "4fed27915234"
+  "4fed27915234",
+  "e773d35ca6f7"
  ],
- "luot": "2026-12-31 07:45",
+ "luot": "2026-12-31 07:50",
  "bai": [
-  "16:02 Kim loại 9666: Theo LME, tồn kho nhôm giảm 500 tấn, đồng giảm 450 tấn, kẽm giảm 1.450 tấn, thiếc giảm 70 tấn, chì giảm 1.525 tấn và niken giảm 1.782 tấn",
   "16:02 Năng lượng 9667: Ngân hàng Thế giới dự báo giá các mặt hàng nông sản toàn cầu tăng 18% trong giai đoạn 2026-27; chi phí năng lượng gây rủi ro cho ngành đường",
   "16:25 Nông sản 9668: Thanh tra xuất khẩu đậu tương của Mỹ gần gấp đôi so với cùng kỳ năm trước, trong khi thanh tra xuất khẩu lúa mì giảm",
   "17:25 Nông sản 9670: Theo nguồn tin, Trung Quốc mua hơn 700.000 tấn đậu tương Mỹ",
@@ -3212,6 +3211,7 @@
   "06:47 Vĩ mô 9962: Barclays dự báo Fed sẽ tiếp tục thắt chặt khi lo ngại lạm phát gia tăng",
   "07:15 Nguyên liệu công nghiệp 9963: Gieo trồng lại hướng kinh doanh mới trong ngành dầu cọ",
   "07:33 Nguyên liệu công nghiệp 9964: Giá ca cao chạm mức thấp gần hai tuần khi triển vọng nguồn cung được cải thiện",
-  "07:35 Năng lượng 9965: Các cố vấn Trump chia rẽ về hiệu quả của việc nối lại các chiến dịch quân sự quy mô lớn với Iran"
+  "07:35 Năng lượng 9965: Các cố vấn Trump chia rẽ về hiệu quả của việc nối lại các chiến dịch quân sự quy mô lớn với Iran",
+  "07:47 Kim loại 9966: Vàng hướng tới mức giảm hằng năm lớn nhất kể từ 2013 do triển vọng diều hâu của Fed"
  ]
 }
