@@ -1,0 +1,50 @@
+{
+ "ten": "ban-tin-2027-01-01",
+ "thu": false,
+ "luc": "2026-12-31T23:19:18Z",
+ "loi": 0,
+ "viec": [
+  {
+   "slug": "ban-tin-nong-san-01-01-2027",
+   "id": 10168,
+   "status": "publish",
+   "link": "https://giaodichhanghoa247.vn/2027/01/01/ban-tin-nong-san-01-01-2027/",
+   "kq": "tao moi"
+  },
+  {
+   "slug": "ban-tin-nguyen-lieu-cn-01-01-2027",
+   "id": 10169,
+   "status": "publish",
+   "link": "https://giaodichhanghoa247.vn/2027/01/01/ban-tin-nguyen-lieu-cn-01-01-2027/",
+   "kq": "tao moi"
+  },
+  {
+   "slug": "ban-tin-kim-loai-quy-01-01-2027",
+   "id": 10170,
+   "status": "publish",
+   "link": "https://giaodichhanghoa247.vn/2027/01/01/ban-tin-kim-loai-quy-01-01-2027/",
+   "kq": "tao moi"
+  },
+  {
+   "slug": "ban-tin-kim-loai-cn-01-01-2027",
+   "id": 10171,
+   "status": "publish",
+   "link": "https://giaodichhanghoa247.vn/2027/01/01/ban-tin-kim-loai-cn-01-01-2027/",
+   "kq": "tao moi"
+  },
+  {
+   "slug": "ban-tin-nang-luong-01-01-2027",
+   "id": 10172,
+   "status": "publish",
+   "link": "https://giaodichhanghoa247.vn/2027/01/01/ban-tin-nang-luong-01-01-2027/",
+   "kq": "tao moi"
+  },
+  {
+   "slug": "ban-tin-vi-mo-chinh-tri-01-01-2027",
+   "id": 10173,
+   "status": "publish",
+   "link": "https://giaodichhanghoa247.vn/2027/01/01/ban-tin-vi-mo-chinh-tri-01-01-2027/",
+   "kq": "tao moi"
+  }
+ ]
+}
