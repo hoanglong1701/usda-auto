@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17400,
+  "SFI Thông tin FA": 17403,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2401
  },
  "hash": [
-  "de950d170b8d",
-  "ed767951f315",
   "0c0b91c3fcf6",
   "580e9c9c8364",
   "b9f0bf4ea01f",
@@ -3009,12 +3007,12 @@
   "026c6cab70b3",
   "bc1a5dbde1bf",
   "0d52a16dcd4b",
-  "efbe9eb9ba7c"
+  "efbe9eb9ba7c",
+  "b87cd58e0f9b",
+  "8ec74fafcb72"
  ],
- "luot": "2027-01-01 02:35",
+ "luot": "2027-01-01 02:40",
  "bai": [
-  "16:27 Vĩ mô 9847: Theo SAFE, tổng nợ nước ngoài của Trung Quốc đạt 17,33 nghìn tỷ nhân dân tệ tính đến cuối tháng 9/2026",
-  "16:28 Năng lượng 9848: Iran mở rộng giám sát, kiểm soát từ đông eo biển Hormuz ra vịnh Oman và bắc Ấn Độ Dương",
   "16:29 Nông sản 9849: Dự báo sản lượng đậu tương Brazil giảm và Trung Quốc tiếp tục mua thêm sẽ hỗ trợ giá đậu tương",
   "16:36 Nguyên liệu công nghiệp 9850: Sản lượng dầu cọ ở miền nam Malaysia giảm 23,6%",
   "16:39 Nông sản 9851: Zelenskiy: Việc sửa chữa đang được tiến hành ở hầu hết các khu vực bị Nga tấn công quy mô lớn",
@@ -3212,6 +3210,8 @@
   "01:39 Kim loại 10139: Kim loại quý được dự báo giảm cả năm 2026",
   "01:50 Nông sản 10140: Lúa mì Euronext tăng 24% trong năm do gián đoạn ở Biển Đen thúc đẩy xuất khẩu của EU",
   "02:31 Năng lượng 10143: Giá chốt phiên dầu WTI 80,87 USD/thùng, tăng 4,51 USD (+5,91%)",
-  "02:34 Năng lượng 10144: Giá khí tự nhiên giao sau tại Mỹ giảm khoảng 27% trong năm 2026, mức giảm tệ nhất kể từ năm 2023"
+  "02:34 Năng lượng 10144: Giá khí tự nhiên giao sau tại Mỹ giảm khoảng 27% trong năm 2026, mức giảm tệ nhất kể từ năm 2023",
+  "02:37 Năng lượng 10145: Giá dầu WTI tương lai của Mỹ đã tăng khoảng 41% trong năm 2026, mức tăng mạnh nhất kể từ năm 2021",
+  "02:40 Năng lượng 10146: Giá dầu Brent giao tháng gần đóng cửa ở mức 90,33 USD/thùng, tăng 6,01 USD (+7,13%)"
  ]
 }
