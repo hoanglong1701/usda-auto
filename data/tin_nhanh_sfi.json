@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17345,
+  "SFI Thông tin FA": 17352,
   "SFI - Báo cáo hàng hóa": 535,
   "SFI Thông tin Nông sản": 2397
  },
  "hash": [
-  "65dc406daa15",
   "c2c22f0da45e",
   "a680c246b9f2",
   "878127102b4b",
@@ -3009,11 +3008,11 @@
   "fa2a2422543d",
   "6cc16c877fb9",
   "27f1ae268c2d",
-  "62d726f9bd6d"
+  "62d726f9bd6d",
+  "1bf29b78335e"
  ],
- "luot": "2026-12-31 20:30",
+ "luot": "2026-12-31 20:35",
  "bai": [
-  "11:29 Năng lượng 9811: Singapore tăng giá điện và khí đốt dân dụng trong quý I/2027",
   "11:50 Kim loại 9812: Nhôm giảm xuống mức thấp nhất 18 tháng do triển vọng thặng dư và lo ngại về AI",
   "12:08 Nguyên liệu công nghiệp 9813: Vị thế đầu cơ hàng hóa xuống thấp nhất hơn hai năm, nhà đầu tư quan tâm suy giảm",
   "12:34 Năng lượng 9814: Iran cho biết bốn tàu chở dầu đã trúng mìn ở phía đông eo biển Hormuz kể từ tối qua",
@@ -3212,6 +3211,7 @@
   "19:32 Năng lượng 10107: Ukraine cho biết đã tấn công 32 cơ sở chế biến dầu khí của Nga trong năm 2026",
   "19:32 Nông sản 10108: Ukraine tuyên bố tấn công mục tiêu tại ít nhất 43 vùng của Nga trong năm 2026",
   "20:30 Nông sản 10109: BÁO CÁO DOANH SỐ XUẤT KHẨU – TUẦN KẾT THÚC 24/12/2026",
-  "20:30 Nông sản 10110: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 24/12/2026"
+  "20:30 Nông sản 10110: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 24/12/2026",
+  "20:34 Kim loại 10111: Theo Citigroup, thuế đồng của Mỹ sẽ hạn chế dòng tồn kho chảy ra, đẩy giá đồng London và Thượng Hải tăng"
  ]
 }
