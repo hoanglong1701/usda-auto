@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17394,
+  "SFI Thông tin FA": 17395,
   "SFI - Báo cáo hàng hóa": 536,
-  "SFI Thông tin Nông sản": 2400
+  "SFI Thông tin Nông sản": 2401
  },
  "hash": [
-  "106a76af77a7",
   "4412dbee4165",
   "1a36932aeda4",
   "de950d170b8d",
@@ -3009,11 +3008,11 @@
   "8688c174603c",
   "b0ad140d8bde",
   "a13f446f2a57",
-  "026c6cab70b3"
+  "026c6cab70b3",
+  "bc1a5dbde1bf"
  ],
- "luot": "2027-01-01 01:50",
+ "luot": "2027-01-01 01:55",
  "bai": [
-  "16:14 Năng lượng 9844: Cố vấn Lãnh tụ tối cao Iran cho biết eo biển Hormuz sẽ không mở cửa",
   "16:17 Nguyên liệu công nghiệp 9845: Giá mía trên sàn ICE tại Brazil nhích tăng, ngày 30/12/2026 đường tinh luyện Brazil ở mức 0,54 EUR/kg FOB São Paulo, được hỗ trợ bởi thời tiết Brazil trái…",
   "16:23 Nông sản 9846: Giá đậu tương Trung Quốc tăng, ngày 30/12/2026 0,87 EUR/kg FOB",
   "16:27 Vĩ mô 9847: Theo SAFE, tổng nợ nước ngoài của Trung Quốc đạt 17,33 nghìn tỷ nhân dân tệ tính đến cuối tháng 9/2026",
@@ -3212,6 +3211,7 @@
   "00:15 Năng lượng 10136: IRGC cho biết 4 tàu chở dầu nghi chuyển dầu ship-to-ship và buôn lậu tại eo biển Hormuz đã phát nổ và bốc cháy từ sáng nay",
   "01:22 Vĩ mô 10137: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm tăng 14,4 điểm cơ bản, lên 5,2%",
   "01:35 Kim loại 10138: Giá vàng giao ngay được dự báo giảm hơn 16% trong năm 2026, mức giảm tệ nhất kể từ năm 2013",
-  "01:39 Kim loại 10139: Kim loại quý được dự báo giảm cả năm 2026"
+  "01:39 Kim loại 10139: Kim loại quý được dự báo giảm cả năm 2026",
+  "01:50 Nông sản 10140: Lúa mì Euronext tăng 24% trong năm do gián đoạn ở Biển Đen thúc đẩy xuất khẩu của EU"
  ]
 }
