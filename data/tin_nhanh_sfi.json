@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17415,
+  "SFI Thông tin FA": 17417,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2402
  },
  "hash": [
-  "d4cdc4c879d9",
   "71c46318eb39",
   "528334e53003",
   "af754a4d94f1",
@@ -3009,11 +3008,11 @@
   "8ec74fafcb72",
   "90495d9ca04d",
   "d17428c3f1f9",
-  "81210231f0f2"
+  "81210231f0f2",
+  "c839377e7416"
  ],
- "luot": "2027-01-01 04:16",
+ "luot": "2027-01-01 04:20",
  "bai": [
-  "16:40 Năng lượng 9852: Theo hai nhà giao dịch, xuất khẩu dầu của Nga qua các cảng phía tây dự kiến giảm 10% trong tháng 1 so với tháng 12",
   "16:43 Năng lượng 9853: Xuất khẩu dầu diesel của Trung Quốc được dự báo tăng mạnh trong tháng 1, trong khi xuất khẩu xăng giảm nhẹ, theo nguồn tin",
   "16:55 Năng lượng 9854: Giá dầu Brent giảm 4% trong phiên xuống 85,37 USD/thùng",
   "17:26 Vĩ mô 9857: Theo ECB, các ngân hàng vay 174 triệu euro theo lãi suất biên",
@@ -3212,6 +3211,7 @@
   "02:40 Năng lượng 10146: Giá dầu Brent giao tháng gần đóng cửa ở mức 90,33 USD/thùng, tăng 6,01 USD (+7,13%)",
   "02:43 Năng lượng 10147: Giá dầu Brent tương lai tăng khoảng 48% trong năm 2026, mức tăng mạnh nhất kể từ năm 2021",
   "03:20 Nông sản 10152: Tổng quan thị trường ngũ cốc/hạt có dầu Mỹ: đậu tương tăng, ngũ cốc giảm",
-  "03:52 Vĩ mô 10153: Chỉ số đô la Mỹ tăng 0,41% trong phiên ngày 31"
+  "03:52 Vĩ mô 10153: Chỉ số đô la Mỹ tăng 0,41% trong phiên ngày 31",
+  "04:19 Vĩ mô 10154: Nhà Trắng cho biết đã xác định cần thiết và phù hợp để tăng thuế quan theo giá trị lên 35% đối với xe chở khách có xuất xứ từ Canada"
  ]
 }
