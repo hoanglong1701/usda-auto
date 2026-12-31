@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17240,
+  "SFI Thông tin FA": 17242,
   "SFI - Báo cáo hàng hóa": 526,
   "SFI Thông tin Nông sản": 2384
  },
  "hash": [
-  "caeb6b303b4c",
-  "91244493ddda",
   "a15c111c8790",
   "0dc572210aa9",
   "92137af3dc81",
@@ -3009,12 +3007,12 @@
   "4fed27915234",
   "e773d35ca6f7",
   "e6839b59938d",
-  "0daf0282cb0d"
+  "0daf0282cb0d",
+  "0e74c3c9fecf",
+  "c01eeed66ad3"
  ],
- "luot": "2026-12-31 08:20",
+ "luot": "2026-12-31 08:25",
  "bai": [
-  "17:25 Nông sản 9670: Theo nguồn tin, Trung Quốc mua hơn 700.000 tấn đậu tương Mỹ",
-  "17:51 Vĩ mô 9673: Nhà hoạch định nhà nước Trung Quốc, Bộ tài chính thề sẽ ngăn chặn sự chậm trễ, lạm dụng quỹ trao đổi tiêu dùng",
   "18:02 Kim loại 9674: Tương quan vàng - rand đạt mức kỷ lục khi cả hai cùng chịu áp lực từ đồng USD và lợi suất thực của Mỹ",
   "18:23 Kim loại 9675: Giao dịch thưa thớt dịp nghỉ lễ có thể khuếch đại biến động của USD; kỳ vọng tăng lãi suất hỗ trợ triển vọng ngắn hạn",
   "18:33 Vĩ mô 9676: Lợi suất trái phiếu chính phủ 10 năm của Đức tăng lên 3,321%, cao nhất trong gần bốn tuần",
@@ -3212,6 +3210,8 @@
   "07:35 Năng lượng 9965: Các cố vấn Trump chia rẽ về hiệu quả của việc nối lại các chiến dịch quân sự quy mô lớn với Iran",
   "07:47 Kim loại 9966: Vàng hướng tới mức giảm hằng năm lớn nhất kể từ 2013 do triển vọng diều hâu của Fed",
   "08:00 Nguyên liệu công nghiệp 9967: Phần lớn hợp đồng tương lai nội địa giảm đầu phiên",
-  "08:03 Nông sản 9968: Giá lúa mì châu Âu giảm khỏi mức cao nhất ba tuần trong bối cảnh giao dịch trầm lắng dịp nghỉ lễ"
+  "08:03 Nông sản 9968: Giá lúa mì châu Âu giảm khỏi mức cao nhất ba tuần trong bối cảnh giao dịch trầm lắng dịp nghỉ lễ",
+  "08:21 Vĩ mô 9994: PBOC đã thực hiện 993,5 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm, với giá thầu và phân bổ đều có tổng trị giá 993,5 tỷ nhân dân tệ",
+  "08:25 Vĩ mô 9995: PBOC bơm ròng 782 tỷ nhân dân tệ thông qua các hợp đồng mua lại đảo ngược hôm nay, 775,5 tỷ nhân dân tệ trong tuần này"
  ]
 }
