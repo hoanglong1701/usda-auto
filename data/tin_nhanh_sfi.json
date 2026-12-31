@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17359,
-  "SFI - Báo cáo hàng hóa": 535,
+  "SFI Thông tin FA": 17363,
+  "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2398
  },
  "hash": [
-  "46cef981a357",
-  "6f6d15a6bbab",
   "e13e8b632369",
   "787bb737ce0f",
   "24e9cf1b414e",
@@ -3009,12 +3007,12 @@
   "5e1a898bab68",
   "b5ef7075678c",
   "532fe14bbafd",
-  "5b061038a691"
+  "5b061038a691",
+  "1d78db09ac6b",
+  "5c84575fbbd8"
  ],
- "luot": "2026-12-31 21:00",
+ "luot": "2026-12-31 21:05",
  "bai": [
-  "13:15 Vĩ mô 9816: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm tăng 5,5 điểm cơ bản lên 4,330%",
-  "13:17 Nông sản 9817: Trung Quốc được cho là sẽ đáp ứng cam kết mua đậu tương của Mỹ trong năm 2026 bất chấp các hạn chế mới, theo Bloomberg",
   "13:30 Nông sản 9818: Giá nông sản toàn cầu có mức tăng năm lớn nhất trong năm năm do xung đột địa chính trị và thời tiết cực đoan",
   "13:32 Vĩ mô 9819: Xác suất lãi suất của BoJ",
   "13:50 Nông sản 9820: Theo Bộ Quốc phòng Nga, lực lượng Nga đã đánh chặn và phá hủy 69 UAV Ukraine trên không phận Nga, Crimea, Biển Đen và Biển Azov",
@@ -3212,6 +3210,8 @@
   "20:36 Nguyên liệu công nghiệp 10112: Đường có năm tốt nhất kể từ 2021 nhờ thời tiết xấu liên quan El Niño",
   "20:53 Kim loại 10113: Giá palladium giao ngay tiếp tục tăng, tăng gần 7% trong phiên lên 959,52 USD/ounce",
   "20:56 Kim loại 10114: Giá bạc giao ngay tăng 5% trong phiên, lên 42,51 USD/ounce",
-  "20:59 Năng lượng 10115: Iran cho biết thêm hai tàu chở dầu bốc cháy ở phía đông eo biển Hormuz"
+  "20:59 Năng lượng 10115: Iran cho biết thêm hai tàu chở dầu bốc cháy ở phía đông eo biển Hormuz",
+  "21:02 Năng lượng 10116: Tư lệnh Quân đội Iran cho biết đi qua eo biển Hormuz an toàn phải tuân thủ quy định của Iran",
+  "21:02 Nông sản 10117: Ngày 31/12/2026, USDA xác nhận hợp đồng xuất khẩu 123.000 tấn đậu tương của Mỹ đến điểm đến chưa xác định, giao trong niên vụ 2026/27"
  ]
 }
