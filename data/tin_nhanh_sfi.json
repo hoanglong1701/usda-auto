@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17374,
+  "SFI Thông tin FA": 17376,
   "SFI - Báo cáo hàng hóa": 536,
-  "SFI Thông tin Nông sản": 2399
+  "SFI Thông tin Nông sản": 2400
  },
  "hash": [
-  "168dfdbfbdee",
-  "d3e467c85591",
   "663ed7caf7f6",
   "b866e6d148ce",
   "baf09a6cb6e4",
@@ -3009,12 +3007,12 @@
   "66247484d498",
   "e2fa1b89ed67",
   "25ac123a9937",
-  "f3005cbb3239"
+  "f3005cbb3239",
+  "90467e8a18c1",
+  "f0d2c5f26750"
  ],
- "luot": "2026-12-31 22:10",
+ "luot": "2026-12-31 22:15",
  "bai": [
-  "14:18 Nông sản 9828: Sàn giao dịch hàng hóa Trịnh Châu cho biết sẽ ngay lập tức tạm ngừng niêm yết các hợp đồng tương lai mới đối với lúa mì gluten mạnh và gạo japonica",
-  "14:23 Nông sản 9829: Giá gạo Ấn Độ vững, ngày 30/12/2026 0,69 EUR/kg FOB",
   "14:23 Nông sản 9830: Giá ngô Ấn Độ vững, 30/12/2026 1,319 EUR/kg FOB",
   "14:23 Nông sản 9831: Giá gạo Ấn Độ ổn định, FOB New Delhi, ngày 30/12/2026 0,86 EUR/kg FOB",
   "14:31 Kim loại 9832: Theo Sở Giao dịch Vàng Thượng Hải, vàng T+D giảm 1,27% xuống 765,6 nhân dân tệ/gram khi đóng cửa phiên thứ Tư ngày 30/12. Bạc T+D giảm 1,87% xuống 9.840 nhân…",
@@ -3212,6 +3210,8 @@
   "21:49 Nguyên liệu công nghiệp 10121: Ấn Độ gia hạn miễn thuế nhập khẩu bông thô đến hết tháng 6",
   "22:02 Năng lượng 10122: Giá dầu Brent tăng 5% trong phiên, lên 89,75 USD/thùng",
   "22:07 Năng lượng 10123: Giá dầu Brent vượt 90 USD/thùng, tăng 5,30% trong phiên. Dầu WTI tăng 4 USD lên 81,43 USD/thùng, tăng 5,17%",
-  "22:08 Vĩ mô 10124: Takaichi (Thủ tướng Nhật Bản): Chính phủ sẽ tiếp tục thực hiện các biện pháp song song với chiến lược tăng trưởng nhằm ứng phó giá cả tăng và bảo đảm thu nhập…"
+  "22:08 Vĩ mô 10124: Takaichi (Thủ tướng Nhật Bản): Chính phủ sẽ tiếp tục thực hiện các biện pháp song song với chiến lược tăng trưởng nhằm ứng phó giá cả tăng và bảo đảm thu nhập…",
+  "22:11 Vĩ mô 10125: Hassett: Trump tin rằng Warsh có thể dung hòa những quan điểm khác biệt trong Fed",
+  "22:13 Nông sản 10126: Trung Quốc mua thêm đậu tương Mỹ khi căng thẳng thương mại dịu bớt"
  ]
 }
