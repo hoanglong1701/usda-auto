@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17267,
+  "SFI Thông tin FA": 17268,
   "SFI - Báo cáo hàng hóa": 526,
-  "SFI Thông tin Nông sản": 2387
+  "SFI Thông tin Nông sản": 2388
  },
  "hash": [
-  "f39d56188619",
   "66ce0c7ad5dc",
   "6790d37cbab2",
   "6b2ef406647e",
@@ -3009,11 +3008,11 @@
   "302dbf359e4a",
   "6404502ed6ed",
   "b9270e1f345c",
-  "d50a11ceb7ab"
+  "d50a11ceb7ab",
+  "254d67380d2e"
  ],
- "luot": "2026-12-31 10:30",
+ "luot": "2026-12-31 10:35",
  "bai": [
-  "22:26 Nguyên liệu công nghiệp 9697: Hợp đồng tương lai cà phê, ca cao giảm khi triển vọng nguồn cung cải thiện, trong khi đường thô tăng",
   "00:44 Năng lượng 9698: Theo Fars News, IRGC Iran cho biết một tàu chở dầu vi phạm quy định đã va phải thủy lôi và bốc cháy tại phía đông eo biển Hormuz khoảng một giờ trước",
   "00:50 Kim loại 9699: Vàng giao ngay giảm hơn 1% trước khi biên bản họp Fed được công bố",
   "01:00 Vĩ mô 9700: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 7 năm trên thị trường phát hành chưa chính thức (WI) đạt 4,970% trước phiên đấu thầu 44 tỷ USD",
@@ -3212,6 +3211,7 @@
   "10:12 Kim loại 10025: Giá đồng kỳ hạn COMEX New York tăng vọt 16% trong phiên, lên 6,3595 USD/lb",
   "10:16 Vĩ mô 10026: Biên bản cuộc họp Fed mang tính diều hâu cùng giá dầu tăng có thể gây sức ép lên đồng rupee Ấn Độ",
   "10:22 Kim loại 10027: Giá đồng tăng vọt sau khi Mỹ công bố thuế nhập khẩu",
-  "10:26 Kim loại 10028: Deutsche Bank dự báo vàng đạt 4.500 USD/ounce vào cuối năm 2027, đồng đạt 14.500 USD/tấn"
+  "10:26 Kim loại 10028: Deutsche Bank dự báo vàng đạt 4.500 USD/ounce vào cuối năm 2027, đồng đạt 14.500 USD/tấn",
+  "10:31 Nguyên liệu công nghiệp 10029: Đến cuối phiên sáng, phần lớn hợp đồng tương lai hàng hóa chính của Trung Quốc tăng giá"
  ]
 }
