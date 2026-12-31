@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17376,
+  "SFI Thông tin FA": 17379,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2400
  },
  "hash": [
-  "663ed7caf7f6",
-  "b866e6d148ce",
-  "baf09a6cb6e4",
   "202044c743da",
   "a8135f7c6db3",
   "cdeec032402e",
@@ -3009,13 +3006,13 @@
   "25ac123a9937",
   "f3005cbb3239",
   "90467e8a18c1",
-  "f0d2c5f26750"
+  "f0d2c5f26750",
+  "7900ceef7693",
+  "d68f851be5af",
+  "60fb4f9681e6"
  ],
- "luot": "2026-12-31 22:25",
+ "luot": "2026-12-31 22:30",
  "bai": [
-  "14:23 Nông sản 9830: Giá ngô Ấn Độ vững, 30/12/2026 1,319 EUR/kg FOB",
-  "14:23 Nông sản 9831: Giá gạo Ấn Độ ổn định, FOB New Delhi, ngày 30/12/2026 0,86 EUR/kg FOB",
-  "14:31 Kim loại 9832: Theo Sở Giao dịch Vàng Thượng Hải, vàng T+D giảm 1,27% xuống 765,6 nhân dân tệ/gram khi đóng cửa phiên thứ Tư ngày 30/12. Bạc T+D giảm 1,87% xuống 9.840 nhân…",
   "14:47 Nguyên liệu công nghiệp 9833: Indonesia đẩy mạnh chương trình B50 nhiên liệu sinh học, El Niño có thể đẩy giá dầu cọ lên trong năm 2027",
   "14:53 Nông sản 9834: Giá lúa mì ổn định ở châu Âu và Biển Đen, ngày 30/12/2026 0,16 EUR/kg FCA",
   "15:23 Vĩ mô 9835: Doanh số bán lẻ ô tô con Trung Quốc giảm 17% so với cùng kỳ trong 1–27/12",
@@ -3212,6 +3209,9 @@
   "22:07 Năng lượng 10123: Giá dầu Brent vượt 90 USD/thùng, tăng 5,30% trong phiên. Dầu WTI tăng 4 USD lên 81,43 USD/thùng, tăng 5,17%",
   "22:08 Vĩ mô 10124: Takaichi (Thủ tướng Nhật Bản): Chính phủ sẽ tiếp tục thực hiện các biện pháp song song với chiến lược tăng trưởng nhằm ứng phó giá cả tăng và bảo đảm thu nhập…",
   "22:11 Vĩ mô 10125: Hassett: Trump tin rằng Warsh có thể dung hòa những quan điểm khác biệt trong Fed",
-  "22:13 Nông sản 10126: Trung Quốc mua thêm đậu tương Mỹ khi căng thẳng thương mại dịu bớt"
+  "22:13 Nông sản 10126: Trung Quốc mua thêm đậu tương Mỹ khi căng thẳng thương mại dịu bớt",
+  "22:29 Vĩ mô 10127: Luật PBoC sửa đổi đặt ra khuôn khổ kép về tiền tệ và an toàn vĩ mô",
+  "22:30 Năng lượng 10128: Theo EIA, tồn kho khí tự nhiên Mỹ trong tuần kết thúc 25/12 giảm 79 bcf (dự báo: giảm 92 bcf; kỳ trước: giảm 101 bcf)",
+  "22:30 Năng lượng 10129: Tồn kho khí tự nhiên Mỹ đạt 3.576 bcf trong tuần kết thúc 25/12, giảm 79 bcf so với tuần trước nhưng cao hơn 196 bcf (5,8%) so với một năm trước và cao hơn 260…"
  ]
 }
