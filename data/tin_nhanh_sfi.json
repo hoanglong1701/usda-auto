@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17425,
+  "SFI Thông tin FA": 17426,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2403
  },
  "hash": [
-  "34ef0ad5c15d",
   "de0fa9c8dfc8",
   "6fdf65a12764",
   "4aecdfe943d8",
@@ -3009,11 +3008,11 @@
   "0dff97b45e15",
   "d9abb9ba6f46",
   "9ee4819b2d6e",
-  "6df2cae6c2c1"
+  "6df2cae6c2c1",
+  "be6298b08d88"
  ],
- "luot": "2027-01-01 05:10",
+ "luot": "2027-01-01 05:15",
  "bai": [
-  "18:18 Vĩ mô 9860: Kocher (ECB): Thị trường hiện đã bớt căng thẳng hơn đối với trái phiếu Pháp",
   "18:25 Nông sản 9861: Bộ trưởng Ukraine cho biết hiện chưa có lịch trình khôi phục hoạt động hàng hải ở Biển Đen",
   "19:00 Nông sản 9862: Giá lương thực bán lẻ hành và cà chua giảm mạnh, nhưng gạo, đậu và dầu ăn vẫn đắt hơn so với cùng kỳ năm trước",
   "19:00 Kim loại 9863: Theo Sở Giao dịch Vàng Thượng Hải, giá vàng T+D giảm 0,75% xuống 759,94 nhân dân tệ/gram vào đầu phiên tối thứ Tư ngày 30/12",
@@ -3212,6 +3211,7 @@
   "04:24 Vĩ mô 10156: Trump: Chưa nêu ngày có hiệu lực cụ thể đối với mức thuế quan cao hơn đối với hàng Canada",
   "04:34 Vĩ mô 10157: Theo dữ liệu công bố, nắm giữ trái phiếu Kho bạc Mỹ của các ngân hàng trung ương nước ngoài giảm 1,979 tỷ USD trong tuần kết thúc ngày 30/12, so với mức tăng…",
   "04:40 Vĩ mô 10158: Nhà Trắng cho biết, đối với xe chở khách của Canada và phụ tùng ô tô cốt lõi của Canada đủ điều kiện hưởng ưu đãi theo USMCA, thuế quan chỉ áp dụng trên giá…",
-  "05:07 Nguyên liệu công nghiệp 10160: MKH Oil Palm kỳ vọng kết quả kinh doanh FY27 vẫn bền vững nhờ giá CPO ở mức cao"
+  "05:07 Nguyên liệu công nghiệp 10160: MKH Oil Palm kỳ vọng kết quả kinh doanh FY27 vẫn bền vững nhờ giá CPO ở mức cao",
+  "05:14 Năng lượng 10161: Theo EIA, sản lượng dầu thô Mỹ trong tháng 10 tăng 288.000 thùng/ngày lên 13,64 triệu thùng/ngày, so với mức 13,929 triệu thùng/ngày đã được điều chỉnh của…"
  ]
 }
