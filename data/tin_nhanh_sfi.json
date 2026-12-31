@@ -5,7 +5,7 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17302,
+  "SFI Thông tin FA": 17303,
   "SFI - Báo cáo hàng hóa": 527,
   "SFI Thông tin Nông sản": 2394
  },
@@ -3011,7 +3011,7 @@
   "c0b838dd1e4a",
   "08687339a55a"
  ],
- "luot": "2026-12-31 15:35",
+ "luot": "2026-12-31 15:40",
  "bai": [
   "04:40 Năng lượng 9721: Theo API, tồn kho dầu sưởi (nhiên liệu chưng cất) của Mỹ trong tuần kết thúc 25/12 giảm 565.000 thùng, trái với mức tăng 223.000 thùng ở kỳ trước",
   "04:41 Năng lượng 9722: Số liệu API tuần kết thúc 25/12 ở Mỹ: API nhập khẩu dầu thô: -0,320M | trước 0,556M",
