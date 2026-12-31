@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17419,
+  "SFI Thông tin FA": 17420,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2402
  },
  "hash": [
-  "af754a4d94f1",
   "5c1a2eb138e9",
   "b165938b8ddd",
   "34ef0ad5c15d",
@@ -3009,11 +3008,11 @@
   "81210231f0f2",
   "c839377e7416",
   "8c0a30825698",
-  "0dff97b45e15"
+  "0dff97b45e15",
+  "d9abb9ba6f46"
  ],
- "luot": "2027-01-01 04:30",
+ "luot": "2027-01-01 04:35",
  "bai": [
-  "17:26 Vĩ mô 9857: Theo ECB, các ngân hàng vay 174 triệu euro theo lãi suất biên",
   "17:26 Vĩ mô 9858: Theo ECB, các ngân hàng gửi 1,9 nghìn tỷ euro qua đêm tại ECB",
   "18:12 Nông sản 9859: Giá đậu tương kỳ hạn CBOT của Mỹ phục hồi khi Trung Quốc mua hơn 700.000 tấn",
   "18:18 Vĩ mô 9860: Kocher (ECB): Thị trường hiện đã bớt căng thẳng hơn đối với trái phiếu Pháp",
@@ -3212,6 +3211,7 @@
   "03:52 Vĩ mô 10153: Chỉ số đô la Mỹ tăng 0,41% trong phiên ngày 31",
   "04:19 Vĩ mô 10154: Nhà Trắng cho biết đã xác định cần thiết và phù hợp để tăng thuế quan theo giá trị lên 35% đối với xe chở khách có xuất xứ từ Canada",
   "04:21 Vĩ mô 10155: Nhà Trắng tăng thuế quan lên 35% đối với xe chở khách và phụ tùng ô tô nhập khẩu từ Canada",
-  "04:24 Vĩ mô 10156: Trump: Chưa nêu ngày có hiệu lực cụ thể đối với mức thuế quan cao hơn đối với hàng Canada"
+  "04:24 Vĩ mô 10156: Trump: Chưa nêu ngày có hiệu lực cụ thể đối với mức thuế quan cao hơn đối với hàng Canada",
+  "04:34 Vĩ mô 10157: Theo dữ liệu công bố, nắm giữ trái phiếu Kho bạc Mỹ của các ngân hàng trung ương nước ngoài giảm 1,979 tỷ USD trong tuần kết thúc ngày 30/12, so với mức tăng…"
  ]
 }
