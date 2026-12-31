@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17293,
+  "SFI Thông tin FA": 17294,
   "SFI - Báo cáo hàng hóa": 526,
-  "SFI Thông tin Nông sản": 2393
+  "SFI Thông tin Nông sản": 2394
  },
  "hash": [
-  "bbb0b074dc6e",
   "f79b87bc2866",
   "0786680f4df1",
   "ce85732ae2af",
@@ -3009,11 +3008,11 @@
   "c7fa8b1d757d",
   "45e6866a0fa1",
   "ce83621e3843",
-  "31b8854f4fd2"
+  "31b8854f4fd2",
+  "c0b838dd1e4a"
  ],
- "luot": "2026-12-31 14:55",
+ "luot": "2026-12-31 15:00",
  "bai": [
-  "04:40 Năng lượng 9719: Theo API, tồn kho nhiên liệu chưng cất Mỹ trong tuần kết thúc 25/12 tăng 1,127 triệu thùng (dự báo: tăng 3,69 triệu thùng; kỳ trước: tăng 3,798 triệu thùng)",
   "04:40 Năng lượng 9720: Theo API, tồn kho dầu thô tại Cushing (Mỹ) trong tuần kết thúc 25/12 giảm 411.000 thùng, sau khi tăng 1,734 triệu thùng ở kỳ trước",
   "04:40 Năng lượng 9721: Theo API, tồn kho dầu sưởi (nhiên liệu chưng cất) của Mỹ trong tuần kết thúc 25/12 giảm 565.000 thùng, trái với mức tăng 223.000 thùng ở kỳ trước",
   "04:41 Năng lượng 9722: Số liệu API tuần kết thúc 25/12 ở Mỹ: API nhập khẩu dầu thô: -0,320M | trước 0,556M",
@@ -3212,6 +3211,7 @@
   "14:34 Vĩ mô 10068: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 30 năm tăng lên 5,569%, mức cao nhất trong 11 tuần",
   "14:34 Kim loại 10069: Theo Sở Giao dịch Hàng hóa Thượng Hải, tồn kho đồng tăng 4.657 tấn trong tuần này, nhôm tăng 6.749 tấn, chì tăng 1.448 tấn và cao su tự nhiên tăng 13.022 tấn",
   "14:39 Năng lượng 10070: Aramco giảm giá bán chính thức propane tháng 1 xuống 700 USD/tấn từ mức 730 USD/tấn của tháng 12, và butane xuống 750 USD/tấn từ mức 790 USD/tấn của tháng trước",
-  "14:50 Năng lượng 10071: Ủy ban Cải cách và Phát triển Thượng Hải cùng bốn sở, ban ngành khác đã ban hành các biện pháp khuyến khích mua và sử dụng xe năng lượng mới"
+  "14:50 Năng lượng 10071: Ủy ban Cải cách và Phát triển Thượng Hải cùng bốn sở, ban ngành khác đã ban hành các biện pháp khuyến khích mua và sử dụng xe năng lượng mới",
+  "14:56 Nguyên liệu công nghiệp 10072: Giá dầu cọ Malaysia kỳ hạn tăng 18,57% trong năm 2026, được hỗ trợ bởi rủi ro El Niño và nhu cầu nhiên liệu sinh học"
  ]
 }
