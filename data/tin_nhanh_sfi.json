@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17370,
+  "SFI Thông tin FA": 17372,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2399
  },
  "hash": [
-  "cdb3aad5f735",
   "d77bad4f6cc6",
   "f7ec2dd5c46e",
   "168dfdbfbdee",
@@ -3009,11 +3008,11 @@
   "9f04e11dee52",
   "bcef327b8aeb",
   "24a3581ba458",
-  "66247484d498"
+  "66247484d498",
+  "e2fa1b89ed67"
  ],
- "luot": "2026-12-31 22:00",
+ "luot": "2026-12-31 22:05",
  "bai": [
-  "14:08 Vĩ mô 9825: Kálmán (Bộ trưởng Tài chính Hungary): Chính phủ dự kiến xây dựng lịch trình gia nhập khu vực đồng euro cùng ngân hàng trung ương trong năm 2027",
   "14:15 Nông sản 9826: Xuất khẩu ngô của Brazil có thể tăng 13% trong khi sản lượng chỉ tăng 1%",
   "14:16 Vĩ mô 9827: Theo Bộ Ngoại giao Trung Quốc, các tổ chức quốc tế đang lạc quan về Trung Quốc và các tập đoàn đa quốc gia đang gia tăng đầu tư, dựa trên nền tảng kinh tế vững…",
   "14:18 Nông sản 9828: Sàn giao dịch hàng hóa Trịnh Châu cho biết sẽ ngay lập tức tạm ngừng niêm yết các hợp đồng tương lai mới đối với lúa mì gluten mạnh và gạo japonica",
@@ -3212,6 +3211,7 @@
   "21:11 Kim loại 10118: Giá bạc giao ngay tăng 6% trong phiên, lên 42,92 USD/ounce",
   "21:28 Vĩ mô 10119: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 5 năm và 7 năm tăng 10 điểm cơ bản trong phiên",
   "21:32 Vĩ mô 10120: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm tăng lên 5,175%, mức cao nhất kể từ ngày 14/10",
-  "21:49 Nguyên liệu công nghiệp 10121: Ấn Độ gia hạn miễn thuế nhập khẩu bông thô đến hết tháng 6"
+  "21:49 Nguyên liệu công nghiệp 10121: Ấn Độ gia hạn miễn thuế nhập khẩu bông thô đến hết tháng 6",
+  "22:02 Năng lượng 10122: Giá dầu Brent tăng 5% trong phiên, lên 89,75 USD/thùng"
  ]
 }
