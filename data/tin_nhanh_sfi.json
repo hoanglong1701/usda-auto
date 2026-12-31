@@ -5,14 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17253,
+  "SFI Thông tin FA": 17256,
   "SFI - Báo cáo hàng hóa": 526,
-  "SFI Thông tin Nông sản": 2385
+  "SFI Thông tin Nông sản": 2386
  },
  "hash": [
-  "cd0c746f28b0",
-  "6448fff03997",
-  "76b0aa91fe06",
   "ecded1ec0050",
   "5ab5e468289b",
   "19492091df24",
@@ -3009,13 +3006,13 @@
   "46a5b13cbf69",
   "86e9b31c787a",
   "66daaf2cae5a",
-  "a8aa03518ed3"
+  "a8aa03518ed3",
+  "8f98f3ebeaf7",
+  "3ff960e9e2a8",
+  "b67ac3b7ac5e"
  ],
- "luot": "2026-12-31 09:50",
+ "luot": "2026-12-31 09:55",
  "bai": [
-  "20:24 Năng lượng 9683: Iran đã khôi phục khoảng 70% công suất hóa dầu bị hư hại trong xung đột với Mỹ",
-  "20:29 Vĩ mô 9684: Trung Quốc trợ cấp 6% giá xe mới: hỗ trợ tối đa 13.000 nhân dân tệ cho xe du lịch và bán tải điện mới",
-  "20:37 Năng lượng 9685: Ngân hàng trung ương UAE cho biết GDP của ngành dầu khí nước này dự kiến tăng gần 20% vào năm tới, nhờ sản lượng dầu thô cao hơn và các dự án hạ tầng",
   "20:39 Năng lượng 9686: Ngân hàng trung ương UAE dự báo GDP ngành dầu khí tăng gần 20% năm tới, GDP thực tế tăng 9,4%",
   "20:44 Vĩ mô 9687: Tinubu (Tổng thống Nigeria): Ngân sách dự kiến tăng trưởng GDP 4,8% trong năm tới",
   "20:56 Năng lượng 9688: Ghalibaf (Chủ tịch Quốc hội Iran): Cải thiện hiệu suất năng lượng có thể tiết kiệm tương đương 1,8 triệu thùng dầu thô mỗi ngày",
@@ -3212,6 +3209,9 @@
   "09:08 Nông sản 10002: Chiến tranh và thời tiết cực đoan đẩy giá gạo tăng; nhóm hàng nông sản ghi nhận mức tăng lớn nhất trong năm năm",
   "09:41 Kim loại 10003: Theo Nhà Trắng, tổng thống Trump đã ký sắc lệnh sửa đổi việc nhập khẩu đồng vào Mỹ",
   "09:46 Kim loại 10004: Hợp đồng đồng quốc tế (International Copper) giao dịch gần nhất tăng 4% lên 85.500 nhân dân tệ/tấn",
-  "09:46 Kim loại 10005: Đồng LME tăng 4% trong phiên, lên 12.462 USD/tấn"
+  "09:46 Kim loại 10005: Đồng LME tăng 4% trong phiên, lên 12.462 USD/tấn",
+  "09:52 Kim loại 10006: Giá vàng giao ngay tăng hơn 1% trong phiên, lên 3.561,36 USD/ounce",
+  "09:53 Nông sản 10007: Hội đồng Thuế quan Quốc vụ viện Trung Quốc sẽ tiếp tục không áp thêm mức thuế 100% đối với khô dầu và đậu Hà Lan của Canada, cũng như mức thuế 25% đối với tôm…",
+  "09:55 Kim loại 10008: Hợp đồng đồng Thượng Hải giao kỳ gần nhất tăng chạm mức trần 9%, giao dịch ở mức 99.700 nhân dân tệ/tấn"
  ]
 }
