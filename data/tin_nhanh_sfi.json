@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17290,
+  "SFI Thông tin FA": 17291,
   "SFI - Báo cáo hàng hóa": 526,
   "SFI Thông tin Nông sản": 2393
  },
  "hash": [
-  "cd903faea306",
   "a6c37037c03b",
   "bbb0b074dc6e",
   "f79b87bc2866",
@@ -3009,11 +3008,11 @@
   "1b26e9000eb7",
   "057ab262afb8",
   "c7fa8b1d757d",
-  "45e6866a0fa1"
+  "45e6866a0fa1",
+  "ce83621e3843"
  ],
- "luot": "2026-12-31 14:35",
+ "luot": "2026-12-31 14:40",
  "bai": [
-  "04:39 Năng lượng 9717: Theo API, tồn kho dầu thô Mỹ trong tuần kết thúc 25/12 tăng 8,508 triệu thùng (dự báo: giảm 2,1 triệu thùng; kỳ trước: tăng 2,484 triệu thùng)",
   "04:40 Năng lượng 9718: Theo API, tồn kho xăng Mỹ trong tuần kết thúc 25/12 giảm 2,066 triệu thùng (dự báo: tăng 4,21 triệu thùng; kỳ trước: tăng 4,056 triệu thùng)",
   "04:40 Năng lượng 9719: Theo API, tồn kho nhiên liệu chưng cất Mỹ trong tuần kết thúc 25/12 tăng 1,127 triệu thùng (dự báo: tăng 3,69 triệu thùng; kỳ trước: tăng 3,798 triệu thùng)",
   "04:40 Năng lượng 9720: Theo API, tồn kho dầu thô tại Cushing (Mỹ) trong tuần kết thúc 25/12 giảm 411.000 thùng, sau khi tăng 1,734 triệu thùng ở kỳ trước",
@@ -3212,6 +3211,7 @@
   "14:26 Nguyên liệu công nghiệp 10066: Chính phủ thông báo cho nhập khẩu đường thô miễn thuế đến ngày 31/7 nhằm tăng nguồn cung",
   "14:31 Kim loại 10067: Theo Sở Giao dịch Vàng Thượng Hải, hợp đồng vàng T+D tăng 0,11% lên 766,5 nhân dân tệ/gram khi đóng cửa phiên thứ Năm, trong khi bạc T+D tăng 2,72% lên 10.116…",
   "14:34 Vĩ mô 10068: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 30 năm tăng lên 5,569%, mức cao nhất trong 11 tuần",
-  "14:34 Kim loại 10069: Theo Sở Giao dịch Hàng hóa Thượng Hải, tồn kho đồng tăng 4.657 tấn trong tuần này, nhôm tăng 6.749 tấn, chì tăng 1.448 tấn và cao su tự nhiên tăng 13.022 tấn"
+  "14:34 Kim loại 10069: Theo Sở Giao dịch Hàng hóa Thượng Hải, tồn kho đồng tăng 4.657 tấn trong tuần này, nhôm tăng 6.749 tấn, chì tăng 1.448 tấn và cao su tự nhiên tăng 13.022 tấn",
+  "14:39 Năng lượng 10070: Aramco giảm giá bán chính thức propane tháng 1 xuống 700 USD/tấn từ mức 730 USD/tấn của tháng 12, và butane xuống 750 USD/tấn từ mức 790 USD/tấn của tháng trước"
  ]
 }
