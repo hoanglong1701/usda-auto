@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17277,
+  "SFI Thông tin FA": 17280,
   "SFI - Báo cáo hàng hóa": 526,
-  "SFI Thông tin Nông sản": 2390
+  "SFI Thông tin Nông sản": 2391
  },
  "hash": [
-  "4730a6e71d52",
-  "bd4d581eb56c",
   "3d22ab9e416a",
   "d3d9cb6b7d1a",
   "856ba48b4f54",
@@ -3009,12 +3007,12 @@
   "bba2841ca899",
   "849f6d4484b7",
   "408d650f9ba2",
-  "4248e43410c4"
+  "4248e43410c4",
+  "3866945110bf",
+  "739df086822d"
  ],
- "luot": "2026-12-31 14:00",
+ "luot": "2026-12-31 14:05",
  "bai": [
-  "01:19 Vĩ mô 9705: Tỷ giá EUR/USD giảm xuống 1,0624, thấp nhất kể từ tháng 3/2025",
-  "01:23 Nông sản 9706: Thị trường ngũ cốc CBOT: Nông dân North Dakota giành chiến thắng đầu tiên trong cuộc thi năng suất lúa mì quốc gia với 131 giạ/mẫu Anh",
   "01:28 Nông sản 9707: ANEC dự báo xuất khẩu đậu tương của Brazil năm 2026 sẽ đạt mức kỷ lục 113,9 triệu tấn, tăng từ 108,7 triệu tấn năm 2025",
   "01:30 Kim loại 9708: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 1,33% xuống 765,14 nhân dân tệ/gram trong phiên giao dịch tối thứ Ba ngày 29/12",
   "01:31 Kim loại 9709: Các hợp đồng chính phiên đêm đóng cửa giảm",
@@ -3212,6 +3210,8 @@
   "12:27 Năng lượng 10052: Xuất khẩu diesel Trung Đông xuống thấp nhất nhiều năm, biên lợi nhuận lọc dầu châu Á vượt 50 USD/thùng",
   "13:15 Năng lượng 10053: Hải quân Iran cho biết bảy tàu chở dầu đã đi vào phía đông eo biển Hormuz mà không phối hợp với lực lượng vũ trang nước này",
   "13:20 Năng lượng 10054: Theo truyền thông nhà nước, Quân đội Iran cho biết 7 tàu chở dầu đã bốc cháy sau khi trúng thủy lôi tại eo biển Hormuz kể từ 23:30 tối thứ Tư",
-  "13:29 Nông sản 10055: Giá lúa mì Chicago đang hướng tới mức tăng hằng năm đầu tiên kể từ 2022 nhờ gián đoạn nguồn cung địa chính trị"
+  "13:29 Nông sản 10055: Giá lúa mì Chicago đang hướng tới mức tăng hằng năm đầu tiên kể từ 2022 nhờ gián đoạn nguồn cung địa chính trị",
+  "14:00 Nguyên liệu công nghiệp 10059: Vào giữa phiên, phần lớn các hợp đồng tương lai nội địa được giao dịch tích cực đều tăng giá",
+  "14:02 Vĩ mô 10060: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm tăng 6 điểm cơ bản lên 5,13% khi giao dịch châu Âu bắt đầu"
  ]
 }
