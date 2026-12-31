@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17233,
+  "SFI Thông tin FA": 17236,
   "SFI - Báo cáo hàng hóa": 526,
-  "SFI Thông tin Nông sản": 2381
+  "SFI Thông tin Nông sản": 2382
  },
  "hash": [
-  "df1497f1480e",
-  "5c15d7e7ef7b",
   "410f9690fb2a",
   "307780658c4a",
   "5d61b4cc9e88",
@@ -3009,12 +3007,12 @@
   "30765a76f947",
   "275031cbd83a",
   "b86d80e715f3",
-  "f53962b07027"
+  "f53962b07027",
+  "a6c850db357d",
+  "4fed27915234"
  ],
- "luot": "2026-12-31 07:30",
+ "luot": "2026-12-31 07:35",
  "bai": [
-  "15:52 Vĩ mô 9664: Ngân hàng Trung ương Nga công bố kế hoạch can thiệp ngoại hối 1H 2027, theo đó sẽ bán ngoại tệ trị giá 1,97 tỷ rúp mỗi ngày, bên cạnh các đợt can thiệp thị…",
-  "15:56 Vĩ mô 9665: Vương Nghị: Năm 2026 là năm mang tính bước ngoặt trong quan hệ Trung – Mỹ",
   "16:02 Kim loại 9666: Theo LME, tồn kho nhôm giảm 500 tấn, đồng giảm 450 tấn, kẽm giảm 1.450 tấn, thiếc giảm 70 tấn, chì giảm 1.525 tấn và niken giảm 1.782 tấn",
   "16:02 Năng lượng 9667: Ngân hàng Thế giới dự báo giá các mặt hàng nông sản toàn cầu tăng 18% trong giai đoạn 2026-27; chi phí năng lượng gây rủi ro cho ngành đường",
   "16:25 Nông sản 9668: Thanh tra xuất khẩu đậu tương của Mỹ gần gấp đôi so với cùng kỳ năm trước, trong khi thanh tra xuất khẩu lúa mì giảm",
@@ -3212,6 +3210,8 @@
   "05:25 Năng lượng 9935: Centcom: Hơn 4.500 tàu thương mại đã đi qua eo biển Hormuz an toàn, tuyến hàng hải thương mại quan trọng toàn cầu, với sự hỗ trợ của lực lượng không quân Mỹ…",
   "06:24 Năng lượng 9954: Saudi Arabia cho biết mối đe dọa đối với Riyadh đã qua đi. Tác động: giảm giá dầu Brent và WTI",
   "06:47 Vĩ mô 9962: Barclays dự báo Fed sẽ tiếp tục thắt chặt khi lo ngại lạm phát gia tăng",
-  "07:15 Nguyên liệu công nghiệp 9963: Gieo trồng lại hướng kinh doanh mới trong ngành dầu cọ"
+  "07:15 Nguyên liệu công nghiệp 9963: Gieo trồng lại hướng kinh doanh mới trong ngành dầu cọ",
+  "07:33 Nguyên liệu công nghiệp 9964: Giá ca cao chạm mức thấp gần hai tuần khi triển vọng nguồn cung được cải thiện",
+  "07:35 Năng lượng 9965: Các cố vấn Trump chia rẽ về hiệu quả của việc nối lại các chiến dịch quân sự quy mô lớn với Iran"
  ]
 }
