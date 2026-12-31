@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17242,
+  "SFI Thông tin FA": 17243,
   "SFI - Báo cáo hàng hóa": 526,
   "SFI Thông tin Nông sản": 2384
  },
  "hash": [
-  "a15c111c8790",
   "0dc572210aa9",
   "92137af3dc81",
   "f9b1fdb2630e",
@@ -3009,11 +3008,11 @@
   "e6839b59938d",
   "0daf0282cb0d",
   "0e74c3c9fecf",
-  "c01eeed66ad3"
+  "c01eeed66ad3",
+  "01df736ddbb6"
  ],
- "luot": "2026-12-31 08:25",
+ "luot": "2026-12-31 08:30",
  "bai": [
-  "18:02 Kim loại 9674: Tương quan vàng - rand đạt mức kỷ lục khi cả hai cùng chịu áp lực từ đồng USD và lợi suất thực của Mỹ",
   "18:23 Kim loại 9675: Giao dịch thưa thớt dịp nghỉ lễ có thể khuếch đại biến động của USD; kỳ vọng tăng lãi suất hỗ trợ triển vọng ngắn hạn",
   "18:33 Vĩ mô 9676: Lợi suất trái phiếu chính phủ 10 năm của Đức tăng lên 3,321%, cao nhất trong gần bốn tuần",
   "19:03 Kim loại 9677: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 0,38% xuống 772,5 nhân dân tệ/gram, trong khi bạc T+D tăng 0,38% lên 10.066 nhân dân tệ/kg vào đầu phiên…",
@@ -3212,6 +3211,7 @@
   "08:00 Nguyên liệu công nghiệp 9967: Phần lớn hợp đồng tương lai nội địa giảm đầu phiên",
   "08:03 Nông sản 9968: Giá lúa mì châu Âu giảm khỏi mức cao nhất ba tuần trong bối cảnh giao dịch trầm lắng dịp nghỉ lễ",
   "08:21 Vĩ mô 9994: PBOC đã thực hiện 993,5 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm, với giá thầu và phân bổ đều có tổng trị giá 993,5 tỷ nhân dân tệ",
-  "08:25 Vĩ mô 9995: PBOC bơm ròng 782 tỷ nhân dân tệ thông qua các hợp đồng mua lại đảo ngược hôm nay, 775,5 tỷ nhân dân tệ trong tuần này"
+  "08:25 Vĩ mô 9995: PBOC bơm ròng 782 tỷ nhân dân tệ thông qua các hợp đồng mua lại đảo ngược hôm nay, 775,5 tỷ nhân dân tệ trong tuần này",
+  "08:27 Vĩ mô 9996: Trung Quốc đặt mục tiêu giảm 10% lượng nước sử dụng trên mỗi đơn vị GDP và giá trị công nghiệp gia tăng đến năm 2030"
  ]
 }
