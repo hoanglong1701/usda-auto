@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17324,
+  "SFI Thông tin FA": 17325,
   "SFI - Báo cáo hàng hóa": 527,
   "SFI Thông tin Nông sản": 2396
  },
  "hash": [
-  "b15386f51841",
   "61e8aaf0afa5",
   "d57a003e543c",
   "c5d19d6f534f",
@@ -3009,11 +3008,11 @@
   "3bfbe957cfa8",
   "0d0013f59c17",
   "fb8b751355b5",
-  "e11aefc652dc"
+  "e11aefc652dc",
+  "d445d195ae41"
  ],
- "luot": "2026-12-31 17:55",
+ "luot": "2026-12-31 18:00",
  "bai": [
-  "09:17 Nông sản 9785: Trung Quốc mua hơn 700.000 tấn đậu tương Mỹ chỉ trong một ngày, tiến gần cam kết 25 triệu tấn trong năm",
   "09:43 Năng lượng 9786: Các nhà máy lọc dầu nhà nước Ấn Độ chuyển phần lớn hoạt động mua đô la trở lại thị trường mở, theo nguồn tin",
   "10:01 Vĩ mô 9794: Tiêu chuẩn quốc gia bắt buộc đầu tiên của Trung Quốc về hệ thống hỗ trợ lái xe kết hợp có hiệu lực từ ngày 1/1/2027",
   "10:02 Nông sản 9795: Điều kiện thời tiết nhìn chung thuận lợi cho lúa mì mùa đông vượt qua mùa đông an toàn ở miền Bắc Trung Quốc trong tháng 1; tăng cường giám sát nguy cơ sương…",
@@ -3212,6 +3211,7 @@
   "17:17 Năng lượng 10090: Giá dầu WTI tăng mạnh 6% trong phiên lên 80,95 USD/thùng",
   "17:36 Năng lượng 10093: Giá dầu WTI vượt 81 USD/thùng, tăng 4,62% trong phiên",
   "17:37 Nguyên liệu công nghiệp 10094: Cà phê Robusta Việt Nam: Giảm xuất khẩu thô, tìm kiếm vị thế thị trường thông qua xây dựng thương hiệu",
-  "17:51 Kim loại 10095: Trump: Mỹ sẽ áp thuế nhập khẩu đồng tinh luyện"
+  "17:51 Kim loại 10095: Trump: Mỹ sẽ áp thuế nhập khẩu đồng tinh luyện",
+  "17:58 Vĩ mô 10096: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm tăng lên 5,154%, mức cao nhất trong sáu tuần, trong khi lợi suất kỳ hạn 30 năm tăng lên 5,558%, mức cao nhất trong…"
  ]
 }
