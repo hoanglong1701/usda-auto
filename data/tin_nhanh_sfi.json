@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17356,
+  "SFI Thông tin FA": 17359,
   "SFI - Báo cáo hàng hóa": 535,
   "SFI Thông tin Nông sản": 2398
  },
  "hash": [
-  "878127102b4b",
-  "e7fbc890b84b",
   "46cef981a357",
   "6f6d15a6bbab",
   "e13e8b632369",
@@ -3009,12 +3007,12 @@
   "62d726f9bd6d",
   "1bf29b78335e",
   "5e1a898bab68",
-  "b5ef7075678c"
+  "b5ef7075678c",
+  "532fe14bbafd",
+  "5b061038a691"
  ],
- "luot": "2026-12-31 20:55",
+ "luot": "2026-12-31 21:00",
  "bai": [
-  "12:34 Năng lượng 9814: Iran cho biết bốn tàu chở dầu đã trúng mìn ở phía đông eo biển Hormuz kể từ tối qua",
-  "13:00 Vĩ mô 9815: Chỉ số PMI dịch vụ tháng 12 ở Nga từ §SP§ Global 47,6 | Kỳ trước: 49,2",
   "13:15 Vĩ mô 9816: Lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 40 năm tăng 5,5 điểm cơ bản lên 4,330%",
   "13:17 Nông sản 9817: Trung Quốc được cho là sẽ đáp ứng cam kết mua đậu tương của Mỹ trong năm 2026 bất chấp các hạn chế mới, theo Bloomberg",
   "13:30 Nông sản 9818: Giá nông sản toàn cầu có mức tăng năm lớn nhất trong năm năm do xung đột địa chính trị và thời tiết cực đoan",
@@ -3212,6 +3210,8 @@
   "20:30 Nông sản 10110: ĐỒ THỊ DOANH SỐ XUẤT KHẨU MỸ – TUẦN KẾT THÚC 24/12/2026",
   "20:34 Kim loại 10111: Theo Citigroup, thuế đồng của Mỹ sẽ hạn chế dòng tồn kho chảy ra, đẩy giá đồng London và Thượng Hải tăng",
   "20:36 Nguyên liệu công nghiệp 10112: Đường có năm tốt nhất kể từ 2021 nhờ thời tiết xấu liên quan El Niño",
-  "20:53 Kim loại 10113: Giá palladium giao ngay tiếp tục tăng, tăng gần 7% trong phiên lên 959,52 USD/ounce"
+  "20:53 Kim loại 10113: Giá palladium giao ngay tiếp tục tăng, tăng gần 7% trong phiên lên 959,52 USD/ounce",
+  "20:56 Kim loại 10114: Giá bạc giao ngay tăng 5% trong phiên, lên 42,51 USD/ounce",
+  "20:59 Năng lượng 10115: Iran cho biết thêm hai tàu chở dầu bốc cháy ở phía đông eo biển Hormuz"
  ]
 }
