@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17380,
+  "SFI Thông tin FA": 17382,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2400
  },
  "hash": [
-  "a8135f7c6db3",
-  "cdeec032402e",
   "938de34589dc",
   "73da8c2c7992",
   "456096fed2f8",
@@ -3009,12 +3007,12 @@
   "7900ceef7693",
   "d68f851be5af",
   "60fb4f9681e6",
-  "1e377afa6c02"
+  "1e377afa6c02",
+  "0d9ea7e2cfa6",
+  "df540c11a252"
  ],
- "luot": "2026-12-31 22:35",
+ "luot": "2026-12-31 22:40",
  "bai": [
-  "14:53 Nông sản 9834: Giá lúa mì ổn định ở châu Âu và Biển Đen, ngày 30/12/2026 0,16 EUR/kg FCA",
-  "15:23 Vĩ mô 9835: Doanh số bán lẻ ô tô con Trung Quốc giảm 17% so với cùng kỳ trong 1–27/12",
   "15:30 Nông sản 9836: Dự báo sản lượng cọ và đậu tương giảm hỗ trợ giá dầu thực vật",
   "15:31 Vĩ mô 9837: Nhân dân tệ ngoài khơi đóng cửa ở mức 6,66260 USD vào lúc 16:30 ngày 30/12, tăng 96 pips so với phiên trước",
   "15:33 Năng lượng 9838: Tàu chở xe hơi bị trúng đạn không rõ nguồn gốc gần Fujairah, gây cháy trên tàu",
@@ -3212,6 +3210,8 @@
   "22:29 Vĩ mô 10127: Luật PBoC sửa đổi đặt ra khuôn khổ kép về tiền tệ và an toàn vĩ mô",
   "22:30 Năng lượng 10128: Theo EIA, tồn kho khí tự nhiên Mỹ trong tuần kết thúc 25/12 giảm 79 bcf (dự báo: giảm 92 bcf; kỳ trước: giảm 101 bcf)",
   "22:30 Năng lượng 10129: Tồn kho khí tự nhiên Mỹ đạt 3.576 bcf trong tuần kết thúc 25/12, giảm 79 bcf so với tuần trước nhưng cao hơn 196 bcf (5,8%) so với một năm trước và cao hơn 260…",
-  "22:32 Kim loại 10130: Vàng kỳ hạn New York tăng 1,7%; nhà phân tích cho rằng vàng có thể không phải lựa chọn đầu tiên của nhà đầu tư tìm nơi trú ẩn an toàn"
+  "22:32 Kim loại 10130: Vàng kỳ hạn New York tăng 1,7%; nhà phân tích cho rằng vàng có thể không phải lựa chọn đầu tiên của nhà đầu tư tìm nơi trú ẩn an toàn",
+  "22:38 Vĩ mô 10131: Sửa đổi Luật PBOC chính thức hóa khuôn khổ trụ cột kép về chính sách tiền tệ và chính sách an toàn vĩ mô",
+  "22:38 Vĩ mô 10132: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 2 đến 5 năm tiếp tục tăng, chạm mức cao nhất trong phiên"
  ]
 }
