@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17284,
+  "SFI Thông tin FA": 17285,
   "SFI - Báo cáo hàng hóa": 526,
   "SFI Thông tin Nông sản": 2391
  },
  "hash": [
-  "856ba48b4f54",
   "9823c2740140",
   "d3e607926fa9",
   "5d2239add8f9",
@@ -3009,11 +3008,11 @@
   "3866945110bf",
   "739df086822d",
   "3e5c19e90503",
-  "fdafd96d75c5"
+  "fdafd96d75c5",
+  "da936dbe1a1e"
  ],
- "luot": "2026-12-31 14:20",
+ "luot": "2026-12-31 14:25",
  "bai": [
-  "01:31 Kim loại 9709: Các hợp đồng chính phiên đêm đóng cửa giảm",
   "01:38 Nông sản 9710: Thị trường ngũ cốc CBOT: Đậu tương giữ mức tăng phiên thứ Ba sau thông tin Trung Quốc được cho là đang mua vào",
   "03:16 Vĩ mô 9712: Chỉ số USD (DXY) tăng 0,38% lên 106,807 khi đóng cửa phiên New York ngày 29/12",
   "03:16 Nông sản 9713: Lúa mì hồi phục trong phiên thứ Ba",
@@ -3212,6 +3211,7 @@
   "14:00 Nguyên liệu công nghiệp 10059: Vào giữa phiên, phần lớn các hợp đồng tương lai nội địa được giao dịch tích cực đều tăng giá",
   "14:02 Vĩ mô 10060: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm tăng 6 điểm cơ bản lên 5,13% khi giao dịch châu Âu bắt đầu",
   "14:10 Vĩ mô 10061: Cơ quan lập pháp hàng đầu Trung Quốc phê chuẩn các sửa đổi đối với luật Ngân hàng Nhân dân Trung Quốc (PBOC), có hiệu lực từ ngày 01/04. Theo Tân Hoa Xã",
-  "14:15 Năng lượng 10062: Phụ phí nhiên liệu vé máy bay sắp được cắt giảm mạnh"
+  "14:15 Năng lượng 10062: Phụ phí nhiên liệu vé máy bay sắp được cắt giảm mạnh",
+  "14:24 Vĩ mô 10063: Bộ Công nghiệp và Công nghệ thông tin Trung Quốc cảnh báo các cuộc tấn công can thiệp vào chỉ thị thanh toán trực tiếp giữa ngân hàng và doanh nghiệp nhằm…"
  ]
 }
