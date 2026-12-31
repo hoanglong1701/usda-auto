@@ -1,0 +1,33 @@
+{
+ "ten": "khuyen-nghi-2026-12-31-cap-nhat-1",
+ "thu": false,
+ "luc": "2026-12-31T04:20:49Z",
+ "loi": 0,
+ "viec": [
+  {
+   "slug": "bac-nhan-dinh-ngay-31-12-2026",
+   "id": 9970,
+   "status": "publish",
+   "link": "https://giaodichhanghoa247.vn/2026/12/31/bac-nhan-dinh-ngay-31-12-2026/",
+   "kq": "cap nhat"
+  },
+  {
+   "slug": "dong-nhan-dinh-ngay-31-12-2026",
+   "id": 9972,
+   "status": "publish",
+   "link": "https://giaodichhanghoa247.vn/2026/12/31/dong-nhan-dinh-ngay-31-12-2026/",
+   "kq": "cap nhat"
+  },
+  {
+   "slug": "bach-kim-nhan-dinh-ngay-31-12-2026",
+   "id": 9974,
+   "status": "publish",
+   "link": "https://giaodichhanghoa247.vn/2026/12/31/bach-kim-nhan-dinh-ngay-31-12-2026/",
+   "kq": "cap nhat"
+  },
+  {
+   "id": 111,
+   "kq": "da cap nhat"
+  }
+ ]
+}
