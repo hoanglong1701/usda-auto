@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17398,
+  "SFI Thông tin FA": 17400,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2401
  },
  "hash": [
-  "4412dbee4165",
-  "1a36932aeda4",
   "de950d170b8d",
   "ed767951f315",
   "0c0b91c3fcf6",
@@ -3009,12 +3007,12 @@
   "b0ad140d8bde",
   "a13f446f2a57",
   "026c6cab70b3",
-  "bc1a5dbde1bf"
+  "bc1a5dbde1bf",
+  "0d52a16dcd4b",
+  "efbe9eb9ba7c"
  ],
- "luot": "2027-01-01 02:30",
+ "luot": "2027-01-01 02:35",
  "bai": [
-  "16:17 Nguyên liệu công nghiệp 9845: Giá mía trên sàn ICE tại Brazil nhích tăng, ngày 30/12/2026 đường tinh luyện Brazil ở mức 0,54 EUR/kg FOB São Paulo, được hỗ trợ bởi thời tiết Brazil trái…",
-  "16:23 Nông sản 9846: Giá đậu tương Trung Quốc tăng, ngày 30/12/2026 0,87 EUR/kg FOB",
   "16:27 Vĩ mô 9847: Theo SAFE, tổng nợ nước ngoài của Trung Quốc đạt 17,33 nghìn tỷ nhân dân tệ tính đến cuối tháng 9/2026",
   "16:28 Năng lượng 9848: Iran mở rộng giám sát, kiểm soát từ đông eo biển Hormuz ra vịnh Oman và bắc Ấn Độ Dương",
   "16:29 Nông sản 9849: Dự báo sản lượng đậu tương Brazil giảm và Trung Quốc tiếp tục mua thêm sẽ hỗ trợ giá đậu tương",
@@ -3212,6 +3210,8 @@
   "01:22 Vĩ mô 10137: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm tăng 14,4 điểm cơ bản, lên 5,2%",
   "01:35 Kim loại 10138: Giá vàng giao ngay được dự báo giảm hơn 16% trong năm 2026, mức giảm tệ nhất kể từ năm 2013",
   "01:39 Kim loại 10139: Kim loại quý được dự báo giảm cả năm 2026",
-  "01:50 Nông sản 10140: Lúa mì Euronext tăng 24% trong năm do gián đoạn ở Biển Đen thúc đẩy xuất khẩu của EU"
+  "01:50 Nông sản 10140: Lúa mì Euronext tăng 24% trong năm do gián đoạn ở Biển Đen thúc đẩy xuất khẩu của EU",
+  "02:31 Năng lượng 10143: Giá chốt phiên dầu WTI 80,87 USD/thùng, tăng 4,51 USD (+5,91%)",
+  "02:34 Năng lượng 10144: Giá khí tự nhiên giao sau tại Mỹ giảm khoảng 27% trong năm 2026, mức giảm tệ nhất kể từ năm 2023"
  ]
 }
