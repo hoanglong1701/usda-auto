@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17264,
+  "SFI Thông tin FA": 17265,
   "SFI - Báo cáo hàng hóa": 526,
   "SFI Thông tin Nông sản": 2387
  },
  "hash": [
-  "48f9ed4234ee",
   "b541bce138c3",
   "f39d56188619",
   "66ce0c7ad5dc",
@@ -3009,11 +3008,11 @@
   "2366ef58d92f",
   "824351c9814b",
   "302dbf359e4a",
-  "6404502ed6ed"
+  "6404502ed6ed",
+  "b9270e1f345c"
  ],
- "luot": "2026-12-31 10:20",
+ "luot": "2026-12-31 10:25",
  "bai": [
-  "21:30 Năng lượng 9695: Trump: Mỹ chỉ còn cách thỏa thuận với Iran một bước, Tehran đang trì hoãn",
   "22:01 Nguyên liệu công nghiệp 9696: Các hợp đồng tương lai trong nước diễn biến trái chiều tại thời điểm đóng cửa lúc 23:00",
   "22:26 Nguyên liệu công nghiệp 9697: Hợp đồng tương lai cà phê, ca cao giảm khi triển vọng nguồn cung cải thiện, trong khi đường thô tăng",
   "00:44 Năng lượng 9698: Theo Fars News, IRGC Iran cho biết một tàu chở dầu vi phạm quy định đã va phải thủy lôi và bốc cháy tại phía đông eo biển Hormuz khoảng một giờ trước",
@@ -3212,6 +3211,7 @@
   "10:00 Kim loại 10017: Mỹ tăng thuế nhập khẩu đồng tinh luyện; thị trường dường như chưa chuẩn bị cho thay đổi chính sách",
   "10:03 Kim loại 10018: Giá đồng COMEX New York tăng hơn 12% trong phiên trước khi hạ nhiệt về 6,0415 USD/lb",
   "10:12 Kim loại 10025: Giá đồng kỳ hạn COMEX New York tăng vọt 16% trong phiên, lên 6,3595 USD/lb",
-  "10:16 Vĩ mô 10026: Biên bản cuộc họp Fed mang tính diều hâu cùng giá dầu tăng có thể gây sức ép lên đồng rupee Ấn Độ"
+  "10:16 Vĩ mô 10026: Biên bản cuộc họp Fed mang tính diều hâu cùng giá dầu tăng có thể gây sức ép lên đồng rupee Ấn Độ",
+  "10:22 Kim loại 10027: Giá đồng tăng vọt sau khi Mỹ công bố thuế nhập khẩu"
  ]
 }
