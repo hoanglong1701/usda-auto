@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17372,
+  "SFI Thông tin FA": 17374,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2399
  },
  "hash": [
-  "d77bad4f6cc6",
-  "f7ec2dd5c46e",
   "168dfdbfbdee",
   "d3e467c85591",
   "663ed7caf7f6",
@@ -3009,12 +3007,12 @@
   "bcef327b8aeb",
   "24a3581ba458",
   "66247484d498",
-  "e2fa1b89ed67"
+  "e2fa1b89ed67",
+  "25ac123a9937",
+  "f3005cbb3239"
  ],
- "luot": "2026-12-31 22:05",
+ "luot": "2026-12-31 22:10",
  "bai": [
-  "14:15 Nông sản 9826: Xuất khẩu ngô của Brazil có thể tăng 13% trong khi sản lượng chỉ tăng 1%",
-  "14:16 Vĩ mô 9827: Theo Bộ Ngoại giao Trung Quốc, các tổ chức quốc tế đang lạc quan về Trung Quốc và các tập đoàn đa quốc gia đang gia tăng đầu tư, dựa trên nền tảng kinh tế vững…",
   "14:18 Nông sản 9828: Sàn giao dịch hàng hóa Trịnh Châu cho biết sẽ ngay lập tức tạm ngừng niêm yết các hợp đồng tương lai mới đối với lúa mì gluten mạnh và gạo japonica",
   "14:23 Nông sản 9829: Giá gạo Ấn Độ vững, ngày 30/12/2026 0,69 EUR/kg FOB",
   "14:23 Nông sản 9830: Giá ngô Ấn Độ vững, 30/12/2026 1,319 EUR/kg FOB",
@@ -3212,6 +3210,8 @@
   "21:28 Vĩ mô 10119: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 5 năm và 7 năm tăng 10 điểm cơ bản trong phiên",
   "21:32 Vĩ mô 10120: Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm tăng lên 5,175%, mức cao nhất kể từ ngày 14/10",
   "21:49 Nguyên liệu công nghiệp 10121: Ấn Độ gia hạn miễn thuế nhập khẩu bông thô đến hết tháng 6",
-  "22:02 Năng lượng 10122: Giá dầu Brent tăng 5% trong phiên, lên 89,75 USD/thùng"
+  "22:02 Năng lượng 10122: Giá dầu Brent tăng 5% trong phiên, lên 89,75 USD/thùng",
+  "22:07 Năng lượng 10123: Giá dầu Brent vượt 90 USD/thùng, tăng 5,30% trong phiên. Dầu WTI tăng 4 USD lên 81,43 USD/thùng, tăng 5,17%",
+  "22:08 Vĩ mô 10124: Takaichi (Thủ tướng Nhật Bản): Chính phủ sẽ tiếp tục thực hiện các biện pháp song song với chiến lược tăng trưởng nhằm ứng phó giá cả tăng và bảo đảm thu nhập…"
  ]
 }
