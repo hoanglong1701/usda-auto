@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17315,
+  "SFI Thông tin FA": 17316,
   "SFI - Báo cáo hàng hóa": 527,
   "SFI Thông tin Nông sản": 2396
  },
  "hash": [
-  "fd96a5e38a98",
   "ffea05ae6193",
   "37516d6e9270",
   "926f255a9946",
@@ -3009,11 +3008,11 @@
   "f4f2adb3276d",
   "ff1239fa01c6",
   "392c8b033003",
-  "23e3b6dd92af"
+  "23e3b6dd92af",
+  "c99b827da262"
  ],
- "luot": "2026-12-31 16:55",
+ "luot": "2026-12-31 17:00",
  "bai": [
-  "08:00 Kim loại 9757: Giá vàng T+D trên Sở Giao dịch Vàng Thượng Hải giảm 1,33% xuống 765,14 nhân dân tệ/gram khi mở cửa phiên thứ Tư, ngày 30/12",
   "08:21 Vĩ mô 9781: PBOC đã thực hiện 211,5 tỷ nhân dân tệ trong các hợp đồng mua lại đảo ngược qua đêm hôm nay ở mức 1,25%, không thay đổi so với hoạt động trước đó",
   "08:29 Vĩ mô 9782: Saxo Bank: Các quỹ đầu cơ gia tăng vị thế bán euro, đẩy đồng tiền này xuống dưới đáy đầu năm",
   "08:58 Vĩ mô 9783: Đồng yen tiến sát vùng từng kích hoạt can thiệp ngoại hối chung Mỹ-Nhật",
@@ -3212,6 +3211,7 @@
   "16:37 Nguyên liệu công nghiệp 10084: Giá dầu cọ tại Indonesia ổn định, 31/12/2026",
   "16:40 Vĩ mô 10085: Chủ tịch Tập Cận Bình cho biết tại cuộc họp mặt năm mới do Hội nghị tư vấn chính trị nhân dân Trung Quốc tổ chức",
   "16:41 Vĩ mô 10086: Tập Cận Bình: Trung Quốc sẽ tổ chức Đại hội Đảng Cộng sản lần thứ 21 vào năm 2027, theo đuổi tiến bộ đồng thời đảm bảo ổn định",
-  "16:43 Năng lượng 10087: Israel sẽ họp nội các an ninh khi quân đội soạn danh sách mục tiêu tiềm năng ở Iran"
+  "16:43 Năng lượng 10087: Israel sẽ họp nội các an ninh khi quân đội soạn danh sách mục tiêu tiềm năng ở Iran",
+  "16:58 Vĩ mô 10089: Lợi suất trái phiếu chính phủ Anh kỳ hạn 10 năm tăng hơn 10 điểm cơ bản lên đỉnh 5,18%, đang hướng tới mức tăng một ngày lớn nhất kể từ tháng 9"
  ]
 }
