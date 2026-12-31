@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17304,
+  "SFI Thông tin FA": 17305,
   "SFI - Báo cáo hàng hóa": 527,
-  "SFI Thông tin Nông sản": 2394
+  "SFI Thông tin Nông sản": 2395
  },
  "hash": [
-  "ce85732ae2af",
   "3648f56cafd2",
   "0d7748dc3443",
   "fc0d8bb4a87e",
@@ -3009,11 +3008,11 @@
   "31b8854f4fd2",
   "c0b838dd1e4a",
   "08687339a55a",
-  "4cba5b3144ce"
+  "4cba5b3144ce",
+  "49931b608727"
  ],
- "luot": "2026-12-31 15:55",
+ "luot": "2026-12-31 16:00",
  "bai": [
-  "04:41 Năng lượng 9722: Số liệu API tuần kết thúc 25/12 ở Mỹ: API nhập khẩu dầu thô: -0,320M | trước 0,556M",
   "04:41 Năng lượng 9723: Theo API, sản lượng dầu thô Mỹ trong tuần kết thúc 25/12 tăng 14.000 thùng/ngày (kỳ trước: giảm 60.000 thùng/ngày)",
   "05:04 Năng lượng 9724: Tàu chở dầu bị trúng đạn không xác định ở eo biển Hormuz",
   "05:05 Năng lượng 9725: Houthi tuyên bố các cảng Biển Đỏ của Saudi Arabia sẽ trở thành \"khu vực tác chiến quân sự\"",
@@ -3212,6 +3211,7 @@
   "14:50 Năng lượng 10071: Ủy ban Cải cách và Phát triển Thượng Hải cùng bốn sở, ban ngành khác đã ban hành các biện pháp khuyến khích mua và sử dụng xe năng lượng mới",
   "14:56 Nguyên liệu công nghiệp 10072: Giá dầu cọ Malaysia kỳ hạn tăng 18,57% trong năm 2026, được hỗ trợ bởi rủi ro El Niño và nhu cầu nhiên liệu sinh học",
   "15:31 Vĩ mô 10075: Đồng nhân dân tệ trong nước đóng cửa ở mức 6,66880 tệ/USD lúc 4:30 chiều ngày 31/12, giảm 62 pips so với phiên trước",
-  "15:42 Vĩ mô 10079: Sàn Giao dịch Ngoại hối Trung Quốc công bố biểu phí thị trường ngoại hối liên ngân hàng năm 2027"
+  "15:42 Vĩ mô 10079: Sàn Giao dịch Ngoại hối Trung Quốc công bố biểu phí thị trường ngoại hối liên ngân hàng năm 2027",
+  "15:55 Nông sản 10080: Giá gạo xuất khẩu Ấn Độ giảm từ mức cao nhất 21 tháng; giá Thái Lan tăng do lo ngại nguồn cung"
  ]
 }
