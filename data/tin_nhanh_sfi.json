@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17462,
+  "SFI Thông tin FA": 17463,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2407
  },
  "hash": [
-  "da21037c45a0",
   "746a8e430ba7",
   "d64523ac06c1",
   "1b64ec81d558",
@@ -3009,11 +3008,11 @@
   "ff6ea76dbf77",
   "588dcd2bbd4e",
   "5e0b8a6f3410",
-  "55b89da72438"
+  "55b89da72438",
+  "937e71a5c25c"
  ],
- "luot": "2027-01-01 13:40",
+ "luot": "2027-01-01 13:45",
  "bai": [
-  "22:09 Vĩ mô 9878: Theo Deutsche Bank, biên bản họp Fed tháng 12 khó có thông tin mới; dự báo Fed tăng lãi suất thêm 50 điểm cơ bản vào đầu 2027 rồi giữ nguyên",
   "22:30 Năng lượng 9879: Theo EIA, tồn kho dầu sưởi (heating oil) Mỹ trong tuần kết thúc 25/12 giảm 785.000 thùng, trái với mức tăng 438.000 thùng của kỳ trước",
   "22:30 Năng lượng 9880: Theo EIA, tồn kho xăng Mỹ trong tuần kết thúc 25/12 giảm 463.000 thùng (dự báo: tăng 3,258 triệu thùng; kỳ trước: tăng 877.000 thùng)",
   "22:30 Năng lượng 9881: Theo EIA, tồn kho dầu thô Mỹ trong tuần kết thúc 25/12 tăng 4,96 triệu thùng (dự báo: giảm 2,1 triệu thùng; kỳ trước: tăng 828.000 thùng)",
@@ -3212,6 +3211,7 @@
   "12:55 Nông sản 10212: Giá gạo châu Á diễn biến trái chiều, ngày 1/1/2027",
   "13:11 Vĩ mô 10213: Kinh tế gia kỳ vọng các nền kinh tế lớn sẽ tránh được làn sóng thất nghiệp hàng loạt do AI trong năm 2027",
   "13:12 Nông sản 10214: DA tăng thuế đối với gạo nhập khẩu lên 20%",
-  "13:18 Nông sản 10215: Giá ngô giảm do nguồn cung Nam Mỹ, ngày 1/1/2027"
+  "13:18 Nông sản 10215: Giá ngô giảm do nguồn cung Nam Mỹ, ngày 1/1/2027",
+  "13:42 Vĩ mô 10216: Lạm phát khu vực đồng euro vẫn dai dẳng, Lagarde có thể để lại vấn đề cho người kế nhiệm"
  ]
 }
