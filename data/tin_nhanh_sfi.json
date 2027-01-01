@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17461,
+  "SFI Thông tin FA": 17462,
   "SFI - Báo cáo hàng hóa": 536,
-  "SFI Thông tin Nông sản": 2406
+  "SFI Thông tin Nông sản": 2407
  },
  "hash": [
-  "a1da34fd80f9",
   "da21037c45a0",
   "746a8e430ba7",
   "d64523ac06c1",
@@ -3009,11 +3008,11 @@
   "9d4802c97646",
   "ff6ea76dbf77",
   "588dcd2bbd4e",
-  "5e0b8a6f3410"
+  "5e0b8a6f3410",
+  "55b89da72438"
  ],
- "luot": "2027-01-01 13:15",
+ "luot": "2027-01-01 13:20",
  "bai": [
-  "22:05 Năng lượng 9877: Hải quân Iran: tàu chở dầu thứ tư trúng thủy lôi và bốc cháy ở eo biển Hormuz, tổng số tàu bốc cháy lên 5",
   "22:09 Vĩ mô 9878: Theo Deutsche Bank, biên bản họp Fed tháng 12 khó có thông tin mới; dự báo Fed tăng lãi suất thêm 50 điểm cơ bản vào đầu 2027 rồi giữ nguyên",
   "22:30 Năng lượng 9879: Theo EIA, tồn kho dầu sưởi (heating oil) Mỹ trong tuần kết thúc 25/12 giảm 785.000 thùng, trái với mức tăng 438.000 thùng của kỳ trước",
   "22:30 Năng lượng 9880: Theo EIA, tồn kho xăng Mỹ trong tuần kết thúc 25/12 giảm 463.000 thùng (dự báo: tăng 3,258 triệu thùng; kỳ trước: tăng 877.000 thùng)",
@@ -3212,6 +3211,7 @@
   "12:55 Nguyên liệu công nghiệp 10211: Giá đường ở Ấn Độ và EU ổn định, ngày 1/1/2027 0,56 EUR/kg FCA",
   "12:55 Nông sản 10212: Giá gạo châu Á diễn biến trái chiều, ngày 1/1/2027",
   "13:11 Vĩ mô 10213: Kinh tế gia kỳ vọng các nền kinh tế lớn sẽ tránh được làn sóng thất nghiệp hàng loạt do AI trong năm 2027",
-  "13:12 Nông sản 10214: DA tăng thuế đối với gạo nhập khẩu lên 20%"
+  "13:12 Nông sản 10214: DA tăng thuế đối với gạo nhập khẩu lên 20%",
+  "13:18 Nông sản 10215: Giá ngô giảm do nguồn cung Nam Mỹ, ngày 1/1/2027"
  ]
 }
