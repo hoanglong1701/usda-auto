@@ -1,0 +1,686 @@
+<!-- wp:paragraph -->
+<p>Giá cà phê nhân xô hôm nay tại Đắk Lắk, Lâm Đồng, Gia Lai, Đắk Nông và giá cà phê Robusta London, Arabica New York, GDHH247 cập nhật tự động nhiều lần trong ngày.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<style>#gdcf{font-family:inherit;color:#222;margin:4px 0 24px}#gdcf .cf-k{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:10px 0 16px}#gdcf .cf-k>div{border:1px solid #e6dede;border-radius:12px;padding:14px 16px;background:#fff}#gdcf .cf-k b{display:block;font-size:13px;color:#666;font-weight:600}#gdcf .cf-k span{display:block;font-size:26px;font-weight:700;margin:4px 0}#gdcf .cf-k i{font-style:normal;font-size:14px;font-weight:600}#gdcf table{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 8px}#gdcf th{background:#f6f2f2;text-align:left;padding:10px;font-weight:600;font-size:14px}#gdcf td{padding:10px;border-bottom:1px solid #eee}#gdcf td.n,#gdcf th.n{text-align:right;white-space:nowrap}#gdcf .up{color:#0a8a3a}#gdcf .dn{color:#c00000}#gdcf .s{font-size:13px;color:#6a7482;margin:6px 0 14px;line-height:1.55}#gdcf .s a{color:#c80000}#gdcf .tw{overflow-x:auto}#gdcf svg{width:100%;height:auto;display:block}#gdcf h3{font-size:19px;margin:22px 0 6px;padding-left:10px;border-left:4px solid #c80000}.gd-more{text-align:center;margin:8px 0 28px}.gd-more a{display:inline-block;font:700 15px/1 Roboto,sans-serif;padding:12px 26px;border-radius:999px;border:1.5px solid #c80000;background:#fff;color:#c80000;text-decoration:none!important}.gd-more a:hover{background:#c80000;color:#fff}</style><div id="gdcf"><p class="s" id="cf-sub">Đang tải giá…</p><div class="cf-k" id="cf-k"></div><h3>Giá cà phê nhân xô theo vùng</h3><div class="tw"><table id="cf-v"></table></div><p class="s">Đơn vị: đồng/kg. Giá thu mua tham khảo tại các vùng trọng điểm Tây Nguyên, có thể chênh lệch với giá đại lý tại từng địa phương.</p><h3>Giá cà phê thế giới</h3><div class="tw"><table id="cf-t"></table></div><p class="s">Robusta giao dịch trên sàn ICE Futures Europe (London), đơn vị USD/tấn. Arabica giao dịch trên sàn ICE Futures US (New York), đơn vị cent/lb (1 lb khoảng 0,45 kg).</p><p class="s" id="cf-src"></p></div><script>(function(){function Q(i){return document.getElementById(i)}function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}function f(n){return Number(n).toLocaleString("vi-VN")}function dau(n){return n>0?"+"+f(n):f(n)}function cl(n){return n>0?"up":(n<0?"dn":"")}function cls(t){return /^[\u2212-]/.test(t)?"dn":(/^\+/.test(t)?"up":"")}function dmy(s){return s.slice(8,10)+"/"+s.slice(5,7)+"/"+s.slice(0,4)}fetch("/index.php/wp-json/wp/v2/pages?slug=du-lieu-gia-ca-phe").then(function(r){return r.json()}).then(function(a){var doc=new DOMParser().parseFromString(a[0].content.rendered,"text/html");var D=JSON.parse(doc.getElementById("gd-data").textContent);Q("cf-sub").textContent="Cập nhật theo số liệu ngày "+dmy(D.bai)+".";var hi=D.vung.reduce(function(m,v){return v[1]>m[1]?v:m});var ch=D.vung.map(function(v){return v[2]||0});var tbc=Math.round(ch.reduce(function(s,x){return s+x},0)/ch.length);var K=[["Trung bình 4 vùng",f(D.tb)+" đ",tbc],["Cao nhất: "+hi[0],f(hi[1])+" đ",hi[2]]];var k=Q("cf-k");K.forEach(function(x){var d=el("div");d.appendChild(el("b","",x[0]));d.appendChild(el("span","",x[1]));d.appendChild(el("i",cl(x[2]),(x[2]?dau(x[2]):"0")+" đ/kg so với ngày trước"));k.appendChild(d)});if(D.tg.length){var r=D.tg.filter(function(x){return /Robusta/.test(x[0])})[0];if(r){var d=el("div");d.appendChild(el("b","",r[0]+" ("+r[1]+")"));d.appendChild(el("span","",r[2]));d.appendChild(el("i",cls(r[3]),r[3]));k.appendChild(d)}}var tv=Q("cf-v"),hr=el("tr");["Vùng","Giá","Thay đổi"].forEach(function(h,i){hr.appendChild(el("th",i?"n":"",h))});tv.appendChild(hr);D.vung.forEach(function(v){var tr=el("tr");tr.appendChild(el("td","",v[0]));tr.appendChild(el("td","n",f(v[1])));tr.appendChild(el("td","n "+cl(v[2]),v[2]==null?"":dau(v[2])));tv.appendChild(tr)});var tt=Q("cf-t"),h2=el("tr");["Sàn","Kỳ hạn","Giá","Thay đổi"].forEach(function(h,i){h2.appendChild(el("th",i>1?"n":"",h))});tt.appendChild(h2);D.tg.forEach(function(x){var tr=el("tr");tr.appendChild(el("td","",x[0]));tr.appendChild(el("td","",x[1]));tr.appendChild(el("td","n",x[2]));tr.appendChild(el("td","n "+cls(x[3]||""),x[3]||""));tt.appendChild(tr)});var s=Q("cf-src");s.appendChild(document.createTextNode("Nguồn: "+D.nguon+", "));var a2=el("a","","bản tin giá cà phê ngày "+dmy(D.bai));a2.href=D.url;a2.target="_blank";a2.rel="noopener";s.appendChild(a2);s.appendChild(document.createTextNode(". GDHH247 tổng hợp và cập nhật tự động nhiều lần trong ngày."))}).catch(function(){Q("cf-sub").textContent="Chưa tải được giá cà phê, vui lòng tải lại trang."})})();</script>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<style>#gdcb{max-width:1100px;margin:8px 0 28px;color:#1a2233;font-family:inherit}#gdcb h3{font-size:19px;margin:22px 0 10px;padding-left:10px;border-left:4px solid #c80000}#gdcb .bx{background:#fff;border:1px solid #e3e7ec;border-radius:14px;padding:16px;margin:0 0 18px}#gdcb .tg{display:inline-flex;border:1px solid #cfd6de;border-radius:8px;overflow:hidden;margin:0 0 10px}#gdcb .tg button{border:0;background:#f5f7fa;color:#4a5563;padding:9px 14px;font-size:13px;font-weight:700;line-height:1;cursor:pointer}#gdcb .tg button.on{background:#0b3d91;color:#fff}#gdcb .sg{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 14px}#gdcb .st{background:#f5f7fa;border:1px solid #e3e7ec;border-radius:10px;padding:10px 12px}#gdcb .st span{display:block;font-size:12px;font-weight:700;color:#4a5563}#gdcb .st b{display:block;font-size:19px;margin:3px 0}#gdcb .st i{display:block;font-size:12px;color:#4a5563;font-style:normal}#gdcb .ct{font-size:13px;color:#4a5563;margin:0 0 4px}#gdcb .lg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:#4a5563;margin:4px 0 0}#gdcb .lg u{display:inline-block;width:16px;height:3px;margin-right:5px;vertical-align:middle}#gdcb .df{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px}#gdcb .wr{position:relative}#gdcb svg{display:block;width:100%;height:auto;touch-action:pan-y}#gdcb .tp{position:absolute;top:4px;background:#fff;border:1px solid #cfd6de;border-radius:8px;padding:6px 9px;font-size:12px;line-height:1.5;box-shadow:0 4px 14px rgba(0,0,0,.12);opacity:0;pointer-events:none;white-space:nowrap}#gdcb .s{font-size:13px;color:#4a5563;line-height:1.55;margin:12px 0 0}#gdcb details{margin-top:12px;font-size:14px}#gdcb summary{cursor:pointer;color:#c80000;font-weight:700}#gdcb .tw{overflow:auto;max-height:340px;margin-top:8px}#gdcb table{width:100%;border-collapse:collapse;font-size:14px;margin:0}#gdcb th{background:#f6f2f2;padding:8px;text-align:right;position:sticky;top:0}#gdcb td{padding:8px;border-bottom:1px solid #eee;text-align:right;white-space:nowrap}#gdcb th:first-child,#gdcb td:first-child{text-align:left}@media(max-width:720px){#gdcb .sg{grid-template-columns:1fr 1fr}#gdcb .df{grid-template-columns:1fr}#gdcb .bx{padding:12px}#gdcb .st b{font-size:17px}}</style>
+<div id="gdcb"><h3 id="bieu-do-gia-ca-phe">Biểu đồ giá cà phê Việt Nam</h3><div class="bx"><div class="tg" id="cb-z1"></div><p class="ct">Giá cà phê nhân xô trung bình 4 vùng Tây Nguyên (đồng/kg)</p><div class="wr"><svg id="cb-a" role="img" aria-label="Biểu đồ giá cà phê nhân xô Tây Nguyên"></svg><div class="tp"></div></div><p class="s" id="cb-n1"></p></div>
+<div id="cb-cl" style="display:none"><h3 id="chenh-lech-gia-ca-phe">Chênh lệch giá cà phê Việt Nam và thế giới</h3><div class="bx"><div class="sg" id="cb-k"></div><div class="tg" id="cb-z2"></div><p class="ct">Giá trong nước và giá Robusta London quy đổi (đồng/kg)</p><div class="wr"><svg id="cb-b" role="img" aria-label="Giá cà phê trong nước và giá Robusta London quy đổi"></svg><div class="tp"></div></div><div class="lg"><span><u style="background:#c77700"></u>Trong nước</span><span><u style="background:#1f5fbf"></u>Robusta London quy đổi</span></div><div class="df"><div><p class="ct">Chênh lệch % so với London</p><div class="wr"><svg id="cb-c" role="img" aria-label="Chênh lệch phần trăm"></svg><div class="tp"></div></div></div><div><p class="ct">Chênh lệch đồng/kg so với London</p><div class="wr"><svg id="cb-d" role="img" aria-label="Chênh lệch đồng trên kg"></svg><div class="tp"></div></div></div></div><p class="s" id="cb-n2"></p><details><summary>Xem bảng số liệu</summary><div class="tw"><table id="cb-t"></table></div></details></div></div></div>
+<script>(function(){function Q(i){return document.getElementById(i)}var VN="#c77700",LD="#1f5fbf",UP="#1e9e57",DN="#d93636",D=null,Z={a:366,b:366};
+function f(n){return Math.round(n).toLocaleString("vi-VN")}function p1(n){return (n>0?"+":(n>-0.05?"":"−"))+Math.abs(n).toLocaleString("vi-VN",{minimumFractionDigits:1,maximumFractionDigits:1})+"%"}function dd(n){return (n>0?"+":(n==0?"":"−"))+f(Math.abs(n))}function dm(s){return s.slice(8,10)+"/"+s.slice(5,7)}function dy(s){return dm(s)+"/"+s.slice(0,4)}function dn(s){return dm(s)+"/"+s.slice(2,4)}
+function buoc(r,n){var t=r/n,k=Math.pow(10,Math.floor(Math.log(t)/Math.LN10)),q=t/k;return (q>5?10:(q>2?5:(q>1?2:1)))*k}
+function ve(id,R,S,o){var g=Q(id),W=Math.max(260,Math.round(g.parentNode.getBoundingClientRect().width||600)),H=o.h||(W<520?250:320),nr=W<520,all=[];S.forEach(function(s){all=all.concat(s.v)});var mn=Math.min.apply(0,all),mx=Math.max.apply(0,all);if(o.z){mn=Math.min(0,mn);mx=Math.max(0,mx)}var st=buoc((mx-mn)||1,4),lo=Math.floor(mn/st)*st,hi=Math.ceil(mx/st)*st;if(hi==lo){hi=lo+st}
+var L=o.l||52,Rr=12,T=18,B=24,iw=W-L-Rr,ih=H-T-B,n=R.length,X=function(i){return L+(n>1?i/(n-1):0.5)*iw},Y=function(v){return T+(1-(v-lo)/(hi-lo))*ih},h="";
+for(var v=lo;v<=hi+st/2;v+=st){var y=Y(v).toFixed(1),z0=o.z?Math.abs(v)<st/2:false;h+='<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+y+'" y2="'+y+'" stroke="'+(z0?"#5b6572":"#e3e7ec")+'"/><text x="'+(L-6)+'" y="'+(Number(y)+4)+'" text-anchor="end" font-size="11" fill="#4a5563">'+o.y(z0?0:v)+"</text>"}
+var kn=R[0].slice(0,4)!=R[n-1].slice(0,4),m=Math.min(n,W<330?3:(nr?4:(W<700?5:8)));for(var j=0;j<m;j++){var i=m>1?Math.round(j*(n-1)/(m-1)):0;h+='<text x="'+X(i).toFixed(1)+'" y="'+(H-6)+'" text-anchor="'+(j==0?"start":(j==m-1?"end":"middle"))+'" font-size="11" fill="#4a5563">'+(kn?dn:dm)(R[i])+"</text>"}
+S.forEach(function(s){var d=s.v.map(function(v,i){return (i?"L":"M")+X(i).toFixed(1)+","+Y(v).toFixed(1)}).join(""),y0=Y(o.z?0:lo).toFixed(1),ar=d+"L"+X(n-1).toFixed(1)+","+y0+"L"+X(0).toFixed(1)+","+y0+"Z";
+if(o.z){h+='<clipPath id="'+id+'u"><rect x="0" y="0" width="'+W+'" height="'+y0+'"/></clipPath><clipPath id="'+id+'w"><rect x="0" y="'+y0+'" width="'+W+'" height="'+H+'"/></clipPath>';[["u",UP],["w",DN]].forEach(function(c){h+='<g clip-path="url(#'+id+c[0]+')"><path d="'+ar+'" fill="'+c[1]+'" opacity=".16"/><path d="'+d+'" fill="none" stroke="'+c[1]+'" stroke-width="2" stroke-linejoin="round"/></g>'})}
+else{if(o.f){h+='<path d="'+ar+'" fill="'+s.c+'" opacity=".12"/>'}h+='<path d="'+d+'" fill="none" stroke="'+s.c+'" stroke-width="2" stroke-linejoin="round"/>'}
+var e=s.v[n-1],ce=o.z?(e<0?DN:UP):s.c;h+='<circle cx="'+X(n-1).toFixed(1)+'" cy="'+Y(e).toFixed(1)+'" r="4" fill="'+ce+'" stroke="#fff" stroke-width="2"/>';if(S.length==1){var ct=g.parentNode.previousElementSibling,b0=ct.querySelector("b")||ct.appendChild(document.createElement("b"));b0.style.color="#1a2233";b0.textContent=" · mới nhất "+o.t(e)}});
+h+='<line class="ln" y1="'+T+'" y2="'+(T+ih)+'" stroke="#8b95a1" stroke-dasharray="3,3" style="opacity:0"/><rect x="0" y="0" width="'+W+'" height="'+H+'" fill="transparent"/>';g.setAttribute("viewBox","0 0 "+W+" "+H);g.innerHTML=h;var ln=g.querySelector(".ln"),tp=g.parentNode.querySelector(".tp");
+function sh(e){var b=g.getBoundingClientRect(),i=Math.max(0,Math.min(n-1,Math.round(((e.clientX-b.left)/b.width*W-L)/iw*(n-1)))),x=X(i);ln.setAttribute("x1",x);ln.setAttribute("x2",x);ln.style.opacity=1;tp.innerHTML="<b>"+dy(R[i])+"</b>"+o.tip(i);tp.style.opacity=1;var l=x*b.width/W;tp.style.left=(l+tp.offsetWidth+12>b.width?Math.max(0,l-tp.offsetWidth-8):l+8)+"px"}
+g.onmousemove=sh;g.ontouchstart=g.ontouchmove=function(e){sh(e.touches[0])};g.onmouseleave=function(){ln.style.opacity=0;tp.style.opacity=0}}
+function cham(c,t,v){return '<br><span style="color:'+c+'">●</span> '+t+": <b>"+v+"</b>"}
+function nut(id,k,n){var o=[[30,"30 ngày"],[90,"90 ngày"],[366,"1 năm"]].filter(function(x){return x[0]==366||x[0]<n});var e=Q(id);if(o.length<2){e.style.display="none";return}e.innerHTML=o.map(function(x){return '<button type="button" data-z="'+x[0]+'" class="'+(Z[k]==x[0]?"on":"")+'">'+x[1]+"</button>"}).join("");e.onclick=function(ev){var z=Number(ev.target.getAttribute("data-z"));if(!z){return}Z[k]=z;nut(id,k,n);veHet()}}
+function cat(A,k){if(!A.length){return A}var c=new Date(A[A.length-1][0]);c.setDate(c.getDate()-Z[k]);var s=c.toISOString().slice(0,10);return A.filter(function(x){return x[0]>s})}
+function kg(n){return f(n)+" đ/kg"}
+function veHet(){var A=cat(D.ls,"a"),v=A.map(function(x){return x[1]}),R=A.map(function(x){return x[0]});ve("cb-a",R,[{v:v,c:VN}],{f:1,y:f,t:kg,tip:function(i){return cham(VN,"Trung bình",kg(v[i]))+(i?"<br>So với lần ghi trước: "+dd(v[i]-v[i-1])+" đ":"")}});
+var a=v[0],b=v[v.length-1],mx=Math.max.apply(0,v),mn=Math.min.apply(0,v);Q("cb-n1").textContent="Từ "+dy(R[0])+" đến "+dy(R[R.length-1])+": "+(b<a?"giảm ":"tăng ")+f(Math.abs(b-a))+" đồng/kg ("+p1((b/a-1)*100)+"). Cao nhất "+f(mx)+" đồng ngày "+dy(R[v.indexOf(mx)])+", thấp nhất "+f(mn)+" đồng ngày "+dy(R[v.indexOf(mn)])+".";
+var G=D.sg||[];if(G.length<2){return}Q("cb-cl").style.display="block";var C=cat(G,"b"),d=C.map(function(x){return x[0]}),t=C.map(function(x){return x[1]}),l=C.map(function(x){return x[2]*x[3]/1000}),cd=t.map(function(x,i){return x-l[i]}),cp=cd.map(function(x,i){return x/l[i]*100});
+function tip(i){return cham(VN,"Trong nước",kg(t[i]))+cham(LD,"London quy đổi",kg(l[i]))+"<br>Chênh lệch: <b>"+dd(cd[i])+" đ ("+p1(cp[i])+")</b>"}
+ve("cb-b",d,[{v:t,c:VN},{v:l,c:LD}],{y:f,t:f,tip:tip});ve("cb-c",d,[{v:cp}],{z:1,h:200,l:44,y:function(x){return x.toLocaleString("vi-VN",{maximumFractionDigits:1})+"%"},t:p1,tip:tip});ve("cb-d",d,[{v:cd}],{z:1,h:200,l:50,y:f,t:function(x){return dd(x)+" đ"},tip:tip});
+var n=G.length-1,g=G[n],q=g[2]*g[3]/1000,c=g[1]-q,cl=c<0?DN:"#157a42";Q("cb-k").innerHTML=[["Trong nước (TB 4 vùng)",kg(g[1]),"Ngày "+dy(g[0]),""],["Robusta London quy đổi",kg(q),f(g[2])+" USD/tấn, kỳ hạn "+g[4].replace("/","/20"),""],["Trong nước "+(c<0?"thấp hơn":"cao hơn"),kg(Math.abs(c)),p1(c/q*100)+" so với London",cl],["Tỷ giá quy đổi",f(g[3])+" đ/USD","Vietcombank, trung bình mua và bán",""]].map(function(x){return '<div class="st"><span>'+x[0]+'</span><b style="color:'+(x[3]||"inherit")+'">'+x[1]+"</b><i>"+x[2]+"</i></div>"}).join("");
+Q("cb-n2").textContent="Cách tính: giá đóng cửa Robusta London của phiên gần nhất trước ngày so sánh, kỳ hạn giao dịch nhiều, nhân tỷ giá Vietcombank rồi chia 1.000 để ra đồng/kg. Nguồn: giá trong nước Báo Lâm Đồng, Vietnambiz, Báo Văn Hóa, Báo Hà Tĩnh; giá London sàn ICE Futures Europe. Số liệu so sánh có từ "+dy(G[0][0])+"; ngày không có báo giá được bỏ trống. Giá quy đổi chưa gồm chi phí chế biến, vận chuyển, bảo hiểm, thuế và khác biệt chất lượng, nên chênh lệch chỉ mang tính tham khảo.";
+Q("cb-t").innerHTML="<tr><th>Ngày</th><th>Trong nước (đ/kg)</th><th>London (USD/tấn)</th><th>Kỳ hạn</th><th>London quy đổi (đ/kg)</th><th>Chênh lệch (đ/kg)</th><th>%</th></tr>"+G.slice().reverse().map(function(x){var q=x[2]*x[3]/1000;return "<tr><td>"+dy(x[0])+"</td><td>"+f(x[1])+"</td><td>"+f(x[2])+"</td><td>"+x[4]+"</td><td>"+f(q)+"</td><td>"+dd(x[1]-q)+"</td><td>"+p1((x[1]/q-1)*100)+"</td></tr>"}).join("")}
+fetch("/index.php/wp-json/wp/v2/pages?slug=du-lieu-gia-ca-phe").then(function(r){return r.json()}).then(function(a){D=JSON.parse(new DOMParser().parseFromString(a[0].content.rendered,"text/html").getElementById("gd-data").textContent);nut("cb-z1","a",D.ls.length);nut("cb-z2","b",(D.sg||[]).length);veHet();var w=window.innerWidth,tm;window.addEventListener("resize",function(){if(window.innerWidth==w){return}w=window.innerWidth;clearTimeout(tm);tm=setTimeout(veHet,150)})}).catch(function(){Q("cb-n1").textContent="Chưa tải được biểu đồ, vui lòng tải lại trang."})})();</script>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<style>#gdar{max-width:1100px;margin:8px 0 28px;color:#1a2233;font-family:inherit}#gdar h3{font-size:19px;margin:22px 0 10px;padding-left:10px;border-left:4px solid #c80000}#gdar .bx{background:#fff;border:1px solid #e3e7ec;border-radius:14px;padding:16px;margin:0 0 18px}#gdar .tg{display:inline-flex;border:1px solid #cfd6de;border-radius:8px;overflow:hidden;margin:0 0 10px}#gdar .tg button{border:0;background:#f5f7fa;color:#4a5563;padding:9px 14px;font-size:13px;font-weight:700;line-height:1;cursor:pointer}#gdar .tg button.on{background:#0b3d91;color:#fff}#gdar .sg{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 14px}#gdar .st{background:#f5f7fa;border:1px solid #e3e7ec;border-radius:10px;padding:10px 12px}#gdar .st span{display:block;font-size:12px;font-weight:700;color:#4a5563}#gdar .st b{display:block;font-size:19px;margin:3px 0}#gdar .st i{display:block;font-size:12px;color:#4a5563;font-style:normal}#gdar .ct{font-size:13px;color:#4a5563;margin:0 0 4px}#gdar .lg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:#4a5563;margin:4px 0 0}#gdar .lg u{display:inline-block;width:16px;height:3px;margin-right:5px;vertical-align:middle}#gdar .df{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px}#gdar .wr{position:relative}#gdar svg{display:block;width:100%;height:auto;touch-action:pan-y}#gdar .tp{position:absolute;top:4px;background:#fff;border:1px solid #cfd6de;border-radius:8px;padding:6px 9px;font-size:12px;line-height:1.5;box-shadow:0 4px 14px rgba(0,0,0,.12);opacity:0;pointer-events:none;white-space:nowrap}#gdar .s{font-size:13px;color:#4a5563;line-height:1.55;margin:12px 0 0}#gdar details{margin-top:12px;font-size:14px}#gdar summary{cursor:pointer;color:#c80000;font-weight:700}#gdar .tw{overflow:auto;max-height:340px;margin-top:8px}#gdar table{width:100%;border-collapse:collapse;font-size:14px;margin:0}#gdar th{background:#f6f2f2;padding:8px;text-align:right;position:sticky;top:0}#gdar td{padding:8px;border-bottom:1px solid #eee;text-align:right;white-space:nowrap}#gdar th:first-child,#gdar td:first-child{text-align:left}@media(max-width:720px){#gdar .sg{grid-template-columns:1fr 1fr}#gdar .df{grid-template-columns:1fr}#gdar .bx{padding:12px}#gdar .st b{font-size:17px}}</style>
+<div id="gdar" style="display:none"><h3 id="chenh-lech-arabica-robusta">Chênh lệch giá Arabica và Robusta</h3><div class="bx"><div class="sg" id="ar-k"></div><div class="tg" id="ar-z"></div><p class="ct">Giá Arabica New York và Robusta London (USD/tấn)</p><div class="wr"><svg id="ar-a" role="img" aria-label="Giá Arabica New York và Robusta London quy về USD/tấn"></svg><div class="tp"></div></div><div class="lg"><span><u style="background:#c2410c"></u>Arabica New York</span><span><u style="background:#1f5fbf"></u>Robusta London</span></div><p class="ct" style="margin-top:16px">Arabica cao hơn Robusta (USD/tấn)</p><div class="wr"><svg id="ar-b" role="img" aria-label="Chênh lệch giá Arabica và Robusta"></svg><div class="tp"></div></div><p class="s" id="ar-n1"></p><p class="s">Chênh lệch rộng thì nhà rang xay có lý do tăng tỷ lệ Robusta trong hỗn hợp, hỗ trợ nhu cầu Robusta. Chênh lệch hẹp thì lợi thế giá của Robusta giảm.</p><p class="s" id="ar-n2"></p><details><summary>Xem bảng số liệu</summary><div class="tw"><table id="ar-t"></table></div></details></div></div>
+<script>(function(){function Q(i){return document.getElementById(i)}var AR="#c2410c",RO="#1f5fbf",CL="#6b3fa0",UP="#1e9e57",DN="#d93636",G=[],Z={a:366},K=22.0462;
+function f(n){return Math.round(n).toLocaleString("vi-VN")}function f2(n,k){return n.toLocaleString("vi-VN",{minimumFractionDigits:k,maximumFractionDigits:k})}function dm(s){return s.slice(8,10)+"/"+s.slice(5,7)}function dy(s){return dm(s)+"/"+s.slice(0,4)}function dn(s){return dm(s)+"/"+s.slice(2,4)}function kh(s){return s.replace("/","/20")}function us(n){return f(n)+" USD/tấn"}
+function buoc(r,n){var t=r/n,k=Math.pow(10,Math.floor(Math.log(t)/Math.LN10)),q=t/k;return (q>5?10:(q>2?5:(q>1?2:1)))*k}
+function ve(id,R,S,o){var g=Q(id),W=Math.max(260,Math.round(g.parentNode.getBoundingClientRect().width||600)),H=o.h||(W<520?250:320),nr=W<520,all=[];S.forEach(function(s){all=all.concat(s.v)});var mn=Math.min.apply(0,all),mx=Math.max.apply(0,all);if(o.z){mn=Math.min(0,mn);mx=Math.max(0,mx)}var st=buoc((mx-mn)||1,4),lo=Math.floor(mn/st)*st,hi=Math.ceil(mx/st)*st;if(hi==lo){hi=lo+st}
+var L=o.l||52,Rr=12,T=18,B=24,iw=W-L-Rr,ih=H-T-B,n=R.length,X=function(i){return L+(n>1?i/(n-1):0.5)*iw},Y=function(v){return T+(1-(v-lo)/(hi-lo))*ih},h="";
+for(var v=lo;v<=hi+st/2;v+=st){var y=Y(v).toFixed(1),z0=o.z?Math.abs(v)<st/2:false;h+='<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+y+'" y2="'+y+'" stroke="'+(z0?"#5b6572":"#e3e7ec")+'"/><text x="'+(L-6)+'" y="'+(Number(y)+4)+'" text-anchor="end" font-size="11" fill="#4a5563">'+o.y(z0?0:v)+"</text>"}
+var kn=R[0].slice(0,4)!=R[n-1].slice(0,4),m=Math.min(n,W<330?3:(nr?4:(W<700?5:8)));for(var j=0;j<m;j++){var i=m>1?Math.round(j*(n-1)/(m-1)):0;h+='<text x="'+X(i).toFixed(1)+'" y="'+(H-6)+'" text-anchor="'+(j==0?"start":(j==m-1?"end":"middle"))+'" font-size="11" fill="#4a5563">'+(kn?dn:dm)(R[i])+"</text>"}
+S.forEach(function(s){var d=s.v.map(function(v,i){return (i?"L":"M")+X(i).toFixed(1)+","+Y(v).toFixed(1)}).join(""),y0=Y(o.z?0:lo).toFixed(1),ar=d+"L"+X(n-1).toFixed(1)+","+y0+"L"+X(0).toFixed(1)+","+y0+"Z";
+if(o.z){h+='<clipPath id="'+id+'u"><rect x="0" y="0" width="'+W+'" height="'+y0+'"/></clipPath><clipPath id="'+id+'w"><rect x="0" y="'+y0+'" width="'+W+'" height="'+H+'"/></clipPath>';[["u",UP],["w",DN]].forEach(function(c){h+='<g clip-path="url(#'+id+c[0]+')"><path d="'+ar+'" fill="'+c[1]+'" opacity=".16"/><path d="'+d+'" fill="none" stroke="'+c[1]+'" stroke-width="2" stroke-linejoin="round"/></g>'})}
+else{if(o.f){h+='<path d="'+ar+'" fill="'+s.c+'" opacity=".12"/>'}h+='<path d="'+d+'" fill="none" stroke="'+s.c+'" stroke-width="2" stroke-linejoin="round"/>'}
+var e=s.v[n-1],ce=o.z?(e<0?DN:UP):s.c;h+='<circle cx="'+X(n-1).toFixed(1)+'" cy="'+Y(e).toFixed(1)+'" r="4" fill="'+ce+'" stroke="#fff" stroke-width="2"/>';if(S.length==1){var ct=g.parentNode.previousElementSibling,b0=ct.querySelector("b")||ct.appendChild(document.createElement("b"));b0.style.color="#1a2233";b0.textContent=" · mới nhất "+o.t(e)}});
+h+='<line class="ln" y1="'+T+'" y2="'+(T+ih)+'" stroke="#8b95a1" stroke-dasharray="3,3" style="opacity:0"/><rect x="0" y="0" width="'+W+'" height="'+H+'" fill="transparent"/>';g.setAttribute("viewBox","0 0 "+W+" "+H);g.innerHTML=h;var ln=g.querySelector(".ln"),tp=g.parentNode.querySelector(".tp");
+function sh(e){var b=g.getBoundingClientRect(),i=Math.max(0,Math.min(n-1,Math.round(((e.clientX-b.left)/b.width*W-L)/iw*(n-1)))),x=X(i);ln.setAttribute("x1",x);ln.setAttribute("x2",x);ln.style.opacity=1;tp.innerHTML="<b>"+dy(R[i])+"</b>"+o.tip(i);tp.style.opacity=1;var l=x*b.width/W;tp.style.left=(l+tp.offsetWidth+12>b.width?Math.max(0,l-tp.offsetWidth-8):l+8)+"px"}
+g.onmousemove=sh;g.ontouchstart=g.ontouchmove=function(e){sh(e.touches[0])};g.onmouseleave=function(){ln.style.opacity=0;tp.style.opacity=0}}
+function cham(c,t,v){return '<br><span style="color:'+c+'">●</span> '+t+": <b>"+v+"</b>"}
+function nut(id,k,n){var o=[[30,"30 ngày"],[90,"90 ngày"],[366,"1 năm"]].filter(function(x){return x[0]==366||x[0]<n});var e=Q(id);if(o.length<2){e.style.display="none";return}e.innerHTML=o.map(function(x){return '<button type="button" data-z="'+x[0]+'" class="'+(Z[k]==x[0]?"on":"")+'">'+x[1]+"</button>"}).join("");e.onclick=function(ev){var z=Number(ev.target.getAttribute("data-z"));if(!z){return}Z[k]=z;nut(id,k,n);veHet()}}
+function cat(A,k){if(!A.length){return A}var c=new Date(A[A.length-1][0]);c.setDate(c.getDate()-Z[k]);var s=c.toISOString().slice(0,10);return A.filter(function(x){return x[0]>s})}
+function veHet(){var A=cat(G,"a"),d=A.map(function(x){return x[0]}),a=A.map(function(x){return x[1]*K}),r=A.map(function(x){return x[2]}),c=a.map(function(x,i){return x-r[i]});
+function tip(i){return cham(AR,"Arabica",us(a[i])+" ("+f2(A[i][1],2)+" cent/lb)")+cham(RO,"Robusta",us(r[i]))+cham(CL,"Chênh lệch",us(c[i]))}
+ve("ar-a",d,[{v:a,c:AR},{v:r,c:RO}],{y:f,t:f,tip:tip});ve("ar-b",d,[{v:c,c:CL}],{h:220,y:f,t:us,tip:tip});
+var mx=Math.max.apply(0,c),mn=Math.min.apply(0,c),n=c.length-1,tb=c.reduce(function(x,y){return x+y},0)/c.length;Q("ar-n1").textContent="Từ "+dy(d[0])+" đến "+dy(d[n])+": trung bình "+us(tb)+", rộng nhất "+us(mx)+" ngày "+dy(d[c.indexOf(mx)])+", hẹp nhất "+us(mn)+" ngày "+dy(d[c.indexOf(mn)])+". Mức hiện tại "+(c[n]<tb?"thấp hơn":"cao hơn")+" trung bình "+us(Math.abs(c[n]-tb))+".";
+var g=G[G.length-1],q=g[1]*K,h=q-g[2],p=G[G.length-2],hp=p[1]*K-p[2];Q("ar-k").innerHTML=[["Arabica New York",us(q),f2(g[1],2)+" cent/lb, kỳ hạn "+kh(g[3])],["Robusta London",us(g[2]),"Kỳ hạn "+kh(g[4])+", phiên "+dy(g[0])],["Arabica cao hơn",us(h),f2(h/K,2)+" cent/lb; "+(h<hp?"thu hẹp ":"nới rộng ")+f(Math.abs(h-hp))+" USD so với phiên trước"],["Tỷ lệ giá","Gấp "+f2(q/g[2],2)+" lần","Giá Arabica chia giá Robusta"]].map(function(x){return '<div class="st"><span>'+x[0]+"</span><b>"+x[1]+"</b><i>"+x[2]+"</i></div>"}).join("");
+Q("ar-n2").textContent="Cách tính: giá đóng cửa cùng phiên, 1 cent/lb bằng 22,0462 USD/tấn. So cùng tháng giao hàng khi có thể; Arabica không có kỳ hạn tháng 11 và tháng 1 nên dùng kỳ hạn gần nhất. Khi chuyển kỳ hạn, chênh lệch có thể nhảy một bậc. Bỏ các ngày một trong hai sàn nghỉ. Nguồn: ICE Futures U.S. và ICE Futures Europe (qua Yahoo Finance, Báo Hà Tĩnh), đối chiếu thitruongcaphe.net.";
+Q("ar-t").innerHTML="<tr><th>Phiên</th><th>Arabica (cent/lb)</th><th>Kỳ hạn</th><th>Robusta (USD/tấn)</th><th>Kỳ hạn</th><th>Chênh lệch (USD/tấn)</th><th>Tỷ lệ</th></tr>"+G.slice().reverse().map(function(x){return "<tr><td>"+dy(x[0])+"</td><td>"+f2(x[1],2)+"</td><td>"+x[3]+"</td><td>"+f(x[2])+"</td><td>"+x[4]+"</td><td>"+f(x[1]*K-x[2])+"</td><td>"+f2(x[1]*K/x[2],2)+"</td></tr>"}).join("")}
+fetch("/index.php/wp-json/wp/v2/pages?slug=du-lieu-gia-ca-phe").then(function(r){return r.json()}).then(function(a){G=JSON.parse(new DOMParser().parseFromString(a[0].content.rendered,"text/html").getElementById("gd-data").textContent).ar||[];if(G.length<2){return}Q("gdar").style.display="block";nut("ar-z","a",G.length);veHet();var w=window.innerWidth,tm;window.addEventListener("resize",function(){if(window.innerWidth==w){return}w=window.innerWidth;clearTimeout(tm);tm=setTimeout(veHet,150)})}).catch(function(){})})();</script>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<style>#gdtn-p,#gdfn-p,#gdnl-pb{display:none}.gdcot [data-r="btn"]{display:none}</style>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="khuyen-nghi-ca-phe">Phân tích chuyên sâu và khuyến nghị</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<!-- khối này hiện thẻ gdhh-card của bài khuyến nghị cà phê mới nhất (chuyên mục 9) -->
+<style>#kn-cp{margin:6px 0 28px}#kn-cp .kn-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}#kn-cp .kn-row button{border:1px solid #d9d2d2;background:#fff;color:#222;border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer;font-family:inherit}#kn-cp .kn-row button.on{background:#c00000;border-color:#c00000;color:#fff;font-weight:600}#kn-cp .kn-sub{font-size:13px;color:#666;margin:0 0 12px}#kn-cp .kn-sub a{color:#c00000}#kn-cp .kn-more{text-align:center;margin:4px 0 18px}#kn-cp .kn-more button{border:1.5px solid #c00000;background:#fff;color:#c00000;border-radius:999px;padding:8px 22px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit}</style>
+<div id="kn-cp"><div class="kn-row"></div><p class="kn-sub">Đang tải khuyến nghị mới nhất…</p><div class="kn-body"></div></div>
+<script>(function(){var R=document.getElementById("kn-cp");if(!R){return}
+var L=[["ara","Cà phê Arabica",/Arabica/i],["rob","Cà phê Robusta",/Robusta/i]],P={},cur="rob",A=String.fromCharCode(38);
+function dm(s){var d=new Date(Date.parse(s+"Z")+25200000).toISOString();return d.slice(11,16)+" ngày "+d.slice(8,10)+"/"+d.slice(5,7)+"/"+d.slice(0,4)}
+function ve(){var b=R.querySelector(".kn-row");b.innerHTML="";L.forEach(function(x){if(!P[x[0]]){return}var e=document.createElement("button");e.type="button";e.textContent=x[1];if(x[0]===cur){e.className="on"}e.onclick=function(){cur=x[0];ve()};b.appendChild(e)});
+var p=P[cur];if(!p){R.querySelector(".kn-sub").textContent="Chưa có khuyến nghị cà phê.";return}
+R.querySelector(".kn-sub").innerHTML="Khuyến nghị mới nhất, đăng lúc "+dm(p.date_gmt)+". <a href=\""+p.link+"\">Xem bài đầy đủ</a>";R.querySelector(".kn-body").innerHTML=p.content.rendered;gon()}
+function gon(){var s=R.querySelector(".gdhh-card__scen");if(!s){return}var a=[],e=s.nextElementSibling;while(e){a.push(e);e=e.nextElementSibling}if(!a.length){return}a.forEach(function(x){x.style.display="none"});var w=document.createElement("div");w.className="kn-more";var b=document.createElement("button");b.type="button";b.textContent="Đọc thêm ▾";b.onclick=function(){a.forEach(function(x){x.style.display=""});w.remove()};w.appendChild(b);s.parentNode.insertBefore(w,a[0])}
+fetch("/index.php/wp-json/wp/v2/posts?categories=9"+A+"per_page=30"+A+"_fields=title,link,date_gmt,content").then(function(r){return r.json()}).then(function(a){a.forEach(function(p){L.forEach(function(x){if(!P[x[0]]){if(x[2].test(p.title.rendered)){P[x[0]]=p}}})});if(!P[cur]){cur="ara"}ve()}).catch(function(){R.querySelector(".kn-sub").textContent="Chưa tải được khuyến nghị, bạn vui lòng tải lại trang."})})();</script>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="boi-canh">Bối cảnh thị trường cà phê</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<style>#gdbc2{margin:6px 0 26px}#gdbc2 .bc2-w{grid-column:1/-1}#gdbc2 .bc2-t{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:0 0 8px}#gdbc2 .bc2-t>div{background:#faf7f7;border-radius:8px;padding:10px 12px}#gdbc2 .bc2-t>div>b{display:block;margin:0 0 4px;font-size:15px}#gdbc2 .bc2-t li{font-size:14px}#gdbc2 .bc2-g{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:760px){#gdbc2 .bc2-g{grid-template-columns:1fr}}#gdbc2 .bc2-c{border:1px solid #e6dede;border-radius:12px;padding:14px 16px;background:#fff}#gdbc2 h3{font-size:17px;margin:0 0 8px;padding-left:10px;border-left:4px solid #c80000}#gdbc2 p,#gdbc2 li{font-size:15px;line-height:1.6;margin:0 0 8px}#gdbc2 ul{margin:0 0 6px 18px;padding:0}#gdbc2 .bc2-s{font-size:12.5px;color:#6a7482}#gdbc2 .bc2-s a,#gdbc2 a{color:#c80000}#gdbc2 table{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0}#gdbc2 th{background:#f6f2f2;text-align:left;padding:8px;font-size:13px}#gdbc2 td{padding:8px;border-bottom:1px solid #eee;vertical-align:top}#gdbc2 td.n{text-align:right;white-space:nowrap;font-weight:600}#gdbc2 .tw{overflow-x:auto}</style>
+<div id="gdbc2">
+<!-- gd:boi-canh-cafe:start -->
+<p class="bc2-s">Cập nhật ngày 01/01/2027.</p>
+<div class="bc2-g">
+<div class="bc2-c"><h3>Robusta hồi lên 2.849 USD/tấn, Arabica 282,00 cent; Tây Nguyên 73.375 đồng/kg</h3>
+<ul><li><strong>Giá chốt 31/12/2026:</strong> Robusta tháng 3 trên sàn London +0,5% lên 2.849 USD/tấn sau khi chạm 2.794 USD; hợp đồng tháng 1 ở 2.859 USD. Arabica tháng 3 trên sàn New York −0,6% về 282,00 US cent/lb vì USD mạnh.</li><li><strong>Brazil:</strong> vụ 2027/28 vào năm sản lượng thấp: Sucafina dự báo Arabica giảm khoảng 20%, Arete giảm 14,3% (theo ông Nguyễn Quang Bình, 01/01). Vaisala dự báo tuần này chủ yếu khô; Minas Gerais chỉ có 15,4 mm mưa tuần trước, bằng 26% trung bình (Somar, 28/12); ADMIS kỳ vọng mưa từ 02/01.</li><li><strong>EUDR:</strong> đã áp dụng từ 30/12/2026 với doanh nghiệp lớn và vừa, từ 30/06/2027 với phần lớn doanh nghiệp nhỏ. Các nước sẵn sàng không đều: Uganda mới lập bản đồ khoảng 43% lô cà phê, chỉ 14% nhóm nông dân Colombia được khảo sát xong kế hoạch (31/12). Việt Nam thuộc nhóm rủi ro thấp. Xem <a href="/gia-ca-phe/eudr/">trang EUDR và cà phê</a>.</li><li><strong>Tây Nguyên:</strong> giá cà phê nhân bình quân 73.375 đồng/kg (giá ngày 31/12, giảm 500 đồng), bằng khoảng 99,1% giá Robusta London tháng 3 quy đổi; khu vực Đắk Nông 73.500 đồng/kg, Đắk Lắk và Gia Lai 73.400 đồng/kg, Lâm Đồng (khu vực cũ) 73.200 đồng/kg.</li><li><strong>Thu hoạch Việt Nam:</strong> đã hái 65–68% vụ 2026/27, năng suất thực tế thấp hơn dự báo đầu vụ 5–7% (VICOFA, 24/12), trong khi USDA vẫn dự báo kỷ lục 33,2 triệu bao.</li><li><strong>Chênh lệch:</strong> Arabica quy đổi khoảng 6.217 USD/tấn (31/12), gấp 2,18 lần Robusta cùng kỳ hạn tháng 3, thu hẹp từ 2,21 lần ngày 30/12. Xem <a href="#chenh-lech-arabica-robusta">biểu đồ chênh lệch một năm</a>.</li><li><strong>Xuất khẩu Brazil:</strong> tháng 11/2026 đạt 4,43 triệu bao, tăng 22,3% so với cùng kỳ; 5 tháng đầu niên vụ đạt 21,1 triệu bao, tăng 20,8% (Cecafé).</li></ul>
+<p class="bc2-s">Nguồn: <a href="https://baolamdong.vn/gia-ca-phe/" target="_blank" rel="noopener">Báo Lâm Đồng</a> (01/01/2027), <a href="https://www.barchart.com/story/news/9497815/robusta-coffee-rebounds-as-ice-inventories-fall" target="_blank" rel="noopener">Barchart</a> (31/12/2026), <a href="https://thitruongcaphe.net/author/binhnq/" target="_blank" rel="noopener">Thị trường cà phê (Nguyễn Quang Bình)</a> (01/01/2027), <a href="https://vietnambiz.vn/gia-ca-phe-hom-nay-3112-giam-3-ngay-lien-tiep-mat-moc-74000-dongkg-2026123182121881.htm" target="_blank" rel="noopener">Vietnambiz</a>, <a href="https://dailycoffeenews.com/2026/12/31/as-eudr-takes-effect-coffee-producers-face-uneven-prospects/" target="_blank" rel="noopener">Daily Coffee News</a> (31/12/2026), <a href="https://aprin.com.tr/coffee-news/vietnam-robusta-harvest-trails-early-forecasts-vicofa-2026/" target="_blank" rel="noopener">Aprin, dẫn VICOFA</a> (27/12/2026), <a href="https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en" target="_blank" rel="noopener">Ủy ban châu Âu</a> (EUDR), <a href="https://www.cecafe.com.br/en/publications/monthly-exports-report/" target="_blank" rel="noopener">Cecafé</a> (09/12/2026).</p></div>
+<div class="bc2-c"><h3>Tồn kho Robusta trên sàn ICE thấp nhất một tháng; dư cung vẫn là lực cản dài hạn</h3>
+<ul><li><strong>Cán cân cung cầu:</strong> sản lượng thế giới 2026/27 kỷ lục 191,6 triệu bao, Brazil 72,5 triệu bao, Việt Nam 33,2 triệu bao (USDA); StoneX dự báo dư 5,8 triệu bao năm 2027.</li><li><strong>Việt Nam:</strong> xuất khẩu 11 tháng đạt 1,66 triệu tấn, tăng 17,9% so với cùng kỳ, nửa đầu tháng 12 thêm 82.128 tấn (Cục Hải quan); giá trong nước bằng khoảng 99,1% Robusta London tháng 3 quy đổi (31/12, tỷ giá 25.995 đồng/USD); nông dân vẫn bán thận trọng (Sucafina, 31/12).</li><li><strong>Tồn kho ICE:</strong> Robusta còn 5.862 lô (31/12, theo Barchart), thấp nhất một tháng, từ 5.916 lô hôm trước; 11.288 bao cà phê Brazil chờ phân loại vào kho (30/12), ít nhất 2,5 tháng; Arabica 450.707 bao (22/12, theo Safras), giảm từ 467.411 bao ngày 18/12.</li><li><strong>Thương mại thế giới:</strong> tháng 10/2026 xuất khẩu cà phê nhân đạt 10,84 triệu bao, tăng 14,0%; riêng Robusta tăng 22,9%, trong đó Việt Nam +45,6%, Brazil +103,8%, Indonesia −29,5%; giá bình quân ICO tháng 11 là 246,00 US cent/lb, giảm tháng thứ ba liên tiếp.</li><li><strong>Vị thế quỹ:</strong> quỹ mua ròng Arabica 6.610 hợp đồng (CFTC, 28/12), gần như trung lập; bán ròng Robusta 33.062 lô (ICE Europe, 22/12, số mới nhất).</li><li><strong>El Niño:</strong> WMO xếp đợt 2026/27 mạnh nhất từ năm 1950, đỉnh vào tháng 1, gần như chắc chắn kéo dài tới tháng 3/2027: rủi ro thiếu nước tưới ở Tây Nguyên từ tháng 2 đến tháng 4. Bản tin NOAA kế tiếp 14/01/2027.</li></ul>
+<p class="bc2-s">Nguồn: <a href="https://www.barchart.com/story/news/9497815/robusta-coffee-rebounds-as-ice-inventories-fall" target="_blank" rel="noopener">Barchart</a>, <a href="https://vietnambiz.vn/gia-ca-phe-hom-nay-3112-giam-3-ngay-lien-tiep-mat-moc-74000-dongkg-2026123182121881.htm" target="_blank" rel="noopener">Vietnambiz</a> (31/12/2026), <a href="https://aprin.com.tr/coffee-news/record-el-nino-peak-january-2027-coffee-origins-risk/" target="_blank" rel="noopener">Aprin, dẫn WMO</a> (29/12/2026), <a href="https://www.fas.usda.gov/data/coffee-world-markets-and-trade" target="_blank" rel="noopener">USDA FAS</a> (12/2026), <a href="https://www.customs.gov.vn/index.jsp?pageId=3521" target="_blank" rel="noopener">Cục Hải quan</a> (12/2026), <a href="https://ico.org/resources/coffee-market-report-statistics-section/" target="_blank" rel="noopener">ICO</a> (11/2026), Safras e Mercado (23/12/2026), ICE Futures Europe (22/12/2026), <a href="https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm" target="_blank" rel="noopener">CFTC</a> (28/12/2026). Phân tích El Niño xem <a href="/gia-ca-phe/phan-tich-dinh-luong/#dinh-luong-enso">phần phân tích định lượng</a>.</p></div>
+<div class="bc2-c bc2-w"><h3>Tâm lý thị trường: cổ phiếu Mỹ, trái phiếu, tiền tệ, chính trị</h3>
+<div class="bc2-t"><div><b>Cổ phiếu Mỹ</b><ul><li><b>Phiên 31/12/2026:</b> S&amp;P 500 −0,90% về 7.265,61 điểm, Nasdaq −0,96% về 24.493,17 điểm, Dow Jones −0,88% về 49.520,78 điểm; giảm phiên thứ tư liên tiếp.</li><li><b>Tâm lý:</b> giá dầu và lợi suất cùng tăng vọt khiến cổ phiếu hàng không, chip, xây nhà bị bán (31/12); thị trường nghỉ ngày 01/01, mở lại 04/01.</li></ul></div><div><b>Trái phiếu</b><ul><li><b>Lợi suất:</b> trái phiếu Mỹ 10 năm lên 5,20% (31/12), cao nhất 2,5 tháng; lợi suất thực 10 năm 2,89% (FRED, 29/12).</li><li><b>Fed:</b> lãi suất 4,00–4,25%; thị trường đặt khoảng 87% khả năng tăng 0,25 điểm % ở cuộc họp 26–27/01/2027 (31/12).</li></ul></div><div><b>Tiền tệ</b><ul><li><b>DXY:</b> khoảng 107,45 (31/12), tăng 0,42%, cao nhất khoảng 1,75 năm.</li><li><b>USD/BRL:</b> khoảng 5,71 (31/12), real vẫn yếu, thúc đẩy Brazil bán hàng xuất khẩu.</li><li><b>EUR/USD:</b> khoảng 1,0545 (31/12), giảm 0,5%, thấp nhất khoảng 1,75 năm.</li></ul></div><div><b>Chính trị, vĩ mô</b><ul><li><b>Mỹ – Trung:</b> luật siết xuất khẩu chip của Mỹ có hiệu lực hôm nay 01/01/2027, Bắc Kinh từng dọa đáp trả; tuy vậy Trung Quốc vẫn nhận 876.400 tấn đậu tương Mỹ trong tuần đến 24/12 (USDA). Lệnh tạm hoãn siết đất hiếm hết hạn 10/01, đình chiến thuế quan kéo dài tới 10/07/2027.</li><li><b>Mỹ – Iran:</b> New York Times đưa tin ông Trump cân nhắc một đợt không kích lớn mới, quân đội Israel báo động cao, chưa có quyết định cuối cùng (31/12); Iran nói thêm nhiều tàu chở dầu cháy gần eo Hormuz, chưa được kiểm chứng độc lập.</li></ul></div></div>
+<p><b>Tác động:</b> USD mạnh, real yếu và dư cung là lực cản chính; tồn kho Robusta giảm, vụ Arabica Brazil 2027/28 dự báo thấp và El Niño là lực đỡ.</p>
+<p class="bc2-s">Nguồn: <a href="https://www.barchart.com/story/news/9498817/stocks-settle-lower-as-crude-oil-surges-on-iran-war-fears" target="_blank" rel="noopener">Barchart</a>, <a href="https://www.barchart.com/story/news/9498273/dollar-rallies-on-crude-oil-strength-and-soaring-t-note-yields" target="_blank" rel="noopener">Barchart</a>, <a href="https://www.barchart.com/story/news/9498126/crude-prices-finish-sharply-higher-on-iran-risks" target="_blank" rel="noopener">Barchart</a> (31/12/2026), <a href="https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/" target="_blank" rel="noopener">Global News, dẫn AP</a> (29/12/2026), Yahoo Finance (chỉ số, tỷ giá, 31/12/2026), <a href="https://fred.stlouisfed.org/series/DFII10" target="_blank" rel="noopener">FRED</a> (29/12/2026), <a href="https://www.barchart.com/story/news/9499773/soybeans-post-new-years-eve-gains-following-bean-oil-strength-and-export-business" target="_blank" rel="noopener">Barchart, dẫn USDA</a> (31/12/2026), SFI (Saigon Futures, 31/12/2026 – 01/01/2027).</p></div>
+</div>
+<!-- gd:boi-canh-cafe:end -->
+</div>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<div class="gd-chuyen" style="border:1px solid #e6dede;border-left:4px solid #c00000;border-radius:10px;padding:14px 16px;margin:10px 0 26px;background:#fffafa"><div style="font-weight:700;font-size:17px;margin:0 0 4px">EUDR: quy định chống phá rừng của EU</div><div style="font-size:14px;color:#444;line-height:1.55;margin:0 0 8px">EUDR là gì, ảnh hưởng tới cà phê Việt Nam và mốc thời gian thay đổi (hạn áp dụng với doanh nghiệp lớn, vừa: 30/12/2026) ở trang riêng.</div><a href="/gia-ca-phe/eudr/" style="color:#c00000;font-weight:600">Xem trang EUDR và cà phê →</a></div>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<style>
+#gdag{max-width:100%;margin:0 0 32px;color:#1e293b;font-size:16px;line-height:1.6}
+#gdag *{box-sizing:border-box}
+#gdag h4{margin:22px 0 6px;font-size:18px;line-height:1.4;font-weight:600;color:#1e293b}
+#gdag .sb{font-size:13px;color:#6a7482;margin:0 0 10px;line-height:1.4}
+#gdag button.ag-b{border:1px solid #cfd5dc!important;background:#fff!important;color:#1d2530!important;border-radius:999px!important;padding:6px 14px!important;font-size:13.5px!important;font-weight:600!important;cursor:pointer;line-height:1.3!important;text-transform:none!important;box-shadow:none!important;margin:0 6px 6px 0}
+#gdag button.ag-b.on{background:#c8102e!important;border-color:#c8102e!important;color:#fff!important}
+#gdag .ag-k{display:grid;grid-template-columns:1fr 1.4fr;gap:20px;border:1px solid #f0dca6;background:#fdf4d8;border-radius:12px;padding:16px;margin:8px 0 14px}@media(max-width:800px){#gdag .ag-k{grid-template-columns:1fr}}
+#gdag .ag-k h5{margin:0 0 8px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5b6572}
+#gdag .ag-k p{margin:0 0 8px;font-size:15px;line-height:1.6;color:#334155}
+#gdag .ag-st{font-size:15px;margin:3px 0}#gdag .ag-st .a{color:#8a6a10;font-weight:600}#gdag .ag-st .z{color:#8a94a3}
+#gdag .ag-sc{overflow-x:auto}
+#gdag .ag-gt{min-width:640px}
+#gdag .ag-r{display:grid;grid-template-columns:170px 1fr;align-items:center;border-bottom:1px solid #eef0f3}
+#gdag .ag-l{padding:8px 8px 8px 0;line-height:1.3}#gdag .ag-l b{display:block;font-size:14.5px}#gdag .ag-l i{display:block;font-style:normal;font-size:12.5px;color:#8a94a3}
+#gdag .ag-t{position:relative;height:100%}
+#gdag .ag-hd .ag-t{display:grid;grid-template-columns:repeat(12,1fr);font-size:12.5px;color:#6a7482;padding:6px 0;text-align:center}
+#gdag .ag-hd .now{color:#c8102e;font-weight:700}
+#gdag .ag-g{height:44px;background:repeating-linear-gradient(to right,transparent 0,transparent calc(8.3333% - 1px),#f1f3f6 calc(8.3333% - 1px),#f1f3f6 8.3333%)}
+#gdag .ag-g u{position:absolute;top:15px;height:14px;border-radius:3px;text-decoration:none}
+#gdag .ag-g s{position:absolute;top:0;bottom:0;width:2px;background:#c8102e;text-decoration:none}
+#gdag .ag-lg{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:#475569;margin:10px 0 4px}
+#gdag .ag-lg i{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:6px}#gdag .ag-lg i.tl{width:2px;height:12px;background:#c8102e;border-radius:0}
+#gdag .ag-if{border:1px solid #e3e7ec;background:#f5f3ec;border-radius:12px;padding:12px 16px;margin:8px 0 12px}
+#gdag .ag-if div{display:grid;grid-template-columns:90px 1fr;gap:12px;padding:5px 0;font-size:14.5px;line-height:1.55}@media(max-width:600px){#gdag .ag-if div{grid-template-columns:1fr;gap:2px}}
+#gdag .ag-if b{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#6a7482;padding-top:2px}
+#gdag .ag-tw{overflow-x:auto;border:1px solid #e3e7ec;border-radius:10px;background:#fff}
+#gdag table{width:100%;border-collapse:collapse;font-size:14.5px;margin:0}
+#gdag th{background:#f2f4f7;text-align:right;font-weight:700;padding:8px 10px;white-space:nowrap;border-bottom:1px solid #e3e7ec}
+#gdag td{padding:8px 10px;text-align:right;border-bottom:1px solid #eef0f3;white-space:nowrap}
+#gdag th:first-child,#gdag td:first-child{text-align:left}
+#gdag td i{font-style:normal;font-size:12.5px;margin-left:4px}#gdag i.up,#gdag td.ag-up{color:#1e9e57}#gdag i.dn,#gdag td.ag-dn{color:#d93636}
+#gdag .ag-2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0}@media(max-width:800px){#gdag .ag-2{grid-template-columns:1fr}}
+#gdag .ag-pn{border:1px solid #e3e7ec;border-radius:12px;background:#fff;padding:14px 16px}#gdag .ag-pn h4{margin:0 0 2px;font-size:17px}
+#gdag .ag-vc{display:flex;align-items:flex-end;justify-content:space-around;gap:6px;border-bottom:1px solid #cfd5dc}
+#gdag .ag-vc2{margin-bottom:46px}
+#gdag .ag-vi{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;position:relative}
+#gdag .ag-vi strong{font-size:14px;margin-bottom:3px}#gdag .ag-vi u{display:block;width:60%;max-width:44px;border-radius:5px 5px 0 0;text-decoration:none}
+#gdag .ag-vi em{position:absolute;top:100%;margin-top:6px;font-style:normal;font-size:12px;color:#475569;text-align:center;line-height:1.25;width:100%}
+#gdag .ag-hr{display:grid;grid-template-columns:130px 1fr 52px;gap:8px;align-items:center;margin:8px 0;font-size:14px}
+#gdag .ag-hr em{font-style:normal;color:#334155}#gdag .ag-hk{height:14px;background:#eef1f5;border-radius:7px;overflow:hidden}#gdag .ag-hk u{display:block;height:100%;border-radius:7px;text-decoration:none}#gdag .ag-hr strong{text-align:right}
+#gdag .ag-ft{font-size:13px;color:#6a7482;margin:8px 0 0;line-height:1.55}
+#gdag .ag-pnl{display:none}
+</style><div id="gdag"><h2 class="wp-block-heading" id="mua-vu">Mùa vụ cà phê và lịch niên vụ</h2><p style="color:#4a5563;margin:0 0 12px">Chọn từng mặt hàng để xem lịch mùa vụ tại các nước sản xuất hàng đầu. Lịch mang tính tham khảo theo mùa vụ thông thường, thực tế mỗi năm có thể sớm hoặc muộn hơn.</p><div id="ag-cc"></div><div id="ag-card"></div><div class="ag-sc"><div class="ag-gt" id="ag-gt"></div></div><div class="ag-lg" id="ag-lg"></div><h4>Lịch niên vụ thương mại (marketing year)</h4><p class="sb" id="ag-myt"></p><div class="ag-sc"><div class="ag-gt" id="ag-my"></div></div><div class="ag-lg"><span><i style="background:#1f4e79"></i>Phần đầu niên vụ (từ ngày bắt đầu đến hết tháng 12)</span><span><i style="background:#8fb3d9"></i>Phần sau niên vụ (từ tháng 1 đến ngày kết thúc)</span><span>Khoảng trắng giữa hai màu là điểm chuyển sang niên vụ mới</span><span><i class="tl"></i>Hôm nay</span></div><p class="sb">Niên vụ thương mại là khoảng 12 tháng mà USDA và các tổ chức ngành dùng để tính cung, cầu, tồn kho và doanh số xuất khẩu. Mỗi nước và mỗi tổ chức có thể quy ước khác nhau, bảng trên theo quy ước phổ biến để tham khảo.</p></div><script>(function agn(){
+var root=document.getElementById('gdag');if(!root||root.getAttribute('data-i'))return;root.setAttribute('data-i','1');
+var PH={g:['Gieo trồng','#b5c99a'],s:['Sinh trưởng','#e4ead3'],h:['Ra hoa, tạo hạt','#c9a5d0'],t:['Thu hoạch','#c8962d']};
+var ST={g:'đang gieo trồng',s:'đang sinh trưởng',h:'ra hoa, tạo hạt',t:'đang thu hoạch'};
+var C=[
+{k:'ara',n:'Cà phê Arabica',c:[['Brazil',[[1,5,'s'],[5,9,'t'],[9,11,'h'],[11,13,'s']]],['Colombia',[[1,2,'t'],[2,4,'h'],[4,7,'t'],[7,10,'s'],[10,13,'t']]],['Việt Nam',[[1,3,'t'],[3,5,'h'],[5,10,'s'],[10,13,'t']]]],
+ tx:'Brazil đang vào giai đoạn ra hoa, lượng mưa tháng 9 đến tháng 10 quyết định năng suất vụ sau. Colombia bắt đầu vụ thu hoạch chính vào cuối năm.',rp:'CONAB, USDA FAS Coffee, tồn kho ICE, dữ liệu xuất khẩu Cecafé.'},
+{k:'rob',n:'Cà phê Robusta',c:[['Việt Nam',[[1,2,'t'],[2,4,'h'],[4,10,'s'],[10,13,'t']]],['Brazil (conilon)',[[1,4,'s'],[4,9,'t'],[9,11,'h'],[11,13,'s']]],['Indonesia',[[1,3,'h'],[3,5,'s'],[5,10,'t'],[10,13,'s']]]],
+ tx:'Việt Nam bước vào mùa thu hoạch từ tháng 10 đến tháng 11, thời tiết thu hoạch và tiến độ bán hàng của nông dân là yếu tố chính. Brazil conilon đang ra hoa.',rp:'Hải quan Việt Nam, Hiệp hội Cà phê Ca cao Việt Nam, CONAB, tồn kho ICE.'}];
+var MYD={
+ara:{u:'Niên vụ cà phê',r:[['Brazil (USDA)',7,6],['Colombia',10,9],['Việt Nam',10,9],['Năm cà phê ICO',10,9]],n:'Tổ chức Cà phê Quốc tế (ICO) tính năm cà phê từ 1/10 đến 30/9. Brazil theo USDA tính từ 1/7, khớp với thời điểm thu hoạch vụ chính vào tháng 5 đến tháng 9. Niên vụ của Việt Nam tính từ 1/10; arabica Việt Nam trồng chủ yếu ở Sơn La và Lâm Đồng, sản lượng nhỏ so với robusta.'},
+rob:{u:'Niên vụ cà phê',r:[['Việt Nam',10,9],['Brazil (conilon, USDA)',7,6],['Indonesia',4,3],['Năm cà phê ICO',10,9]],n:'Niên vụ robusta của Việt Nam bắt đầu từ 1/10, trùng mùa thu hoạch tháng 10 đến tháng 1. Indonesia theo USDA tính từ tháng 4.'}};
+function my(){var d=MYD[S.c];var el=$('ag-my');if(!d||!el)return;var y=now.getFullYear();
+var h='<div class="ag-r ag-hd"><div class="ag-l"></div><div class="ag-t">';for(var m=1;m<13;m++)h+='<span'+(m===M?' class="now"':'')+'>T'+m+'</span>';h+='</div></div>';
+d.r.forEach(function(r){var s=r[1],e=r[2],a,lb;if(s>e){a=M>=s?y:y-1;lb=a+'/'+String(a+1).slice(2)}else{lb=''+y}
+h+='<div class="ag-r"><div class="ag-l"><b>'+r[0]+'</b><i>Niên vụ '+lb+'</i></div><div class="ag-t ag-g">';
+var tx='color:#fff;font-size:10.5px;line-height:14px;white-space:nowrap;overflow:hidden;padding:0 5px;font-weight:600;';var gp=0.35;if(s>e){h+='<u title="Niên vụ bắt đầu ngày 1 tháng '+s+'" style="left:'+((s-1)/12*100+gp)+'%;width:'+((13-s)/12*100-gp)+'%;background:#1f4e79;border-radius:3px 0 0 3px;'+tx+'">1/'+s+' ▸ bắt đầu</u><u title="Niên vụ kết thúc cuối tháng '+e+'" style="left:'+((12-s+1)/12*100*0+(s>1?(0):0))+'%;width:'+(e/12*100-gp)+'%;background:#8fb3d9;border-radius:0 3px 3px 0;text-align:right;'+tx+'">kết thúc hết T'+e+'</u>'}else{h+='<u style="left:'+((s-1)/12*100)+'%;width:'+((e-s+1)/12*100)+'%;background:#1f4e79;'+tx+'"></u>'}
+h+='<s style="left:'+fr+'%"></s></div></div>'});
+el.innerHTML=h;$('ag-myt').textContent=d.u+' · '+d.n}
+var S={c:'ara'};var now=new Date();var M=now.getMonth()+1,fr=(M-1+(now.getDate()-1)/30)/12*100;
+function $(i){return document.getElementById(i)}
+function cur(p){var o='',x;[['t'],['h'],['g'],['s']].forEach(function(q){if(o)return;p.forEach(function(b){if(o)return;if(b[2]===q[0]?(M>=b[0]?M<b[1]:false):false)o=q[0]})});return o}
+function chips(){$('ag-cc').innerHTML=C.map(function(x){return '<button type="button" class="ag-b'+(S.c===x.k?' on':'')+'" data-c="'+x.k+'">'+x.n+'</button>'}).join('')}
+function cal(){var c=C.filter(function(x){return x.k===S.c})[0];var st='',h='';
+c.c.forEach(function(r){var p=cur(r[1]);st+='<div class="ag-st"><b>'+r[0]+'</b> <span class="'+(p?'a':'z')+'">'+(p?ST[p]:'ngoài vụ')+'</span></div>'});
+$('ag-card').innerHTML='<div class="ag-k"><div><h5>Tháng '+M+' · '+c.n+'</h5>'+st+'</div><div><p>'+c.tx+'</p><p><b>Báo cáo cần theo dõi:</b> '+c.rp+'</p></div></div>';
+var hd='<div class="ag-r ag-hd"><div class="ag-l"></div><div class="ag-t">';for(var m=1;m<13;m++)hd+='<span'+(m===M?' class="now"':'')+'>T'+m+'</span>';hd+='</div></div>';
+h=hd;c.c.forEach(function(r){var p=cur(r[1]);h+='<div class="ag-r"><div class="ag-l"><b>'+r[0]+'</b><i>'+(p?ST[p].charAt(0).toUpperCase()+ST[p].slice(1):'Ngoài vụ')+'</i></div><div class="ag-t ag-g">';r[1].forEach(function(b){h+='<u title="'+PH[b[2]][0]+'" style="left:'+((b[0]-1)/12*100)+'%;width:'+((b[1]-b[0])/12*100)+'%;background:'+PH[b[2]][1]+'"></u>'});h+='<s style="left:'+fr+'%"></s></div></div>'});
+$('ag-gt').innerHTML=h;
+$('ag-lg').innerHTML=Object.keys(PH).map(function(k){return '<span><i style="background:'+PH[k][1]+'"></i>'+PH[k][0]+'</span>'}).join('')+'<span><i class="tl"></i>Hôm nay</span>'}
+function pan(){['cp','wa','ex','gs'].forEach(function(k){$('ag-p-'+k).style.display=S.u===k?'block':'none'})}
+root.addEventListener('click',function(e){var b=e.target.closest?e.target.closest('button'):null;if(!b)return;if(b.getAttribute('data-c')){S.c=b.getAttribute('data-c');chips();cal();my()}});
+chips();cal();my()})();</script>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Báo cáo cung cầu cà phê mới nhất</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<style>
+#gdnl{font-family:inherit;color:#222;margin:8px 0 24px}
+#gdnl .kl-sub{font-size:13px;color:#666;margin:0 0 10px;line-height:1.5}
+#gdnl .kl-box{border:1px solid #e6dede;border-radius:10px;padding:14px;background:#fff;margin:10px 0}
+#gdnl h4.kl-h{margin:6px 0 2px;font-size:16px}
+#gdnl .kl-tw{overflow-x:auto}
+#gdnl table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
+#gdnl th,#gdnl td{padding:7px 8px;border-bottom:1px solid #eee;text-align:left}
+#gdnl th{background:#faf7f7;font-weight:600;color:#444}
+#gdnl .kl-row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+#gdnl .kl-row button{border:1px solid #d9d2d2;background:#fff;color:#222;border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer;font-family:inherit}
+#gdnl .kl-row button.on{background:#c00000;border-color:#c00000;color:#fff;font-weight:600}
+#gdnl svg{width:100%;height:auto;display:block}
+#gdnl .kl-lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin:8px 0 0}
+#gdnl .kl-lg span{display:inline-flex;align-items:center;gap:5px}
+#gdnl .kl-lg b{width:11px;height:11px;border-radius:3px;display:inline-block}
+#gdnl .kl-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+#gdnl .kl-card{border:1px solid #e6dede;border-radius:10px;padding:14px;background:#fff;display:flex;flex-direction:column;gap:8px}
+#gdnl .kl-card h4{margin:0;font-size:17px;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+#gdnl .kl-org{font-size:12px;border-radius:999px;padding:2px 8px;background:#1f2d3d;color:#fff;font-weight:600}
+#gdnl .kl-tr{font-size:12px;border-radius:999px;padding:2px 8px;font-weight:600}
+#gdnl .kl-tr.du{background:#e7f0fa;color:#1d4f8a}#gdnl .kl-tr.thieu{background:#fde8e8;color:#a40000}#gdnl .kl-tr.trung{background:#eee;color:#555}
+#gdnl .kl-rn{font-size:13px;color:#666;margin:0}
+#gdnl .kl-card dl{margin:0;font-size:14px}
+#gdnl .kl-card dl div{display:flex;justify-content:space-between;gap:10px;padding:4px 0;border-bottom:1px dashed #eee}
+#gdnl .kl-card dt{color:#555}#gdnl .kl-card dd{margin:0;font-weight:600;text-align:right}
+#gdnl .kl-card p{margin:0;font-size:14px;line-height:1.55}
+#gdnl .kl-nx{font-size:13px;color:#666}
+#gdnl .kl-card a{font-size:13px;color:#c00000}
+#gdnl .kl-note{font-size:13px;color:#666;margin:8px 0 0;line-height:1.5}
+@media(max-width:560px){#gdnl .kl-cards{grid-template-columns:1fr}}
+</style>
+<div id="gdnl">
+<p class="kl-sub">Tóm tắt báo cáo của Tổ chức Cà phê Quốc tế (ICO), Bộ Nông nghiệp Mỹ (USDA), CONAB và Cecafé (Brazil) cho cà phê.</p>
+<div class="kl-row" id="gdnl-pb"></div>
+<div class="kl-box"><h4 class="kl-h" id="gdnl-ct"></h4><p class="kl-sub" id="gdnl-cs"></p><div id="gdnl-cc"></div><div class="kl-lg" id="gdnl-cl"></div><p class="kl-sub" id="gdnl-ck" style="margin-top:8px"></p></div>
+<div class="kl-cards" id="gdnl-bc"><p class="kl-sub">Đang tải…</p></div>
+<h4 class="kl-h" style="margin-top:18px">Lịch công bố báo cáo</h4>
+<div class="kl-box kl-tw"><table>
+<tr><th>Báo cáo</th><th>Mặt hàng</th><th>Tần suất</th><th>Thời điểm</th></tr>
+<tr><td>ICO Coffee Market Report</td><td>Cà phê</td><td>Tháng</td><td>Tuần đầu tháng</td></tr>
+<tr><td>USDA Coffee: World Markets and Trade</td><td>Cà phê</td><td>2 lần/năm</td><td>Giữa năm (tháng 6 hoặc 7) và tháng 12</td></tr>
+<tr><td>CONAB khảo sát vụ cà phê Brazil</td><td>Cà phê</td><td>4 lần/năm</td><td>Tháng 1, 5, 9, 12</td></tr>
+<tr><td>Cecafé xuất khẩu cà phê Brazil</td><td>Cà phê</td><td>Tháng</td><td>Khoảng ngày 10</td></tr>
+</table></div>
+<p class="kl-note">Nguồn: USDA PSD cho biểu đồ cân đối; các thẻ tóm tắt theo báo cáo gốc và tin báo chí trích dẫn. Nội dung tham khảo, không phải khuyến nghị đầu tư.</p>
+</div>
+<script>
+(function(){
+var PID=1519;
+var P=window.__gdKlP;if(!P){P=window.__gdKlP=fetch("/index.php/wp-json/wp/v2/pages/"+PID+"?_fields=content.rendered").then(function(r){return r.json()}).then(function(j){var d=new DOMParser().parseFromString(j.content.rendered,"text/html");return JSON.parse(d.getElementById("gd-data").textContent)})}
+function E(x){return document.getElementById("gdnl-"+x)}
+function nf(n,d){if(n===null||n===undefined)return "–";return Number(n).toLocaleString("vi-VN",{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
+function dm(s){if(!s)return "";if(s.length===7)return "tháng "+s.slice(5,7)+"/"+s.slice(0,4);return s.slice(8,10)+"/"+s.slice(5,7)+"/"+s.slice(0,4)}
+function GB(el,items,ca,cb,dec){var W=el.getBoundingClientRect().width||640;if(W>760)W=760;var nar=W<600;var H=300;var L=46,R=8,T=18,B=nar?70:30,pw=W-L-R,ph=H-T-B;var mv=0;items.forEach(function(x){if(x.a>mv)mv=x.a;if(x.b>mv)mv=x.b});if(mv<=0)mv=1;var st=Math.pow(10,Math.floor(Math.log(mv)/Math.LN10));var nn=mv/st;var stp=nn>5?2*st:(nn>2?st:(nn>1?st/2:st/5));var top=Math.ceil(mv/stp)*stp;var gw=pw/items.length,bw=Math.min(gw*0.36,30);var s='<svg viewBox="0 0 '+W+' '+H+'" xmlns="http://www.w3.org/2000/svg" font-size="11" fill="#555">';for(var g=0;g<=top+stp/2;g+=stp){var yy=T+ph-g/top*ph;s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+yy+'" y2="'+yy+'" stroke="#e8e4e4"/><text x="'+(L-5)+'" y="'+(yy+4)+'" text-anchor="end">'+nf(g,stp<1?1:0)+'</text>'}
+items.forEach(function(x,i){var cx=L+gw*i+gw/2;[[x.a,ca,-1],[x.b,cb,1]].forEach(function(q){var v=q[0]>0?q[0]:0;var hh=v/top*ph;var bx=q[2]<0?cx-bw-1:cx+1;s+='<rect x="'+bx.toFixed(1)+'" y="'+(T+ph-hh).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+hh.toFixed(1)+'" rx="2" fill="'+q[1]+'"><title>'+x.k+": "+nf(v,dec)+'</title></rect>';if(!nar){s+='<text x="'+(bx+bw/2).toFixed(1)+'" y="'+(T+ph-hh-3).toFixed(1)+'" text-anchor="middle" font-size="10">'+nf(v,dec)+'</text>'}});var ty=T+ph+14;s+=nar?'<text transform="translate('+cx.toFixed(1)+','+ty+') rotate(-40)" text-anchor="end">'+x.k+'</text>':'<text x="'+cx.toFixed(1)+'" y="'+ty+'" text-anchor="middle">'+x.k+'</text>'});s+='</svg>';el.innerHTML=s}
+var PS=[["cf","Cà phê"]];var TR={du:"Dư cung",thieu:"Thiếu hụt",trung:"Chưa rõ"};
+P.then(function(D){
+var cur="cf";
+function draw(k){cur=k;var pb=E("pb");pb.innerHTML="";PS.forEach(function(x){var b=document.createElement("button");b.type="button";b.textContent=x[1];if(x[0]===cur)b.className="on";b.onclick=function(){draw(x[0])};pb.appendChild(b)});
+var nm=PS.filter(function(z){return z[0]===k})[0][1];var p=(D.psd||{})[k];
+if(p){var cf=k==="cf",u=cf?"triệu bao 60 kg":"triệu tấn";E("ct").textContent="Cân đối cung cầu "+nm.toLowerCase()+" thế giới theo USDA ("+u+")";E("cs").textContent="Mỗi niên vụ 2 cột: sản lượng và tiêu thụ. Cột sản lượng cao hơn tiêu thụ là dư cung, thấp hơn là thiếu hụt. Niên vụ cuối là dự báo hiện tại.";
+GB(E("cc"),p.y.map(function(y,i){return {k:String(y)+"/"+String(y+1).slice(2),a:p.sx[i]/1000,b:p.tt[i]/1000}}),"#c00000","#cfc6a8",1);
+E("cl").innerHTML='<span><b style="background:#c00000"></b>Sản lượng</span><span><b style="background:#cfc6a8"></b>Tiêu thụ</span>';
+var ks="Tồn kho cuối vụ: "+p.y.map(function(y,i){return String(y)+"/"+String(y+1).slice(2)+" "+nf(p.tk[i]/1000,1)}).join(" · ")+" ("+u+").";E("ck").textContent=ks}
+else{E("ct").textContent="Cân đối cung cầu "+nm.toLowerCase()+" thế giới theo USDA";E("cs").textContent="Số liệu USDA đang được cập nhật.";E("cc").innerHTML="";E("cl").innerHTML="";E("ck").textContent=""}
+var o="";((D.bc||{}).ds||[]).filter(function(x){return x.sp===k}).forEach(function(x){o+='<div class="kl-card"><h4>'+nm+' <span class="kl-org">'+x.org+'</span> <span class="kl-tr '+x.xu_huong+'">'+(TR[x.xu_huong]||"")+'</span></h4><p class="kl-rn">'+x.ten+(x.ngay?" · "+dm(x.ngay):"")+'</p><dl>';(x.so||[]).forEach(function(r){o+='<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>'});o+='</dl><p>'+x.y+'</p><p class="kl-nx">Kỳ tới: '+x.ke_tiep+'</p><p><a href="'+x.link+'" target="_blank" rel="noopener">Trang báo cáo gốc</a>';(x.nguon||[]).forEach(function(u2,i){o+=' · <a href="'+u2+'" target="_blank" rel="noopener nofollow">Nguồn '+(i+1)+'</a>'});o+='</p></div>'});
+E("bc").innerHTML=o||'<p class="kl-sub">Chưa có báo cáo.</p>'}
+draw(cur);
+var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(function(){draw(cur)},150)});
+}).catch(function(){E("bc").innerHTML='<p class="kl-sub">Chưa tải được số liệu, bạn vui lòng tải lại trang.</p>'});
+})();
+</script>
+<!-- /wp:html -->
+
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="dong-thoi-gian-cung-cau">Dòng thời gian điều chỉnh dự báo cung cầu cà phê</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<style>#gdtl{margin:6px 0 26px;color:#222}#gdtl .tl-s{font-size:13px;color:#666;margin:0 0 10px;line-height:1.55}#gdtl .tl-r{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}#gdtl .tl-r button{border:1px solid #d9d2d2;background:#fff;color:#222;border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer;font-family:inherit}#gdtl .tl-r button.on{background:#c00000;border-color:#c00000;color:#fff;font-weight:600}#gdtl .tl-c{border:1px solid #e6dede;border-radius:10px;padding:14px;background:#fff}#gdtl table{border:0;border-collapse:collapse;width:100%;font-size:14px;margin:0}#gdtl th,#gdtl td{padding:8px;border:0;border-bottom:1px solid #eee;text-align:right;vertical-align:top}#gdtl th{background:#faf7f7;font-weight:600;color:#444}#gdtl .l{text-align:left}#gdtl .n{white-space:nowrap}#gdtl .g{font-weight:600}#gdtl .du{color:#0a7a3d}#gdtl .th{color:#c00000}#gdtl a{color:#c00000}#gdtl .tl-n{display:block;font-size:13px;color:#666;font-weight:400;margin-top:2px}@media(max-width:680px){#gdtl thead{display:none}#gdtl table,#gdtl tbody,#gdtl tr,#gdtl td{display:block;width:auto}#gdtl tr{border-bottom:1px solid #e0d8d8;padding:8px 0}#gdtl td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}#gdtl td:before{content:attr(data-l);color:#666;font-weight:400;text-align:left;flex:none}#gdtl td.w{display:block;text-align:left}#gdtl td.w:before{display:none}}</style>
+<div id="gdtl"><p class="tl-s">Mỗi dòng là một lần tổ chức công bố hoặc sửa dự báo. Đơn vị triệu bao 60 kg. Cột "So với lần trước" so cùng tổ chức, cùng niên vụ. USDA, ICO và CONAB là số của cơ quan chính thức; Rabobank, StoneX và Marex là dự báo của tổ chức tư nhân.</p><div class="tl-r" id="gdtl-b"></div><div class="tl-c"><p class="tl-s" id="gdtl-h">Đang tải số liệu…</p><div id="gdtl-t"></div></div><p class="tl-s" style="margin-top:8px">Cân đối của USDA là sản lượng trừ tiêu thụ do GDHH247 tính, các tổ chức khác theo số họ công bố. Mỗi tổ chức có cách tính và niên vụ riêng nên chỉ so các lần công bố của cùng một tổ chức. Số làm tròn, dấu – là chưa có số công khai.</p></div>
+<script>
+(function(){
+var P=window.__gdKlP;if(!P){P=window.__gdKlP=fetch("/index.php/wp-json/wp/v2/pages/1519?_fields=content.rendered").then(function(r){return r.json()}).then(function(j){var d=new DOMParser().parseFromString(j.content.rendered,"text/html");return JSON.parse(d.getElementById("gd-data").textContent)})}
+function E(x){return document.getElementById("gdtl-"+x)}
+function n1(v){return v==null?"–":Number(v).toLocaleString("vi-VN",{minimumFractionDigits:1,maximumFractionDigits:1})}
+function sg(v){return (Math.round(v*10)>0?"+":(Math.round(v*10)<0?"−":""))+n1(Math.abs(v))}
+function dm(s){return s.length===7?s.slice(5,7)+"/"+s.slice(0,4):s.slice(8,10)+"/"+s.slice(5,7)+"/"+s.slice(0,4)}
+var G=[["2026/27","Niên vụ 2026/27",["2026/27"]],["2025/26","Niên vụ 2025/26",["2025/26"]],["sx","StoneX theo năm dương lịch",["Năm 2026","Năm 2027"]],["br","Sản lượng Brazil 2026",["Brazil 2026"]]];
+var GT={"2026/27":"Thế giới niên vụ 2026/27, dòng mới nhất ở trên.","2025/26":"Thế giới niên vụ 2025/26, dòng mới nhất ở trên.",sx:"StoneX tính theo năm dương lịch nên không so trực tiếp với niên vụ của USDA và ICO.",br:"Dự báo sản lượng Brazil, yếu tố làm thay đổi cân đối thế giới nhiều nhất trong năm 2026."};
+P.then(function(D){var A=((D.bc||{}).tl_cf||[]).slice(),cur="2026/27";
+if(!A.length){E("h").textContent="Chưa có số liệu.";return}
+A.forEach(function(x,i){x.i=i});A.sort(function(a,b){return a.ngay<b.ngay?-1:(a.ngay>b.ngay?1:a.i-b.i)});
+var L={};A.forEach(function(x){var k=x.nv+"|"+x.org;x.tr=L[k]||null;L[k]=x});
+function td(l,v,c){return '<td data-l="'+l+'" class="'+(c||"n")+'">'+v+"</td>"}
+function ve(){var b=E("b");b.innerHTML="";G.forEach(function(g){var e=document.createElement("button");e.type="button";e.textContent=g[1];if(g[0]===cur)e.className="on";e.onclick=function(){cur=g[0];ve()};b.appendChild(e)});
+var nv=G.filter(function(g){return g[0]===cur})[0][2],br=cur==="br",ds=A.filter(function(x){return nv.indexOf(x.nv)>=0}).reverse();E("h").textContent=GT[cur];
+var h='<table><thead><tr><th class="l">Ngày</th><th class="l">Tổ chức</th><th>Sản lượng</th>'+(br?"<th>Arabica</th><th>Conilon</th>":"<th>Tiêu thụ</th><th>Cân đối</th>")+"<th>So với lần trước</th>"+(br?"":"<th>Tồn kho cuối kỳ</th>")+'<th class="l">Nội dung</th></tr></thead><tbody>';
+ds.forEach(function(x){var k=br?"sx":"cd",t=x.tr,df="Lần đầu";if(t){if(t[k]!=null){df=sg(x[k]-t[k]);if(Math.abs(x[k]-t[k])<0.05)df="Giữ nguyên"}}
+h+="<tr>"+td("Ngày",dm(x.ngay),"l n")+td("Tổ chức",x.org+(cur==="sx"?" ("+x.nv.toLowerCase()+")":""),"l g")+td("Sản lượng",n1(x.sx));
+if(br){h+=td("Arabica",n1(x.ara))+td("Conilon",n1(x.rob))}else{h+=td("Tiêu thụ",n1(x.tt))+td("Cân đối",(x.cd<0?"thiếu ":"dư ")+n1(Math.abs(x.cd)),"n g "+(x.cd<0?"th":"du"))}
+h+=td("So với lần trước",df);if(!br)h+=td("Tồn kho cuối kỳ",n1(x.tk));
+h+='<td class="l w">'+x.ghi+' <a href="'+x.link+'" target="_blank" rel="noopener nofollow">Nguồn</a></td></tr>'});
+E("t").innerHTML=h+"</tbody></table>"}
+ve()}).catch(function(){E("h").textContent="Chưa tải được số liệu, bạn vui lòng tải lại trang."})})();
+</script>
+<!-- /wp:html -->
+
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="ton-kho-ca-phe">Tồn kho cà phê chứng nhận trên sàn ICE</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<style>#gdtk{margin:6px 0 26px;color:#222}#gdtk .tk-s{font-size:13px;color:#6a7482;margin:0 0 10px;line-height:1.55}#gdtk .tk-s a{color:#c80000}#gdtk .tk-c{border:1px solid #e6dede;border-radius:12px;padding:14px;background:#fff;margin:0 0 14px;min-width:0}#gdtk .tk-r{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}#gdtk .tk-r button{border:1px solid #d9d2d2;background:#fff;color:#222;border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer;font-family:inherit}#gdtk .tk-r button.on{background:#c00000;border-color:#c00000;color:#fff;font-weight:600}#gdtk h4{font-size:15px;margin:0 0 4px}#gdtk .tk-v{font-size:22px;font-weight:700}#gdtk .tk-d{font-size:13px;color:#555;margin:2px 0 8px}#gdtk .tk-l{font-size:13px;color:#555;margin:6px 0 0}#gdtk .tk-l b{display:inline-block;width:11px;height:11px;border-radius:3px;background:#c00000;margin-right:5px;vertical-align:-1px}#gdtk .tk-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:14px;margin:0 0 6px}#gdtk .tk-g .tk-c{margin:0}#gdtk svg{width:100%;height:auto;display:block}</style>
+<div id="gdtk"><p class="tk-s">Tồn kho chứng nhận là lượng cà phê đạt chuẩn trong kho của sàn, có thể giao nhận qua hợp đồng kỳ hạn. Số liệu GDHH247 tổng hợp từ báo cáo I and M Smith, ICO, Safras e Mercado và tin báo chí có ghi nguồn, không phải số gốc của sàn ICE, nên có thể không đủ mọi tuần.</p><div><div class="tk-r" id="tk-ky"></div><div class="tk-g"><div class="tk-c"><h4 id="tk-t-ara"></h4><p class="tk-s" id="tk-u-ara">Đang tải số liệu…</p><div id="tk-ch-ara"></div><p class="tk-l"><b></b><span id="tk-lg-ara"></span></p></div><div class="tk-c"><h4 id="tk-t-rob"></h4><p class="tk-s" id="tk-u-rob">Đang tải số liệu…</p><div id="tk-ch-rob"></div><p class="tk-l"><b></b><span id="tk-lg-rob"></span></p></div></div><p class="tk-s" style="margin:8px 0 0">Nguồn: <a href="https://www.iandmsmith.com/coffee-and-tea/market-report/archive/" target="_blank" rel="noopener">I and M Smith, Coffee Market Report</a> (theo tuần), <a href="https://ico.org/resources/coffee-market-report-statistics-section/" target="_blank" rel="noopener">ICO Coffee Market Report</a> (cuối tháng từ 2013), <a href="https://www.ice.com/report/173" target="_blank" rel="noopener">ICE Futures Europe, Stock Figures</a> (robusta theo tuần), Barchart, Reuters, Safras và các báo ngành. Robusta quy đổi 1 lô khoảng 167 bao 60 kg.</p></div></div>
+<script>(function(){function so(v,d){return Number(v).toLocaleString("vi-VN",{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
+function E(i){return document.getElementById(i)}
+function dm(s){return s.slice(8,10)+"/"+s.slice(5,7)+"/"+s.slice(0,4)}
+function dd(s){return s.slice(8,10)+"/"+s.slice(5,7)}
+var TK={ara:[],rob:[]},TH={ara:[],rob:[]},ky="tuan",TEN={ara:"arabica trên ICE New York",rob:"robusta trên ICE London"};
+function btn(id,ds,cur,fn){var c=E(id);c.innerHTML="";ds.forEach(function(x){var b=document.createElement("button");b.type="button";b.textContent=x[1];if(x[0]===cur)b.className="on";b.onclick=function(){fn(x[0])};c.appendChild(b)})}
+function ve(){btn("tk-ky",[["tuan","52 tuần"],["thang","Dài hạn (theo tháng)"]],ky,function(k){ky=k;ve()});ve1("ara");ve1("rob")}
+function ve1(sp){var a;if(ky==="tuan"){a=TK[sp];if(a.length){var z=a[a.length-1][0],y=(parseInt(z.slice(0,4),10)-1)+z.slice(4);a=a.filter(function(x){return x[0]>=y});var mt={};a.forEach(function(x){mt[Math.floor((Date.parse(x[0])+259200000)/604800000)]=x});a=Object.keys(mt).map(Number).sort(function(p,q){return p-q}).map(function(k){return mt[k]})}}else{a=TH[sp]}
+E("tk-t-"+sp).textContent="Tồn kho "+TEN[sp]+(ky==="tuan"?" 52 tuần gần nhất":" theo tháng từ 2013")+" (nghìn bao)";E("tk-lg-"+sp).textContent=ky==="tuan"?"Tồn kho cuối tuần":"Tồn kho cuối tháng";
+if(!a.length){E("tk-u-"+sp).textContent="Chưa có số liệu.";E("tk-ch-"+sp).innerHTML="";return}
+var n=a.length,c=a[n-1],o=a[0];E("tk-u-"+sp).textContent="Mới nhất "+so(c[1])+" nghìn bao"+(sp==="rob"?", khoảng "+so(c[1]*6)+" lô":"")+" ("+(ky==="tuan"?dm(c[0]):c[0].slice(5)+"/"+c[0].slice(0,4))+"); đầu kỳ "+so(o[1])+" nghìn bao."+(ky==="tuan"?" Có số liệu "+n+" tuần trong 52 tuần.":"");
+var el=E("tk-ch-"+sp),W=el.getBoundingClientRect().width||800;if(W>900)W=900;var H=W>600?320:250,L=42,R=8,T=10,B=24,pw=W-L-R,ph=H-T-B,mx=0;a.forEach(function(x){if(x[1]>mx)mx=x[1]});if(mx===0)mx=1;
+var p=Math.pow(10,Math.floor(Math.log(mx)/Math.LN10)),q=mx/p,st=(q>5?2:(q>2?1:(q>1?0.5:0.2)))*p,top=Math.ceil(mx/st)*st,s='<svg viewBox="0 0 '+W+" "+H+'" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="#555">';
+for(var g=0;g<=top+st/2;g+=st){var y0=T+ph-g/top*ph;s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y0.toFixed(1)+'" y2="'+y0.toFixed(1)+'" stroke="#e8e4e4"/><text x="'+(L-6)+'" y="'+(y0+4).toFixed(1)+'" text-anchor="end">'+so(g)+"</text>"}
+var gw=pw/n,bw=Math.max(1,Math.min(gw*0.68,40));a.forEach(function(x,i){var h=x[1]/top*ph,X=L+gw*i+(gw-bw)/2;s+='<rect x="'+X.toFixed(1)+'" y="'+(T+ph-h).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+h.toFixed(1)+'" rx="2" fill="#c00000"><title>'+(ky==="tuan"?dm(x[0]):x[0])+": "+so(x[1])+" nghìn bao</title></rect>"});
+if(ky==="tuan"){var bc=Math.max(1,Math.round(n/(W>600?9:5)));a.forEach(function(x,i){if(i%bc===0)s+='<text x="'+(L+gw*i+gw/2).toFixed(1)+'" y="'+(H-6)+'" text-anchor="middle">'+dd(x[0])+"</text>"})}else{a.forEach(function(x,i){if(x[0].slice(5)==="01"){var yy=parseInt(x[0].slice(0,4),10);if(W>600||yy%2===0)s+='<text x="'+(L+gw*i+gw/2).toFixed(1)+'" y="'+(H-6)+'" text-anchor="middle">'+yy+"</text>"}})}
+el.innerHTML=s+"</svg>"}
+function gop(ds){var m={};ds.forEach(function(x){m[x[0]]=x[1]});return Object.keys(m).sort().map(function(k){return [k,m[k]]})}
+fetch("/index.php/wp-json/wp/v2/pages?slug=du-lieu-ton-kho-ca-phe").then(function(r){return r.json()}).then(function(j){var D=JSON.parse(new DOMParser().parseFromString(j[0].content.rendered,"text/html").getElementById("gd-data").textContent),IM=D.im||{},aa=[],rr=[];
+(IM.ara||[]).forEach(function(x){aa.push([x[0],x[1]/1000])});(D.ara||[]).forEach(function(x){aa.push([x[0],x[1]/1000])});(IM.rob||[]).forEach(function(x){rr.push([x[0],x[1]/1000])});(D.rob||[]).forEach(function(x){rr.push([x[0],x[1]/6])});(D.ice_rob||[]).forEach(function(x){rr.push([x[0],x[1]/6])});TK.ara=gop(aa);TK.rob=gop(rr);
+var T=D.thang||{};TH.ara=(T.ara||[]).map(function(x){return [x[0],x[1]*1000]});TH.rob=(T.rob||[]).map(function(x){return [x[0],x[1]*1000]});
+ve();var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(ve,150)})}).catch(function(){E("tk-u-ara").textContent=E("tk-u-rob").textContent="Chưa tải được số liệu."})})();</script>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="xuat-khau-ca-phe-viet-nam">Xuất khẩu cà phê Việt Nam theo tháng</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<style>#gdxk{margin:6px 0 26px;color:#222}#gdxk .xk-s{font-size:13px;color:#6a7482;margin:0 0 10px;line-height:1.55}#gdxk .xk-s a{color:#c80000}#gdxk .xk-o{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin:0 0 12px}#gdxk .xk-i{border:1px solid #e6dede;border-radius:12px;padding:12px 14px;background:#fff}#gdxk .xk-i span{display:block;font-size:13px;color:#555;line-height:1.45}#gdxk .xk-i b{display:block;font-size:21px;margin:2px 0}#gdxk .xk-r{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}#gdxk .xk-r button{border:1px solid #d9d2d2;background:#fff;color:#222;border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer;font-family:inherit}#gdxk .xk-r button.on{background:#c00000;border-color:#c00000;color:#fff;font-weight:600}#gdxk .xk-c{border:1px solid #e6dede;border-radius:12px;padding:14px;background:#fff;margin:0 0 12px;min-width:0}#gdxk h4{font-size:15px;margin:0 0 6px}#gdxk .xk-l{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:#444;margin:0 0 6px}#gdxk .xk-l b{display:inline-block;width:16px;height:4px;border-radius:2px;margin-right:6px;vertical-align:3px}#gdxk .xk-h{position:relative}#gdxk svg{width:100%;height:auto;display:block}#gdxk .xk-t{position:absolute;top:6px;display:none;background:#fff;border:1px solid #d9d2d2;border-radius:8px;padding:8px 10px;font-size:13px;line-height:1.5;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.12);white-space:nowrap}#gdxk .xk-w{overflow-x:auto}#gdxk table{width:100%;border-collapse:collapse;font-size:14px;margin:0;font-variant-numeric:tabular-nums}#gdxk th,#gdxk td{border:0;border-bottom:1px solid #eee6e6;padding:6px 8px;text-align:right;background:#fff}#gdxk th{font-size:13px;color:#555;font-weight:600}#gdxk th:first-child,#gdxk td:first-child{text-align:left}#gdxk tr.sum td{font-weight:700;background:#faf6f6}@media(max-width:560px){#gdxk table{font-size:13px}#gdxk th,#gdxk td{padding:6px 4px}}</style>
+<div id="gdxk"><p class="xk-s">Số liệu gốc của Cục Hải quan, so sánh theo niên vụ cà phê Việt Nam (tháng 10 đến tháng 9 năm sau). Việt Nam xuất khẩu chủ yếu là robusta, nên lượng hàng ra nhiều hay ít ảnh hưởng trực tiếp tới giá robusta London.</p><div class="xk-o" id="xk-o"><div class="xk-i"><span>Đang tải số liệu…</span></div></div><div class="xk-r" id="xk-m"></div><div class="xk-c"><h4 id="xk-h"></h4><div class="xk-l" id="xk-l"></div><div class="xk-h" id="xk-g"><div id="xk-v"></div><div class="xk-t" id="xk-t"></div></div></div><div class="xk-c xk-w" id="xk-b"></div><p class="xk-s" id="xk-n"></p></div>
+<script>(function(){function E(i){return document.getElementById(i)}
+function so(v,d){return Number(v).toLocaleString("vi-VN",{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
+var MAU=["#c00000","#2a78d6","#eda100","#1baf7a"],MT=[10,11,12,1,2,3,4,5,6,7,8,9],CH={l:["Lượng","Lượng xuất khẩu (nghìn tấn)",1],v:["Trị giá","Trị giá xuất khẩu (triệu USD)",0],g:["Giá bình quân","Giá xuất khẩu bình quân (USD/tấn)",0]},ch="l",NV=[],D={};
+function nv(t){var y=+t.slice(0,4),m=+t.slice(5);return m>=10?y:y-1}
+function ten(y){return y+"/"+String(y+1).slice(2)}
+function gt(x){if(!x)return null;return ch==="l"?x[0]/1000:(ch==="v"?x[1]/1e6:x[1]/x[0])}
+function tong(y,k){var a=0,b=0,c=0;for(var i=0;i<k;i++){var x=D[y][i];if(x){a+=x[0];b+=x[1];c++}}return c===k?[a,b]:null}
+function pt(a,b){var p=(a/b-1)*100;return (p>=0?"tăng ":"giảm ")+so(Math.abs(p),1)+"%"}
+function dai(y){var k=0;while(k<12){if(!D[y][k])break;k++}return k}
+function the(a,b,c){return '<div class="xk-i"><span>'+a+"</span><b>"+b+"</b><span>"+c+"</span></div>"}
+function ve(){var m=E("xk-m");m.innerHTML="";["l","v","g"].forEach(function(k){var b=document.createElement("button");b.type="button";b.textContent=CH[k][0];if(k===ch)b.className="on";b.onclick=function(){ch=k;ve()};m.appendChild(b)});
+E("xk-h").textContent=CH[ch][1]+" theo tháng, từng niên vụ";
+E("xk-l").innerHTML=NV.map(function(y,i){return '<span><b style="background:'+MAU[i]+'"></b>'+ten(y)+"</span>"}).join("");
+var W=E("xk-v").getBoundingClientRect().width||800;if(W>1000)W=1000;var H=W>600?320:250,L=46,R=12,T=10,B=26,pw=W-L-R,ph=H-T-B,mx=0,mn=0;
+NV.forEach(function(y){D[y].forEach(function(x){var v=gt(x);if(v>mx)mx=v})});
+var p=Math.pow(10,Math.floor(Math.log(mx)/Math.LN10)),q=mx/p,st=(q>5?2:(q>2?1:(q>1?0.5:0.2)))*p,top=Math.ceil(mx/st)*st;
+function X(i){return L+pw*(i+0.5)/12}function Y(v){return T+ph-(v-mn)/(top-mn)*ph}
+var s='<svg viewBox="0 0 '+W+" "+H+'" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="#555" role="img" aria-label="'+CH[ch][1]+'">';
+for(var g=mn;g<=top+st/2;g+=st)s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(g).toFixed(1)+'" y2="'+Y(g).toFixed(1)+'" stroke="#e8e4e4"/><text x="'+(L-6)+'" y="'+(Y(g)+4).toFixed(1)+'" text-anchor="end">'+so(g)+"</text>";
+MT.forEach(function(t,i){s+='<text x="'+X(i).toFixed(1)+'" y="'+(H-7)+'" text-anchor="middle">'+(W>600?"Th "+t:t)+"</text>"});
+s+='<line id="xk-x" y1="'+T+'" y2="'+(T+ph)+'" stroke="#999" stroke-dasharray="3 3" visibility="hidden"/>';
+for(var j=NV.length-1;j>=0;j--){var d="",c="",w=j===0?3:2;D[NV[j]].forEach(function(x,i){var v=gt(x);if(v===null)return;d+=(d?"L":"M")+X(i).toFixed(1)+" "+Y(v).toFixed(1);c+='<circle cx="'+X(i).toFixed(1)+'" cy="'+Y(v).toFixed(1)+'" r="'+(j===0?5:4)+'" fill="'+MAU[j]+'" stroke="#fff" stroke-width="2"/>'});s+='<path d="'+d+'" fill="none" stroke="'+MAU[j]+'" stroke-width="'+w+'" stroke-linejoin="round"/>'+c}
+E("xk-v").innerHTML=s+"</svg>";
+var G=E("xk-g"),tt=E("xk-t");function an(){tt.style.display="none";E("xk-x").setAttribute("visibility","hidden")}
+G.onpointerleave=an;G.onpointermove=G.onpointerdown=function(e){var r=G.getBoundingClientRect(),k=W/r.width,i=Math.floor(((e.clientX-r.left)*k-L)/pw*12);if(i<0||i>11){an();return}var h="<b>Tháng "+MT[i]+"</b>";NV.forEach(function(y,n){var v=gt(D[y][i]);if(v!==null)h+='<br><span style="display:inline-block;width:10px;height:10px;border-radius:5px;margin-right:6px;background:'+MAU[n]+'"></span>'+ten(y)+": <b>"+so(v,CH[ch][2])+"</b>"});tt.innerHTML=h;tt.style.display="block";var x=X(i)/k,w=tt.offsetWidth;tt.style.left=(x+w+14>r.width?Math.max(0,x-w-10):x+10)+"px";var z=E("xk-x");z.setAttribute("x1",X(i));z.setAttribute("x2",X(i));z.setAttribute("visibility","visible")};
+var k0=dai(NV[0]),h='<table><thead><tr><th>Tháng</th>'+NV.map(function(y){return "<th>"+ten(y)+"</th>"}).join("")+"</tr></thead><tbody>";
+function hang(a,f,c){h+="<tr"+(c?' class="sum"':"")+"><td>"+a+"</td>"+NV.map(function(y){var v=f(y);return "<td>"+(v===null?"–":so(v,CH[ch][2]))+"</td>"}).join("")+"</tr>"}
+MT.forEach(function(t,i){hang("Th "+t,function(y){return gt(D[y][i])})});
+var ng=ch==="g"?"Bình quân ":"Cộng ";if(k0>1){if(k0<12)hang(ng+k0+" tháng đầu",function(y){return gt(tong(y,k0))},1)}hang(ng+"cả niên vụ",function(y){return gt(tong(y,12))},1);
+E("xk-b").innerHTML="<h4>"+CH[ch][1]+"</h4>"+h+"</tbody></table>"}
+fetch("/index.php/wp-json/wp/v2/pages?slug=du-lieu-ton-kho-ca-phe").then(function(r){return r.json()}).then(function(j){var K=JSON.parse(new DOMParser().parseFromString(j[0].content.rendered,"text/html").getElementById("gd-data").textContent).xk,a=K.thang;
+a.forEach(function(x){var y=nv(x[0]);if(!D[y])D[y]=[null,null,null,null,null,null,null,null,null,null,null,null];D[y][MT.indexOf(+x[0].slice(5))]=[x[1],x[2]]});
+NV=Object.keys(D).map(Number).filter(function(y){return D[y][0]}).sort(function(p,q){return q-p}).slice(0,4);
+var c=a[a.length-1],y=NV[0],i=MT.indexOf(+c[0].slice(5)),o=D[y-1][i],k=dai(y),A=tong(y,k),B=tong(y-1,k),h="";
+if(K.ky)h+=the("Từ 01 đến 15/"+K.ky.thang.slice(5)+"/"+K.ky.thang.slice(0,4)+" (sơ bộ)",so(K.ky.tan)+" tấn",so(K.ky.usd/1e6)+" triệu USD, bình quân "+so(K.ky.usd/K.ky.tan)+" USD/tấn");
+h+=the("Tháng "+c[0].slice(5)+"/"+c[0].slice(0,4),so(c[1])+" tấn","Cùng kỳ "+so(o[0])+" tấn, "+pt(c[1],o[0])+"; trị giá "+so(c[2]/1e6)+" triệu USD, "+pt(c[2],o[1]));
+h+=the("Niên vụ "+ten(y)+", "+k+" tháng đầu",so(A[0]/1000,1)+" nghìn tấn","Cùng kỳ niên vụ trước "+so(B[0]/1000,1)+" nghìn tấn, "+pt(A[0],B[0]));
+var F=tong(y-1,12),F2=D[y-2]?tong(y-2,12):null;if(F)h+=the("Cả niên vụ "+ten(y-1),so(F[0]/1e6,2)+" triệu tấn",so(F[1]/1e9,2)+" tỷ USD"+(F2?"; lượng "+pt(F[0],F2[0])+" so với niên vụ trước":""));
+E("xk-o").innerHTML=h;
+var sb=a.filter(function(x){return x[3]==="SB"}).map(function(x){return x[0].slice(5)+"/"+x[0].slice(0,4)});
+E("xk-n").innerHTML='Nguồn: <a href="'+K.nguon.replace(/"/g,"")+'" target="_blank" rel="noopener">Cục Hải quan, số liệu định kỳ</a>. Giá bình quân bằng trị giá chia cho lượng.'+(sb.length?" Số sơ bộ, có thể còn điều chỉnh: "+sb.join(", ")+".":"")+(K.cap?" Số liệu cập nhật ngày "+K.cap.split("-").reverse().join("/")+".":"");
+ve();var z;window.addEventListener("resize",function(){clearTimeout(z);z=setTimeout(ve,150)})}).catch(function(){E("xk-o").innerHTML='<div class="xk-i"><span>Chưa tải được số liệu, bạn vui lòng tải lại trang.</span></div>'})})();</script>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Top 10 quốc gia về cung cầu cà phê trong 20 năm</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<style>
+#gdtn{font-family:inherit;color:#222;margin:8px 0 24px}
+#gdtn .tp-row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+#gdtn .tp-row button{border:1px solid #d9d2d2;background:#fff;color:#222;border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer;font-family:inherit}
+#gdtn .tp-row button.on{background:#c00000;border-color:#c00000;color:#fff;font-weight:600}
+#gdtn .tp-m button.on{background:#1f2d3d;border-color:#1f2d3d}
+#gdtn .tp-sel{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;margin:10px 0}
+#gdtn .tp-sel select{padding:5px 8px;border:1px solid #cfd5dc;border-radius:6px;font-size:14px;background:#fff;color:#222}
+#gdtn .tp-box{border:1px solid #e6dede;border-radius:10px;padding:14px;background:#fff;margin:10px 0}
+#gdtn h4{margin:0 0 4px;font-size:17px}
+#gdtn .tp-sub{font-size:13px;color:#666;margin:0 0 10px;line-height:1.5}
+#gdtn .tp-bar{display:grid;grid-template-columns:30px 110px 1fr 92px;align-items:center;gap:8px;font-size:14px;margin:5px 0}
+#gdtn .tp-bar .rk{color:#888;text-align:right}
+#gdtn .tp-bar .tr{height:16px;background:#f1eeee;border-radius:4px;position:relative}
+#gdtn .tp-bar .tr i{position:absolute;left:0;top:0;height:16px;border-radius:4px}
+#gdtn .tp-bar .vl{text-align:right;font-weight:600;white-space:nowrap}
+#gdtn .tp-lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin:8px 0 0}
+#gdtn .tp-lg span{cursor:pointer;display:inline-flex;align-items:center;gap:5px}
+#gdtn .tp-lg span.off{opacity:.35}
+#gdtn .tp-lg b{width:11px;height:11px;border-radius:3px;display:inline-block}
+#gdtn svg{width:100%;height:auto;display:block}
+#gdtn .tp-note{font-size:13px;color:#666;margin:8px 0 0;line-height:1.5}
+@media(max-width:560px){#gdtn .tp-bar{grid-template-columns:22px 82px 1fr 70px;font-size:13px}}
+</style>
+<div id="gdtn">
+<div class="tp-row" id="gdtn-p"></div>
+<div class="tp-row tp-m" id="gdtn-m"></div>
+<div class="tp-sel">Giai đoạn: từ <select id="gdtn-a"></select> đến <select id="gdtn-b"></select></div>
+<div class="tp-box"><h4 id="gdtn-t1"></h4><p class="tp-sub" id="gdtn-s1"></p><div id="gdtn-bars"></div></div>
+<div class="tp-box"><h4 id="gdtn-t2"></h4><p class="tp-sub">Mỗi nước 2 cột: niên vụ đầu và niên vụ cuối của giai đoạn đã chọn ở trên.</p><div id="gdtn-ch"></div><div class="tp-lg" id="gdtn-lg"></div></div>
+<p class="tp-note" id="gdtn-nt"></p>
+</div>
+<script>
+(function(){
+var ID="gdtn";
+var DATA={"ca_phe":{"sx":{"top":{"Brazil":[2802,2346,3198,2688,3270,2952,3456,3432,3258,2964,3366,3126,3990,3630,4194,3486,3756,3978,3930,3780],"Việt Nam":[1170,1080,1019,1110,1165,1560,1590,1790,1644,1736,1602,1758,1824,1878,1740,1895,1698,1653,1740,1902],"Colombia":[730,751,520,486,512,459,596,724,798,840,876,830,832,846,804,708,642,766,888,750],"Indonesia":[450,480,600,630,560,478,714,714,628,726,636,624,636,642,642,635,642,489,642,742],"Ethiopia":[300,300,330,360,368,379,390,381,388,391,417,423,441,448,456,489,438,548,688,694],"Ấn Độ":[288,262,262,290,302,314,318,304,326,348,312,316,320,298,334,342,352,394,364,386],"Honduras":[208,218,194,213,238,336,284,264,306,318,451,456,426,312,390,288,342,303,312,332],"Uganda":[174,209,196,172,193,184,216,231,210,213,292,276,279,328,398,363,394,384,402,426],"Peru":[264,168,240,198,246,312,258,255,174,210,254,262,263,236,202,252,208,235,247,286],"Mexico":[270,261,273,249,240,258,279,237,191,138,198,240,213,222,212,224,213,231,236,245]},"khac":[1387,1388,1374,1391,1392,1457,1381,1271,1304,1262,1262,1278,1327,1301,1224,1221,1187,1180,1161,1188],"tong":[8043,7463,8205,7786,8484,8690,9481,9603,9228,9146,9665,9589,10551,10142,10596,9903,9872,10160,10609,10730]},"tt":{"top":{"EU":[2479,2578,2347,2944,2481,2715,2596,2488,2632,2646,2343,2524,2526,2416,2476,2513,2670,2377,2474,2494],"Mỹ":[1306,1309,1310,1284,1343,1377,1382,1429,1414,1505,1531,1533,1630,1563,1555,1602,1477,1413,1569,1533],"Brazil":[1003,1043,1082,1126,1165,1202,1207,1213,1225,1251,1298,1345,1392,1380,1337,1340,1347,1330,1318,1337],"Nhật Bản":[442,420,422,413,421,423,454,465,472,484,493,494,474,457,441,433,413,420,392,399],"Philippines":[85,79,104,135,170,220,264,215,254,373,420,393,368,367,395,431,388,395,371,392],"Canada":[214,232,224,245,255,250,254,276,270,273,273,285,293,290,300,320,307,299,305,303],"Nga":[252,256,200,237,261,232,248,254,243,264,284,268,297,278,250,243,255,255,267,274],"Indonesia":[107,103,113,116,99,128,169,152,174,190,192,214,258,294,267,285,286,286,292,289],"Ethiopia":[120,138,150,168,172,183,188,187,179,187,186,189,192,188,180,202,206,210,240,270],"Trung Quốc":[15,9,20,68,66,66,102,138,143,149,141,163,175,222,269,295,317,346,354,385]},"khac":[1437,1567,1581,1617,1698,1775,1741,1815,1824,1870,2147,2230,2357,2287,2256,2407,2460,2506,2724,2732],"tong":[7461,7734,7552,8352,8130,8570,8604,8633,8830,9191,9306,9638,9960,9741,9726,10073,10125,9837,10306,10408]},"xk":{"top":{"Brazil":[1756,1637,1888,1787,2101,1791,1840,2049,2194,2133,1985,1827,2486,2415,2740,2381,2169,2805,2685,2272],"Việt Nam":[1130,944,934,1120,1118,1470,1479,1697,1294,1744,1587,1794,1699,1640,1518,1741,1700,1464,1512,1710],"Colombia":[669,692,536,446,503,442,531,662,745,743,825,764,817,780,765,742,637,706,803,769],"Indonesia":[389,382,462,525,584,429,620,623,523,594,490,481,369,429,472,446,470,321,437,530],"Ấn Độ":[220,220,177,256,331,313,292,301,294,342,370,369,347,311,348,436,385,414,370,362],"Honduras":[202,206,183,192,234,317,269,236,286,300,430,434,415,294,361,279,319,283,298,302],"Uganda":[162,193,183,160,189,180,214,216,201,198,276,258,267,321,391,351,375,378,381,402],"Ethiopia":[180,168,180,195,194,188,210,197,210,204,231,234,250,248,280,290,235,338,446,418],"Peru":[252,160,230,189,233,308,246,246,165,198,242,251,258,223,200,244,200,240,234,273],"Guatemala":[239,235,229,233,224,230,226,190,184,183,200,208,216,193,222,201,181,192,179,179]},"khac":[1226,1246,1264,1303,1308,1413,1468,1338,1345,1392,1380,1432,1479,1485,1400,1505,1412,1466,1520,1540],"tong":[6425,6082,6266,6407,7018,7082,7394,7756,7442,8031,8016,8050,8602,8340,8696,8615,8082,8608,8865,8756]},"nk":{"top":{"EU":[2684,2634,2621,2672,2677,2637,2704,2679,2708,2769,2606,2671,2753,2668,2632,2797,2671,2639,2774,2790],"Mỹ":[1356,1340,1334,1252,1387,1430,1422,1495,1440,1511,1588,1486,1681,1504,1531,1622,1434,1410,1566,1530],"Nhật Bản":[424,408,427,407,454,401,504,472,487,492,482,463,499,437,429,445,390,414,382,395],"Canada":[214,232,224,245,255,250,254,276,270,273,273,285,293,290,300,320,307,299,305,303],"Philippines":[39,56,82,141,119,197,233,189,225,371,385,366,366,340,370,392,353,356,344,364],"Nga":[252,256,200,237,261,232,248,254,243,264,284,268,297,278,250,243,255,255,267,274],"Thụy Sĩ":[88,101,107,116,130,128,139,138,145,148,156,165,169,182,207,204,197,201,212,210],"Trung Quốc":[25,29,29,40,59,66,98,108,114,177,153,157,158,176,229,251,254,329,318,345],"Hàn Quốc":[86,97,105,104,115,107,110,130,138,148,164,159,166,179,180,204,190,201,202,192],"Algeria":[110,123,124,125,109,136,117,138,132,139,132,138,140,122,134,125,123,117,123,123]},"khac":[752,820,852,988,1087,1204,1267,1255,1259,1294,1525,1671,1788,1696,1667,1848,1860,1835,2002,2049],"tong":[6031,6095,6104,6328,6652,6788,7094,7134,7160,7585,7748,7829,8310,7871,7928,8452,8035,8056,8495,8576]}}};
+var PROD=[["ca_phe","Cà phê"]];
+var MET=[["sx","Sản xuất"],["tt","Tiêu thụ"],["xk","Xuất khẩu"],["nk","Nhập khẩu"]];
+var Y0=2006,N=20;
+var COL=["#c00000","#1f6fb2","#e08e0b","#2e8b57","#7a4fb5","#12a3a3","#d1478b","#7d7d7d","#8a5a2b","#4b6a1f","#222"];
+var cur="ca_phe",met="xk",hid={};
+var E=function(i){return document.getElementById(ID+"-"+i)};
+function f1(x){return x.toFixed(1).replace(".",",")}
+function f2(x){return x.toFixed(2).replace(".",",")}
+function nm(v){return v>=10?f1(v):f2(v)}
+var sa=E("a"),sb=E("b");
+for(var y=0;y<N;y++){var lab=(Y0+y)+"/"+String(Y0+y+1).slice(2);sa.add(new Option(lab,y));sb.add(new Option(lab,y))}
+sa.value=0;sb.value=N-1;
+function pills(){
+var p=E("p");p.innerHTML="";PROD.forEach(function(r){var b=document.createElement("button");b.type="button";b.textContent=r[1];b.className=r[0]===cur?"on":"";b.onclick=function(){cur=r[0];hid={};draw()};p.appendChild(b)});
+var m=E("m");m.innerHTML="";
+MET.forEach(function(r){if(DATA[cur][r[0]]){var b=document.createElement("button");b.type="button";b.textContent=r[1];b.className=r[0]===met?"on":"";b.onclick=function(){met=r[0];hid={};draw()};m.appendChild(b)}});
+}
+function rng(){var a=+sa.value,b=+sb.value;if(a>b){var t=a;a=b;b=t}return [a,b]}
+function sum(arr,a,b){var s=0;for(var i=a;i<=b;i++)s+=arr[i];return s}
+function draw(){
+if(!DATA[cur][met])met=DATA[cur].sx?"sx":"xk";
+pills();
+var D=DATA[cur][met],r=rng(),a=r[0],b=r[1];
+var mn=MET.filter(function(x){return x[0]===met})[0][1],pn=PROD.filter(function(x){return x[0]===cur})[0][1];
+var lab=(Y0+a)+"/"+String(Y0+a+1).slice(2)+" đến "+(Y0+b)+"/"+String(Y0+b+1).slice(2);
+var ks=Object.keys(D.top);
+var rows=ks.map(function(k,i){return {k:k,v:sum(D.top[k],a,b)/1000,c:COL[i]}});
+rows.sort(function(x,y){return y.v-x.v});
+var tot=sum(D.tong,a,b)/1000;var mx=rows[0].v;
+E("t1").textContent="Top 10 nước "+mn.toLowerCase()+" "+pn.toLowerCase()+" ("+lab+")";
+E("s1").textContent="Tổng cộng cả giai đoạn, đơn vị triệu tấn. Cột bên phải là tỷ trọng so với tổng thế giới.";
+var h="";var tt=0;
+rows.forEach(function(x,i){tt+=x.v;h+='<div class="tp-bar"><span class="rk">'+(i+1)+'</span><span>'+x.k+'</span><span class="tr"><i style="width:'+(x.v/mx*100)+'%;background:'+x.c+'"></i></span><span class="vl">'+nm(x.v)+' ('+f1(x.v/tot*100)+'%)</span></div>'});
+h+='<p class="tp-sub" style="margin:8px 0 0">Top 10 chiếm '+f1(tt/tot*100)+'% tổng thế giới ('+nm(tot)+' triệu tấn).</p>';
+E("bars").innerHTML=h;
+E("t2").textContent="So sánh "+mn.toLowerCase()+" "+pn.toLowerCase()+": niên vụ "+String(Y0+a)+"/"+String(Y0+a+1).slice(2)+" và "+String(Y0+b)+"/"+String(Y0+b+1).slice(2)+" (triệu tấn)";
+function GB(el,items,ca,cb){var W=el.getBoundingClientRect().width||640;if(W>760)W=760;var nar=W<600;var H=300;var L=40,R=8,T=18,B=nar?70:30,pw=W-L-R,ph=H-T-B;var mv=0;items.forEach(function(x){if(x.a>mv)mv=x.a;if(x.b>mv)mv=x.b});if(mv<=0)mv=1;var st=Math.pow(10,Math.floor(Math.log(mv)/Math.LN10));var nn=mv/st;var stp=nn>5?2*st:(nn>2?st:(nn>1?st/2:st/5));var top=Math.ceil(mv/stp)*stp;var gw=pw/items.length,bw=Math.min(gw*0.36,30);var s='<svg viewBox="0 0 '+W+' '+H+'" xmlns="http://www.w3.org/2000/svg" font-size="11" fill="#555">';for(var g=0;g<=top+stp/2;g+=stp){var yy=T+ph-g/top*ph;s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+yy+'" y2="'+yy+'" stroke="#e8e4e4"/><text x="'+(L-5)+'" y="'+(yy+4)+'" text-anchor="end">'+(stp<1?f1(g):Math.round(g))+'</text>'}items.forEach(function(x,i){var cx=L+gw*i+gw/2;[[x.a,ca,-1],[x.b,cb,1]].forEach(function(q){var v=q[0]>0?q[0]:0;var hh=v/top*ph;var bx=q[2]<0?cx-bw-1:cx+1;s+='<rect x="'+bx.toFixed(1)+'" y="'+(T+ph-hh).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+hh.toFixed(1)+'" rx="2" fill="'+q[1]+'"><title>'+x.k+': '+nm(v)+'</title></rect>';if(!nar){s+='<text x="'+(bx+bw/2).toFixed(1)+'" y="'+(T+ph-hh-3).toFixed(1)+'" text-anchor="middle" font-size="10">'+nm(v)+'</text>'}});var ty=T+ph+14;s+=nar?'<text transform="translate('+cx.toFixed(1)+','+ty+') rotate(-40)" text-anchor="end">'+x.k+'</text>':'<text x="'+cx.toFixed(1)+'" y="'+ty+'" text-anchor="middle">'+x.k+'</text>'});s+='</svg>';el.innerHTML=s}
+var la=String(Y0+a)+"/"+String(Y0+a+1).slice(2),lb=String(Y0+b)+"/"+String(Y0+b+1).slice(2);
+GB(E("ch"),rows.map(function(x){return {k:x.k,a:D.top[x.k][a]/1000,b:D.top[x.k][b]/1000}}),"#cfc6a8","#c00000");
+E("lg").innerHTML='<span><b style="background:#cfc6a8"></b>Niên vụ '+la+'</span><span><b style="background:#c00000"></b>Niên vụ '+lb+'</span>';
+E("nt").textContent="Nguồn: Bộ Nông nghiệp Mỹ (USDA), bộ số liệu cung cầu thế giới PSD, cũng là số liệu trong các bảng thế giới của báo cáo WASDE. Các niên vụ đã kết thúc là số USDA chốt cuối cùng; niên vụ 2025/26 là ước tính hiện tại. EU tính cả khối 27 nước, xuất nhập khẩu không gồm thương mại nội khối. Cà phê quy đổi từ bao 60 kg ra tấn. Nội dung tham khảo, không phải khuyến nghị đầu tư.";
+}
+sa.onchange=draw;sb.onchange=draw;
+var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(draw,150)});
+draw();
+})();
+</script>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Dòng chảy thương mại cà phê: xuất đi đâu, nhập từ đâu</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<style>
+#gdfn{font-family:inherit;color:#222;margin:8px 0 24px}
+#gdfn .fl-row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+#gdfn .fl-row button{border:1px solid #d9d2d2;background:#fff;color:#222;border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer;font-family:inherit}
+#gdfn .fl-row button.on{background:#c00000;border-color:#c00000;color:#fff;font-weight:600}
+#gdfn .fl-m button.on{background:#1f2d3d;border-color:#1f2d3d}
+#gdfn .fl-sel{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;margin:10px 0}
+#gdfn .fl-sel select{padding:5px 8px;border:1px solid #cfd5dc;border-radius:6px;font-size:14px;background:#fff;color:#222}
+#gdfn .fl-box{border:1px solid #e6dede;border-radius:10px;padding:14px;background:#fff;margin:10px 0}
+#gdfn h4{margin:0 0 4px;font-size:17px}
+#gdfn .fl-sub{font-size:13px;color:#666;margin:0 0 10px;line-height:1.5}
+#gdfn .fl-bar{display:grid;grid-template-columns:26px 110px 1fr 100px;align-items:center;gap:8px;font-size:14px;margin:5px 0}
+#gdfn .fl-bar .rk{color:#888;text-align:right}
+#gdfn .fl-bar .tr{height:16px;background:#f1eeee;border-radius:4px;position:relative}
+#gdfn .fl-bar .tr i{position:absolute;left:0;top:0;height:16px;border-radius:4px}
+#gdfn .fl-bar .vl{text-align:right;font-weight:600;white-space:nowrap}
+#gdfn .fl-lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin:8px 0 0}
+#gdfn .fl-lg span{display:inline-flex;align-items:center;gap:5px}
+#gdfn .fl-lg b{width:11px;height:11px;border-radius:3px;display:inline-block}
+#gdfn svg{width:100%;height:auto;display:block}
+#gdfn .fl-note{font-size:13px;color:#666;margin:8px 0 0;line-height:1.5}
+@media(max-width:560px){#gdfn .fl-bar{grid-template-columns:20px 84px 1fr 78px;font-size:13px}}
+</style>
+<div id="gdfn">
+<div class="fl-row" id="gdfn-p"></div>
+<div class="fl-row fl-m" id="gdfn-m"></div>
+<div class="fl-sel"><span id="gdfn-rl"></span> <select id="gdfn-r"></select> Giai đoạn: từ <select id="gdfn-a"></select> đến <select id="gdfn-b"></select></div>
+<div class="fl-box"><h4 id="gdfn-t1"></h4><p class="fl-sub" id="gdfn-s1"></p><div id="gdfn-bars"></div></div>
+<div class="fl-box"><h4 id="gdfn-t2"></h4><p class="fl-sub">Mỗi đối tác 2 cột: năm đầu và năm cuối của giai đoạn đã chọn ở trên (triệu tấn).</p><div id="gdfn-ch"></div><div class="fl-lg" id="gdfn-lg"></div></div>
+<p class="fl-note" id="gdfn-nt"></p>
+</div>
+<script>
+(function(){
+var ID="gdfn";
+var DATA={"ca_phe":{"X":{"76":{"n":"Brazil","t":[1356,1481,1493,1577,1644,1794,1794,1506,1700,1988,2007,1826,1649,1829,2233,2379,2288,2135,2121,2773],"p":{"Mỹ":[249,287,274,278,325,365,399,289,336,401,437,358,332,322,440,430,446,432,324,454],"Đức":[267,307,301,311,364,386,362,290,328,398,386,371,329,324,384,441,404,404,305,441],"Ý":[153,153,161,174,148,166,159,153,162,165,184,173,168,184,216,181,174,200,184,233],"Bỉ":[63,68,77,137,119,123,133,104,123,180,137,124,103,132,151,225,176,176,132,262],"Nhật Bản":[109,121,113,107,112,124,136,134,146,141,132,134,108,121,148,121,149,103,122,137],"Tây Ban Nha":[44,48,49,62,51,53,52,35,44,60,46,41,39,39,48,52,57,64,56,94],"Pháp":[49,53,48,40,41,41,38,32,40,42,44,45,42,45,49,50,47,42,47,41],"Thổ Nhĩ Kỳ":[12,13,16,12,17,20,17,22,33,38,49,47,52,57,68,81,59,57,77,82]},"o":[410,431,454,456,467,516,498,447,488,563,592,533,476,605,729,798,776,657,874,1029]},"170":{"n":"Colombia","t":[617,603,638,605,461,413,437,401,548,623,718,740,721,723,769,706,701,643,592,668],"p":{"Mỹ":[223,215,226,227,192,164,188,168,242,262,298,306,319,326,339,292,293,282,244,266],"Nhật Bản":[89,85,77,76,74,81,57,43,64,57,77,72,70,62,63,58,48,43,34,33],"Đức":[85,83,88,65,27,17,23,22,39,52,59,70,53,58,65,60,54,44,41,47],"Canada":[39,34,32,34,30,33,31,31,36,45,47,56,54,58,60,52,56,49,39,51],"Bỉ":[39,32,46,41,30,31,34,31,41,48,55,43,35,36,37,50,53,46,41,52],"Hàn Quốc":[10,10,11,13,14,14,17,12,14,20,20,28,26,26,28,32,30,27,28,28],"Anh":[18,21,25,28,19,14,24,20,18,23,18,20,22,16,15,15,17,14,10,11],"Ý":[25,23,24,23,10,6,7,6,9,16,21,23,20,18,20,16,15,12,12,11]},"o":[89,100,109,98,65,53,56,68,85,100,123,122,122,123,142,131,135,126,143,169]},"360":{"n":"Indonesia","t":[446,414,321,469,511,434,346,449,534,385,502,415,468,280,359,379,387,438,280,317],"p":{"Mỹ":[84,86,66,66,72,63,48,70,66,58,66,67,63,52,59,54,58,56,37,44],"Đức":[79,60,43,90,79,64,26,51,60,38,48,43,45,13,18,21,13,37,9,16],"Nhật Bản":[50,67,52,53,54,59,59,51,42,41,41,35,30,30,26,23,27,19,15,15],"Malaysia":[8,10,13,17,18,26,26,34,42,31,39,40,43,39,37,39,31,28,25,31],"Ý":[31,28,20,30,36,27,27,29,38,30,43,36,38,28,35,27,25,24,18,7],"Ai Cập":[10,12,5,10,10,12,10,18,18,16,21,21,24,29,34,33,49,37,32,31],"Anh":[16,12,9,15,16,24,15,16,21,14,21,18,22,8,19,21,12,21,4,4],"Bỉ":[13,5,5,37,34,17,19,15,21,14,6,12,13,6,16,15,14,22,3,21]},"o":[155,134,108,151,192,142,116,165,226,143,217,143,190,75,115,146,158,194,137,148]},"699":{"n":"Ấn Độ","t":[158,190,147,157,127,137,233,217,229,197,211,251,264,231,234,207,264,271,233,256],"p":{"Ý":[52,63,50,53,44,48,64,75,81,67,74,86,77,75,71,58,67,60,51,74],"Đức":[17,26,11,16,10,18,38,23,30,29,25,32,39,27,36,32,33,42,34,41],"Bỉ":[9,15,10,12,8,10,22,20,18,14,15,21,17,18,19,22,29,28,18,18],"Jordan":[2,3,4,4,4,6,7,7,10,8,8,9,9,9,9,8,14,16,11,6],"Tây Ban Nha":[10,11,9,9,7,5,13,8,7,5,6,9,9,7,5,5,6,5,5,5],"Slovenia":[8,7,5,4,4,3,7,13,12,9,10,12,7,7,6,5,3,4,4,2],"Libya":[1,1,2,2,2,2,2,5,7,6,7,7,10,6,7,8,11,9,13,12],"Hy Lạp":[5,6,6,5,5,3,6,6,6,5,7,8,5,6,6,5,8,7,6,5]},"o":[54,58,50,52,43,42,74,60,58,54,59,67,91,76,75,64,93,100,91,93]},"704":{"n":"Việt Nam","t":[503,981,1232,1061,1184,1218,1260,1711,1269,1646,1284,1705,1466,874,1422,1241,1200,1393,1077,0],"p":{"Đức":[52,151,177,136,136,151,136,208,185,249,191,272,217,132,231,215,223,222,156,0],"Mỹ":[67,131,135,106,128,153,140,202,139,162,154,232,179,97,141,137,126,123,89,0],"Khu vực khác":[76,115,125,104,112,172,247,305,149,229,99,60,169,0,0,0,0,0,0,0],"Ý":[37,53,91,86,96,76,84,104,83,118,105,135,124,73,140,139,128,139,116,0],"Tây Ban Nha":[37,75,96,74,82,81,63,106,97,112,116,115,102,66,133,91,65,93,69,0],"Nhật Bản":[18,35,47,59,57,53,51,76,77,73,81,101,86,54,95,95,105,98,79,0],"Bỉ":[13,22,46,88,132,59,95,62,45,108,61,86,65,40,73,69,60,122,50,0],"Nga":[1,11,18,20,16,28,26,34,37,47,43,57,41,44,80,60,75,96,70,0]},"o":[202,388,497,388,425,445,418,614,457,548,434,647,483,368,529,435,418,500,448,0]}},"M":{"97":{"n":"EU","t":[2551,2704,2772,2785,2736,2807,2799,2837,2863,2887,2875,3043,2918,3074,3151,2888,2894,3049,2743,2977],"p":{"Brazil":[736,779,798,834,888,907,882,764,805,918,944,923,842,901,982,933,1033,1043,921,1210],"Việt Nam":[449,545,617,512,508,544,546,720,664,706,639,738,672,770,736,642,549,661,652,557],"Honduras":[89,121,108,136,144,156,151,189,171,165,175,193,211,228,236,216,191,158,169,152],"Colombia":[223,245,255,240,133,91,109,102,133,169,181,195,188,173,181,154,143,125,113,138],"Uganda":[98,70,94,120,129,105,110,97,127,131,126,123,149,161,146,166,212,214,206,193],"Ấn Độ":[95,117,112,101,83,115,162,141,128,133,122,141,148,157,140,108,123,152,118,140],"Peru":[96,127,117,132,132,145,150,157,149,116,110,123,119,128,120,96,85,130,83,110],"Indonesia":[188,146,103,166,178,159,120,120,167,118,148,123,141,65,86,77,86,105,68,46]},"o":[577,554,568,544,541,585,569,547,519,431,430,484,448,491,524,496,472,461,413,431]},"124":{"n":"Canada","t":[249,194,199,192,193,216,227,225,229,254,239,250,265,262,278,257,276,285,263,282],"p":{"Mỹ":[46,56,67,57,64,71,72,69,69,79,62,57,53,50,50,49,48,50,51,48],"Colombia":[65,42,40,49,36,37,36,34,39,49,51,54,65,64,65,61,66,63,56,66],"Brazil":[37,26,27,23,27,31,32,30,34,43,43,46,48,50,54,48,54,56,43,59],"Guatemala":[29,17,20,17,17,20,19,20,23,21,22,25,25,25,26,22,24,24,24,23],"Peru":[12,9,9,8,6,9,10,11,8,9,11,11,13,15,14,13,12,19,14,21],"Honduras":[7,3,2,4,3,3,7,9,5,6,7,9,12,10,12,13,17,13,17,16],"Việt Nam":[11,8,4,3,4,5,6,8,6,7,7,6,6,5,6,6,8,10,9,7],"Nicaragua":[4,4,2,4,5,6,5,6,5,8,6,10,7,5,7,8,7,8,6,7]},"o":[38,29,28,27,31,34,40,38,40,32,30,32,36,38,44,37,40,42,43,35]},"392":{"n":"Nhật Bản","t":[418,428,396,394,397,417,423,387,464,417,442,443,414,410,446,399,410,398,363,366],"p":{"Brazil":[113,117,117,97,111,124,132,122,158,135,141,138,118,112,156,117,146,112,125,130],"Việt Nam":[28,31,45,55,58,55,53,76,80,79,82,99,89,100,89,101,101,106,100,99],"Colombia":[94,87,74,85,77,79,65,47,61,62,79,68,73,65,63,61,48,47,34,36],"Indonesia":[57,64,51,52,52,59,62,48,46,42,42,35,32,30,25,24,25,19,16,16],"Guatemala":[33,28,25,35,33,34,38,29,38,25,32,37,30,24,29,27,20,21,22,19],"Ethiopia":[30,39,29,8,1,10,8,11,24,23,19,19,28,27,35,25,20,28,16,21],"Tanzania":[10,10,6,8,14,11,11,11,12,12,11,12,8,15,16,11,14,17,12,12],"Honduras":[6,8,6,8,6,6,8,6,8,8,6,3,5,7,8,8,10,16,11,7]},"o":[47,44,43,46,45,39,46,37,37,31,30,32,31,30,25,25,26,32,27,26]},"608":{"n":"Philippines","t":[26,10,23,19,32,27,24,32,26,10,16,45,25,42,37,26,20,24,50,54],"p":{"Việt Nam":[21,7,17,11,18,21,22,22,20,7,9,41,21,39,31,22,16,19,39,41],"Indonesia":[3,3,5,8,14,5,2,9,6,1,6,2,1,1,3,2,2,2,7,9],"Malaysia":[0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,1,1,2,2],"Singapore":[0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0],"Brazil":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1],"Trung Quốc":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"Mỹ":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"Thụy Sĩ":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]},"o":[2,0,1,0,0,1,0,1,0,2,0,0,1,0,2,2,1,1,1,1]},"842":{"n":"Mỹ","t":[1768,1321,1356,1586,1306,1344,1452,1446,1493,1525,1539,1604,1624,1582,1695,1525,1580,1625,1389,1477],"p":{"Brazil":[335,276,285,306,326,365,405,322,350,426,455,389,359,366,463,451,465,474,344,454],"Colombia":[410,231,242,325,202,176,209,177,250,273,319,310,341,336,351,297,299,304,256,270],"Việt Nam":[114,167,194,124,171,229,201,260,223,226,171,266,234,210,171,158,144,142,143,97],"Guatemala":[194,99,109,149,104,79,95,107,102,83,71,61,77,83,84,71,89,88,77,79],"Mexico":[93,78,76,87,84,67,86,106,100,70,61,48,63,67,61,60,70,84,72,64],"Indonesia":[129,101,67,97,79,81,59,80,80,67,73,72,74,58,62,55,53,67,42,40],"Honduras":[41,26,42,54,27,22,40,62,45,53,58,75,85,68,88,73,102,70,96,86],"Peru":[55,51,55,68,51,53,63,52,52,52,47,67,64,63,63,57,40,63,54,71]},"o":[397,292,286,376,262,272,294,280,291,275,284,316,327,331,352,303,318,333,305,316]}}}};
+var PROD=[["ca_phe","Cà phê"]];
+var Y0=2005,N=20;
+var COL=["#c00000","#1f6fb2","#e08e0b","#2e8b57","#7a4fb5","#12a3a3","#d1478b","#8a5a2b","#b9b3b3"];
+var cur=PROD[0][0],fl="X",rep="";
+var E=function(i){return document.getElementById(ID+"-"+i)};
+function f1(x){return x.toFixed(1).replace(".",",")}
+function nm(v){return v>=10?f1(v):(v>=1?v.toFixed(2).replace(".",","):v.toFixed(3).replace(".",","))}
+var sa=E("a"),sb=E("b"),sr=E("r");
+for(var y=0;y<N;y++){sa.add(new Option(String(Y0+y),y));sb.add(new Option(String(Y0+y),y))}
+sa.value=0;sb.value=N-1;
+function sum(arr,a,b){var s=0;for(var i=a;i<=b;i++)s+=arr[i];return s}
+function reps(){var o=DATA[cur][fl];return Object.keys(o).sort(function(x,y){return sum(o[y].t,0,N-1)-sum(o[x].t,0,N-1)})}
+function fillRep(){var rs=reps();sr.innerHTML="";rs.forEach(function(k){sr.add(new Option(DATA[cur][fl][k].n,k))});if(rs.indexOf(rep)<0)rep=rs[0];sr.value=rep}
+function pills(){
+var p=E("p");p.innerHTML="";PROD.forEach(function(r){var b=document.createElement("button");b.type="button";b.textContent=r[1];b.className=r[0]===cur?"on":"";b.onclick=function(){cur=r[0];fillRep();draw()};p.appendChild(b)});
+var m=E("m");m.innerHTML="";
+[["X","Xuất khẩu đi đâu"],["M","Nhập khẩu từ đâu"]].forEach(function(r){var b=document.createElement("button");b.type="button";b.textContent=r[1];b.className=r[0]===fl?"on":"";b.onclick=function(){fl=r[0];fillRep();draw()};m.appendChild(b)});
+}
+function draw(){
+pills();
+E("rl").textContent=fl==="X"?"Nước xuất khẩu:":"Nước nhập khẩu:";
+var a=+sa.value,b=+sb.value;if(a>b){var t=a;a=b;b=t}
+var D=DATA[cur][fl][rep];
+var pn=PROD.filter(function(x){return x[0]===cur})[0][1].toLowerCase();
+var rn=D.n;
+var lab=(Y0+a)+" đến "+(Y0+b);
+var ks=Object.keys(D.p);
+var rows=ks.map(function(k,i){return {k:k,v:sum(D.p[k],a,b)/1000,c:COL[i]}});
+rows.push({k:"Các nước khác",v:sum(D.o,a,b)/1000,c:COL[8]});
+var tot=sum(D.t,a,b)/1000;
+var mx=0;rows.forEach(function(x){if(x.v>mx)mx=x.v});if(mx<=0)mx=1;
+if(tot<=0)tot=1;
+E("t1").textContent=fl==="X"?rn+" xuất khẩu "+pn+" đi đâu ("+lab+")":rn+" nhập khẩu "+pn+" từ đâu ("+lab+")";
+E("s1").textContent="Tổng cả giai đoạn, đơn vị triệu tấn, kèm tỷ trọng trong tổng "+(fl==="X"?"xuất khẩu":"nhập khẩu")+" của "+rn+" ("+nm(tot)+" triệu tấn).";
+var h="";
+rows.forEach(function(x,i){h+='<div class="fl-bar"><span class="rk">'+(i<rows.length-1?(i+1):"")+'</span><span>'+x.k+'</span><span class="tr"><i style="width:'+(x.v/mx*100)+'%;background:'+x.c+'"></i></span><span class="vl">'+nm(x.v)+' ('+f1(x.v/tot*100)+'%)</span></div>'});
+E("bars").innerHTML=h;
+E("t2").textContent="So sánh "+(fl==="X"?"xuất khẩu":"nhập khẩu")+" "+pn+" của "+rn+" theo đối tác: năm "+String(Y0+a)+" và "+String(Y0+b)+" (triệu tấn)";
+function GB(el,items,ca,cb){var W=el.getBoundingClientRect().width||640;if(W>760)W=760;var nar=W<600;var H=300;var L=40,R=8,T=18,B=nar?70:30,pw=W-L-R,ph=H-T-B;var mv=0;items.forEach(function(x){if(x.a>mv)mv=x.a;if(x.b>mv)mv=x.b});if(mv<=0)mv=1;var st=Math.pow(10,Math.floor(Math.log(mv)/Math.LN10));var nn=mv/st;var stp=nn>5?2*st:(nn>2?st:(nn>1?st/2:st/5));var top=Math.ceil(mv/stp)*stp;var gw=pw/items.length,bw=Math.min(gw*0.36,30);var s='<svg viewBox="0 0 '+W+' '+H+'" xmlns="http://www.w3.org/2000/svg" font-size="11" fill="#555">';for(var g=0;g<=top+stp/2;g+=stp){var yy=T+ph-g/top*ph;s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+yy+'" y2="'+yy+'" stroke="#e8e4e4"/><text x="'+(L-5)+'" y="'+(yy+4)+'" text-anchor="end">'+(stp<1?f1(g):Math.round(g))+'</text>'}items.forEach(function(x,i){var cx=L+gw*i+gw/2;[[x.a,ca,-1],[x.b,cb,1]].forEach(function(q){var v=q[0]>0?q[0]:0;var hh=v/top*ph;var bx=q[2]<0?cx-bw-1:cx+1;s+='<rect x="'+bx.toFixed(1)+'" y="'+(T+ph-hh).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+hh.toFixed(1)+'" rx="2" fill="'+q[1]+'"><title>'+x.k+': '+nm(v)+'</title></rect>';if(!nar){s+='<text x="'+(bx+bw/2).toFixed(1)+'" y="'+(T+ph-hh-3).toFixed(1)+'" text-anchor="middle" font-size="10">'+nm(v)+'</text>'}});var ty=T+ph+14;s+=nar?'<text transform="translate('+cx.toFixed(1)+','+ty+') rotate(-40)" text-anchor="end">'+x.k+'</text>':'<text x="'+cx.toFixed(1)+'" y="'+ty+'" text-anchor="middle">'+x.k+'</text>'});s+='</svg>';el.innerHTML=s}
+var la=String(Y0+a),lb=String(Y0+b);
+GB(E("ch"),rows.map(function(x){var o=x.k==="Các nước khác";return {k:x.k,a:(o?D.o[a]:D.p[x.k][a])/1000,b:(o?D.o[b]:D.p[x.k][b])/1000}}),"#cfc6a8","#c00000");
+E("lg").innerHTML='<span><b style="background:#cfc6a8"></b>Năm '+la+'</span><span><b style="background:#c00000"></b>Năm '+lb+'</span>';
+E("nt").textContent="Nguồn: UN Comtrade, thống kê hải quan theo năm dương lịch, khối lượng tịnh. EU tính cả khối, không gồm thương mại nội khối. Nhóm Các nước khác là phần còn lại ngoài top 8 đối tác. Một số nước báo cáo thiếu một vài năm nên cột năm đó có thể thấp. Cà phê gồm nhân xanh và rang (HS 0901). Nội dung tham khảo, không phải khuyến nghị đầu tư.";
+}
+sr.onchange=function(){rep=sr.value;draw()};sa.onchange=draw;sb.onchange=draw;
+var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(draw,150)});
+fillRep();draw();
+})();
+</script>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<div class="gd-chuyen" style="border:1px solid #e6dede;border-left:4px solid #c00000;border-radius:10px;padding:14px 16px;margin:10px 0 26px;background:#fffafa"><div style="font-weight:700;font-size:17px;margin:0 0 4px">Phân tích định lượng giá cà phê</div><div style="font-size:14px;color:#444;line-height:1.55;margin:0 0 8px">Diễn biến giá Arabica, Robusta qua các đợt El Niño, La Niña từ 1970 đã chuyển sang trang riêng.</div><a href="/gia-ca-phe/phan-tich-dinh-luong/#dinh-luong-enso" style="color:#c00000;font-weight:600">Xem trang Phân tích định lượng giá cà phê →</a></div>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="tuyen-van-chuyen">Tuyến vận chuyển và cảng quan trọng: cà phê</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<div class="gdtd" id="gdtd-nlcn"><style>.gdtd{overflow-x:auto;margin:8px 0 24px}.gdtd table{border-collapse:collapse;width:100%;font-size:14px;min-width:620px}.gdtd th,.gdtd td{padding:8px;border-bottom:1px solid #eee;text-align:left;vertical-align:top;line-height:1.5}.gdtd th{background:#faf7f7;font-weight:600;color:#444}.gdtd td:first-child{width:30%}.gdtd td:nth-child(2){width:22%}.gdtd p{font-size:13px;color:#666;margin:8px 0 0}</style><table><tr><th>Tuyến, cảng</th><th>Hàng hóa chính</th><th>Vai trò và rủi ro</th></tr><tr><td><b>Santos (Brazil)</b></td><td>Cà phê arabica</td><td>Cảng xuất khẩu cà phê lớn nhất thế giới; tắc nghẽn ở Santos thường kéo giá arabica tăng.</td></tr><tr><td><b>Vitória (Brazil)</b></td><td>Cà phê conilon (robusta Brazil)</td><td>Cửa ngõ của bang Espírito Santo, vùng trồng conilon chính.</td></tr><tr><td><b>Cát Lái, Cái Mép – Thị Vải (TP.HCM, Bà Rịa – Vũng Tàu)</b></td><td>Cà phê robusta</td><td>Phần lớn cà phê Việt Nam (nước xuất khẩu robusta lớn nhất) đi qua cụm cảng này.</td></tr><tr><td><b>Panjang (Lampung, Indonesia)</b></td><td>Cà phê robusta</td><td>Cảng xuất robusta chính của Indonesia.</td></tr><tr><td><b>Buenaventura, Cartagena (Colombia)</b></td><td>Cà phê arabica</td><td>Cửa ngõ cà phê Colombia ra Thái Bình Dương và Đại Tây Dương.</td></tr><tr><td><b>Kho đạt chuẩn sàn ICE (Antwerp, Hamburg, Bremen, Trieste, Barcelona, New Orleans, Houston, New York)</b></td><td>Cà phê arabica</td><td>Tồn kho chứng nhận tại các kho này là chỉ báo cung ngắn hạn theo dõi hằng ngày.</td></tr><tr><td><b>Kênh Suez, Biển Đỏ, eo Malacca</b></td><td>Cà phê châu Á sang châu Âu</td><td>Khi Biển Đỏ mất an toàn, tàu vòng qua châu Phi làm chậm hàng về châu Âu, tồn kho ICE châu Âu giảm.</td></tr></table><p>Gián đoạn tại các điểm này (thời tiết, mực nước sông, xung đột, đình công) thường làm tăng cước vận tải, kéo dài thời gian giao hàng và đẩy giá kỳ hạn tăng. Nội dung tham khảo.</p></div>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="cot-nlcn">Vị thế COT: cà phê arabica và robusta</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<style>
+.gdcot{font-family:inherit;color:#222;margin:8px 0 24px}
+.gdcot .c-sub{font-size:13px;color:#666;margin:0 0 10px;line-height:1.5}
+.gdcot .c-box{border:1px solid #e6dede;border-radius:10px;padding:14px;background:#fff}
+.gdcot .c-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.gdcot .c-row button{border:1px solid #d9d2d2;background:#fff;color:#222;border-radius:999px;padding:6px 13px;font-size:14px;cursor:pointer;font-family:inherit}
+.gdcot .c-row button.on{background:#c00000;border-color:#c00000;color:#fff;font-weight:600}
+.gdcot .c-sum{font-size:14px;line-height:1.6;margin:6px 0 10px}
+.gdcot svg{width:100%;height:auto;display:block}
+.gdcot .c-lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin:6px 0}
+.gdcot .c-lg b{width:11px;height:11px;border-radius:3px;display:inline-block;margin-right:5px;vertical-align:-1px}
+.gdcot .c-tw{overflow-x:auto}
+.gdcot table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
+.gdcot th,.gdcot td{padding:6px 8px;border-bottom:1px solid #eee;text-align:right;white-space:nowrap}
+.gdcot th:first-child,.gdcot td:first-child{text-align:left}
+.gdcot th{background:#faf7f7;font-weight:600;color:#444}
+.gdcot .up{color:#0a7a3d}.gdcot .dn{color:#c00000}
+.gdcot .c-note{font-size:13px;color:#666;margin:8px 0 0;line-height:1.55}
+</style>
+<div class="gdcot" id="gdcot-nlcn">
+<div class="c-box">
+<h4 data-r="tt" style="margin:0 0 4px;font-size:17px">Cà phê</h4>
+<p class="c-sub" data-r="sub">Báo cáo Commitments of Traders của Ủy ban Giao dịch Hàng hóa Tương lai Mỹ (CFTC). Từ 16/12/2026 CFTC công bố 2 kỳ mỗi tuần: số liệu chốt thứ Hai công bố tối thứ Tư, số liệu chốt thứ Tư công bố tối thứ Sáu (giờ Mỹ, tức sáng thứ Năm và sáng thứ Bảy giờ Việt Nam). Vị thế ròng = mua trừ bán, đơn vị hợp đồng.</p>
+<p class="c-sum" data-r="sum">Đang tải số liệu…</p>
+<div data-r="ch"></div>
+<div class="c-lg" data-r="lg"><span><b style="background:#2f6db3"></b>Quỹ đầu cơ (Managed Money) ròng</span><span><b style="background:#8a8080"></b>Nhà sản xuất, thương mại ròng</span><span><b style="background:#e0a100"></b>Swap dealer ròng</span></div>
+<div class="c-tw" data-r="tb"></div>
+<p class="c-note" data-r="note">Quỹ đầu cơ (Managed Money): quỹ đầu tư, CTA, thường theo xu hướng giá. Nhà sản xuất, thương mại: doanh nghiệp sản xuất, chế biến, kinh doanh hàng thật, thường bán để phòng hộ. Vị thế ròng của quỹ đầu cơ ở mức cực trị (rất cao hoặc rất thấp so với 2 năm) thường đi kèm rủi ro đảo chiều.</p>
+</div>
+</div>
+<script>
+(function(){
+var NH="nlcn",K=["arabica","robusta"],R=document.getElementById("gdcot-"+NH);if(!R){return}
+function Q(k){return R.querySelector('[data-r="'+k+'"]')}
+function nf(n){return Number(n).toLocaleString("vi-VN")}
+function sg(n){return (n>0?"+":"")+nf(n)}
+function cl(n){return n>0?"up":(n<0?"dn":"")}
+function dm(s){return s.slice(8,10)+"/"+s.slice(5,7)+"/"+s.slice(0,4)}
+function df(a,b){return a.map(function(v,k){return (v==null||b[k]==null)?null:v-b[k]})}
+function nn(a){return a.filter(function(v){return v!=null})}
+var IMS="I"+String.fromCharCode(38)+"M Smith";
+fetch("/index.php/wp-json/wp/v2/pages?slug=du-lieu-cot").then(function(r){return r.json()}).then(function(a){
+var doc=new DOMParser().parseFromString(a[0].content.rendered,"text/html");var D=JSON.parse(doc.getElementById("gd-data").textContent);
+var SP=D.sp.filter(function(s){return K?K.indexOf(s[0])>=0:s[2]===NH});
+if(K){SP.sort(function(p,q){return K.indexOf(p[0])-K.indexOf(q[0])})}
+if(!SP.length){Q("sum").textContent="Chưa có số liệu COT cho nhóm này.";return}
+var BOX=R.querySelector(".c-box"),BS=[BOX];SP.slice(1).forEach(function(){var c=BOX.cloneNode(true);c.style.marginTop="14px";R.appendChild(c);BS.push(c)});
+SP.forEach(function(S,ix){
+var cur=S[0],Rb=BS[ix];function Q(k){return Rb.querySelector('[data-r="'+k+'"]')}
+var SUB=Q("sub").innerHTML,NOTE=Q("note").innerHTML;
+var SUBR="Cà phê robusta: báo cáo Commitments of Traders của ICE Futures Europe (gồm hợp đồng tương lai và quyền chọn), số liệu chốt thứ Ba, công bố tối thứ Sáu (sáng thứ Bảy giờ Việt Nam). Vị thế ròng = mua trừ bán, đơn vị lô 10 tấn.";
+var NOTER=NOTE+' Nguồn: <a href="https://www.ice.com/report/122" target="_blank" rel="noopener">ICE Futures Europe, Commitments of Traders</a>. Các tuần ICE chưa công bố: vị thế ròng quỹ đầu cơ theo báo cáo thị trường cà phê của <a href="https://www.iandmsmith.com/" target="_blank" rel="noopener">'+IMS+'</a>.';
+function ve(){
+var tbr=cur==="robusta";Q("sub").innerHTML=tbr?SUBR:SUB;Q("note").innerHTML=tbr?NOTER:NOTE;
+var x=D.d[cur],n=x.d.length,i=n-1,t=SP.filter(function(s){return s[0]===cur})[0][1],IM=x.im||[];
+var mm=x.mm||df(x.mml,x.mms),pm=df(x.pml,x.pms),sw=df(x.swl,x.sws);
+var j=i;while(j>0){if(x.oi[j]!=null){break}j--}
+var j0=j-1;while(j0>0){if(x.oi[j0]!=null){break}j0--}
+var mmn=nn(mm),mx=Math.max.apply(null,mmn),mn=Math.min.apply(null,mmn),pct=mx===mn?50:Math.round((mm[i]-mn)/(mx-mn)*100);
+var s="Số liệu chốt "+dm(x.d[i])+": quỹ đầu cơ "+(mm[i]>=0?"mua ròng ":"bán ròng ")+nf(Math.abs(mm[i]))+" hợp đồng "+t+" (kỳ trước "+sg(mm[i]-mm[i-1])+")";
+s+=", nằm ở mức "+pct+"% trong biên độ 2 năm (0% là thấp nhất, 100% là cao nhất).";
+if(IM.indexOf(x.d[i])>=0){s+=" Số tuần này theo "+IMS+", chỉ có vị thế ròng của quỹ đầu cơ; bảng chi tiết các nhóm bên dưới là tuần ICE gần nhất "+dm(x.d[j])+"."}
+else{s+=" Nhà sản xuất, thương mại ròng "+sg(pm[i])+". Tổng hợp đồng mở "+nf(x.oi[i])+" ("+sg(x.oi[i]-x.oi[i-1])+")."}
+Q("sum").textContent=s;
+var W=Q("ch").getBoundingClientRect().width||700;if(W>860){W=860}var H=W<600?220:280,L=W<600?50:62,Rr=8,T=10,B=26,pw=W-L-Rr,ph=H-T-B;
+var all=nn(mm.concat(pm,sw)),hi=Math.max.apply(null,all),lo=Math.min.apply(null,all);if(lo>0){lo=0}if(hi<0){hi=0}
+var sp=(hi-lo)/4,p=Math.pow(10,Math.floor(Math.log(sp)/Math.LN10)),st=Math.ceil(sp/p)*p;hi=Math.ceil(hi/st)*st;lo=Math.floor(lo/st)*st;
+function Y(v){return T+(hi-v)/(hi-lo)*ph}function X(k){return L+(k+0.5)/n*pw}
+var o='<svg viewBox="0 0 '+W+' '+H+'" xmlns="http://www.w3.org/2000/svg" font-size="11" fill="#555">';
+for(var g=lo;g<=hi+st/2;g+=st){o+='<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+Y(g).toFixed(1)+'" y2="'+Y(g).toFixed(1)+'" stroke="'+(g===0?"#999":"#eee")+'"/><text x="'+(L-5)+'" y="'+(Y(g)+4).toFixed(1)+'" text-anchor="end">'+(Math.abs(g)>=1000?nf(Math.round(g/1000))+"K":nf(g))+'</text>'}
+var bw=Math.max(1,pw/n-1);mm.forEach(function(v,k){if(v==null){return}var y1=Y(Math.max(v,0)),y2=Y(Math.min(v,0));o+='<rect x="'+(X(k)-bw/2).toFixed(1)+'" y="'+y1.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+Math.max(0.5,y2-y1).toFixed(1)+'" fill="#2f6db3" opacity="0.85"><title>'+dm(x.d[k])+": "+sg(v)+(IM.indexOf(x.d[k])>=0?" ("+IMS+")":"")+'</title></rect>'});
+function ln(a,c){var d="",up=true;a.forEach(function(v,k){if(v==null){up=true;return}d+=(up?"M":"L")+X(k).toFixed(1)+" "+Y(v).toFixed(1)+" ";up=false});return '<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="1.6"/>'}
+o+=ln(pm,"#8a8080")+ln(sw,"#e0a100");
+[0,Math.floor(n/2),n-1].forEach(function(k){o+='<text x="'+X(k).toFixed(1)+'" y="'+(H-8)+'" text-anchor="'+(k===0?"start":(k===n-1?"end":"middle"))+'">'+dm(x.d[k])+'</text>'});
+Q("ch").innerHTML=o+"</svg>";
+var rows=[["Quỹ đầu cơ (Managed Money)",x.mml,x.mms],["Nhà sản xuất, thương mại",x.pml,x.pms],["Swap dealer",x.swl,x.sws],["Tổ chức khác",x.orl,x.ors],["Nhỏ lẻ (không báo cáo)",x.nrl,x.nrs]];
+var h=j<i?'<p class="c-note" style="margin:4px 0 6px">Chi tiết theo nhóm, tuần ICE gần nhất '+dm(x.d[j])+':</p>':'';
+h+='<table><tr><th>Nhóm</th><th>Mua</th><th>Bán</th><th>Ròng</th><th>Thay đổi ròng so với kỳ trước</th><th>% hợp đồng mở</th></tr>';
+rows.forEach(function(r){var nt=r[1][j]-r[2][j],nt0=r[1][j0]-r[2][j0];h+="<tr><td>"+r[0]+"</td><td>"+nf(r[1][j])+"</td><td>"+nf(r[2][j])+'</td><td class="'+cl(nt)+'">'+sg(nt)+'</td><td class="'+cl(nt-nt0)+'">'+sg(nt-nt0)+"</td><td>"+(x.oi[j]?Math.round((r[1][j]+r[2][j])/2/x.oi[j]*100):0)+"%</td></tr>"});
+Q("tb").innerHTML=h+"</table>"}
+Q("tt").textContent=cur==="robusta"?"Cà phê robusta (ICE London)":"Cà phê arabica (ICE New York)";ve();var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(ve,150)})
+})
+}).catch(function(){Q("sum").textContent="Chưa tải được số liệu COT, bạn vui lòng tải lại trang."})})();
+</script>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size"><em>Giá mang tính tham khảo, không phải khuyến nghị mua/bán. Giao dịch hàng hóa phái sinh có rủi ro cao, nhà đầu tư tự chịu trách nhiệm với quyết định của mình.</em></p>
+<!-- /wp:paragraph -->
