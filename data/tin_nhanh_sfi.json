@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17455,
+  "SFI Thông tin FA": 17456,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2403
  },
  "hash": [
-  "60a1c391a8bf",
   "a031794a63ad",
   "6f8fa3224d2d",
   "d4bb1c12c5d6",
@@ -3009,11 +3008,11 @@
   "4eb9494ea97c",
   "67e8c478ce57",
   "e00d591224b4",
-  "b40b31d5cdad"
+  "b40b31d5cdad",
+  "a9a1c3a215ce"
  ],
- "luot": "2027-01-01 09:50",
+ "luot": "2027-01-01 09:55",
  "bai": [
-  "21:01 Năng lượng 9871: Người lái xe Nga đang gánh chi phí nhiên liệu tăng khi các cuộc tấn công vào nhà máy lọc dầu làm giá xăng leo thang",
   "21:01 Nông sản 9872: Ngày 30/12/2026, USDA xác nhận các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 339.000 tấn đậu tương đến Trung Quốc",
   "21:03 Nông sản 9873: Bộ Quốc phòng Nga cáo buộc tấn công tàu chở hàng hóa quân sự tại cảng Yuzhny của Ukraine",
   "21:11 Kim loại 9874: Sản lượng đồng của Codelco giảm mạnh 21% trong tháng 11, trong khi mức giảm sản lượng đồng toàn quốc của Chile thu hẹp",
@@ -3212,6 +3211,7 @@
   "06:23 Vĩ mô 10193: Chủ tịch ECB Christine Lagarde cho biết tiền giấy và tiền xu euro bắt đầu được lưu hành từ ngày 1/1/2002",
   "06:31 Vĩ mô 10194: Virginia ban bố tình trạng khẩn cấp vì các cuộc tấn công mạng",
   "06:54 Năng lượng 10195: Fox News đưa tin nhiều máy bay tiếp nhiên liệu trên không của Mỹ đã hạ cánh xuống Tel Aviv, Israel, trong giờ vừa qua",
-  "07:16 Năng lượng 10196: Trung tâm Hoạt động Thương mại Hàng hải Anh cho biết một tàu chở dầu bị trúng vật thể không xác định ngoài khơi Sohar, Oman"
+  "07:16 Năng lượng 10196: Trung tâm Hoạt động Thương mại Hàng hải Anh cho biết một tàu chở dầu bị trúng vật thể không xác định ngoài khơi Sohar, Oman",
+  "09:52 Năng lượng 10198: Wright (Bộ trưởng Năng lượng Mỹ): Năm 2026 sẽ là năm mang tính bước ngoặt để Mỹ củng cố vị thế thống trị về năng lượng"
  ]
 }
