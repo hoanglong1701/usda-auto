@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17516,
+  "SFI Thông tin FA": 17517,
   "SFI - Báo cáo hàng hóa": 536,
-  "SFI Thông tin Nông sản": 2409
+  "SFI Thông tin Nông sản": 2410
  },
  "hash": [
-  "72e1a24fa65a",
-  "8c489d18e949",
   "25f82bc9da90",
   "e0a8863d9dce",
   "80167bf74647",
@@ -3009,12 +3007,12 @@
   "3607b867805f",
   "fcfa9fad4ad6",
   "7dc41fcf6f96",
-  "e8ed1c80acf4"
+  "e8ed1c80acf4",
+  "888d531fbd30",
+  "0c2e2f3f7ff3"
  ],
- "luot": "2027-01-01 22:20",
+ "luot": "2027-01-01 22:25",
  "bai": [
-  "22:38 Kim loại 9892: Sản lượng đồng của Codelco giảm 21% so với cùng kỳ trong tháng 11",
-  "22:44 Năng lượng 9893: Giá dầu Brent và WTI gần như không đổi dù dữ liệu EIA cho thấy tồn kho dầu thô Mỹ tăng bất ngờ",
   "23:32 Vĩ mô 9894: Đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng ngày 30/12: lợi suất cao nhất 4,43%, so với 4,435% trước đó",
   "23:32 Vĩ mô 9895: Đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng ngày 30/12: tỷ lệ được phân bổ ở mức lợi suất cao nhất là 35,81%, so với 25,65% trước đó",
   "23:32 Vĩ mô 9896: Tỷ lệ bid-cover đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng đạt 3,15, tăng từ 2.96",
@@ -3212,6 +3210,8 @@
   "19:51 Năng lượng 10234: Pezeshkian (Tổng thống Iran): Các nước láng giềng nhiều lần từ chối bán khí đốt cho Iran dù Tehran sẵn sàng thanh toán, với mục đích buộc Tehran phải đầu hàng",
   "21:07 Năng lượng 10235: Theo Iran, mỏ dầu Rashadat bước vào giai đoạn phát triển mới, công suất dự kiến tăng lên 35.000 thùng/ngày",
   "22:11 Nông sản 10236: Các nhà xuất khẩu đề nghị xem xét lại quy định chứng nhận đối với gạo không phải basmati đang được đề xuất",
-  "22:17 Nông sản 10237: Giá đậu tương giữ vững vùng hỗ trợ 1.261 trong bối cảnh đà tăng nền tảng vẫn bền bỉ"
+  "22:17 Nông sản 10237: Giá đậu tương giữ vững vùng hỗ trợ 1.261 trong bối cảnh đà tăng nền tảng vẫn bền bỉ",
+  "22:23 Nông sản 10238: Giá lúa mì KC futures củng cố gần vùng kháng cự 588,38 khi các tín hiệu kỹ thuật vẫn trái chiều",
+  "22:23 Nông sản 10239: Giá ngô futures đi ngang trong biên độ hẹp, đang kiểm tra vùng hỗ trợ"
  ]
 }
