@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17457,
+  "SFI Thông tin FA": 17458,
   "SFI - Báo cáo hàng hóa": 536,
-  "SFI Thông tin Nông sản": 2404
+  "SFI Thông tin Nông sản": 2405
  },
  "hash": [
-  "6f8fa3224d2d",
-  "d4bb1c12c5d6",
   "a9734664e64b",
   "283990369e9d",
   "a1da34fd80f9",
@@ -3009,12 +3007,12 @@
   "e00d591224b4",
   "b40b31d5cdad",
   "a9a1c3a215ce",
-  "1e75b51786fc"
+  "1e75b51786fc",
+  "9d4802c97646",
+  "ff6ea76dbf77"
  ],
- "luot": "2027-01-01 12:50",
+ "luot": "2027-01-01 12:55",
  "bai": [
-  "21:03 Nông sản 9873: Bộ Quốc phòng Nga cáo buộc tấn công tàu chở hàng hóa quân sự tại cảng Yuzhny của Ukraine",
-  "21:11 Kim loại 9874: Sản lượng đồng của Codelco giảm mạnh 21% trong tháng 11, trong khi mức giảm sản lượng đồng toàn quốc của Chile thu hẹp",
   "21:29 Nguyên liệu công nghiệp 9875: Giá đường thô kỳ hạn dao động quanh vùng hỗ trợ 16,98 trong giao dịch đi ngang",
   "21:45 Vĩ mô 9876: Chỉ số PMI Chicago tháng 12 ở Mỹ: 53,9 | Dự báo: 56,0 ; Kỳ trước: 57,4",
   "22:05 Năng lượng 9877: Hải quân Iran: tàu chở dầu thứ tư trúng thủy lôi và bốc cháy ở eo biển Hormuz, tổng số tàu bốc cháy lên 5",
@@ -3212,6 +3210,8 @@
   "06:54 Năng lượng 10195: Fox News đưa tin nhiều máy bay tiếp nhiên liệu trên không của Mỹ đã hạ cánh xuống Tel Aviv, Israel, trong giờ vừa qua",
   "07:16 Năng lượng 10196: Trung tâm Hoạt động Thương mại Hàng hải Anh cho biết một tàu chở dầu bị trúng vật thể không xác định ngoài khơi Sohar, Oman",
   "09:52 Năng lượng 10198: Wright (Bộ trưởng Năng lượng Mỹ): Năm 2026 sẽ là năm mang tính bước ngoặt để Mỹ củng cố vị thế thống trị về năng lượng",
-  "10:47 Nguyên liệu công nghiệp 10208: Giá cà phê phục hồi khi thời tiết khô hạn ở Brazil làm dấy lên lo ngại về nguồn cung"
+  "10:47 Nguyên liệu công nghiệp 10208: Giá cà phê phục hồi khi thời tiết khô hạn ở Brazil làm dấy lên lo ngại về nguồn cung",
+  "12:55 Nguyên liệu công nghiệp 10211: Giá đường ở Ấn Độ và EU ổn định, ngày 1/1/2027 0,56 EUR/kg FCA",
+  "12:55 Nông sản 10212: Giá gạo châu Á diễn biến trái chiều, ngày 1/1/2027"
  ]
 }
