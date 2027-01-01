@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17456,
+  "SFI Thông tin FA": 17457,
   "SFI - Báo cáo hàng hóa": 536,
-  "SFI Thông tin Nông sản": 2403
+  "SFI Thông tin Nông sản": 2404
  },
  "hash": [
-  "a031794a63ad",
   "6f8fa3224d2d",
   "d4bb1c12c5d6",
   "a9734664e64b",
@@ -3009,11 +3008,11 @@
   "67e8c478ce57",
   "e00d591224b4",
   "b40b31d5cdad",
-  "a9a1c3a215ce"
+  "a9a1c3a215ce",
+  "1e75b51786fc"
  ],
- "luot": "2027-01-01 10:45",
+ "luot": "2027-01-01 10:50",
  "bai": [
-  "21:01 Nông sản 9872: Ngày 30/12/2026, USDA xác nhận các hợp đồng xuất khẩu của Mỹ, giao trong niên vụ 2026/27: ️ 339.000 tấn đậu tương đến Trung Quốc",
   "21:03 Nông sản 9873: Bộ Quốc phòng Nga cáo buộc tấn công tàu chở hàng hóa quân sự tại cảng Yuzhny của Ukraine",
   "21:11 Kim loại 9874: Sản lượng đồng của Codelco giảm mạnh 21% trong tháng 11, trong khi mức giảm sản lượng đồng toàn quốc của Chile thu hẹp",
   "21:29 Nguyên liệu công nghiệp 9875: Giá đường thô kỳ hạn dao động quanh vùng hỗ trợ 16,98 trong giao dịch đi ngang",
@@ -3212,6 +3211,7 @@
   "06:31 Vĩ mô 10194: Virginia ban bố tình trạng khẩn cấp vì các cuộc tấn công mạng",
   "06:54 Năng lượng 10195: Fox News đưa tin nhiều máy bay tiếp nhiên liệu trên không của Mỹ đã hạ cánh xuống Tel Aviv, Israel, trong giờ vừa qua",
   "07:16 Năng lượng 10196: Trung tâm Hoạt động Thương mại Hàng hải Anh cho biết một tàu chở dầu bị trúng vật thể không xác định ngoài khơi Sohar, Oman",
-  "09:52 Năng lượng 10198: Wright (Bộ trưởng Năng lượng Mỹ): Năm 2026 sẽ là năm mang tính bước ngoặt để Mỹ củng cố vị thế thống trị về năng lượng"
+  "09:52 Năng lượng 10198: Wright (Bộ trưởng Năng lượng Mỹ): Năm 2026 sẽ là năm mang tính bước ngoặt để Mỹ củng cố vị thế thống trị về năng lượng",
+  "10:47 Nguyên liệu công nghiệp 10208: Giá cà phê phục hồi khi thời tiết khô hạn ở Brazil làm dấy lên lo ngại về nguồn cung"
  ]
 }
