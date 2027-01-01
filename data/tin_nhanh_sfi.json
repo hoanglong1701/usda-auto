@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17511,
+  "SFI Thông tin FA": 17512,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2407
  },
  "hash": [
-  "514a8a3959eb",
   "9225461708b9",
   "fa2b7f710e54",
   "72e1a24fa65a",
@@ -3009,11 +3008,11 @@
   "f3e331f2229f",
   "0f5911340b85",
   "dc3c9fcedab7",
-  "3607b867805f"
+  "3607b867805f",
+  "fcfa9fad4ad6"
  ],
- "luot": "2027-01-01 21:05",
+ "luot": "2027-01-01 21:10",
  "bai": [
-  "22:30 Năng lượng 9889: Theo EIA, nhu cầu xăng ngầm định của Mỹ trong tuần kết thúc 25/12 đạt 9,5797 triệu thùng/ngày (kỳ trước: 9,5744 triệu thùng/ngày)",
   "22:30 Năng lượng 9890: Tỷ lệ vận hành nhà máy lọc dầu Mỹ trong tuần kết thúc 25/12 đạt 97,3% (dự báo: 98%; kỳ trước: 98,2%)",
   "22:31 Năng lượng 9891: Theo EIA, nhu cầu ngầm định đối với nhiên liệu chưng cất của Mỹ trong tuần kết thúc 25/12 đạt 4,9869 triệu thùng/ngày (kỳ trước: 5,3927 triệu thùng/ngày)",
   "22:38 Kim loại 9892: Sản lượng đồng của Codelco giảm 21% so với cùng kỳ trong tháng 11",
@@ -3212,6 +3211,7 @@
   "18:09 Năng lượng 10231: Ấn Độ cắt giảm thuế lợi nhuận đột biến đối với xuất khẩu diesel xuống 0 từ mức 0,5 rupee/lít, có hiệu lực từ ngày 1/1",
   "19:01 Năng lượng 10232: Sản lượng vận chuyển than của Ấn Độ tháng 12/2026 tăng 16,46% lên 104,95 triệu tấn",
   "19:02 Năng lượng 10233: Sản lượng than của Ấn Độ tháng 12/2026 tăng 9,48% lên 111,22 triệu tấn",
-  "19:51 Năng lượng 10234: Pezeshkian (Tổng thống Iran): Các nước láng giềng nhiều lần từ chối bán khí đốt cho Iran dù Tehran sẵn sàng thanh toán, với mục đích buộc Tehran phải đầu hàng"
+  "19:51 Năng lượng 10234: Pezeshkian (Tổng thống Iran): Các nước láng giềng nhiều lần từ chối bán khí đốt cho Iran dù Tehran sẵn sàng thanh toán, với mục đích buộc Tehran phải đầu hàng",
+  "21:07 Năng lượng 10235: Theo Iran, mỏ dầu Rashadat bước vào giai đoạn phát triển mới, công suất dự kiến tăng lên 35.000 thùng/ngày"
  ]
 }
