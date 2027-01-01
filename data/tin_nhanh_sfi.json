@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17528,
+  "SFI Thông tin FA": 17529,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2411
  },
  "hash": [
-  "e0a8863d9dce",
-  "80167bf74647",
   "4bd260de4050",
   "9846a75936d1",
   "b05522bed3ea",
@@ -3009,12 +3007,12 @@
   "e8ed1c80acf4",
   "888d531fbd30",
   "0c2e2f3f7ff3",
-  "1b4ad117bafb"
+  "1b4ad117bafb",
+  "b134dbc0fa3d",
+  "f827790849ff"
  ],
- "luot": "2027-01-02 01:35",
+ "luot": "2027-01-02 01:40",
  "bai": [
-  "23:32 Vĩ mô 9895: Đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng ngày 30/12: tỷ lệ được phân bổ ở mức lợi suất cao nhất là 35,81%, so với 25,65% trước đó",
-  "23:32 Vĩ mô 9896: Tỷ lệ bid-cover đấu thầu tín phiếu Kho bạc Mỹ kỳ hạn 4 tháng đạt 3,15, tăng từ 2.96",
   "23:55 Nguyên liệu công nghiệp 9897: Giá cà phê chịu áp lực do đồng real của Brazil suy yếu",
   "01:02 Năng lượng 9898: Theo Baker Hughes, số giàn khoan dầu của Mỹ trong tuần kết thúc ngày 01/01 giữ nguyên ở mức 477 giàn, không đổi so với tuần trước",
   "01:03 Năng lượng 9899: Theo Baker Hughes, tổng số giàn khoan của Mỹ trong tuần kết thúc ngày 01/01 giữ nguyên ở mức 614 giàn, không đổi so với tuần trước",
@@ -3212,6 +3210,8 @@
   "22:17 Nông sản 10237: Giá đậu tương giữ vững vùng hỗ trợ 1.261 trong bối cảnh đà tăng nền tảng vẫn bền bỉ",
   "22:23 Nông sản 10238: Giá lúa mì KC futures củng cố gần vùng kháng cự 588,38 khi các tín hiệu kỹ thuật vẫn trái chiều",
   "22:23 Nông sản 10239: Giá ngô futures đi ngang trong biên độ hẹp, đang kiểm tra vùng hỗ trợ",
-  "22:53 Nông sản 10240: Bộ Nông nghiệp (DA) hôm thứ Sáu đã nâng thuế đối với gạo xay xát nhập khẩu lên 20% từ 15% theo Lệnh của Bộ số 36, chính sách này có thể có hiệu lực ít nhất bốn…"
+  "22:53 Nông sản 10240: Bộ Nông nghiệp (DA) hôm thứ Sáu đã nâng thuế đối với gạo xay xát nhập khẩu lên 20% từ 15% theo Lệnh của Bộ số 36, chính sách này có thể có hiệu lực ít nhất bốn…",
+  "01:39 Năng lượng 10241: Cơ quan Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo về một sự việc cách Sohar, Oman 10 hải lý về phía bắc",
+  "01:39 Năng lượng 10242: Cơ quan Thương mại Hàng hải Anh (UKMTO) cho biết một đường đạn không xác định đã rơi xuống nước gần một tàu chở dầu"
  ]
 }
