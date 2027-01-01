@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17485,
+  "SFI Thông tin FA": 17486,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2407
  },
  "hash": [
-  "425c1b27d277",
   "b225cb02b91c",
   "3564d55150f5",
   "cfcaacd091a0",
@@ -3009,11 +3008,11 @@
   "1090a7b2f039",
   "b94c12b883ae",
   "8493a2886970",
-  "d1bbffde438a"
+  "d1bbffde438a",
+  "d612be6b7751"
  ],
- "luot": "2027-01-01 17:15",
+ "luot": "2027-01-01 17:20",
  "bai": [
-  "22:30 Năng lượng 9883: Theo EIA, tồn kho xăng công thức mới (new-formulation) Mỹ trong tuần kết thúc 25/12 tăng 3.000 thùng, trái với mức giảm 1.000 thùng của kỳ trước",
   "22:30 Năng lượng 9884: Theo EIA, lượng dầu thô đưa vào chế biến tại các nhà máy lọc dầu Mỹ trong tuần kết thúc 25/12 giảm 225.000 thùng/ngày (kỳ trước: tăng 313.000 thùng/ngày)",
   "22:30 Năng lượng 9885: Theo EIA, tồn kho dầu thô tại Cushing trong tuần kết thúc 25/12 giảm 39.000 thùng (kỳ trước: tăng 1,218 triệu thùng)",
   "22:30 Năng lượng 9886: Theo EIA, sản lượng nhiên liệu chưng cất Mỹ trong tuần kết thúc 25/12 giảm 28.000 thùng/ngày (kỳ trước: tăng 27.000 thùng/ngày)",
@@ -3212,6 +3211,7 @@
   "14:30 Vĩ mô 10220: Phố Wall cảnh báo nhiều rủi ro năm 2027: bong bóng đầu tư AI, khủng hoảng nợ và cú sốc dầu mỏ",
   "15:18 Năng lượng 10221: Hai tàu chở dầu trúng mìn và bốc cháy ở eo biển Hormuz",
   "16:34 Năng lượng 10224: Shmyhal (Phó Thủ tướng Ukraine): EU đã chính thức cấm nhập khẩu toàn bộ LNG của Nga từ hôm nay",
-  "16:36 Năng lượng 10225: Shmyhal: Hệ thống lưu trữ khí đốt Ukraine là lớn nhất châu Âu, sức chứa vượt 30 bcm"
+  "16:36 Năng lượng 10225: Shmyhal: Hệ thống lưu trữ khí đốt Ukraine là lớn nhất châu Âu, sức chứa vượt 30 bcm",
+  "17:18 Năng lượng 10227: Nguồn tin Iran cho biết Bandar Abbas không bị tấn công, các tiếng nổ do lực lượng Iran bắn về phía eo biển Hormuz gây ra"
  ]
 }
