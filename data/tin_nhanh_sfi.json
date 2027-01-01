@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17459,
+  "SFI Thông tin FA": 17461,
   "SFI - Báo cáo hàng hóa": 536,
-  "SFI Thông tin Nông sản": 2405
+  "SFI Thông tin Nông sản": 2406
  },
  "hash": [
-  "a9734664e64b",
-  "283990369e9d",
   "a1da34fd80f9",
   "da21037c45a0",
   "746a8e430ba7",
@@ -3009,12 +3007,12 @@
   "a9a1c3a215ce",
   "1e75b51786fc",
   "9d4802c97646",
-  "ff6ea76dbf77"
+  "ff6ea76dbf77",
+  "588dcd2bbd4e",
+  "5e0b8a6f3410"
  ],
- "luot": "2027-01-01 13:10",
+ "luot": "2027-01-01 13:15",
  "bai": [
-  "21:29 Nguyên liệu công nghiệp 9875: Giá đường thô kỳ hạn dao động quanh vùng hỗ trợ 16,98 trong giao dịch đi ngang",
-  "21:45 Vĩ mô 9876: Chỉ số PMI Chicago tháng 12 ở Mỹ: 53,9 | Dự báo: 56,0 ; Kỳ trước: 57,4",
   "22:05 Năng lượng 9877: Hải quân Iran: tàu chở dầu thứ tư trúng thủy lôi và bốc cháy ở eo biển Hormuz, tổng số tàu bốc cháy lên 5",
   "22:09 Vĩ mô 9878: Theo Deutsche Bank, biên bản họp Fed tháng 12 khó có thông tin mới; dự báo Fed tăng lãi suất thêm 50 điểm cơ bản vào đầu 2027 rồi giữ nguyên",
   "22:30 Năng lượng 9879: Theo EIA, tồn kho dầu sưởi (heating oil) Mỹ trong tuần kết thúc 25/12 giảm 785.000 thùng, trái với mức tăng 438.000 thùng của kỳ trước",
@@ -3212,6 +3210,8 @@
   "09:52 Năng lượng 10198: Wright (Bộ trưởng Năng lượng Mỹ): Năm 2026 sẽ là năm mang tính bước ngoặt để Mỹ củng cố vị thế thống trị về năng lượng",
   "10:47 Nguyên liệu công nghiệp 10208: Giá cà phê phục hồi khi thời tiết khô hạn ở Brazil làm dấy lên lo ngại về nguồn cung",
   "12:55 Nguyên liệu công nghiệp 10211: Giá đường ở Ấn Độ và EU ổn định, ngày 1/1/2027 0,56 EUR/kg FCA",
-  "12:55 Nông sản 10212: Giá gạo châu Á diễn biến trái chiều, ngày 1/1/2027"
+  "12:55 Nông sản 10212: Giá gạo châu Á diễn biến trái chiều, ngày 1/1/2027",
+  "13:11 Vĩ mô 10213: Kinh tế gia kỳ vọng các nền kinh tế lớn sẽ tránh được làn sóng thất nghiệp hàng loạt do AI trong năm 2027",
+  "13:12 Nông sản 10214: DA tăng thuế đối với gạo nhập khẩu lên 20%"
  ]
 }
