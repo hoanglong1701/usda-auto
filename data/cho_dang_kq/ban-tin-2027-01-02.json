@@ -1,0 +1,29 @@
+{
+ "ten": "ban-tin-2027-01-02",
+ "thu": false,
+ "luc": "2027-01-01T23:14:49Z",
+ "loi": 0,
+ "viec": [
+  {
+   "slug": "ban-tin-nang-luong-02-01-2027",
+   "id": 10246,
+   "status": "publish",
+   "link": "https://giaodichhanghoa247.vn/2027/01/02/ban-tin-nang-luong-02-01-2027/",
+   "kq": "tao moi"
+  },
+  {
+   "slug": "ban-tin-kim-loai-quy-02-01-2027",
+   "id": 10247,
+   "status": "publish",
+   "link": "https://giaodichhanghoa247.vn/2027/01/02/ban-tin-kim-loai-quy-02-01-2027/",
+   "kq": "tao moi"
+  },
+  {
+   "slug": "ban-tin-vi-mo-chinh-tri-02-01-2027",
+   "id": 10248,
+   "status": "publish",
+   "link": "https://giaodichhanghoa247.vn/2027/01/02/ban-tin-vi-mo-chinh-tri-02-01-2027/",
+   "kq": "tao moi"
+  }
+ ]
+}
