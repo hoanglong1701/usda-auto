@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17486,
+  "SFI Thông tin FA": 17487,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2407
  },
  "hash": [
-  "b225cb02b91c",
   "3564d55150f5",
   "cfcaacd091a0",
   "2cfdcbdb3e19",
@@ -3009,11 +3008,11 @@
   "b94c12b883ae",
   "8493a2886970",
   "d1bbffde438a",
-  "d612be6b7751"
+  "d612be6b7751",
+  "f365059974b7"
  ],
- "luot": "2027-01-01 17:20",
+ "luot": "2027-01-01 17:25",
  "bai": [
-  "22:30 Năng lượng 9884: Theo EIA, lượng dầu thô đưa vào chế biến tại các nhà máy lọc dầu Mỹ trong tuần kết thúc 25/12 giảm 225.000 thùng/ngày (kỳ trước: tăng 313.000 thùng/ngày)",
   "22:30 Năng lượng 9885: Theo EIA, tồn kho dầu thô tại Cushing trong tuần kết thúc 25/12 giảm 39.000 thùng (kỳ trước: tăng 1,218 triệu thùng)",
   "22:30 Năng lượng 9886: Theo EIA, sản lượng nhiên liệu chưng cất Mỹ trong tuần kết thúc 25/12 giảm 28.000 thùng/ngày (kỳ trước: tăng 27.000 thùng/ngày)",
   "22:30 Năng lượng 9887: Số liệu EIA tuần kết thúc 25/12 ở Mỹ: Nhập khẩu sản phẩm dầu mỏ của EIA: 0,045M | trước 0,040M",
@@ -3212,6 +3211,7 @@
   "15:18 Năng lượng 10221: Hai tàu chở dầu trúng mìn và bốc cháy ở eo biển Hormuz",
   "16:34 Năng lượng 10224: Shmyhal (Phó Thủ tướng Ukraine): EU đã chính thức cấm nhập khẩu toàn bộ LNG của Nga từ hôm nay",
   "16:36 Năng lượng 10225: Shmyhal: Hệ thống lưu trữ khí đốt Ukraine là lớn nhất châu Âu, sức chứa vượt 30 bcm",
-  "17:18 Năng lượng 10227: Nguồn tin Iran cho biết Bandar Abbas không bị tấn công, các tiếng nổ do lực lượng Iran bắn về phía eo biển Hormuz gây ra"
+  "17:18 Năng lượng 10227: Nguồn tin Iran cho biết Bandar Abbas không bị tấn công, các tiếng nổ do lực lượng Iran bắn về phía eo biển Hormuz gây ra",
+  "17:24 Năng lượng 10228: Vệ binh Cách mạng Iran: Cam kết của Mỹ về bảo vệ tàu chở dầu tại eo biển Hormuz không khớp với thực tế"
  ]
 }
