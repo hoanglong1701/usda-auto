@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17768,
+  "SFI Thông tin FA": 17770,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2412
  },
  "hash": [
-  "b922221512fe",
   "d4b71b141dce",
   "816f3a06f643",
   "6b450372f143",
@@ -3009,11 +3008,11 @@
   "5b4194e07ae5",
   "5f614582ae72",
   "7f407ccfb351",
-  "1776f7258ea8"
+  "1776f7258ea8",
+  "36a4073b47ac"
  ],
- "luot": "2027-01-02 15:10",
+ "luot": "2027-01-02 15:15",
  "bai": [
-  "02:01 Vĩ mô 9910: Biên bản họp Fed: các thành viên cũng lưu ý rủi ro giảm từ việc đánh giá lại triển vọng ngành công nghệ, biến động thị trường tài chính và diễn biến địa chính…",
   "02:01 Vĩ mô 9911: Biên bản họp Fed: một số thành viên cho rằng có thể cần tăng lãi suất hơn 25 điểm cơ bản nếu lạm phát không cho thấy tiến triển thuyết phục về mức 2%",
   "02:01 Vĩ mô 9912: Biên bản họp Fed: một số thành viên cho rằng chính sách đã đủ thắt chặt để đạt mục tiêu lạm phát 2%, nhưng điều này có thể đi kèm với thị trường lao động suy…",
   "02:02 Vĩ mô 9913: Biên bản họp Fed: nhiều quan chức cho rằng điều kiện tài chính thắt chặt chưa kìm hãm được nhu cầu",
@@ -3212,6 +3211,7 @@
   "14:11 Năng lượng 10281: Hàn Quốc cân nhắc tái áp trần giá nhiên liệu toàn quốc nếu giá dầu tăng mạnh",
   "14:23 Năng lượng 10282: Indonesia tìm cách tăng cường an ninh nhiên liệu, Tổng thống Prabowo dự kiến gặp gã khổng lồ lọc dầu Ấn Độ",
   "14:58 Nông sản 10284: Nga tuyên bố tấn công tàu chở hàng quân sự Ukraine ở Biển Đen",
-  "15:07 Năng lượng 10285: Sân bay quốc tế Erbil bị tấn công bốn lần trong ngày thứ Bảy"
+  "15:07 Năng lượng 10285: Sân bay quốc tế Erbil bị tấn công bốn lần trong ngày thứ Bảy",
+  "15:10 Năng lượng 10286: Quân đội Mỹ đình chỉ bảo vệ tàu thuyền qua eo biển Hormuz"
  ]
 }
