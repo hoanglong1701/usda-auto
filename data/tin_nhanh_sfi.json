@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17603,
+  "SFI Thông tin FA": 17606,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2412
  },
  "hash": [
-  "9846a75936d1",
   "b05522bed3ea",
   "0155b608e435",
   "ad8dda56994f",
@@ -3009,11 +3008,11 @@
   "1b4ad117bafb",
   "b134dbc0fa3d",
   "f827790849ff",
-  "659fd8b90c7d"
+  "659fd8b90c7d",
+  "9d4b8aac37bf"
  ],
- "luot": "2027-01-02 08:20",
+ "luot": "2027-01-02 08:25",
  "bai": [
-  "01:02 Năng lượng 9898: Theo Baker Hughes, số giàn khoan dầu của Mỹ trong tuần kết thúc ngày 01/01 giữ nguyên ở mức 477 giàn, không đổi so với tuần trước",
   "01:03 Năng lượng 9899: Theo Baker Hughes, tổng số giàn khoan của Mỹ trong tuần kết thúc ngày 01/01 giữ nguyên ở mức 614 giàn, không đổi so với tuần trước",
   "01:03 Năng lượng 9900: Theo Baker Hughes, số giàn khoan khí tự nhiên của Mỹ trong tuần kết thúc ngày 01/01 giữ nguyên ở mức 127 giàn, không đổi so với lần công bố trước",
   "01:31 Kim loại 9901: Giá vàng giao ngay trên Sàn Vàng Thượng Hải (Shanghai Gold Exchange) giảm 1,12% xuống 757,1 nhân dân tệ/gram trong phiên giao dịch tối thứ Tư ngày 30/12",
@@ -3212,6 +3211,7 @@
   "22:53 Nông sản 10240: Bộ Nông nghiệp (DA) hôm thứ Sáu đã nâng thuế đối với gạo xay xát nhập khẩu lên 20% từ 15% theo Lệnh của Bộ số 36, chính sách này có thể có hiệu lực ít nhất bốn…",
   "01:39 Năng lượng 10241: Cơ quan Thương mại Hàng hải Anh (UKMTO) nhận được báo cáo về một sự việc cách Sohar, Oman 10 hải lý về phía bắc",
   "01:39 Năng lượng 10242: Cơ quan Thương mại Hàng hải Anh (UKMTO) cho biết một đường đạn không xác định đã rơi xuống nước gần một tàu chở dầu",
-  "03:11 Nguyên liệu công nghiệp 10244: Hạn ngạch bán đường cho nửa đầu tháng 1 đạt 1,3 triệu tấn"
+  "03:11 Nguyên liệu công nghiệp 10244: Hạn ngạch bán đường cho nửa đầu tháng 1 đạt 1,3 triệu tấn",
+  "08:21 Năng lượng 10261: Cơ quan Thương mại Hàng hải Anh (UKMTO) cho biết hoạt động quân sự diễn ra thường xuyên tại eo biển Hormuz"
  ]
 }
