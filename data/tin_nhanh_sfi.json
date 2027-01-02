@@ -5,13 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17800,
+  "SFI Thông tin FA": 17802,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2412
  },
  "hash": [
-  "31959811b13a",
-  "2972e49f3782",
   "43e4c07c4a2c",
   "11be4ab6da0e",
   "0ff4ad00b175",
@@ -3009,12 +3007,12 @@
   "a134ca479885",
   "8ea672eaecb9",
   "4e882bd4d383",
-  "77830b932f21"
+  "77830b932f21",
+  "7a8d1fbe2855",
+  "ab6e503ee957"
  ],
- "luot": "2027-01-02 17:00",
+ "luot": "2027-01-02 17:05",
  "bai": [
-  "02:02 Vĩ mô 9918: Dự báo lạm phát của nhân viên Fed cao hơn so với dự báo chuẩn bị cho cuộc họp tháng 10, trong khi dự báo tăng trưởng GDP năm 2026 và 2027 mạnh hơn đôi chút",
-  "02:03 Kim loại 9919: Giá vàng giao ngay gần như không đổi sau khi biên bản họp Fed được công bố, lần cuối giảm 0,46% xuống 3.526,86 USD/ounce",
   "02:03 Vĩ mô 9920: Biên bản họp Fed: các quan chức nhìn chung cho rằng điều kiện tài chính chưa mang tính thắt chặt",
   "02:23 Nông sản 9921: Theo dự báo, xuất khẩu đậu tương của Brazil năm 2026 sẽ tăng 4,8%, trong khi xuất khẩu khô đậu tương tăng 11,7%",
   "02:29 Nguyên liệu công nghiệp 9922: Sản lượng cà phê của Colombia trong tháng 01 giảm 19%",
@@ -3212,6 +3210,8 @@
   "15:55 Năng lượng 10291: QatarEnergy cho biết tất cả các tàu, bao gồm cả tàu chở dầu và khí đốt, đã được hướng dẫn rời cảng tại Ras Laffan và Thành phố công nghiệp Mesaieed ngay lập tức",
   "16:17 Năng lượng 10292: Quân đội Mỹ đình chỉ hỗ trợ vận tải qua eo biển Hormuz",
   "16:21 Năng lượng 10293: Dana Gas đã tạm ngừng sản xuất khí đốt sau khi chiến sự Mỹ–Israel với Iran tái diễn, Bộ Điện lực Khu vực Kurdistan thuộc Iraq cho biết",
-  "16:54 Năng lượng 10294: Bốc dỡ dầu thô tại cảng Basra bị đình chỉ sau khi hai UAV phát nổ phía trên giàn khoan"
+  "16:54 Năng lượng 10294: Bốc dỡ dầu thô tại cảng Basra bị đình chỉ sau khi hai UAV phát nổ phía trên giàn khoan",
+  "17:01 Năng lượng 10297: Israel tuyên bố tình trạng khẩn cấp trong lĩnh vực khí tự nhiên",
+  "17:03 Năng lượng 10298: Chủ tịch Ủy ban châu Âu von der Leyen kêu gọi tất cả các bên ở Trung Đông kiềm chế tối đa và quay lại con đường ngoại giao để giải quyết các chương trình hạt…"
  ]
 }
