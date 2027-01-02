@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17792,
+  "SFI Thông tin FA": 17794,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2412
  },
  "hash": [
-  "ad24bfb50630",
   "079b2d557731",
   "31959811b13a",
   "2972e49f3782",
@@ -3009,11 +3008,11 @@
   "d83f426b8069",
   "bb08e508f91c",
   "a134ca479885",
-  "8ea672eaecb9"
+  "8ea672eaecb9",
+  "4e882bd4d383"
  ],
- "luot": "2027-01-02 16:20",
+ "luot": "2027-01-02 16:25",
  "bai": [
-  "02:02 Vĩ mô 9916: Biên bản họp Fed: một số thành viên cho biết áp lực giá đã lan rộng hơn qua nhiều ngành",
   "02:02 Vĩ mô 9917: Biên bản họp Fed: nhiều quan chức lo ngại lạm phát cao có thể ăn sâu vào nền kinh tế",
   "02:02 Vĩ mô 9918: Dự báo lạm phát của nhân viên Fed cao hơn so với dự báo chuẩn bị cho cuộc họp tháng 10, trong khi dự báo tăng trưởng GDP năm 2026 và 2027 mạnh hơn đôi chút",
   "02:03 Kim loại 9919: Giá vàng giao ngay gần như không đổi sau khi biên bản họp Fed được công bố, lần cuối giảm 0,46% xuống 3.526,86 USD/ounce",
@@ -3212,6 +3211,7 @@
   "15:36 Năng lượng 10289: Cảng Sohar của Oman yêu cầu tàu rời bến ra vùng biển quốc tế sau đe dọa của Iran",
   "15:50 Năng lượng 10290: Takaichi: Nhật Bản đẩy nhanh chuẩn bị sơ tán khỏi Trung Đông, theo dõi giá dầu và có thể trợ cấp năng lượng",
   "15:55 Năng lượng 10291: QatarEnergy cho biết tất cả các tàu, bao gồm cả tàu chở dầu và khí đốt, đã được hướng dẫn rời cảng tại Ras Laffan và Thành phố công nghiệp Mesaieed ngay lập tức",
-  "16:17 Năng lượng 10292: Quân đội Mỹ đình chỉ hỗ trợ vận tải qua eo biển Hormuz"
+  "16:17 Năng lượng 10292: Quân đội Mỹ đình chỉ hỗ trợ vận tải qua eo biển Hormuz",
+  "16:21 Năng lượng 10293: Dana Gas đã tạm ngừng sản xuất khí đốt sau khi chiến sự Mỹ–Israel với Iran tái diễn, Bộ Điện lực Khu vực Kurdistan thuộc Iraq cho biết"
  ]
 }
