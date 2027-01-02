@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17815,
+  "SFI Thông tin FA": 17817,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2412
  },
  "hash": [
-  "6aaa8fe10ba7",
   "e5a0b9bed436",
   "a43a834f3003",
   "72b70cea7980",
@@ -3009,11 +3008,11 @@
   "f5a2f64c1f4a",
   "72cba1cf3435",
   "6d93d16d4ff2",
-  "3f9b8dae0037"
+  "3f9b8dae0037",
+  "2562e3beda45"
  ],
- "luot": "2027-01-02 18:05",
+ "luot": "2027-01-02 18:10",
  "bai": [
-  "03:13 Năng lượng 9924: Lực lượng Vệ binh Cách mạng Iran cho biết tàu chở dầu thứ sáu bị cáo buộc vi phạm quy định đã trúng thủy lôi ở phía đông eo biển Hormuz và bốc cháy",
   "03:30 Nông sản 9925: VỊ THẾ RÒNG QUỸ ĐẦU CƠ THEO MÙA VỤ – SỐ LIỆU CHỐT NGÀY 28/12/2026",
   "03:30 Năng lượng 9926: Theo CFTC, trong tuần kết thúc ngày 28/12, nhà đầu cơ giảm vị thế mua ròng đối với dầu WTI 9.827 hợp đồng xuống 44.244 hợp đồng",
   "03:30 Kim loại 9927: Theo CFTC, trong tuần kết thúc ngày 28/12, nhà đầu cơ tăng vị thế bán ròng đối với bạc COMEX 456 hợp đồng lên 4.799 hợp đồng",
@@ -3212,6 +3211,7 @@
   "17:07 Năng lượng 10299: Costa (Chủ tịch Hội đồng châu Âu): EU rất coi trọng các mối đe dọa của Iran đối với tàu chở dầu ở vùng Vịnh",
   "17:21 Năng lượng 10300: Iran đã quyết định mở rộng tấn công nếu các cuộc không kích tiếp diễn, một quan chức cho biết",
   "17:30 Năng lượng 10301: Ngoại trưởng Na Uy cho biết: Bà rất lo ngại rằng việc leo thang chiến sự liên quan đến Mỹ, Israel và Iran sẽ làm tình hình vốn đã nghiêm trọng càng xấu đi",
-  "17:57 Năng lượng 10302: Truyền thông Iran cho biết Mỹ và Israel tấn công nhà máy lọc dầu Abadan"
+  "17:57 Năng lượng 10302: Truyền thông Iran cho biết Mỹ và Israel tấn công nhà máy lọc dầu Abadan",
+  "18:07 Năng lượng 10303: Kuwait cho biết đã phát hiện tên lửa đạn đạo và UAV của Iran trong không phận nước này. Tác động tăng giá đối với dầu WTI, Brent và vàng Xauusd"
  ]
 }
