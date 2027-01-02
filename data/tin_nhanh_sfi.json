@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17715,
+  "SFI Thông tin FA": 17716,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2412
  },
  "hash": [
-  "89d1dc19aab4",
   "f00dc4edfb70",
   "5194f8915610",
   "110e6a1b0d51",
@@ -3009,11 +3008,11 @@
   "b1ff4ac0bb86",
   "188f86c5481d",
   "61c346e8852b",
-  "95628e088bdb"
+  "95628e088bdb",
+  "0d497d402f3e"
  ],
- "luot": "2027-01-02 13:10",
+ "luot": "2027-01-02 13:15",
  "bai": [
-  "02:00 Vĩ mô 9904: Biên bản cuộc họp Fed: gần như tất cả các thành viên tham dự cuộc họp ngày 8-9/12 cho rằng có thể cần tiếp tục tăng lãi suất nếu triển vọng cơ bản diễn biến…",
   "02:01 Vĩ mô 9905: Biên bản cuộc họp Fed: một số thành viên đã nâng kỳ vọng về lộ trình lãi suất so với tháng 9, do hoạt động kinh tế mạnh hơn, lạm phát lan rộng và dai dẳng hơn…",
   "02:01 Vĩ mô 9906: Biên bản họp Fed: các thành viên cho rằng còn nhiều bất định về mức độ giảm của giá năng lượng và đầu tư AI chậm lại có thể hỗ trợ hạ lạm phát",
   "02:01 Vĩ mô 9907: Gần như toàn bộ quan chức Fed cho rằng rủi ro lạm phát nghiêng về phía tăng",
@@ -3212,6 +3211,7 @@
   "09:29 Năng lượng 10263: Centcom: Mỹ thả bom GBU-43 MOAB xuống một đảo của Iran trong giờ đầu nối lại Chiến dịch Epic Fury",
   "10:25 Năng lượng 10272: IRGC cho biết đã phá hủy tòa nhà Bộ Quốc phòng Israel",
   "11:58 Năng lượng 10275: Vệ binh Cách mạng Iran cấm tàu chở dầu cập bến tại các cảng dầu Vịnh Ba Tư và Vịnh Oman, đe dọa tấn công mọi cảng vi phạm",
-  "13:07 Năng lượng 10276: IAEA ghi nhận tuyên bố của Tổ chức Năng lượng Nguyên tử Iran liên quan đến vụ tấn công cơ sở hạt nhân Fordow"
+  "13:07 Năng lượng 10276: IAEA ghi nhận tuyên bố của Tổ chức Năng lượng Nguyên tử Iran liên quan đến vụ tấn công cơ sở hạt nhân Fordow",
+  "13:10 Kim loại 10277: Theo IRNA, một mỏ đồng và một nhà máy titan ở tỉnh Kerman, Iran bị tấn công"
  ]
 }
