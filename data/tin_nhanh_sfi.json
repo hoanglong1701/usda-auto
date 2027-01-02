@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17790,
+  "SFI Thông tin FA": 17792,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2412
  },
  "hash": [
-  "e12cf3bc7081",
   "ad24bfb50630",
   "079b2d557731",
   "31959811b13a",
@@ -3009,11 +3008,11 @@
   "47a9511a8c86",
   "d83f426b8069",
   "bb08e508f91c",
-  "a134ca479885"
+  "a134ca479885",
+  "8ea672eaecb9"
  ],
- "luot": "2027-01-02 16:15",
+ "luot": "2027-01-02 16:20",
  "bai": [
-  "02:02 Vĩ mô 9915: Biên bản họp Fed: một số thành viên cho rằng rủi ro an ninh mạng có thể làm gia tăng rủi ro giảm",
   "02:02 Vĩ mô 9916: Biên bản họp Fed: một số thành viên cho biết áp lực giá đã lan rộng hơn qua nhiều ngành",
   "02:02 Vĩ mô 9917: Biên bản họp Fed: nhiều quan chức lo ngại lạm phát cao có thể ăn sâu vào nền kinh tế",
   "02:02 Vĩ mô 9918: Dự báo lạm phát của nhân viên Fed cao hơn so với dự báo chuẩn bị cho cuộc họp tháng 10, trong khi dự báo tăng trưởng GDP năm 2026 và 2027 mạnh hơn đôi chút",
@@ -3212,6 +3211,7 @@
   "15:21 Năng lượng 10287: Tổ hợp hóa dầu Shazand ở tỉnh Markazi, Iran vừa bị tấn công",
   "15:36 Năng lượng 10289: Cảng Sohar của Oman yêu cầu tàu rời bến ra vùng biển quốc tế sau đe dọa của Iran",
   "15:50 Năng lượng 10290: Takaichi: Nhật Bản đẩy nhanh chuẩn bị sơ tán khỏi Trung Đông, theo dõi giá dầu và có thể trợ cấp năng lượng",
-  "15:55 Năng lượng 10291: QatarEnergy cho biết tất cả các tàu, bao gồm cả tàu chở dầu và khí đốt, đã được hướng dẫn rời cảng tại Ras Laffan và Thành phố công nghiệp Mesaieed ngay lập tức"
+  "15:55 Năng lượng 10291: QatarEnergy cho biết tất cả các tàu, bao gồm cả tàu chở dầu và khí đốt, đã được hướng dẫn rời cảng tại Ras Laffan và Thành phố công nghiệp Mesaieed ngay lập tức",
+  "16:17 Năng lượng 10292: Quân đội Mỹ đình chỉ hỗ trợ vận tải qua eo biển Hormuz"
  ]
 }
