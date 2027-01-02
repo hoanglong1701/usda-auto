@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17747,
+  "SFI Thông tin FA": 17751,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2412
  },
  "hash": [
-  "5194f8915610",
   "110e6a1b0d51",
   "7409064b1b31",
   "918e9e0186c7",
@@ -3009,11 +3008,11 @@
   "61c346e8852b",
   "95628e088bdb",
   "0d497d402f3e",
-  "d0728cef05fe"
+  "d0728cef05fe",
+  "5b4194e07ae5"
  ],
- "luot": "2027-01-02 14:10",
+ "luot": "2027-01-02 14:15",
  "bai": [
-  "02:01 Vĩ mô 9906: Biên bản họp Fed: các thành viên cho rằng còn nhiều bất định về mức độ giảm của giá năng lượng và đầu tư AI chậm lại có thể hỗ trợ hạ lạm phát",
   "02:01 Vĩ mô 9907: Gần như toàn bộ quan chức Fed cho rằng rủi ro lạm phát nghiêng về phía tăng",
   "02:01 Vĩ mô 9908: Biên bản họp Fed: đa số quan chức cho biết tiến triển trong việc đưa lạm phát hạ xuống đã bị đình trệ",
   "02:01 Vĩ mô 9909: Biên bản họp Fed: tất cả thành viên ủng hộ việc tăng lãi suất 25 điểm cơ bản",
@@ -3212,6 +3211,7 @@
   "11:58 Năng lượng 10275: Vệ binh Cách mạng Iran cấm tàu chở dầu cập bến tại các cảng dầu Vịnh Ba Tư và Vịnh Oman, đe dọa tấn công mọi cảng vi phạm",
   "13:07 Năng lượng 10276: IAEA ghi nhận tuyên bố của Tổ chức Năng lượng Nguyên tử Iran liên quan đến vụ tấn công cơ sở hạt nhân Fordow",
   "13:10 Kim loại 10277: Theo IRNA, một mỏ đồng và một nhà máy titan ở tỉnh Kerman, Iran bị tấn công",
-  "13:48 Năng lượng 10280: Vệ binh Cách mạng Iran tuyên bố phá hủy cơ sở radar và liên lạc vệ tinh tại Oman"
+  "13:48 Năng lượng 10280: Vệ binh Cách mạng Iran tuyên bố phá hủy cơ sở radar và liên lạc vệ tinh tại Oman",
+  "14:11 Năng lượng 10281: Hàn Quốc cân nhắc tái áp trần giá nhiên liệu toàn quốc nếu giá dầu tăng mạnh"
  ]
 }
