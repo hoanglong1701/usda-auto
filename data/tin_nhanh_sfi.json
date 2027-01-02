@@ -5,12 +5,11 @@
   "SFI Thông tin Nông sản": -1004351117139
  },
  "last": {
-  "SFI Thông tin FA": 17761,
+  "SFI Thông tin FA": 17766,
   "SFI - Báo cáo hàng hóa": 536,
   "SFI Thông tin Nông sản": 2412
  },
  "hash": [
-  "7409064b1b31",
   "918e9e0186c7",
   "b922221512fe",
   "d4b71b141dce",
@@ -3009,11 +3008,11 @@
   "0d497d402f3e",
   "d0728cef05fe",
   "5b4194e07ae5",
-  "5f614582ae72"
+  "5f614582ae72",
+  "7f407ccfb351"
  ],
- "luot": "2027-01-02 14:55",
+ "luot": "2027-01-02 15:00",
  "bai": [
-  "02:01 Vĩ mô 9908: Biên bản họp Fed: đa số quan chức cho biết tiến triển trong việc đưa lạm phát hạ xuống đã bị đình trệ",
   "02:01 Vĩ mô 9909: Biên bản họp Fed: tất cả thành viên ủng hộ việc tăng lãi suất 25 điểm cơ bản",
   "02:01 Vĩ mô 9910: Biên bản họp Fed: các thành viên cũng lưu ý rủi ro giảm từ việc đánh giá lại triển vọng ngành công nghệ, biến động thị trường tài chính và diễn biến địa chính…",
   "02:01 Vĩ mô 9911: Biên bản họp Fed: một số thành viên cho rằng có thể cần tăng lãi suất hơn 25 điểm cơ bản nếu lạm phát không cho thấy tiến triển thuyết phục về mức 2%",
@@ -3212,6 +3211,7 @@
   "13:10 Kim loại 10277: Theo IRNA, một mỏ đồng và một nhà máy titan ở tỉnh Kerman, Iran bị tấn công",
   "13:48 Năng lượng 10280: Vệ binh Cách mạng Iran tuyên bố phá hủy cơ sở radar và liên lạc vệ tinh tại Oman",
   "14:11 Năng lượng 10281: Hàn Quốc cân nhắc tái áp trần giá nhiên liệu toàn quốc nếu giá dầu tăng mạnh",
-  "14:23 Năng lượng 10282: Indonesia tìm cách tăng cường an ninh nhiên liệu, Tổng thống Prabowo dự kiến gặp gã khổng lồ lọc dầu Ấn Độ"
+  "14:23 Năng lượng 10282: Indonesia tìm cách tăng cường an ninh nhiên liệu, Tổng thống Prabowo dự kiến gặp gã khổng lồ lọc dầu Ấn Độ",
+  "14:58 Nông sản 10284: Nga tuyên bố tấn công tàu chở hàng quân sự Ukraine ở Biển Đen"
  ]
 }
